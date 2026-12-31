@@ -170,7 +170,7 @@ Aquests dos els recordem de la lliçó anterior perquè també pertanyen a la fa
 
 Altres verbs sintètics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareixen menys en el nivell A2 quotidià; n'hi ha prou amb reconèixer-los.
 
-## Mini-text
+## Minitext
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 

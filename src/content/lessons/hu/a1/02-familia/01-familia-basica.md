@@ -69,7 +69,7 @@ A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lányt
 | *gurasoak* | a szülők |
 | *seme* | fia (valakinek) |
 | *alaba* | lánya (valakinek) |
-| *seme-alabak* | fiai és lányai, gyerekei |
+| *seme-alabak* | fiai és lányai (valakinek) |
 
 ## A "testvér" csavarja
 
@@ -93,4 +93,4 @@ Ez a baszk nyelv egy nagyon régi megkülönböztetését tükrözi. A magyarban
 
 - **anai-arrebak** — fiú- és lánytestvérek (általános alak, megkülönböztetés nélkül)
 - **gurasoak** — a szülők
-- **seme-alabak** — fiai és lányai, gyerekei
+- **seme-alabak** — fiai és lányai (valakinek)

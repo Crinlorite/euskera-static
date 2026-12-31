@@ -97,11 +97,11 @@ exercises:
     es: Bon profit!
 ---
 
-Ja as totes es pèces: tipes de restaurant, menú, demanar, pagar. Anam a integrar-les en un sopar damb amics: organizar era amassada, demanar e acabar era net.
+Ja as totes es pèces: tipes de restaurant, menú, demanar, pagar. Vam a integrar-les en un sopar damb amics: organizar era amassada, demanar e acabar era net.
 
 ## 1. Quedar entà sopar
 
-> — *Aizue, ostiralean afaltzera joango gara?* — Escotatz, anam a sopar eth diuendres?
+> — *Aizue, ostiralean afaltzera joango gara?* — Escotatz, vam a sopar eth diuendres?
 >
 > — *Bai, ideia ona!* — Òc, bona idèa!
 >
@@ -111,9 +111,9 @@ Ja as totes es pèces: tipes de restaurant, menú, demanar, pagar. Anam a integr
 >
 > — *Bederatzi eta erdietan, taberna ondoan?* — As nau e mieja, ath costat deth bar?
 >
-> — *Ederki!* — Perhèit!
+> — *Ederki!* — Perfècte!
 
-Frases entà escusar-se quan non pòdes:
+Frases entà excusar-se quan non pòs:
 
 - **Ezin dut, beste plan bat dut.** — Non pòdi, è un aute plan.
 - **Ezin dut, bihar lan egin behar dut.** — Non pòdi, deman è de trabalhar.
@@ -158,7 +158,7 @@ Demanar, ja damb totes es pèces:
 >
 > — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.*
 
-## 4. Comentar eth menjar
+## 4. Comentar eth minjar
 
 | Basc | Aranés |
 |---|---|
@@ -166,7 +166,7 @@ Demanar, ja damb totes es pèces:
 | *Hau betekada!* | Quina hartèra! |
 | *Beste botila bat ardo, mesedez.* | Ua auta botelha de vin, se vos platz. |
 | *Postrerako, izozkia hartuko dut.* | De pòstres, prenerè un gelat. |
-| *Nik ez dut postrerik nahi.* | Jo non vòi pòstres. |
+| *Nik ez dut postrerik nahi.* | Jo non voi pòstres. |
 
 ## 5. Acabar era net
 
@@ -192,4 +192,4 @@ Demanar, ja damb totes es pèces:
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nòta culturau:** era formula *On egin!* s'emplegue tanben se passes ath costat de gent que manjen en un lòc public (terrassa, fruteria, quinsevolh lòc). Ei un gèst educat fòrça tipic que conven d'enténer e tornar: era responsa naturau ei *Eskerrik asko!*.
+> **Nòta culturau:** era formula *On egin!* s'emplegue tanben se passes ath costat de gent que mingen en un lòc public (terrassa, fruteria, quinsevolh lòc). Ei un gèst educat fòrça tipic que conven d'enténer e tornar: era responsa naturau ei *Eskerrik asko!*.

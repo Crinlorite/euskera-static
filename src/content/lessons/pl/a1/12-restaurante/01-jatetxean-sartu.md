@@ -148,6 +148,6 @@ Przez telefon lub osobiście, scenariusz jest prawie zawsze taki sam:
 - **Itxaron pixka bat, mesedez.** — Proszę chwilę poczekać.
 - **Jarraitu mesedez.** — Proszę za mną (wskazując na stolik).
 - **Hemen daukazue.** — Proszę bardzo.
-- **Karta nahi duzue?** — Czy chcecie menu?
+- **Karta nahi duzue?** — Czy chcecie kartę?
 
 > **Wskazówka kulturowa:** **elkarteak**, czyli stowarzyszenia gastronomiczne, to typowe dla Kraju Basków miejsca, w których posiłki przygotowują i po nich sprzątają sami członkowie. Nie działają one jak publiczne restauracje, ale warto wiedzieć o ich istnieniu, ponieważ to słowo słyszy się bardzo często.

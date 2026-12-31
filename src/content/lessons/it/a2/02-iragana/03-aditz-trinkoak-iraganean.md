@@ -166,7 +166,7 @@ Ricordiamo questi due dalla lezione precedente perché appartengono anche loro a
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz aveva una bici rossa.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Nessuno sapeva perché è venuto.
+> *Inork ez **zekien** zergatik etorri zen.* — Nessuno sapeva perché fosse venuto.
 
 Altri verbi sintetici NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) compaiono meno nell'uso quotidiano a livello A2; è sufficiente riconoscerli.
 

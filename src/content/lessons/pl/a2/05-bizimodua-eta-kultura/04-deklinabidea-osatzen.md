@@ -162,7 +162,7 @@ Aby zapytać o powód: **zergatik?** (dlaczego?). Aby odpowiedzieć za pomocą r
 
 ## NONGO / NOIZKO — z jakiego miejsca / momentu
 
-Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekształcają miejsce lub czas w **modyfikator** (przydawkę):
+Z poziomu A1 znasz już *NON* (-an: w). **NONGO** i **NOIZKO** przekształcają miejsce lub czas w **modyfikator** (przydawkę):
 
 | Polski | Baskijski |
 |---|---|
@@ -172,7 +172,7 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 | **Jutrzejszy** egzamin | *Bihar**ko** azterketa* |
 | **Lipcowe** święto | *Uztaileko jaia* |
 
-> To jest przypadek **NONGO/NOIZKO** (-ko po samogłosce: *Bilboko, etxeko*; -eko po spółgłosce: *uztaileko*; przy przysłówkach -ko albo -go: *gaurko, oraingo*): "skąd" / "z kiedy" w znaczeniu przydawkowym.
+> To jest przypadek **NONGO/NOIZKO** (-ko po samogłosce: *Bilboko, etxeko*; -eko po spółgłosce: *uztaileko*; przy przysłówkach -ko albo -go: *gaurko, oraingo*): „skąd” / „z kiedy” w znaczeniu przydawkowym.
 
 | Forma | Do czego |
 |---|---|
@@ -185,9 +185,9 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 >
 > *Mendi**etako** loreak ederrak dira.* — Górskie kwiaty są piękne.
 
-## Mini-tabela podsumowująca
+## Minitabela podsumowująca
 
-| Przypadek | Sufiks | Pytanie | Przykład |
+| Przypadek | Przyrostek | Pytanie | Przykład |
 |---|---|---|---|
 | NORENTZAT | -rentzat | dla kogo? | *Garazirentzat* |
 | NORAINO | -raino | aż dokąd? | *Bilboraino* |
@@ -196,7 +196,7 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 | NONGO | -ko | skąd (przydawka)? | *Donostiako* |
 | NOIZKO | -ko / -go | z kiedy? | *gaurko, atzoko, oraingo* |
 
-## Mini-tekst integrujący
+## Minitekst integrujący
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
@@ -204,7 +204,7 @@ Na poziomie A1 poznałeś już *NON* (-an: w). **NONGO** i **NOIZKO** przekszta�
 
 Teraz znasz już wszystkie podstawowe przypadki:
 
-| Przypadek | Pytanie | Sufiks | Przykład (etxe) |
+| Przypadek | Pytanie | Przyrostek | Przykład (etxe) |
 |---|---|---|---|
 | NOR | kto? | -a | *etxea* |
 | NORK | kto (robi)? | -ak | *etxeak* (podmiot) |
@@ -224,4 +224,4 @@ Teraz znasz już wszystkie podstawowe przypadki:
 
 > **Wyzwanie A2:** napisz zdanie z każdym przypadkiem, używając rzeczownika *herri* (wieś). Zobaczysz, jak cała maszyneria języka baskijskiego działa na jednym słowie.
 
-> **Uwaga pedagogiczna:** te deklinacje są „bramą do B1”: jeśli je opanujesz, będziesz mógł budować zdania bogate w informacje (cel, powód, przydawka, kierunek). Na poziomie B1 pogłębia się abstrakcyjne zastosowania i dodaje kilka kolejnych (narzędnik z wartością przyczynową, rozszerzony partytyw).
+> **Uwaga pedagogiczna:** te deklinacje są „bramą do B1”: jeśli je opanujesz, zbudujesz zdania bogate w informacje (cel, powód, przydawka, kierunek). Na poziomie B1 pogłębia się abstrakcyjne zastosowania i dodaje kilka kolejnych (narzędnik z wartością przyczynową, rozszerzony partytyw).

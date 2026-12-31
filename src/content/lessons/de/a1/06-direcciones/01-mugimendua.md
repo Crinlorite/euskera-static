@@ -168,7 +168,7 @@ Drei grundlegende Verben werden immer wieder auftauchen: **joan** (gehen), **eto
 
 Im Baskischen werden die meisten Verben mit einem **Hilfsverb** konjugiert: *jan dut* (ich habe gegessen), *ikusi dut* (ich habe gesehen). Aber einige wenige, sehr häufige Verben – darunter **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** – haben eine eigene „kompakte“ (*synthetische*) Konjugation, die im Präsens verwendet wird. Da sie so oft vorkommen, ist es einfacher, die sechs Formen auswendig zu lernen, als große Umwege zu machen.
 
-## Mini-Konversation
+## Mini-Dialog
 
 > — *Aupa, nora zoaz?* — Hallo! Wohin gehst du?
 >

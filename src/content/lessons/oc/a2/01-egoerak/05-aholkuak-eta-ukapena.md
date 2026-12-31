@@ -91,68 +91,68 @@ exercises:
     es: Ensatja d'estar tranquil
 ---
 
-Aguesta leccion intègre es tres tèmes dera unitat: dam **conselhs**, proïbicions e recomandacions entà ua vida sana. Vas a apréner er **imperatiu negatiu** e un bon nombre de formules A2 fòrça productives entà opinar sus çò que conven hèr.
+Aguesta leçon intègre es tres tèmes dera unitat: dam **conselhs**, proïbicions e recomandacions entà ua vida sana. Vas a apréner er **imperatiu negatiu** e un bon nombre de formules A2 fòrça productives entà opinar sus çò que conven hèr.
 
 ## Imperatiu negatiu: *ez* + participi
 
-Era forma mès sencilla e era que mès emplegaràs:
+Era forma mès senzilha e era que mès emplegaràs:
 
 > **ez + participi**
 
 | Aranés | Basc |
 |---|---|
-| Non fumes | *Ez erre* |
-| Non beues alcòl | *Ez edan alkoholik* |
-| Non manges tròp | *Ez gehiegi jan* / *Ez jan gehiegi* |
-| Non te mòigues | *Ez mugitu* |
+| Non humes | *Ez erre* |
+| Non beues alcoòl | *Ez edan alkoholik* |
+| Non minges tròp | *Ez gehiegi jan* / *Ez jan gehiegi* |
+| Non te botges | *Ez mugitu* |
 | Non crides | *Ez oihu egin* |
 | Non ages pòur | *Ez izan beldurrik* |
-| Non corragues | *Ez korrika egin* |
+| Non corres | *Ez korrika egin* |
 
-> Eth partitiu (*-ik* darrèr consonanta, *-rik* darrèr vocau) apareish damb frequéncia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Equival a "cap de": *ez edan alkoholik* = cap d'alcòl. Lo veeres de passada en A1 e en A2 ja conven reconéisher-lo.
+> Eth partitiu (*-ik* darrèr consonanta, *-rik* darrèr vocau) apareish damb freqüéncia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Equival a "cap de": *ez edan alkoholik* = cap d'alcoòl. Lo vederes de passada en A1 e en A2 ja conven reconéisher-lo.
 
 ## Imperatiu negatiu enfatic: *ez ezazu*
 
-En tèxtes mès formali o quan vòs emfatizar era proïbicion, apareish era forma damb *ezazu* (sonque damb vèrbs que pòrten objècte, coma *hartu*; damb *etorri* o *geratu* se ditz *ez zaitez*):
+En tèxtes mès formaus o quan vòs enfatizar era proïbicion, apareish era forma damb *ezazu* (sonque damb vèrbs que pòrten objècte, coma *hartu*; damb *etorri* o *geratu* se ditz *ez zaitez*):
 
 | Aranés | Basc |
 |---|---|
 | Non prengues açò | *Ez ezazu hartu hau* |
 | Non desbrembes | *Ez ezazu ahatz* |
-| Non daurisses | *Ez ezazu ireki* |
+| Non daurisques | *Ez ezazu ireki* |
 
-> Aguesta forma se ve mès en escrits, en cartèls e en registre elevat. Ena parla quotidiana, *ez hartu*, *ez ahaztu*, *ez ireki* son perfèctament valides e fòrça mès comunes.
+> Aguesta forma se ve mès en escrits, en cartèus e en registre elevat. Ena parla quotidiana, *ez hartu*, *ez ahaztu*, *ez ireki* son perfèctament valides e fòrça mès comunes.
 
 ## Dar conselhs: *hobe duzu / komeni zaizu*
 
 Entà A2, dues formules que conven memorizar coma un blòc:
 
-### *Hobe duzu + -tzea* — "ei melhor que (tu)..."
+### *Hobe duzu + -tzea* — "ei milhor que (tu)..."
 
 | Aranés | Basc |
 |---|---|
-| Ei melhor que te repauses | *Hobe duzu **deskantsatzea*** |
-| Ei melhor que vages de d'ora | *Hobe duzu goiz **joatea*** |
-| Ei melhor que non manges tant | *Hobe duzu hainbeste **ez jatea*** |
+| Ei milhor que te repauses | *Hobe duzu **deskantsatzea*** |
+| Ei milhor que vages d'ora | *Hobe duzu goiz **joatea*** |
+| Ei milhor que non minges tant | *Hobe duzu hainbeste **ez jatea*** |
 
-Mès distant: **hobe litzateke** + *-tzea* — "serie melhor".
+Mès distant: **hobe litzateke** + *-tzea* — "serie milhor".
 
 ### *Komeni zaizu / komeni da* — "te conven / conven"
 
 | Aranés | Basc |
 |---|---|
 | Te conven caminar mès | *Gehiago **ibiltzea** komeni zaizu* |
-| Conven manjar fruta | *Fruta **jatea** komeni da* |
-| Non te conven fumar | *Erretzea **ez zaizu komeni*** |
+| Conven minjar fruta | *Fruta **jatea** komeni da* |
+| Non te conven humar | *Erretzea **ez zaizu komeni*** |
 
 ### Autes formules utiles
 
 - *Garrantzitsua da + -tzea* — Ei important…
 - *Beharrezkoa da + -tzea* — Ei de besonh…
 - *Saiatu + -tzen* — Provar…
-- *Onena da + -tzea* — Eth melhor ei…
+- *Onena da + -tzea* — Eth milhor ei…
 
-> *Onena da goizean goiz altxatzea.* — Eth melhor ei lheuar-se de d'ora peth maitin.
+> *Onena da goizean goiz altxatzea.* — Eth milhor ei lheuar-se d'ora peth maitin.
 
 ## Com dar conselhs en cadena
 
@@ -168,14 +168,14 @@ Amassa diuèrses formules: ua recomandacion + ua proïbicion + ua explicacion.
 >
 > *— **Hartu** barazkiak egunero. **Ez jan** azukrerik. **Ez edan** edari gasdunik. **Saiatu** astean lau aldiz paseatzen, gutxienez ordubete. Eta **hobe duzu** lo asko egitea: **ez geratu** gauean berandu arte.*
 
-## Proïbicions de cartèl
+## Proïbicions de cartèu
 
-Frases tipiques que veiràs en bars, parcs, autobuses:
+Frases tipiques que veiràs en bars, parcs, autobusi:
 
-- *EZ ERRE* — Non fumar
+- *EZ ERRE* — Non humar
 - *EZ UKITU* — Non tocar
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atencion: can. Non entrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non caminatz peth miei dera cauçada.
-- *MESEDEZ, EZ EGIN ZARATARIK* — Se vos platz, non hètz brut.
+- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non caminetz peth miei dera cauçada.
+- *MESEDEZ, EZ EGIN ZARATARIK* — Se vos platz, non hescatz brut.
 
-> **Nòta culturau:** en fòrça pòbles bascs, es cartèls publics son **bilingües** o sonque en basc. Reconéisher es proïbicions mès comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajude a mòir-te damb autonomia. Ei un bon exercici: quan te passeges per ua localitat *euskaldun*, pròva de liéger toti es cartèls abantes de mirar eth castelhan.
+> **Nòta culturau:** en fòrça pòbles bascs, es cartèus publics son **bilingües** o sonque en basc. Reconéisher es proïbicions mès comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajude a botjar-te damb autonomia. Ei un bon exercici: quan te passeges per ua localitat *euskaldun*, pròva de liéger toti es cartèus abans de mirar eth castelhan.

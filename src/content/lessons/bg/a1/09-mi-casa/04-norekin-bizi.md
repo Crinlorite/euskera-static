@@ -91,7 +91,7 @@ exercises:
 | pisukideak (съквартирантите) | **pisukideekin** | със съквартирантите |
 | seme-alabak (децата) | **seme-alabekin** | с децата |
 
-## Да живееш сам
+## Да живееш сам/сама
 
 Ако живееш без компания, не е нужно да използваш `-rekin`:
 
@@ -110,7 +110,7 @@ exercises:
 | С децата | *Seme-alabekin bizi naiz.* |
 | С един приятел / с приятели | *Lagun batekin / Lagunekin bizi naiz.* |
 
-## Под наем или собственост
+## Наем или собственост
 
 - **Alokairuan bizi naiz.** — Живея под наем.
 - **Nire pisua da.** — Апартаментът е мой (собствен).

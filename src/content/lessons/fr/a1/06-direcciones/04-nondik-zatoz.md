@@ -123,7 +123,7 @@ Si dans la leçon précédente nous avons appris **NORA** (où vas-tu), voici ma
 | ***Nondik* gatoz?** | D'où venons-nous ? |
 | ***Nondik* datoz?** | D'où viennent-ils/elles ? |
 
-> Le verbe naturel avec NONDIK est **etorri** (venir) : *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. La question de base qui vous ouvrira constamment des conversations est **Nondik zatoz?**.
+> Le verbe naturel avec NONDIK est **etorri** (venir) : *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. La question de base qui t'ouvrira constamment des conversations est **Nondik zatoz?**.
 
 ## Le suffixe : -tik
 
@@ -156,7 +156,7 @@ Il est très fréquent de combiner les deux dans une seule phrase : **« d'où �
 
 La question générale est **Nondik nora?** : « d'où à où ? ».
 
-> **Mini-astuce :** les trois questions de base sur le lieu sont : ***Non?*** (être), ***Nora?*** (aller), ***Nondik?*** (venir). Et les trois suffixes correspondants sont : **-an / -ra / -tik**. Presque tout ce que vous direz sur les lieux tient dans ce trio.
+> **Mini-astuce :** les trois questions de base sur le lieu sont : ***Non?*** (être), ***Nora?*** (aller), ***Nondik?*** (venir). Et les trois suffixes correspondants sont : **-an / -ra / -tik**. Presque tout ce que tu diras sur les lieux tient dans ce trio.
 
 ## Tableau récapitulatif NON / NORA / NONDIK
 
@@ -190,4 +190,4 @@ Les trois distances ont aussi leur forme NONDIK :
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Moi aussi je vais au supermarché ! Allons-y ensemble.
 
-> **Erreurs typiques à éviter :** confondre *Bilbon* (à Bilbao) avec *Bilbora* (à/vers Bilbao) ou *Bilbotik* (de Bilbao). Et, pour NONDIK, n'oubliez pas qu'après une voyelle on ajoute `-tik` et qu'après une consonne on intercale un `-e-` (pour les noms de lieu terminés en -n ou -l, on admet aussi `-dik` : *Madrildik*). Entraînez-vous en enchaînant les trois suffixes avec le même mot : *etxean / etxera / etxetik* ; *Bilbon / Bilbora / Bilbotik*. Quand ça sortira automatiquement, ce sera gagné.
+> **Erreurs typiques à éviter :** confondre *Bilbon* (à Bilbao) avec *Bilbora* (à/vers Bilbao) ou *Bilbotik* (de Bilbao). Et, pour NONDIK, n'oublie pas qu'après une voyelle on ajoute `-tik` et qu'après une consonne on intercale un `-e-` (pour les noms de lieu terminés en -n ou -l, on admet aussi `-dik` : *Madrildik*). Entraîne-toi en enchaînant les trois suffixes avec le même mot : *etxean / etxera / etxetik* ; *Bilbon / Bilbora / Bilbotik*. Quand ça sortira automatiquement, ce sera gagné.

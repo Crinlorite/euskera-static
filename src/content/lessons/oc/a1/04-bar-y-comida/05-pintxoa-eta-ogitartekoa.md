@@ -74,7 +74,7 @@ exercises:
     - { eu: "tortilla", es: "tortilha" }
 ---
 
-Era grana cultura deth bar basc gire ath torn de tres formats principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (entrepan) e eth **plater konbinatua** (plat combinat). Conéisher coma demanar variantes te permet de minjar en quinsevolh lòc.
+Era grana cultura deth bar basc gire ath torn de tres formats principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (entrepan) e eth **plater konbinatua** (plat combinat). Conéisher com demanar variantes te permet de minjar en quinsevolh lòc.
 
 ## Es tres formats
 
@@ -82,22 +82,22 @@ Era grana cultura deth bar basc gire ath torn de tres formats principaus: eth **
 |---|---|---|
 | *pintxoa* | pintxo / tapa | petit, de barra |
 | *ogitartekoa* | entrepan | miei, en pan |
-| *plater konbinatua* | plat combinat | menjar complet |
+| *plater konbinatua* | plat combinat | minjar complèt |
 | *errazioa* | racion | entà compartir |
 
 > **Ogitarteko** signifique literaument "çò d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ei er entrepan de tota era vida, mès hèt damb bon pan basc e farciments generosi.
 
 ## Farciments tipics
 
-Aguesti son es farciments mès abituaus que vedràs en ua lausa de bar:
+Aguesti son es farciments mès abituaus que veiràs en ua lòsa de bar:
 
 | Basc | Aranés |
 |---|---|
 | *tortilla* | tortilha (de truha) |
 | *txistorra* | txistorra |
-| *txorizoa* | chorizo |
+| *txorizoa* | choriço |
 | *gazta* | hormatge |
-| *urdaiazpikoa* | jambon |
+| *urdaiazpikoa* | cambajon |
 | *antxoa* | anchòia |
 | *atuna* | ton |
 | *gilda* | gilda (anchòia + guindilha + oliva) |
@@ -108,19 +108,19 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pintxo de tortilha, se vos platz.
 - *Gazta **ogitartekoa**, mesedez.* — Un entrepan de hormatge, se vos platz.
-- *Txistor **errazio bat** hartuko dugu.* — Prenerem ua racion de txistorra.
+- *Txistor **errazio bat** hartuko dugu.* — Preneram ua racion de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un entrepan mixte, se vos platz.
 
-> Quan demanes entà compartir, utilizes **hartuko dugu** ("prenerem"). En grop ei fòrça comun demanar diuèrses racions entà toti.
+> Quan demanes entà compartir, utilizes **hartuko dugu** ("preneram"). En grop ei fòrça comun demanar diuèrses racions entà toti.
 
 ## Variantes e matisi
 
 - **handia** — gran / **txikia** — petit:
-  - *Garagardo handia* — bièrra grana
-  - *Kafe txikia* — cafè petit (poca tassa)
+  - *Garagardo handia* — cervesa grana
+  - *Kafe txikia* — cafè petit (pòca tassa)
 - **hotza** — heired / **beroa** — caud:
   - *Ogitarteko beroa* — entrepan caud (ath rostidor)
-- **eta...** — e... (entà híger):
+- **eta...** — e... (entà ahíger):
   - *Tortilla pintxoa **eta** ardo beltz bat* — un pintxo de tortilha e un vin nere
 
 ## Ua taula de còlha
@@ -133,7 +133,7 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 >
 > — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Jo prenerè ua racion de hormatge e un vin nere.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Jo, un plat combinat: ueus, chorizo e truhes herides.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Jo, un plat combinat: ueus, choriço e truhes herides.
 >
 > — *Bale, hiru eskaera dira.* — D'acòrd, son tres comandes.
 
@@ -142,6 +142,6 @@ Era formula ei: **descriptor + format + bat (mesedez)**. Eth descriptor (çò qu
 - **Pagatzera!** — A pagar!
 - **Niri tokatzen zait.** — Me tòque a jo.
 - **Nik gonbidatzen zaitut.** — Te convidi.
-- **Erdi bana.** — A miei, meitat cadun. (partir)
+- **Erdi bana.** — A mieges, mitat cada un. (partir)
 
-> **Nòta culturau:** es pintxos son ua tradicion especiaument fòrta en Donostia, Bilbao e Iruñea. Cada bar sòl auer ua especialitat dera casa. Era costum deth **poteo** consistís en anar de bar en bar en tot préner un pintxo e ua bevuda en cada un — tradicion fòrça sociau e fòrça euskaldun.
+> **Nòta culturau:** es pintxos son ua tradicion especiaument fòrta en Donostia, Bilbao e Iruñea. Cada bar sòl auer ua especialitat dera casa. Eth costum deth **poteo** consistís en anar de bar en bar en tot préner un pintxo e ua beguda en cada un — tradicion fòrça sociau e fòrça euskaldun.

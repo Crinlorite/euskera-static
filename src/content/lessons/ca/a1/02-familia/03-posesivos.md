@@ -73,9 +73,9 @@ Els possessius en basc es col·loquen **davant del substantiu**, igual que en ca
 | zuek | **zuen** | zuen lagunak | els vostres amics |
 | haiek | **beren** | beren autoa | el seu cotxe, llur cotxe (d'ells/elles) |
 
-> *Bere* i *beren* es tradueixen igual en català («el seu / la seva»), però *bere* és d'una sola persona (d'ell o d'ella) i *beren*, de diverses (d'ells o d'elles): és el *llur* del català formal.
+> *Bere* i *beren* es tradueixen igual en català ("el seu / la seva"), però *bere* és d'una sola persona (d'ell o d'ella) i *beren*, de diverses (d'ells o d'elles): és el *llur* del català formal.
 
-> Com en català («la nostra casa»), el substantiu **conserva l'article `-a`** encara que porti possessiu: *gure etxea* (la nostra casa), *zuen lagunak* (els vostres amics), *beren autoa* (el seu cotxe, d'ells/elles). En paraules que ja acaben en `-a` (com *ama* o *arreba*) l'article no s'aprecia: *nire ama*.
+> Com en català ("la nostra casa"), el substantiu **conserva l'article `-a`** encara que porti possessiu: *gure etxea* (la nostra casa), *zuen lagunak* (els vostres amics), *beren autoa* (el seu cotxe, d'ells/elles). En paraules que ja acaben en `-a` (com *ama* o *arreba*) l'article no s'aprecia: *nire ama*.
 
 ## Família + possessius
 

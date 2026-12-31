@@ -92,19 +92,19 @@ exercises:
     es: Hè un an
 ---
 
-Ja coneishes eth **passat recent** (*joan naiz*, *jan dut*) de A1. En A2 hès un pas decisiu: eth **passat complet** (*iragan burutua*). Ei er equivalent ath "sigueri / èri / heri / dideri" qu'utilizes entà narrar hèts barrats, aluenhadi o ja distants en temps.
+Ja coneishes eth **passat recent** (*joan naiz*, *jan dut*) d'A1. En A2 hès un pas decisiu: eth **passat complèt** (*iragan burutua*). Ei er equivalent ath "siguí / èra / hí / diguí" qu'utilizes entà narrar hèts barrats, aluenhadi o ja distants en temps.
 
-Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passat. Atencion: *nintzen, zinen, zen…* ei ath delà er auxiliar damb eth quau se forme eth passat complet des vèrbs NOR: **participi + nintzen** (*joan nintzen* = anèri, *etorri zen* = vienec, *egon ginen* = siguerem).
+Aguesta prumèra leçon se centre enes vèrbs NOR: **izan** e **egon** en passat. Atencion: *nintzen, zinen, zen…* ei ath delà er auxiliar damb eth quau se forme eth passat complèt des vèrbs NOR: **participi + nintzen** (*joan nintzen* = anè, *etorri zen* = venguec, *egon ginen* = siguérem).
 
 ## Passat de *izan* (èster)
 
-| Pronom | Passat | Aranés |
+| Pronòm | Passat | Aranés |
 |---|---|---|
-| ni | **nintzen** | èri / sigueri |
+| ni | **nintzen** | èra / siguí |
 | zu | **zinen** | ères / sigueres |
 | hura | **zen** | ère / siguec |
-| gu | **ginen** | èrem / siguerem |
-| zuek | **zineten** | èretz / sigueretz |
+| gu | **ginen** | èrem / siguérem |
+| zuek | **zineten** | èretz / siguéretz |
 | haiek | **ziren** | èren / sigueren |
 
 > Truc: era **n** finau apareish en totes es formes (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Ei era marca classica deth passat en basc.
@@ -113,44 +113,44 @@ Aguesta prumèra leccion se centre enes vèrbs NOR: **izan** e **egon** en passa
 
 *Egon* a formes sintetiques en passat, parallèles ath present *nago/zaude/dago...*:
 
-| Pronom | Passat | Aranés |
+| Pronòm | Passat | Aranés |
 |---|---|---|
-| ni | **nengoen** | èri |
+| ni | **nengoen** | èra |
 | zu | **zeunden** | ères |
 | hura | **zegoen** | ère |
 | gu | **geunden** | èrem |
 | zuek | **zeundeten** | èretz |
 | haiek | **zeuden** | èren |
 
-> Atencion: *nengoen* ei "èri" (com o a on èri en aqueth moment). Entà "sigueri" (hèt barrat) s'emplegue eth participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ager èri en casa e eth telefòn sonèc) / *Atzo egun osoan etxean **egon nintzen*** (ager sigueri en casa tot eth dia).
+> Atencion: *nengoen* ei "èra" (com o a on èra en aqueth moment). Entà "siguí" (hèt barrat) s'emplegue eth participi + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ager èra en casa e eth telefon sonèc) / *Atzo egun osoan etxean **egon nintzen*** (ager siguí en casa tot eth dia).
 
 ## Distincion: *izan* en passat vs *egon* en passat
 
-Igual qu'en present, en passat mantens era distincion entre:
+Igual qu'en present, en passat manties era distincion entre:
 
-- **Qualitat / identitat** → *izan*: *Egoitz medikua zen* (Egoitz ère metge).
+- **Qualitat / identitat** → *izan*: *Egoitz medikua zen* (Egoitz ère mètge).
 - **Estat passatgèr / localizacion** → *egon*: *Egoitz pozik zegoen* (Egoitz ère content) / *Egoitz Bilbon zegoen* (Egoitz ère en Bilbao).
 
-## Marcaires de passat complet
+## Marcaires de passat complèt
 
-Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
+Entà qu'era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 | Aranés | Basc |
 |---|---|
 | Ager | *Atzo* |
 | Anet | *Bart* |
-| Abans-d'ager | *Herenegun* |
+| Delàger | *Herenegun* |
 | Era setmana passada | *Joan den astean* |
 | Eth mes passat | *Joan den hilean* |
 | Er an passat | *Joan den urtean* / *Iaz* |
-| Hè dos ans | *Duela bi urte* |
+| Hè dus ans | *Duela bi urte* |
 | Hè fòrça temps | *Aspaldi* / *Duela urte asko* |
 | Alavetz | *Orduan* |
 | En 2010 | *2010ean* |
 
 ## Patrons tipics
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ager sigueri en casa tot eth maitin.
+> *Atzo ni etxean **nintzen** goiz osoan.* — Ager siguí en casa tot eth maitin.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Er an passat Garazi ère en França.
 >
@@ -164,7 +164,7 @@ Entà que era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 Igual qu'en present: **ez** deuant deth vèrb.
 
-> *Atzo ez nintzen lanean egon.* — Ager non sigueri en trabalh.
+> *Atzo ez nintzen lanean egon.* — Ager non siguí en trabalh.
 >
 > *Ainara ez zegoen pozik orduan.* — Ainara non ère contenta alavetz.
 >
@@ -174,4 +174,4 @@ Igual qu'en present: **ez** deuant deth vèrb.
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Nòta:** en aguest passatge conviven *zen* (ère), *zegoen* (ère) e autes formes que veiram enes pròplèus leccions. Aguest ei eth còr dera unitat 2: enfilar formes de passat entà narrar.
+> **Nòta:** en aguest passatge conviuen *zen* (ère), *zegoen* (ère) e autes formes que veiram enes leçons que vien. Aqueth ei eth còr dera unitat 2: enfilar formes de passat entà narrar.

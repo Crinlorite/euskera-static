@@ -141,4 +141,4 @@ Exemplo completo:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Nota cultural:** en restaurantes pequenos é moi frecuente que un comensal pida por todo o grupo (*Niretzat legatza eta beretzat haragia* — para min pescada e para el/ela carne). Por iso *niretzat / zuretzat / beretzat* son palabras moi rendibles dende o primeiro día.
+> **Nota cultural:** en restaurantes pequenos é moi frecuente que un comensal pida por todo o grupo (*Niretzat legatza eta beretzat haragia* — para min pescada e para el/ela carne). Por iso *niretzat / zuretzat / beretzat* son palabras moi rendibles desde o primeiro día.

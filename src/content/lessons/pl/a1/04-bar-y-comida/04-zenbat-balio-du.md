@@ -184,7 +184,7 @@ Gdy prosisz o więcej niż jedną rzecz, pamiętaj, aby użyć **ditut** lub **d
 > *Hau oso garestia da!* — To jest bardzo drogie!
 > *Bilbon kafea merkea da.* — W Bilbao kawa jest tania.
 
-## Mini-dialog
+## Minidialog
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >

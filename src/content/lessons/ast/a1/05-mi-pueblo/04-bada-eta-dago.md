@@ -92,7 +92,7 @@ exercises:
     es: ¿Ónde ta'l chigre?
 ---
 
-N'asturianu usamos dos verbos distintos, "haber" y "tar", pa dos idees: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera usa'l mesmu verbu, *egon*, pa les dos, pero estrémales mui claramente pola forma de la frase, y ye daqué que convien afitar ceo.
+N'asturianu usamos dos verbos distintos, "haber" y "tar", pa dos idees: **esistir** ("¿hai una farmacia nel barriu?") y **allugase** ("la farmacia ta na cai Mayor"). L'eusquera usa'l mesmu verbu, *egon*, pa les dos, pero estrémales mui claramente pola forma de la frase, y ye daqué que convién afitar ceo.
 
 ## Esistir vs tar
 
@@ -120,7 +120,7 @@ Exemplos:
 
 Pa responder **"sí, hai"** contéstase cola fusión **bai, badago**:
 
-- **Bai, badago.** — Sí, hai (unu).
+- **Bai, badago.** — Sí, hai (ún).
 - **Bai, badaude.** — Sí, hai (varios).
 
 Y puédese ampliar:
@@ -166,4 +166,4 @@ Una vez que te confirmen qu'esiste, lo natural ye preguntar **ónde ta**, y ehí
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Trucu mnemotécnicu:** pa *esistir* piensa "**ba**" (un "sí" pegáu al verbu: *badago* = "sí hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales, que tamién valen pa "hai" (*Hemen taberna bat dago*). Y el `-rik` apaez al preguntar y al negar, siempre col verbu en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar úsase *bat* o un númberu (*taberna bat badago*).
+> **Trucu mnemotéunicu:** pa *esistir* piensa "**ba**" (un "sí" pegáu al verbu: *badago* = "sí hai") + dago/daude. Pa *tar* piensa solo en *dago*/*daude* normales, que tamién valen pa "hai" (*Hemen taberna bat dago*). Y el `-rik` apaez al preguntar y al negar, siempre col verbu en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); al afirmar úsase *bat* o un númberu (*taberna bat badago*).

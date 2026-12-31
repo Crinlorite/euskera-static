@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Как присоединяется **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Правила в одну строку нет: *da, gara, zara, dira* меняют *-a* на *-en*; *du, dago* и оканчивающиеся на согласную добавляют *-en*; те, что оканчиваются на показатель лица —*duzu, dugu, dute*— и *dauka*, только *-n*; конечная *-t* переходит в *-da-*. Через пару дней вы будете делать это на слух.)
+Как присоединяется **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Правила в одну строку нет: *da, gara, zara, dira* меняют *-a* на *-en*; *du, dago* и оканчивающиеся на согласную добавляют *-en*; те, что оканчиваются на показатель лица — *duzu, dugu, dute* — и *dauka*, только *-n*; конечная *-t* переходит в *-da-*. Через пару дней вы будете делать это на слух.)
 
 ## "Ea" — универсальное слово
 
@@ -156,8 +156,8 @@ exercises:
 
 Не путайте косвенный вопрос с косвенным утверждением (раздел 04):
 
-> *Esan dit etorriko **dela**.* — Он(а) сказал(а) мне, **что** придёт. (утверждение → **-la**)
+> *Esan dit etorriko **dela**.* — Он/она сказал(а) мне, **что** придёт. (утверждение → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Он(а) спросил(а) меня, придёт **ли** он/она. (вопрос → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — Он/она спросил(а) меня, придёт **ли** он/она. (вопрос → **-n**)
 
 **Что = -la · Ли = (ea) -n.** С этой шпаргалкой урок можно считать усвоенным.

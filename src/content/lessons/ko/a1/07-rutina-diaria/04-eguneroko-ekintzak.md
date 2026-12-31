@@ -155,7 +155,7 @@ exercises:
 | *irakurri* | *irakurtzen dut* | 읽다 |
 | *erosi* | *erosten dut* | 사다 |
 
-> **왜 어떤 동사는 NAIZ와, 다른 동사는 DUT과 함께 쓰일까요?** 이것이 바스크어의 핵심적인 구분입니다. *Esnatzen naiz*(일어나다)는 나에게 일어나는 일입니다. 목적어가 없습니다. *Jaten dut*(먹다)는 목적어가 있습니다: *ogia jaten dut*(빵을 먹다). 이 내용은 다음 단원에서 더 자세히 다룰 것입니다 — 지금은 동사 + 조동사 쌍을 외워두세요.
+> **왜 어떤 동사는 NAIZ와, 다른 동사는 DUT과 함께 쓰일까요?** 이것이 바스크어의 핵심적인 구분입니다. *Esnatzen naiz*(잠에서 깨다)는 나에게 일어나는 일입니다. 목적어가 없습니다. *Jaten dut*(먹다)는 목적어가 있습니다: *ogia jaten dut*(빵을 먹다). 이 내용은 다음 단원에서 더 자세히 다룰 것입니다 — 지금은 동사 + 조동사 쌍을 외워두세요.
 
 ## 빈도 부사
 
@@ -174,7 +174,7 @@ exercises:
 
 ## 연결된 예문
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — 매일 7시에 일어나서 샤워합니다.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — 매일 7시에 잠에서 깨어 샤워합니다.
 >
 > *Goizean kafea hartzen dut.* — 아침에 커피를 마십니다.
 >

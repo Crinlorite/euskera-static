@@ -121,7 +121,7 @@ exercises:
 
 Before you can give directions, you need the basic vocabulary to talk about the neighborhood (**auzoa**) and the town (**herria**). In this lesson, we'll cover the most common places and services.
 
-## Shops and Commerce
+## Shops and commerce
 
 | Basque | English |
 |---|---|
@@ -159,7 +159,7 @@ Before you can give directions, you need the basic vocabulary to talk about the 
 | *kiroldegia* | sports center |
 | *parkea* | park |
 
-## Transportation and Communication
+## Transportation and communication
 
 | Basque | English |
 |---|---|

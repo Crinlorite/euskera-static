@@ -94,7 +94,7 @@ exercises:
     es: l'anyo que viene
 ---
 
-Pa charrar de plans cal dominar os marcadors temporals. Aquí tiens os de l'eixe pasau-present-futuro y os mas emplegaus pa o futuro proximo.
+Pa charrar de plans cal dominar os marcadors temporals. Aquí tiens os de l'eixe pasau-present-futuro y os más emplegaus pa o futuro proximo.
 
 ## L'eixe basico
 
@@ -106,7 +106,7 @@ Pa charrar de plans cal dominar os marcadors temporals. Aquí tiens os de l'eixe
 | *etzi* | pasau manyana |
 | *etzidamu* | "l'atro pasau manyana" (poco emplegau) |
 
-Tres parolas curtas (*atzo, gaur, bihar*) y *etzi* — con ixo resuelves cuasi cualsiquier conversa cotidiana sobre datas.
+Tres parolas curtas (*atzo, gaur, bihar*) y *etzi* — con ixo resuelves cuasi cualsiquier conversa cutiana sobre datas.
 
 ## `Datorren` (que viene)
 
@@ -147,7 +147,7 @@ Pa "ista semana", "ista fin de semana":
 
 - **Noiz?** — Cuan?
 - **Noiz etorriko zara?** — Cuan vendrás?
-- **Noiz egingo dugu afaria?** — Cuan faremos a cena?
+- **Noiz egingo dugu afaria?** — Cuan feremos a cena?
 
 ## Eixemplos en contexto
 

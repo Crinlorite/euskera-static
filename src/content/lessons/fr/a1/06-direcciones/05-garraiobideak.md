@@ -140,9 +140,9 @@ Une phrase de voyage typique comporte généralement trois éléments : **d'où 
 >
 > — *Ni autoz noa beti, baina garestia da gasolina.* — Moi, j'y vais toujours en voiture, mais l'essence est chère.
 
-## À propos de "oinez"
+## À propos de « oinez »
 
-À première vue, *oinez* semble être un cas à part (« avec le pied »), mais en réalité, c'est exactement le même modèle que les autres : *oin* (pied) + *ez* (suffixe instrumental). Le basque traite « aller à pied » comme n'importe quel autre moyen de transport : en utilisant le moyen qui vous transporte.
+À première vue, *oinez* semble être un cas à part (« avec le pied »), mais en réalité, c'est exactement le même modèle que les autres : *oin* (pied) + *ez* (suffixe instrumental). Le basque traite « aller à pied » comme n'importe quel autre moyen de transport : en utilisant le moyen qui te transporte.
 
 ## Révision finale du bloc NORA / NONDIK / NOLA
 
@@ -152,4 +152,4 @@ Une phrase de voyage typique comporte généralement trois éléments : **d'où 
 | **Nondik?** | -tik | D'où (provenance) ? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Comment ? / Avec quoi ? | *Tren**ez** noa.* |
 
-> **Astuce :** les trois suffixes ensemble forment presque n'importe quelle phrase de voyage. Par exemple : *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — « Nous allons de Bilbao à Saint-Sébastien en bus, pour rendre visite à un ami. » Si vous maîtrisez ces trois suffixes + les formes synthétiques de *joan* et *etorri*, vous pouvez parler de n'importe quel déplacement de votre quotidien.
+> **Astuce :** les trois suffixes ensemble forment presque n'importe quelle phrase de voyage. Par exemple : *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — « Nous allons de Bilbao à Saint-Sébastien en bus, pour rendre visite à un ami. » Si tu maîtrises ces trois suffixes + les formes synthétiques de *joan* et *etorri*, tu peux parler de n'importe quel déplacement de ton quotidien.

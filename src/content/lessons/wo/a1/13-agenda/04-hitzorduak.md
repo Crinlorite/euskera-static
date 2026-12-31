@@ -113,7 +113,7 @@ Ajeenda bu dund fees na ak randewu ak dig. Njàng bii di la jàngal wax ci ñoom
 
 ## Am randewu walla ndaje
 
-Ngir "am naa X" dees na jëfandikoo jëf (verbe) ji *ukan* (`dut, du, dugu, ...`):
+Ngir "am naa X" dees na jëfandikoo jëf (verbe) bi *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — Am naa ndaje.
 - **Hitzordua dut medikuarekin.** — Am naa randewu ak doktoor bi.
@@ -123,14 +123,14 @@ Ngir "am naa X" dees na jëfandikoo jëf (verbe) ji *ukan* (`dut, du, dugu, ...`
 
 ## Dajee ak kenn — `geratu` + `-ekin`
 
-`Geratu` maanaam mooy "dajee" (walla "toog"), te boole nañu ko ak sosiyatif (sociatif) `-ekin` (ak):
+`Geratu` maanaam mooy "dëppoo ngir dajee" (walla "toog"), te boole nañu ko ak sosiyatif (sociatif) `-ekin` (ak):
 
 | Modeelu kàddu | Misaal | Wolof |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Dajee naa ak Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Dëppoo naa ak Egoitz ngir dajee |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Dinaa dajee ak Egoitz |
 
-> Sufiks (suffixe) bi `-ekin` tënku na ci tur (nom) wi. Bu jeexee ci konsonaa, yokk *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Bu jeexee ci vokaal, yokk *-rekin*: *Garazirekin, Anerekin*.
+> Sufiks (suffixe) bi `-ekin` tënku na ci tur (nom) wi. Bu jeexee ci konsonan, yokk *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Bu jeexee ci vokàl, yokk *-rekin*: *Garazirekin, Anerekin*.
 
 ## Dëppoo ci waxtu
 
@@ -180,4 +180,4 @@ Boo bañee dara, li gën mooy nga wax li tax, ak sufiks bi **-(e)lako** (ndax), 
 - *Ezin dut, gaixorik nago**elako**.* — Mënuma, **ndax** feebar naa.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Mënuma, **ndax** war naa nekk ak sama yaay.
 
-> **Kàddu ci aada:** ci euskaltegis ak bérab yu yaru, *hitzordua* dees na ko denc ngir randewu yu dëgg (doktoor, saloŋu kuwafëer). Ci diggante xarit yi, gën a yomb la *geratu* + *-ekin*, te bul jëfandikoo baat bi *hitzordua* bu bëgguloo wone ne yaru la.
+> **Kàddu ci aada:** ci euskaltegi yi ak barab yu yaru, *hitzordua* dees na ko denc ngir randewu yu dëgg (doktoor, saloŋu kuwafëer). Ci diggante xarit yi, gën a yomb la *geratu* + *-ekin*, te bul jëfandikoo baat bi *hitzordua* bu bëgguloo wone ne yaru la.

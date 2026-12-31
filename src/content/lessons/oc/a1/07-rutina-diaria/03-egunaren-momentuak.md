@@ -110,7 +110,7 @@ exercises:
     es: deman (dia següent)
 ---
 
-Es parts deth dia en basc foncionen damb dus sufixes clau: **`-(e)an`** ("en/per") e **`-(e)ko`** ("de") segon entà qué es hèsques servir. Çò de bon ei que se combinen de manèra regulara damb totes es paraules.
+Es parts deth dia en basc foncionen damb dus sufixes clau: **`-(e)an`** ("en/per") e **`-(e)ko`** ("de") segontes entà qué les hèsques servir. Çò de bon ei que se combinen de manèra regulara damb totes es paraules.
 
 ## Es paraules de basa
 
@@ -119,7 +119,7 @@ Es parts deth dia en basc foncionen damb dus sufixes clau: **`-(e)an`** ("en/per
 | *goiza* | eth maitin |
 | *eguerdia* | eth meddia |
 | *arratsaldea* | eth vrèspe |
-| *iluntzea* | eth vespre |
+| *iluntzea* | era serada |
 | *gaua* | era net |
 
 ## "Peth maitin / peth vrèspe" — locatiu `-(e)an`
@@ -131,18 +131,18 @@ Entà díder quan (en quin moment deth dia) se passe quauquarren, ahig **-(e)an*
 | peth maitin | **goizean** |
 | a meddia | **eguerdian** |
 | peth vrèspe | **arratsaldean** |
-| ath vespre | **iluntzean** |
+| ara serada | **iluntzean** |
 | pera net | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Peth maitin preni cafè.
 >
 > *Arratsaldean lagunekin egoten naiz.* — Peth vrèspe sò damb es amics.
 >
-> *Gauean lo egiten dut.* — Pera net duèrmi.
+> *Gauean lo egiten dut.* — Pera net dormisqui.
 
-## "Deth maitin / deth vrèspe" — sufix `-(e)ko`
+## "Deth maitin / deth vrèspe" — sufixe `-(e)ko`
 
-Entà precisar **a quina ora deth dia**, metes era paraula damb **-(e)ko** dauant dera ora:
+Entà precisar **a quina ora deth dia**, metes era paraula damb **-(e)ko** deuant dera ora:
 
 | Ora exacta | Basc |
 |---|---|
@@ -151,7 +151,7 @@ Entà precisar **a quina ora deth dia**, metes era paraula damb **-(e)ko** dauan
 | es 5 deth vrèspe | **arratsaldeko bostak** |
 | es 9 dera net | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — M'aishèqui as sèt deth maitin.
+> *Goizeko zazpietan esnatzen naiz.* — Me desvelhi as sèt deth maitin.
 >
 > *Arratsaldeko hirurak dira.* — Son es tres deth vrèspe.
 
@@ -179,4 +179,4 @@ Aguesti te gesseràn cada dia:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Aué as dètz dera net soparè.
 
-> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora deth vespre ena quau es *cuadrillas* gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei eth vrèspe ne era net: ei un moment deth dia damb identitat pròpria.
+> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora dera serada ena quau es *kuadrilas* gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei eth vrèspe ne era net: ei un moment deth dia damb identitat pròpria.

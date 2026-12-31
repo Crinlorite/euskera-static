@@ -90,7 +90,7 @@ exercises:
   - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
-Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **contar qué fa ixa persona**: an vive, an treballa, cuantos anyos tien, cómo ye o suyo día a día. Tota la conchugación va en **tercera persona**, asinas que aquí practicamos ixo.
+Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **contar qué fa ixa persona**: an vive, an treballa, cuántos anyos tien, cómo ye o suyo día a día. Toda a conchugación va en **tercera persona**, asinas que aquí practicamos ixo.
 
 ## As preguntas
 
@@ -105,15 +105,15 @@ Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **c
 
 ## Patrons de respuesta
 
-Combina lo aprendiu. La estructura ye: **suchecto + complementos + verbo**.
+Combina lo aprendiu. La estructura ye: **subchecto + complementos + verbo**.
 
 | Tema | Frase tipo |
 |---|---|
-| Residencia | *Bera **Iruñean bizi da**.* — Vive en Irunya. |
+| Residencia | *Bera **Iruñean bizi da**.* — Vive en Pamplona. |
 | Companyía | *Bera **bikotekidearekin bizi da**.* — Vive con a suya parella. |
 | Edat | *Bera**k hogeita hamar urte ditu**.* — Tien 30 anyos. |
 | Profesión | *Bera **medikua da**.* — Ye medico/a. |
-| Treballo | *Bera**k ospitalean lan egiten du**.* — Treballa en l'hospital. |
+| Treballo | *Bera**k ospitalean lan egiten du**.* — Treballa en l'hespital. |
 
 ## Locativo `-(e)an` pa o puesto de treballo
 
@@ -121,7 +121,7 @@ O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia
 
 | Puesto | Frase |
 |---|---|
-| ospitalea (hospital) | *ospitale**an** lan egiten du* |
+| ospitalea (hespital) | *ospitale**an** lan egiten du* |
 | eskola (escuela) | *eskola**n** lan egiten du* |
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (oficina) | *bulego**an** lan egiten du* |
@@ -129,7 +129,7 @@ O sufixo **`-(e)an`** ("en") ya lo conoixes d'a unidat de barrio y de residencia
 | euskaltegia (academia de basco) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Remera: si la parola remata en `-a` organica (tabern**a**), se mantién → *tabernan*. Si remata en consonant (hotel), intercala `-e-` → *hotelean*.
+> Remera: si a parola remata en `-a` organica (tabern**a**), se mantién → *tabernan*. Si remata en consonant (hotel), intercala `-e-` → *hotelean*.
 
 ## Profesión + puesto = retrato completo
 
@@ -139,7 +139,7 @@ Combinar profesión con puesto ye lo que da consistencia a la presentación d'un
 
 > *Hau Maialen da. Bera **kazetaria** da, **egunkari batean lan egiten du**. **Bilbokoa da, baina orain Donostian bizi da**.*
 
-## Estau civil (vocabulario util)
+## Estau civil (vocabulario útil)
 
 | Basco | Aragonés |
 |---|---|
@@ -151,10 +151,10 @@ Combinar profesión con puesto ye lo que da consistencia a la presentación d'un
 
 ## Una rutina sencilla
 
-Pa describir lo que fa belún habitualment, repasa o patrón **`-ten` / `-tzen` + du** que ya veyés pa as fainas domesticas:
+Pa describir lo que fa belún habitualment, repasa o patrón **`-ten` / `-tzen` + du** que ya viés pa as fainas domesticas:
 
 - *Goizean **lana hasten du** zortzietan.* — Prencipia o treballo a as ueito.
 - *Eguerdian **etxean bazkaltzen du**.* — A meyodía mincha en casa.
 - *Arratsaldean **kirola egiten du**.* — Por la tardada fa esporte.
 
-> Pa A1 te basta con frases sueltas; no fa falta encadenar la chornada completa. Si puez decir tres cosas claras d'un vecín, ya lo estás presentando bien.
+> Pa A1 te basta con frases sueltas; no fa falta encadenar a chornada completa. Si puez decir tres cosas claras d'un vecín, ya lo estás presentando bien.

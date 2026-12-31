@@ -121,7 +121,7 @@ exercises:
     es: sympatyczny
 ---
 
-Po opisaniu czyjegoś wyglądu fizycznego, naturalne jest opowiedzenie, **jaki jest w środku**: jego charakter, sposób bycia. W języku baskijskim te przymiotniki również tworzy się za pomocą **izan** + przymiotnik + `-a`, tak samo jak te opisujące wygląd.
+Po opisaniu czyjegoś wyglądu fizycznego naturalne jest opowiedzenie, **jaki jest w środku**: jego charakter, sposób bycia. W języku baskijskim te przymiotniki również tworzy się za pomocą **izan** + przymiotnik + `-a`, tak samo jak te opisujące wygląd.
 
 ## Podstawowe słownictwo dotyczące charakteru
 

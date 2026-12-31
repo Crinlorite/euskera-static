@@ -139,7 +139,7 @@ exercises:
 - *Hitzordua eskatu nahi dut.* — Искам да си запиша час.
 - *Min handia daukat hemen.* — Тук много ме боли.
 - *Duela bi egun hasi zen.* — Започна преди два дни.
-- *Errezeta emango dizut.* — Ще ви напиша рецепта.
+- *Errezeta emango dizut.* — Ще Ви напиша рецепта.
 - *Errezetarik gabe saltzen al duzue?* — Продавате ли го без рецепта?
 - *Bajan nago.* — В болничен съм.
 

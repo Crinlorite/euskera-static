@@ -104,7 +104,7 @@ Les tos frases yá saben QUÉ pasó; esta lleición enséñate a dicir **CUÁNDO
 
 ## Pieza 1: -NEAN (cuando)
 
-Móntase sobre la **-n** qu'aprendisti ayeri nes *zehar-galderak* (¿ves cómo encaxa too?):
+Móntase sobre la **-n** que deprendisti ayeri nes *zehar-galderak* (¿ves cómo encaxa too?):
 
 | Direuta | Con «cuando» |
 |---|---|

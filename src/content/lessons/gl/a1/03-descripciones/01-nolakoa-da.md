@@ -111,7 +111,7 @@ Cando queres describir como é unha persoa ou unha cousa de maneira **estable** 
 
 ## A estrutura: suxeito + adxectivo + izan
 
-O esquema é moi regular. O adxectivo leva sempre a `-a` do artigo:
+O esquema é moi regular. O adxectivo leva sempre o `-a` do artigo:
 
 - *Ni **altua** naiz.* — Eu son alto/alta.
 - *Zu **txikia** zara.* — Ti es pequeno/pequena.

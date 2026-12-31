@@ -109,7 +109,7 @@ Aby powiedzieć, co robisz na co dzień, w języku baskijskim używa się **aspe
 
 ## Zasada
 
-| Końcówka czasownika | Sufiks habitualny | Przykład |
+| Końcówka czasownika | Przyrostek habitualny | Przykład |
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
@@ -133,7 +133,7 @@ Te łączą się **z izan**, ponieważ są nieprzechodnie — podmiot doświadcz
 | *altxatu* | *altxatzen naiz* | wstaję (wariant *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | biorę prysznic |
 | *jantzi* | *janzten naiz* | ubieram się |
-| *joan* | *joaten naiz* | idę |
+| *joan* | *joaten naiz* | chodzę |
 | *etorri* | *etortzen naiz* | przychodzę |
 | *oheratu* | *oheratzen naiz* | kładę się spać |
 | *lokartu* | *lokartzen naiz* | zasypiam |

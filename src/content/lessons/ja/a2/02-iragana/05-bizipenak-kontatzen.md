@@ -95,7 +95,7 @@ exercises:
 - *Iragan burutua* (レッスン1、2)：特定の時点での出来事。
 - *Iragan ez-burutua* (レッスン4)：習慣や描写。
 - 過去形の統合動詞 (レッスン3)：進行中の場面を描写します。
-- 過去を表す時間マーカー (*atzo*, *joan den astean*, *duela*...）。
+- 過去を表す時間マーカー (*atzo*, *joan den astean*, *duela*...)。
 
 今回は、これらを**つなげる**方法を学びます。
 
@@ -134,10 +134,10 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | 1990年に生まれました | *1990ean **jaio nintzen*** |
-| Tolosaで育ちました | *Tolosan **hazi nintzen*** |
+| トロサで育ちました | *Tolosan **hazi nintzen*** |
 | バスク語を勉強しました | *Euskara **ikasi nuen*** |
 | 22歳で働き始めました | *22 urterekin lanean **hasi nintzen*** |
-| Anbotoに出会いました | *Anboto **ezagutu nuen*** |
+| アンボトに出会いました | *Anboto **ezagutu nuen*** |
 | 恋に落ちました | *Maitemindu **nintzen*** |
 | 2015年に結婚しました | *2015ean **ezkondu ginen*** |
 | 娘が一人生まれました（授かりました） | *Alaba bat **izan genuen*** |
@@ -185,7 +185,7 @@ A2レベル向けの実践的な手順：
 | どこで生まれましたか？ | *Non jaio zinen?* |
 | いつ働き始めましたか？ | *Noiz hasi zinen lanean?* |
 | 子供の頃、何をしていましたか？ | *Zer egiten zenuen txikitan?* |
-| LanderとAnboto、どちらに先に会いましたか？ | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
+| ランデルとアンボト、どちらに先に会いましたか？ | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | あなたの町はどんなところでしたか？ | *Nolakoa zen zure herria?* |
 | なぜ引っ越したのですか？ | *Zergatik aldatu zinen etxez?* |
 

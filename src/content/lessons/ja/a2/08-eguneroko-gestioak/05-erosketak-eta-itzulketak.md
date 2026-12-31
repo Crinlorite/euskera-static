@@ -87,7 +87,7 @@ exercises:
     es: 欠陥があります
 ---
 
-A1レベルから買い物はできましたね。このレッスンは**お店レベル2**です。服を試着したり、サイズと格闘したり、そしてラスボスは、汗をかかずに**交換や返品**をすることです。ここでは、おなじみの2つの文法が活躍します。*-egi*（～すぎる）とNOR-NORI（*geratzen zait*）です。
+A1レベルから買い物はできましたね。このレッスンは**お店レベル2**です。服を試着したり、サイズと格闘したり、そしてラスボスは、汗をかかずに**交換や返品**をすることです。ここでは、おなじみの2つの文法が活躍します。*-egi*（〜すぎる）とNOR-NORI（*geratzen zait*）です。
 
 ## 試着室で
 
@@ -146,6 +146,6 @@ A1レベルから買い物はできましたね。このレッスンは**お店�
 
 ## ポケットまとめ
 
-1. **試着**: *Probatu dezaket? → Ondo/gaizki geratzen zait →* サイズには *-egi* を使います。
-2. **交換**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
-3. **返品**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*
+1. **試着**：*Probatu dezaket? → Ondo/gaizki geratzen zait →* サイズには *-egi* を使います。
+2. **交換**：*Aldatu nahi dut* (+ *beste neurri/kolore batean*).
+3. **返品**：*Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

@@ -92,7 +92,7 @@ exercises:
     es: hèr era fòto
 ---
 
-Unitat naua: **aire liure**. Començam per er escenari — montanha, bòsc, arriu e mar — qu'en Euskal Herria non ei un decorat: ei un plan de dimenge, religion laica e un tèma de conversacion infinit.
+Unitat naua: **aire liure**. Començam per escenari — montanha, bòsc, arriu e mar — qu'en Euskal Herria non ei un decorat: ei un plan de dimenge, religion laica e un tèma de conversacion infinit.
 
 ## Era montanha
 
@@ -104,10 +104,10 @@ Unitat naua: **aire liure**. Començam per er escenari — montanha, bòsc, arri
 | Eth bòsc | *basoa* |
 | Er arbre | *zuhaitza* |
 | Eth sendèr | *bidezidorra* |
-| Era ròca / pena | *harkaitza* |
+| Era ròca / penha | *harkaitza* |
 | Era val | *harana* |
 
-> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Sendèr ensus, en dues ores arribaram ath tuc.
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Sendèr ensús, en dues ores arribaram ath tuc.
 >
 > *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Caminèrem peth bòsc e non vedérem a arrés. Patz.
 
@@ -116,20 +116,20 @@ Unitat naua: **aire liure**. Començam per er escenari — montanha, bòsc, arri
 | Aranés | Basc |
 |---|---|
 | Er arriu | *ibaia* |
-| Er embassament / pantan | *urtegia* |
+| Er embasament / pantan | *urtegia* |
 | Era cascada | *ur-jauzia* |
 | Era mar | *itsasoa* |
-| Era platja | *hondartza* |
-| Es vagues | *olatuak* |
-| Eth baus | *labarra* |
+| Era plaja | *hondartza* |
+| Es ondades | *olatuak* |
+| Eth bauç | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Aguest ostiu mos banharam en arriu, pr'amor qu'ena platja i a massa gent. (Eth *-egi* e eth *eta* causau, en tot foncionar.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Aguest ostiu mos banharam en arriu, pr'amor qu'ena plaja i a massa gent. (Er *-egi* e er *eta* causau, en tot foncionar.)
 
 ## Descríuer eth paisatge
 
-> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'aciu i a ua vista espectaculosa: era val, eth bòsc e ath luenh era mar.
+> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'aciu i a ua vista espectaculara: era val, eth bòsc e ath luenh era mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agòr eth bòsc a de fòrça beròies colors.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ena tardor eth bòsc a de fòrça beròies colors.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Aqueth arbre ei fòrça vielh: a mès de cent ans. (Comparatius dera unitat 04.)
 
@@ -143,4 +143,4 @@ Unitat naua: **aire liure**. Començam per er escenari — montanha, bòsc, arri
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Nòta:** eth *mendizaletasuna* (afeccion pera montanha) ei identitat pura: cada pòble a era sua montanha "pròpria" e eth sòn tuc damb ua bóstia. Eth mot *hamaiketakoa* — er esdejoar des onze — ei era vertadèra rason per qué molti i pugen. Non ac digues fòrça fòrt.
+> **Nòta:** eth *mendizaletasuna* (afeccion pera montanha) ei identitat pura: cada pòble a era sua montanha "pròpria" e eth sòn tuc damb ua bóstia. Eth mot *hamaiketakoa* — er esdejoar des onze — ei era vertadèra rason pera quau molti i pugen. Non ac digues fòrça fòrt.

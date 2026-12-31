@@ -101,7 +101,7 @@ A vorbi la telefon într-o altă limbă este intimidant — nu vezi fața, nu ex
 |---|---|
 | Da? Alo? | *Bai, esan?* |
 | Cine e? | *Nor da?* |
-| E Ane? | *Ane dago?* |
+| E Ane acolo? | *Ane dago?* |
 | Sunt Mikel | *Mikel naiz* |
 | Un moment, vine acum | *Une batez, orain jarriko da* |
 | Nu e aici în acest moment | *Orain ez dago* |

@@ -107,11 +107,11 @@ Ista lección amplía o pasau a os verbos **NOR-NORK** (transitivos: yo lo, tu l
 | zuek | **zenuten** | vusatros lo |
 | haiek | **zuten** | éls lo |
 
-> As formas rematan **siempre en -n**, y a primera letra ye a marca de persona: **n-** (yo), **z-** (tu, el/ella, vusatros, éls), **g-** (nusatros).
+> As formas rematan **siempre en -n**, y a primera letra ye a marca de persona: **n-** (yo), **z-** (tu, él/ella, vusatros, éls), **g-** (nusatros).
 
 ## Obchecto plural — *nituen*
 
-Si o obchecto ye **plural** (os libros, as entradas, as cervesas), l'auxiliar cambia a la serie en **-itu-**:
+Si o obchecto ye **plural** (os libros, as entradas, as cervesas), l'auxiliar cambea a la serie en **-itu-**:
 
 | Pronombre | Auxiliar plural | Aragonés |
 |---|---|---|
@@ -128,14 +128,14 @@ Si o obchecto ye **plural** (os libros, as entradas, as cervesas), l'auxiliar ca
 |---|---|
 | Minché pintxos | *Pintxoak jan **nituen*** |
 | Vié una cinta | *Film bat ikusi **nuen*** |
-| Ficioron a cena | *Afaria egin **zuten*** |
-| Qué dicié? | *Zer esan **zuen**?* |
+| Facioron a cena | *Afaria egin **zuten*** |
+| Qué dició? | *Zer esan **zuen**?* |
 | Merquemos pan | *Ogia erosi **genuen*** |
-| Vendié as dos motos | *Bi motoak saldu **zituen*** |
+| Vendió as dos motos | *Bi motoak saldu **zituen*** |
 
 ## Verbos sinteticos: *eduki* y *jakin*
 
-Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en present (*daukat, dakit*):
+Dos verbos muito frecuents mantienen forma **sintetica** en pasau, igual que en present (*daukat, dakit*):
 
 ### *Eduki* (tener, posesión)
 
@@ -144,7 +144,7 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 | nik | **neukan** | yo teneba |
 | zuk | **zeneukan** | tu tenebas |
 | hark | **zeukan** | él/ella teneba |
-| guk | **geneukan** | tenebamos |
+| guk | **geneukan** | tenébanos |
 | zuek | **zeneukaten** | tenebaz |
 | haiek | **zeukaten** | teneban |
 
@@ -155,19 +155,19 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 | nik | **nekien** | yo sapeba |
 | zuk | **zenekien** | tu sapebas |
 | hark | **zekien** | él/ella sapeba |
-| guk | **genekien** | sapebamos |
+| guk | **genekien** | sapébanos |
 | zuek | **zenekiten** | sapebaz |
 | haiek | **zekiten** | sapeban |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto teneba una bici roya de nin.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto teneba una bici roya de nino.
 >
-> *Ez **zekien** non bizi ginen.* — No sapeba an vivebamos.
+> *Ez **zekien** non bizi ginen.* — No sapeba an vivíbanos.
 
 ## Dos detalles clau d'o NOR-NORK en pasau
 
 **1. A marca -k en o subchecto.** Como en present, o subchecto que actúa leva o caso ergativo:
 
-> *Garazi**k** afaria egin **zuen**.* — Garazi fició a cena.
+> *Garazi**k** afaria egin **zuen**.* — Garazi fació a cena.
 >
 > *Lander**rek** sarrerak erosi **zituen**.* — Lander mercó as entradas.
 
@@ -177,7 +177,7 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 
 > *Atzo ez nuen filmik ikusi.* — Ahiere no vié garra cinta.
 >
-> *Ainarak ez zuen ezer esan.* — Ainara no dicié cosa.
+> *Ainarak ez zuen ezer esan.* — Ainara no dició cosa.
 >
 > *Ez genituen sarrerak erosi.* — No merquemos as entradas.
 
@@ -189,4 +189,4 @@ Dos verbos muit frecuents mantienen forma **sintetica** en pasau, igual que en p
 
 Para cuenta en cómo se mezclan formas NOR (*joan ziren, egon ziren*) y NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). As dos leccions se combinan pa narrar.
 
-> **Nota:** en a proxima lección viyerás os **verbos sinteticos en pasau** (*nindoan, nentorren, nenbilen*) que completan o pasau NOR.
+> **Nota:** en a proxima lección veyerás os **verbos sinteticos en pasau** (*nindoan, nentorren, nenbilen*) que completan o pasau NOR.

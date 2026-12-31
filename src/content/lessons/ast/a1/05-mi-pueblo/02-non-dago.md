@@ -124,7 +124,7 @@ El verbu ye **egon** ("tar"), que yá visti nos saludos. Alcuérdate de les form
 | zuek | **zaudete** |
 | haiek | **daude** |
 
-## La rempuesta: llugar + `-(e)an` + dago
+## La respuesta: llugar + `-(e)an` + dago
 
 Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 
@@ -153,4 +153,4 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 >
 > — *Eskerrik asko!*
 
-> **Trucu:** *non* = "ónde" n'eusquera. Cualquier rempuesta a *non…?* lleva un sustantivu con sufixu `-(e)an` o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).
+> **Trucu:** *non* = "ónde" n'eusquera. Cualquier respuesta a *non…?* lleva un sustantivu con sufixu `-(e)an` o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).

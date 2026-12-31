@@ -153,7 +153,7 @@ Alguns verbs quotidians van gairebé sempre en NOR-NORI-NORK:
 - *Ekarri ziguten* — ens van portar
 - *Erosi nion* — li vaig comprar (a ell/ella)
 
-## Mini-narració
+## Mininarració
 
 > *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 
@@ -174,7 +174,7 @@ Una narració d'A2 barreja els tres patrons:
 ## Paranys freqüents
 
 1. **Distingeix *zion* (auxiliar "li ho", passat: *eman zion* = li va donar) de *zen* (era/estava, passat).** Sonen semblant; el context i la presència d'objecte + destinatari t'hi ajuden.
-2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Per dir «cap» apareix *-rik*: *Ez nion liburu**rik** eman*.
+2. **La negació va amb *ez* al davant**: *Ez nion ezer esan* (no li vaig dir res). Per dir "cap" apareix *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlar a un nivell A2** en tens prou amb **nion, zion, zidan, nizun**. Les altres caselles es reconeixen en llegir.
 
 > **Nota pedagògica:** la taula del NOR-NORI-NORK passat és densa, però el seu rendiment és enorme: t'obre la narració amb tres arguments, que és molt freqüent en qualsevol història. Si memoritzes un sol verb model (per exemple *eman*), les altres formes es calquen.

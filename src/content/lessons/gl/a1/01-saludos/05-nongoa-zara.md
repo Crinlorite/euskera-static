@@ -105,7 +105,7 @@ Para onde vives agora usa **Non bizi zara?** ("onde vives?") + lugar con locativ
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Os acabados en `-a` orgánica (Donostia) manteñen o `a`. Os acabados en consoante (Madril) intercalan `-e-` (*Madrilen*, *Eibarren*).
+> Os acabados en `-a` orgánico (Donostia) manteñen o `a`. Os acabados en consoante (Madril) intercalan `-e-` (*Madrilen*, *Eibarren*).
 
 ## As dúas cousas nunha conversa
 

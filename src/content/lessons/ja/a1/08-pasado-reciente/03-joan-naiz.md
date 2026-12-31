@@ -156,7 +156,7 @@ exercises:
 | Zuek | **joan zarete** | (あなたたちは)行きました |
 | Haiek | **joan dira** | (彼らは)行きました |
 
-> ここでの人称代名詞には **-k が付きません** (NORK ではなく NOR格です)：*nik* ではなく *ni*、*Maialenek* ではなく *Maialen* となります。このパターンでは、固有名詞はそのまま使います：*Egoitz etorri da* (Egoitz は来ました)、*Maialen joan da* (Maialen は行きました)。
+> ここでの人称代名詞には **-k が付きません** (NORK ではなく NOR格です)：*nik* ではなく *ni*、*Maialenek* ではなく *Maialen* となります。このパターンでは、固有名詞はそのまま使います：*Egoitz etorri da* (エゴイツは来ました)、*Maialen joan da* (マイアレンは行きました)。
 
 ## 横並びでの比較
 
@@ -174,7 +174,7 @@ exercises:
 - *Goizeko zazpietan esnatu naiz.* — 私は朝の7時に目が覚めました。
 - *Lanera autobusez joan naiz.* — 私はバスで仕事に行きました。
 - *Etxera oinez etorri naiz.* — 私は歩いて家に帰って来ました。
-- *Egoitz berandu jaiki da gaur.* — Egoitz は今日、遅く起きました。
+- *Egoitz berandu jaiki da gaur.* — エゴイツは今日、遅く起きました。
 - *Gu zinera joan gara.* — 私たちは映画館に行きました。
 - *Haiek tabernan egon dira.* — 彼らはバルにいました。
 
@@ -184,7 +184,7 @@ exercises:
 >
 > *Ez da etorri.* — 彼は来ませんでした。
 >
-> *Ez gara goiz esnatu.* — 私たちは早く起きませんでした。
+> *Ez gara goiz esnatu.* — 私たちは早く目が覚めませんでした。
 
 ## ミニ会話
 

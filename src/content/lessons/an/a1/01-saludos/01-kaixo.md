@@ -92,7 +92,7 @@ exercises:
   explanation: '"On" significa "bueno" y amaneix en muitos saludos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
-En basco, os saludos cambian seguntes o momento d'o día. A formula universal y a mas común ye **Kaixo**, que s'emplega a cualsiquier hora con cuasi cualsiquier persona — igual que o "ola" en aragonés. **Hepa** u **Aupa** son alternativas encara mas informals, sobre tot entre chent choven y amigos.
+En basco, os saludos cambean seguntes o momento d'o día. A formula universal y a más común ye **Kaixo**, que s'emplega a cualsiquier hora con cuasi cualsiquier persona — igual que o "ola" en aragonés. **Hepa** u **Aupa** son alternativas encara más informals, sobre tot entre chent choven y amigos.
 
 ## Saludos por momento d'o día
 
@@ -102,17 +102,17 @@ En basco, os saludos cambian seguntes o momento d'o día. A formula universal y 
 | Meyodía / hora de minchar | *Eguerdi on* | Buen meyodía |
 | Tardi, dimpués de minchar | *Arratsalde on* | Buenas tardis |
 | Nueit y despedida nocturna | *Gabon* | Buenas nueis |
-| Cualsequier momento | *Kaixo* / *Hepa* / *Aupa* | Ola |
+| Cualsiquier momento | *Kaixo* / *Hepa* / *Aupa* | Ola |
 
 `On` significa "bueno", y amaneix en muitos saludos: *egun on* literalment ye "día bueno".
 
 ## Retrobar-se
 
-Cuan ves a belún que feba tiempo que no veyebas, o saludo natural ye **Aspaldiko!** ("¡cuanto tiempo!").
+Cuan veyes a belún que feba tiempo que no veyebas, o saludo natural ye **Aspaldiko!** ("¡cuánto tiempo!").
 
 ## Despedidas
 
-A despedida mas universal ye **Agur**, equivalent a "adiós". Tamién son frecuents:
+A despedida más universal ye **Agur**, equivalent a "adiós". Tamién son frecuents:
 
 - **Gero arte** — dica luego
 - **Bihar arte** — dica manyana

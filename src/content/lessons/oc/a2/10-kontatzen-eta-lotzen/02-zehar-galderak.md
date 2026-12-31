@@ -106,7 +106,7 @@ exercises:
     es: com se hè → non sabi com se hè
 ---
 
-Enquia aué demanaues directament: *Etorriko da?* Ara aprenderàs a demanar **de biais indirècte**: *non sabi **se vierà***, *demana-li **se a temps***. Son es *zehar-galderak* (demandes indirèctes), e eth sòn truc ei ua soleta letra: **-n**.
+Enquia aué demanaues dirèctament: *Etorriko da?* Ara apreneràs a demanar **de biais indirècte**: *non sabi **se vierà***, *demana-li **se a temps***. Son es *zehar-galderak* (demanes indirèctes), e eth sòn truc ei ua soleta letra: **-n**.
 
 ## Era nòrma: er auxiliar pren -n
 
@@ -118,26 +118,26 @@ Enquia aué demanaues directament: *Etorriko da?* Ara aprenderàs a demanar **de
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Com s'apegue era **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Non i a règla d'ua linha: *da, gara, zara, dira* cambien era *-a* per *-en*; *du, dago* e es acabades en consonanta ahigen *-en*; es qu'acaben en marca de persona —*duzu, dugu, dute*— e *dauka*, sonque *-n*; era *-t* finau passe a *-da-*. Era tua aurelha ac harà soleta en dus dies.)
+Com s'apegue era **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Non i a règla d'ua linha: *da, gara, zara, dira* càmbien era *-a* per *-en*; *du, dago* e es acabades en consonanta ahigen *-en*; es qu'acaben en marca de persona —*duzu, dugu, dute*— e *dauka*, sonque *-n*; era *-t* finau passe a *-da-*. Era tua aurelha ac harà soleta en dus dies.)
 
 ## "Ea" — eth mot comodin
 
-Entàs demandes de òc/non, eth basc ahig ***ea*** (= "a veir se / se"):
+Entàs demanes d'òc/non, eth basc ahig ***ea*** (= "a veir se / se"):
 
-> *Galdetu diot **ea gurekin bazkalduko duen**.* — L'èi demanat se dinarà damb nosati.
+> *Galdetu diot **ea gurekin bazkalduko duen**.* — L'è demanat se dinarà damb nosati.
 >
 > *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Veiram a veir se hè bon temps.
 >
 > ***Ea garaiz iristen garen**!* — A veir s'arribam a temps!
 
-Aguest darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
+Aqueth darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
 
 ## Es vèrbs que les demanen
 
 | Aranés | Basc |
 |---|---|
 | Non sabi se… | *Ez dakit … -(e)n* |
-| Sabs se…? | *Badakizu … -(e)n?* |
+| Sabes se…? | *Badakizu … -(e)n?* |
 | Demana-li se… | *Galdetu (iezaiozu) ea … -(e)n* |
 | Non me'n brembi se… | *Ez naiz gogoratzen … -(e)n* |
 | Non sò segur se… | *Ez nago ziur … -(e)n* |
@@ -152,12 +152,12 @@ Aguest darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
 >
 > *— Lasai. **Ea zorte ona dugun**!*
 
-## Eth contraste damb -la (eth faus amic)
+## Eth contrast damb -la (eth faus amic)
 
-Non confonesques era demanda indirècta damb era afirmacion indirècta (unitat 04):
+Non confones era demana indirècta damb era afirmacion indirècta (unitat 04):
 
 > *Esan dit etorriko **dela**.* — M'a dit **que** vierà. (afirmacion → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — M'a demanat **se** vierà. (demanda → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — M'a demanat **se** vierà. (demana → **-n**)
 
-**Que = -la · Se = (ea) -n.** Damb aguest resumit, aguesta leccion ei guanhada.
+**Que = -la · Se = (ea) -n.** Damb aqueth resumit, aguesta leçon ei guanhada.

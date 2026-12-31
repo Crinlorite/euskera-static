@@ -138,7 +138,7 @@ El **dolor** ye un sustantivu n'eusquera (*mina*) y combínase cola parte del cu
 | Duéleme l'espalda | *Bizkarreko mina daukat* |
 | Duélenme los pies | *Oinetako mina daukat* |
 
-Otra forma mui frecuente, sobremanera cuando daqué te duel "agora mesmo":
+Otra forma mui frecuente, sobre manera cuando daqué te duel "agora mesmo":
 
 - *Buruak min ematen dit.* — Dame dolor la cabeza.
 

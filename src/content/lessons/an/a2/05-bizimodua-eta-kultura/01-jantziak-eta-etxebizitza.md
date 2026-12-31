@@ -80,7 +80,7 @@ exercises:
     es: abrigo
 ---
 
-En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechistros mas concretos: **tallas, prebador, complementos**, y a la **vivienda como espacio social** (loguero, propietario, barrio, chardín).
+En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechistros más concretos: **tallas, prebador, complementos**, y a la **vivienda como espacio social** (loguero, propietario, barrio, chardín).
 
 ## Ropa: vocabulario A2
 
@@ -114,8 +114,8 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 
 | Aragonés | Basco |
 |---|---|
-| En tienes una talla mas gran? | *Neurri **handiagorik** baduzu?* |
-| Una talla mas chicota, por favor | *Neurri txikiago bat, mesedez* |
+| En tienes una talla más gran? | *Neurri **handiagorik** baduzu?* |
+| Una talla más chicota, por favor | *Neurri txikiago bat, mesedez* |
 | Me lo puedo prebar? | *Proba dezaket?* |
 | O prebador | *Probagela* |
 | Cuánto cuesta? | *Zenbat balio du?* |
@@ -143,7 +143,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | Casa unifamiliar | *familia bakarreko etxea* |
 | Caserío | *baserria* |
 | Casco antigo / barrio | *alde zaharra / auzoa* |
-| Immueble | *eraikina* |
+| Inmueble | *eraikina* |
 
 ### Partis nuevas
 
@@ -167,7 +167,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | Quiero mercar | *Erosi nahi dut* |
 | Propietario | *Jabea* |
 | Logatero | *Maizterra* |
-| Contracto | *Kontratua* |
+| Contrato | *Kontratua* |
 | Fianza | *Fidantza* |
 | Renda / mensualidat | *Hileko alokairua* |
 | Comunidat | *Komunitatea* |
@@ -185,7 +185,7 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 | Reformau | *Berriztatua* / *Berritua* |
 | Bien comunicau | *Ondo komunikatua* |
 | Tranquilo | *Lasaia* |
-| Ruidoso | *Zaratatsua* |
+| Rudioso | *Zaratatsua* |
 | Centrico | *Erdialdean dago* |
 
 ## Mini-texto: anuncio de piso
@@ -210,4 +210,4 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** en muitos lugars bascos o comercio de proximidat sigue estando fuerte. *Dendari* y *bezeroa* (client) gosan tener un tracto amanau: as preguntas son directas, bi ha menos formalismo y se pueden negociar os precios en as botigas chicotas. Aprende tamién a decir *eskerrik asko* y *agur* en salir — siempre.
+> **Nota cultural:** en muitos lugars bascos o comercio de proximidat sigue estando fuerte. *Dendari* y *bezeroa* (client) gosan tener un trato amanau: as preguntas son directas, bi ha menos formalismo y se pueden negociar os precios en as botigas chicotas. Aprende tamién a decir *eskerrik asko* y *agur* en salir — siempre.

@@ -155,6 +155,6 @@ To describe what someone usually does, review the **`-ten` / `-tzen` + du** patt
 
 - *Goizean **lana hasten du** zortzietan.* — He/she starts work at eight.
 - *Eguerdian **etxean bazkaltzen du**.* — At midday, he/she has lunch at home.
-- *Arratsaldean **kirola egiten du**.* — In the afternoon, he/she does sport.
+- *Arratsaldean **kirola egiten du**.* — In the afternoon, he/she does sports.
 
 > For A1, individual sentences are enough; you don't need to string together a whole day. If you can say three clear things about a neighbor, you are already introducing them well.

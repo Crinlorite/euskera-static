@@ -91,7 +91,7 @@ exercises:
 
 Let's start with the most basic part of any home: the **rooms**. The general word for "room" is **gela**, and most names for rooms are formed by combining a root with `-gela`.
 
-## Basic Vocabulary
+## Basic vocabulary
 
 | Basque | English |
 |---|---|
@@ -131,7 +131,7 @@ To say which floor you live on:
 - *Hirugarren solairuan bizi naiz.* — I live on the third floor.
 - *Etxeak igogailua du.* — The house has an elevator.
 
-## Useful Questions
+## Useful questions
 
 - **Zenbat gela ditu zure etxeak?** — How many rooms does your house have?
 - **Zenbat logela ditu?** — How many bedrooms does it have?

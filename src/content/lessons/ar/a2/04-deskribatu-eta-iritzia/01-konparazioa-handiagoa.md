@@ -105,7 +105,7 @@ exercises:
 |---|---|
 | *Lander* أطول من *Olatz* | *Lander Olatz **baino** altu**agoa** da* |
 | هذا المنزل أكبر من ذاك | *Etxe hau hura **baino** handi**agoa** da* |
-| *Bilbao* أكبر من *Donosti* | *Bilbo Donostia **baino** handi**agoa** da* |
+| بلباو أكبر من دونوستيا | *Bilbo Donostia **baino** handi**agoa** da* |
 | القهوة أغلى من الشاي | *Kafea tea **baino** garesti**ago** dago* |
 | *Garazi* تركض أسرع مني | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
@@ -118,7 +118,7 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | جيد → أفضل | *ona → **hobea*** |
-| سيء → أسوأ | *txarra → **okerragoa** / **txarragoa*** |
+| سيئ → أسوأ | *txarra → **okerragoa** / **txarragoa*** |
 | كثير → أكثر | *asko → **gehiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — هذا الكتاب أفضل من ذاك.
@@ -144,7 +144,7 @@ exercises:
 | *azkar* (بسرعة) | *azkarrago* |
 | *poliki* (ببطء) | *polikiago* |
 | *ondo* (جيدًا) | *hobeto* (شاذ) |
-| *gaizki* (بشكل سيء) | *okerrago* |
+| *gaizki* (بشكل سيئ) | *okerrago* |
 | *berandu* (متأخرًا) | *beranduago* |
 | *goiz* (مبكرًا) | *goizago* |
 
@@ -168,11 +168,11 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| ليس غاليًا جدًا | *Ez da **hain** garestia* |
+| ليس غاليًا إلى هذا الحد | *Ez da **hain** garestia* |
 | ليس بتلك السرعة | *Ez **hain** azkar* |
 | ليس كبيرًا كما كنت تظن | *Ez da uste zenuen **bezain** handia* |
 
-> تُستخدم *Hain* بمعنى "جدًا" (= بهذا القدر). عند دمجها مع *ez*، تعمل على تخفيف حدة المقارنات.
+> تُستخدم *Hain* بمعنى "إلى هذا الحد" (= بهذا القدر). عند دمجها مع *ez*، تعمل على تخفيف حدة المقارنات.
 
 ## حوار قصير
 
@@ -192,4 +192,4 @@ exercises:
 
 وبالنسبة للشواذ: **hobea, okerragoa, gehiago**. بهذا تغطي 95% من مقارنات التفوق في المستوى A2.
 
-> **ملاحظة ثقافية:** في الحديث اليومي، ستسمع أيضًا تعابير معززة: *askoz handiagoa* (أكبر بكثير)، *pixka bat handiagoa* (أكبر قليلاً)، *dezente handiagoa* (أكبر إلى حد ما). هذه فروق دقيقة، على الرغم من أنها ليست من مستوى A2 تمامًا، إلا أنها تظهر في كل محادثة.
+> **ملاحظة ثقافية:** في الحديث اليومي، ستسمع أيضًا تعابير معززة: *askoz handiagoa* (أكبر بكثير)، *pixka bat handiagoa* (أكبر قليلًا)، *dezente handiagoa* (أكبر إلى حد كبير). هذه فروق دقيقة، على الرغم من أنها ليست من مستوى A2 تمامًا، إلا أنها تظهر في كل محادثة.

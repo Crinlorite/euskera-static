@@ -97,7 +97,7 @@ Kawa to prawdopodobnie to, co będziesz zamawiać najczęściej. Występuje w ki
 | *infusioa* | napar ziołowy |
 | *tea* | herbata |
 
-> *Kafesne* dosłownie znaczy "kawa-mleko". Język baskijski tworzy w ten sposób wiele słów złożonych, bez myślnika, z głównym słowem na końcu.
+> *Kafesne* dosłownie znaczy "kawa-mleko". Język baskijski tworzy w ten sposób wiele słów złożonych, bez łącznika, z głównym słowem na końcu.
 
 ## Inne napoje
 

@@ -82,9 +82,9 @@ exercises:
     es: m'ha pasau
 ---
 
-Os verbos **NOR-NORI** son aquels an que bella cosa (NOR) "le pasa a belún" (NORI). O subchecto gramatical ye **a cosa**, no a persona — exactament como *gustar* en aragonés: *me fa goyo o cine* (a yo me fa goyo él, o cine).
+Os verbos **NOR-NORI** son aquels an que bella cosa (NOR) "le pasa a belún" (NORI). O subchecto gramatical ye **a cosa**, no a persona — exactament como *fer goyo* en aragonés: *me fa goyo o cine* (a yo me fa goyo él, o cine).
 
-En A1 ya viés *gustatzen zait*. En A2 amplías o patrón a atros verbos muit útils.
+En A1 ya viés *gustatzen zait*. En A2 amplías o patrón a atros verbos muito útils.
 
 ## As formas de l'auxiliar NOR-NORI present
 
@@ -125,7 +125,7 @@ Pa NOR **plural**:
 
 | Verbo | Significau | Eixemplo |
 |---|---|---|
-| *gustatu* | gustar | *Filmak gustatzen zaizkit* (me fan goyo as pelis) |
+| *gustatu* | fer goyo | *Filmak gustatzen zaizkit* (me fan goyo as cintas) |
 | *iruditu* | pareixer | *Ondo iruditzen zait* (me pareix bien) |
 | *ahaztu* | ixuplidar-se | *Ahaztu zait izena* (m'he ixuplidau o nombre) |
 | *erori* | cayer-se | *Erori zaizu boligrafoa* (t'ha cayiu o boligrafo) |
@@ -140,18 +140,18 @@ Pa NOR **plural**:
 | Aragonés | Basco | Notación |
 |---|---|---|
 | Me fa goyo o cine | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
-| Me fan goyo as peliculas | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
+| Me fan goyo as cintas | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | Te pareix bien | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | Le ha cayiu un libro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | M'he ixuplidau as claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Truco:** a persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) y gosa amaneixer a o principio. A cosa ye o subchecto gramatical, y o verbo concuerda con ella.
+> **Truco:** a persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) y gosa amaneixer a o prencipio. A cosa ye o subchecto gramatical, y o verbo concuerda con ella.
 
 ## *Gustatzen zait* en pasau — *gustatu zitzaidan*
 
 Pa charrar de gustos en o pasau:
 
-> *Filma asko **gustatu zitzaidan**.* — A pelicula me fació goyo a embute.
+> *Filma asko **gustatu zitzaidan**.* — A cinta me fació goyo a embute.
 >
 > *Ez zitzaion gustatu opari hori.* — No le fació goyo ixe regalo.
 
@@ -159,12 +159,12 @@ Pa charrar de gustos en o pasau:
 
 ## *Iruditu* (pareixer) — opinión personal
 
-Una d'as formulas mas útils pa A2:
+Una d'as formulas más útils pa A2:
 
 | Aragonés | Basco |
 |---|---|
 | Me pareix bien | *Ondo iruditzen zait* |
-| Me pareix intresant | *Interesgarria iruditzen zait* |
+| Me pareix interesant | *Interesgarria iruditzen zait* |
 | Qué te pareix? | *Zer iruditzen zaizu?* |
 | Me pareix raro | *Bitxia iruditzen zait* |
 | Me pareix que sí | *Baietz iruditzen zait* |
@@ -190,8 +190,8 @@ Una d'as formulas mas útils pa A2:
 
 ## Trampas frecuents
 
-1. **O subchecto ergativo NO existe aquí.** No digas *\*Nik gustatzen dut* (ye un error muit común): ye *Niri gustatzen zait*. A persona no ye a que actúa.
+1. **O subchecto ergativo NO existe aquí.** No digas *\*Nik gustatzen dut* (ye un error muito común): ye *Niri gustatzen zait*. A persona no ye a que actúa.
 2. **Concordancia NOR.** Si a cosa ye plural, l'auxiliar ye plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Existe antimás un tractamiento de confianza, o *hitanoa* u *hika***, con formas propias (*zait* → *zaidak / zaidan*, seguntes se charre a un hombre u a una muller). Tamién ye *batua*, pero solo se fa servir entre chent muit cercana; en A2 basta con saber que existe y fer servir as formas d'a tabla.
+3. **Existe antimás un tratamiento de confianza, o *hitanoa* u *hika***, con formas propias (*zait* → *zaidak / zaidan*, seguntes se charre a un hombre u a una muller). Tamién ye *batua*, pero solo se fa servir entre chent muito cercana; en A2 basta con saber que existe y fer servir as formas d'a tabla.
 
 > **Nota cultural:** os fablants de basco gosan abusar (con carinyo) de *iruditzen zait* pa opinar con bella cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye a versión basca d'o "me pareix que..." matizau.

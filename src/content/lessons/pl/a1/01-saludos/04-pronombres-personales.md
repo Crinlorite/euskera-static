@@ -70,7 +70,7 @@ exercises:
 
 W standardowym języku baskijskim (*euskara batua*) istnieje siedem zaimków osobowych:
 
-| Zaimek | Kto | Czasownik "izan" (NOR) |
+| Zaimek | Kto | Czasownik „izan” (NOR) |
 |---|---|---|
 | **ni** | ja | naiz |
 | **hi** | ty (nieformalnie/blisko) | haiz |

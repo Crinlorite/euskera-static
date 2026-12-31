@@ -73,7 +73,7 @@ In questa unità ci concentriamo sulle persone che ti circondano: i **bizilaguna
 | *lagun mina* | amico/a intimo/a | massima fiducia |
 | *bizilaguna* | vicino/a | condivide l'edificio / l'androne |
 | *auzokidea* | vicino/a | del quartiere |
-| *ikaskidea* | compagno/a di classe | euskaltegi, istituto, università |
+| *ikaskidea* | compagno/a di classe | euskaltegi, scuola superiore, università |
 | *lankidea* | collega di lavoro | dell'ufficio |
 | *ezaguna* | conoscente | lo conosci di vista ma avete poca relazione |
 | *ezezaguna* | sconosciuto/a | non lo conosci |
@@ -97,7 +97,7 @@ Entrambe si traducono come "vicino", ma c'è una sfumatura:
 - **bizilaguna** → chi vive nel tuo stesso edificio / androne. Lo vedi in ascensore, sulle scale.
 - **auzokidea** → vicino del quartiere, in senso più ampio.
 
-Nella conversazione quotidiana si mescolano, ma in contesti formali (riunioni di condominio, avvisi nell'atrio) di solito appare **bizilaguna**.
+Nella conversazione quotidiana si mescolano, ma in contesti formali (riunioni di condominio, avvisi nell'androne) di solito appare **bizilaguna**.
 
 ## Kuadrilla — qualcosa di più di un gruppo di amici
 

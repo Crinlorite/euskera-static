@@ -128,14 +128,14 @@ Néhány mély érzés az *izan* igével áll:
 
 > *Beldur naiz autoz joateko.* — Félek autóval menni.
 
-## Érzések az *eman*nal (NOR-NORI-NORK): *lotsa ematen dit*
+## Érzések az *eman*-nal (NOR-NORI-NORK): *lotsa ematen dit*
 
 Nagyon baszkos formula: az érzés "ad neked" valamit:
 
 | Magyar | Baszk |
 |---|---|
 | Szégyellem | *Lotsa ematen dit* |
-| Sajnálom | *Pena ematen dit* |
+| Elszomorít | *Pena ematen dit* |
 | Feldühít | *Amorrua ematen dit* |
 | Félelmet kelt bennem | *Beldurra ematen dit* |
 

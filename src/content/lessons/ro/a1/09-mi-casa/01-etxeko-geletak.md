@@ -89,7 +89,7 @@ exercises:
     es: Unde este bucătăria?
 ---
 
-Începem cu cel mai de bază element al oricărei locuințe: **încăperile**. Cuvântul general pentru "cameră / încăpere" este **gela**, iar majoritatea numelor de încăperi se construiesc combinând o rădăcină cu `-gela`.
+Începem cu elementul de bază al oricărei locuințe: **încăperile**. Cuvântul general pentru "cameră / încăpere" este **gela**, iar majoritatea numelor de încăperi se construiesc combinând o rădăcină cu `-gela`.
 
 ## Vocabular de bază
 

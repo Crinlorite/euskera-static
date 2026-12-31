@@ -108,7 +108,7 @@ exercises:
 
 ## Kluczowe rozróżnienie: NOR vs NOR-NORK
 
-To jest **fundamentalna zasada** języka baskijskiego i główna trudność w tej lekcji:
+To jest **fundamentalna zasada** języka baskijskiego i główna trudność w tym rozdziale:
 
 | Typ | Ma dopełnienie | Posiłkowy | Przykład |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Z *joan* (iść):
 >
 > *Ez gara goiz esnatu.* — Nie obudziliśmy się wcześnie.
 
-## Mini-dialog
+## Minidialog
 
 > *— Gaur zer egin duzu?*
 >

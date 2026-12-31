@@ -160,13 +160,13 @@ Here's the surprise in Basque. The tens are counted **in groups of 20**:
 
 | Price | Basque |
 |---|---|
-| 1 € | *euro bat* |
-| 2 € | *bi euro* |
-| 1.50 € | *euro bat eta berrogeita hamar* / *euro eta erdi* |
-| 3 € | *hiru euro* |
-| 25 € | *hogeita bost euro* |
+| €1 | *euro bat* |
+| €2 | *bi euro* |
+| €1.50 | *euro bat eta berrogeita hamar* / *euro eta erdi* |
+| €3 | *hiru euro* |
+| €25 | *hogeita bost euro* |
 
-> Notice that **euro** doesn't take the `-a` when preceded by a number (just like in *bi lagun*, "two friends"). Exact amounts in cents are stated as follows: *hiru euro eta berrogeita hamar zentimo* (3.50 €).
+> Notice that **euro** doesn't take the `-a` when preceded by a number (just like in *bi lagun*, "two friends"). Exact amounts in cents are stated as follows: *hiru euro eta berrogeita hamar zentimo* (€3.50).
 
 ## Buying multiple items
 

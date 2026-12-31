@@ -90,7 +90,7 @@ exercises:
     es: Se jubilèc en 2020
 ---
 
-Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva reina deth tòn passat: **explicar ua vida sancera**, era tua o era de quinsevolha. Ei ER exercici classic d'examen A2 e, ath madeish temps, era melhor manèra de conéisher a quauquarrés.
+Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva reina deth tòn passat: **explicar ua vida sancera**, era tua o era de quinsevolh. Ei ER exercici classic d'examen A2 e, ath madeish temps, era milhora manèra de conéisher a quauquarrés.
 
 ## Es momens clau d'ua vida
 
@@ -99,19 +99,19 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 | Néisher | *jaio* (jaio nintzen/zen) |
 | Créisher | *hazi* |
 | Anar ara escòla | *eskolara joan* |
-| Estudiar (har estudis) | *ikasketak egin* |
+| Estudiar (hèr estudis) | *ikasketak egin* |
 | Començar a trabalhar | *lanean hasi* |
 | Maridar-se | *ezkondu* |
-| Aver mainatges | *seme-alabak izan* |
+| Auer mainatges | *seme-alabak izan* |
 | Mudar-se | *bizitzera joan / etxez aldatu* |
 | Jubilar-se | *erretiroa hartu* |
 | Morir | *hil* |
 
 ## Es dates e es epòques
 
-> *1990**ean** jaio nintzen.* — Neishegui en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an; sonque *-n* se ja acabe en *-a*, coma 2000n e 2011n)
+> *1990**ean** jaio nintzen.* — Neishí en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an; sonque *-n* se ja acabe en *-a*, coma 2000n e 2011n)
 >
-> ***Gaztaroan** Iruñean bizi izan zen.* — Pendent era sua joenessa demorèc en Pamplona.
+> ***Gaztaroan** Iruñean bizi izan zen.* — Pendent era sua joenessa demorèc en Pampalona.
 >
 > ***Garai hartan** ez zegoen Internetik.* — En aquera epòca non i auie internet.
 >
@@ -121,7 +121,7 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Fixa-te en er equip complet: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descripcions)… **Tot eth passat der A2 en un paragraf.**
+Fixa-te en equip complèt: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descripcions)… **Tot eth passat der A2 en un paragraf.**
 
 ## Eth tòn torn: er esquelet
 
@@ -131,9 +131,9 @@ Passat → present → futur. Tres temps, ua vida: era responsa perfècta a "par
 
 ## Demanar pera vida der aute
 
-> ***Non jaio zinen**?* — On neishegueres?
+> ***Non jaio zinen**?* — On neisheres?
 >
-> ***Non hazi zinen**?* — On creishegueres?
+> ***Non hazi zinen**?* — On creisheres?
 >
 > ***Zer ikasi zenuen**?* — Qué estudières?
 >

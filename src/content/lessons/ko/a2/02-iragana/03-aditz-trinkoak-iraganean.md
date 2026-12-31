@@ -136,7 +136,7 @@ exercises:
 | zuek | **zentozten** | 오고 있었다 (너희) |
 | haiek | **zetozen** | 오고 있었다 (그들) |
 
-> *Lagunak Donostiatik **zetozen**.* — 친구들은 산세바스티안에서 오고 있었다.
+> *Lagunak Donostiatik **zetozen**.* — 친구들은 도노스티아에서 오고 있었다.
 
 ## *Ibili* (다니다, 걷다)
 
@@ -155,10 +155,10 @@ exercises:
 
 | 형태 | 과거 시제의 종류 | 예시 |
 |---|---|---|
-| **Joan nintzen** (분석형 + 과거분사) | 단발적, 완결된 사건 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 어제 빌바오에 갔다) |
+| **Joan nintzen** (분석형 + 분사) | 단발적, 완결된 사건 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 어제 빌바오에 갔다) |
 | **Nindoan** (통합형) | 진행 중인 행동, 습관, 과거 묘사 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= 아는 사람을 봤을 때 빌바오로 가고 있었다) |
 
-> **간단한 규칙:** 통합형(*nindoan, nentorren, nenbilen*)은 과거의 **장면**을 묘사합니다. 과거분사형(*joan nintzen, etorri nintzen*)은 과거의 **사건**을 이야기합니다. 이 차이는 한국어의 "가고 있었다"(장면)와 "갔다"(사건)의 차이와 비슷합니다.
+> **간단한 규칙:** 통합형(*nindoan, nentorren, nenbilen*)은 과거의 **장면**을 묘사합니다. 분사형(*joan nintzen, etorri nintzen*)은 과거의 **사건**을 이야기합니다. 이 차이는 한국어의 "가고 있었다"(장면)와 "갔다"(사건)의 차이와 비슷합니다.
 
 ## NOR-NORK 통합 동사: *neukan*, *nekien*
 

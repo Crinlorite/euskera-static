@@ -107,7 +107,7 @@ exercises:
 
 When someone asks you how to get somewhere — or when you get lost and have to ask — you need a handful of imperative verbs and adverbs of direction. In this lesson, we'll cover the essentials.
 
-## Basic Imperatives
+## Basic imperatives
 
 In Basque, the affirmative imperative of movement verbs is very direct:
 
@@ -125,7 +125,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 
 > *Jo* literally means "to hit," but it's used metaphorically as "to head towards": **jo ezkerrera** = "turn left."
 
-## Adverbs and Directional References
+## Adverbs and directional references
 
 | Basque | English |
 |---|---|
@@ -139,7 +139,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 
 > Note: to indicate **direction towards**, the suffix `-ra` is used (which you'll see in depth in lesson 03): *ezkerre-ra* (to the left), *aurre-ra* (forward), *atze-ra* (backward). The same goes for *gora* and *behera*.
 
-## Typical Landmarks
+## Typical landmarks
 
 | Basque | English |
 |---|---|
@@ -153,7 +153,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 | *errepidea* | road |
 | *kalea* | street |
 
-## Example Phrases
+## Example phrases
 
 - **Jo ezkerrera bidegurutzean.** — Turn left at the crossing.
 - **Segi aurrera semafororaino.** — Go straight to the traffic light.
@@ -162,7 +162,7 @@ In Basque, the affirmative imperative of movement verbs is very direct:
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Go down the hill, and then turn right.
 - **Egin atzera; gehiegi joan zara.** — Go back; you've gone too far.
 
-## Asking for and Giving Directions
+## Asking for and giving directions
 
 > — *Barkatu, **non dago** udaletxea?* — Excuse me, where is the town hall?
 >

@@ -124,7 +124,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 
 ### NOR (jëf ju taxaw **izan**: naiz, zara, da…)
 
-Ñii ànd nañu **ak izan** ndax jëf yu amul obje (objet) lañu (intransitif) — sije (sujet) bi moo daj jëf bi, amul obje:
+Yii ànd nañu **ak izan** ndax jëf yu amul obje (objet) lañu (intransitif) — sije (sujet) bi moo daj jëf bi, amul obje:
 
 | Partizipioa | Anam lu doon | Maanaa |
 |---|---|---|
@@ -140,7 +140,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 
 ### NOR-NORK (jëf ju taxaw **ukan**: dut, duzu, du…)
 
-Ñii ànd nañu **ak ukan** ndax am nañu sije ak obje (transitif):
+Yii ànd nañu **ak ukan** ndax am nañu sije ak obje (transitif):
 
 | Partizipioa | Anam lu doon | Maanaa |
 |---|---|---|
@@ -155,7 +155,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 | *irakurri* | *irakurtzen dut* | damay jàng |
 | *erosi* | *erosten dut* | damay jënd |
 
-> **Lutax ñenn ànd nañu ak NAIZ, ñeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unite bi ci topp — léegi dencal jëf bu ne ak jëfam ju taxaw.
+> **Lutax yenn ànd nañu ak NAIZ, yeneen ak DUT?** Wuute bu mag bi ci euskera la. *Esnatzen naiz* (damay yewwu) lu ma dikkal la: amul obje. *Jaten dut* (damay lekk) am na obje: *ogia jaten dut* (damay lekk mburu). Lii dees na ko xool bu baax ci unite bi ci topp — léegi dencal jëf bu ne ak jëfam ju taxaw.
 
 ## Marku yu yoon
 

@@ -100,7 +100,7 @@ exercises:
     es: De qué trabalhes?
 ---
 
-Aguesta leccion **amplie** es professions que ja vedes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es que apareishen en istòries e conversacions quotidianes sus vesins.
+Aguesta leçon **amplie** es professions que ja vederes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es qu'apareishen en istòries e conversacions quotidianes sus vesins.
 
 ## Repàs rapid
 
@@ -117,18 +117,18 @@ Aguesta leccion **amplie** es professions que ja vedes ena unitat de descripcion
 
 | Basc | Aranés |
 |---|---|
-| *erizaina* | infirmèr/a |
+| *erizaina* | infermèr/a |
 | *sukaldaria* | codinèr/a |
 | *kazetaria* | jornalista |
 | *idazlea* | escrivan/a |
 | *abokatua* | avocat/a |
-| *arkitektoa* | arquitecte/a |
-| *polizia* | policièr/a |
-| *suhiltzailea* | pompèr/a |
+| *arkitektoa* | arquitècte/a |
+| *polizia* | policia |
+| *suhiltzailea* | pompièr/a |
 | *dendaria* | dependent/a |
-| *zerbitzaria* | servidor/a |
+| *zerbitzaria* | crambèr/a |
 | *mekanikaria* | mecanic/a |
-| *igeltseroa* | maçon |
+| *igeltseroa* | paleta |
 | *nekazaria* | agricultor/a |
 | *arrantzalea* | pescaire/a |
 | *gidaria* | conductor/a |
@@ -140,10 +140,10 @@ Se te fixes, fòrça professions an sufixes tipics:
 
 - **`-ari` / `-lari`** → "eth/era que se dedique a…": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → "eth/era que hè…": *irakasle*, *idazle*, *ikasle*.
-- **`-zain`** → "guardian/a de…": *erizain* (cuidador/a de malauts = infirmèr/a), *atezaina* (portèr/a).
-- **`-tzaile`** → forma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompèr/a).
+- **`-zain`** → "gardian/a de…": *erizain* (cuidador/a de malauts = infermèr/a), *atezaina* (portèr/a).
+- **`-tzaile`** → forma productiva: *saltzailea* (venedor/a), *suhiltzailea* (pompièr/a).
 
-Saber identificar aguesti sufixes t'ajude a **endevinar** professions naues sense diccionari.
+Saber identificar aguesti sufixes t'ajude a **endonviar** professions naues sense diccionari.
 
 ## "Èster de profession X"
 
@@ -153,9 +153,9 @@ Eth patron ja lo coneishes des prumères unitats:
 - **Bera kazetaria da.** — Eth/Era ei jornalista.
 - **Gu ikasleak gara.** — Nosati èm estudiants.
 
-> Important: entà nomentar ua profession en generau, va damb article `-a`: *medikua*, *kazetaria*. (En parlar tanben sentiràs *mediku naiz*, sense article; es dues formes son valides, mès en aguest cors utilizam era forma damb `-a`.)
+> Important: entà nomentar ua profession en generau, va damb article `-a`: *medikua*, *kazetaria*. (En parlar tanben senteràs *mediku naiz*, sense article; es dues formes son valides, mès en aguest cors utilizam era forma damb `-a`.)
 
-## Demandar pera profession
+## Demanar pera profession
 
 | Qüestion | Aranés |
 |---|---|
@@ -167,6 +167,6 @@ Eth patron ja lo coneishes des prumères unitats:
 E entà respóner sus un madeish o sus ua auta persona:
 
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sò estudiant, mès tanben trabalhi de dependent.
-- *Bera erizaina da, ospitalean lan egiten du.* — Ei infirmèr/a, trabalhe en espitau.
+- *Bera erizaina da, ospitalean lan egiten du.* — Ei infermèr/a, trabalhe en espitau.
 
-> **Nòta:** en basc, díder "sò infirmèr" o "sò infirmèra" se ditz parièr: **erizaina naiz**. Non i a marques de genre enes substantius. Ac clarifiques damb eth contèxte o damb eth nòm dera persona.
+> **Nòta:** en basc, díder "sò infermèr" o "sò infermèra" se ditz parièr: **erizaina naiz**. Non i a marques de genre enes substantius. Ac clarifiques damb eth contèxte o damb eth nòm dera persona.

@@ -94,7 +94,7 @@ exercises:
   - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
-Pa los minutos n'eusquera hai tres construcciones que dominen casi too: **eta erdiak** (y media), **eta laurden** (y cuartu) y **gutxi** (menos). El trucu ta en saber ónde se pon cada cosa.
+Pa los minutos n'eusquera hai tres construcciones que dominen cuasi too: **eta erdiak** (y media), **eta laurden** (y cuartu) y **gutxi** (menos). El trucu ta en saber ónde se pon cada cosa.
 
 ## "Y media" — el casu especial
 
@@ -140,7 +140,7 @@ A partir de la media p'alantre, falamos en función de la hora siguiente cola pa
 
 > Pa quien fala asturianu, lo más raro ye que **gutxi** vaya **detrás** del númberu, non delantre. *Bederatziak laurden gutxi* lliteralmente ye "les nueves cuartu menos".
 
-## Tabla resumen
+## Tabla resume
 
 | Conceutu | Pallabra clave | Posición |
 |---|---|---|

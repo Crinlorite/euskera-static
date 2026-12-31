@@ -97,18 +97,18 @@ exercises:
     es: era farmacia
 ---
 
-A2 te daurís era pòrta a parlar de coma te sentes fisicament: quan estás malaut, qué te hè mau e qué t'a manat eth metge. Era estructura basica que ja coneishes de A1 (*mina daukat*) s'amplie damb vocabulari especific, professionaus sanitaris e dialògs de consulta.
+A2 te daurís era pòrta a parlar de com te sentes fisicament: quan ès malaut, qué te hè mau e qué t'a manat eth mètge. Era estructura basica que ja coneishes d'A1 (*mina daukat*) s'amplie damb vocabulari especific, professionaus sanitaris e dialògs de consulta.
 
-## Com díder "estau malaut"
+## Com díder "sò malaut"
 
-En basc as diuèrses formes frequentes:
+En basc as diuèrses formes freqüentes:
 
-- **Gaixorik nago.** — Estau malaut/a. (estat pontuau, damb *egon*)
-- **Ez nago ondo.** — Non estau ben.
-- **Min hartu dut.** — M'èi hèit mau.
-- **Gaixotu egin naiz.** — M'èi metut malaut (vèrb intransitiu, *naiz*).
+- **Gaixorik nago.** — Sò malaut/a. (estat puntuau, damb *egon*)
+- **Ez nago ondo.** — Non sò ben.
+- **Min hartu dut.** — M'è hèt mau.
+- **Gaixotu egin naiz.** — M'è metut malaut (vèrb intransitiu, *naiz*).
 
-> **Nòta gramaticau:** *gaixorik* pòrte eth sufix -**(r)ik** (estat), coma *pozik* (content). *Nekatuta* e *triste* tanben van damb *egon*, mès sense aqueth sufix. Recòrda: estat = *egon*.
+> **Nòta gramaticau:** *gaixorik* pòrte eth sufixe -**(r)ik** (estat), coma *pozik* (content). *Nekatuta* e *triste* tanben van damb *egon*, mès sense aqueth sufixe. Recòrda: estat = *egon*.
 
 ## Simptòmes — formula universau X **daukat**
 
@@ -116,12 +116,12 @@ Com en A1, es simptòmes se bastissen damb *eduki* (auer):
 
 | Aranés | Basc |
 |---|---|
-| Èi calentura | *Sukarra **daukat*** |
-| Èi tòs | *Eztula **daukat*** |
-| Èi un refredat | *Katarroa **daukat*** |
-| Èi grip | *Gripea **daukat*** |
-| Estau balandran/a | *Zorabiatuta nago* |
-| Èi nausèes | *Goragalea **daukat*** |
+| È fèbre | *Sukarra **daukat*** |
+| È tòs | *Eztula **daukat*** |
+| È un costupat | *Katarroa **daukat*** |
+| È gripa | *Gripea **daukat*** |
+| Sò marejat/ada | *Zorabiatuta nago* |
+| È nausèes | *Goragalea **daukat*** |
 
 ## Mau: *mina*
 
@@ -133,12 +133,12 @@ Era **dolor** ei un substantiu en basc (*mina*) e se combine damb era part deth 
 |---|---|
 | M'hè mau eth cap | *Buruko mina daukat* |
 | M'hè mau era garganta | *Eztarriko mina daukat* |
-| M'hè mau eth ventre | *Sabeleko mina daukat* |
-| M'hèn mau es queishaus | *Hortzeko mina daukat* |
+| M'hè mau eth vrente | *Sabeleko mina daukat* |
+| M'hèn mau es caishaus | *Hortzeko mina daukat* |
 | M'hè mau era esquia | *Bizkarreko mina daukat* |
 | M'hèn mau es pès | *Oinetako mina daukat* |
 
-Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish":
+Ua auta forma fòrça freqüenta, sustot quan quauquarren te hè mau "ara madeish":
 
 - *Buruak min ematen dit.* — Eth cap me da dolor.
 
@@ -160,10 +160,10 @@ Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish
 | Eth centre de salut | *anbulatorioa* |
 | Er espitau | *ospitalea* |
 | Urgéncies | *larrialdiak* |
-| Eth metge de familha | *familia-medikua* |
+| Eth mètge de familha | *familia-medikua* |
 | Era infermèra | *erizaina* |
-| Eth farmacian | *botikaria* |
-| Era farmacia | *botika* / *farmazia* |
+| Eth farmaceutic | *botikaria* |
+| Era farmàcia | *botika* / *farmazia* |
 | Cita prealabla | *aurretiazko hitzordua* |
 
 ## Mini-dialòg
@@ -178,4 +178,4 @@ Ua auta forma fòrça frequenta, sustot quan quauquarren te hè mau "ara madeish
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Nòta culturau:** en Euskal Herria *"botikaria"* (farmacian/a) contunhe d'èster, en fòrça pòbles petiti, era prumèra consulta entàs problèms leugèrs: refredats, picades, balandrans. Era farmacia foncione coma filtre abans deth metge de familha.
+> **Nòta culturau:** en Euskal Herria *"botikaria"* (farmaceutic/a) contunhe d'èster, en fòrça pòbles petiti, era prumèra consulta entàs problèmes leugèrs: costupats, picadures, mareg. Era farmàcia foncione coma filtre abans deth mètge de familha.

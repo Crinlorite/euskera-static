@@ -87,7 +87,7 @@ exercises:
     es: Ten un defecto
 ---
 
-Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar roupa, pelexar coas tallas e —o xefe final— **cambiar ou devolver** sen suar. Con dous vellos amigos traballando: o *-egi* (demasiado) e o NOR-NORI (*geratzen zait*).
+Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar roupa, pelexar cos talles e —o xefe final— **cambiar ou devolver** sen suar. Con dous vellos amigos traballando: o *-egi* (demasiado) e o NOR-NORI (*geratzen zait*).
 
 ## No probador
 
@@ -95,12 +95,12 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 |---|---|
 | Podo probalo? | *Probatu dezaket?* |
 | O probador | *probagela* |
-| A talla | *neurria* |
-| Que talla usas? | *Zein neurri erabiltzen duzu?* |
+| O talle | *neurria* |
+| Que talle usas? | *Zein neurri erabiltzen duzu?* |
 | Quédame ben / mal | *Ondo / gaizki geratzen zait* |
 | Demasiado grande / pequeno | *Handiegia / txikiegia* |
 | Tédelo noutra cor? | *Beste kolore batean baduzue?* |
-| E nunha talla máis? | *Eta neurri bat handiagoan?* |
+| E nun talle máis? | *Eta neurri bat handiagoan?* |
 
 > *— Praka hauek **probatu ditzaket**?*
 >
@@ -119,7 +119,7 @@ Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar r
 | Quero cambialo | *Aldatu nahi dut* |
 | Quero devolvelo | *Itzuli nahi dut* |
 | Devólvenme os cartos? | *Dirua itzuliko didazue?* |
-| O tique | *tiketa* |
+| O tícket | *tiketa* |
 | Ten un defecto | *Akats bat dauka* |
 | Está sen estrear | *Erabili gabe dago* |
 | O prazo de devolución | *Itzultzeko epea* |
@@ -146,6 +146,6 @@ Fíxate no NOR-NORI-NORK encadeado: *itzuliko didazue* (devolverédesmo), *itzul
 
 ## O resumo de peto
 
-1. **Probar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* para as tallas.
+1. **Probar**: *Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* para os talles.
 2. **Cambiar**: *Aldatu nahi dut* (+ *beste neurri/kolore batean*).
 3. **Devolver**: *Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

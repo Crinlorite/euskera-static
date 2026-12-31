@@ -161,7 +161,7 @@ exercises:
 
 > *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto كان عندو بشكليط حمر فاش كان صغير.
 >
-> *Ez **zekien** non bizi ginen.* — ماكانش عارف فين كنا ساكنين.
+> *Ez **zekien** non bizi ginen.* — ما كانش عارف فين كنا ساكنين.
 
 ## جوج تفاصيل مهمين فـ NOR-NORK فالماضي
 
@@ -175,13 +175,13 @@ exercises:
 
 ## النفي
 
-> *Atzo ez nuen filmik ikusi.* — البارح ماشفت حتى فيلم.
+> *Atzo ez nuen filmik ikusi.* — البارح ما شفت حتى فيلم.
 >
-> *Ainarak ez zuen ezer esan.* — Ainara ماقالت والو.
+> *Ainarak ez zuen ezer esan.* — Ainara ما قالت والو.
 >
-> *Ez genituen sarrerak erosi.* — ماشريناش التيكيات.
+> *Ez genituen sarrerak erosi.* — ما شريناش التيكيات.
 
-> فاش كيكون مفعول جملة منفية غير محدد، غالبا كيجي فالحالة الجزئية (**-ik** من بعد حرف ساكن، **-rik** من بعد حرف علة): *filmik*، *ogirik*. *Ezer* ("والو") ما كياخدش لاحقة: ضمير خاص بالنفي والسؤال. هي نفس الحالة الجزئية اللي شفتي فـ A1.
+> فاش كيكون مفعول جملة منفية غير محدد، غالبا كيجي فالپارتيتيف (**-ik** من بعد حرف ساكن، **-rik** من بعد حرف علة): *filmik*، *ogirik*. *Ezer* ("والو") ما كياخدش لاحقة: ضمير خاص بالنفي والسؤال. هو نفس الپارتيتيف اللي شفتي فـ A1.
 
 ## حكاية صغيرة
 

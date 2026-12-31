@@ -123,7 +123,7 @@ W Kraju Basków **napiwek nie jest obowiązkowy**. Zazwyczaj:
 - **Zuri! Agur!** — Proszę! Do widzenia! (dosł. „Tobie!”)
 - **Hurrengora arte!** — Do następnego razu!
 
-## Kompletna mini-scenka
+## Kompletna miniscenka
 
 > — *Aizu, kobratuko al didazu, mesedez?*
 >

@@ -97,7 +97,7 @@ exercises:
 | السفينة | *itsasontzia* | *itsasontziz* |
 | السيارة | *autoa* (عامية: *kotxea*) | *autoz* |
 | الدراجة | *bizikleta* | *bizikletaz* |
-| سيراً على الأقدام | — | *oinez* |
+| سيرًا على الأقدام | — | *oinez* |
 
 ## الأماكن
 

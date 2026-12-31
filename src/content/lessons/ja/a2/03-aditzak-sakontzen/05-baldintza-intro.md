@@ -94,7 +94,7 @@ exercises:
 
 **起こりうる未来**や現在についての仮定には、バスク語では助動詞の現在形に接頭辞<strong>ba-</strong>を付けます。
 
-> **ba- + 助動詞の現在形, ... + 未来形**
+> **ba- + 助動詞の現在形、... + 未来形**
 
 | 日本語 | バスク語 |
 |---|---|
@@ -108,7 +108,7 @@ exercises:
 | 動詞 | ba- なし | ba- あり |
 |---|---|---|
 | *naiz* | 私は〜です | **banaiz** (もし私が〜なら) |
-| *zara* | 君は〜です | **bazara** (もし君が〜なら) |
+| *zara* | あなたは〜です | **bazara** (もしあなたが〜なら) |
 | *da* | 〜です | **bada** (もし〜なら) |
 | *gara* | 私たちは〜です | **bagara** (もし私たちが〜なら) |
 | *dut* | 私はそれを | **badut** (もし私がそれを持っているなら) |
@@ -126,10 +126,10 @@ exercises:
 | 人称 | 形 | 日本語 |
 |---|---|---|
 | ni | **banintz** | もし私が〜だったら／〜いたら |
-| zu | **bazina** | もし君が〜だったら |
+| zu | **bazina** | もしあなたが〜だったら |
 | hura | **balitz** | もし〜だったら／〜いたら |
 | gu | **bagina** | もし私たちが〜だったら |
-| zuek | **bazinete** | もし君たちが〜だったら |
+| zuek | **bazinete** | もしあなたたちが〜だったら |
 | haiek | **balira** | もし彼らが〜だったら |
 
 ### 非現実的条件における *ukan* の形
@@ -137,7 +137,7 @@ exercises:
 | 人称 | 形 | 日本語 |
 |---|---|---|
 | nik | **banu** | もし私がそれを持っていたら |
-| zuk | **bazenu** | もし君がそれを持っていたら |
+| zuk | **bazenu** | もしあなたがそれを持っていたら |
 | hark | **balu** | もし（彼が）それを持っていたら |
 | guk | **bagenu** | もし私たちがそれを持っていたら |
 | haiek | **balute** | もし彼らがそれを持っていたら |
@@ -153,7 +153,7 @@ exercises:
 | 人称 | 形 | 日本語 |
 |---|---|---|
 | nik | **nuke** | 私はそれを〜するのに |
-| zuk | **zenuke** | 君はそれを〜するのに |
+| zuk | **zenuke** | あなたはそれを〜するのに |
 | hark | **luke** | 彼はそれを〜するのに |
 | guk | **genuke** | 私たちはそれを〜するのに |
 | haiek | **lukete** | 彼らはそれを〜するのに |
@@ -163,7 +163,7 @@ exercises:
 | 人称 | 形 | 日本語 |
 |---|---|---|
 | ni | **nintzateke** | 私は〜するのに |
-| zu | **zinateke** | 君は〜するのに |
+| zu | **zinateke** | あなたは〜するのに |
 | hura | **litzateke** | 彼は〜するのに／〜であるのに |
 | gu | **ginateke** | 私たちは〜するのに |
 | haiek | **lirateke** | 彼らは〜するのに |
@@ -184,8 +184,8 @@ exercises:
 
 | タイプ | 「もし」節 | 「ならば」節 |
 |---|---|---|
-| 現実的（起こりうる未来） | *ba-* + 現在形: *baduzu, bada* | 未来形: *-ko/-go + naiz/dut* (*joango naiz, erosiko dut*) |
-| 非現実的（仮定） | *ba-* + 条件法: *banu, balitz* | 条件法: *-ko/-go + nuke/nintzateke* |
+| 現実的（起こりうる未来） | *ba-* + 現在形：*baduzu, bada* | 未来形：*-ko/-go + naiz/dut* (*joango naiz, erosiko dut*) |
+| 非現実的（仮定） | *ba-* + 条件法：*banu, balitz* | 条件法：*-ko/-go + nuke/nintzateke* |
 
 ## 対照的な例
 

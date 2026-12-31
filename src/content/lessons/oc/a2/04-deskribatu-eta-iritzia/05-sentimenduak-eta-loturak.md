@@ -89,12 +89,12 @@ exercises:
     es: Me meti nerviós
 ---
 
-Aguesta leccion intègre dus blòcs A2 fòrça productius:
+Aguesta leçon intègre dus blòcs A2 fòrça productius:
 
-1. **Sentiments** e estats d'ànim (es basics ja es coneishes de A1; ací amplies).
+1. **Sentiments** e estats d'ànim (es basics ja les coneishes d'A1; ací amplies).
 2. **Connectors discursius** entà argumentar e matisar: *gainera, hala ere, beraz, alde batetik...*
 
-Damb açò barres era unitat e obténs esturments entà opinions mès elaborades.
+Damb açò barres era unitat e obties esturments entà opinions mès elaborades.
 
 ## Sentiments: era formula damb *egon* + estat
 
@@ -103,16 +103,16 @@ Era majoria de sentiments passatgèrs van damb *egon* + adjectiu o advèrbi en e
 | Aranés | Basc |
 |---|---|
 | Content | *Pozik nago* |
-| Triste | *Triste nago* |
+| Trist | *Triste nago* |
 | Enrabiat | *Haserre nago* |
 | Nerviós | *Urduri nago* |
 | Tranquil | *Lasai nago* |
-| Enuerat | *Aspertuta nago* |
-| Lassat | *Nekatuta nago* |
+| Engüejat | *Aspertuta nago* |
+| Cansat | *Nekatuta nago* |
 | Vergonhós | *Lotsatuta nago* |
 | Enamorat | *Maitemindurik nago* |
 
-> Ei eth madeish patron de A1 (*pozik, triste, lasai*) ampliat damb *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> Ei eth madeish patron d'A1 (*pozik, triste, lasai*) ampliat damb *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
 ## Sentiments damb *izan*: *beldur naiz*
 
@@ -126,7 +126,7 @@ Quauqui sentiments prigonds van damb *izan*:
 | È ganes | *Gogoa dut* / *Gogoz nago* |
 | Non è ganes | *Gogorik ez dut* |
 
-> *Beldur naiz autoz joateko.* — È pòur d'anar en veitura.
+> *Beldur naiz autoz joateko.* — È pòur d'anar en coche.
 
 ## Sentiments damb *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
@@ -141,35 +141,35 @@ Ua formula fòrça basca: eth sentiment "te da":
 
 > *Hori esateak **lotsa ematen dit**.* — Me da vergonha díder-ac.
 >
-> *Albiste horrek **pena handia ematen dit**.* — Aguesta notícia me da fòrça pena.
+> *Albiste horrek **pena handia ematen dit**.* — Aquera notícia me da fòrça pena.
 
 ## *Jartzen naiz / jarri naiz*
 
-Entà exprimir eth **cambi d'estat** ("meter-se nerviós, content, triste"):
+Entà exprimir eth **cambi d'estat** ("méter-se nerviós, content, trist"):
 
 | Aranés | Basc |
 |---|---|
 | Me meti nerviós | *Urduri **jartzen naiz*** |
-| Se metec triste | *Triste **jarri zen*** |
+| Se metec trist | *Triste **jarri zen*** |
 | Mos metèrem contents | *Pozik **jarri ginen*** |
 | S'enràbie per arren | *Edozergatik haserretzen da* |
 
-## Vèrbs psicologics frequents
+## Vèrbs psicologics freqüents
 
 | Vèrb | Significat |
 |---|---|
-| *gustatu* | gostar |
+| *gustatu* | agradar |
 | *maite izan* | voler / aimar |
 | *gorrotatu* / *higuindu* | odiar |
 | *beldurtu* | espaurir-se |
-| *aspertu* | enuerar-se |
+| *aspertu* | engüejar-se |
 | *haserretu* | enrabiar-se |
 | *lasaitu* | calmar-se |
 | *poztu* | alegrar-se |
 | *triste jarri* / *atsekabetu* | entristir-se |
 | *kezkatu* | preocupar-se |
 
-> *Asko **maite ditut** nire gurasoak.* — Vòi fòrça as miei parents.
+> *Asko **maite ditut** nire gurasoak.* — Voi fòrça as miei parents.
 >
 > *Ez **kezkatu**, dena ondo aterako da.* — Non te preocupes, tot anarà ben.
 
@@ -187,13 +187,13 @@ Entà ligar opinions e arguments:
 
 > *Gainera, prezioa ere ona da.* — Ath delà, eth prètz tanben ei bon.
 
-### Causa / consequéncia
+### Causa / conseqüéncia
 
 | Aranés | Basc |
 |---|---|
 | Per tant | *beraz* |
 | Per açò | *horregatik* |
-| Per aguesta rason | *arrazoi horregatik* |
+| Per aquera rason | *arrazoi horregatik* |
 
 > *Berandu da; **beraz**, joango naiz.* — Ei tard; per tant, me'n vau.
 
@@ -212,7 +212,7 @@ Entà ligar opinions e arguments:
 
 | Aranés | Basc |
 |---|---|
-| D'un costat... de l'aute... | *Alde batetik... bestetik...* |
+| D'un costat... der aute... | *Alde batetik... bestetik...* |
 | Prumèr... dempús... | *Lehenengo... gero...* |
 | Fin finau | *Azkenik* |
 | En resumit | *Laburbilduz* |
@@ -226,7 +226,7 @@ Aguestes son construccions qu'apareishen en quinsevolh examen A2:
 | Ne... ne... | *Ez... ez...* |
 | Tant... coma... | *Bai... bai...* / *Hala... nola...* |
 | Non sonque..., senon que tanben | *Ez bakarrik..., baita ... ere* |
-| ...tanben (inclusit) | *...ere bai* |
+| ...tanben (includit) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Ne Anboto ne Olatz an vengut.
 >
@@ -238,7 +238,7 @@ Aguestes son construccions qu'apareishen en quinsevolh examen A2:
 
 ## Truc entà A2: eth "esquelet opinatiu"
 
-Quan te demanden opinar en A2, seguís aguest modèl:
+Quan te demanen opinar en A2, seguís aguest modèl:
 
 > **1. Nire ustez**, + opinion (frasa normau). O ben: **Uste dut** + opinion + **-(e)la**.
 >
@@ -250,6 +250,6 @@ Quan te demanden opinar en A2, seguís aguest modèl:
 >
 > **5. Beraz**, + conclusion.
 
-Damb açò bastisses un paragraf complet de A2.
+Damb aquerò bastisses un paragraf complèt d'A2.
 
-> **Nòta culturau:** fòrça tèxtes A2 oficiaus (lètra ar editor, fòrum, redaccion d'examen) demanden aguesta estructura argumentativa. Practica-la damb tèmes quotidians: er espòrt, eth manjar, es hilats sociaus, eth trabalh, es hèstes deth pòble.
+> **Nòta culturau:** fòrça tèxtes A2 oficiaus (letra ar editor, fòrum, redaccion d'examen) demanen aguesta estructura argumentativa. Practica-la damb tèmes quotidians: er espòrt, eth minjar, es hilats sociaus, eth trabalh, es hèstes deth pòble.

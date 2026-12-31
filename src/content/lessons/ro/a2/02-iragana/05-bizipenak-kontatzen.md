@@ -88,7 +88,7 @@ exercises:
     es: a părăsit locul de muncă
 ---
 
-Această lecție este **integratoare**: combină perfectul compus, imperfectul și aspectul progresiv pentru ca tu să înveți să **povestești o experiență** cu coregrafia timpurilor pe care o folosește limba bască.
+Această lecție este **integratoare**: combină trecutul complet, imperfectul și aspectul progresiv pentru ca tu să înveți să **povestești o experiență** cu coregrafia timpurilor pe care o folosește limba bască.
 
 Ce știi deja:
 
@@ -163,7 +163,7 @@ Aceste structuri apar în orice biografie sau relatare personală:
 >
 > *Duela bost urte, **erabaki zuten** Bilbora itzultzea. Han etxe txiki bat **erosi zuten**, eta orain bertan **bizi dira** alaba batekin.*
 
-Fii atent la coregrafie:
+Observă coregrafia:
 
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (acțiuni punctuale).
 - *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scenă, fundal, obicei).

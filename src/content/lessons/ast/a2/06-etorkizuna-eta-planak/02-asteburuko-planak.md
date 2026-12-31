@@ -105,7 +105,7 @@ exercises:
     es: la selmana próxima
 ---
 
-Yá sabes construyir el futuru. Agora toca **usalo pa lo que val de verdá nel día a día: facer planes**. Esta lleición te da los marcadores de tiempu futuru y les estructures pa espresar intenciones y decisiones.
+Yá sabes construyir el futuru. Agora toca **usalo pa lo que val de verdá nel día a día: facer planes**. Esta lleición date los marcadores de tiempu futuru y les estructures pa espresar intenciones y decisiones.
 
 ## Los marcadores de futuru
 
@@ -146,7 +146,7 @@ La estructura común: **verbu + -t(z)eko + sustantivu (asmoa/gogoa)**. Con lo qu
 
 ## Exemplos en contestu
 
-> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — L'añu que vien tengo intención de presentame a un exame d'eusquera.
+> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — L'añu que vien tengo intención de presentame a un esame d'eusquera.
 >
 > *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Esti añu nun vamos coyer vacaciones; vamos aforrar y el branu que vien vamos conocer Grecia.
 >

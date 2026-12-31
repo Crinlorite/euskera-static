@@ -97,11 +97,11 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 |---|---|---|
 | *gosaria* | Frühstück | morgens |
 | *hamaiketakoa* | Vormittagsimbiss | gegen 11 Uhr |
-| *bazkaria* | Mittagessen (die Hauptmahlzeit) | 13-15 Uhr |
+| *bazkaria* | Mittagessen (die Hauptmahlzeit) | 13–15 Uhr |
 | *askaria* | Nachmittagsimbiss | nachmittags |
 | *afaria* | Abendessen | abends |
 
-> **Hamaiketakoa** bedeutet wörtlich „das von elf Uhr“ (*hamaika* = elf). Es ist die typisch baskische Pause am Vormittag: ein *pintxo*, ein Kaffee oder ein *zurito* mit einer Kleinigkeit. Es ist kein großes Frühstück und auch kein Mittagessen; es ist etwas dazwischen, das man auf der Straße, in der Bar, mit Arbeitskollegen oder der *cuadrilla* (Freundesgruppe) einnimmt.
+> **Hamaiketakoa** bedeutet wörtlich „das von elf Uhr“ (*hamaika* = elf). Es ist die typisch baskische Pause am Vormittag: ein *pintxo*, ein Kaffee oder ein *zurito* mit einer Kleinigkeit. Es ist kein großes Frühstück und auch kein Mittagessen; es ist etwas dazwischen, das man auf der Straße, in der Bar, mit Arbeitskollegen oder der *kuadrilla* (Freundesgruppe) einnimmt.
 
 ## Verben: jan, edan und die spezifischen Verben
 
@@ -134,4 +134,4 @@ Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, nimmt man
 - *Afari ona prestatu dugu.* — Wir haben ein gutes Abendessen zubereitet.
 - *Gose naiz, zer dago jateko?* — Ich habe Hunger, was gibt es zu essen?
 
-> **Kultureller Hinweis:** Die Essenszeiten im Baskenland (*Euskal Herria*) ähneln denen auf der restlichen Iberischen Halbinsel: frühes Frühstück, *hamaiketako* gegen elf, *bazkaria* gegen 13-15 Uhr, Nachmittagsimbiss gegen 18 Uhr und Abendessen um 21 Uhr oder später.
+> **Kultureller Hinweis:** Die Essenszeiten im Baskenland (*Euskal Herria*) ähneln denen auf der restlichen Iberischen Halbinsel: frühes Frühstück, *hamaiketako* gegen elf, *bazkaria* gegen 13–15 Uhr, Nachmittagsimbiss gegen 18 Uhr und Abendessen um 21 Uhr oder später.

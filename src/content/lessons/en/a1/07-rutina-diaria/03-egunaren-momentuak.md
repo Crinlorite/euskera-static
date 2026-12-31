@@ -120,7 +120,7 @@ The parts of the day in Basque work with two key suffixes: **`-(e)an`** ("in/at"
 | *eguerdia* | midday |
 | *arratsaldea* | the afternoon |
 | *iluntzea* | dusk |
-| *gaua* | the night |
+| *gaua* | the evening / the night |
 
 ## "In the morning / in the afternoon" — locative `-(e)an`
 
@@ -132,7 +132,7 @@ To say when (at what time of day) something happens, add **-(e)an** to the root:
 | at midday | **eguerdian** |
 | in the afternoon | **arratsaldean** |
 | at dusk | **iluntzean** |
-| at night | **gauean** |
+| in the evening / at night | **gauean** |
 
 > *Goizean kafea hartzen dut.* — In the morning I have coffee.
 >
@@ -179,4 +179,4 @@ You'll come across these every day:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Tonight at ten I will have dinner.
 
-> **Cultural note:** The Basque Country is famous for its *iluntze* — that time around dusk when groups of friends (*cuadrillas*) go out for a *poteo* (a round of small drinks). It's not the afternoon or the night: it's a time of day with its own identity.
+> **Cultural note:** The Basque Country is famous for its *iluntze* — that time around dusk when groups of friends (*kuadrillas*) go out for a *poteo* (a round of small drinks). It's not the afternoon or the night: it's a time of day with its own identity.

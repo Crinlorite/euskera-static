@@ -120,8 +120,8 @@ Traducere aproximativă:
 
 Urmează același șablon, dar cu informațiile tale reale. Verifică aceste două lucruri în timp ce scrii:
 
-1. **Verbul este tranzitiv sau intranzitiv?** Dacă are obiect → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…*. Atenție: *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*, *hitz egin*) se folosesc cu *dut* chiar și fără obiect.
-2. **Acțiunea este obișnuită sau trecut recent?** Obișnuit = *-tzen/-ten + auxiliar*. Trecut recent = participiu fără sufix + auxiliar.
+1. **Verbul este tranzitiv sau intranzitiv?** Dacă are complement direct → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…*. Atenție: *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*, *hitz egin*) se folosesc cu *dut* chiar și fără complement direct.
+2. **Acțiunea este habituală sau din trecutul recent?** Habitual = *-tzen/-ten + auxiliar*. Trecut recent = participiu fără sufix + auxiliar.
 
 ## Greșeli tipice de evitat
 
@@ -132,9 +132,9 @@ Urmează același șablon, dar cu informațiile tale reale. Verifică aceste dou
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Dacă vrei trecut recent, fără *-tzen*. |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (trecut complet) | Cu *atzo* și alte perioade deja încheiate se folosește în Hegoalde trecutul complet; trecutul recent este pentru azi. |
 
-> **Notă:** pentru acțiunile de ieri se folosește trecutul complet (*joan nintzen*, *jan nuen*), care este specific nivelului A2. La A1 concentrează-te pe a povesti ceea ce s-a întâmplat **azi** cu trecutul recent; dacă vreodată spui *atzo joan naiz*, vei fi înțeles (în Iparralde se spune așa), dar în Hegoalde forma obișnuită este *atzo joan nintzen*.
+> **Notă:** pentru acțiunile de ieri se folosește trecutul complet (*joan nintzen*, *jan nuen*), care este specific nivelului A2. La A1 concentrează-te pe a povesti ceea ce s-a întâmplat **azi** cu trecutul recent; dacă vreodată spui *atzo joan naiz*, lumea te va înțelege (în Iparralde se spune așa), dar în Hegoalde forma obișnuită este *atzo joan nintzen*.
 
-## Combinarea cu prezentul obișnuit
+## Combinarea cu prezentul habitual
 
 Acest lucru este esențial: cele două sisteme coexistă și deseori se amestecă în aceeași conversație.
 

@@ -83,7 +83,7 @@ exercises:
     es: ensinoumo
 ---
 
-O **NOR-NORI-NORK** é o verbo de **tres argumentos**: alguén (NORK) fai algo (NOR) **a alguén** (NORI). En galego corresponde ás construcións con dous pronomes — *dóucho*, *díxenllo*, *ensinoumo*.
+O **NOR-NORI-NORK** é o verbo de **tres argumentos**: alguén (NORK) fai algo (NOR) **a alguén** (NORI). En galego corresponde ás construcións con dous pronomes — *doucho*, *díxenllo*, *ensinoumo*.
 
 É o verbo máis complexo do éuscaro, pero en A2 chégache con dominar os **patróns máis usados**.
 

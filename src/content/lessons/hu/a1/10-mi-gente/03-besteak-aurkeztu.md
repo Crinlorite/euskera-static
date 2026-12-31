@@ -83,7 +83,7 @@ Eddig megtanultál magadról (*Ni X naiz*) és a beszélgetőtársadról (*Zu X 
 
 ## A mutató névmások
 
-Baszkul a közelségnek három szintje van, három mutató névmással. Állandóan használni fogod őket, amikor bemutatsz valakit.
+A baszkban a közelségnek három szintje van, három mutató névmással. Állandóan használni fogod őket, amikor bemutatsz valakit.
 
 | Mutató névmás | Távolság | Magyar |
 |---|---|---|

@@ -124,7 +124,7 @@ O **caso NORA** (tamén chamado *adlativo*) marca **o destino** dun movemento: c
 |---|---|
 | ***Nora* zoaz?** | A onde vas? |
 | ***Nora* doa?** | A onde vai? |
-| ***Nora* goaz?** | A onde vamos? |
+| ***Nora* goaz?** | A onde imos? |
 | ***Nora* doaz?** | A onde van? |
 
 ## O sufixo: -ra
@@ -176,7 +176,7 @@ Para preguntar **a que** vas (con que obxectivo), úsase **Zertara zoaz?** e res
 >
 > — *Klasera, noski! Euskara ikastera.* — A clase, claro. A aprender éuscaro.
 >
-> — *Eta gero?* — E logo?
+> — *Eta gero?* — E despois?
 >
 > — *Tabernara goaz lagunekin pote bat hartzera.* — Imos ao bar cos amigos a tomar algo.
 

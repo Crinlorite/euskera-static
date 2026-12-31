@@ -99,15 +99,15 @@ Cierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar �
 >
 > ***Nora joan zineten**?* — T'an fuérez?
 >
-> ***Zenbat egun** egon zineten?* — Cuántos días i estiéz?
+> ***Zenbat egun** egon zineten?* — Cuántos días i estiez?
 >
-> ***Zer ikusi zenuten**?* — Qué viéz?
+> ***Zer ikusi zenuten**?* — Qué viez?
 >
 > ***Eguraldi ona** egin zuen?* — Fació buen orache?
 
 ## O relato: a estructura que funciona
 
-**Cuán + an + qué faciéz + una anecdota + o veredicto.**
+**Cuan + an + qué faciez + una anecdota + o veredicto.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
@@ -118,9 +118,9 @@ Para cuenta en a mezcla de tiempos, que ya controlas: *joan ginen* (puntual) + *
 | Aragonés | Basco |
 |---|---|
 | Lo pasemos chenial | *Primeran pasatu genuen* |
-| Valió la pena | *Merezi izan zuen* |
+| Valió a pena | *Merezi izan zuen* |
 | Tornaremos, seguro | *Itzuliko gara, seguru* |
-| No me prestó brenca | *Ez zitzaidan batere gustatu* |
+| No me cuacó brenca | *Ez zitzaidan batere gustatu* |
 | Masiada chent | *Jende gehiegi* |
 | A proxima vegada, con tu | *Hurrengoan, zurekin* |
 

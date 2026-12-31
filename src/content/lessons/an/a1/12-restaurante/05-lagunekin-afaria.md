@@ -103,7 +103,7 @@ Ya tiens todas as piezas: tipos de restaurant, menú, demandar, pagar. Imos a in
 
 > — *Aizue, ostiralean afaltzera joango gara?* — Escuita, imos a cenar o viernes?
 >
-> — *Bai, ideia ona!* — ¡Sí, buena ideya!
+> — *Bai, ideia ona!* — ¡Sí, buena idea!
 >
 > — *Nik ezin dut ostiralean. Larunbatean ondo?* — Yo no puedo o viernes. O sabado bien?
 >

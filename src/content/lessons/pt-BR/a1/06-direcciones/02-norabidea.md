@@ -113,7 +113,7 @@ Em basco, o imperativo afirmativo dos verbos de movimento é muito direto:
 
 | Forma | Verbo base | Sentido |
 |---|---|---|
-| **Jo** | jo | bate / dirige (jo ezkerrera = vire à esquerda) |
+| **Jo** | jo | bata / dirija-se (jo ezkerrera = vire à esquerda) |
 | **Segi** / **Jarraitu** | segitu / jarraitu | siga, continue |
 | **Hartu** | hartu | pegue (hartu kale hau = pegue esta rua) |
 | **Igo** | igo | suba |

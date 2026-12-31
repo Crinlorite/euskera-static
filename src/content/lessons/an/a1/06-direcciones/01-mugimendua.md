@@ -128,14 +128,14 @@ Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y
 
 > A pregunta clau: ***Nora zoaz?*** — T'an vas? La treballaremos en a lección 03.
 
-## Etorri — vinir
+## Etorri — venir
 
 | Persona | Forma | Aragonés |
 |---|---|---|
 | ni | **nator** | viengo |
 | zu | **zatoz** | viens |
 | hura | **dator** | vien |
-| gu | **gatoz** | vinimos |
+| gu | **gatoz** | venimos |
 | zuek | **zatozte** | veniz |
 | haiek | **datoz** | vienen |
 
@@ -166,7 +166,7 @@ Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y
 
 ## Por qué son importants as formas sinteticas
 
-En basco, a mayoría d'os verbos se conchugan con un **auxiliar**: *jan dut* (he minchau), *ikusi dut* (he visto). Pero bels verbos muito frecuents — entre éls **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tienen una conchugación propia "compacta" (*sintetica*) que se fa servir en present. Como amaneixen a embute, ye mas fácil memorizar as seis formas que no fer mil caragols.
+En basco, a mayoría d'os verbos se conchugan con un **auxiliar**: *jan dut* (he minchau), *ikusi dut* (he visto). Pero bels verbos muito frecuents — entre éls **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tienen una conchugación propia "compacta" (*sintetica*) que se fa servir en present. Como amaneixen a embute, ye más fácil memorizar as seis formas que no fer mil caragols.
 
 ## Mini-conversación
 

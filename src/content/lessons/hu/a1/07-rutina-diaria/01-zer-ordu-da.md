@@ -121,7 +121,7 @@ Az időt a **Zer ordu da?** ("hány óra van?") kérdéssel kérdezzük.
 ## Miért különleges az egy és a két óra
 
 - Az **ordu bata** (egy óra) **egyes számú**, ezért a **da** alakkal áll: *Ordu bata da*.
-- Az **ordu biak** (két óra) elé szintén odakerül az *ordu* szó: a puszta *biak* azt is jelenti, hogy "mindkettő / a kettő". Ez a szokásos alak a sztenderd baszkban (*batua*), bár a puszta *biak* is elfogadott. Háromtól kezdve már nem tesszük ki az *ordu* szót: *hirurak*, *laurak*, *bostak*… (nem *hiru orduak*).
+- Az **ordu biak** (két óra) elején szintén ott áll az *ordu* szó: a puszta *biak* azt is jelenti, hogy "mindkettő / a kettő". Ez a szokásos alak a sztenderd baszkban (*batua*), bár a puszta *biak* is elfogadott. Háromtól kezdve már nem tesszük ki az *ordu* szót: *hirurak*, *laurak*, *bostak*… (nem *hiru orduak*).
 
 ## Az `-ak` toldalék
 

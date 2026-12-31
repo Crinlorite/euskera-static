@@ -127,7 +127,7 @@ Remember this suffix from A1 — it's productive for trades:
 | I work in an office | *Bulego batean lan egiten dut* |
 | I'm self-employed | *Autonomoa naiz* |
 | I'm unemployed | *Langabezian nago* |
-| I'm on leave | *Bajan nago* |
+| I'm on sick leave | *Bajan nago* |
 | I have a permanent contract | *Kontratu mugagabea daukat* |
 | I have a temporary contract | *Kontratu mugatua daukat* |
 | I work in shifts | *Txandaka egiten dut lan* |

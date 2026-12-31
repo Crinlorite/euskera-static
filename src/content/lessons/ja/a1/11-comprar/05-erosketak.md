@@ -126,29 +126,29 @@ exercises:
 
 ## 果物屋さんでのミニ会話
 
-> **店員:** *Egun on! Zer nahi duzu?*
+> **店員：** *Egun on! Zer nahi duzu?*
 >
-> **客:** *Egun on! Kilo bat sagar eta hiru banana, mesedez.*
+> **客：** *Egun on! Kilo bat sagar eta hiru banana, mesedez.*
 >
-> **店:** *Bai, hemen daukazu. Besterik?*
+> **店：** *Bai, hemen daukazu. Besterik?*
 >
-> **客:** *Bai, kilo erdi tomate ere bai.*
+> **客：** *Bai, kilo erdi tomate ere bai.*
 >
-> **店:** *Tori, hemen duzu.*
+> **店：** *Tori, hemen duzu.*
 >
-> **客:** *Zenbat da dena?*
+> **客：** *Zenbat da dena?*
 >
-> **店:** *Bost euro eta hogei zentimo.*
+> **店：** *Bost euro eta hogei zentimo.*
 >
-> **客:** *Tori! Eskerrik asko!*
+> **客：** *Tori! Eskerrik asko!*
 >
-> **店:** *Zuri! Agur!*
+> **店：** *Zuri! Agur!*
 
 ## 復習のために
 
-1. **数量 + 商品:** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
-2. **丁寧に頼む:** *Jarriko al didazu...?* / *Eman..., mesedez*.
-3. **買い物を終える:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
-4. **商品についての否定:** *Ez dago ...rik* (部分格を使って)。
+1. **数量 + 商品：** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
+2. **丁寧に頼む：** *Jarriko al didazu...?* / *Eman..., mesedez*.
+3. **買い物を終える：** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
+4. **商品についての否定：** *Ez dago ...rik* (部分格を使って)。
 
-> **文化メモ:** 多くの家庭では、「その日の」買い物を近所のお店 (fruta-denda, harategia) で行い、パック詰めされた商品だけをスーパーマーケットで買います。このような買い物の仕方を組み合わせるのはごく一般的で、特に土曜の朝にはどの町でもその光景が見られます。
+> **文化メモ：** 多くの家庭では、「その日の」買い物を近所のお店 (fruta-denda, harategia) で行い、パック詰めされた商品だけをスーパーマーケットで買います。このような買い物の仕方を組み合わせるのはごく一般的で、特に土曜の朝にはどの町でもその光景が見られます。

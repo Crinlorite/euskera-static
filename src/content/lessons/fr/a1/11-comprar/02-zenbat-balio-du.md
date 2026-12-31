@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Hemen daukazu kanbioa', es: 'Voici votre monnaie' }
 ---
 
-Pour faire les courses, il faut savoir demander le prix et comprendre la réponse. En basque, il y a deux questions de base, selon si vous regardez un produit sur l'étal ou si vous voulez déjà payer.
+Pour faire les courses, il faut savoir demander le prix et comprendre la réponse. En basque, il y a deux questions de base, selon que tu regardes un produit sur l'étal ou que tu veux déjà payer.
 
 ## Les deux questions clés
 
@@ -105,9 +105,9 @@ Il y a deux structures fréquentes :
 - **Kiloa X eurotan dago** — Le kilo est à X euros.
    - *Kiloa hamar eurotan dago.* → Le kilo est à 10 euros.
 
-> *Eurotan* signifie « en euros » (inessif) ; on dit aussi *euroan* : *Kiloa hamar euroan dago*. Dans la langue de tous les jours, il est aussi très courant d'entendre simplement « *Hamar euro* » sans verbe, comme en français.
+> *Eurotan* signifie « en euros » (locatif) ; on dit aussi *euroan* : *Kiloa hamar euroan dago*. Dans la langue de tous les jours, il est aussi très courant d'entendre simplement « *Hamar euro* » sans verbe, comme en français.
 
-## Si vous trouvez ça cher ou bon marché
+## Si tu trouves ça cher ou bon marché
 
 - **Garestia da** — C'est cher.
 - **Merkea da** — C'est bon marché.
@@ -121,4 +121,4 @@ Il y a deux structures fréquentes :
 - **Txartelaz ordain dezaket?** — Je peux payer par carte ?
 - **Hemen daukazu kanbioa.** — Voici votre monnaie.
 
-> **Note culturelle :** dans de nombreuses petites boutiques de quartier, le paiement en espèces reste la norme, donc *txartelaz ordain dezaket?* est une question utile lorsque vous y entrez pour la première fois.
+> **Note culturelle :** dans de nombreuses petites boutiques de quartier, le paiement en espèces reste la norme, donc *txartelaz ordain dezaket?* est une question utile lorsque tu y entres pour la première fois.

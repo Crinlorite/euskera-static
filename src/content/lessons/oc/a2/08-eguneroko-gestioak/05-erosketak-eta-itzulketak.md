@@ -87,7 +87,7 @@ exercises:
     es: A un defècte
 ---
 
-Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: emprovar-te ròba, baralhar-te damb es talhes e —eth cap finau— **escambiar o tornar** sense suar. Damb dus vielhi amics trabalhadors: er *-egi* (tròp) e eth NOR-NORI (*geratzen zait*).
+Crompar ne sabies ja der A1. Aguesta leçon ei eth **nivèu 2 de botiga**: emprovar-te ròba, baralhar-te damb es talhes e —eth cap finau— **escambiar o tornar** sense sudar. Damb dus vielhi amics trabalhadors: er *-egi* (tròp) e eth NOR-NORI (*geratzen zait*).
 
 ## En emprovador
 
@@ -110,14 +110,14 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait* — NOR-NORI pur: era peça de ròba (NOR) me va A JO (NORI). En plurau: *geratzen zaizkit* (me van).
+*Geratzen zait* — NOR-NORI pur: era pèça de ròba (NOR) me va A JO (NORI). En plurau: *geratzen zaizkit* (me van).
 
 ## Escambiar e tornar
 
 | Aranés | Basc |
 |---|---|
-| Lo vòi escambiar | *Aldatu nahi dut* |
-| Lo vòi tornar | *Itzuli nahi dut* |
+| Lo voi escambiar | *Aldatu nahi dut* |
+| Lo voi tornar | *Itzuli nahi dut* |
 | Me tornaratz es sòs? | *Dirua itzuliko didazue?* |
 | Eth tiquet | *tiketa* |
 | A un defècte | *Akats bat dauka* |
@@ -136,13 +136,13 @@ Comprar ne sabíes ja deth A1. Aguesta leccion ei eth **nivèu 2 de botiga**: em
 
 Fixa-te en NOR-NORI-NORK encadenat: *itzuliko didazue* (me'l tornaratz), *itzuliko dizugu* (te'l tornaram). Era unitat 03 foncionant ena vida reau.
 
-## Rebaishes e prètzi (repas damb shispa)
+## Rebaishes e prètzi (repàs damb beluga)
 
 > ***Merkealdia** dago: dena **% 50ean**!* — I a rebaishes: tot ath 50 %!
 >
-> *Deskontuarekin, **19,95 euro** bakarrik.* — Damb eth descompte, sonque 19,95 €.
+> *Deskontuarekin, **19,95 euro** bakarrik.* — Damb eth descompde, sonque 19,95 €.
 >
-> *Bi erosita, **hirugarrena doan**.* — En comprar-ne dus, eth tresau de franc.
+> *Bi erosita, **hirugarrena doan**.* — En crompar-ne dus, eth tresau de franc.
 
 ## Eth resumit de pòcha
 

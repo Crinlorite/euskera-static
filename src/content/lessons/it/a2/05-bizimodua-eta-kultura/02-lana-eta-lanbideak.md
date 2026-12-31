@@ -100,7 +100,7 @@ Il livello A1 copriva le professioni classiche (*medikua, ikaslea, irakaslea, su
 | Commerciante | *merkataria* |
 | Autista | *gidaria* |
 | Pompiere/a | *suhiltzailea* |
-| Funzionario/a pubblico/a | *funtzionarioa* |
+| Dipendente pubblico/a | *funtzionarioa* |
 | Ausiliario/a | *laguntzailea* |
 | Commesso/a | *saltzailea* |
 | Muratore | *igeltseroa* |
@@ -125,7 +125,7 @@ Ricorda questo suffisso dal livello A1 — produttivo nei mestieri:
 |---|---|
 | Che lavoro fai? | *Zertan egiten duzu lan?* |
 | Lavoro in un ufficio | *Bulego batean lan egiten dut* |
-| Sono autonomo/a | *Autonomoa naiz* |
+| Lavoro in proprio | *Autonomoa naiz* |
 | Sono disoccupato/a | *Langabezian nago* |
 | Sono in malattia | *Bajan nago* |
 | Ho un contratto a tempo indeterminato | *Kontratu mugagabea daukat* |

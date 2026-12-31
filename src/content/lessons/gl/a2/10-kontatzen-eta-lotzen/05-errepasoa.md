@@ -137,16 +137,16 @@ exercises:
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noraino iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
-Entendéchelo enteiro? Iso, exactamente, é ter un A2.
+Entendíchelo enteiro? Iso, exactamente, é ter un A2.
 
 ## A autoavaliación honesta
 
 Podes dicir que dominas o A2 se sabes facer isto sen mirar:
 
-1. ✅ Contar **que fixeches** a finde pasada (3 frases en pasado).
+1. ✅ Contar **que fixeches** a fin de semana pasada (3 frases en pasado).
 2. ✅ Contar **que farás** a próxima (3 frases en futuro).
 3. ✅ Pedir algo nunha tenda **e devolvelo** ao día seguinte.
-4. ✅ Deixar un **recado telefónico**: quen es, que queres, que che chamen.
+4. ✅ Deixar un **recado telefónico**: quen es, que queres, que te chamen.
 5. ✅ Contar **a túa vida** en seis frases (pasado → presente → plans).
 6. ✅ Queixarte do **tempo** con coñecemento de causa. ☔
 

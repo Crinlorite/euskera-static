@@ -68,9 +68,9 @@ exercises:
   - { eu: 'Gu ez gara ikasleak', es: 'Nosati non èm estudiants' }
 ---
 
-En basc estandard (*euskara batua*) i a sèt pronoms personaus:
+En basc estandard (*euskara batua*) i a sèt pronòms personaus:
 
-| Pronom | Qui | Vèrb "izan" (NOR) |
+| Pronòm | Qui | Vèrb "izan" (NOR) |
 |---|---|---|
 | **ni** | jo | naiz |
 | **hi** | tu (informau/familiar) | haiz |
@@ -80,14 +80,14 @@ En basc estandard (*euskara batua*) i a sèt pronoms personaus:
 | **zuek** | vosati, vosates | zarete |
 | **haiek** | eri, eres | dira |
 
-> Non existís distincion de genre: *hura* servís entà eth e era; *haiek* entà eri e eres. **Bera** ei ua varianta fòrça frequenta de *hura* ena parla quotidiana.
+> Non existís distincion de genre: *hura* servís entà eth e era; *haiek* entà eri e eres. **Bera** ei ua varianta fòrça freqüenta de *hura* ena parla quotidiana.
 
 ## Hi vs zu (important)
 
 En basc i a dues formes de "tu":
 
-- **zu** → tu estandard. Ei çò que s'emplegue en classa, damb desconeishuts, damb companhs de trabalh, damb tot eth món en quinsevolh registre neutre. **En A1 emplega tostemp `zu`.**
-- **hi** → tu intim (*hitano*). Sonque entre amics pròplèus, familha, o en bèri pòbles coma registre abituau. A era sua pròpria conjugacion (`haiz`, `duk`/`dun` damb marca de genre der interlocutor). Non la trabalham en A1.
+- **zu** → tu estandard. Ei çò que s'emplegue en classa, damb desconeishuts, damb companhs de trabalh, damb tot eth mon en quinsevolh registre neutre. **En A1 emplega tostemp `zu`.**
+- **hi** → tu intim (*hitano*). Sonque entre amics pròplèus, familha, o en bèri pòbles coma registre abituau. A era sua pròpria conjugason (`haiz`, `duk`/`dun` damb marca de genre der interlocutor). Non la trabalham en A1.
 
 Se dobtes, **emplega `zu`** — foncione tostemp.
 
@@ -97,13 +97,13 @@ Entà negar, se met **ez** deuant deth vèrb:
 
 - *Ni ez naiz Egoitz.* — Jo non sò Egoitz.
 - *Hau ez da nire kalea.* — Aguesta non ei era mia carrèra.
-- *Gu ez gara ikasleak.* — Nosati non sèm estudiants.
+- *Gu ez gara ikasleak.* — Nosati non èm estudiants.
 
-## Patron complet
+## Patron complèt
 
 - **Ni** ikaslea **naiz**. — Jo sò estudiant.
 - **Zu** irakaslea **zara**. — Tu ès professor/a.
 - **Hura** medikua **da**. — Eth/era ei mètge.
-- **Gu** lagunak **gara**. — Nosati sèm amics.
+- **Gu** lagunak **gara**. — Nosati èm amics.
 - **Zuek** anaiak **zarete**. — Vosati ètz frairs.
 - **Haiek** umeak **dira**. — Eri son mainatges.

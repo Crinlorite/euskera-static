@@ -85,7 +85,7 @@ Por tanto:
 >
 > Tanto Egoitz como Maialen dicen: *"Nire anaia Hodei da."* (O mío chirmán ye Hodei.)
 >
-> O que cuenta ye de qui ye chirmana, no qui charra: d'a chirmana d'Egoitz toz dicen *arreba*; d'a de Maialen, *ahizpa*.
+> O que cuenta ye de quí ye chirmana, no quí charra: d'a chirmana d'Egoitz toz dicen *arreba*; d'a de Maialen, *ahizpa*.
 
 Isto reflexa una distinción muito antiga d'o basco. No tien equivalent dreito en aragonés y s'aprende con l'uso. Si t'enganyas a o prencipio, no pasa cosa — toz t'entenderán.
 

@@ -174,7 +174,7 @@ Una fórmula molt productiva:
 
 > *Hain* serveix per a "tan" (= així de). Combinat amb *ez* funciona per suavitzar comparacions.
 
-## Mini-diàleg
+## Minidiàleg
 
 > *— Anboto, etxe berria zer moduz?*
 >

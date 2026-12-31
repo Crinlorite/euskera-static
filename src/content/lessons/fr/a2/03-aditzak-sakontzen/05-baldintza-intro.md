@@ -210,4 +210,4 @@ Le "j'achèter**ais** / j'irais / je serais" se forme avec **-ko/-go** (la même
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Note pédagogique :** la *baldintza* est l'un des points où le niveau A2 t'ouvre la porte du B1. Au niveau A2 officiel, il suffit de la **reconnaître** et de produire des phrases simples du type *banintz... -ko nuke*. La conjugaison complète du conditionnel est travaillée en B1.
+> **Note pédagogique :** la *baldintza* est l'un des points où le niveau A2 t'ouvre la porte du niveau B1. Au niveau A2 officiel, il suffit de la **reconnaître** et de produire des phrases simples du type *banintz... -ko nuke*. La conjugaison complète du conditionnel est travaillée en B1.

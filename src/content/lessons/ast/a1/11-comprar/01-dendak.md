@@ -84,7 +84,7 @@ exercises:
     es: llibrería
 ---
 
-Cuando vas facer la compra n'Euskal Herria, cada productu suel tener la so tienda especializada, sobremanera nos pueblos y barrios. Aprender los nomes ayúdate a movete y tamién a entender los cartelos.
+Cuando vas facer la compra n'Euskal Herria, cada productu suel tener la so tienda especializada, sobre manera nos pueblos y barrios. Deprender los nomes ayúdate a movete y tamién a entender los cartelos.
 
 ## Tiendes de comida
 

@@ -97,7 +97,7 @@ exercises:
     es: jó
 ---
 
-A bárban rendelés az egyik leghasznosabb dolog, amit baszkul el tudsz majd mondani. Az alapformula nagyon egyszerű: amit kérsz + **bat** (egy) + **mesedez** (kérem). Ennyi.
+A bárban való rendelés az egyik leghasznosabb dolog, amit baszkul el tudsz majd mondani. Az alapformula nagyon egyszerű: amit kérsz + **bat** (egy) + **mesedez** (kérem). Ennyi.
 
 ## A minimális formula
 

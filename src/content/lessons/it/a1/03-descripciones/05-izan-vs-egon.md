@@ -91,7 +91,7 @@ exercises:
     es: sta bene (stato)
 ---
 
-Questa è probabilmente la distinzione più scivolosa del livello A1 in basco. Ricorda un po' «essere» e «stare» in italiano, ma con due differenze importanti: **(1) gli aggettivi cambiano forma** e **(2) alcune parole si usano solo con uno dei due verbi**.
+Questa è probabilmente la distinzione più scivolosa del livello A1 in basco. Ricorda un po' "essere" e "stare" in italiano, ma con due differenze importanti: **(1) gli aggettivi cambiano forma** e **(2) alcune parole si usano solo con uno dei due verbi**.
 
 ## La regola in una riga
 

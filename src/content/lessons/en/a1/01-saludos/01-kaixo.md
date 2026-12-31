@@ -101,7 +101,7 @@ In Basque, greetings change depending on the time of day. The universal and most
 | Morning, until noon | *Egun on* | Good morning |
 | Midday / lunchtime | *Eguerdi on* | Good midday |
 | Afternoon, after lunch | *Arratsalde on* | Good afternoon |
-| Night and nighttime farewell | *Gabon* | Good night |
+| Evening, night and nighttime farewell | *Gabon* | Good evening / Good night |
 | Any time | *Kaixo* / *Hepa* / *Aupa* | Hello |
 
 `On` means "good", and it appears in many greetings: *egun on* is literally "good day".

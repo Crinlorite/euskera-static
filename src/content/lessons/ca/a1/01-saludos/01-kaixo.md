@@ -112,7 +112,7 @@ Quan veus algú que feia temps que no veies, la salutació natural és **Aspaldi
 
 ## Comiats
 
-El comiat més universal és **Agur**, equivalent a "adéu". També són freqüents:
+El comiat més universal és **Agur**, equivalent a "adeu". També són freqüents:
 
 - **Gero arte** — fins després
 - **Bihar arte** — fins demà

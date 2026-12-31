@@ -88,11 +88,11 @@ exercises:
 
 En o basco, pa contar lo que has feito fa poco —sobre tot hue— s'emplega o **orainaldi burutua** (literalment "present perfecto"), que equivale a o *he minchau / he iu* de l'aragonés. Ye lo que se conoixe como **pasau recient**.
 
-## A formula ye bien simpla
+## A formula ye bien simple
 
 > **Partizipioa + auxiliar (izan u ukan)**
 
-Comparada con l'aspecto habitual que viés en a unidat anterior, lo unico que cambia ye que o verbo va **sin -tzen / -ten**:
+Comparada con l'aspecto habitual que viés en a unidat anterior, lo unico que cambea ye que o verbo va **sin -tzen / -ten**:
 
 | Habitual | Pasau recient | Aragonés |
 |---|---|---|
@@ -107,7 +107,7 @@ Comparada con l'aspecto habitual que viés en a unidat anterior, lo unico que ca
 > - *Egunero euskaltegira **joaten naiz**.* — Cada día voi a l'euskaltegi.
 > - *Gaur goizean euskaltegira **joan naiz**.* — Iste maitín he iu a l'euskaltegi.
 
-## A pregunta mas natural
+## A pregunta más natural
 
 > *— **Zer egin duzu gaur?*** — ¿Qué has feito hue?
 >
@@ -122,7 +122,7 @@ Fixa-te en as dos formas: **lan egin dut** (con *dut* porque "treballar" leva ob
 | Pronombre | Auxiliar | Eixemplo |
 |---|---|---|
 | ni (yo) | naiz | *joan **naiz*** (he iu) |
-| zu (tú) | zara | *etorri **zara*** (has veniu) |
+| zu (tu) | zara | *etorri **zara*** (has veniu) |
 | hura (él/ella) | da | *esnatu **da*** (s'ha dispertau) |
 | gu (nusatros) | gara | *joan **gara*** (hemos iu) |
 | zuek (vusatros) | zarete | *etorri **zarete*** (hez veniu) |
@@ -133,7 +133,7 @@ Fixa-te en as dos formas: **lan egin dut** (con *dut* porque "treballar" leva ob
 | Pronombre | Auxiliar | Eixemplo |
 |---|---|---|
 | nik (yo) | dut | *jan **dut*** (he minchau) |
-| zuk (tú) | duzu | *ikusi **duzu*** (has visto) |
+| zuk (tu) | duzu | *ikusi **duzu*** (has visto) |
 | hark (él/ella) | du | *erosi **du*** (ha mercau) |
 | guk (nusatros) | dugu | *egin **dugu*** (hemos feito) |
 | zuek (vusatros) | duzue | *jan **duzue*** (hez minchau) |

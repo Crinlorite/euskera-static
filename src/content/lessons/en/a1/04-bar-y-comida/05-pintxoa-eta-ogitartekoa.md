@@ -135,7 +135,7 @@ The formula is: **descriptor + format + bat (mesedez)**. The descriptor (the fil
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — I'll have a combo plate: eggs, chorizo, and french fries.
 >
-> — *Bale, hiru eskaera dira.* — OK, that's three orders.
+> — *Bale, hiru eskaera dira.* — Okay, that's three orders.
 
 ## Paying
 

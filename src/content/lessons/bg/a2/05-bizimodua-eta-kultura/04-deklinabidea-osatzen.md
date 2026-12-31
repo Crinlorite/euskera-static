@@ -158,7 +158,7 @@ exercises:
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Защо го направи? — Заради теб.
 
-> **Бележка:** различавай *-gatik* (причина: "заради", "по вина на") от *-rentzat* (получател: "за"). На български също са различни думи: *zuregatik egin dut* = направил съм го **заради** теб; *zuretzat egin dut* = направил съм го **за** теб.
+> **Бележка:** различавай *-gatik* (причина: "заради", "по вина на") от *-rentzat* (получател: "за"). На български също са различни думи: *zuregatik egin dut* = направих го **заради** теб; *zuretzat egin dut* = направих го **за** теб.
 
 ## NONGO / NOIZKO — откъде / откога (като определение)
 
@@ -217,7 +217,7 @@ exercises:
 | NONGO | откъде (опр.)? | -ko | *etxeko* |
 | NORENTZAT | за кого? | -arentzat | *etxearentzat* |
 | NORAINO | докъде? | -raino | *etxeraino* |
-| NORANTZ | накъде? | -rantz | *etxerantz* |
+| NORANTZ | накъде? (посока) | -rantz | *etxerantz* |
 | NORENGATIK | заради кого? | -arengatik | *etxearengatik* |
 | ZEREZ / ZERTAZ | инструментал | -z | *etxez* |
 | -RIK | партитив (отрицание) | -rik | *etxerik (ez dago)* |

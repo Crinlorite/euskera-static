@@ -97,7 +97,7 @@ exercises:
     es: Jó étvágyat!
 ---
 
-Már minden darab megvan: az étterem típusai, az étlap, a rendelés, a fizetés. Rakjuk össze őket egy baráti vacsorában: a találkozó megszervezése, a rendelés és az este lezárása.
+Már minden darab megvan: az éttermek típusai, az étlap, a rendelés, a fizetés. Rakjuk össze őket egy baráti vacsorában: a találkozó megszervezése, a rendelés és az este lezárása.
 
 ## 1. Megbeszélni egy vacsorát
 

@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Non nago?', es: 'Où suis-je ?' }
 ---
 
-Vous connaissez déjà le suffixe **`-(e)n`** de la leçon « Où habites-tu ? » (*Bilbon bizi naiz*). Ici, nous l'appliquons au quartier : où se trouve chaque chose.
+Tu connais déjà le suffixe **`-(e)n`** de la leçon « Où habites-tu ? » (*Bilbon bizi naiz*). Ici, nous l'appliquons au quartier : où se trouve chaque chose.
 
 ## La question : Non dago…?
 
@@ -113,7 +113,7 @@ Pour demander **où est... ?**, on utilise :
 - **Non zaude?** — Où es-tu ?
 - **Non nago?** — Où suis-je ?
 
-Le verbe est **egon** (« être », pour la localisation), que vous avez déjà vu dans les salutations. Rappelez-vous les formes :
+Le verbe est **egon** (« être », pour la localisation), que tu as déjà vu dans les salutations. Rappelle-toi les formes :
 
 | Personne | Forme |
 |---|---|
@@ -126,7 +126,7 @@ Le verbe est **egon** (« être », pour la localisation), que vous avez déjà 
 
 ## La réponse : lieu + `-(e)an` + dago
 
-Pour dire **où se trouve** quelque chose, ajoutez le suffixe **`-(e)an`** au lieu :
+Pour dire **où se trouve** quelque chose, ajoute le suffixe **`-(e)an`** au lieu :
 
 | Terminaison du lieu | Modèle | Exemple |
 |---|---|---|
@@ -153,4 +153,4 @@ Pour dire **où se trouve** quelque chose, ajoutez le suffixe **`-(e)an`** au li
 >
 > — *Eskerrik asko!*
 
-> **Astuce :** *non* = « où » en basque. Toute réponse à *non...?* contient un nom avec le suffixe `-(e)an` ou un adverbe de lieu (*hemen*, *hor*, *han* — vous les verrez dans la prochaine leçon).
+> **Astuce :** *non* = « où » en basque. Toute réponse à *non...?* contient un nom avec le suffixe `-(e)an` ou un adverbe de lieu (*hemen*, *hor*, *han* — tu les verras dans la prochaine leçon).

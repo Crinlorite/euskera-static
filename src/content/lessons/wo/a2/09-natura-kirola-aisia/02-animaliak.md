@@ -134,14 +134,14 @@ Jóge melosuuf ba ñi fa dëkk: **rab yi** — yi ci kër, yi ci këru tool, ak 
 
 > *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Ci tund gis nanu benn sangliyee — te sangliyee bi di nu xool. Ñépp noppi!
 >
-> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Ci Pirineos urs yi ñëw nañu, tuuti waaye fi lañu.
+> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Ci Pirineos urs yi dellusi nañu, tuuti waaye fi lañu.
 
 ## Wax sa rab
 
 > ***Animaliarik baduzu**?* — Am nga rab?
 >
-> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Waaw, am naa benn xaj. Yóbbu naa ko ci tund bés bu ne.
+> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Waaw, am naa benn xaj. Dama koy yóbbu ci tund bés bu ne.
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Muus mi deful dara… te ba tey, lépp moom la. 😄
 
-> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atarian* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gën a xel renaar)… Ak ay sant, ni Otxoa (lup). Rab yi fi lañu yàgg, itam ci tur yi.
+> **Kàddu:** rab yi fees nañu euskera bépp: *Otsoa aipatu eta otsoa atarian* (bu ñu waxee lup, lup ci bunt = bu ñu waxee kenn, mu feeñ), *azeria baino azkarragoa* (gën a am xel renaar)… Ak ay sant, ni Otxoa (lup). Rab yi fi lañu yàgg, itam ci tur yi.

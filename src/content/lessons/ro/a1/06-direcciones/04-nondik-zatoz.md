@@ -148,7 +148,7 @@ Se adaugă la locul de origine. Tiparul se adaptează în funcție de terminați
 
 ## NORA și NONDIK împreună: nondik nora?
 
-Este foarte frecvent să le combini pe ambele într-o singură frază: **"de unde încotro"**.
+Este foarte frecvent să le combini pe ambele într-o singură propoziție: **"de unde încotro"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Avionul merge din Bilbao la Madrid.
 - **Autobusa Iruñetik Tuterara doa.** — Autobuzul merge din Pamplona la Tudela.
@@ -190,4 +190,4 @@ Cele trei distanțe au și ele forma lor NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Și eu merg la supermarket! Hai să mergem împreună.
 
-> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` (la numele de loc terminate în -n sau -l se admite și `-dik`: *Madrildik*). Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, l-ai stăpânit.
+> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` (la numele de loc terminate în -n sau -l se admite și `-dik`: *Madrildik*). Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, le stăpânești.

@@ -89,7 +89,7 @@ exercises:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> يوم الاثنين سأذهب إلى المجمع الرياضي. يوم الثلاثاء لدي درس لغة الباسك. يوم الأربعاء سيكون لدي اجتماع. يوم الخميس سأكون هادئًا. يوم الجمعة سنذهب لتناول العشاء مع الأصدقاء. في عطلة نهاية الأسبوع سنذهب إلى الجبل.
+> يوم الاثنين سأذهب إلى المجمع الرياضي. يوم الثلاثاء لدي درس لغة باسكية. يوم الأربعاء سيكون لدي اجتماع. يوم الخميس سأكون هادئًا. يوم الجمعة سنذهب لتناول العشاء مع الأصدقاء. في عطلة نهاية الأسبوع سنذهب إلى الجبل.
 
 ## قالب أساسي
 

@@ -94,7 +94,7 @@ Tre modi, tutti corretti:
 
 ## Il prezzo totale
 
-- **Zenbat da dena?** — Quant'è tutto?
+- **Zenbat da dena?** — Quant'è in tutto?
 - **Hamabost euro eta hogei zentimo.** — Quindici euro e venti centesimi.
 
 ## Pagare

@@ -100,9 +100,9 @@ Bevor wir über Pläne und Termine sprechen, wiederholen wir die Wochentage und 
 
 | Baskisch | Deutsch | Hinweis |
 |---|---|---|
-| *astelehena* | Montag | aste + lehen = "erster Tag der Woche" |
-| *asteartea* | Dienstag | aste + arte = "unter der Woche" |
-| *asteazkena* | Mittwoch | aste + azken = "letzter Tag der Arbeitswoche" (hist.) |
+| *astelehena* | Montag | aste + lehen = „erster Tag der Woche“ |
+| *asteartea* | Dienstag | aste + arte = „unter der Woche“ |
+| *asteazkena* | Mittwoch | aste + azken = „letzter Tag der Arbeitswoche“ (hist.) |
 | *osteguna* | Donnerstag | egun = Tag |
 | *ostirala* | Freitag | teilt die Wurzel *ortzi/osti-* (Himmel) mit *osteguna* |
 | *larunbata* | Samstag | larun + bata |
@@ -110,11 +110,11 @@ Bevor wir über Pläne und Termine sprechen, wiederholen wir die Wochentage und 
 
 > **Merkhilfe:** Das Wort **aste** (Woche) erscheint am Anfang der Arbeitstage. *Astelehen-, astearte-, asteazken-* zählen quasi den Anfang, die Mitte und das Ende der Woche laut auf.
 
-## Wie man "am Montag" sagt — Suffix `-(e)an`
+## Wie man „am Montag“ sagt — Suffix `-(e)an`
 
 Um ein Ereignis zu datieren, fügt man `-(e)an` an den Tag an:
 
-| Tag | "Am + Tag" |
+| Tag | „Am + Tag“ |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |
@@ -127,7 +127,7 @@ Um ein Ereignis zu datieren, fügt man `-(e)an` an den Tag an:
 - *Astelehenean lan egiten dut.* — Am Montag arbeite ich.
 - *Larunbatean afaltzera joango gara.* — Am Samstag gehen wir essen.
 
-## Wie man "jeden X" sagt — Suffix `-ero`
+## Wie man „jeden X“ sagt — Suffix `-ero`
 
 Für regelmäßige Häufigkeit:
 
@@ -155,4 +155,4 @@ Für regelmäßige Häufigkeit:
 - *Asteburu honetan mendira joango naiz.* — Dieses Wochenende gehe ich in die Berge.
 - *Asteburu pasa egitea gustatzen zait.* — Ich mache gerne Wochenendausflüge.
 
-> **Kultureller Hinweis:** Neben *igandea* wirst du oft *jaieguna* (Feiertag) sehen: Die Formel *igandeak eta jaiegunak* ist typisch für Fahrpläne von Bussen, Öffnungszeiten von Geschäften und auf Schildern der Stadtverwaltung.
+> **Kultureller Hinweis:** Neben *igandea* wirst du oft *jaieguna* (Feiertag) sehen: Die Formel *igandeak eta jaiegunak* ist typisch für Fahrpläne von Bussen, Öffnungszeiten von Geschäften und Schilder der Stadtverwaltung.

@@ -145,7 +145,7 @@ exercises:
 
 ## Как се пита
 
-> ***Zer eguraldi egiten du** zure herrian?* — Какво е времето във вашето село?
+> ***Zer eguraldi egiten du** zure herrian?* — Какво е времето в твоето село?
 >
 > ***Zer dio iragarpenak** biharko?* — Какво казва прогнозата за утре?
 >

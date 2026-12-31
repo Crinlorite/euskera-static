@@ -124,13 +124,13 @@ Esta lleición integra tolo del tema 9: les habitaciones, los muebles, les xeres
 
 ## Un párrafu modelu
 
-Equí tienes un testu cenciellu que describe una casa. Lléelu en voz alta y fíxate nos patrones.
+Equí tienes un testu cenciellu que describe una casa. Lléilu en voz alta y fíxate nos patrones.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
-## La to vez: describe la to casa
+## La to vez: describi la to casa
 
 Fai'l to propiu párrafu respondiendo nesti orde:
 
@@ -151,6 +151,6 @@ Fai'l to propiu párrafu respondiendo nesti orde:
 | *errenta* | renta / alquiler mensual |
 | *auzoa* | barriu |
 | *erdigunea* | centru (de la ciudá) |
-| *aldiriak* | extrarradiu / afueres |
+| *aldiriak* | estrarradiu / afueres |
 
 > **Conseyu:** cuando fales de la to casa en clase, nun intentes traducir cada detalle. Quédate con frases curties y bien feches. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ye meyor descripción qu'una frase llarga llena d'errores.

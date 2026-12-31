@@ -61,7 +61,7 @@ exercises:
   explanation: '"Osaba" = wujek; "izeba" to "ciocia".'
 ---
 
-Oprócz rodziców, rodzeństwa i dzieci, rodzina obejmuje również wujków, ciocie, kuzynów i powinowatych. Oto najczęściej używane słownictwo.
+Oprócz rodziców, rodzeństwa i dzieci rodzina obejmuje również wujków, ciocie, kuzynów i powinowatych. Oto najczęściej używane słownictwo.
 
 ## Wujkowie, ciocie i kuzyni
 

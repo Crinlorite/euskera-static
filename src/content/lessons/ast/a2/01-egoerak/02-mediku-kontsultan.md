@@ -70,7 +70,7 @@ exercises:
     es: Descansar
 ---
 
-Esta lleición ye un **simulacru completu de consulta médica**. Axunta'l vocabulariu de la lleición anterior con espresiones de tiempu (cada cuánto, enantes/dempués de) y fórmules frecuentes. La consulta ye ún de los contestos más preseos pa A2: apaez en cualquier exame oficial.
+Esta lleición ye un **simulacru completu de consulta médica**. Axunta'l vocabulariu de la lleición anterior con espresiones de tiempu (cada cuánto, enantes/dempués de) y fórmules frecuentes. La consulta ye ún de los contestos más útiles p'A2: apaez en cualquier esame oficial.
 
 ## Pidir cita
 

@@ -164,7 +164,7 @@ O padrão você já conhece das primeiras unidades:
 | *Non egiten duzu lan?* | Onde você trabalha? |
 | *Zer da bere lana?* | Qual é o trabalho dele(a)? |
 
-E para responder sobre si mesmo ou sobre outra pessoa:
+E para responder sobre você ou sobre outra pessoa:
 
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sou estudante, mas também trabalho como vendedor.
 - *Bera erizaina da, ospitalean lan egiten du.* — É enfermeiro(a), trabalha no hospital.

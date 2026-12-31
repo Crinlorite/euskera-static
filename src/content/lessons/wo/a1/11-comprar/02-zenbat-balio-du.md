@@ -98,7 +98,7 @@ Ngir jëndi, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaari l
 
 ## Tontu ak njëg
 
-Am na ñaari tëral yu bari:
+Am na ñaari tëral yu bare:
 
 - **X euro balio du** — X euro la jar.
    - *Botilak lau euro balio du.* → Butéel bi 4 euro la jar.
@@ -107,18 +107,18 @@ Am na ñaari tëral yu bari:
 
 > *Eurotan* mooy "ci euro" (inesif (inessif)); dees na wax itam *euroan*: *Kiloa hamar euroan dago*. Ci wax bu bés, dees na itam dégg "*Hamar euro*" rekk, te jëf amul, ni ci wolof "fukki euro" rekk.
 
-## Bu seer walla bu tuuti njëg
+## Bu seer walla bu yomb
 
 - **Garestia da** — Seer na.
-- **Merkea da** — Tuuti njëg la.
+- **Merkea da** — Yomb na.
 - **Hau garestia da!** — Lii seer na!
-- **Merkeak ere ez!** — Duñu tuuti njëg itam! (baat ak baat: "duñu tuuti njëg sax")
+- **Merkeak ere ez!** — Yombuñu itam! (baat ak baat: "yombuñu sax")
 
 ## Fey ak weccit
 
 - **Zenbat da dena?** — Ñaata la lépp?
-- **Tori!** — Jëlal! (bu ñuy jox xaalis, dafa bari)
+- **Tori!** — Jëlal! (bu ñuy jox xaalis, dafa bare)
 - **Txartelaz ordain dezaket?** — Ndax mën naa fey ak kart?
-- **Hemen daukazu kanbioa.** — Fii la weccit bi.
+- **Hemen daukazu kanbioa.** — Sa weccit a ngii.
 
-> **Kàddu ci aada:** ci bitik yu tuuti ci gox, fey ak xaalis bu loxo mooy li gën a bari, moom tax *txartelaz ordain dezaket?* di laaj bu am njariñ boo fa duggee guléet.
+> **Kàddu ci aada:** ci bitik yu tuuti ci gox, fey ak xaalis bu loxo mooy li gën a bare, moom tax *txartelaz ordain dezaket?* di laaj bu am njariñ boo fa duggee guléet.

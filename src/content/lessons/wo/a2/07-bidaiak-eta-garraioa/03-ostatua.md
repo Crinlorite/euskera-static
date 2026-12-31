@@ -93,7 +93,7 @@ exercises:
 
 Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxea* — loolu ci Euskal Herria la lool), njàng bii dafay wax résërwe bi, dugg ci otel, ak laaj yi ci dal bi.
 
-## Fan nga nelaw
+## Fan ngay nelaw
 
 | Wolof | Euskera |
 |---|---|
@@ -105,7 +105,7 @@ Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxe
 
 ## Résërwe bi
 
-> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Nanga def, bëgg naa def résërwe ngir diw-ayubés bu ñëw.
+> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Nanga def, bëgg naa def résërwe ngir wikën bu ñëw.
 >
 > ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Néegu ñaari nit, ngir ñaari guddi, ngir Yàlla.
 >
@@ -113,7 +113,7 @@ Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxe
 >
 > ***Zenbat da gaua**?* — Ñaata la guddi gi?
 
-Mbir bu njàng bii mooy **kas bu ngir -rako / -(e)tarako** (destinatif): *gau baterako* (ngir benn guddi), *astebururako* (ngir diw-ayubés). Gis nga ko ca A1 ak *norentzat* (ngir kan); lii mooy mbokk mu jege, ngir waxtu ak mbir.
+Mbir bu njàng bii mooy **kas bu ngir -rako / -(e)tarako** (destinatif): *gau baterako* (ngir benn guddi), *astebururako* (ngir wikën). Gis nga ko ca A1 ak *norentzat* (ngir kan); lii mooy mbokk mu jege, ngir waxtu ak mbir.
 
 ## Ci résepsiyoŋ bi
 
@@ -133,7 +133,7 @@ Mbir bu njàng bii mooy **kas bu ngir -rako / -(e)tarako** (destinatif): *gau ba
 
 | Wolof | Euskera |
 |---|---|
-| Ca ban waxtu war nañu bàyyi néeg bi? | *Zer ordutan utzi behar da gela?* |
+| Ca ban waxtu lañu war a bàyyi néeg bi? | *Zer ordutan utzi behar da gela?* |
 | Am na néeg yu féex? | *Gelarik badago libre?* |
 | Néeg bi am na gis bu rafet | *Gelak bista ederra du* |
 | Mën nga ma yee ci 7 waxtu? | *Zazpietan esnatuko nauzu, mesedez?* |

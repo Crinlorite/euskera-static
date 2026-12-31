@@ -141,7 +141,7 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 | Alloggio | *etxebizitza* |
 | Appartamento | *pisua* |
 | Casa unifamiliare | *familia bakarreko etxea* |
-| Casale basco | *baserria* |
+| Casolare basco | *baserria* |
 | Centro storico / quartiere | *alde zaharra / auzoa* |
 | Immobile | *eraikina* |
 

@@ -115,9 +115,9 @@ Kombináld a tanultakat. A szerkezet: **alany + bővítmények + ige**.
 | Foglalkozás | *Bera **medikua da**.* — Orvos. |
 | Munka | *Bera**k ospitalean lan egiten du**.* — A kórházban dolgozik. |
 
-## A `-(e)an` helyhatározó a munkahelyre
+## Az `-(e)an` helyhatározó a munkahelyre
 
-A **`-(e)an`** ("-ban/-ben") toldalékot már ismered a környékről és a lakóhelyről szóló egységből. Itt arra használod, hogy elmondd, hol dolgozik valaki.
+Az **`-(e)an`** ("-ban/-ben") toldalékot már ismered a környékről és a lakóhelyről szóló egységből. Itt arra használod, hogy elmondd, hol dolgozik valaki.
 
 | Hely | Mondat |
 |---|---|

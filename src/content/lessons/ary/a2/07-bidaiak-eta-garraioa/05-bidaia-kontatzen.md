@@ -107,11 +107,11 @@ exercises:
 
 ## الحكاية: البنية اللي كتخدم
 
-**إمتا + فين + شنو درتو + حكاية صغيرة + الحكم ديالك.**
+**إمتى + فين + شنو درتو + حكاية صغيرة + الحكم ديالك.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
-شوف كيفاش تخلطو الأزمنة، وهادشي راك كتعرفو: *joan ginen* (حدث واحد) + *jaisten ginen* (عادة ف السفر) + *zen* (وصف).
+شوف كيفاش تخلطو الأزمنة، وهادشي راك كتعرفو: *joan ginen* (حدث واحد) + *jaisten ginen* (عادة فالسفر) + *zen* (وصف).
 
 ## جمل ديال الحكم
 

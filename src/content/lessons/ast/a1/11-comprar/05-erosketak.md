@@ -78,18 +78,18 @@ exercises:
     es: ¿Daqué más?
 ---
 
-Esta lleición integra lo deprendío na unidá. Vamos montar una **llista de la compra**, distribuyir productos por tienda y simular un mini-diálogu.
+Esta lleición integra lo deprendío na unidá. Vamos montar una **llista de la compra**, distribuir productos por tienda y simular un mini-diálogu.
 
 ## La llista de la compra (erosketa-zerrenda)
 
-Enantes de salir, miramos la ñevera (*hozkailua*) y l'armariu (*armairua*). Lo que falta apuntámoslo. Dalgunos productos típicos:
+Enantes de salir, miramos la nevera (*hozkailua*) y l'armariu (*armairua*). Lo que falta apuntámoslo. Dalgunos productos típicos:
 
 | Categoría | Productos |
 |---|---|
 | **Barazkiak** (verdures) | tipula, letxuga, tomatea, piperra, baratxuria |
 | **Frutak** (frutes) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
-| **Arraina** (pexe) | legatza, antxoak, izokina, bakailaoa |
+| **Arraina** (pescáu) | legatza, antxoak, izokina, bakailaoa |
 | **Esnekiak** (llácteos) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (otros) | ogia, arrautzak, olioa, ozpina, gatza |
 
@@ -116,7 +116,7 @@ Una conversación típica al preparala:
 >
 > — *Okindegian, jakina!* — Na panadería, ¡claro!
 >
-> — *Eta arraina?* — ¿Y el pexe?
+> — *Eta arraina?* — ¿Y el pescáu?
 >
 > — *Auzoko arrandegian.* — Na pescadería del barriu.
 >

@@ -101,9 +101,9 @@ exercises:
     es: tranquil (ara)
 ---
 
-En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb «ser» e «estar» (en aranés s'emplegue «èster»). Ja coneishes **izan** ("èster" entàs qualitats). Ara vedem **egon**, que se tradusís coma "èster" quan parlam d'**estats passatgèrs**: coma ei quauquarrés aué, ara madeish, en aguest moment.
+En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb "ser" e "estar" (en aranés s'emplegue "èster"). Ja coneishes **izan** ("èster" entàs qualitats). Ara vedem **egon**, que se tradusís coma "èster" quan parlam d'**estats passatgèrs**: com ei quauquarrés aué, ara madeish, en aguest moment.
 
-## Eth paradigma de egon
+## Eth paradigma d'egon
 
 | Pronòm | Egon | Aranés |
 |---|---|---|
@@ -115,7 +115,7 @@ En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb «ser»
 | zuek | **zaudete** | ètz |
 | haiek | **daude** | son |
 
-> Damb aguestes formes ja pòdes respóner a *zer moduz?* damb ua frasa entièra: *ondo nago* ("sò ben"). Comencen parièr qu'es d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mès era rèsta ei distinta.
+> Damb aguestes formes ja pòs respóner a *zer moduz?* damb ua frasa entèra: *ondo nago* ("sò ben"). Comencen parièr qu'es d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), mès era rèsta ei distinta.
 
 ## Estats tipics: sense -a finau
 
@@ -127,7 +127,7 @@ Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *lasai*…)
 | Estat | Aranés |
 |---|---|
 | *pozik* | content, contenta |
-| *triste* | triste |
+| *triste* | trist/a |
 | *nekatuta* | cansat/da |
 | *haserre* | enrabiat/da |
 | *lasai* | tranquil (en aguest moment) |
@@ -136,7 +136,7 @@ Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *lasai*…)
 | *ondo* | ben |
 | *gaizki* | mau |
 
-> Quauqui d'aguesti an formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'auti son advèrbis (*ondo*, *gaizki*); d'auti son adjectius utilizadi sense article, coma advèrbis (*haserre*, *triste*, *lasai*, *urduri*). Cap non pòrte era `-a` tipica des adjectius damb *izan*. Non ei ua règla generau d'*egon*: damb d'auti adjectius òc qu'ausiràs era `-a`, sustot en Hegoalde (*Gazia dago zopa* — "era sopa ei salada"; *Oso ona dago* — "ei fòrça bon").
+> Quauqui d'aguesti an formes acabades en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); d'auti son advèrbis (*ondo*, *gaizki*); d'auti son adjectius utilizadi sense article, coma advèrbis (*haserre*, *triste*, *lasai*, *urduri*). Cap non pòrte era `-a` tipica des adjectius damb *izan*. Non ei ua règla generau d'*egon*: damb d'auti adjectius òc que senteràs era `-a`, sustot en Hegoalde (*Gazia dago zopa* — "era sopa ei salada"; *Oso ona dago* — "ei fòrça bon").
 
 ## Frases tipiques
 
@@ -146,10 +146,10 @@ Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *lasai*…)
 - *Gu haserre **gaude**.* — Èm enrabiats.
 - *Haiek gaixorik **daude**.* — Eri son malauts.
 
-## Preguntar per er estat
+## Demanar per estat
 
 - **Nola zaude?** — Com vas?
-- **Zer moduz?** — Quin tau? (çò mès coloquiau)
+- **Zer moduz?** — Quin va? (çò mès colloquiau)
 - **Ondo, eskerrik asko. Eta zu?** — Ben, mercés. E tu?
 - **Nekatuta nago.** — Sò cansat.
 - **Pixka bat gaixorik nago.** — Sò un shinhau malaut.
@@ -162,4 +162,4 @@ En mès des estats, **egon** s'emplegue entà díder **a on** ei quauquarrés o 
 - *Maialen lanean dago.* — Maialen ei ath trabalh.
 - *Liburuak mahaian daude.* — Es libres son ena taula.
 
-> Aquò se solape damb *izan* d'ua manèra curiosa: *Ni ikaslea naiz* ("sò estudiant" = profession, qualitat), mès *Ni ikastetxean nago* ("sò ena escòla" = localizacion). Ena proplèu leccion ac vedem en contraste.
+> Açò se solape damb *izan* d'ua manèra curiosa: *Ni ikaslea naiz* ("sò estudiant" = profession, qualitat), mès *Ni ikastetxean nago* ("sò ena escòla" = localizacion). Ena pròplèu leçon ac vedem en contrast.

@@ -99,7 +99,7 @@ Und ihre Pluralformen:
 | **horiek** | die da |
 | **haiek** | jene dort |
 
-## Jemanden mit "Hau ... da" vorstellen
+## Jemanden mit „Hau ... da“ vorstellen
 
 Die Grundformel lautet:
 

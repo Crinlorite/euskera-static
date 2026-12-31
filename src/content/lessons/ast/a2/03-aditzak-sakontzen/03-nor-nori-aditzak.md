@@ -84,7 +84,7 @@ exercises:
 
 Los verbos **NOR-NORI** son aquellos onde daqué (NOR) "asocéde-y a daquién" (NORI). El suxetu gramatical ye **la cosa**, non la persona — exautamente como *prestar* n'asturianu: *préstame'l cine* (a min préstame él, el cine).
 
-N'A1 yá viste *gustatzen zait*. N'A2 amplíes el patrón a otros verbos bien útiles.
+N'A1 yá visti *gustatzen zait*. N'A2 amplíes el patrón a otros verbos bien útiles.
 
 ## Les formes del auxiliar NOR-NORI presente
 
@@ -159,7 +159,7 @@ Pa falar de gustos nel pasáu:
 
 ## *Iruditu* (paecer) — opinión personal
 
-Una de les fórmules más útiles pa A2:
+Una de les fórmules más útiles p'A2:
 
 | Asturianu | Eusquera |
 |---|---|

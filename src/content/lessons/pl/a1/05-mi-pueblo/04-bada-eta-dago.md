@@ -129,7 +129,7 @@ I można ją rozwinąć:
 
 ## Odpowiedź przecząca: -rik
 
-Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku sufiksu partytywu **`-rik`**:
+Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku przyrostka partytywu **`-rik`**:
 
 | Baskijski | Polski |
 |---|---|
@@ -138,7 +138,7 @@ Aby powiedzieć **„nie ma”**, używamy przy rzeczowniku sufiksu partytywu **
 | *Ez dago **kafetegirik**.* | Nie ma kawiarni. |
 | *Ez dago **komun publikorik**.* | Nie ma toalet publicznych. |
 
-> Sufiks **`-rik`** (lub `-ik` po spółgłosce) to „partytyw”: oznacza nieokreślony rzeczownik w pytaniach i przeczeniach. Zobaczymy go również z innymi czasownikami (*Ez dut anaiarik* — „nie mam rodzeństwa”).
+> Przyrostek **`-rik`** (lub `-ik` po spółgłosce) to „partytyw”: oznacza nieokreślony rzeczownik w pytaniach i przeczeniach. Zobaczymy go również z innymi czasownikami (*Ez dut anaiarik* — „nie mam braci”).
 
 ## Gdy już wiesz, że istnieje — pytanie o lokalizację
 
@@ -152,7 +152,7 @@ Gdy już ktoś potwierdzi, że coś istnieje, naturalne jest pytanie **gdzie to 
 >
 > — *Banketxearen ondoan dago.* — Jest obok banku.
 
-## Kompletny mini-dialog
+## Kompletny minidialog
 
 > — *Egun on, barkatu! Auzoan **ba al dago** liburutegirik?*
 >
@@ -166,4 +166,4 @@ Gdy już ktoś potwierdzi, że coś istnieje, naturalne jest pytanie **gdzie to 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” ("tak" doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*, które znaczy też „jest (istnieje)” (*Hemen taberna bat dago*). A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).
+> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” („tak” doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*, które znaczy też „jest (istnieje)” (*Hemen taberna bat dago*). A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).

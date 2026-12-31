@@ -90,7 +90,7 @@ exercises:
     es: Przeszedł/przeszła na emeryturę w 2020
 ---
 
-Ostatni rozdział na tym poziomie — ten, w którym **domykamy wszystkie wątki**. Zaczynamy od najważniejszego testu z twojej przeszłości: **opowiedzenia całego życia**, swojego lub kogokolwiek innego. To KLASYCZNE ćwiczenie na egzaminie A2, a przy okazji najlepszy sposób, by kogoś poznać.
+Ostatni rozdział na tym poziomie — ten, w którym **domykamy wszystkie wątki**. Zaczynamy od najważniejszego testu z czasu przeszłego: **opowiedzenia całego życia**, swojego lub kogokolwiek innego. To KLASYCZNE ćwiczenie na egzaminie A2, a przy okazji najlepszy sposób, by kogoś poznać.
 
 ## Kamienie milowe w życiu
 
@@ -121,7 +121,7 @@ Ostatni rozdział na tym poziomie — ten, w którym **domykamy wszystkie wątki
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Zwróć uwagę na cały zestaw: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK i NORI), *zeuden / zegoen* (opisy)… **Cała przeszłość z poziomu A2 w jednym akapicie.**
+Zwróć uwagę na cały zestaw: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK i NORI), *zeuden / zegoen* (opisy)… **Cały czas przeszły z poziomu A2 w jednym akapicie.**
 
 ## Twoja kolej: szkielet
 

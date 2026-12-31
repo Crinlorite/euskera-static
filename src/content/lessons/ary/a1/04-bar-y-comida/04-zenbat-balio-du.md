@@ -166,7 +166,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> رد البال بلي **euro** ماكتاخدش `-a` ملي كيكون قبلها رقم (بحال *bi lagun*، "جوج صحاب"). والسنتيمات كتقولهم بالتفصيل: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> رد البال بلي **euro** ما كتاخدش `-a` ملي كيكون قبلها رقم (بحال *bi lagun*، "جوج صحاب"). والسنتيمات كتقولهم بالتفصيل: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## شرا بزاف ديال الحوايج
 
@@ -182,7 +182,7 @@ exercises:
 - **doan** — فابور
 
 > *Hau oso garestia da!* — هادشي غالي بزاف!
-> *Bilbon kafea merkea da.* — فبيلباو القهوة رخيصة.
+> *Bilbon kafea merkea da.* — فبلباو القهوة رخيصة.
 
 ## حوار صغير
 

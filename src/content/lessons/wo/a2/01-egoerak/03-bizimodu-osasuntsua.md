@@ -154,7 +154,7 @@ Ngir wax "X yoon" nga jëfandikoo kàddu **lim + aldiz**:
 
 | Melo bu bare | Euskera | Ngir lan |
 |---|---|---|
-| Baxa | *edukiontzi urdina* | papera / këyit |
+| Baxa | *edukiontzi urdina* | papera / kayit |
 | Mboq | *edukiontzi horia* | plastikoa / plastik |
 | Wert | *edukiontzi berdea* | beira / ver |
 | Maron | *edukiontzi marroia* | organikoa / organig |

@@ -106,7 +106,7 @@ exercises:
     es: cómo se fai → nun sé cómo se fai
 ---
 
-Hasta güei preguntabes de frente: *Etorriko da?* Agora vas aprender a preguntar **de llau**: *nun sé **si va venir***, *pregúnta-y **si tien tiempu***. Son les *zehar-galderak* (preguntes indireutes), y el so trucu ye una sola lletra: **-n**.
+Hasta güei preguntabes de frente: *Etorriko da?* Agora vas deprender a preguntar **de llau**: *nun sé **si va venir***, *pregúnta-y **si tien tiempu***. Son les *zehar-galderak* (preguntes indireutes), y el so trucu ye una sola lletra: **-n**.
 
 ## La regla: l'auxiliar toma -n
 
@@ -118,7 +118,7 @@ Hasta güei preguntabes de frente: *Etorriko da?* Agora vas aprender a preguntar
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nun hai regla d'una llinia: *da, gara, zara, dira* camuden la *-a* por *-en*; *du, dago* y les acabaes en consonante añeden *-en*; les que acaben en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; la *-t* final pasa a *-da-*. El to oyíu va facelo solo en dos díes.)
+Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nun hai regla d'una llinia: *da, gara, zara, dira* camuden la *-a* por *-en*; *du, dago* y les acabaes en consonante añaden *-en*; les qu'acaben en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; la *-t* final pasa a *-da-*. El to oyíu va facelo solo en dos díes.)
 
 ## "Ea" — la pallabra comodín
 

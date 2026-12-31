@@ -88,7 +88,7 @@ exercises:
     es: dexó'l trabayu
 ---
 
-Esta lleición ye **integradora**: combina pasáu completu, imperfeutu y aspeutu progresivu pa qu'apriendas a **cuntar una esperiencia** cola coreografía de tiempos qu'usa l'eusquera.
+Esta lleición ye **integradora**: combina pasáu completu, imperfeutu y aspeutu progresivu pa que depriendas a **cuntar una esperiencia** cola coreografía de tiempos qu'usa l'eusquera.
 
 Lo que yá tienes:
 
@@ -97,7 +97,7 @@ Lo que yá tienes:
 - Verbos sintéticos en pasáu (lleición 3): describen escenes en cursu.
 - Marcadores temporales del pasáu (atzo, joan den astean, duela...).
 
-Agora apriendes a **encadenalos**.
+Agora depriendes a **encadenalos**.
 
 ## La coreografía narrativa
 
@@ -111,7 +111,7 @@ Una narración típica en pasáu amesta tiempos según la función:
 | Aición en cursu | ari nintzen / sintéticu | *Afaria **prestatzen ari nintzen*** |
 | Resultáu | burutua | *Eta gauza guztiak **gertatu ziren*** |
 
-## Coneutores temporales
+## Conectores temporales
 
 Pa encadenar lo que pasó:
 
@@ -173,10 +173,10 @@ Fíxate na coreografía:
 Una receta práutica p'A2:
 
 1. **Marcu temporal**: empieza con un marcador (*Duela X urte... / X-(e)an...*).
-2. **Escena**: describe n'imperfeutu cómo yera too (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
+2. **Escena**: describi n'imperfeutu cómo yera too (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fechos clave**: encadena en burutua los puntos de la historia (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Coneutores**: chíscalo con *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.
-5. **Zarru**: termina en presente pa coneutar col agora (*eta orain... bizi naiz / ari naiz / nago*).
+4. **Conectores**: chíscalo con *lehenengo, gero, ondoren, bitartean, azkenean* pa que fluya.
+5. **Zarru**: termina en presente pa conectar col agora (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Entrugues pa entrevistar a daquién
 
@@ -189,6 +189,6 @@ Una receta práutica p'A2:
 | ¿Cómo yera'l to pueblu? | *Nolakoa zen zure herria?* |
 | ¿Por qué te camudasti? | *Zergatik aldatu zinen etxez?* |
 
-> **Retu A2:** escribe la to propia mini-biografía en cinco frases amestando burutua y ez-burutua. Empieza por *jaio nintzen*, sigui cola escena de la to infancia (*bizi ginen, etxean...*), encadena tres fechos clave y zarra en presente.
+> **Retu A2:** escribi la to propia mini-biografía en cinco frases amestando burutua y ez-burutua. Empieza por *jaio nintzen*, sigui cola escena de la to infancia (*bizi ginen, etxean...*), encadena tres fechos clave y zarra en presente.
 
-> **Nota cultural:** les biografíes y *bizipen-kontaketak* son un xéneru bien frecuente nel aprendizaxe del eusquera p'adultos. Casi tolos manuales A2 inclúin entrevistes a persones mayores, escritores, deportistes. Ye la meyor forma d'afitar el pasáu y, de pasu, descubrir referentes culturales como Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.
+> **Nota cultural:** les biografíes y *bizipen-kontaketak* son un xéneru bien frecuente nel deprendimientu del eusquera p'adultos. Cuasi tolos manuales A2 inclúin entrevistes a persones mayores, escritores, deportistes. Ye la meyor forma d'afitar el pasáu y, de pasu, descubrir referentes culturales como Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

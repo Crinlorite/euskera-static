@@ -121,13 +121,13 @@ exercises:
 
 > 시간을 명시하고 싶다면 문장 앞이나 뒤에 덧붙이면 됩니다: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
-## 누군가와 만나다 — `geratu` + `-ekin`
+## 누군가와 만나기로 하다 — `geratu` + `-ekin`
 
-`Geratu`는 "만나다(머무르다)"라는 뜻이며, 동반격 `-ekin` (함께)과 결합하여 사용됩니다:
+`Geratu`는 "만나기로 하다(머무르다)"라는 뜻이며, 동반격 `-ekin` (함께)과 결합하여 사용됩니다:
 
 | 패턴 | 예시 | 한국어 |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Egoitz와 만났어요 |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Egoitz와 만나기로 했어요 |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Egoitz와 만날 거예요 |
 
 > 접미사 `-ekin`은 이름에 붙습니다. 이름이 자음으로 끝나면 *-ekin*을 붙입니다: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. 모음으로 끝나면 *-rekin*을 붙입니다: *Garazirekin, Anerekin*.

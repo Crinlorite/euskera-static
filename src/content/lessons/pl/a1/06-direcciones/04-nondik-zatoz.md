@@ -156,7 +156,7 @@ Bardzo często łączy się oba w jednym zdaniu: **"skąd dokąd"**.
 
 Ogólne pytanie to **Nondik nora?**: "skąd dokąd?".
 
-> **Mini-sztuczka:** trzy podstawowe pytania o miejsce to: ***Non?*** (być), ***Nora?*** (iść), ***Nondik?*** (przychodzić). A trzy odpowiadające im przyrostki to: **-an / -ra / -tik**. Prawie wszystko, co powiesz o miejscach, mieści się w tym trio.
+> **Minisztuczka:** trzy podstawowe pytania o miejsce to: ***Non?*** (być), ***Nora?*** (iść), ***Nondik?*** (przychodzić). A trzy odpowiadające im przyrostki to: **-an / -ra / -tik**. Prawie wszystko, co powiesz o miejscach, mieści się w tym trio.
 
 ## Tabela podsumowująca NON / NORA / NONDIK
 
@@ -178,9 +178,9 @@ Trzy odległości również mają swoją formę NONDIK:
 
 - **Hemendik gertu dago.** — Jest blisko stąd.
 - **Handik nator.** — Przychodzę stamtąd.
-- **Hortik aurrera, jo eskuinera.** — Od tego miejsca, skręć w prawo.
+- **Hortik aurrera, jo eskuinera.** — Od tego miejsca skręć w prawo.
 
-## Mini-rozmowa
+## Minirozmowa
 
 > — *Aupa, **nondik zatoz**?* — Cześć! Skąd przychodzisz?
 >

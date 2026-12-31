@@ -139,4 +139,4 @@ A parte gramatical da lição é o **destinativo -rako / -(e)tarako** (para): *g
 | Pode me acordar às 7h? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tudo perfeito, obrigado | *Dena primeran, eskerrik asko* |
 
-> **Nota:** os *landetxeak* (turismo rural) são a joia do turismo basco: casarão, café da manhã do campo e silêncio. Se você reservar um, chegará dizendo *gela bikoitz bat nahi nuke* e sairá dizendo *datorren urtean itzuliko gara*. 😄
+> **Nota:** os *landetxeak* (turismo rural) são a joia do turismo basco: sítio, café da manhã do campo e silêncio. Se você reservar um, chegará dizendo *gela bikoitz bat nahi nuke* e sairá dizendo *datorren urtean itzuliko gara*. 😄

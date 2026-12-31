@@ -134,16 +134,16 @@ exercises:
 | حرف علة بلا -a فالآخر (*mendi*، *kale-*، *Bilbo*) | + an (أسماء عادية) / + n (أسماء علم) | mendi → **mendian**؛ Bilbo → **Bilbon** |
 | حرف ساكن (*Madril*، *lur*) | + en (أسماء العلم) / + ean (الأسماء العادية) | Madril → **Madrilen**; lur → **lurrean** |
 
-> رد البال مع كلمات بحال *kale* (زنقة): ملي كاتكون فيها أداة التعريف *kalea* ("الزنقة")، كنحيدو `-a` ديال الأداة قبل ما نزيدو اللاحقة: *kalea* → *kale-an* = **kalean** ("فالزنقة").
+> رد البال مع كلمات بحال *kale* (زنقة): ملي كتكون فيها أداة التعريف *kalea* ("الزنقة")، كنحيدو `-a` ديال الأداة قبل ما نزيدو اللاحقة: *kalea* → *kale-an* = **kalean** ("فالزنقة").
 
 ## أمثلة كاملة
 
 - **Botika kalean dago.** — الفارماسيان كاينة فالزنقة.
-- **Liburuak mahaian daude.** — الكتوبا كاينين فوق الطبلة.
+- **Liburuak mahaian daude.** — الكتوبة كاينين فوق الطبلة.
 - **Ikaslea ikasgelan dago.** — التلميذ كاين فالقسم.
 - **Aita tabernan dago.** — بابا فالبار.
-- **Ni euskaltegian nago.** — أنا فال euskaltegi.
-- **Bilbo Bizkaian dago.** — بيلباو كاينة ف Bizkaia.
+- **Ni euskaltegian nago.** — أنا فالـ euskaltegi.
+- **Bilbo Bizkaian dago.** — بلباو كاينة فـ Bizkaia.
 
 ## حوار صغير
 

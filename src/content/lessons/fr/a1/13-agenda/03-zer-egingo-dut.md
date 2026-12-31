@@ -87,7 +87,7 @@ exercises:
   - { eu: 'Larunbatean lan egingo dut', es: 'Samedi, je travaillerai' }
 ---
 
-Le **futur** en basque est très régulier : on ajoute une particule au verbe à sa forme de base et on garde l'auxiliaire conjugué au présent. Avec cette leçon, vous débloquerez presque tous les "je ferai, j'irai, je verrai...".
+Le **futur** en basque est très régulier : on ajoute une particule au verbe à sa forme de base et on garde l'auxiliaire conjugué au présent. Avec cette leçon, tu débloqueras presque tous les "je ferai, j'irai, je verrai...".
 
 ## La règle en une ligne
 
@@ -117,7 +117,7 @@ Exemples :
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Si vous vous trompez et dites *joan-ko*, tout le monde comprendra. Mais la forme correcte et naturelle est *joan**go***.
+> Si tu te trompes et dis *joan-ko*, tout le monde comprendra. Mais la forme correcte et naturelle est *joan**go***.
 
 ## L'auxiliaire est au **présent**
 
@@ -153,7 +153,7 @@ Même chose avec l'auxiliaire transitif (*ukan*) quand il y a un objet :
 
 ## La négation
 
-Pour la négation, ajoutez *ez* devant l'auxiliaire (qui passe alors en première position) :
+Pour la négation, ajoute *ez* devant l'auxiliaire (qui passe alors en première position) :
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Demain, je n'irai pas à Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Je ne verrai pas le film.
@@ -163,4 +163,4 @@ Et pour la question :
 - ***Etorriko al zara**?* — Viendras-tu ?
 - ***Joango al gara** mendira?* — Irons-nous à la montagne ?
 
-> **Note culturelle :** en basque, le futur avec *-ko/-go* s'utilise aussi pour beaucoup de choses qui, en français, seraient au présent simple : *Zer hartuko duzu?* — "Qu'est-ce que tu prends / vas prendre ?". C'est l'une des tournures les plus caractéristiques de la langue ; plus vite votre oreille s'y habitue, mieux c'est.
+> **Note culturelle :** en basque, le futur avec *-ko/-go* s'utilise aussi pour beaucoup de choses qui, en français, seraient au présent simple : *Zer hartuko duzu?* — "Qu'est-ce que tu prends / vas prendre ?". C'est l'une des tournures les plus caractéristiques de la langue ; plus vite ton oreille s'y habitue, mieux c'est.

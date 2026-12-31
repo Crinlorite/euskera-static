@@ -108,7 +108,7 @@ Formula de bază este:
 | Propoziție | Română |
 |---|---|
 | *Hau Maialen da.* | Aceasta este Maialen. |
-| *Hau nire laguna da.* | Acesta/aceasta este prietenul/prietena mea. |
+| *Hau nire laguna da.* | Acesta/aceasta este prietenul meu/prietena mea. |
 | *Hau nire bizilaguna da.* | Acesta este vecinul meu. |
 | *Hauek nire lankideak dira.* | Aceștia sunt colegii mei de muncă. |
 
@@ -121,7 +121,7 @@ Când ai prezentat deja pe cineva, sau când vorbești despre o persoană care n
 | Propoziție | Română |
 |---|---|
 | *Bera Maialen da.* | Ea este Maialen. |
-| *Bera nire bizilaguna da.* | El/ea este vecinul/vecina mea. |
+| *Bera nire bizilaguna da.* | El/ea este vecinul meu/vecina mea. |
 | *Bera medikua da.* | El/ea este medic. |
 
 > În limba bască **nu există distincție de gen** la pronume: *bera* servește atât pentru „el”, cât și pentru „ea”. Contextul sau numele clarifică acest lucru.
@@ -143,4 +143,4 @@ La fel cum știi deja cu *izan*, negația se pune înaintea verbului:
 - *Hau **ez da** Egoitz.* — Acesta nu este Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — El/ea nu este medic, este profesor.
 
-> **Pont:** pentru a nu te încurca cu ordinea, amintește-ți că în negație **ez stă întotdeauna exact înaintea verbului conjugat**: *ez da*, *ez naiz*, *ez gara*.
+> **Sfat:** pentru a nu te încurca cu ordinea, amintește-ți că în negație **ez stă întotdeauna exact înaintea verbului conjugat**: *ez da*, *ez naiz*, *ez gara*.

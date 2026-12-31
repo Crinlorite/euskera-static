@@ -181,7 +181,7 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 >
 > *Ez genituen sarrerak erosi.* — Wir haben die Eintrittskarten nicht gekauft.
 
-> Wenn das Objekt eines verneinten Satzes unbestimmt ist, erscheint es oft im Partitiv (**-ik** nach Konsonant, **-rik** nach Vokal): *filmik*, *ogirik*. *Ezer* („nichts“) bekommt kein Suffix: es ist ein eigenes Pronomen für Verneinungen und Fragen. Das ist derselbe Partitiv, den du in A1 gesehen hast.
+> Wenn das Objekt eines verneinten Satzes unbestimmt ist, erscheint es oft im Partitiv (**-ik** nach Konsonant, **-rik** nach Vokal): *filmik*, *ogirik*. *Ezer* („nichts“) bekommt kein Suffix: Es ist ein eigenes Pronomen für Verneinungen und Fragen. Das ist derselbe Partitiv, den du in A1 gesehen hast.
 
 ## Mini-Erzählung
 
@@ -189,4 +189,4 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 
 Beachte, wie NOR-Formen (*joan ziren, egon ziren*) und NOR-NORK-Formen (*eman zuten, irakurri zuten, prestatu zuten*) gemischt werden. Die beiden Lektionen werden kombiniert, um zu erzählen.
 
-> **Hinweis:** in der nächsten Lektion wirst du die **synthetischen Verben in der Vergangenheit** (*nindoan, nentorren, nenbilen*) sehen, die die NOR-Vergangenheit vervollständigen.
+> **Hinweis:** In der nächsten Lektion wirst du die **synthetischen Verben in der Vergangenheit** (*nindoan, nentorren, nenbilen*) sehen, die die NOR-Vergangenheit vervollständigen.

@@ -105,7 +105,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> الأسماء اللي كيساليو بـ`-a` أصلية (Donostia) كتبقى فيهم الـ`a`. واللي كيساليو بحرف ساكن (Madril) كتزاد فيهم `-e-` (*Madrilen*، *Eibarren*).
+> الأسماء اللي كيساليو بـ `-a` أصلية (Donostia) كتبقى فيهم الـ `a`. واللي كيساليو بحرف ساكن (Madril) كتزاد فيهم `-e-` (*Madrilen*، *Eibarren*).
 
 ## الجوج فهضرة وحدة
 

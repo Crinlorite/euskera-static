@@ -90,7 +90,7 @@ exercises:
   - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
-Unha vez sabes presentar a alguén (*Hau X da*), o seguinte paso natural é **contar que fai esa persoa**: onde vive, onde traballa, cantos anos ten, como é o seu día a día. Toda a conxugación vai en **terceira persoa**, así que aquí practicamos iso.
+Unha vez que sabes presentar a alguén (*Hau X da*), o seguinte paso natural é **contar que fai esa persoa**: onde vive, onde traballa, cantos anos ten, como é o seu día a día. Toda a conxugación vai en **terceira persoa**, así que aquí practicamos iso.
 
 ## As preguntas
 

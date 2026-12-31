@@ -81,7 +81,7 @@ Diese Lektion vervollständigt die Vergleiche mit zwei weiteren Elementen:
 
 Plus einige nützliche Modifikatoren zur Nuancierung (*pixka bat, askoz, dezente*).
 
-## Das Suffix -**egi** — "zu"
+## Das Suffix -**egi** — „zu“
 
 Um auszudrücken, dass etwas **übermäßig** ist, fügst du **-egi** an das Adjektiv an (*handiegi da* = *handiegia da*; *beroegi dago*):
 
@@ -143,7 +143,7 @@ Für „**immer mehr X**“ oder „**immer weniger X**“ verwendet das Baskisc
 
 > **Eselsbrücke:** *gero eta* wörtlich „später und“ — die Idee ist „später, und später, und dann noch mehr...“. Es ist die baskische Art, eine Steigerung auszudrücken.
 
-## *Hain* — "so" (mit oder ohne Verneinung)
+## *Hain* — „so“ (mit oder ohne Verneinung)
 
 | Deutsch | Baskisch |
 |---|---|

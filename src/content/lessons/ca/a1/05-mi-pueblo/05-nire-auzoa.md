@@ -142,7 +142,7 @@ Una descripció típica de barri o poble segueix aquest ordre:
 
 Traducció lliure:
 
-> Visc a Pamplona, al barri de la Txantrea. El barri no és gaire gran, però és tranquil i bonic. Al barri hi ha un petit supermercat, dos bars i un forn de pa. L'escola està al costat de la plaça, i la biblioteca darrere de l'escola. El parc és gran, i molt bo per als nens. Al barri no hi ha cinema, però això no és cap problema: el cinema és al centre i és a prop. La meva casa està al segon pis, en un carrer tranquil.
+> Visc a Pamplona, al barri de la Txantrea. El barri no és gaire gran, però és tranquil i bonic. Al barri hi ha un petit supermercat, dos bars i un forn de pa. L'escola és al costat de la plaça, i la biblioteca darrere de l'escola. El parc és gran, i molt bo per als nens. Al barri no hi ha cinema, però això no és cap problema: el cinema és al centre i és a prop. La meva casa és al segon pis, en un carrer tranquil.
 
 ## Preguntes que et faran
 

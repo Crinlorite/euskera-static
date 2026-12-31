@@ -136,7 +136,7 @@ A nagy csapda: az állapotot jelölő szavak, amelyek az **egon** igével állna
 | *ondo* | jól |
 | *gaizki* | rosszul |
 
-> Némelyikük `-ik` (*pozik*, *gaixorik*) vagy `-ta` (*nekatuta*, *ezkonduta*) végű; mások határozószók (*ondo*, *gaizki*); megint mások névelő nélküli melléknevek, határozóként (*haserre*, *triste*, *lasai*, *urduri*). Egyik sem kapja meg az *izan* melléknevekre jellemző `-a` végződést. Ez nem általános szabálya az *egon*nak: más mellékneveknél hallani fogod az `-a` hangot, főleg Hegoaldéban (*Gazia dago zopa* — "a leves sós"; *Oso ona dago* — "nagyon finom").
+> Némelyikük `-ik` (*pozik*, *gaixorik*) vagy `-ta` (*nekatuta*, *ezkonduta*) végű; mások határozószók (*ondo*, *gaizki*); megint mások névelő nélküli melléknevek, határozóként (*haserre*, *triste*, *lasai*, *urduri*). Egyik sem kapja meg az *izan* igével álló melléknevekre jellemző `-a` végződést. Ez nem általános szabálya az *egon*-nak: más mellékneveknél hallani fogod az `-a` hangot, főleg Hegoaldéban (*Gazia dago zopa* — "a leves sós"; *Oso ona dago* — "nagyon finom").
 
 ## Tipikus mondatok
 

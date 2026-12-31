@@ -98,7 +98,7 @@ Confronta presente vs imperfetto:
 | *Filmak ikusten ditut* (vedo) | *Filmak ikusten **nituen*** (vedevo) |
 | *Egunero joaten naiz* (vado) | *Egunero **joaten nintzen*** (andavo) |
 
-> Il verbo principale va nella sua forma **abituale** (-tzen / -ten — la stessa dell'A1) e l'ausiliare va al **passato** (le forme della lezione 1 e 2).
+> Il verbo principale va nella sua forma **abituale** (-tzen / -ten — la stessa dell'A1) e l'ausiliare va al **passato** (le forme delle lezioni 1 e 2).
 
 ## Coniugazione con ausiliare NOR (intransitivi)
 

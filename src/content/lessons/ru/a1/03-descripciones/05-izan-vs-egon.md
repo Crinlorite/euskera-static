@@ -106,9 +106,9 @@ exercises:
 
 | Свойство (izan) | Состояние (egon) |
 |---|---|
-| *Alaia da.* (Он/она весёлый/ая, такой/ая уж есть) | *Pozik dago.* (Он/она рад/а, доволен/льна) |
+| *Alaia da.* (Он/она весёлый/ая, такой/ая уж есть) | *Pozik dago.* (Он/она рад/а, доволен/довольна) |
 | *Urduria naiz.* (Я нервный/ая по характеру) | *Urduri nago.* (Я нервничаю сегодня) |
-| *Lasaia da.* (Он/она спокойный/ая) | *Lasai dago.* (Он/она спокоен/йна сейчас) |
+| *Lasaia da.* (Он/она спокойный/ая) | *Lasai dago.* (Он/она спокоен/спокойна сейчас) |
 | *Ona da.* (Он/она хороший человек) | *Ondo dago.* (У него/неё всё хорошо / Он/она в порядке) |
 | *Gaixotia da.* (Он/она болезненный/ая) | *Gaixorik dago.* (Он/она болен/больна) |
 
@@ -123,8 +123,8 @@ exercises:
 ## Типичные случаи на уровне А1
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — Я трудолюбивая, но сегодня я уставшая.
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz очень славный, но сейчас он сердится.
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Мама Maialen молодая. Она рада, потому что сегодня у неё день рождения.
+- *Egoitz oso jatorra da, baina haserre dago.* — Эгойц очень славный, но сейчас он сердится.
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Мама Майален молодая. Она рада, потому что сегодня у неё день рождения.
 
 ## Задавайте вопросы правильно
 

@@ -94,7 +94,7 @@ exercises:
 
 Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben für den Tagesablauf und Häufigkeit. Das Ziel ist, dass du deinen ganzen Tag von Anfang bis Ende auf Baskisch erzählen kannst.
 
-## Die Schlüsselfrage: "Zer ordutan…?"
+## Die Schlüsselfrage: „Zer ordutan…?“
 
 | Frage | Deutsch |
 |---|---|
@@ -108,11 +108,11 @@ Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben f
 
 > Achte auf den Wechsel des Hilfsverbs: *esnatzen **zara*** (NOR), aber *gosaltzen **duzu*** (NOR-NORK). Achte auf die jeweilige Kombination aus Verb und Hilfsverb.
 
-## "Um X" — wie man es sagt
+## „Um X“ — wie man es sagt
 
-Um "um (Uhrzeit)" zu antworten, nimm die Uhrzeit im Plural und ersetze *-ak* durch **-etan** (*hiru* und *lau* behalten ihr -r-: *hiruretan*, *lauretan*):
+Um „um (Uhrzeit)“ zu antworten, nimm die Uhrzeit im Plural und ersetze *-ak* durch **-etan** (*hiru* und *lau* behalten ihr -r-: *hiruretan*, *lauretan*):
 
-| Uhrzeit | "Um…" |
+| Uhrzeit | „Um…“ |
 |---|---|
 | zazpiak (sieben Uhr) | **zazpietan** |
 | zortziak | **zortzietan** |
@@ -123,7 +123,7 @@ Um "um (Uhrzeit)" zu antworten, nimm die Uhrzeit im Plural und ersetze *-ak* dur
 | hirurak | **hiruretan** |
 | bost eta erdiak | **bost eta erdietan** (um halb sechs) |
 | zazpiak eta laurden | **zazpiak eta laurdenetan** (um Viertel nach sieben) |
-| zazpiak eta bost | **zazpiak eta bostean** (um fünf nach sieben: mit Minuten steht der Kasus im Singular) |
+| zazpiak eta bost | **zazpiak eta bostean** (um fünf nach sieben: Mit Minuten steht der Fall im Singular) |
 | zortziak laurden gutxi | **zortziak laurden gutxitan** (um Viertel vor acht) |
 
 ## Ein ganzer Tag – Beispiel
@@ -139,11 +139,11 @@ Ungefähre Übersetzung:
 
 Folge dieser Vorlage mit deinen eigenen Angaben. Das ist der beste Weg, das Gelernte zu festigen:
 
-1. **Um wie viel Uhr wachst du auf:** *Goizeko ___ esnatzen naiz.*
+1. **Um wie viel Uhr du aufwachst:** *Goizeko ___ esnatzen naiz.*
 2. **Was du beim Aufstehen machst:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Wie du zur Arbeit oder zum Studium kommst:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Was du am Nachmittag machst:** *Arratsaldean ...*
-5. **Um wie viel Uhr isst du zu Abend und gehst ins Bett:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
+5. **Um wie viel Uhr du zu Abend isst und ins Bett gehst:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Nützliche Ausdrücke zur Verknüpfung
 
@@ -156,4 +156,4 @@ Folge dieser Vorlage mit deinen eigenen Angaben. Das ist der beste Weg, das Gele
 - *Beti* — immer
 - *Inoiz ez* — nie
 
-> **Kultureller Hinweis:** Im Baskenland essen viele Menschen zwischen 14:00 und 15:00 Uhr zu Mittag (*bazkaldu*) und ziemlich spät, gegen 21:00-22:00 Uhr, zu Abend (*afaldu*). Das *Hamaiketakoa* — der Imbiss um elf Uhr morgens, meist ein Pintxo oder ein Sandwich — ist eine Institution. Wenn du mit einer Cuadrilla (Freundesgruppe) unterwegs bist und um 11 Uhr jemand *hamaiketakoa egitera goaz* sagt, dann weißt du, was ansteht.
+> **Kultureller Hinweis:** Im Baskenland essen viele Menschen zwischen 14:00 und 15:00 Uhr zu Mittag (*bazkaldu*) und ziemlich spät, gegen 21:00–22:00 Uhr, zu Abend (*afaldu*). Das *Hamaiketakoa* — der Imbiss um elf Uhr morgens, meist ein Pintxo oder ein belegtes Brot — ist eine Institution. Wenn du mit einer *kuadrilla* (Freundesgruppe) unterwegs bist und um 11 Uhr jemand *hamaiketakoa egitera goaz* sagt, dann weißt du, was ansteht.

@@ -165,7 +165,7 @@ exercises:
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — 오늘 오후에 Mikel과 함께 있었어요.
 >
-> *Gaur oso berandu esnatu naiz.* — 오늘 아주 늦게 일어났어요.
+> *Gaur oso berandu esnatu naiz.* — 오늘 아주 늦게 잠에서 깼어요.
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — 오늘 정오에 집에서 점심을 먹었어요.
 >
@@ -179,7 +179,7 @@ exercises:
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — 오늘 아침에 euskaltegi에서 바스크어를 공부했어요.
 
-이것이 유일한 순서는 아닙니다. 바스크어에서는 강조하고 싶은 요소를 앞으로 옮길 수 있습니다. 하지만 이 순서를 따르면 틀릴 일이 없습니다.
+이것이 유일한 순서는 아닙니다. 바스크어에서는 강조를 위해 요소의 자리를 옮길 수 있습니다. 하지만 이 순서를 따르면 틀릴 일이 없습니다.
 
 ## 짧은 대화
 

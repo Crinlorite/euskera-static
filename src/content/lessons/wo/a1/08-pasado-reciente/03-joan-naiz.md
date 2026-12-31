@@ -115,7 +115,7 @@ Lii mooy **yos bu njëkk** ci euskera, te jafe-jafe bu mag ci unite bii:
 | Amul obje (NOR) | Déedéet | *izan* (naiz/zara/da…) | *joan naiz* (dem naa) |
 | Am obje (NOR-NORK) | Waaw | *ukan* (dut/duzu/du…) | *jan dut* (lekk naa lenn) |
 
-> **Mbóot:** bu mën nga laaj «lan?» gannaaw jëf bi (lan laa lekk? lan laa gis?), jëf bu am obje la, te ànd na ak *dut*. Bu mënul («lan laa dem?» du dox), jëf bu amul obje la, te ànd na ak *naiz*. Moytul: jëf yi ñu def ak *egin* (*lan egin*, *lo egin*, *hitz egin*) ànd nañu ak *dut*, doonte ci wolof «lan?» du dox: *lan egin dut*, *lo egin dut*.
+> **Mbóot:** boo mënee laaj «lan?» gannaaw jëf bi (lan laa lekk? lan laa gis?), jëf bu am obje la, te ànd na ak *dut*. Bu mënul («lan laa dem?» du dox), jëf bu amul obje la, te ànd na ak *naiz*. Moytul: jëf yi ñu def ak *egin* (*lan egin*, *lo egin*, *hitz egin*) ànd nañu ak *dut*, doonte ci wolof «lan?» du dox: *lan egin dut*, *lo egin dut*.
 
 ## Jëf yu amul obje yu ñu miin
 
@@ -167,14 +167,14 @@ Ak *joan* (dem):
 | *esnatu naiz* (yewwu naa) | *esnatu dut umea* (yewwal naa xale bi) |
 | *jaiki naiz* (jóg naa) | *jaso dut* (jël naa) |
 
-> Ñenn ci jëf yi mën nañu amul obje **walla** am obje, ni jamono bi: *esnatzen naiz* = damay yewwu; *umea esnatu dut* = yewwal naa xale bi. Ci A1, tënku ci ñaari yi gën a bare.
+> Yenn ci jëf yi mën nañu amul obje **walla** am obje, aju na ci kontekst bi: *esnatzen naiz* = damay yewwu; *umea esnatu dut* = yewwal naa xale bi. Ci A1, tënku ci ñaari yi gën a bare.
 
 ## Kàddu yu bare
 
 - *Goizeko zazpietan esnatu naiz.* — Yewwu naa ci juróom-ñaari waxtu ci suba.
 - *Lanera autobusez joan naiz.* — Dem naa liggéey ci bus.
 - *Etxera oinez etorri naiz.* — Ñëw naa kër ci tànk.
-- *Egoitz berandu jaiki da gaur.* — Egoitz yàgg na jóg téy.
+- *Egoitz berandu jaiki da gaur.* — Egoitz yeex na jóg tey.
 - *Gu zinera joan gara.* — Nun dem nanu sinemaa.
 - *Haiek tabernan egon dira.* — Ñoom nekk nañu ci bar.
 
@@ -184,7 +184,7 @@ Ak *joan* (dem):
 >
 > *Ez da etorri.* — Ñëwul.
 >
-> *Ez gara goiz esnatu.* — Yewwuwnanu njekk.
+> *Ez gara goiz esnatu.* — Yewwuwunu teel.
 
 ## Waxtaan bu gàtt
 

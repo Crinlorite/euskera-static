@@ -121,7 +121,7 @@ exercises:
 >
 > ***Igeri badakizu**?* — 수영할 줄 알아요? (*jakin* 동사를 사용한 능력 표현: *igeri dakit*, *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — 어릴 때는 축구를 했는데, 지금은 보기만 해요.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — 젊었을 때는 축구를 했는데, 지금은 보기만 해요.
 
 ## 경기
 

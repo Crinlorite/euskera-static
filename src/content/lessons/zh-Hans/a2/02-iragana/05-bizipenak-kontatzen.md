@@ -105,8 +105,8 @@ exercises:
 
 | 功能 | 时态 | 示例 |
 |---|---|---|
-| 时间和空间背景 | 未完成时 | *Garai hartan Bilbon **bizi ginen*** |
-| 当时是什么样的/处于什么状态 | 未完成时 | *Iluna **zen** kalea* |
+| 时间和空间背景 | 未完成过去时 | *Garai hartan Bilbon **bizi ginen*** |
+| 当时是什么样的/处于什么状态 | 未完成过去时 | *Iluna **zen** kalea* |
 | 发生了什么（一次性） | burutua | *Bat-batean atea **jo zuten*** |
 | 进行中的动作 | ari nintzen / 综合动词 | *Afaria **prestatzen ari nintzen*** |
 | 结果 | burutua | *Eta gauza guztiak **gertatu ziren*** |
@@ -173,7 +173,7 @@ exercises:
 给A2水平学习者的实用方法：
 
 1. **时间背景**：用一个时间标记开始（*Duela X urte... / X-(e)an...*）。
-2. **场景**：用未完成时描述当时的一切（*bizi nintzen, lan egiten nuen, urruti nengoen...*）。
+2. **场景**：用未完成过去时描述当时的一切（*bizi nintzen, lan egiten nuen, urruti nengoen...*）。
 3. **关键事件**：用burutua串联故事的要点（*ezagutu nuen, joan ginen, hasi nintzen...*）。
 4. **连接词**：点缀使用 *lehenengo, gero, ondoren, bitartean, azkenean* 使叙述流畅。
 5. **结尾**：用现在时结尾，与当前联系起来（*eta orain... bizi naiz / ari naiz / nago*）。
@@ -186,7 +186,7 @@ exercises:
 | 你什么时候开始工作的？ | *Noiz hasi zinen lanean?* |
 | 你小时候做什么？ | *Zer egiten zenuen txikitan?* |
 | 你先认识的是Lander还是Anboto？ | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
-| 你的家乡是什么样的？ | *Nolakoa zen zure herria?* |
+| 你的家乡以前是什么样的？ | *Nolakoa zen zure herria?* |
 | 你为什么搬家？ | *Zergatik aldatu zinen etxez?* |
 
 > **A2挑战：** 用五句话写一篇你自己的迷你传记，混合使用burutua和ez-burutua。以*jaio nintzen*开始，接着描述你童年的场景（*bizi ginen, etxean...*），串联三个关键事件，并用现在时结尾。

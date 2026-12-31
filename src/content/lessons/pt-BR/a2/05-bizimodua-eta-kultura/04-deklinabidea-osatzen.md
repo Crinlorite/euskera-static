@@ -174,7 +174,7 @@ Você já viu *NON* (-an: em) no A1. **NONGO** e **NOIZKO** transformam um lugar
 
 > É o caso **NONGO/NOIZKO** (-ko após vogal: *Bilboko, etxeko*; -eko após consoante: *uztaileko*; com advérbios, -ko ou -go: *gaurko, oraingo*): "de onde" / "de quando" em sentido atributivo.
 
-| Forma | Para que |
+| Forma | Para quê |
 |---|---|
 | **-ko** singular | *Bilboko, etxeko, gaurko* |
 | **-etako** plural | *etxe**etako**, mendi**etako**, urte**etako*** |
@@ -185,7 +185,7 @@ Você já viu *NON* (-an: em) no A1. **NONGO** e **NOIZKO** transformam um lugar
 >
 > *Mendi**etako** loreak ederrak dira.* — As flores das montanhas são bonitas.
 
-## Mini-tabela resumo
+## Minitabela resumo
 
 | Caso | Sufixo | Pergunta | Exemplo |
 |---|---|---|---|
@@ -196,7 +196,7 @@ Você já viu *NON* (-an: em) no A1. **NONGO** e **NOIZKO** transformam um lugar
 | NONGO | -ko | de onde (atributo)? | *Donostiako* |
 | NOIZKO | -ko / -go | de quando? | *gaurko, atzoko, oraingo* |
 
-## Mini-texto integrador
+## Minitexto integrador
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
@@ -222,6 +222,6 @@ Agora você já domina todos os casos básicos:
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivo (negação) | -rik | *etxerik (ez dago)* |
 
-> **Desafio A2:** escreva uma frase com cada caso usando o substantivo *herri* (vila). Você verá como toda a engrenagem do basco funciona em uma única palavra.
+> **Desafio A2:** escreva uma frase com cada caso usando o substantivo *herri* (vilarejo). Você verá como toda a engrenagem do basco funciona em uma única palavra.
 
 > **Nota pedagógica:** estas declinações são a "porta para o B1": se você as dominar, já poderá construir frases ricas em informação (destino, motivo, atributo, direção). No B1, os usos abstratos são aprofundados e mais alguns são adicionados (instrumental com valor causal, partitivo estendido).

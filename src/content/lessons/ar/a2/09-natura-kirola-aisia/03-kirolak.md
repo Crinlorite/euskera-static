@@ -111,7 +111,7 @@ exercises:
 | *arrauna* | التجديف — قوارب *traineras* وراية لا كونشا |
 | *herri kirolak* | رياضة ريفية: *aizkora* (الفأس)، *harri-jasotzea* (الحجر)، *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — يوم السبت هناك مباراة كرة باسكيّة في ملعب البلدة.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — يوم السبت هناك مباراة كرة الباسك في ملعب البلدة.
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — في سبتمبر نشاهد سباقات القوارب: هيا لنشجع قارب بلدتنا!
 
@@ -119,7 +119,7 @@ exercises:
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — أمارس الرياضة: أتدرب مرتين في الأسبوع وأجري أيام الأحد.
 >
-> ***Igeri badakizu**?* — هل تعرف السباحة؟ (للتعبير عن المهارات مع الفعل *jakin*: *igeri dakit*, *dantzan dakit*...)
+> ***Igeri badakizu**?* — هل تعرف السباحة؟ (للتعبير عن المهارات مع الفعل *jakin*: *igeri dakit*، *dantzan dakit*...)
 >
 > *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — عندما كنت شابًا كنت ألعب كرة القدم؛ الآن أشاهدها فقط.
 

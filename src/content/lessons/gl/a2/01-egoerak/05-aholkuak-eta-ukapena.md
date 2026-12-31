@@ -137,11 +137,11 @@ Para A2, dúas fórmulas que convén memorizar como un bloque:
 
 Máis distante: **hobe litzateke** + *-tzea* — "sería mellor".
 
-### *Komeni zaizu / komeni da* — "convénche / convén"
+### *Komeni zaizu / komeni da* — "convenche / convén"
 
 | Galego | Éuscaro |
 |---|---|
-| Convénche andar máis | *Gehiago **ibiltzea** komeni zaizu* |
+| Convenche andar máis | *Gehiago **ibiltzea** komeni zaizu* |
 | Convén comer froita | *Fruta **jatea** komeni da* |
 | Non che convén fumar | *Erretzea **ez zaizu komeni*** |
 

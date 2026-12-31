@@ -74,8 +74,8 @@ exercises:
 
 가족 구성원이 몇 명인지 말할 때는 다음 표현을 사용합니다:
 
-- **Zenbat senide zarete?** → "형제자매가 몇 명이에요?" (복수형으로 묻는 질문으로, 당신을 포함한 형제자매의 총인원을 의미합니다.)
-- **Familia handi/txiki bat dut.** → "저는 대가족/소가족이에요."
+- **Zenbat senide zarete?** → "형제자매가 몇 명이에요?" (복수형으로 묻는 질문으로, 본인을 포함한 형제자매의 총인원을 의미합니다.)
+- **Familia handi/txiki bat dut.** → "우리 집은 대가족/소가족이에요."
 
 ## 1부터 10까지의 숫자
 
@@ -94,7 +94,7 @@ exercises:
 
 ## 수량 말하기
 
-여기서 동사 **ukan**(가지다)의 첫 번째 형태가 등장하는데, 다음 과에서 자세히 다룰 것입니다:
+여기서 동사 **ukan**(가지다)의 첫 번째 형태가 등장하는데, 앞으로 나올 과에서 자세히 다룰 것입니다:
 
 - **Anaia bat dut.** — 저는 남자 형제가 한 명 있어요.
 - **Bi anaia ditut.** — 저는 남자 형제가 두 명 있어요.
@@ -105,7 +105,7 @@ exercises:
 
 ## 자기소개에서 자주 쓰는 문장
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — 저는 대가족이에요: 남자 형제 두 명과 여자 형제 한 명이 있어요.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — 우리 집은 대가족이에요: 남자 형제 두 명과 여자 형제 한 명이 있어요.
 - *Seme bakarra / alaba bakarra naiz.* — 저는 외동이에요.
 - *Zure familia handia da?* — 대가족이에요?
 

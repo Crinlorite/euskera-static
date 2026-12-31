@@ -96,7 +96,7 @@ exercises:
 
 Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tiere vom Bauernhof und die Waldtiere. Ein dankbarer Wortschatz, voller zusammengesetzter Wörter, die Geschichten erzählen (*basurdea* = „Schwein des Waldes“).
 
-## Zuhause
+## Zu Hause
 
 | Deutsch | Baskisch |
 |---|---|

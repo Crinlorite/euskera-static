@@ -97,30 +97,30 @@ Barrament dera unitat viatgèra: era tornada. Perque un viatge non acabe en ater
 
 > ***Zer moduz** oporrak?* — Qué tal es vacances?
 >
-> ***Nora joan zineten**?* — A on anèretz?
+> ***Nora joan zineten**?* — Entà on anèretz?
 >
 > ***Zenbat egun** egon zineten?* — Quanti dies i demorèretz?
 >
-> ***Zer ikusi zenuten**?* — Qué vedèretz?
+> ***Zer ikusi zenuten**?* — Qué vedéretz?
 >
-> ***Eguraldi ona** egin zuen?* — Hèc bon temps?
+> ***Eguraldi ona** egin zuen?* — Hec bon temps?
 
 ## Eth relat: era estructura que foncione
 
-**Quan + a on + qué hèretz + ua anecdòta + eth veredicte.**
+**Quan + a on + qué héretz + ua anecdòta + eth veredicte.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
-Fixa-te ena barreja de temps verbaus, que ja contròles: *joan ginen* (pontuau) + *jaisten ginen* (abitud deth viatge) + *zen* (descripcion).
+Fixa-te ena barreja de temps verbaus, que ja contròles: *joan ginen* (puntuau) + *jaisten ginen* (abitud deth viatge) + *zen* (descripcion).
 
 ## Frases de veredicte
 
 | Aranés | Basc |
 |---|---|
 | Mos ac passèrem fòrça ben | *Primeran pasatu genuen* |
-| Valèc era pena | *Merezi izan zuen* |
+| Valec era pena | *Merezi izan zuen* |
 | Tornaram, segur | *Itzuliko gara, seguru* |
-| Non me gradèc arren | *Ez zitzaidan batere gustatu* |
+| Non m'agradèc arren | *Ez zitzaidan batere gustatu* |
 | Massa gent | *Jende gehiegi* |
 | Eth pròplèu còp, damb tu | *Hurrengoan, zurekin* |
 

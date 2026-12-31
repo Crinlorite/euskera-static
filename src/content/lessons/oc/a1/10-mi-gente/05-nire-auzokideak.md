@@ -93,17 +93,17 @@ exercises:
     es: Tostemp ei content/a
 ---
 
-Aguesta leccion intègre tot çò deth tèma 10. Ací practiques quauquarren de concrèt e util: **descríuer a tres vesins tòns** damb frases simples mès connectades. Ei era pròva de huec d'A1 — e ei exactament çò que se trabalhe enes prumères presentacions de classe.
+Aguesta leçon intègre tot çò deth tèma 10. Ací practiques quauquarren de concrèt e util: **descríuer a tres vesins tòns** damb frases simples mès connectades. Ei era pròva de huec d'A1 — e ei exactament çò que se trabalhe enes prumères presentacions de classa.
 
 ## Estructura tipe (orde recomanat)
 
-Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se bastís sola:
+Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se bastís soleta:
 
 1. **Presentacion** — *Hau nire bizilaguna da. Bera X-koa da.* (d'on ei)
-2. **Edat / estat civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
+2. **Edat / estat civiu** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Profession** — *Bera Y da.* o *Y-an lan egiten du.*
 4. **Caractèr** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
-5. **Detalhs pròpis** — quauquarren qu'observes tu: quan lo ves, qué hè.
+5. **Detalhs pròpris** — quauquarren qu'observes tu: quan lo ves, qué hè.
 
 > Non cau díder es cinc causes. Damb tres ja i a ua descripcion.
 
@@ -113,13 +113,13 @@ Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se ba
 |---|---|
 | *jatorra* | simpatic/a, pròche |
 | *atsegina* | agradable |
-| *alaia* | alègre/a |
-| *lasaia* | tranquil/a |
-| *isila* | calhat/ada |
+| *alaia* | alègre/alègra |
+| *lasaia* | tranquil/tranquilla |
+| *isila* | carat/carada |
 | *berritsua* | parlaire/a |
-| *zaratatsua* | bruient/a |
+| *zaratatsua* | brusent/a |
 | *zakarra* | desagradable / brusc |
-| *jakintsua* | sàvi/a |
+| *jakintsua* | savi/sàvia |
 
 ## Tèxte modèl
 
@@ -133,7 +133,7 @@ Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se ba
 
 ## Ara tu: descriu tres vesins tòns
 
-Seguís aguest modèl e complete-lo damb es tues donades reaus (o inventades, se vòs):
+Seguís aguest modèl e completa-lo damb es tues donades reaus (o inventades, se vòs):
 
 > *Nire bizilagunetatik hiru aukeratuko ditut.*
 >
@@ -145,7 +145,7 @@ Seguís aguest modèl e complete-lo damb es tues donades reaus (o inventades, se
 
 ## Frases connectores utiles
 
-Se vòs encadenar melhor es descripcions, aguesti connectors senzilli t'ajuden:
+Se vòs encadenar milhor es descripcions, aguesti connectors senzilhi t'ajuden:
 
 | Basc | Aranés |
 |---|---|
@@ -158,4 +158,4 @@ Se vòs encadenar melhor es descripcions, aguesti connectors senzilli t'ajuden:
 
 > Ex.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
-> **Conselh finau:** es prumères descripcions de vesins non seràn pas perfèctes. Er important ei qu'era persona que t'escote entene **qui ei**, **qué hè** e **cossí lo ves tu**. Damb aguesta base, es correccions de gramatica arriben soletes damb era practica.
+> **Conselh finau:** es prumères descripcions de vesins non seràn pas perfèctes. Er important ei qu'era persona que t'escote entene **qui ei**, **qué hè** e **com lo ves tu**. Damb aquera base, es correccions de gramatica arriben soletes damb era practica.

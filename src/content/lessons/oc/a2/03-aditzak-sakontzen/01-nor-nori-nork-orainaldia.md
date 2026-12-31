@@ -83,9 +83,9 @@ exercises:
     es: me l'a ensenhat
 ---
 
-Eth **NOR-NORI-NORK** ei eth vèrb de **tres arguments**: quauquarrés (NORK) hè quauquarren (NOR) **a quauquarrés** (NORI). En aranés correspon as construccions damb doble pronom — *te'u done*, *li ac diguí*, *me'u ensenhèc*.
+Eth **NOR-NORI-NORK** ei eth vèrb de **tres arguments**: quauquarrés (NORK) hè quauquarren (NOR) **a quauquarrés** (NORI). En aranés correspon as construccions damb doble pronòm — *te'u dongui*, *li ac diguí*, *me'u ensenhèc*.
 
-Ei eth vèrb mès complèxe deth basc, mès en A2 ne n'as pro damb dominar es **modèls mès utilizadi**.
+Ei eth vèrb mès complèxe deth basc, mès en A2 n'as pro damb dominar es **modèls mès utilizadi**.
 
 ## Era formula
 
@@ -111,11 +111,11 @@ Taula damb NOR singular ("lo"). Linhes = a qui (NORI), colomnes = qui hè (NORK)
 | zuei (a vosati) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (a eri) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
-> **Non memorizes tota era taula** de còp. Entà A2, centre-te prumèr en quate caishetes: **dizut, diot, dit, dio**. Damb aguestes quate e es sues derivades (digu, dizu, didate, diote) parles eth 80% deth temps.
+> **Non memorizes tota era taula** de còp. Entà A2, centra-te prumèr en quate caishetes: **dizut, diot, dit, dio**. Damb aqueres quate e es sues derivades (digu, dizu, didate, diote) parles eth 80% deth temps.
 
 ## Modèl mnemotecnic: es tres letres
 
-Lig es formes en tot seguir aguest orde intèrn:
+Lieg es formes en tot seguir aguest orde intèrn:
 
 > **d** + **i** + (NORI) + (NORK)
 
@@ -125,30 +125,30 @@ Lig es formes en tot seguir aguest orde intèrn:
 | **d-i-o-t** | "present + [i] + a eth + jo" | jo li ac |
 | **d-i-t** | "present + [i] + a jo + (eth)" | eth me'u |
 | **d-i-o** | "present + [i] + a eth + (eth)" | eth li ac |
-| **d-i-gu-te** | "present + [i] + a nosati + eri" | eri nos ac |
+| **d-i-gu-te** | "present + [i] + a nosati + eri" | eri mos ac |
 
 > Es marques de NORI son **-t/-da- (a jo), -zu- (a tu), -o- (a eth), -gu- (a nosati), -zue- (a vosati), -e- (a eri)**.
 
-## Concordància damb er OBJÈCTE (NOR)
+## Concordança damb er OBJÈCTE (NOR)
 
-S'er objècte ei **plurau** ("los"), era forma cambie. Entà A2 conven reconéisher era parelha:
+S'er objècte ei **plurau** ("les"), era forma càmbie. Entà A2 conven reconéisher era parelha:
 
 | Objècte singular | Objècte plurau | Aranés |
 |---|---|---|
-| dizut | **dizkizut** | te'u / te'us |
-| diot | **dizkiot** | li ac / li es |
-| dit | **dizkit** | me'u / me'us |
-| digute | **dizkigute** | nos ac / nos es |
+| dizut | **dizkizut** | te'u / te les |
+| diot | **dizkiot** | li ac / li les |
+| dit | **dizkit** | me'u / me les |
+| digute | **dizkigute** | mos ac / mos les |
 
 > *Eman dizkizut bi liburuak.* — T'è dat es dus libres.
 
 ## E, clar, eth **NORK** pòrte -k
 
-Eth subjècte de NOR-NORI-NORK ei ergatiu (parier qu'en NOR-NORK):
+Eth subjècte de NOR-NORI-NORK ei ergatiu (parièr qu'en NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander a dat un present a Ainara.
 >
-> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Er ajò a condat ua istòria ath hilh.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Eth pairin a condat ua istòria ath hilh.
 
 ## Vèrbs tipics NOR-NORI-NORK
 
@@ -162,7 +162,7 @@ Eth subjècte de NOR-NORI-NORK ei ergatiu (parier qu'en NOR-NORK):
 | *kontatu* | condar | *Ipuina kontatu digute.* |
 | *bidali* | enviar | *Mezua bidali dizut.* |
 | *idatzi* | escríuer (a) | *Eskutitz bat idatzi diot.* |
-| *eskaini* | aufrir | *Lana eskaini diote.* |
+| *eskaini* | ofrir | *Lana eskaini diote.* |
 | *gomendatu* | recomanar | *Liburua gomendatu didazu.* |
 
 ## Distincion: dar **a** quauquarrés vs dar **quauquarren**
@@ -187,10 +187,10 @@ Compara es tres tipes de "dar":
 >
 > *— Ez, oraindik ez **diot esan**. Bihar **kontatuko diot**.*
 
-## Trampes frecuentes
+## Trampes freqüentes
 
-1. **Non confóner *dut* damb *diot*.** *Dut* = NOR-NORK ("lo"). *Diot* = NOR-NORI-NORK ("li ac"). S'era frasa a un **destinatari** (a quauquarrés), sòle èster NOR-NORI-NORK.
-2. **Eth destinatari pòrte -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (açò serie eth subjècte).
+1. **Non confóner *dut* damb *diot*.** *Dut* = NOR-NORK ("lo"). *Diot* = NOR-NORI-NORK ("li ac"). S'era frasa a un **destinatari** (a quauquarrés), sòl èster NOR-NORI-NORK.
+2. **Eth destinatari pòrte -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (aquerò serie eth subjècte).
 3. **Eth subjècte contunhe de portar -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Nòta pedagogica:** era taula NOR-NORI-NORK ei famosa pera sua densitat. Era estrategia A2 ei **interiorizar prumèr es quate o cinc caishetes mès utilizades** e reconéisher es autes ena lectura. Es anaràs integrant en parlar.
+> **Nòta pedagogica:** era taula NOR-NORI-NORK ei famosa pera sua densitat. Era estrategia A2 ei **interiorizar prumèr es quate o cinc caishetes mès utilizades** e reconéisher es autes ena lectura. Les anaràs integrant en parlar.

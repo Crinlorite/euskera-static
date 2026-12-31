@@ -92,7 +92,7 @@ exercises:
     es: teilen
 ---
 
-Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du hundertmal am Tag benutzt — jetzt auf Baskisch, das außerdem transparente und gut konstruierte Wörter zu bieten hat (*pasahitza* = Wort zum Passieren; *sakelakoa* = "das für die Tasche").
+Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du hundertmal am Tag benutzt — jetzt auf Baskisch, das außerdem transparente und gut konstruierte Wörter zu bieten hat (*pasahitza* = Wort zum Passieren; *sakelakoa* = „das für die Tasche“).
 
 ## Die Geräte
 

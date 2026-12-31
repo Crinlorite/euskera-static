@@ -107,10 +107,10 @@ Saber liéger eth menú te daurís pòrtes. Ena màger part des jatetxeak veirà
 
 | Basc | Aranés | Quan |
 |---|---|---|
-| *eguneko menua* | menú deth dia | prètz fixe, opcions limitades |
+| *eguneko menua* | menú deth dia | prètz fix, opcions limitades |
 | *karta* | carta | ara carta, causisses liurament |
 
-Eth cambrèr acostume a preguntar:
+Eth crambèr acostume a preguntar:
 
 - **Menua ala karta nahi duzue?** — Voletz menú o carta?
 
@@ -124,16 +124,16 @@ Eth cambrèr acostume a preguntar:
 | *postrea* | pòstre |
 | *edaria* | beguda |
 
-> *Lehen* = prumèr. *Bigarren* = dusau. *Postrea* ei un manlhèu clar e s'emplègue parièr.
+> *Lehen* = prumèr. *Bigarren* = dusau. *Postrea* ei un malhèu clar e s'emplegue parièr.
 
 ## Lehen platera (tipics)
 
-Ensalades, sopes e legums son abituaus:
+Enciams, sopes e legums son abituaus:
 
-- *entsalada mistoa* — ensalada mixta
+- *entsalada mistoa* — enciam mixte
 - *entsalada errusiarra* — ensaladilha russa
 - *zopa* — sopa
-- *porrusalda* — sopa de pòrres e trumfa
+- *porrusalda* — sopa de puèrros e truha
 - *babarrunak* — mongetes
 - *paella* — paella
 
@@ -143,20 +143,20 @@ Aciu se separe entre **arrainak** (peishi) e **haragiak** (carns):
 
 | Arrainak | Haragiak |
 |---|---|
-| *legatza* (lui) | *oilaskoa* (poth) |
-| *bakailaoa* (bacalhau) | *txuleta* (costèla) |
-| *antxoak* (anchòes) | *xerra* (filet) |
-| *itsas zapoa* (rap) | *arkume txuletak* (costèles d'anhèth) |
+| *legatza* (merluç) | *oilaskoa* (poth) |
+| *bakailaoa* (bacalhà) | *txuleta* (costelha) |
+| *antxoak* (anchòies) | *xerra* (filet) |
+| *itsas zapoa* (baudròi) | *arkume txuletak* (costelhes d'anhèth) |
 
 ## Postrea
 
 Pòstres classics enes jatetxeak bascs:
 
-- *flana* — flam
+- *flana* — flan
 - *izozkia* — gelat
 - *sagar tarta* — tarta de poma
 - *mamia* — calhada
-- *arroz-esnea* — arrós damb lèit
+- *arroz-esnea* — arròs damb lèit
 - *gazta eta intxaurrak* — hormatge damb esquilhòts
 
 ## Edariak (begudes)
@@ -164,8 +164,8 @@ Pòstres classics enes jatetxeak bascs:
 - *ardo beltza* — vin nere
 - *ardo gorria* — vin rosat o claret
 - *ardo zuria* — vin blanc
-- *garagardoa* — bièrra
-- *sagardoa* — sidra
+- *garagardoa* — cervesa
+- *sagardoa* — cidra
 - *ura* — aigua
 - *kafea* — cafè
 

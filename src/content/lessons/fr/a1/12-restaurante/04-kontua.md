@@ -103,7 +103,7 @@ Trois manières, toutes correctes :
 |---|---|
 | *Txartelaz ordain dezaket?* | Je peux payer par carte ? |
 | *Eskudirutan ordainduko dut.* | Je paierai en espèces. |
-| *Tori!* | Tiens ! (en donnant l'argent) |
+| *Tori!* | Tenez ! (en donnant l'argent) |
 | *Hemen daukazu kanbioa.* | Voici votre monnaie. |
 | *Ez daukat kanbiorik.* | Je n'ai pas de monnaie. |
 
@@ -114,13 +114,13 @@ Trois manières, toutes correctes :
 En Euskal Herria, **le pourboire n'est pas obligatoire**. En général :
 
 - Dans les bars et pour les repas informels : laisser la petite monnaie (50 centimes à 1 euro).
-- Dans les restaurants avec une addition plus élevée : 1 à 2 euros par personne si le repas vous a plu.
+- Dans les restaurants avec une addition plus élevée : 1 à 2 euros par personne si le repas t'a plu.
 - Les 10 % typiques d'autres pays ne sont jamais nécessaires.
 
 ## Prendre congé
 
 - **Eskerrik asko, oso goxo zegoen!** — Merci beaucoup, c'était très bon !
-- **Zuri! Agur!** — De rien ! Au revoir !
+- **Zuri! Agur!** — À vous ! Au revoir !
 - **Hurrengora arte!** — À la prochaine !
 
 ## Mini-séquence complète

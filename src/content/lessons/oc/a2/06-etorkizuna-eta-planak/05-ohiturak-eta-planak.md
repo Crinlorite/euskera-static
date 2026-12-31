@@ -100,7 +100,7 @@ exercises:
     es: 'ARA: sò en camin'
 ---
 
-Darrèra leccion dera unitat — e fin d'un cicle enorme: damb eth futur ja ena pòcha, **domines es tres temps**. Aguesta leccion ahig era guinda (*ohi*, eth "soler" basc) e te hè mòir ua madeisha idèa peth passat, present-abitud e futur. Aguest ei, exactament, çò qu'un tribunau d'A2 vò enténer.
+Darrèra leçon dera unitat — e fin d'un cicle enorme: damb eth futur ja ena pòcha, **domines es tres temps**. Aguesta leçon ahig era guinda (*ohi*, eth "soler" basc) e te hè mòir ua madeisha idèa peth passat, present-abitud e futur. Aguest ei, exactament, çò qu'un tribunau d'A2 vò enténer.
 
 ## "Ohi" — eth *soler* basc
 
@@ -109,16 +109,16 @@ Darrèra leccion dera unitat — e fin d'un cicle enorme: damb eth futur ja ena 
 | Aranés | Basc |
 |---|---|
 | Sòli anar en bici tath trabalh | *Lanera bizikletaz joan **ohi** naiz* |
-| Solim dinar en casa dera mairia | *Amonaren etxean bazkaldu **ohi** dugu* |
+| Solem dinar en casa dera mairia | *Amonaren etxean bazkaldu **ohi** dugu* |
 | Sòl vier tard | *Berandu etorri **ohi** da* |
-| Solie fumar (ja non) | *Erre **ohi** nuen* |
+| Solia humar (ja non) | *Erre **ohi** nuen* |
 
-Duès nòtes:
+Dues nòtes:
 
 1. **En afirmativa, era posicion ei fixa**: entre participi e auxiliar. *Joan ohi naiz* ✓ — jamès *ohi joan naiz*. En negativa que va just darrèr de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (non i vau de costuma).
-2. Damb er **auxiliar en passat** obtens "solie": *joan ohi nintzen* (solie anar). Ei cosin german der imperfèct que ja coneishes (*joaten nintzen*) — *ohi* soslinhe era costum.
+2. Damb er **auxiliar en passat** obties "solia": *joan ohi nintzen* (solia anar). Ei cosin german der imperfècte que ja coneishes (*joaten nintzen*) — *ohi* soslinhe era costuma.
 
-> **E sense "ohi"?** Eth present abituau (*joaten naiz*) ja exprimís abitud. *Ohi* ei un renfort elegant, fòrça de tèxte escrit e d'examen. Emplega'l quan volgues sonar fin: *Igandeetan hondartzara joan ohi gara.*
+> **E sense "ohi"?** Eth present abituau (*joaten naiz*) ja exprimís abitud. *Ohi* ei un refòrç elegant, fòrça de tèxte escrit e d'examen. Emplega'l quan volgues sonar fin: *Igandeetan hondartzara joan ohi gara.*
 
 ## Es advèrbis qu'acompanhen era abitud
 
@@ -126,24 +126,24 @@ Duès nòtes:
 |---|---|
 | Normaument | *normalean* |
 | Era majoria de viatges | *gehienetan* |
-| Guaireben tostemp | *ia beti* |
+| Gaireben tostemp | *ia beti* |
 | A viatges | *batzuetan* |
-| Guaireben jamès | *ia inoiz ez* |
+| Gaireben jamès | *ia inoiz ez* |
 | Cada maitin / cada an | *goizero / urtero* |
 | Es dimenges | *igandeetan* |
 
-## Era mapa completa des temps (eth tòn resum definitiu)
+## Era mapa complèta des temps (eth tòn resum definitiu)
 
 | Idèa | Basc | Temps |
 |---|---|---|
 | Vau (abitud) | *joaten naiz* / *joan ohi naiz* | present abituau |
 | Sò anant | *joaten ari naiz* | present en cors |
 | È anat (aué) | *joan naiz* | passat recent |
-| Anè (un dia) | *joan nintzen* | passat pontuau |
-| Anaue / solie anar | *joaten nintzen* / *joan ohi nintzen* | passat abituau |
+| Anè (un dia) | *joan nintzen* | passat puntuau |
+| Anaua / solia anar | *joaten nintzen* / *joan ohi nintzen* | passat abituau |
 | Anarè | ***joango naiz*** | **futur** |
 
-Sies caishes. Un solet vèrb. **Totes tues.**
+Sies caishetes. Un solet vèrb. **Totes tues.**
 
 ## Mini-tèxte: abans, ara e deman
 

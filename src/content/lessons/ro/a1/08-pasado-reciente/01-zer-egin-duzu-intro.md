@@ -86,15 +86,15 @@ exercises:
   - { eu: 'Ikusi dut', es: 'am văzut' }
 ---
 
-În limba bască, pentru a povesti ce ai făcut de curând — mai ales azi — se folosește **orainaldi burutua** (literal „prezent perfect”), care echivalează cu *am mâncat / m-am dus* din română. Este ceea ce se cunoaște ca **trecutul recent**.
+În limba bască, pentru a povesti ce ai făcut de curând — mai ales azi — se folosește **orainaldi burutua** (literal „prezent perfect”), care echivalează cu *am mâncat / m-am dus* din română. Este ceea ce se cunoaște ca **trecutul recent**. Spre deosebire de perfectul compus din română, de obicei nu se folosește pentru ieri: pentru asta există trecutul complet, pe care îl vei vedea mai târziu.
 
 ## Formula este foarte simplă
 
 > **Partizipioa + auxiliar (izan sau ukan)**
 
-În comparație cu aspectul obișnuit pe care l-ai văzut în unitatea anterioară, singurul lucru care se schimbă este că verbul este **fără -tzen / -ten**:
+În comparație cu aspectul habitual pe care l-ai văzut în unitatea anterioară, singurul lucru care se schimbă este că verbul este **fără -tzen / -ten**:
 
-| Obișnuit | Trecut recent | Română |
+| Habitual | Trecut recent | Română |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | iau micul dejun → am luat micul dejun |
 | *jaten dut* | **jan dut** | mănânc → am mâncat |
@@ -102,10 +102,10 @@ exercises:
 | *etortzen naiz* | **etorri naiz** | vin → am venit |
 | *ikusten dut* | **ikusi dut** | văd → am văzut |
 
-> **Este aceeași diferență ca în română** între prezentul obișnuit și perfectul compus:
+> **Este aceeași diferență ca în română** între prezentul habitual și perfectul compus:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — În fiecare zi merg la euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Azi dimineață am mers la euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Azi-dimineață am mers la euskaltegi.
 
 ## Cea mai naturală întrebare
 
@@ -113,7 +113,7 @@ exercises:
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Am muncit și apoi am mers la cinema.
 
-Fii atent la cele două forme: **lan egin dut** (cu *dut* pentru că „a munci” are complement direct în bască) și **joan naiz** (cu *naiz* pentru că „a merge” nu are complement direct).
+Observă cele două forme: **lan egin dut** (cu *dut* pentru că „a munci” are complement direct în bască) și **joan naiz** (cu *naiz* pentru că „a merge” nu are complement direct).
 
 ## Cele două auxiliare — recapitulare rapidă
 
@@ -149,4 +149,4 @@ Fii atent la cele două forme: **lan egin dut** (cu *dut* pentru că „a munci�
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Rezumat de pornire:** tot șiretlicul este să știi ce auxiliar folosește fiecare verb (vom vedea în următoarele două lecții) și să menții participiul fără marca obișnuită *-tzen/-ten*.
+> **Rezumat de pornire:** tot șiretlicul este să știi ce auxiliar folosește fiecare verb (vom vedea în următoarele două lecții) și să menții participiul fără marca habituală *-tzen/-ten*.

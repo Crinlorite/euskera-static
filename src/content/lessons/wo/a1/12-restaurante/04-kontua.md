@@ -104,8 +104,8 @@ Jeexitalu lekk bi am na anamam bu tuuti: laaj kont bi, fey, te tàggu.
 | *Txartelaz ordain dezaket?* | Ndax mën naa fey ak kart? |
 | *Eskudirutan ordainduko dut.* | Dinaa fey ak xaalis bu loxo. |
 | *Tori!* | Jëlal! (bu nga jox xaalis bi) |
-| *Hemen daukazu kanbioa.* | Fii la weccit bi. |
-| *Ez daukat kanbiorik.* | Amu ma weccit. |
+| *Hemen daukazu kanbioa.* | Sa weccit a ngii. |
+| *Ez daukat kanbiorik.* | Amuma weccit. |
 
 > *Eskudiru* = "xaalis ci loxo" → xaalis bu fey. *Txartel* = kart. *Kanbio* ab baat bu jële la, te dees na ko jëfandikoo bu yomb.
 
@@ -120,7 +120,7 @@ Ci Euskal Herria **yool du war**. Li faral a am:
 ## Tàggu
 
 - **Eskerrik asko, oso goxo zegoen!** — Jërejëf bu bare, neexoon na lool!
-- **Zuri! Agur!** — Ci yow! Ba beneen!
+- **Zuri! Agur!** — Yow itam! Ba beneen!
 - **Hurrengora arte!** — Ba beneen yoon!
 
 ## Anam bu mat bu tuuti

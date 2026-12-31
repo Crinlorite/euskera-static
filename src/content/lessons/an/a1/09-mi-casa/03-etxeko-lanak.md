@@ -109,13 +109,13 @@ En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** 
 
 ## D'a forma de diccionario a o present habitual
 
-Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambia t'a forma con `-tzen` u `-ten` (a que viés en a unidat 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ya conoixes de *ukan*):
+Cuan una acción se repite habitualment (toz os días, cada semana…), o verbo cambea t'a forma con `-tzen` u `-ten` (a que viés en a unidat 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ya conoixes de *ukan*):
 
 | Persona | Eixemplo | Aragonés |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Yo limpio a casa. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | Tu planchas a ropa. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | Mio pai prepara a comida. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | Mi pai prepara a comida. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nusatros femos a compra. |
 
 > En ista lección no cal dominar a conchugación. Queda-te con o patrón **`-t(z)en` + dut/du** pa charrar d'a rutina.
@@ -132,10 +132,10 @@ Pa decir cada cuan fas una faina:
 
 > *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — En a mía casa plancho una vegada por semana, pero limpio a cocina toz os días.
 
-## Preguntar qui fa qué
+## Preguntar quí fa qué
 
-- **Nork garbitzen ditu ontziak?** — Qui frega os platos?
-- **Nor arduratzen da arropaz?** — Qui s'encarga d'a ropa?
+- **Nork garbitzen ditu ontziak?** — Quí frega os platos?
+- **Nor arduratzen da arropaz?** — Quí s'encarga d'a ropa?
 - **Zuri gustatzen zaizu kozinatzea?** — T'agrada cocinar?
 
-> **Nota cultural:** as enquestas sobre o reparto de fainas en a casa son un clasico en os manuals d'*euskaltegi* — y por una razón. Ye vocabulario muit útil pa conversacions reals con amigos y familia.
+> **Nota cultural:** as enquestas sobre o reparto de fainas en a casa son un clasico en os manuals d'*euskaltegi* — y por una razón. Ye vocabulario muito útil pa conversacions reyals con amigos y familia.

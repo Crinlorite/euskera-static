@@ -109,7 +109,7 @@ Wuute na ak yeneen yi: ci "ak digg", plireer (pluriel) bi du ci waxtu bi, *erdia
 | 5:30 | **Bost eta erdiak dira** |
 | 7:30 | **Zazpi eta erdiak dira** |
 
-> Xoolal: ak *eta erdiak* lim bi dem na **ñàkk -ak** (*bost eta erdiak*, du *bostak eta erdiak*), ndax plireer bi *erdiak* rekk moo ko yor. Ci benn ak ñaar, noonu itam: *ordu bat eta erdiak*, *ordu bi eta erdiak* (du *ordu bata…* du *ordu biak…*). Lii mooy anam bu *batua*; ci Iparralde dinga dégg plireer ci ñaari berab yi (*bost orenak eta erdiak*, *bostak eta erdiak*).
+> Xoolal: ak *eta erdiak* lim bi dem na **ñàkk -ak** (*bost eta erdiak*, du *bostak eta erdiak*), ndax plireer bi *erdiak* rekk moo ko yor. Ci benn ak ñaar, noonu itam: *ordu bat eta erdiak*, *ordu bi eta erdiak* (du *ordu bata…* du *ordu biak…*). Lii mooy anam bu *batua*; ci Iparralde dinga dégg plireer ci ñaari barab yi (*bost orenak eta erdiak*, *bostak eta erdiak*).
 
 ## "Ak ñeenteel" ak minit yu weesu
 
@@ -160,4 +160,4 @@ Dale ci digg jëm kanam, dees na wax ak waxtu bi ci topp, ak baat **gutxi** ("de
 >
 > *— **Zortziak laurden gutxi dira.*** (Juróom-ñetti waxtu des ñeenteel la.)
 
-> **Kàddu ci aada:** ci dëkk yu Bask yu bare, kloocu egliz dañuy wone waxtu yi ak ñeenteel yi. Boo taxaw di leen déglu, sa nopp dina miin modeelu kàddu bi balaa sa gémmiñ di ko def rekk.
+> **Kàddu ci aada:** ci dëkk yu Bask yu bare, kloocu egliz dañuy wone waxtu yi ak ñeenteel yi. Boo taxawee di leen déglu, sa nopp dina miin modeelu kàddu bi balaa sa gémmiñ di ko def rekk.

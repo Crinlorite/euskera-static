@@ -102,8 +102,8 @@ exercises:
 
 - **X euro balio du** — كتسوا X أورو.
    - *Botilak lau euro balio du.* → القرعة كتسوا 4 أورو.
-- **Kiloa X eurotan dago** — الكيلو ب X أورو.
-   - *Kiloa hamar eurotan dago.* → الكيلو ب 10 أورو.
+- **Kiloa X eurotan dago** — الكيلو بـ X أورو.
+   - *Kiloa hamar eurotan dago.* → الكيلو بـ 10 أورو.
 
 > *Eurotan* معناها "بالأورو" (الحالة NON (inesiboa))، وكيتقال حتى *euroan*: *Kiloa hamar euroan dago*. وفالهضرة ديال كل نهار كتسمع بزاف غير "*Hamar euro*" بلا فعل، بحال ملي كنقولو فالدارجة "عشرة دراهم" وصافي.
 
@@ -112,7 +112,7 @@ exercises:
 - **Garestia da** — غالي.
 - **Merkea da** — رخيص.
 - **Hau garestia da!** — هادشي غالي!
-- **Merkeak ere ez!** — حتى هوما ماشي رخاص! (حرفياً: "ولا حتى رخاص")
+- **Merkeak ere ez!** — حتى هوما ماشي رخاص! (حرفيا: "ولا حتى رخاص")
 
 ## الخلاص والصرف
 

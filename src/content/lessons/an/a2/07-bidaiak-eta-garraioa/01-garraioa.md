@@ -85,7 +85,7 @@ exercises:
     - { eu: "bizikletaz", es: "en bici" }
 ---
 
-Empecipia a unidat viachera. Primera aturada: **os medios de transporte** y os verbos pa usar-los. Con o instrumental *-z* que ya conoixes de l'A1, decir "en tren" u "en bici" ye un sufixo.
+Prencipia a unidat viachera. Primera aturada: **os medios de transporte** y os verbos pa usar-los. Con o instrumental *-z* que ya conoixes de l'A1, decir "en tren" u "en bici" ye un sufixo.
 
 ## Os medios
 

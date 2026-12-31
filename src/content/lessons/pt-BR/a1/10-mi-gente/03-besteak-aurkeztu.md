@@ -79,7 +79,7 @@ exercises:
     es: Você o/a conhece?
 ---
 
-Até agora você aprendeu a falar sobre si mesmo (*Ni X naiz*) e sobre seu interlocutor (*Zu X zara*). Nesta lição, você adiciona a peça que faltava: **falar de outra pessoa**, apresentá-la, dizer quem ela é e o que faz.
+Até agora você aprendeu a falar sobre você (*Ni X naiz*) e sobre seu interlocutor (*Zu X zara*). Nesta lição, você adiciona a peça que faltava: **falar de outra pessoa**, apresentá-la, dizer quem ela é e o que faz.
 
 ## Os demonstrativos
 
@@ -143,4 +143,4 @@ Assim como você já sabe com *izan*, a negação vem antes do verbo:
 - *Hau **ez da** Egoitz.* — Este não é Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Ele/ela não é médico/a, é professor/a.
 
-> **Dica:** para não se confundir com a ordem, lembre-se que na negação o **ez vem sempre logo antes do verbo conjugado**: *ez da*, *ez naiz*, *ez gara*.
+> **Dica:** para não se confundir com a ordem, lembre-se de que na negação o **ez vem sempre logo antes do verbo conjugado**: *ez da*, *ez naiz*, *ez gara*.

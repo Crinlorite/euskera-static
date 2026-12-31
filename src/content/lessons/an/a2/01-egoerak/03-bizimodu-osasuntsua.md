@@ -118,7 +118,7 @@ Charrar d'**estilo de vida** y **medio ambient** ye un bloque clasico de l'A2: s
 > Frases tipicas:
 >
 > - *Kirola egiten dut astean hiru aldiz.* — Faigo esporte tres vegadas a la semana.
-> - *Erretzeari utzi diot.* — He deixau de fumar.
+> - *Erretzeari utzi diot.* — He dixau de fumar.
 > - *Ez dut alkoholik edaten astegunetan.* — No bebo alcol entre semana.
 
 ## Frecuencia: *X aldiz*
@@ -187,4 +187,4 @@ Pa decir "X vegadas" fas servir a formula **numero + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Nota cultural:** as *auzo-elkarteak* (asociacions de vecins) son una pieza fundamental d'a vida social en muitos lugars d'Euskal Herria. Organizan fiestas, tallers de basco, salidas a o mont y campanyas medioambientals. Participar-ie ye una d'as millors maneras de practicar a luenga en o suyo uso real.
+> **Nota cultural:** as *auzo-elkarteak* (asociacions de vecins) son una pieza fundamental d'a vida social en muitos lugars d'Euskal Herria. Organizan fiestas, tallers de basco, salidas a o mont y campanyas medioambientals. Participar-ie ye una d'as millors maneras de practicar a luenga en o suyo uso reyal.

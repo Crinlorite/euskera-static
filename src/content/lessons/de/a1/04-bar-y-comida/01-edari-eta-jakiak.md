@@ -97,7 +97,7 @@ Kaffee ist wahrscheinlich das, was du am häufigsten bestellen wirst. Es gibt ih
 | *infusioa* | Kräutertee |
 | *tea* | Tee |
 
-> *Kafesne* bedeutet wörtlich „Kaffee-Milch“. Das Baskische bildet viele zusammengesetzte Wörter auf diese Weise, ohne Bindestrich und mit dem Hauptwort am Ende.
+> *Kafesne* bedeutet wörtlich „Kaffee-Milch“. Das Baskische bildet viele zusammengesetzte Wörter auf diese Weise, ohne Bindestrich und mit dem Grundwort am Ende.
 
 ## Andere Getränke
 

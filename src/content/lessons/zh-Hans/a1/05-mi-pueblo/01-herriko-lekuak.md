@@ -153,7 +153,7 @@ exercises:
 | *botika* / *farmazia* | 药店 |
 | *ile-apaindegia* | 理发店 |
 | *liburutegia* | 图书馆 |
-| *eskola* / *ikastola* | 学校 / 巴斯克语学校 |
+| *eskola* / *ikastola* | 学校 / 用巴斯克语授课的学校 |
 | *euskaltegia* | 巴斯克语学校 |
 | *eliza* | 教堂 |
 | *kiroldegia* | 体育中心 |

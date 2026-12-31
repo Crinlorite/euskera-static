@@ -75,13 +75,13 @@ exercises:
 
 بالإضافة إلى بعض المحددات المفيدة للتخصيص (*pixka bat, askoz, dezente*).
 
-## اللاحقة -**egi** — "جداً" أو "أكثر من اللازم"
+## اللاحقة -**egi** — "أكثر من اللازم"
 
-للقول بأن شيئًا ما **مفرط**، تضيف **-egi** إلى الصفة (*handiegi da* = *handiegia da*; *beroegi dago*):
+للقول بأن شيئًا ما **مفرط**، تضيف **-egi** إلى الصفة (*handiegi da* = *handiegia da*؛ *beroegi dago*):
 
 | الصفة | مفرط |
 |---|---|
-| *handia* (كبير) | *handi**egia*** (كبير جدًا) |
+| *handia* (كبير) | *handi**egia*** (كبير أكثر من اللازم) |
 | *txikia* (صغير) | *txiki**egia*** |
 | *garestia* (غالٍ) | *garesti**egia*** |
 | *beroa* (ساخن) | *bero**egia*** |
@@ -89,11 +89,11 @@ exercises:
 | *zaila* (صعب) | *zail**egia*** |
 | *azkarra* (سريع) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — هذا القميص كبير جدًا بالنسبة لي.
+> *Alkandora hau **handiegia** da niretzat.* — هذا القميص كبير أكثر من اللازم بالنسبة لي.
 >
-> *Kafea **beroegi** dago.* — القهوة ساخنة جدًا.
+> *Kafea **beroegi** dago.* — القهوة ساخنة أكثر من اللازم.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — كان المساق صعبًا جدًا بالنسبة لنا.
+> *Ikastaroa **zailegia** zen guretzat.* — كان المساق صعبًا أكثر من اللازم بالنسبة لنا.
 
 ## *Gehiegi* و *gutxiegi*
 
@@ -108,7 +108,7 @@ exercises:
 
 > *Gehiegi jan dut.* — لقد أكلت أكثر من اللازم.
 >
-> *Gutxiegi lo egiten duzu.* — أنت تنام قليلاً (أقل من اللازم).
+> *Gutxiegi lo egiten duzu.* — أنت تنام قليلًا (أقل من اللازم).
 >
 > *Hori **gehiegi** da niretzat.* — هذا أكثر من اللازم بالنسبة لي.
 
@@ -129,7 +129,7 @@ exercises:
 | أسرع فأسرع | *Gero eta **azkarrago*** |
 | أبطأ فأبطأ | *Gero eta **polikiago*** |
 
-> *Bilbo gero eta handiagoa da.* — بيلباو تكبر أكثر فأكثر.
+> *Bilbo gero eta handiagoa da.* — بلباو تكبر أكثر فأكثر.
 >
 > *Eguraldia gero eta okerrago dago.* — الطقس يزداد سوءًا.
 >
@@ -137,13 +137,13 @@ exercises:
 
 > **خدعة للتذكر:** *gero eta* تعني حرفيًا "ثم و" — الفكرة هي "ثم، ثم، ثم المزيد...". إنها الطريقة الباسكية للتعبير عن التدرج.
 
-## *Hain* — "جداً" أو "إلى هذا الحد" (مع النفي أو بدونه)
+## *Hain* — "إلى هذا الحد" (مع النفي أو بدونه)
 
 | العربية | الباسكية |
 |---|---|
-| إنه كبير جدًا | *Hain handia da* |
+| إنه كبير إلى هذا الحد | *Hain handia da* |
 | ليس غاليًا إلى هذا الحد | *Ez da **hain** garestia* |
-| إنه جميل جدًا! | *Hain polita da!* |
+| إنه جميل إلى هذا الحد! | *Hain polita da!* |
 
 > للتعبير عن "ليس... مثل..."، تُستخدم *bezain* (الدرس السابق):
 >
@@ -155,7 +155,7 @@ exercises:
 
 | العربية | الباسكية | مثال |
 |---|---|---|
-| قليلاً | *pixka bat* | *Pixka bat handiagoa* (أكبر قليلاً) |
+| قليلًا | *pixka bat* | *Pixka bat handiagoa* (أكبر قليلًا) |
 | بعض الشيء | *zerbait / zertxobait* | *Zertxobait txikiagoa* (أصغر بعض الشيء) |
 | إلى حد كبير | *dezente* | *Dezente hobea* (أفضل إلى حد كبير) |
 | كثيرًا | *askoz* | *Askoz hobea* (أفضل بكثير) |
@@ -163,7 +163,7 @@ exercises:
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — هذا المنزل أكبر بكثير من منزلك.
 >
-> *Pixka bat goizago etorriko naiz.* — سآتي أبكر قليلاً.
+> *Pixka bat goizago etorriko naiz.* — سآتي أبكر قليلًا.
 
 ## *Hain... ezen* (مستوى متقدم) / *hainbeste...*
 

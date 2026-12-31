@@ -124,7 +124,7 @@ Az egész NOR-NORI, amit már tudsz (*zait, zaio, zaigu…*), továbbra is érv�
 | Festeni / rajzolni | *margotzea / marraztea* |
 | Utazni | *bidaiatzea* |
 | A kertet gondozni | *baratzea zaintzea* |
-| A videojátékok | *bideojokoak* |
+| A videójátékok | *bideojokoak* |
 | Varrni / kötni | *jostea / puntua egitea* |
 
 ## Kérdezni és dicsekedni

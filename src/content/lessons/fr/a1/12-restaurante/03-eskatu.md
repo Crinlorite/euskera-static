@@ -88,7 +88,7 @@ Le serveur commencera par l'une de ces phrases :
 
 ## Structurer la commande
 
-Pour organiser votre commande, voici quatre expressions très utiles :
+Pour organiser ta commande, voici quatre expressions très utiles :
 
 | Basque | Français |
 |---|---|

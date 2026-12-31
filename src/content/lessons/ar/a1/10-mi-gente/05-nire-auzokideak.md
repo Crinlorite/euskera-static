@@ -151,10 +151,10 @@ exercises:
 |---|---|
 | *eta* | و |
 | *baina* | لكن |
-| *baita ere* | أيضاً |
+| *baita ere* | أيضًا |
 | *gainera* | بالإضافة إلى ذلك |
 | *adibidez* | على سبيل المثال |
-| *batzuetan* | أحياناً |
+| *batzuetan* | أحيانًا |
 
 > مثال: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 

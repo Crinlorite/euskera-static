@@ -112,7 +112,7 @@ exercises:
     es: 'tolluwaay B1!'
 ---
 
-Njàng bu mujj bu A2. **Amul grameer bu bees** — am na lu gën a baax: seet ne lépp nga jàng, mën na dox BOOLE. Anamu egzame: jàngal, dégg sa baat bu biir ci euskera te tontu. *Ea zer moduz!*
+Njàng bu mujj bu A2. **Amul gramer bu bees** — am na lu gën a baax: seet ne lépp nga jàng, mën na dox BOOLE. Anamu egzame: jàngal, dégg sa baat bu biir ci euskera te tontu. *Ea zer moduz!*
 
 ## Kàrt bu li sa bos la
 
@@ -141,10 +141,10 @@ Dégg nga ko bépp? Loolu, moom, mooy am A2.
 
 ## Seet sa bopp bu dëgg
 
-Mën nga wax ni nga moom A2 bu xamoo def lii te xoolul:
+Mën nga wax ni nga moom A2 boo xamee def lii te xooluloo:
 
-1. ✅ Nettali **lan nga def** diw-ayubés bu weesu (ñetti kàddu ci pase).
-2. ✅ Nettali **lan dinga def** diw-ayubés bu ñëw (ñetti kàddu ci futir).
+1. ✅ Nettali **lan nga def** wikën bu weesu (ñetti kàddu ci pase).
+2. ✅ Nettali **lan dinga def** wikën bu ñëw (ñetti kàddu ci futir).
 3. ✅ Laaj mbir ci bitik **te delloo ko** bés bu ci topp.
 4. ✅ Bàyyi **mesaas ci telefon**: kan nga, lan nga bëgg, ñu la woo.
 5. ✅ Nettali **sa dund** ci juróom-benni kàddu (pase → prezan → plaan).

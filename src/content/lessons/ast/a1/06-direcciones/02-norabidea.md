@@ -113,10 +113,10 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 
 | Forma | Verbu base | Sentíu |
 |---|---|---|
-| **Jo** | jo | golpia / dirixe (jo ezkerrera = xira a la esquierda) |
-| **Segi** / **Jarraitu** | segitu / jarraitu | sigue, continúa |
+| **Jo** | jo | golpia / dirixi (jo ezkerrera = xira a la esquierda) |
+| **Segi** / **Jarraitu** | segitu / jarraitu | sigui, continúa |
 | **Hartu** | hartu | toma (hartu kale hau = toma esta cai) |
-| **Igo** | igo | xube |
+| **Igo** | igo | xubi |
 | **Jaitsi** | jaitsi | baxa |
 | **Sartu** | sartu | entra |
 | **Irten** | irten | sal |
@@ -156,17 +156,17 @@ N'eusquera, l'imperativu afirmativu de los verbos de movimientu ye mui direutu:
 ## Frases tipu
 
 - **Jo ezkerrera bidegurutzean.** — Xira a la esquierda nel cruce.
-- **Segi aurrera semafororaino.** — Sigue rectu hasta'l semáforu.
+- **Segi aurrera semafororaino.** — Sigui rectu hasta'l semáforu.
 - **Zeharkatu zebra-bidea.** — Crucia'l pasu de cebra.
-- **Igo eskailerak eta sartu eraikinean.** — Xube les escaleres y entra nel edificiu.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Baxa la cuesta, y depués xira a la derecha.
+- **Igo eskailerak eta sartu eraikinean.** — Xubi les escaleres y entra nel edificiu.
+- **Jaitsi aldapa, eta gero jo eskuinera.** — Baxa la cuesta, y dempués xira a la derecha.
 - **Egin atzera; gehiegi joan zara.** — Vuelvi atrás; pasástite.
 
 ## Pidir y dar señes
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, ¿ónde ta'l conceyu?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue rectu hasta'l semáforu. Ellí xira a la derecha y crucia la plaza. El conceyu ta al llau de la ilesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigui rectu hasta'l semáforu. Ellí xira a la derecha y crucia la plaza. El conceyu ta al llau de la ilesia.
 >
 > — *Eta gertu **dago**?* — ¿Y ta cerca?
 >

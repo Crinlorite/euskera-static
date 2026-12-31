@@ -192,4 +192,4 @@ Commander, en assemblant toutes les pièces :
 5. Payer :         Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Note culturelle :** la formule *On egin!* s'utilise aussi si vous passez à côté de gens qui mangent dans un lieu public (terrasse, parc, n'importe où). C'est un geste de politesse très typique qu'il est bon d'entendre et de rendre : la réponse naturelle est *Eskerrik asko!*.
+> **Note culturelle :** la formule *On egin!* s'utilise aussi si tu passes à côté de gens qui mangent dans un lieu public (terrasse, parc, n'importe où). C'est un geste de politesse très typique qu'il est bon d'entendre et de rendre : la réponse naturelle est *Eskerrik asko!*.

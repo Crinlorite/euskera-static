@@ -132,7 +132,7 @@ exercises:
 | النسر | *putrea* |
 | السنجاب | *urtxintxa* |
 
-> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — في الجبل رأينا خنزيراً برياً — والخنزير البري ينظر إلينا. ليلزم الجميع مكانه!
+> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — في الجبل رأينا خنزيرًا بريًا — والخنزير البري ينظر إلينا. ليلزم الجميع مكانه!
 >
 > *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — في جبال البرانس، عادت الدببة للظهور: قليلة، لكنها موجودة.
 

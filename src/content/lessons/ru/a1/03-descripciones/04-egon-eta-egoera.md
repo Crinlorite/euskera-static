@@ -142,15 +142,15 @@ exercises:
 
 - *Ni pozik **nago**.* — Я рада.
 - *Maialen triste **dago**.* — Майален грустит.
-- *Zu nekatuta **zaude**?* — Вы устали?
+- *Zu nekatuta **zaude**?* — Ты устал(а)?
 - *Gu haserre **gaude**.* — Мы рассержены.
 - *Haiek gaixorik **daude**.* — Они больны.
 
 ## Как спросить о состоянии
 
-- **Nola zaude?** — Как вы?
+- **Nola zaude?** — Как ты?
 - **Zer moduz?** — Как дела? (самый разговорный вариант)
-- **Ondo, eskerrik asko. Eta zu?** — Хорошо, спасибо. А вы?
+- **Ondo, eskerrik asko. Eta zu?** — Хорошо, спасибо. А ты?
 - **Nekatuta nago.** — Я устал(а).
 - **Pixka bat gaixorik nago.** — Я немного приболел(а).
 

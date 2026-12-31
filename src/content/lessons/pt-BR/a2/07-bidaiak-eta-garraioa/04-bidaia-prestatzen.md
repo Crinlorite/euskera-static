@@ -134,7 +134,7 @@ Uma viagem é aproveitada duas vezes: ao vivê-la e **ao planejá-la**. Esta li�
 | O seguro (de viagem) | *(bidaia-)asegurua* |
 | O guarda-chuva | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Vou colocar a roupa de banho e o protetor... e o guarda-chuva também. Venho de Euskal Herria: **por via das dúvidas**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Vou colocar a roupa de banho e o protetor… e o guarda-chuva também. Venho de Euskal Herria: **por via das dúvidas**.
 
 *Badaezpada* = por via das dúvidas. Palavra de sobrevivência nacional.
 

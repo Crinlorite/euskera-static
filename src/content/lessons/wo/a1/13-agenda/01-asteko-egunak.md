@@ -94,7 +94,7 @@ exercises:
     es: dibéer
 ---
 
-Balaa nga wax ci plan ak ajeenda, seetati bés yi ci ayubés, te jàng boole leen ak jëf yu bés bu ne.
+Balaa nga wax ci plaan ak ajeenda, seetati bés yi ci ayubés, te jàng boole leen ak jëf yu bés bu ne.
 
 ## Juróom-ñaari bés yi
 
@@ -145,7 +145,7 @@ Ngir lu faral a am:
 | *Asteartean euskara klasea dut.* | Talaata am naa njàngu euskera. |
 | *Ostiralean parranda egiten dugu.* | Àjjuma danuy génn féexlu. |
 | *Larunbatean familiaren etxera joango naiz.* | Gaawu dinaa dem kër njaboot gi. |
-| *Igandean lasai gelditzen naiz etxean.* | Dibéer toog naa ci kër te dal. |
+| *Igandean lasai gelditzen naiz etxean.* | Dibéer damay toog ci kër te dal. |
 
 ## Asteburua — wikën bi
 

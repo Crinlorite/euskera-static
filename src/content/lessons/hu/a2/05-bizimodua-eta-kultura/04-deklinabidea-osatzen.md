@@ -87,7 +87,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 | Főnév | Alak | Magyar |
 |---|---|---|
-| ni | *niretzat* | nekem, a számomra |
+| ni | *niretzat* | nekem, számomra |
 | zu | *zuretzat* | neked |
 | bera / hura | *beretzat* / *harentzat* | neki |
 | gu | *guretzat* | nekünk |
@@ -128,11 +128,11 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 | Magyar | Baszk |
 |---|---|
 | A hegy felé | *mendi**rantz*** |
-| Haza felé | *etxe**rantz*** |
+| Hazafelé | *etxe**rantz*** |
 | Dél felé | *hego**rantz*** |
 | Feléd | *zu**ganantz*** (személyeknél a *-ntz* a *-gana* után áll, ahogy a *zugana* alakban) |
 
-> *Etxe**rantz** abiatu nintzen.* — Haza felé indultam.
+> *Etxe**rantz** abiatu nintzen.* — Hazafelé indultam.
 >
 > *Itsaso**rantz** dago etxea.* — A ház a tenger felé néz.
 
@@ -140,7 +140,7 @@ Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 b
 
 ## ZERGATIK / NORENGATIK — valami/valaki miatt (okhatározó)
 
-Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel a **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*) toldalékkal válaszolunk:
+Az okra a **zergatik?** (miért?) kérdéssel kérdezünk. Főnévvel az **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*) toldalékkal válaszolunk:
 
 | Főnév | Alak | Magyar |
 |---|---|---|

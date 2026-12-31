@@ -133,7 +133,7 @@ Słowo oznaczające „włosy” to **ile** (z rodzajnikiem: *ilea*). Przymiotni
 
 ## Oczy: begiak
 
-W przeciwieństwie do włosów, „oczy” występują w **liczbie mnogiej** (*begiak*). Dlatego przymiotniki również przyjmują liczbę mnogą (`-ak`) i używa się form **ditut / ditu**:
+W przeciwieństwie do włosów „oczy” występują w **liczbie mnogiej** (*begiak*). Dlatego przymiotniki również przyjmują liczbę mnogą (`-ak`) i używa się form **ditut / ditu**:
 
 | Baskijski | Polski |
 |---|---|
@@ -171,4 +171,4 @@ Typowy opis łączy kilka struktur:
 >
 > Maialen jest niska i szczupła. Ma rude i kręcone włosy. Ma zielone oczy. Nosi okulary.
 
-Zwróć uwagę na podział: **izan** dla ogólnych cech (*txikia da*), **ukan** dla włosów/oczu (*ile … du*, *begi … ditu*), oraz *-dun*-a ponownie z **izan** dla akcesoriów.
+Zwróć uwagę na podział: **izan** dla ogólnych cech (*txikia da*), **ukan** dla włosów/oczu (*ile … du*, *begi … ditu*) oraz *-dun*-a ponownie z **izan** dla akcesoriów.

@@ -120,7 +120,7 @@ Le parti della giornata in basco funzionano con due suffissi chiave: **`-(e)an`*
 | *eguerdia* | il mezzogiorno |
 | *arratsaldea* | il pomeriggio |
 | *iluntzea* | il tramonto |
-| *gaua* | la notte |
+| *gaua* | la sera / la notte |
 
 ## "Di mattina / di pomeriggio" — locativo `-(e)an`
 
@@ -132,7 +132,7 @@ Per dire quando (in quale momento della giornata) succede qualcosa, aggiungi **-
 | a mezzogiorno | **eguerdian** |
 | di pomeriggio | **arratsaldean** |
 | al tramonto | **iluntzean** |
-| di notte | **gauean** |
+| di sera / di notte | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Di mattina prendo il caffè.
 >
@@ -169,7 +169,7 @@ Questi ti serviranno tutti i giorni:
 | *gero* | dopo, poi |
 | *lehen* | prima |
 
-> Attenzione: fai attenzione a **bihar** (il giorno seguente, "domani") e **goiza** (la mattina, fino a mezzogiorno). In basco sono due parole distinte, proprio come «domani» e «mattina» in italiano.
+> Attenzione: fai attenzione a **bihar** (il giorno seguente, "domani") e **goiza** (la mattina, fino a mezzogiorno). In basco sono due parole distinte, proprio come "domani" e "mattina" in italiano.
 
 ## Combinando il tutto
 

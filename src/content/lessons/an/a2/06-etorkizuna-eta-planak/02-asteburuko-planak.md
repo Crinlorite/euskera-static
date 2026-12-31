@@ -142,7 +142,7 @@ Y as suyas respuestas tipicas:
 | Tiengo ganas d'ir | *Joateko **gogoa daukat*** | gana |
 | Pienso ir | *Joateko **asmotan nabil*** | soi con a idea |
 
-La estructura común: **verbo + -t(z)eko + sustantivo (asmoa/gogoa)**. Con o que ya sabes de *-tzeko* (finalidat), isto te sale solo.
+A estructura común: **verbo + -t(z)eko + substantivo (asmoa/gogoa)**. Con o que ya sabes de *-tzeko* (finalidat), isto te sale solo.
 
 ## Eixemplos en contexto
 

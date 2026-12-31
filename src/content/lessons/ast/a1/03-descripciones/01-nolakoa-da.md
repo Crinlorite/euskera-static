@@ -136,7 +136,7 @@ L'esquema ye bien regular. L'axetivu lleva siempre la `-a` del artículu:
 ## Exemplos n'usu
 
 - *Nire ama altua eta argala da.* — La mio ma ye alta y delgada.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — El hermanu de Mikel ye mozu, pero yo soi mayor.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — L'hermanu de Mikel ye mozu, pero yo soi mayor.
 - *Etxe hau handia da; nire etxea txikia da.* — Esta casa ye grande; la mio casa ye pequeña.
 
 ## Negación ya intensidá
@@ -145,4 +145,4 @@ L'esquema ye bien regular. L'axetivu lleva siempre la `-a` del artículu:
 - **Hura oso polita da.** — Él/ella ye mui guapa. (*oso* = mui)
 - **Ez naiz oso lodia.** — Nun soi mui gorda.
 
-> Pa graduar la intensidá usa **oso** (mui) o **nahiko** (abondo): *nahiko altua naiz* ("soi abondo alta"). Pa negar pones **ez** delantre del verbu, como yá viste con *izan*.
+> Pa graduar la intensidá usa **oso** (mui) o **nahiko** (abondo): *nahiko altua naiz* ("soi abondo alta"). Pa negar pones **ez** delantre del verbu, como yá visti con *izan*.

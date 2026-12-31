@@ -83,7 +83,7 @@ exercises:
     es: ele me mostrou isso
 ---
 
-O **NOR-NORI-NORK** é o verbo de **três argumentos**: alguém (NORK) faz algo (NOR) **para alguém** (NORI). Em português, corresponde às construções com pronome duplo — *te dou*, *lhe disse*, *me ensinou*.
+O **NOR-NORI-NORK** é o verbo de **três argumentos**: alguém (NORK) faz algo (NOR) **para alguém** (NORI). Em português, corresponde às construções com pronome para o destinatário — *te dou*, *lhe disse*, *me ensinou*.
 
 É o verbo mais complexo do basco, mas no nível A2, basta dominar os **padrões mais usados**.
 
@@ -135,10 +135,10 @@ Se o objeto for **plural** ("os"), a forma muda. Para o A2, convém reconhecer o
 
 | Objeto singular | Objeto plural | Português |
 |---|---|---|
-| dizut | **dizkizut** | a você (sing. / pl.) |
-| diot | **dizkiot** | a ele/ela (sing. / pl.) |
-| dit | **dizkit** | a mim (sing. / pl.) |
-| digute | **dizkigute** | eles a nós (sing. / pl.) |
+| dizut | **dizkizut** | algo (sing. / pl.) a você |
+| diot | **dizkiot** | algo (sing. / pl.) a ele/ela |
+| dit | **dizkit** | algo (sing. / pl.) a mim |
+| digute | **dizkigute** | eles, algo (sing. / pl.) a nós |
 
 > *Eman dizkizut bi liburuak.* — Eu te dei os dois livros.
 

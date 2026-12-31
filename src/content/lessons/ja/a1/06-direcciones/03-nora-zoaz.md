@@ -118,7 +118,7 @@ exercises:
 
 **NORA格**（*adlatiboa*、向格とも呼ばれます）は、移動の**目的地**、つまりどこへ行くかを示します。日本語の助詞<strong>「へ／に」</strong>に当たります（「家へ行く」「ビルバオへ」「公園へ」など）。
 
-## 質問: Nora?
+## 質問：Nora?
 
 | 質問 | 日本語 |
 |---|---|
@@ -127,15 +127,15 @@ exercises:
 | ***Nora* goaz?** | （私たちは）どこへ行きますか？ |
 | ***Nora* doaz?** | （彼らは）どこへ行きますか？ |
 
-## 接尾辞: -ra
+## 接尾辞：-ra
 
 答えるには、目的地の場所に<strong>`-ra`</strong>を付けます。語末によってパターンが変わります。
 
 | 場所の語末 | パターン | 例 |
 |---|---|---|
-| -a（語幹の-a、例: *eskola*） | + ra | eskola → **eskolara** |
-| -a 以外の母音（例: *Bilbo*, *etxe*） | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| 子音（例: *Madril*, *Gasteiz*） | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
+| -a（語幹の-a、例：*eskola*） | + ra | eskola → **eskolara** |
+| -a 以外の母音（例：*Bilbo*, *etxe*） | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
+| 子音（例：*Madril*, *Gasteiz*） | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## 例文
 
@@ -151,7 +151,7 @@ exercises:
 | Madril | **Madrilera** | *Madrilera doaz.* — 彼らはマドリードへ行きます。 |
 | mendi (山) | **mendira** | *Mendira goaz larunbatean.* — 土曜日に山へ行きます。 |
 
-> **ちょっとしたヒント:** *non* → *nora* は *kale-an* → *kale-ra* と同じパターンに従います。*Bilbon*（ビルバオで）の作り方を知っていれば、*Bilbora*（ビルバオへ）の作り方もわかります。*-n* を *-ra* に変えるだけです。*Madrilen* の作り方を知っていれば、*Madrilera* の作り方もわかります。*Iruñea* に注意：語末の *-a* は冠詞で、*-ra* の前では落ちます。*Iruñean* ですが、*Iruñera* です。
+> **ちょっとしたヒント：** *non* → *nora* は *kale-an* → *kale-ra* と同じパターンに従います。*Bilbon*（ビルバオで）の作り方を知っていれば、*Bilbora*（ビルバオへ）の作り方もわかります。*-n* を *-ra* に変えるだけです。*Madrilen* の作り方を知っていれば、*Madrilera* の作り方もわかります。*Iruñea* に注意：語末の *-a* は冠詞で、*-ra* の前では落ちます。*Iruñean* ですが、*Iruñera* です。
 
 ## Zertara? — 「何をしに？」
 
@@ -164,7 +164,7 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — 歩きに。 |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — 泳ぎに。 |
 
-> **パターン:** *（動詞の語幹：分詞から -i、-tu、-du、-n を取ったもの）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
+> **パターン：** *（動詞の語幹：分詞から -i、-tu、-du、-n を取ったもの）+ -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*。これは基本的に日本語の「〜しに（行く）」に相当します。
 
 ## ミニ会話
 
@@ -193,4 +193,4 @@ exercises:
 - **Hona zatoz?** — こちらへ来ますか？
 - **Hara doaz.** — 彼らはあちらへ行きます。
 
-> **重要な注意点:** 最初は多くの人が混乱します: *etxean*（家で）≠ *etxera*（家へ）≠ *etxetik*（家から、レッスン04）。3つとも「家」について話しているので似ていますが、伝えている情報は全く異なります。心に留めておきましょう: **NON = -an (いる)**, **NORA = -ra (行く)**, **NONDIK = -tik (来る、レッスン4)**。
+> **重要な注意点：** 最初は多くの人が混乱します：*etxean*（家で）≠ *etxera*（家へ）≠ *etxetik*（家から、レッスン04）。3つとも「家」について話しているので似ていますが、伝えている情報は全く異なります。心に留めておきましょう：**NON = -an (いる)**, **NORA = -ra (行く)**, **NONDIK = -tik (来る、レッスン4)**。

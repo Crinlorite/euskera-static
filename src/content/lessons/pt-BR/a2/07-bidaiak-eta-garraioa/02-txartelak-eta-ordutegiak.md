@@ -125,7 +125,7 @@ Segunda parada: **comprar a passagem e não perder o trem**. Aqui você recicla 
 
 > ***Zer ordutan ateratzen da** hurrengo trena?* — A que horas sai o próximo trem?
 >
-> ***Noiz iritsiko gara** Gasteizera?* — Quando chegaremos a Vitória?
+> ***Noiz iritsiko gara** Gasteizera?* — Quando chegaremos a Vitoria?
 >
 > ***Zenbat denbora** behar da Iruñera?* — Quanto tempo se leva até Pamplona?
 >

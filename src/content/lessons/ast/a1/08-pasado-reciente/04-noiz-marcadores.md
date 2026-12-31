@@ -111,7 +111,7 @@ exercises:
     es: agora mesmo
 ---
 
-Pa cuntar bien lo que pasó, precises dicir **cuándo**. Esta lleición date los marcadores que se combinen col pasáu recién p'ancorar les aiciones nel tiempu.
+Pa cuntar bien lo que pasó, precises dicir **cuándo**. Esta lleición date los marcadores que se combinen col pasáu recién p'anclar les aiciones nel tiempu.
 
 ## Los marcadores básicos
 
@@ -126,7 +126,7 @@ Pa cuntar bien lo que pasó, precises dicir **cuándo**. Esta lleición date los
 | *lehen* | antes |
 | *gero* | llueu, dempués |
 
-> Si te fixasti, *atzo* (ayeri) y *bihar* (mañana) son dos pallabres tan curties que s'aprienden d'un güelpe. *Etzi* (pasao mañana) ye una sola pallabra, cuando n'asturianu precisamos dos — un pequeñu regalu del eusquera.
+> Si te fixasti, *atzo* (ayeri) y *bihar* (mañana) son dos pallabres tan curties que se deprenden d'un güelpe. *Etzi* (pasao mañana) ye una sola pallabra, cuando n'asturianu precisamos dos — un pequeñu regalu del eusquera.
 
 ## Combinando con momentos del día
 
@@ -179,7 +179,7 @@ N'eusquera l'orde típicu d'una frase con marcador temporal ye:
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Esta mañana estudié eusquera nel euskaltegi.
 
-Nun ye la única posibilidá — l'eusquera permite mover los elementos pa enfatizar — pero si sigues esti orde nun t'enquivoques.
+Nun ye la única posibilidá — l'eusquera permite mover los elementos pa enfatizar — pero si sigues esti orde nun t'equivoques.
 
 ## Mini-conversación
 

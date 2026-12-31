@@ -142,7 +142,7 @@ Los axetivos vienen cuasi siempre por pareyes d'opuestos:
 | *lotsatia* | tímidu | — |
 | *bikaina* | escelente, estupendu | — |
 
-> Munchos d'estos axetivos vienen d'un sustantivu + sufixu. Por exemplu *langile* vien de *lan* ("trabayu"); *beldurti* vien de *beldur* ("mieu"). Nun tienes qu'aprender la lóxica interna n'A1, pero va ayudate a memorizar.
+> Munchos d'estos axetivos vienen d'un sustantivu + sufixu. Por exemplu *langile* vien de *lan* ("trabayu"); *beldurti* vien de *beldur* ("mieu"). Nun tienes que deprender la lóxica interna n'A1, pero va ayudate a memorizar.
 
 ## Estructura: igual que los físicos
 
@@ -165,7 +165,7 @@ Una manera mui natural de presentar a daquién ye soltar 3-4 traces siguíes. L'
 - **oso** alaia → mui allegre
 - **nahiko** isila → abondo callada
 - **ez** oso urduria → non mui nerviosa
-- **ez** zara batere alferra → nun yes nada folgazana (*batere* refuerza la negación)
+- **ez** zara batere alferra → nun yes nada folganzana (*batere* refuerza la negación)
 
 ## Exemplu completu
 

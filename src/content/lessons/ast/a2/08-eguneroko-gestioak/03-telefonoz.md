@@ -131,7 +131,7 @@ Fíxate: *esan behar diot* (tengo que dici-y), *esango diot* (voi dici-y), *deit
 | Cortóse | *Deia moztu da* |
 | Númberu equivocáu | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdona, óyese mal. Toi nel ascensor — ¡llámote depués!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdona, óyese mal. Toi nel ascensor — ¡llámote dempués!
 
 ## Mensaxes (gaur egungo bizitza)
 
@@ -139,7 +139,7 @@ Fíxate: *esan behar diot* (tengo que dici-y), *esango diot* (voi dici-y), *deit
 >
 > ***Audioa entzun duzu**?* — ¿Escuchasti l'audiu?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — En vez de llamar, escribe, por favor: toi en xunta.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — En vez de llamar, escribi, por favor: toi en xunta.
 
 ## El contestador / la llocución
 

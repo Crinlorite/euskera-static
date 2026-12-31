@@ -94,7 +94,7 @@ exercises:
     es: Maa ngiy togg
 ---
 
-Lan ngay def boo deful dara? Njàng bii dafay wax **bëgg-bëgg** — ak mbiru grameer bu leen yilif: jëf (verbe) bu soppiku tur (nom) ak **-tzea** (*irakurtzea* = «jàng bi»).
+Lan ngay def boo deful dara? Njàng bii dafay wax **bëgg-bëgg** — ak mbiru gramer bu leen yilif: jëf (verbe) bu soppiku tur (nom) ak **-tzea** (*irakurtzea* = «jàng bi»).
 
 ## Mbir bi: -t(z)ea
 
@@ -129,11 +129,11 @@ NOR-NORI bépp nga xam (*zait, zaio, zaigu…*) mooy yilif; «lan» rekk a soppi
 
 ## Laaj ak wone
 
-> ***Zer egitea gustatzen zaizu** denbora librean?* — Lan la neex a def ci sa waxtu bu féex?
+> ***Zer egitea gustatzen zaizu** denbora librean?* — Lan moo la neex a def ci sa waxtu bu féex?
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Ban la sa bëgg-bëgg bu gën a neex?
 >
-> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gën a neex mooy togg: diw-ayubés bu ne damay jéem benn reset bu bees.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Bëgg-bëgg bu ma gën a neex mooy togg: wikën bu ne damay jéem benn reset bu bees.
 
 ## Ñetti modeelu kàddu, ñetti maanaa (seetati bu xóot)
 

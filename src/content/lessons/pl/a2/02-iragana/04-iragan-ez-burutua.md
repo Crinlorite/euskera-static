@@ -81,8 +81,8 @@ exercises:
 
 Baskijski **czas przeszły niedokonany** (*iragan ez-burutua*) odpowiada, ogólnie rzecz biorąc, polskim formom niedokonanym w czasie przeszłym, takim jak „jadłem / mieszkałem / szedłem / pracowałem”. Służy do opowiadania o:
 
-- **Nawykach z przeszłości** (tym, co robiłeś regularnie).
-- **Opisach** (jaki ktoś/coś był, gdzie mieszkałeś, co miałeś).
+- **Nawykach z przeszłości** (tym, co robiło się regularnie).
+- **Opisach** (jaki ktoś/coś był, gdzie się mieszkało, co się miało).
 - **Czynnościach trwających w tle** innej, jednorazowej czynności.
 
 ## Formuła
@@ -104,14 +104,14 @@ Porównaj czas teraźniejszy i czas przeszły niedokonany:
 
 | Zaimek | Czas przeszły niedokonany | Polski |
 |---|---|---|
-| ni | *joaten* **nintzen** | ja szedłem/szłam |
-| zu | *joaten* **zinen** | ty szedłeś/szłaś |
-| hura | *joaten* **zen** | szedł/szła |
-| gu | *joaten* **ginen** | szliśmy |
-| zuek | *joaten* **zineten** | szliście |
-| haiek | *joaten* **ziren** | szli |
+| ni | *joaten* **nintzen** | ja chodziłem/chodziłam |
+| zu | *joaten* **zinen** | ty chodziłeś/chodziłaś |
+| hura | *joaten* **zen** | chodził/chodziła |
+| gu | *joaten* **ginen** | chodziliśmy |
+| zuek | *joaten* **zineten** | chodziliście |
+| haiek | *joaten* **ziren** | chodzili |
 
-> *Garai hartan Donostian **bizi nintzen**.* — W tamtych czasach mieszkałem w San Sebastián.
+> *Garai hartan Donostian **bizi nintzen**.* — W tamtych czasach mieszkałem w Donostii.
 >
 > Uwaga: *bizi* używa się bez *-tzen* (*bizi naiz* → *bizi nintzen*, mieszkałem/am), a „byłem” to po prostu *nintzen* (*irakasle nintzen*, byłem nauczycielem).
 
@@ -173,7 +173,7 @@ Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykow
 | Codziennie | *Egunero* |
 | Często | *Sarri* / *Askotan* |
 
-## Mini-tekst porównawczy
+## Minitekst porównawczy
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Wczoraj poszedłem do domu Irati, wypiłem kawę i wróciłem o dwunastej.
 >
@@ -187,4 +187,4 @@ Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykow
 2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam czas przeszły niedokonany (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 
-> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co robiłeś regularnie?” lub „jaki byłeś/jaki był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co robiłeś w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (progresiboa).
+> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co się robiło regularnie?” lub „jaki ktoś był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co się robiło w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (progresiboa).

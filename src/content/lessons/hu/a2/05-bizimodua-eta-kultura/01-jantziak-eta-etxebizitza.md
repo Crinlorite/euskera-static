@@ -80,7 +80,7 @@ exercises:
     es: kabát
 ---
 
-Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinten konkrétabb területekre bővítesz: **méretek, próbafülke, kiegészítők**, és a **lakás mint társas tér** (bérlet, tulajdonos, környék, kert).
+Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinten konkrétabb területekre lépsz tovább: **méretek, próbafülke, kiegészítők**, és a **lakás mint társas tér** (bérlet, tulajdonos, környék, kert).
 
 ## Ruházat: A2-es szókincs
 

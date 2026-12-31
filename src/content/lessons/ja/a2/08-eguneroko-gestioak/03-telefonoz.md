@@ -101,8 +101,8 @@ exercises:
 |---|---|
 | もしもし？ | *Bai, esan?* |
 | どなたですか？ | *Nor da?* |
-| Aneはいますか？ | *Ane dago?* |
-| Mikelです | *Mikel naiz* |
+| アネはいますか？ | *Ane dago?* |
+| ミケルです | *Mikel naiz* |
 | 少々お待ちください、今代わります | *Une batez, orain jarriko da* |
 | 今はいません | *Orain ez dago* |
 
@@ -118,7 +118,7 @@ exercises:
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-見てみましょう。*esan behar diot* (彼/彼女に言わなければならない)、*esango diot* (彼/彼女に言うつもりだ)、*deitzeko* (私に電話してくれるように：頼む伝言は *-t(z)eko*、知らせる伝言は *-la*。たとえば *bilera bihar dela*) — ユニット03で学んだNOR-NORI-NORKが電話の会話で大活躍です。「電話をかける」は *deitu* + NORIです。*deitu diot* (彼/彼女に電話した)、*deituko dizut* (君に電話するよ)。
+見てみましょう。*esan behar diot* (彼/彼女に言わなければならない)、*esango diot* (彼/彼女に言うつもりだ)、*deitzeko* (私に電話してくれるように：頼む伝言は *-t(z)eko*、知らせる伝言は *-la*。例えば *bilera bihar dela*) — ユニット03で学んだNOR-NORI-NORKが電話の会話で大活躍です。「電話をかける」は *deitu* + NORIです。*deitu diot* (彼/彼女に電話した)、*deituko dizut* (あなたに電話するよ)。
 
 ## 技術的な問題（よくあるやつ）
 

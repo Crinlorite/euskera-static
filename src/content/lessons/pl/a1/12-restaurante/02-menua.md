@@ -155,7 +155,7 @@ Klasyczne desery w baskijskich *jatetxeak*:
 - *flana* — flan (budyń karmelowy)
 - *izozkia* — lody
 - *sagar tarta* — tarta jabłkowa
-- *mamia* — zsiadłe mleko
+- *mamia* — deser ze ściętego mleka owczego
 - *arroz-esnea* — ryż na mleku
 - *gazta eta intxaurrak* — ser z orzechami włoskimi
 

@@ -96,9 +96,9 @@ exercises:
 | По моему мнению | *Nire ustez* |
 | Для меня | *Niretzat* |
 | Я знаю, что… | *Badakit … -(e)la* |
-| Я согласен | *Ados nago* |
-| Я не согласен | *Ez nago ados* |
-| Ты прав | *Arrazoia duzu* |
+| Я согласен/согласна | *Ados nago* |
+| Я не согласен/согласна | *Ez nago ados* |
+| Ты прав(а) | *Arrazoia duzu* |
 | Это правда | *Egia da* |
 
 ## Придаточное предложение с -**ela**
@@ -113,7 +113,7 @@ exercises:
 | *du* | *duela* | что (он/она/оно) это имеет |
 | *ditu* | *dituela* | что (он/она/оно) их имеет |
 | *dut* | *dudala* | что я это имею |
-| *zen* | *zela* | что (он/она/оно) был(о) |
+| *zen* | *zela* | что (он/она/оно) был(а/о) |
 | *nuen* | *nuela* | что я это имел(а) |
 | *etorriko da* | *etorriko **dela*** | что (он/она/оно) придёт |
 
@@ -163,7 +163,7 @@ exercises:
 | Русский | Баскский |
 |---|---|
 | Потому что он/она пришёл/пришла | *Etorri **delako*** |
-| Потому что я голоден | *Goseak nagoelako* (или *gose naizelako*) |
+| Потому что я голоден/голодна | *Goseak nagoelako* (или *gose naizelako*) |
 | Потому что это важно | *Garrantzitsua **delako*** |
 | Потому что мне не нравится | *Ez zaidalako gustatzen* |
 

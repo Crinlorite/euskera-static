@@ -80,7 +80,7 @@ exercises:
 | 你能看见它吗？ | *Ikusi **ahal duzu**?* |
 | 我们能和你谈谈吗？ | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* 本身不变形：完成体和将来时要加上 **izan / izango**：*jakin ahal izan dut*（我已经能够知道），*etorri ahal izango da*（他/她将能够来）。下面会看到。
+> *Ahal* 本身不变形：完成体和将来时要加上 **izan / izango**：*jakin ahal izan dut*（我得以知道），*etorri ahal izango da*（他/她将能够来）。下面会看到。
 
 ## 选项2：“真正的” ahalera — *dezaket / naiteke*
 
@@ -136,7 +136,7 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 | 我不能来 | *Ezin **naiz etorri*** |
 | 我不能去 | *Ezin naiz joan* |
 | 你不能那么做 | *Ezin duzu hori egin* |
-| 我无法入睡 | *Ezin nuen lo egin* |
+| 我当时无法入睡 | *Ezin nuen lo egin* |
 | 无法知道 | *Ezin da jakin* |
 | 我们不能等 | *Ezin dugu itxaron* |
 
@@ -166,9 +166,9 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 我已经能够去了 | *Joan ahal izan naiz* |
+| 我去成了 | *Joan ahal izan naiz* |
 | 我将能够去 | *Joan ahal izango naiz* |
-| 我没能... | *Ezin izan dut* |
+| 我没能…… | *Ezin izan dut* |
 
 ## 日常示例
 
@@ -179,7 +179,7 @@ ahalera 的否定形式有它自己的专用词：**ezin**。
 - *Goazen lasai, denbora dugu eta.* — 我们从容点，因为我们有时间。
 - *Etxea bihar eros daiteke.* — 这房子明天可以买。
 
-## 小对话
+## 迷你对话
 
 > *— Anboto, **etor zaitezke** bihar afaltzera?*
 >

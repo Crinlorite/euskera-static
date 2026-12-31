@@ -80,7 +80,7 @@ Die einfachste und die, die du am häufigsten hören wirst:
 | Kannst du es sehen? | *Ikusi **ahal duzu**?* |
 | Können wir mit dir sprechen? | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* ändert seine Form nicht: für das Perfekt und das Futur hängt man **izan / izango** an: *jakin ahal izan dut* (ich habe es erfahren können), *etorri ahal izango da* (er/sie wird kommen können). Das siehst du weiter unten.
+> *Ahal* ändert seine Form nicht: Für das Perfekt und das Futur hängt man **izan / izango** an: *jakin ahal izan dut* (ich habe es erfahren können), *etorri ahal izango da* (er/sie wird kommen können). Das siehst du weiter unten.
 
 ## Option 2: die „echte“ ahalera — *dezaket / naiteke*
 
@@ -123,7 +123,7 @@ Es ist der Potentialis im eigentlichen Sinn, mit einem besonderen Hilfsverb. Es 
 | Transitiv | Partizip (ohne die typische Endung) + *dezaket* etc. | *Liburua **irakur dezakezu*** (du kannst das Buch lesen) |
 | Intransitiv | Partizip (ohne die typische Endung) + *naiteke* etc. | *Etor **zaitezke**?* (kannst du kommen?) |
 
-> **Der Verbstamm:** In der ahalera erscheint das Partizip „gekürzt“ (das ist der Stamm oder *aditzoina*): die Endung *-i* fällt weg (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) und ebenso *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); die auf *-n* ändern sich nicht (*jan → jan*, *egin → egin*). Das ist ein typisches formelles Merkmal. *Jaiki* behält sein *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
+> **Der Verbstamm:** In der ahalera erscheint das Partizip „gekürzt“ (das ist der Stamm oder *aditzoina*): Die Endung *-i* fällt weg (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) und ebenso *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); die auf *-n* ändern sich nicht (*jan → jan*, *egin → egin*). Das ist ein typisches formelles Merkmal. *Jaiki* behält sein *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — nicht können
 
@@ -187,4 +187,4 @@ Alle drei existieren nebeneinander. Auf A2-Niveau solltest du die ersten beiden 
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Pädagogischer Hinweis:** Auf A2-Niveau ist es am nützlichsten, *ezin dut* / *ezin naiz etorri* für „ich kann nicht“ und *ahal duzu?* für Fragen gut zu beherrschen. Die Formen der Ahalera (*dezaket, naiteke*) wirst du durch das Lesen verinnerlichen. Die B1-Einheit vertieft sie.
+> **Pädagogischer Hinweis:** Auf A2-Niveau ist es am nützlichsten, *ezin dut* / *ezin naiz etorri* für „ich kann nicht“ und *ahal duzu?* für Fragen gut zu beherrschen. Die Formen der ahalera (*dezaket, naiteke*) wirst du durch das Lesen verinnerlichen. Die B1-Einheit vertieft sie.

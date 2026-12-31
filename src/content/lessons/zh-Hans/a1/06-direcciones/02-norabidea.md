@@ -121,7 +121,7 @@ exercises:
 | **Sartu** | sartu | 进 |
 | **Irten** | irten | 出 |
 | **Zeharkatu** | zeharkatu | 穿过 |
-| **Iritsi** / **heldu** | iritsi / heldu | 到达 (…-raino = “直到…”) |
+| **Iritsi** / **heldu** | iritsi / heldu | 到达 (…-raino = “直到……”) |
 
 > *Jo* 的字面意思是“撞击”，但在这里比喻为“朝……方向去”：**jo ezkerrera** = “向左转”。
 

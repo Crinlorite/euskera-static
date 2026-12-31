@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Sie sind gegangen' }
 ---
 
-**Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
+**Intransitive Verben** sind solche, die **kein Objekt haben**: Niemand *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -162,7 +162,7 @@ Mit *joan* (gehen):
 
 | Intransitiv (NAIZ) | Transitiv (DUT) |
 |---|---|
-| *joan naiz* (ich bin gegangen) | *eraman dut* (ich habe getragen/gebracht) |
+| *joan naiz* (ich bin gegangen) | *eraman dut* (ich habe mitgenommen) |
 | *etorri naiz* (ich bin gekommen) | *ekarri dut* (ich habe mitgebracht) |
 | *esnatu naiz* (ich bin aufgewacht) | *esnatu dut umea* (ich habe das Kind geweckt) |
 | *jaiki naiz* (ich bin aufgestanden) | *jaso dut* (ich habe aufgesammelt/abgeholt) |

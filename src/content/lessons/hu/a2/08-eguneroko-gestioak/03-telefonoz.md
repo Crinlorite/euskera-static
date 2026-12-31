@@ -93,7 +93,7 @@ exercises:
     es: Majd hívlak
 ---
 
-Más nyelven telefonálni ijesztő — nem látod az arcot, nincsenek gesztusok. Ezért ez a lecke **tiszta kész formula**: rögzült mondatok, amelyek mindig működnek, a hivatalos hívástól a WhatsApp-hangüzenetig.
+Más nyelven telefonálni ijesztő — nem látod az arcot, nincsenek gesztusok. Ezért ez a lecke **csupa kész formula**: rögzült mondatok, amelyek mindig működnek, a hivatalos hívástól a WhatsApp-hangüzenetig.
 
 ## Felvenni és kérdezni
 

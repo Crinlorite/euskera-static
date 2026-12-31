@@ -93,15 +93,15 @@ exercises:
     es: T'apèri dempús
 ---
 
-Parlar per telefòn en un aute idiòma impòse — non vedes era cara, non i a gèsts. Per açò aguesta leccion ei **pura formula hèta**: frases fixes que foncionen tostemp, dera aperada formau ar àudio de WhatsApp.
+Parlar per telefon en un aute idiòma impause — non ves era cara, non i a gèsts. Per açò aguesta leçon ei **pura formula hèta**: frases fixes que foncionen tostemp, dera aperada formau ar àudio de WhatsApp.
 
-## Despenjar e demandar
+## Despenjar e demanar
 
 | Aranés | Basc |
 |---|---|
 | Òc? Digatz? | *Bai, esan?* |
 | Qui ei? | *Nor da?* |
-| Ei Ane? | *Ane dago?* |
+| I ei Ane? | *Ane dago?* |
 | Sò Mikel | *Mikel naiz* |
 | Un moment, ara se met | *Une batez, orain jarriko da* |
 | Ara non i ei | *Orain ez dago* |
@@ -118,7 +118,7 @@ Parlar per telefòn en un aute idiòma impòse — non vedes era cara, non i a g
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitzeko* (que m'apere: es recadi que son ua demanda van damb *-t(z)eko*; es que son ua informacion, damb *-la*, coma *bilera bihar dela*) — eth NOR-NORI-NORK dera unitat 03 manant en telefòn. Aperar ei *deitu* + NORI: *deitu diot* (li è aperat), *deituko dizut* (t'aperarè).
+Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitzeko* (que m'apère: es recadi que son ua demana van damb *-t(z)eko*; es que son ua informacion, damb *-la*, coma *bilera bihar dela*) — eth NOR-NORI-NORK dera unitat 03 manant en telefon. Aperar ei *deitu* + NORI: *deitu diot* (li è aperat), *deituko dizut* (t'aperarè).
 
 ## Problèmes tecnics (es classics)
 
@@ -131,7 +131,7 @@ Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitze
 | S'a talhat | *Deia moztu da* |
 | Numèro erronèu | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdone, se sent malament. Sò en ascensor — t'apèri dempús!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Perdona, se sent malament. Sò en ascensor — t'apèri dempús!
 
 ## Messatges (gaur egungo bizitza)
 
@@ -143,6 +143,6 @@ Fixa-t'i: *esan behar diot* (li è de díder), *esango diot* (li dirè), *deitze
 
 ## Eth contestador / era locucion
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Adishatz! Ara non pòdi agafar eth telefòn. Deisha un messatge dempús deth senhau e t'aperarè tan lèu com pogue. Gràcies!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Adishatz! Ara non pòdi gahar eth telefon. Deisha un messatge dempús deth senhau e t'aperarè tan lèu com pogui. Gràcies!
 
-*Lehenbailehen* = tan lèu com pogue. Paraula eleganta que puge eth tòn nivèu percebut dus punts. 😄
+*Lehenbailehen* = tan lèu com pogui. Paraula eleganta que puge eth tòn nivèu percebut dus punts. 😄

@@ -115,7 +115,7 @@ C'est **la règle fondamentale** du basque et la principale difficulté de cette
 | Intransitif (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (je suis allé) |
 | Transitif (NOR-NORK) | OUI | *ukan* (dut/duzu/du…) | *jan dut* (j'ai mangé quelque chose) |
 
-> **Astuce pratique :** si en français vous pouvez poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*. Attention : les verbes formés avec *egin* (*lan egin*, *lo egin*, *hitz egin*) se construisent avec *dut* même s'ils n'admettent pas le « quoi ? » en français : *lan egin dut*, *lo egin dut*.
+> **Astuce pratique :** si en français tu peux poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*. Attention : les verbes formés avec *egin* (*lan egin*, *lo egin*, *hitz egin*) se construisent avec *dut* même s'ils n'admettent pas le « quoi ? » en français : *lan egin dut*, *lo egin dut*.
 
 ## Verbes intransitifs de base
 
@@ -153,7 +153,7 @@ Avec *joan* (aller) :
 | Zu | **joan zara** | Tu es allé(e) |
 | Hura | **joan da** | Il/Elle est allé(e) |
 | Gu | **joan gara** | Nous sommes allés/allées |
-| Zuek | **joan zarete** | Vous êtes allé(e)(s) |
+| Zuek | **joan zarete** | Vous êtes allés/allées |
 | Haiek | **joan dira** | Ils/Elles sont allés/allées |
 
 > Ici, les pronoms s'utilisent **sans -k** (ils suivent NOR, pas NORK) : *ni*, et non *nik* ; *Maialen*, et non *Maialenek*. Dans ce modèle, les noms propres restent tels quels : *Egoitz etorri da* (Egoitz est venu), *Maialen joan da* (Maialen est allée).
@@ -167,7 +167,7 @@ Avec *joan* (aller) :
 | *esnatu naiz* (je me suis réveillé) | *esnatu dut umea* (j'ai réveillé l'enfant) |
 | *jaiki naiz* (je me suis levé) | *jaso dut* (j'ai ramassé) |
 
-> Certains verbes peuvent être intransitifs **ou** transitifs selon le contexte : *esnatzen naiz* = je me réveille ; *umea esnatu dut* = j'ai réveillé l'enfant. Au niveau A1, concentrez-vous sur les paires les plus courantes.
+> Certains verbes peuvent être intransitifs **ou** transitifs selon le contexte : *esnatzen naiz* = je me réveille ; *umea esnatu dut* = j'ai réveillé l'enfant. Au niveau A1, concentre-toi sur les paires les plus courantes.
 
 ## Phrases typiques
 
@@ -192,6 +192,6 @@ Avec *joan* (aller) :
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Remarquez comment l'auxiliaire change d'un verbe à l'autre : *joan **naiz*** (intransitif) vs *bazkaldu **dut*** (transitif). C'est la chorégraphie permanente du basque.
+Remarque comment l'auxiliaire change d'un verbe à l'autre : *joan **naiz*** (intransitif) vs *bazkaldu **dut*** (transitif). C'est la chorégraphie permanente du basque.
 
-> **Pour bien fixer l'idée :** mémorisez en bloc « joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz ». C'est le peloton des **NAIZ**. Les autres (jan, edan, ikusi, hartu, egin, erosi…) tombent presque tous dans l'équipe **DUT**.
+> **Pour bien fixer l'idée :** mémorise en bloc « joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz ». C'est le peloton des **NAIZ**. Les autres (jan, edan, ikusi, hartu, egin, erosi…) tombent presque tous dans l'équipe **DUT**.

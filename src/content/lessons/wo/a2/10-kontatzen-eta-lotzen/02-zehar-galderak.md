@@ -106,7 +106,7 @@ exercises:
     es: naka ñu koy def → xamuma naka ñu koy def
 ---
 
-Ba téy, kanam nga doon laaj: *Etorriko da?* Léegi dinga jàng laaj **ci wet**: *xamuma **ndax dina ñëw***, *laaj ko **ndax am na waxtu***. Ñoom ñooy *zehar-galderak* (laaj yu wet), te seen pexe ab araf rekk la: **-n**.
+Ba tey, kanam nga doon laaj: *Etorriko da?* Léegi dinga jàng laaj **ci wet**: *xamuma **ndax dina ñëw***, *laaj ko **ndax am na waxtu***. Ñoom ñooy *zehar-galderak* (laaj yu wet), te seen pexe ab araf rekk la: **-n**.
 
 ## Yoon bi: jëf ju taxaw jël -n
 
@@ -118,7 +118,7 @@ Ba téy, kanam nga doon laaj: *Etorriko da?* Léegi dinga jàng laaj **ci wet**:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Amul ndomb bu benn xët: *da, gara, zara, dira* dañuy soppi *-a* ci *-en*; *du, dago* ak yu jeex ci konsonan dañuy dolli *-en*; yu jeex ci màndarga bu persona —*duzu, dugu, dute*— ak *dauka*, *-n* rekk; *-t* bu muj di *-da-*. Sa nopp dina ko def boppam ci ñaari bés.)
+Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Amul yoon bu benn xët: *da, gara, zara, dira* dañuy soppi *-a* ci *-en*; *du, dago* ak yu jeex ci konsonan dañuy dolli *-en*; yu jeex ci màndarga bu persona —*duzu, dugu, dute*— ak *dauka*, *-n* rekk; *-t* bu muj di *-da-*. Sa nopp dina ko def boppam ci ñaari bés.)
 
 ## "Ea" — baat bu bépp
 
@@ -139,7 +139,7 @@ Ngir laaj yu waaw/déedéet, euskera yokk ***ea*** (= «ndax / bu»):
 | Xamuma ndax… | *Ez dakit … -(e)n* |
 | Xam nga ndax…? | *Badakizu … -(e)n?* |
 | Laaj ko ndax… | *Galdetu (iezaiozu) ea … -(e)n* |
-| Fàttewuma ndax… | *Ez naiz gogoratzen … -(e)n* |
+| Fàttalikuwuma ndax… | *Ez naiz gogoratzen … -(e)n* |
 | Wóoruma ndax… | *Ez nago ziur … -(e)n* |
 
 ## Ci jëf

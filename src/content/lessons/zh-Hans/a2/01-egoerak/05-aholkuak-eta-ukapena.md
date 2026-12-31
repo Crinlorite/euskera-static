@@ -160,7 +160,7 @@ exercises:
 
 > *Bizimodu osasuntsua eduki nahi duzu? **Hartu** fruta egunero. **Egin** kirola astean hiru aldiz. **Ez erre** eta **ez edan alkohol askorik**. Eta gauean, **saiatu** zazpi-zortzi ordu lo egiten. **Hobe duzu** lasai egotea, urduri egotea baino.*
 
-## 小对话：在营养咨询室
+## 迷你对话：在营养咨询室
 
 > *— Olatz, gehiegi pisatzen duzu eta tentsioa altu daukazu. Aldatu egin behar duzu.*
 >

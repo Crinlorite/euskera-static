@@ -133,7 +133,7 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 >
 > — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Ja wezmę porcję sera i czerwone wino.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Ja, danie kombinowane: jajka, chorizo i frytki.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — A ja danie kombinowane: jajka, chorizo i frytki.
 >
 > — *Bale, hiru eskaera dira.* — Dobra, to są trzy zamówienia.
 
@@ -144,4 +144,4 @@ Formuła to: **deskryptor + format + bat (mesedez)**. Deskryptor (to, co jest w 
 - **Nik gonbidatzen zaitut.** — Ja stawiam.
 - **Erdi bana.** — Na pół, po połowie. (do podziału)
 
-> **Wskazówka kulturowa:** pintxos to tradycja szczególnie silna w Donostii, Bilbao i Iruñei. Każdy bar ma zazwyczaj swoją specjalność. Zwyczaj **poteo** polega na chodzeniu od baru do baru, jedzeniu w każdym po jednym pintxo i piciu jednego napoju — to tradycja bardzo towarzyska i bardzo baskijska.
+> **Wskazówka kulturowa:** pintxos to tradycja szczególnie silna w Donostii, Bilbao i Pampelunie. Każdy bar ma zazwyczaj swoją specjalność. Zwyczaj **poteo** polega na chodzeniu od baru do baru, jedzeniu w każdym po jednym pintxo i piciu jednego napoju — to tradycja bardzo towarzyska i bardzo baskijska.

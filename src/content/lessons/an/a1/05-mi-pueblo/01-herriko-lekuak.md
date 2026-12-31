@@ -119,7 +119,7 @@ exercises:
     es: gasolinera
 ---
 
-Antes de saber dar indicacions, precisas o vocabulario basico pa charrar d'o barrio (**auzoa**) y d'o lugar (**herria**). En ista lección achuntamos os puestos y servicios mas tipicos.
+Antis de saber dar indicacions, precisas o vocabulario basico pa charrar d'o barrio (**auzoa**) y d'o lugar (**herria**). En ista lección achuntamos os puestos y servicios más tipicos.
 
 ## Botigas y comercio
 

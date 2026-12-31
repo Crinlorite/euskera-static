@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (va acabar)
 ---
 
-Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer puerta: **el futuru** (*geroaldia*). La bona noticia: si yá domines los participios (¡y domíneslos dende l'A1!), el futuru ye casi un regalu — constrúise **sobre'l participiu**, ensin formes nueves del auxiliar.
+Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer puerta: **el futuru** (*geroaldia*). La bona noticia: si yá domines los participios (¡y domíneslos dende l'A1!), el futuru ye cuasi un regalu — constrúise **sobre'l participiu**, ensin formes nueves del auxiliar.
 
 ## La fórmula
 
@@ -118,7 +118,7 @@ Hasta agora sabíes falar del presente y del pasáu. Esta unidá abre la tercer 
 
 **L'auxiliar nun camuda**: ye'l mesmu *naiz/da/dut/dugu…* de siempre. Lo único nuevo ye'l sufixu del participiu.
 
-## ¿-ko o -go? La única regla que hai que memorizar
+## ¿-ko o -go? La única regla qu'hai que memorizar
 
 | Participiu acaba en… | Sufixu | Exemplos |
 |---|---|---|
@@ -139,7 +139,7 @@ Fíxate: *izan* sirve pa **ser** y pa **tener** — estrémalo l'auxiliar (*izan
 
 ## Exemplos en contestu
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Mañana pela mañana voi facer deporte, y depués voi xintar colos amigos.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Mañana pela mañana voi facer deporte, y dempués voi xintar colos amigos.
 >
 > *Datorren astean amona **ikusiko dugu**.* — La selmana que vien vamos ver a la güela.
 >
@@ -159,4 +159,4 @@ Fíxate: *izan* sirve pa **ser** y pa **tener** — estrémalo l'auxiliar (*izan
 
 ## Trucu d'estudiu
 
-El futuru eusquera ye como'l «voi + verbu» del asturianu nun sentíu: **nun precises aprender conxugaciones nueves**, solo la pieza *-ko/-go*. Si duldes, piensa nel participiu (que yá lu sabes del pasáu: *erosi dut* = merquélo) y péga-y el sufixu: *erosiko dut*.
+El futuru eusquera ye como'l «voi + verbu» del asturianu nun sentíu: **nun precises deprender conxugaciones nueves**, solo la pieza *-ko/-go*. Si duldes, piensa nel participiu (que yá lu sabes del pasáu: *erosi dut* = merquélo) y péga-y el sufixu: *erosiko dut*.

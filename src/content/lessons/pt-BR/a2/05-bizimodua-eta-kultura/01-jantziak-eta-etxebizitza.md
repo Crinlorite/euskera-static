@@ -141,7 +141,7 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Moradia | *etxebizitza* |
 | Apartamento | *pisua* |
 | Casa | *familia bakarreko etxea* |
-| Casa de campo | *baserria* |
+| Sítio | *baserria* |
 | Centro histórico / bairro | *alde zaharra / auzoa* |
 | Prédio | *eraikina* |
 
@@ -188,11 +188,11 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 | Barulhento | *Zaratatsua* |
 | Central | *Erdialdean dago* |
 
-## Mini-texto: anúncio de apartamento
+## Minitexto: anúncio de apartamento
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
-## Mini-diálogo na loja
+## Minidiálogo na loja
 
 > *— Egun on. **Galtza beltzak** behar ditut.*
 >

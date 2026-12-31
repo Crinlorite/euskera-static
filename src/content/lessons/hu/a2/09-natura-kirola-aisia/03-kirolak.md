@@ -111,7 +111,7 @@ Az egység második állomása: **a sport** — amit űzünk, és amit nézünk.
 | *arrauna* | az evezés — a *traineras* hajók és a La Concha-zászló |
 | *herri kirolak* | falusi sportok: *aizkora* (fejsze), *harri-jasotzea* (kőemelés), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Szombaton labdameccs lesz a falu frontonjában.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Szombaton pelotameccs lesz a falu pelotapályáján.
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Szeptemberben megnézzük az evezősversenyeket: szurkolni a falunk hajójának!
 

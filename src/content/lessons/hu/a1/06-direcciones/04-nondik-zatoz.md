@@ -190,4 +190,4 @@ A három távolságnak is van NONDIK alakja:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Én is a szupermarketbe megyek! Menjünk együtt.
 
-> **Elkerülendő tipikus hibák:** összekeverni a *Bilbon* (Bilbaóban) alakot a *Bilbora* (Bilbaóba) vagy a *Bilbotik* (Bilbaóból) alakkal. A NONDIK esetnél pedig ne feledd: magánhangzó után `-tik` jön, mássalhangzó után közbeékelődik egy `-e-` (a -n vagy -l végű helyneveknél a `-dik` is elfogadott: *Madrildik*). Gyakorold a három toldalékot ugyanazzal a szóval: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Ha már automatikusan megy, megvan.
+> **Elkerülendő tipikus hibák:** összekeverni a *Bilbon* (Bilbaóban) alakot a *Bilbora* (Bilbaóba) vagy a *Bilbotik* (Bilbaóból) alakkal. A NONDIK esetnél pedig ne feledd: magánhangzó után `-tik` jön, mássalhangzó után közbeékelődik egy `-e-` (az -n vagy -l végű helyneveknél a `-dik` is elfogadott: *Madrildik*). Gyakorold a három toldalékot ugyanazzal a szóval: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Ha már automatikusan megy, megvan.

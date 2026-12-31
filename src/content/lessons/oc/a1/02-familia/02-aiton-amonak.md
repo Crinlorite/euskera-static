@@ -44,30 +44,30 @@ exercises:
   - { eu: 'Bi biloba ditu', es: 'A dus arrehilhs' }
 ---
 
-Es pairins en basc son **aitona** (pairin) e **amona** (pairia). En plurau, se preferís era forma combinada **aitona-amonak**, que vò díder "pairins" (es dus amassa). Tanben veiràs *aiton-amonak*, era forma tradicionau; eth diccionari d'Euskaltzaindia da *aitona-amonak*.
+Es pairins en basc son **aitona** (pairin) e **amona** (mairia). En plurau, se preferís era forma combinada **aitona-amonak**, que vò díder "pairins" (es dus amassa). Tanben veiràs *aiton-amonak*, era forma tradicionau; eth diccionari d'Euskaltzaindia da *aitona-amonak*.
 
 ## Vocabulari
 
 | Basc | Aranés |
 |---|---|
 | *aitona* | pairin |
-| *amona* | pairia |
+| *amona* | mairia |
 | *aitona-amonak* | es pairins (ambdús) |
-| *biloba* | neth/neta |
-| *bilobak* | es nethi |
+| *biloba* | arrehilh/arrehilha |
+| *bilobak* | es arrehilhs |
 
 ## Eth patron "X-Y-ak"
 
 Eth basc a ua forma eleganta de parlar de parelhes/grops deth madeish tipe en tot combinar ambdús tèrmes en plurau:
 
-- **anai-arrebak** — frairs e sòrs
+- **anai-arrebak** — frairs e fraies
 - **aitona-amonak** — pairins
 - **seme-alabak** — hilhs e hilhes
 
-> Quan volgues díder "es mèns pairins vieren a casa", n'i a pro damb **Nire aitona-amonak etxera etorri ziren** — sense auer de díder "pairin e pairia".
+> Quan volgues díder "es mèns pairins vengueren a casa", n'i a pro damb **Nire aitona-amonak etxera etorri ziren** — sense auer de díder "pairin e mairia".
 
 ## Frases utiles
 
-- *Nire aitona Ekaitz da.* — Mèn pairin ei Ekaitz.
-- *Amona oso atsegina da.* — Era pairia ei fòrça aimabla.
-- *Bi biloba ditu.* — A dus nethi.
+- *Nire aitona Ekaitz da.* — Eth mèn pairin ei Ekaitz.
+- *Amona oso atsegina da.* — Era mairia ei fòrça amabla.
+- *Bi biloba ditu.* — A dus arrehilhs.

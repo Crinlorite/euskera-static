@@ -120,7 +120,7 @@ Zarru de la unidá: **l'ociu urbanu** — conciertos, teatru, museos y feries. E
 | La función / el pase | *emanaldia* |
 | La cola | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Merqué les entraes pal conciertu — ¡les últimes! Casi taben esgotaes.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Merqué les entraes pal conciertu — ¡les últimes! Cuasi taben esgotaes.
 >
 > *Museoa **doan da** asteazken arratsaldeetan.* — El muséu ye de baldre los miércoles pela tarde.
 >

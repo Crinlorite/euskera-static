@@ -86,10 +86,10 @@ exercises:
 
 このレッスンでは、比較の仲間を2つの要素で完成させます：
 
-1. **同等** (「〜と同じくらい…」): *bezain*, *adina*, *beste*。
-2. **最上級** (「最も…」): *-en + a*。
+1. **同等** (「〜と同じくらい…」)：*bezain*, *adina*, *beste*。
+2. **最上級** (「最も…」)：*-en + a*。
 
-## 同等: *bezain*
+## 同等：*bezain*
 
 形容詞や副詞を使った「〜と同じくらい…」の場合：
 
@@ -97,47 +97,47 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| 君と同じくらい背が高い | *Zu **bezain** altua* |
+| あなたと同じくらい背が高い | *Zu **bezain** altua* |
 | ドノスティアと同じくらい美しい | *Donostia **bezain** polita* |
 | 彼の父親と同じくらい良い | *Aita **bezain** ona* |
 | 思っていたほど速くない | *Uste nuen **bezain** azkarra ez da* |
 
-> 文全体: *Lander **zu bezain altua** da.* — ランデルは君と同じくらい背が高いです。
+> 文全体：*Lander **zu bezain altua** da.* — ランデルはあなたと同じくらい背が高いです。
 
-## 量の同等: *adina / beste*
+## 量の同等：*adina / beste*
 
 名詞や量を使った「〜と同じくらい」の場合：
 
 | 日本語 | バスク語 |
 |---|---|
-| 君と同じくらい | *Zuk **adina*** / *Zuk **beste*** |
+| あなたと同じくらい | *Zuk **adina*** / *Zuk **beste*** |
 | 私と同じくらいのお金 | *Nik **adina** diru* |
 | アンボトと同じくらいの年齢 | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — 私は君と同じくらいの年齢です。
+> *Zuk adina urte ditut.* — 私はあなたと同じくらいの年齢です。
 >
 > *Garazik nik beste irakurtzen du.* — ガラシは私と同じくらい読みます。
 
-> **違い:** *bezain* は性質（形容詞/副詞）と共に使います。*Adina/beste* は量（数えられる名詞や量）と共に使います。時々間違えられますが、実践的なルールは次の通りです：続く単語が**形容詞**なら → *bezain*、**名詞や数**なら → *adina/beste*。
+> **違い：** *bezain* は性質（形容詞/副詞）と共に使います。*Adina/beste* は量（数えられる名詞や量）と共に使います。時々間違えられますが、実践的なルールは次の通りです：続く単語が**形容詞**なら → *bezain*、**名詞や数**なら → *adina/beste*。
 
-## 様態の比較: *bezala / moduan*
+## 様態の比較：*bezala / moduan*
 
 もう一つの同等の形、今回は**様態**や**方法**です：
 
 | 日本語 | バスク語 |
 |---|---|
-| 君のように | *Zu **bezala*** / *Zure **moduan*** |
-| 君がしたようにする | *Zuk egin duzun **moduan** egiten dut* |
-| 君の家のような家 | *Zurea **bezalako** etxea* |
+| あなたのように | *Zu **bezala*** / *Zure **moduan*** |
+| あなたがしたようにする | *Zuk egin duzun **moduan** egiten dut* |
+| あなたの家のような家 | *Zurea **bezalako** etxea* |
 | 母親のように話す | *Amaren **moduan** hitz egiten du* |
 
 > 比較してみましょう：
 >
-> - *Zu **bezain** altua* — 君と同じくらい背が高い (性質)
-> - *Zuk **bezala** hitz egiten du* — 君のように話す (様態)
-> - *Zuk **adina** ikasten du* — 君と同じくらい勉強する (量)
+> - *Zu **bezain** altua* — あなたと同じくらい背が高い (性質)
+> - *Zuk **bezala** hitz egiten du* — あなたのように話す (様態)
+> - *Zuk **adina** ikasten du* — あなたと同じくらい勉強する (量)
 
-## 最上級: *-en + a*
+## 最上級：*-en + a*
 
 「最も…」を表すには、形容詞や副詞に **-en** を付け、定冠詞 **-a** を加えます：
 
@@ -149,14 +149,14 @@ exercises:
 | *zaharra* (古い) | *zaharr**ena*** |
 | *azkarra* (速い) | *azkarr**ena*** |
 | *garestia* (高価な) | *garesti**ena*** |
-| *ona* (良い) | **onena** (不規則: **hoberena**) |
+| *ona* (良い) | **onena** (不規則：**hoberena**) |
 | *txarra* (悪い) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — この本は最も美しいです。
 >
 > *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — ドノスティアは多くの人によれば、バスク地方で最も美しい都市です。
 
-## 最上級 + グループ: *-etan / -etako*
+## 最上級 + グループ：*-etan / -etako*
 
 **どのグループの中で**かを示す場合、場所格または属格を使います：
 
@@ -169,7 +169,7 @@ exercises:
 
 > *Klaseko ikasle **azkarrena** da.* — 彼はクラスで一番速い生徒です。
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — バスク地方で最も高い山はイル・エレーゲ・マハイア（三王のテーブル）です。
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — バスク地方で最も高い山はイル・エレゲーン・マハイア（三王のテーブル）です。
 
 ## *Gehien / gutxien* — 最も多く / 最も少なく
 
@@ -185,7 +185,7 @@ exercises:
 
 典型的なフレーズ：
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — イル・エレーゲ・マハイア（三王のテーブル）はバスク地方で最も高い山です。
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — イル・エレゲーン・マハイア（三王のテーブル）はバスク地方で最も高い山です。
 - *Korrika euskararen aldeko ekintza **handiena** da.* — コリカはバスク語を支持する最大の活動です。
 - *Sanferminak festa famatuenak dira.* — サン・フェルミンは最も有名なお祭りです。
 
@@ -207,4 +207,4 @@ exercises:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **文化メモ:** *Euskal Herria*（バスク地方）の典型的な議論では、「ドノスティアのピンチョスはビルバオのものより美味しい」(*Donostiako pintxoak Bilbokoak baino hobeak dira*) は、お決まりの和やかな話題です。実際には、各地域が自分たちのものを擁護し、どれも非常に美味しいです。
+> **文化メモ：** *Euskal Herria*（バスク地方）の典型的な議論では、「ドノスティアのピンチョスはビルバオのものより美味しい」(*Donostiako pintxoak Bilbokoak baino hobeak dira*) は、お決まりの和やかな話題です。実際には、各地域が自分たちのものを擁護し、どれも非常に美味しいです。

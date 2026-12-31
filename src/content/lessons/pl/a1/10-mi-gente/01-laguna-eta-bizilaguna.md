@@ -82,7 +82,7 @@ W tej lekcji skupimy się na ludziach, którzy cię otaczają: **bizilagunak** (
 
 Bardzo produktywny w języku baskijskim. Oznacza „członek / kolega”:
 
-- **ikaskidea** = *ikas-* (uczyć się) + *kide* → kolega z nauki
+- **ikaskidea** = *ikas-* (uczyć się) + *kide* → kolega z klasy
 - **lankidea** = *lan* (praca) + *kide* → kolega z pracy
 - **bikotekidea** = *bikote* (para) + *kide* → partner/partnerka
 - **bizikide** = *bizi* (mieszkać) + *kide* → osoba wspólnie zamieszkująca / współmieszkaniec

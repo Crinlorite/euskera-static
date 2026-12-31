@@ -114,11 +114,11 @@ exercises:
 
 Ostatnia lekcja na poziomie A2. **Nie ma nowej gramatyki** — jest coś lepszego: dowód na to, że wszystko, czego się nauczyłeś/aś, działa RAZEM. Format egzaminu: czytaj, słuchaj swojego wewnętrznego głosu po baskijsku i odpowiadaj. *Ea zer moduz!*
 
-## Mapa tego, co już jest Twoje
+## Mapa tego, co już jest twoje
 
 **Z poziomu A1 znasz już**: czas teraźniejszy, NOR-NORK, przypadki, godziny, zakupy, upodobania.
 
-**Poziom A2 dał Ci:**
+**Poziom A2 dał ci:**
 
 | Blok | Gwiazda |
 |---|---|

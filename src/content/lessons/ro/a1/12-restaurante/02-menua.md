@@ -124,7 +124,7 @@ Ospătarul întreabă de obicei:
 | *postrea* | desert |
 | *edaria* | băutură |
 
-> *Lehen* = primul. *Bigarren* = al doilea. *Postrea* este un împrumut evident și se folosește la fel.
+> *Lehen* = primul. *Bigarren* = al doilea. *Postrea* este un împrumut evident din spaniolă (*postre*) și se folosește la fel.
 
 ## Lehen platera (tipice)
 

@@ -142,7 +142,7 @@ exercises:
 | Zuek | **ikusi duzue** | 你们看了 |
 | Haiek | **ikusi dute** | 他们/她们看了 |
 
-> 及物动词的主语带有 **NORK** 标记 (-k)：*nik, zuk, hark, guk, zuek, haiek*。你会经常看到它，尤其是在主语是名字的时候：*Mikelek* (Mikel 已经…)，*Maialenek* (Maialen 已经…)。如果这让你感到困惑，在A1阶段你可以省略代词，只保留动词：上下文就足够了。
+> 及物动词的主语带有 **NORK** 标记 (-k)：*nik, zuk, hark, guk, zuek, haiek*。你会经常看到它，尤其是在主语是名字的时候：*Mikelek* (Mikel 已经……)，*Maialenek* (Maialen 已经……)。如果这让你感到困惑，在A1阶段你可以省略代词，只保留动词：上下文就足够了。
 
 ## 典型句子
 

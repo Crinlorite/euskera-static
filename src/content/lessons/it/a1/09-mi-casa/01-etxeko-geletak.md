@@ -124,7 +124,7 @@ Il basco è molto trasparente con queste parole. Se guardi come sono composte, l
 | *solairua* | piano (1°, 2°…) |
 | *igogailua* | ascensore |
 | *eskailera* | scala |
-| *ataria* | atrio |
+| *ataria* | androne |
 
 Per dire a che piano abiti:
 

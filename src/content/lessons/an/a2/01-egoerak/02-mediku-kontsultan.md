@@ -70,7 +70,7 @@ exercises:
     es: Descansar
 ---
 
-Ista lección ye un **simulacro completo de consulta medica**. Achunta o vocabulario d'a lección anterior con expresions de tiempo (cada cuanto, antes/dimpués de) y formulas frecuents. A consulta ye un d'os contextos mas útils pa A2: amaneixe en cualsiquier examen oficial.
+Ista lección ye un **simulacro completo de consulta medica**. Achunta o vocabulario d'a lección anterior con expresions de tiempo (cada cuánto, antis/dimpués de) y formulas frecuents. A consulta ye un d'os contextos más útils pa A2: amaneixe en cualsiquier examen oficial.
 
 ## Demandar cita
 
@@ -98,14 +98,14 @@ Pa indicar "cada + unidat de tiempo", o basco adhibe a o substantivo de tiempo o
 
 > Ye o mesmo sufixo que ya febas servir en *egunero* (cada día) en A1. Aquí l'amplas a atras unidaz (*orduero*, *astero*, *hilero*, *urtero*); con un numero devant, recuerda: *bi orduan behin*, *zortzi orduan behin*.
 
-## Antes / dimpués de minchar
+## Antis / dimpués de minchar
 
 As indicacions d'o medico gosan levar istas formulas:
 
-- *Jan **baino lehen*** — antes de minchar
+- *Jan **baino lehen*** — antis de minchar
 - *Jan **ondoren*** / *Jan **eta gero*** — dimpués de minchar
 - *Goizean baraurik* — de maitins en ayunas
-- *Lo egin baino lehen* — antes de dormir
+- *Lo egin baino lehen* — antis de dormir
 
 ## "Millor" / "pior"
 
@@ -118,7 +118,7 @@ Pa responder cómo te trobas:
 | Igual | *Berdin nago* |
 | Muito millor | *Askoz hobeto* |
 
-> **Nota:** *hobe* (adchectivo) y *hobeto* (adverbio) son irregulars. No existe *\*onago* — o comparativo de *ona* ye *hobea*. Lo veremos en detalle en a unidat 4.
+> **Nota:** *hobe* (adchectivo) y *hobeto* (adverbio) son irregulars. No existe *\*onago* — o comparativo de *ona* ye *hobea*. Lo veyeremos en detalle en a unidat 4.
 
 ## Dialogo modelo
 
@@ -139,7 +139,7 @@ Pa responder cómo te trobas:
 - *Hitzordua eskatu nahi dut.* — Quiero demandar cita.
 - *Min handia daukat hemen.* — Me fa muito mal aquí.
 - *Duela bi egun hasi zen.* — Prencipió fa dos días.
-- *Errezeta emango dizut.* — Li voi a dar receta.
+- *Errezeta emango dizut.* — Le voi a dar receta.
 - *Errezetarik gabe saltzen al duzue?* — Lo venden sin receta?
 - *Bajan nago.* — Soi de baixa.
 

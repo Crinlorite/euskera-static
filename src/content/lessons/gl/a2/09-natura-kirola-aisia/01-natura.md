@@ -143,4 +143,4 @@ Nova unidade: **aire libre**. Comezamos polo escenario — monte, bosque, río e
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Nota:** o *mendizaletasuna* (afección ao monte) é identidade pura: cada pobo ten o seu monte "propio" e o seu cumio con caixa de correo. A palabra *hamaiketakoa* —o xantar das once— é a verdadeira razón pola que moitos soben. Non o digas moi alto.
+> **Nota:** o *mendizaletasuna* (afección ao monte) é identidade pura: cada pobo ten o seu monte "propio" e o seu cumio con caixa de correo. A palabra *hamaiketakoa* —o petisco das once— é a verdadeira razón pola que moitos soben. Non o digas moi alto.

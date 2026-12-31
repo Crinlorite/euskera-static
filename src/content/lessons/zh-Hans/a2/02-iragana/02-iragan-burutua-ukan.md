@@ -92,7 +92,7 @@ exercises:
     es: 你说了什么？
 ---
 
-本课将过去时扩展到 **NOR-NORK** 动词（及物动词：我...它，你...它，他...它）。这是叙述所有带宾语的动作的基础：*我吃了，我看了，我做了，我说了，我买了，我叫了...*
+本课将过去时扩展到 **NOR-NORK** 动词（及物动词：我……它，你……它，他……它）。这是叙述所有带宾语的动作的基础：*我吃了，我看了，我做了，我说了，我买了，我叫了……*
 
 ## 公式
 
@@ -100,12 +100,12 @@ exercises:
 
 | 人称代词 | *dut* 的过去时 | 中文 |
 |---|---|---|
-| nik | **nuen** | 我...它 |
-| zuk | **zenuen** | 你...它 |
-| hark | **zuen** | 他/她...它 |
-| guk | **genuen** | 我们...它 |
-| zuek | **zenuten** | 你们...它 |
-| haiek | **zuten** | 他们...它 |
+| nik | **nuen** | 我……它 |
+| zuk | **zenuen** | 你……它 |
+| hark | **zuen** | 他/她……它 |
+| guk | **genuen** | 我们……它 |
+| zuek | **zenuten** | 你们……它 |
+| haiek | **zuten** | 他们……它 |
 
 > 这些形式**总是以 -n 结尾**，首字母是人称标记：**n-** (我)，**z-** (你、他/她、你们、他们)，**g-** (我们)。
 
@@ -115,12 +115,12 @@ exercises:
 
 | 人称代词 | 复数助动词 | 中文 |
 |---|---|---|
-| nik | **nituen** | 我...它们 |
-| zuk | **zenituen** | 你...它们 |
-| hark | **zituen** | 他/她...它们 |
-| guk | **genituen** | 我们...它们 |
-| zuek | **zenituzten** | 你们...它们 |
-| haiek | **zituzten** | 他们...它们 |
+| nik | **nituen** | 我……它们 |
+| zuk | **zenituen** | 你……它们 |
+| hark | **zituen** | 他/她……它们 |
+| guk | **genituen** | 我们……它们 |
+| zuek | **zenituzten** | 你们……它们 |
+| haiek | **zituzten** | 他们……它们 |
 
 ## 示例
 
@@ -161,7 +161,7 @@ exercises:
 
 > *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto 小时候有一辆红色的自行车。
 >
-> *Ez **zekien** non bizi ginen.* — 他/她不知道我们住在哪里。
+> *Ez **zekien** non bizi ginen.* — 他/她当时不知道我们住在哪里。
 
 ## NOR-NORK 过去时的两个关键细节
 

@@ -132,7 +132,7 @@ Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim 
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Für die nahe Vergangenheit: ohne *-tzen*. |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (abgeschlossene Vergangenheit) | Bei *atzo* und anderen bereits abgeschlossenen Zeiträumen verwendet man in Hegoalde die abgeschlossene Vergangenheit; die nahe Vergangenheit ist für heute. |
 
-> **Hinweis:** Für Handlungen von gestern wird die abgeschlossene Vergangenheit verwendet (*joan nintzen*, *jan nuen*), die zum Niveau A2 gehört. Konzentriere dich auf A1 darauf, von **heute** in der nahen Vergangenheit zu erzählen; wenn du einmal *atzo joan naiz* sagst, wird man dich verstehen (in Iparralde sagt man das so), aber in Hegoalde ist *atzo joan nintzen* das Übliche.
+> **Hinweis:** Für Handlungen von gestern wird die abgeschlossene Vergangenheit verwendet (*joan nintzen*, *jan nuen*), die zum Niveau A2 gehört. Konzentriere dich in A1 darauf, von **heute** in der nahen Vergangenheit zu erzählen; wenn du einmal *atzo joan naiz* sagst, wird man dich verstehen (in Iparralde sagt man das so), aber in Hegoalde ist *atzo joan nintzen* das Übliche.
 
 ## Kombination mit der Gewohnheitsform
 

@@ -170,7 +170,7 @@ Assim como no presente: **ez** antes do verbo.
 >
 > *Gu ez ginen ikaskideak.* — Nós não éramos colegas.
 
-## Mini-texto
+## Minitexto
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 

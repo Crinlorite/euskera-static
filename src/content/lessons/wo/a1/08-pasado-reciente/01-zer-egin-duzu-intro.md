@@ -86,13 +86,13 @@ exercises:
   - { eu: 'Ikusi dut', es: 'gis naa' }
 ---
 
-Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jëfandikoo **orainaldi burutua** (baat ak baat "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.
+Ci euskera, ngir nettali li nga def bu yàggul — rawatina tey — dees na jëfandikoo **orainaldi burutua** (baat ak baat "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.
 
 ## Kàddu gi yomb na lool
 
 > **Partizipioa + jëf ju taxaw (auxiliaire) (izan walla ukan)**
 
-Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unite bi jiitu, li rekk soppiku mooy jëf bi dem **ñàkk -tzen / -ten**:
+Boo ko méngalee ak anam lu doon (aspect habituel) bi nga gis ci unite bi jiitu, li rekk soppiku mooy jëf bi dem **ñàkk -tzen / -ten**:
 
 | Anam lu doon | Pase bu jege | Wolof |
 |---|---|---|
@@ -105,11 +105,11 @@ Boole ko ak anam lu doon (aspect habituel) bi nga gis ci unite bi jiitu, li rekk
 > **Ni wuute gi ci wolof** ci diggante lu doon ak pase bu jege:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Bés bu ne damay dem euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Téy ci suba dem naa euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Tey ci suba dem naa euskaltegi.
 
 ## Laaj bi gën a dëppoo
 
-> *— **Zer egin duzu gaur?*** — Lan nga def téy?
+> *— **Zer egin duzu gaur?*** — Lan nga def tey?
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Liggéey naa, te gannaaw loolu dem naa sinemaa.
 

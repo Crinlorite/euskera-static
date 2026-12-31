@@ -123,7 +123,7 @@ Um etwas natürlicher und weniger wie ein „Roboter“ zu klingen, gibt es ande
 - **Hartuko dut...** — *Ich nehme...* (wörtlich: „ich werde nehmen“). Sehr gebräuchlich.
   - *Ebakia hartuko dut.* — Ich nehme einen Cortado.
   - *Garagardo bat hartuko dut.* — Ich nehme ein Bier.
-- **Niretzat...** — *Für mich...* (wenn ihr für mehrere Personen bestellt).
+- **Niretzat...** — *Für mich...* (wenn ihr zu mehreren bestellt).
   - *Niretzat kafe hutsa, mesedez.* — Für mich einen schwarzen Kaffee, bitte.
 - **Nahi dut...** — *Ich will...* (direkter, kann in manchen Kontexten abrupt klingen; *hartuko dut* ist besser).
 

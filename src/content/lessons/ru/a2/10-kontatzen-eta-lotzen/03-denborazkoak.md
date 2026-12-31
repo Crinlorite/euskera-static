@@ -106,12 +106,12 @@ exercises:
 
 Эта конструкция строится на основе **-n**, которое вы выучили вчера в *zehar-galderak* (видите, как всё сходится?):
 
-| Прямая форма | С "когда" |
+| Прямая форма | С «когда» |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — когда я прихожу |
-| *iritsi nintzen* | *iritsi nintzen**ean*** — когда я пришёл |
+| *iritsi nintzen* | *iritsi nintzen**ean*** — когда я пришёл/пришла |
 | *euria egiten du* | *euria egiten du**enean*** — когда идёт дождь |
-| *txikia nintzen* | *txikia nintzen**ean*** — когда я был маленьким |
+| *txikia nintzen* | *txikia nintzen**ean*** — когда я был маленьким / была маленькой |
 
 > *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Когда я прихожу домой, я пью кофе.
 >

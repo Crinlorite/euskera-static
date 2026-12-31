@@ -109,7 +109,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 |---|---|---|
 | *da* | *dela* | 〜であるということ / 〜にいるということ |
 | *naiz* | *naizela* | （私が）〜であるということ |
-| *zara* | *zarela* | （君が）〜であるということ |
+| *zara* | *zarela* | （あなたが）〜であるということ |
 | *du* | *duela* | それを持っているということ |
 | *ditu* | *dituela* | それらを持っているということ |
 | *dut* | *dudala* | （私が）それを持っているということ |
@@ -117,7 +117,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 | *nuen* | *nuela* | （私が）それを持っていたということ |
 | *etorriko da* | *etorriko **dela*** | 来るだろうということ |
 
-> *Uste dut Anboto pozik **dagoela**.* — Anbotoは喜んでいると思います。
+> *Uste dut Anboto pozik **dagoela**.* — アンボトは喜んでいると思います。
 >
 > *Badakit gauza zailak gertatu **direla**.* — 難しいことが起こったと知っています。
 >

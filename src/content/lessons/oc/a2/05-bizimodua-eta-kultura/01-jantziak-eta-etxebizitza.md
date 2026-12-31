@@ -80,7 +80,7 @@ exercises:
     es: abric
 ---
 
-En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a registres mès concrèts: **talhes, emprovador, complements**, e ar **abitatge coma espaci sociau** (loguèr, proprietari, quartièr, jardin).
+En A1 vederes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a registres mès concrèts: **talhes, emprovador, complements**, e ar **abitatge coma espaci sociau** (loguèr, proprietari, quartièr, jardin).
 
 ## Vestits: vocabulari A2
 
@@ -92,23 +92,23 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Pantalons | pantalons | *galtzak* / *prakak* |
 | | texans | *bakeroak* |
 | | malhes | *galtza elastikoak* |
-| Gones e vestits | gona | *gona* |
+| Pelhes e vestits | pelha | *gona* |
 | | vestit | *soineko* |
-| Abrics | jersei | *jertsea* |
-| | shandall | *txandala* |
+| Abrics | tricòt | *jertsea* |
+| | chandal | *txandala* |
 | | jaqueta | *jaka* |
 | | abric | *beroki(a)* |
 | | impermeable | *euritakoa* |
 | Cauçat | sabates | *zapatak* |
 | | bòtes | *botak* |
-| | sabatilles | *zapatilak* |
+| | sabatilhes | *zapatilak* |
 | | sandales | *sandaliak* |
 | Complements | centura | *gerrikoa* |
 | | corbata | *gorbata* |
 | | bufanda | *bufanda / lepokoa* |
 | | guants | *eskularruak* |
 | | caucetes | *galtzerdiak* |
-| | berret | *txapela* (berret tipic) / *kapela* |
+| | gòrra | *txapela* (bòina tipica) / *kapela* |
 
 ## Ena botiga de vestits
 
@@ -119,11 +119,11 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Pòdi emprovar-ac? | *Proba dezaket?* |
 | Er emprovador | *Probagela* |
 | Quant còste? | *Zenbat balio du?* |
-| Ei rebassat | *Beherapenetan dago* |
+| Ei rebaishat | *Beherapenetan dago* |
 | M'ac emporti | *Hartu egingo dut* |
 | Non m'està ben | *Ez zait ondo geratzen* |
 | M'està estret | *Estu geratzen zait* |
-| M'està large | *Lasai geratzen zait* |
+| M'està ample | *Lasai geratzen zait* |
 
 ## Talhes
 
@@ -139,7 +139,7 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Aranés | Basc |
 |---|---|
 | Abitatge | *etxebizitza* |
-| Pís | *pisua* |
+| Pis | *pisua* |
 | Casa unifamiliau | *familia bakarreko etxea* |
 | Bòrda | *baserria* |
 | Barri antic / quartièr | *alde zaharra / auzoa* |
@@ -155,16 +155,16 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Garatge | *garajea* |
 | Trastèr | *trastelekua* |
 | Ascensor | *igogailua* |
-| Vestibul | *atari* |
+| Portau | *atari* |
 
-## Logar / comprar
+## Logar / crompar
 
 | Aranés | Basc |
 |---|---|
 | Ei de loguèr | *Alokairuan dago* |
-| Ei en venta | *Salgai dago* |
-| Vòi logar | *Alokatu nahi dut* |
-| Vòi comprar | *Erosi nahi dut* |
+| Ei en venda | *Salgai dago* |
+| Voi logar | *Alokatu nahi dut* |
+| Voi crompar | *Erosi nahi dut* |
 | Proprietari | *Jabea* |
 | Logatari | *Maizterra* |
 | Contracte | *Kontratua* |
@@ -173,7 +173,7 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Comunitat | *Komunitatea* |
 | Vesins | *Bizilagunak* |
 
-## Descriuer un abitatge
+## Descríuer un abitatge
 
 | Caracteristica | Basc |
 |---|---|
@@ -185,10 +185,10 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 | Reformat | *Berriztatua* / *Berritua* |
 | Ben comunicat | *Ondo komunikatua* |
 | Tranquil | *Lasaia* |
-| Broiós | *Zaratatsua* |
+| Brusent | *Zaratatsua* |
 | Centric | *Erdialdean dago* |
 
-## Mini-tèxte: anóncia de pís
+## Mini-tèxte: anóncia de pis
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
@@ -210,4 +210,4 @@ En A1 vedès eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a r
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nòta culturau:** en fòrça pòbles bascs eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte proche: es qüestions son dirèctes, i a mens de formalisme e se pòden negociar es prètzes enes botigues petites. Apren tanben a díder *eskerrik asko* e *agur* en sortir — tostemp.
+> **Nòta culturau:** en fòrça pòbles bascs eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte propdan: es qüestions son dirèctes, i a mens de formalisme e se pòden negociar es prètzes enes botigues petites. Apren tanben a díder *eskerrik asko* e *agur* en gésser — tostemp.

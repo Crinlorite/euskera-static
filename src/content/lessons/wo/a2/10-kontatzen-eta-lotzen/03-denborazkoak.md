@@ -100,30 +100,30 @@ exercises:
     es: te ndékkiwul
 ---
 
-Sa kàddu xam nañu LAN am; njàng bii di leen jàngal **KAÑ** ak xóot bu waxtu: *bu àggee*, *balaa génn*, *gannaaw lekk*, *bu nga nelawoon*. Ñetti mbir te boole yi génn seen bopp.
+Sa kàddu xam nañu LAN am; njàng bii di leen jàngal wax **KAÑ** ak xóot bu waxtu: *bi ma àggee*, *balaa génn*, *gannaaw lekk*, *bi nga doon nelaw*. Ñetti mbir te boole yi génn seen bopp.
 
 ## Mbir 1: -NEAN (bu)
 
-Dañooy tabax ci **-n** nga jàngoon démb ci zehar-galderak (gis nga ni lépp dajee?):
+Dañu koy tabax ci **-n** nga jàngoon démb ci zehar-galderak (gis nga ni lépp dajee?):
 
 | Jub | Ak «bu» |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — bu ma àgg |
-| *iritsi nintzen* | *iritsi nintzen**ean*** — bu àggee |
+| *iritsi nintzen* | *iritsi nintzen**ean*** — bi ma àggee |
 | *euria egiten du* | *euria egiten du**enean*** — bu taw |
-| *txikia nintzen* | *txikia nintzen**ean*** — bu ma doonoon ndaw |
+| *txikia nintzen* | *txikia nintzen**ean*** — bi ma nekkee ndaw |
 
-> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Bu ma àgg kër, damaa naan kafe.
+> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Bu ma àgg kër, damay naan kafe.
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — Bu ma doonoon ndaw, ci dëkk lanu dëkk.
+> ***Txikia nintzenean**, herrian bizi ginen.* — Bi ma nekkee ndaw, ci dëkk lanu dëkkoon.
 >
-> *Deitu **duzunean**, bileran nengoen.* — Bu nga woo, ci ndaje laa nekkoon.
+> *Deitu **duzunean**, bileran nengoen.* — Bi nga woo, ci ndaje laa nekkoon.
 
 ## Mbir 2: AURRETIK / BAINO LEHEN (balaa)
 
 **Partisip (participe) + aurretik** (walla *baino lehen*, lu yem):
 
-> *Lanera joan **aurretik**, kirola egiten dut.* — Balaa dem liggéey, damaa def sport.
+> *Lanera joan **aurretik**, kirola egiten dut.* — Balaa dem liggéey, damay def sport.
 >
 > *Atera **baino lehen**, leihoak itxi.* — Balaa génn, tëjal palanteer yi.
 

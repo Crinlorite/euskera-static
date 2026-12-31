@@ -75,7 +75,7 @@ exercises:
 家族の人数について話すには、次のように言います：
 
 - **Zenbat senide zarete?** → 「何人兄弟ですか？」（複数形で尋ねます。自分も含めた兄弟の合計人数を尋ねる言い方です）
-- **Familia handi/txiki bat dut.** → 「私は大家族／小家族です。」
+- **Familia handi/txiki bat dut.** → 「うちは大家族／小家族です。」
 
 ## 1から10までの数字
 
@@ -105,7 +105,7 @@ exercises:
 
 ## 自己紹介でよく使うフレーズ
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — 私は大家族です。兄弟が二人と姉妹が一人います。
+- *Familia handi bat dut: bi anaia eta arreba bat.* — うちは大家族です。兄弟が二人と姉妹が一人います。
 - *Seme bakarra / alaba bakarra naiz.* — 私は一人っ子です。
 - *Zure familia handia da?* — 大家族ですか？
 
@@ -113,4 +113,4 @@ exercises:
 
 - **Zenbat urte dituzu?** — 何歳ですか？
 - **Hogeita hamar urte ditut.** — 私は30歳です。
-- **Hirurogeita hamabost urte ditu.** — 彼／彼女は75歳です。
+- **Hirurogeita hamabost urte ditu.** — 彼/彼女は75歳です。

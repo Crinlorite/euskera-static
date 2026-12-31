@@ -140,7 +140,7 @@ Da paisagem aos seus habitantes: **os animais** — os de casa, os do sítio e o
 
 > ***Animaliarik baduzu**?* — Você tem animais?
 >
-> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Sim, tenho um cachorro. Levo ele para o monte diariamente.
+> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Sim, tenho um cachorro. Eu o levo para o monte diariamente.
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — O gato não faz nada… e mesmo assim, tudo é dele. 😄
 

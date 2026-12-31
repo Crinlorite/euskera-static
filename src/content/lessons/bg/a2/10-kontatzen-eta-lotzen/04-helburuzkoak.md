@@ -125,7 +125,7 @@ exercises:
 >
 > *Atera zaitez **arnasa hartzera**!* — Излез да подишаш чист въздух!
 
-Въпросът: ***Zertara** etorri zara?* (защо си дошъл?) → *Laguntzera!* (да помогна!)
+Въпросът: ***Zertara** etorri zara?* (защо дойде?) → *Laguntzera!* (да помогна!)
 
 ## Правилото за разпределение (пищов)
 

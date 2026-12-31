@@ -63,7 +63,7 @@ exercises:
     - { eu: "Ezin daiteke jakin", es: "Non se pode saber" }
 ---
 
-Para dicir "podo / pode / podemos" en éuscaro tes dúas opcións, unha **formal** (ahalera con auxiliar especial) e unha **coloquial** (*ahal* con auxiliar normal). En A2 convénche recoñecer as dúas.
+Para dicir "podo / pode / podemos" en éuscaro tes dúas opcións, unha **formal** (ahalera con auxiliar especial) e unha **coloquial** (*ahal* con auxiliar normal). En A2 convenche recoñecer as dúas.
 
 Para "non poder" hai ademais unha palabra dedicada: **ezin**.
 

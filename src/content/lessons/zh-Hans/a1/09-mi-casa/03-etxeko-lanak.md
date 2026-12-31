@@ -76,7 +76,7 @@ exercises:
     - { eu: "astean behin", es: "每周一次" }
 ---
 
-在这一课中，你将学习谈论**etxeko lanak**（家务活）的基本动词。在巴斯克语中，动词通常以**分词**形式（`-tu`、`-i`、`-n`、`-o`…）出现，也就是“词典”形式：*garbitu*、*prestatu*、*jaso*……
+在这一课中，你将学习谈论**etxeko lanak**（家务活）的基本动词。在巴斯克语中，动词通常以**分词**形式（`-tu`、`-i`、`-n`、`-o`……）出现，也就是“词典”形式：*garbitu*、*prestatu*、*jaso*……
 
 ## 核心动词
 

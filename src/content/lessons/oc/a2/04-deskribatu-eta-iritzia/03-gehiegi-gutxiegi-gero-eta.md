@@ -82,14 +82,14 @@ exercises:
     - { eu: "askoz hobeto", es: "fòrça melhor" }
 ---
 
-Aguesta leccion complete es comparacions damb dues pèces mès:
+Aguesta leçon complète es comparasons damb dues pèces mès:
 
 1. **Excès e defècte** (-egi, gehiegi, gutxiegi).
 2. **Comparatiu progressiu** (cada viatge mès / mens: *gero eta...*).
 
 Mès quauqui modificadors utils entà matisar (*pixka bat, askoz, dezente*).
 
-## Eth sufix -**egi** — "tròp"
+## Eth sufixe -**egi** — "tròp"
 
 Entà díder qu'un afar ei **excessiu**, s'ahig **-egi** ar adjectiu (*handiegi da* = *handiegia da*; *beroegi dago*):
 
@@ -99,9 +99,9 @@ Entà díder qu'un afar ei **excessiu**, s'ahig **-egi** ar adjectiu (*handiegi 
 | *txikia* (petit) | *txiki**egia*** |
 | *garestia* (car) | *garesti**egia*** |
 | *beroa* (caud) | *bero**egia*** |
-| *hotza* (fret) | *hotz**egia*** |
+| *hotza* (heired) | *hotz**egia*** |
 | *zaila* (dificil) | *zail**egia*** |
-| *azkarra* (rapide) | *azkarr**egia*** |
+| *azkarra* (rapid) | *azkarr**egia*** |
 
 > *Alkandora hau **handiegia** da niretzat.* — Aguesta camisa ei tròp grana entà jo.
 >
@@ -120,11 +120,11 @@ Coma advèrbis independents:
 | Tròpa gent | *jende **gehiegi*** |
 | Tròp pòca aigua | *ur **gutxiegi*** |
 
-> *Gehiegi jan dut.* — Èi manjat tròp.
+> *Gehiegi jan dut.* — È minjat tròp.
 >
 > *Gutxiegi lo egiten duzu.* — Dormisses (tròp) pòc.
 >
-> *Hori **gehiegi** da niretzat.* — Açò ei tròp entà jo.
+> *Hori **gehiegi** da niretzat.* — Aquerò ei tròp entà jo.
 
 ## Eth comparatiu progressiu: *gero eta + -ago*
 
@@ -135,17 +135,17 @@ Entà "**cada viatge mès X**" o "**cada viatge mens X**", eth basc emplegue ua 
 | Aranés | Basc |
 |---|---|
 | Cada viatge mès car | *Gero eta **garestiagoa*** |
-| Cada viatge mès fret | *Gero eta **hotzagoa*** |
-| Cada viatge melhor | *Gero eta **hobea*** |
-| Cada viatge pièger | *Gero eta **okerragoa*** |
+| Cada viatge mès heired | *Gero eta **hotzagoa*** |
+| Cada viatge milhor | *Gero eta **hobea*** |
+| Cada viatge pitjor | *Gero eta **okerragoa*** |
 | Cada viatge mès | *Gero eta **gehiago*** |
 | Cada viatge mens | *Gero eta **gutxiago*** |
-| Cada viatge mès rapide | *Gero eta **azkarrago*** |
+| Cada viatge mès rapid | *Gero eta **azkarrago*** |
 | Cada viatge mès a pòc a pòc | *Gero eta **polikiago*** |
 
 > *Bilbo gero eta handiagoa da.* — Bilbao ei cada viatge mès gran.
 >
-> *Eguraldia gero eta okerrago dago.* — Eth temps ei cada viatge pièger.
+> *Eguraldia gero eta okerrago dago.* — Eth temps ei cada viatge pitjor.
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Es joeni parlen cada viatge mens en basc.
 
@@ -159,21 +159,21 @@ Entà "**cada viatge mès X**" o "**cada viatge mens X**", eth basc emplegue ua 
 | Non ei **tan** car | *Ez da **hain** garestia* |
 | Ei tan polit! | *Hain polita da!* |
 
-> Entà "non ei tan... coma..." s'emplegue *bezain* (leccion anteriora):
+> Entà "non ei tan... coma..." s'emplegue *bezain* (leçon anteriora):
 >
 > *Ez da zuk uste duzun bezain ona.* — Non ei tan bon coma penses.
 
 ## Modificadors de quantitat
 
-Entà matisar es comparacions:
+Entà matisar es comparasons:
 
 | Aranés | Basc | Exemple |
 |---|---|---|
 | Un pòc | *pixka bat* | *Pixka bat handiagoa* (un pòc mès gran) |
 | Un shinhau / un bric | *zerbait / zertxobait* | *Zertxobait txikiagoa* (un shinhau mès petit) |
-| Pro | *dezente* | *Dezente hobea* (pro melhor) |
-| Fòrça | *askoz* | *Askoz hobea* (fòrça melhor) |
-| Fòrça mès | *askoz ere* | *Askoz ere hobea* (fòrça melhor) |
+| Pro | *dezente* | *Dezente hobea* (pro milhor) |
+| Fòrça | *askoz* | *Askoz hobea* (fòrça milhor) |
+| Fòrça mès | *askoz ere* | *Askoz ere hobea* (fòrça milhor) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Aguesta casa ei fòrça mès grana qu'era tua.
 >
@@ -181,10 +181,10 @@ Entà matisar es comparacions:
 
 ## *Hain... ezen* (registre naut) / *hainbeste...*
 
-En delà der A2 estricte, conven de reconéisher:
+En delà der A2 estricte, conven reconéisher:
 
 - *Hain* + adjectiu + *non/ezen* — tan... que: *Hain pozik zegoen, non kantatzen hasi zen* (ère tan content que se metec a cantar).
-- *Hainbeste* — tant/a (quantitat emfatica): *Hainbeste lan dago!*
+- *Hainbeste* — tant/a (quantitat enfatica): *Hainbeste lan dago!*
 
 ## Mini-tèxte
 
@@ -200,4 +200,4 @@ En delà der A2 estricte, conven de reconéisher:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Nòta culturau:** era fauta d'abitatge assequible (*etxebizitza*) ei un tèma recurrent en quinsevolha conversacion A2 sus era actualitat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Aguesta leccion te da eth vocabulari entà participar-i.
+> **Nòta culturau:** era fauta d'abitatge assequible (*etxebizitza*) ei un tèma recurrent en quinsevolha conversacion A2 sus era actualitat: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Aguesta leçon te da eth vocabulari entà participar-i.

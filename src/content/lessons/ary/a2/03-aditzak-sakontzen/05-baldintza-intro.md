@@ -198,8 +198,8 @@ exercises:
 |---|---|
 | واش تبغي…؟ | *Nahi **zenuke**…?* |
 | كنت نبغي… | *Gustatuko **litzaidake**…* |
-| غادي يكون زوين… | *Polita **litzateke**…* |
-| نمشي بكل فرحة | *Gustura **joango nintzateke*** |
+| كان يكون زوين… | *Polita **litzateke**…* |
+| كنت نمشي بكل فرحة | *Gustura **joango nintzateke*** |
 | كنت نفكر فيها | *Pentsatuko **nuke*** |
 
 ## حوار صغير

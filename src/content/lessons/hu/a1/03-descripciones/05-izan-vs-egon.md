@@ -98,7 +98,7 @@ Ez valószínűleg a baszk A1 szint legtrükkösebb megkülönböztetése. A mag
 | Ha arról beszélsz… | Ige | A melléknév `-a` végű |
 |---|---|---|
 | **Milyen valaki mindig** (tulajdonság, jellemzés) | **izan** | igen (*alaia*, *altua*) |
-| **Hogy van most** (állapot, pillanat) | **egon** | nem az állapotot jelölő szavaknál (*pozik*, *nekatuta*, *urduri*) |
+| **Hogy van most** (állapot, pillanat) | **egon** | az állapotot jelölő szavaknál nem (*pozik*, *nekatuta*, *urduri*) |
 
 ## Példapárok
 
@@ -131,4 +131,4 @@ Nézd meg, hogyan változik a választott szó aszerint, hogy tulajdonságról v
 - **Nolakoa zara?** → írd le a jellemedet / külsődet (*izan*).
 - **Nola zaude?** vagy **Zer moduz?** → mondd el, hogy vagy ma (*egon*).
 
-> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás, ha az *egon*-t használod ezek egyik névelő nélküli alakjával: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.
+> **Megjegyzés:** magyarul azt mondjuk, "ideges vagyok", akár természetről, akár pillanatnyi állapotról van szó, és a szó nem változik. Baszkul a szó megváltozik (*urduria* vagy *urduri*). Eleinte nehéz; napi gyakorlással magától jön. Ha egy valódi beszélgetésben bizonytalan vagy, biztonságos megoldás, ha az *egon*-t használod ezen névelő nélküli alakok egyikével: *haserre nago*, *triste nago*, *nekatuta nago* — ezek mindig működnek.

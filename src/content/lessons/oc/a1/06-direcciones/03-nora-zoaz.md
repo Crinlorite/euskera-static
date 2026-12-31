@@ -124,12 +124,12 @@ Eth **cas NORA** (tanben nomentat *adlatiu*) marque **era destinacion** d'un mov
 |---|---|
 | ***Nora* zoaz?** | On vas? |
 | ***Nora* doa?** | On va? |
-| ***Nora* goaz?** | On anam? |
+| ***Nora* goaz?** | On vam? |
 | ***Nora* doaz?** | On van? |
 
-## Eth sufix: -ra
+## Eth sufixe: -ra
 
-Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte segons coma acabe eth mot:
+Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte segontes com acabe eth mot:
 
 | Finau deth lòc | Patron | Exemple |
 |---|---|---|
@@ -143,42 +143,42 @@ Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte 
 |---|---|---|
 | etxe (casa) | **etxera** | *Etxera noa.* — Vau tà casa. |
 | eskola | **eskolara** | *Eskolara doaz.* — Van tara escòla. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Anam ath euskaltegi. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Vam ar euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — Vas ath bar? |
-| lan (trabalh) | **lanera** | *Lanera nator.* — Vengui ath trabalh. (parierament -era darrèr de consonanta) |
+| lan (trabalh) | **lanera** | *Lanera nator.* — Vengui ath trabalh. (parièrament -era darrèr de consonanta) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — Va tà Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Anam tà Donostia era fin de setmana. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Vam tà Donostia eth cap de setmana. |
 | Madril | **Madrilera** | *Madrilera doaz.* — Van tà Madrid. |
-| mendi (montanha) | **mendira** | *Mendira goaz larunbatean.* — Anam tara montanha eth dissabte. |
+| mendi (montanha) | **mendira** | *Mendira goaz larunbatean.* — Vam tara montanha eth dissabte. |
 
-> **Mini-truc:** *non* → *nora* seguissen eth madeish patron que *kale-an* → *kale-ra*. Se sabs formar *Bilbon* (en Bilbao), ja sabs formar *Bilbora* (tà Bilbao): cambia *-n* per *-ra*. Se sabs formar *Madrilen*, sabs formar *Madrilera*. Atencion damb *Iruñea*: era sua `-a` finau ei er article e se pèrd dauant *-ra*: *Iruñean*, mès *Iruñera*.
+> **Mini-truc:** *non* → *nora* seguissen eth madeish patron que *kale-an* → *kale-ra*. Se sabes formar *Bilbon* (en Bilbao), ja sabes formar *Bilbora* (tà Bilbao): càmbia *-n* per *-ra*. Se sabes formar *Madrilen*, sabes formar *Madrilera*. Atencion damb *Iruñea*: era sua `-a` finau ei er article e se pèrd deuant *-ra*: *Iruñean*, mès *Iruñera*.
 
 ## Zertara? — "Tà qué?"
 
-Entà demandar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e se respon damb un vèrb + sufix **`-tzera`**:
+Entà demanar tà **qué** vas (damb quin objectiu), s'use **Zertara zoaz?** e se respon damb un vèrb + sufixe **`-tzera`**:
 
 | Qüestion | Responsa |
 |---|---|
 | *Zertara zoaz tabernara?* | *Kafea hartzera.* — Tà préner un cafè. |
-| *Zertara doa Kepa supermerkatura?* | *Erostera.* — Tà comprar. |
+| *Zertara doa Kepa supermerkatura?* | *Erostera.* — Tà crompar. |
 | *Zertara goaz mendira?* | *Ibiltzera.* — Tà caminar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — Tà nadar. |
 
-> **Patron:** *(arraïtz deth vèrb: eth participi sense -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "anar a + infinitiu".
+> **Patron:** *(arraïtz deth vèrb: eth participi sense -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ei basicament eth "tà + infinitiu" der aranés.
 
 ## Mini-conversacion
 
 > — *Nora zoaz, Maialen?* — Tà on vas, Maialen?
 >
-> — *Euskaltegira noa.* — Vau ath euskaltegi.
+> — *Euskaltegira noa.* — Vau ar euskaltegi.
 >
 > — *Eta zertara?* — E tà qué?
 >
-> — *Klasera, noski! Euskara ikastera.* — Tà classe, clar. Tà apréner basc.
+> — *Klasera, noski! Euskara ikastera.* — Tà classa, clar. Tà apréner basc.
 >
 > — *Eta gero?* — E dempús?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — Anam ath bar damb es amics tà préner quauquarren.
+> — *Tabernara goaz lagunekin pote bat hartzera.* — Vam ath bar damb es amics tà préner quauquarren.
 
 ## Advèrbis direccionaus
 
@@ -188,9 +188,9 @@ Es demostratius tanben an era sua forma NORA:
 |---|---|---|
 | hemen | **hona** | tà ací |
 | hor | **horra** | tà aquí |
-| han | **hara** | tà alià |
+| han | **hara** | tà aquiu delà |
 
 - **Hona zatoz?** — Vies ací?
-- **Hara doaz.** — Van tà alià.
+- **Hara doaz.** — Van tà aquiu delà.
 
-> **Remembrador important:** confon a fòrça gent ath començament: *etxean* (en casa) ≠ *etxera* (tà casa) ≠ *etxetik* (de casa, leccion 04). Es tres s'assemblen pr'amor que totes parlen de "casa", mès era informacion ei totaument diferenta. Marca mentaument: **NON = -an (èster)**, **NORA = -ra (anar)**, **NONDIK = -tik (vier, leccion 4)**.
+> **Rebrembe important:** confon a fòrça gent ath començament: *etxean* (en casa) ≠ *etxera* (tà casa) ≠ *etxetik* (de casa, leçon 04). Es tres se semblen pr'amor que totes parlen de "casa", mès era informacion ei totaument diferenta. Marca mentaument: **NON = -an (èster)**, **NORA = -ra (anar)**, **NONDIK = -tik (vier, leçon 4)**.

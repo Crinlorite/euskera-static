@@ -232,7 +232,7 @@ Estas são construções que aparecem em qualquer prova A2:
 >
 > *Bai goizean, bai arratsaldean, lan egin behar dut.* — Tanto de manhã quanto à tarde, tenho que trabalhar.
 
-## Mini-texto de opinião
+## Minitexto de opinião
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 

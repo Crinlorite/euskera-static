@@ -107,11 +107,11 @@ exercises:
 | zuek | **zenuten** | أنتم ـه |
 | haiek | **zuten** | هم ـه |
 
-> تنتهي الصيغ **دائماً بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (أنت، هو/هي، أنتم، هم)، **g-** (نحن).
+> تنتهي الصيغ **دائمًا بـ -n**، والحرف الأول هو علامة الشخص: **n-** (أنا)، **z-** (أنت، هو/هي، أنتم، هم)، **g-** (نحن).
 
 ## المفعول به الجمع — *nituen*
 
-إذا كان المفعول به **جمعاً** (الكتب، التذاكر، الجعة)، يتغير الفعل المساعد إلى السلسلة التي تحتوي على **-itu-**:
+إذا كان المفعول به **جمعًا** (الكتب، التذاكر، زجاجات البيرة)، يتغير الفعل المساعد إلى السلسلة التي تحتوي على **-itu-**:
 
 | الضمير | الفعل المساعد للجمع | العربية |
 |---|---|---|
@@ -127,15 +127,15 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | أكلتُ الـ *pintxos* | *Pintxoak jan **nituen*** |
-| شاهدتُ فيلماً | *Film bat ikusi **nuen*** |
+| شاهدتُ فيلمًا | *Film bat ikusi **nuen*** |
 | أعدّوا العشاء | *Afaria egin **zuten*** |
 | ماذا قال؟ | *Zer esan **zuen**?* |
-| اشترينا خبزاً | *Ogia erosi **genuen*** |
-| باع الدراجتين | *Bi motoak saldu **zituen*** |
+| اشترينا خبزًا | *Ogia erosi **genuen*** |
+| باع الدراجتين الناريتين | *Bi motoak saldu **zituen*** |
 
 ## الأفعال التركيبية: *eduki* و *jakin*
 
-فعلان شائعان جداً يحتفظان بالشكل **التركيبي** في الماضي، تماماً كما في الحاضر (*daukat, dakit*):
+فعلان شائعان جدًا يحتفظان بالشكل **التركيبي** في الماضي، تمامًا كما في الحاضر (*daukat, dakit*):
 
 ### *Eduki* (امتلك، حاز)
 
@@ -159,7 +159,7 @@ exercises:
 | zuek | **zenekiten** | كنتم تعرفون |
 | haiek | **zekiten** | كانوا يعرفون |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — كان لدى Anboto دراجة حمراء عندما كان طفلاً.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* — كان لدى Anboto دراجة حمراء عندما كان طفلًا.
 >
 > *Ez **zekien** non bizi ginen.* — لم يكن يعرف أين كنا نعيش.
 
@@ -171,13 +171,13 @@ exercises:
 >
 > *Lander**rek** sarrerak erosi **zituen**.* — اشترى Lander التذاكر.
 
-**2. التوافق مع المفعول به.** إذا كان المفعول به مفرداً → *nuen / zuen*؛ وإذا كان جمعاً → *nituen / zituen*. إنها نفس قاعدة الحاضر.
+**2. التوافق مع المفعول به.** إذا كان المفعول به مفردًا → *nuen / zuen*؛ وإذا كان جمعًا → *nituen / zituen*. إنها نفس قاعدة الحاضر.
 
 ## النفي
 
 > *Atzo ez nuen filmik ikusi.* — أمس لم أشاهد أي فيلم.
 >
-> *Ainarak ez zuen ezer esan.* — لم تقل Ainara شيئاً.
+> *Ainarak ez zuen ezer esan.* — لم تقل Ainara شيئًا.
 >
 > *Ez genituen sarrerak erosi.* — لم نشترِ التذاكر.
 
@@ -187,6 +187,6 @@ exercises:
 
 > *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
-لاحظ كيف تختلط صيغ NOR (*joan ziren, egon ziren*) و NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). يجتمع الدرسان معاً للسرد.
+لاحظ كيف تختلط صيغ NOR (*joan ziren, egon ziren*) و NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). يجتمع الدرسان معًا للسرد.
 
 > **ملاحظة:** في الدرس القادم سترى **الأفعال التركيبية في الماضي** (*nindoan, nentorren, nenbilen*) التي تكمل صيغة الماضي NOR.

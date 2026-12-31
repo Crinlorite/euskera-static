@@ -121,7 +121,7 @@ exercises:
 | もうすぐ | *laster* |
 | 休暇中 | *oporretan* |
 
-> **便利な対称性:** *atzo ↔ bihar* (昨日 ↔ 明日)、*herenegun ↔ etzi* (一昨日 ↔ 明後日)。*Joan den astean* (先週、去った週) ↔ *datorren astean* (来週、来る週)。バスク語では文字通りに表現します: **joan** = 行く、**etorri (dator)** = 来る。
+> **便利な対称性：** *atzo ↔ bihar* (昨日 ↔ 明日)、*herenegun ↔ etzi* (一昨日 ↔ 明後日)。*Joan den astean* (先週、去った週) ↔ *datorren astean* (来週、来る週)。バスク語では文字通りに表現します：**joan** = 行く、**etorri (dator)** = 来る。
 
 ## 定番の質問
 
@@ -142,7 +142,7 @@ exercises:
 | 行きたいです | *Joateko **gogoa daukat*** | 欲求 |
 | 行こうと思っています | *Joateko **asmotan nabil*** | その考えでいる |
 
-共通の構造: **動詞 + -t(z)eko + 名詞 (asmoa/gogoa)**。*-tzeko*（目的）についてすでに知っていることと合わせれば、これは自然に理解できるはずです。
+共通の構造：**動詞 + -t(z)eko + 名詞 (asmoa/gogoa)**。*-tzeko*（目的）についてすでに知っていることと合わせれば、これは自然に理解できるはずです。
 
 ## 文脈の中での例
 
@@ -158,7 +158,7 @@ exercises:
 >
 > *— Etzi… ostirala da, ezta? Lanetik irten eta gimnasiora **joango naiz**. Zergatik?* (明後日…金曜日だよね？仕事が終わったらジムに行くよ。どうして？)
 >
-> *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.* (Gasteizでコンサートがあるんだ。チケットを買おうと思ってるんだけど。)
+> *— Kontzertu bat dago Gasteizen. Sarrerak erosteko **asmoa dut**.* (ビトリアでコンサートがあるんだ。チケットを買おうと思ってるんだけど。)
 >
 > *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄 (いい計画だね！私も参加するよ。ジムは**来週**もそこにあるからね。😄)
 

@@ -98,7 +98,7 @@ Per indicare "ogni + unità di tempo", il basco aggiunge al sostantivo di tempo 
 
 > È lo stesso suffisso che già usavi in *egunero* (ogni giorno) nel livello A1. Qui lo estendi ad altre unità (*orduero*, *astero*, *hilero*, *urtero*); con un numero davanti, ricorda: *bi orduan behin*, *zortzi orduan behin*.
 
-## Prima / dopo mangiato
+## Prima di mangiare / dopo mangiato
 
 Le indicazioni del medico di solito includono queste formule:
 

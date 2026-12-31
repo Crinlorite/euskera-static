@@ -108,16 +108,16 @@ Are bu ñaareel bu unite: **sport bi** — bi ngay def ak bi ngay seetaan. Te ci
 | Sport | Lan mooy |
 |---|---|
 | *pilota* | pilota bu Bask, ci *frontoia* |
-| *arrauna* | joow — *traineras* yi ak bàndera bu La Concha |
-| *herri kirolak* | sport bu dëkk: *aizkora* (jaas), *harri-jasotzea* (doj), *sokatira* |
+| *arrauna* | joow — *traineras* yi ak raaya bu La Concha |
+| *herri kirolak* | sport bu dëkk: *aizkora* (sémmiñ), *harri-jasotzea* (doj), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — Gaawu, parti pilota am na ci fronton bu dëkk.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Ci septàmbar danuy seetaan regat yi: xëcc trainera bu sunu dëkk!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Ci septàmbar danuy seetaan regat yi: nanu jàppale trainera bu sunu dëkk!
 
 ## Jëf yi: def
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Damaa def sport: ñaari yoon ci ayubés damaa antreene te dibéer damaa daw.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Damay def sport: ñaari yoon ci ayubés damay antreene te dibéer yi damay daw.
 >
 > ***Igeri badakizu**?* — Xam nga féey? (xam-xam ak *jakin*: *igeri dakit*, *dantzan dakit*…)
 >

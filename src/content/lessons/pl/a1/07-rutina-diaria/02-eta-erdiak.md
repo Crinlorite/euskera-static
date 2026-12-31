@@ -96,9 +96,9 @@ exercises:
 
 W języku baskijskim do określania minut służą trzy konstrukcje, które dominują niemal całkowicie: **eta erdiak** (i pół), **eta laurden** (i kwadrans) oraz **gutxi** (za). Kluczem jest wiedzieć, gdzie umieścić każdy element.
 
-## "I pół" — przypadek specjalny
+## „I pół” — przypadek specjalny
 
-W odróżnieniu od reszty, przy "i pół" liczba mnoga nie stoi przy godzinie, tylko przy słowie "połowa": liczebnik zostaje bez *-ak*, a liczbę mnogą niesie *erdiak*. Czasownik pozostaje w liczbie mnogiej (*dira*), także o 1:30:
+Uwaga: w baskijskim połowę dodaje się do minionej godziny: *bost eta erdiak* („piąta i pół”) to wpół do szóstej, a nie wpół do piątej. W odróżnieniu od reszty przy „i pół” liczba mnoga nie stoi przy godzinie, tylko przy słowie „połowa”: liczebnik zostaje bez *-ak*, a liczbę mnogą niesie *erdiak*. Czasownik pozostaje w liczbie mnogiej (*dira*), także o 1:30:
 
 | Godzina | Baskijski |
 |---|---|
@@ -111,7 +111,7 @@ W odróżnieniu od reszty, przy "i pół" liczba mnoga nie stoi przy godzinie, t
 
 > Zwróć uwagę: przy *eta erdiak* liczba występuje **bez -ak** (*bost eta erdiak*, a nie *bostak eta erdiak*), ponieważ liczbę mnogą niesie tylko *erdiak*. Tak samo o 1:30 i 2:30: *ordu bat eta erdiak*, *ordu bi eta erdiak* (nie *ordu bata…* ani *ordu biak…*). To forma *batua*; w Iparralde usłyszysz liczbę mnogą w obu miejscach (*bost orenak eta erdiak*, *bostak eta erdiak*).
 
-## "I kwadrans" i minuty po pełnej godzinie
+## „I kwadrans” i minuty po pełnej godzinie
 
 Gdy minęły minuty po pełnej godzinie, używasz wzoru **GODZINA-ak eta MINUTY**:
 
@@ -124,11 +124,11 @@ Gdy minęły minuty po pełnej godzinie, używasz wzoru **GODZINA-ak eta MINUTY*
 | 6:20 | **Seiak eta hogei dira** |
 | 7:25 | **Zazpiak eta hogeita bost dira** |
 
-**Laurden** oznacza "kwadrans", więc **eta laurden** = "i kwadrans".
+**Laurden** oznacza „kwadrans”, więc **eta laurden** = „i kwadrans”.
 
-## "Za" — gutxi występuje na końcu
+## „Za” — gutxi występuje na końcu
 
-Od połowy godziny mówimy w odniesieniu do następnej godziny, używając słowa **gutxi** ("za"). Kolejność jest następująca: **GODZINA-ak + MINUTY + gutxi**.
+Od połowy godziny mówimy w odniesieniu do następnej godziny, używając słowa **gutxi** („za”). Kolejność jest następująca: **GODZINA-ak + MINUTY + gutxi**.
 
 | Godzina | Baskijski |
 |---|---|
@@ -144,7 +144,7 @@ Od połowy godziny mówimy w odniesieniu do następnej godziny, używając słow
 
 | Pojęcie | Słowo kluczowe | Pozycja |
 |---|---|---|
-| i pół | *eta erdiak* | po godzinie; występuje z liczbą bez -ak |
+| i pół | *eta erdiak* | po minionej godzinie; występuje z liczbą bez -ak |
 | i kwadrans | *eta laurden* | po godzinie z -ak |
 | X minut po | *eta + liczba* | po godzinie z -ak |
 | za kwadrans | *laurden gutxi* | po następnej godzinie z -ak |

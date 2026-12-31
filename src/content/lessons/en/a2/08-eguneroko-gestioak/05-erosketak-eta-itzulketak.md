@@ -134,7 +134,7 @@ You already knew how to shop from A1. This lesson is **level 2 of shopping**: tr
 >
 > *— Primeran, eskerrik asko.*
 
-Notice the chained NOR-NORI-NORK: *itzuliko didazue* (you will return it to me), *itzuliko dizugu* (we will return it to you). Unit 03 working in real life.
+Notice the chained NOR-NORI-NORK: *itzuliko didazue* (you (pl.) will return it to me), *itzuliko dizugu* (we will return it to you). Unit 03 working in real life.
 
 ## Sales and prices (a snappy review)
 

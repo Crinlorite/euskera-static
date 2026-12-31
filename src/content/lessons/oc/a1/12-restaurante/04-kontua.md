@@ -95,25 +95,25 @@ Tres manères, totes corrèctes:
 ## Eth prètz totau
 
 - **Zenbat da dena?** — Quant ei tot?
-- **Hamabost euro eta hogei zentimo.** — Quinze èuros damb vint centims.
+- **Hamabost euro eta hogei zentimo.** — Quinze èuros damb vint cèntims.
 
 ## Pagar
 
 | Basc | Aranés |
 |---|---|
 | *Txartelaz ordain dezaket?* | Pòdi pagar damb targeta? |
-| *Eskudirutan ordainduko dut.* | Pagarèi en efectiu. |
+| *Eskudirutan ordainduko dut.* | Pagarè en efectiu. |
 | *Tori!* | Tè! (en tot balhar es sòs) |
 | *Hemen daukazu kanbioa.* | Ací auetz eth cambi. |
 | *Ez daukat kanbiorik.* | Non è cambi. |
 
-> *Eskudiru* = "sòs a man" → en efectiu. *Txartel* = targeta. *Kanbio* ei un manlhèu e s'emplegue damb normalitat.
+> *Eskudiru* = "sòs a man" → en efectiu. *Txartel* = targeta. *Kanbio* ei un malhèu e s'emplegue damb normalitat.
 
-## Prepines
+## Propines
 
-En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
+En Euskal Herria **era propina non ei obligatòria**. Çò abituau:
 
-- En bars e minjars informaus: deishar es monedes petites deth cambi (de 50 centims a 1 èuro).
+- En bars e minjars informaus: deishar es monedes petites deth cambi (de 50 cèntims a 1 èuro).
 - En restaurants damb ua nòta mès elevada: 1-2 èuros per persona se t'a agradat.
 - Jamès non cau eth tipic 10% ar estil d'auti païsi.
 
@@ -121,9 +121,9 @@ En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
 
 - **Eskerrik asko, oso goxo zegoen!** — Fòrça gràcies, ère fòrça bon!
 - **Zuri! Agur!** — A tu! Adiu!
-- **Hurrengora arte!** — Enquia era pròplèu!
+- **Hurrengora arte!** — Enquiara pròplèu!
 
-## Mini-seqüéncia completa
+## Mini-seqüéncia complèta
 
 > — *Aizu, kobratuko al didazu, mesedez?*
 >
@@ -137,4 +137,4 @@ En Euskal Herria **era prepina non ei obligatòria**. Çò abituau:
 >
 > — *Zuri! Agur!*
 
-> **Nòta culturau:** deishar era moneda deth cafè coma petita prepina ath cambrèr ei un gèst pro espandit enes bars bascs, sustot se te demòres un moment a charrar. Non s'espere, mès s'agradís.
+> **Nòta culturau:** deishar era moneda deth cafè coma petita propina ath crambèr ei un gèst pro espandit enes bars bascs, sustot se te demores un moment a charrar. Non s'espere, mès s'arregraís.

@@ -94,7 +94,7 @@ exercises:
 
 Ya conoixes o **pasau recient** (*joan naiz*, *jan dut*) d'A1. En A2 fas un trango decisivo: o **pasau completo** (*iragan burutua*). Ye o equivalent a o "estié / facié / dicié" que fas servir pa narrar feitos zarraus, leixans u ya distants en o tiempo.
 
-Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. Cuenta: *nintzen, zinen, zen…* ye antimás l'auxiliar con o cual se forma o pasau completo d'os verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = vino, *egon ginen* = estiemos).
+Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. Cuenta: *nintzen, zinen, zen…* ye antimás l'auxiliar con o cual se forma o pasau completo d'os verbos NOR: **participio + nintzen** (*joan nintzen* = fui, *etorri zen* = venió, *egon ginen* = estiemos).
 
 ## Pasau d'*izan* (ser)
 
@@ -118,7 +118,7 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. 
 | ni | **nengoen** | estaba |
 | zu | **zeunden** | estabas |
 | hura | **zegoen** | estaba |
-| gu | **geunden** | estabanos |
+| gu | **geunden** | estábanos |
 | zuek | **zeundeten** | estabaz |
 | haiek | **zeuden** | estaban |
 
@@ -129,7 +129,7 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. 
 Igual que en present, en pasau mantienes a distinción entre:
 
 - **Cualidat / identidat** → *izan*: *Egoitz medikua zen* (Egoitz yera medico).
-- **Estau pasachero / ubicación** → *egon*: *Egoitz pozik zegoen* (Egoitz estaba contento) / *Egoitz Bilbon zegoen* (Egoitz estaba en Bilbao).
+- **Estau pasachero / ubicación** → *egon*: *Egoitz pozik zegoen* (Egoitz estaba contento) / *Egoitz Bilbon zegoen* (Egoitz estaba en Bilbau).
 
 ## Marcadors de pasau completo
 
@@ -162,7 +162,7 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 
 ## A negación
 
-Igual que en present: **ez** antes d'o verbo.
+Igual que en present: **ez** antis d'o verbo.
 
 > *Atzo ez nintzen lanean egon.* — Ahiere no estié en o treballo.
 >
@@ -174,4 +174,4 @@ Igual que en present: **ez** antes d'o verbo.
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **Nota:** en iste pasache conviven *zen* (yera), *zegoen* (estaba) y atras formas que veremos en as proximas leccions. Ixe ye o corazón d'a unidat 2: enlazar formas de pasau pa narrar.
+> **Nota:** en iste pasache conviven *zen* (yera), *zegoen* (estaba) y atras formas que veyeremos en as proximas leccions. Ixe ye o corazón d'a unidat 2: enlazar formas de pasau pa narrar.

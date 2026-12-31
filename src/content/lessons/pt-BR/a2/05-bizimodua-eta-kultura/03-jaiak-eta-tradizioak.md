@@ -102,7 +102,7 @@ Esta lição te dá as ferramentas para falar sobre **festas e costumes** e para
 | Costume | *ohitura* |
 | Fogueira | *sua* |
 | Fogos de artifício | *su artifizialak* |
-| Festa popular | *dantzaldia* |
+| Baile popular | *dantzaldia* |
 | Procissão | *prozesioa* |
 | Concurso | *lehiaketa* |
 | Bandeirinhas | *banderatxoak* |
@@ -135,7 +135,7 @@ A comparação cultural passa por estas duas palavras:
 | Antes... agora... | *Lehen... orain...* |
 | Há alguns anos | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Antes morávamos na casa de campo, agora moramos na cidade.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Antes morávamos no sítio, agora moramos na cidade.
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Antigamente tudo se fazia em basco; hoje em dia, também se faz muito em espanhol.
 
@@ -160,7 +160,7 @@ Estrutura útil:
 
 > *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Mini-texto comparativo
+## Minitexto comparativo
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 
@@ -178,7 +178,7 @@ Estrutura útil:
 
 | Português | Basco |
 |---|---|
-| Por outro lado, aqui... | *Hemen, aldiz, ...* |
+| Em contrapartida, aqui... | *Hemen, aldiz, ...* |
 | Assim como em X | *X (NON) bezala* |
 | Diferente de X | *X ez bezala* |
 | É parecido com | *X (NOREN) antzekoa da* |

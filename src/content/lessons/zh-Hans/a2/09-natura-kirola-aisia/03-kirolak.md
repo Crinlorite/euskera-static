@@ -108,7 +108,7 @@ exercises:
 | 运动 | 简介 |
 |---|---|
 | *pilota* | 巴斯克回力球，在 *frontoia*（回力球场）进行 |
-| *arrauna* | 赛艇——*traineras*（一种传统赛艇）和“海螺旗”赛艇比赛 |
+| *arrauna* | 赛艇——*traineras*（一种传统赛艇）和拉孔查湾（La Concha）锦旗赛 |
 | *herri kirolak* | 乡村运动：*aizkora*（伐木）、*harri-jasotzea*（举石）、*sokatira*（拔河） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 周六镇上的回力球场有回力球比赛。
@@ -119,7 +119,7 @@ exercises:
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — 我做运动：我每周训练两次，周日跑步。
 >
-> ***Igeri badakizu**?* — 你会游泳吗？（用 *jakin* 表示技能：*igeri dakit*，*dantzan dakit*…）
+> ***Igeri badakizu**?* — 你会游泳吗？（用 *jakin* 表示技能：*igeri dakit*，*dantzan dakit*……）
 >
 > *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — 我年轻时踢足球；现在只看了。
 

@@ -107,9 +107,9 @@ exercises:
     es: Ei de franc
 ---
 
-Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraules ben triades (*agiria, hitzordua, bete, epea…*) sobreviues a quinsevolh finestrèla — en basc, ath delà, damb un sorríder deth foncionari de regal.
+Eth patron finau dera vida adulta: **era paperèra**. Respira: damb dètz paraules ben triades (*agiria, hitzordua, bete, epea…*) suberviues a quinsevolh hiestron — en basc, ath delà, damb un arridolet deth foncionari de regal.
 
-## Eth vocabulari dera papièra
+## Eth vocabulari dera paperèra
 
 | Aranés | Basc |
 |---|---|
@@ -118,20 +118,20 @@ Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraule
 | Eth volant d'empadronament | *errolda-agiria* |
 | Eth document / certificat | *agiria* |
 | Eth DNI | *NANa* |
-| Eth permés de condusir | *gidabaimena* |
+| Eth permís de condusir | *gidabaimena* |
 | Era sollicitud | *eskabidea* |
-| Emplenar | *bete* |
+| Reamplir | *bete* |
 | Eth rendètz-vos / eth torn | *hitzordua / txanda* |
 | Eth termini | *epea* |
-| Era finestrèla | *leihatila* |
+| Eth hiestron | *leihatila* |
 
-## Demanar un rendètz-vos (eth rituau modèrne)
+## Demanar un rendètz-vos (eth rituau modèrn)
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cau demanar un rendètz-vos abans, ena web o per telefòn.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cau demanar un rendètz-vos abans, ena web o per telefon.
 >
 > *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — È un rendètz-vos entà aué, as onze ores, entath padron.
 
-## Ena finestrèla
+## En hiestron
 
 > *— Egun on. **Errolda-agiri bat behar dut**, banketxerako.*
 >
@@ -145,12 +145,12 @@ Eth patron finau dera vida adulta: **era papièra**. Respira: damb dètz paraule
 >
 > *— Ez, lasai, edonoiz etor zaitezke. Baina **hitzordua eskatu** lehenago, e!*
 
-## Tres frases de supervivéncia
+## Tres frases de superviuença
 
 > ***Zer agiri ekarri behar ditut**?* — Quini documents è de portar?
 >
-> ***Noiz arte** daukat epea?* — Enquià quan è de termini?
+> ***Noiz arte** daukat epea?* — Enquia quan è de termini?
 >
 > ***Nork sinatu behar du**?* — Qui a de signar?
 
-> **Nòta:** *hitzordua* ei literaument "ora dera paraula" (*hitza* + *ordua*) — eth rendètz-vos deth metge, der ajuntament o romantic: era madeisha paraula. Eth contèxte (e era cara que hès) hè era rèsta. 😄
+> **Nòta:** *hitzordua* ei literaument "ora dera paraula" (*hitza* + *ordua*) — eth rendètz-vos deth mètge, der ajuntament o romantic: era madeisha paraula. Eth contèxte (e era cara que hès) hè era rèsta. 😄

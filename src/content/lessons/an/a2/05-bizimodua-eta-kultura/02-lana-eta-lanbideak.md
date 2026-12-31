@@ -107,11 +107,11 @@ A1 cubriba as clasicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 adhibe
 | Fontanero/a | *iturgina* |
 | Electricista | *elektrikaria* |
 
-> **Truco:** muitas profesions rematan en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos productivos.
+> **Truco:** muitas profesions rematan en **-le**, **-tzaile** u **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos productivos.
 
 ## O sufixo -**dun** ("que tiene/leva")
 
-Recuerda este sufixo d'A1 — productivo en oficios:
+Recuerda iste sufixo d'A1 — productivo en oficios:
 
 | Aragonés | Basco |
 |---|---|
@@ -128,8 +128,8 @@ Recuerda este sufixo d'A1 — productivo en oficios:
 | Soi autonomo/a | *Autonomoa naiz* |
 | Soi en o paro | *Langabezian nago* |
 | Soi de baixa | *Bajan nago* |
-| Tiengo un contracto indefiniu | *Kontratu mugagabea daukat* |
-| Tiengo un contracto temporal | *Kontratu mugatua daukat* |
+| Tiengo un contrato indefiniu | *Kontratu mugagabea daukat* |
+| Tiengo un contrato temporal | *Kontratu mugatua daukat* |
 | Treballo a turnos | *Txandaka egiten dut lan* |
 
 ## Chornada y horario
@@ -165,7 +165,7 @@ Pasos tipicos y vocabulario:
 | Aragonés | Basco |
 |---|---|
 | Cuenta-me bella cosa de tu | *Konta iezadazu zerbait zuri buruz* |
-| Por qué quiers este puesto? | *Zergatik nahi duzu lanpostu hau?* |
+| Por qué quiers iste puesto? | *Zergatik nahi duzu lanpostu hau?* |
 | Qué experiencia tiens? | *Zer esperientzia daukazu?* |
 | Charro basco, castellano y anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Soi disponible dende chunio | *Ekainetik aurrera lanean hasteko moduan nago* |
@@ -173,7 +173,7 @@ Pasos tipicos y vocabulario:
 
 ## Oracions de relativo con -**(e)n**
 
-Pa describir o tuyo treballo en termins mas complexos, te conviene fer servir a **relativa**:
+Pa describir o tuyo treballo en termins más complexos, te conviene fer servir a **relativa**:
 
 > **verbo conchugau + -(e)n + substantivo**
 
@@ -183,13 +183,13 @@ Pa describir o tuyo treballo en termins mas complexos, te conviene fer servir a 
 | A empresa an treballo | *Lan egiten dudan enpresa* |
 | Os companyers que conoixo | *Ezagutzen ditudan lankideak* |
 | O sueldo que cobro | *Jasotzen dudan soldata* |
-| O curso que ficié | *Egin nuen ikastaroa* |
+| O curso que facié | *Egin nuen ikastaroa* |
 
 > **Cómo se forma:** verbo en present u pasau + sufixo **-(e)n** + substantivo.
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (cuan ya remata en -n, no s'adhibe cosa extra).
 
-> Ye un recurso clau pa A2 que amaneixe en a unidat 5 con cuantos usos: en a entrevista (*duzun esperientzia*) y en presentacions (*ezagutzen dudan jendea*). En B1 se afonda.
+> Ye un recurso clau pa A2 que amaneixe en a unidat 5 con cuantos usos: en a entrevista (*duzun esperientzia*) y en presentacions (*ezagutzen dudan jendea*). En B1 s'afonda.
 
 ## Mini-dialogo: lan-elkarrizketa
 

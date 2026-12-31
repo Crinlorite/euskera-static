@@ -147,5 +147,5 @@ exercises:
 ## 口袋总结
 
 1. **试穿**：*Probatu dezaket? → Ondo/gaizki geratzen zait → -egi* 用于尺码。
-2. **换货**：*Aldatu nahi dut* (+ *beste neurri/kolore batean*）。
+2. **换货**：*Aldatu nahi dut*（+ *beste neurri/kolore batean*）。
 3. **退货**：*Itzuli nahi dut* + *tiketa* + *dirua itzuliko didazue?*

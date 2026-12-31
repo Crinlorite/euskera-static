@@ -74,8 +74,8 @@ exercises:
 
 Um darüber zu sprechen, wie viele Mitglieder eine Familie hat, verwenden wir:
 
-- **Zenbat senide zarete?** → "Wie viele Geschwister seid ihr?" (man fragt im Plural: die Gesamtzahl der Geschwister, dich eingeschlossen)
-- **Familia handi/txiki bat dut.** → "Ich habe eine große/kleine Familie."
+- **Zenbat senide zarete?** → „Wie viele Geschwister seid ihr?“ (man fragt im Plural: die Gesamtzahl der Geschwister, dich eingeschlossen)
+- **Familia handi/txiki bat dut.** → „Ich habe eine große/kleine Familie.“
 
 ## Die Zahlen von 1 bis 10
 
@@ -101,7 +101,7 @@ Hier kommt eine erste Form des Verbs **ukan** (haben) ins Spiel, die wir in den 
 - **Hiru seme ditut.** — Ich habe drei Söhne.
 - **Ez dut anaiarik.** — Ich habe keine Brüder. (verneinte Form)
 
-> **dut** wird verwendet, wenn es **nur eine Sache** (Substantiv im Singular) ist. **ditut** wird verwendet, wenn es **mehrere Sachen** sind. Das ist wie der Unterschied zwischen "ich habe ein Buch" (Singular) und "ich habe Bücher" (Plural).
+> **dut** wird verwendet, wenn es **nur eine Sache** (Substantiv im Singular) ist. **ditut** wird verwendet, wenn es **mehrere Sachen** sind. Das ist wie der Unterschied zwischen „ich habe ein Buch“ (Singular) und „ich habe Bücher“ (Plural).
 
 ## Typische Sätze bei Vorstellungen
 

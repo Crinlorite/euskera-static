@@ -119,7 +119,7 @@ exercises:
 
 ## 基本不及物动词
 
-| 分词 | 我 (已经…) | 中文 |
+| 分词 | 我 (已经……) | 中文 |
 |---|---|---|
 | *joan* | **joan naiz** | 我去了 |
 | *etorri* | **etorri naiz** | 我来了 |
@@ -141,7 +141,7 @@ exercises:
 | *erori* | **erori naiz** | 我摔倒了 |
 | *eseri* | **eseri naiz** | 我坐下了 |
 | *gaixotu* | **gaixotu naiz** | 我生病了 |
-| *egon* | **egon naiz** | 我待过 / 我在过 |
+| *egon* | **egon naiz** | 我待过 |
 
 ## 完整变位
 

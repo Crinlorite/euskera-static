@@ -95,7 +95,7 @@ exercises:
 
 This lesson integrates everything from unit 10. Here you'll practice something concrete and useful: **describing three of your neighbors** with simple but connected sentences. It's the A1 level acid test — and it's exactly what you work on in the first classroom presentations.
 
-## Standard Structure (recommended order)
+## Standard structure (recommended order)
 
 For each neighbor, always follow these steps. If you have them, the description builds itself:
 
@@ -121,7 +121,7 @@ For each neighbor, always follow these steps. If you have them, the description 
 | *zakarra* | rude / blunt |
 | *jakintsua* | wise |
 
-## Model Text
+## Model text
 
 > *Nire atarian hiru bizilagun nagusi ditugu — bakoitza solairu batean.*
 >
@@ -156,6 +156,6 @@ If you want to link your descriptions better, these simple connectors will help:
 | *adibidez* | for example |
 | *batzuetan* | sometimes |
 
-> Ex.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
+> E.g.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
 > **Final tip:** your first descriptions of neighbors won't be perfect. The important thing is that the listener understands **who they are**, **what they do**, and **how you see them**. With that foundation, grammar corrections will come on their own with practice.

@@ -80,7 +80,7 @@ exercises:
     es: Ta claro que ye difícil
 ---
 
-Pa A2 espresar la opinión ye una de les **competencies clave**. Esta lleición te da:
+P'A2 espresar la opinión ye una de les **competencies clave**. Esta lleición date:
 
 1. Les fórmules p'abrir una opinión.
 2. La completiva con **-ela** (que…).
@@ -117,7 +117,7 @@ Cuando la opinión introduz otra frase, el verbu subordináu lleva'l sufixu **-(
 | *nuen* | *nuela* | que (yo) lu tenía |
 | *etorriko da* | *etorriko **dela*** | que va venir |
 
-> *Uste dut Anboto pozik **dagoela**.* — Creo que Anboto ta contentu.
+> *Uste dut Anboto pozik **dagoela**.* — Creo qu'Anboto ta contentu.
 >
 > *Badakit gauza zailak gertatu **direla**.* — Sé que pasaron coses difíciles.
 >
@@ -165,7 +165,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 | Porque vieno | *Etorri **delako*** |
 | Porque tengo fame | *Goseak nagoelako* (o *gose naizelako*) |
 | Porque ye importante | *Garrantzitsua **delako*** |
-| Porque nun me gusta | *Ez zaidalako gustatzen* |
+| Porque nun me presta | *Ez zaidalako gustatzen* |
 
 > *Etxean nago **gaixorik nagoelako**.* — Toi en casa porque toi malu.
 >
@@ -210,4 +210,4 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 > **Nota pedagóxica:** la fórmula *Nire ustez + frase + -lako + frase* ye probablemente la ferramienta d'A2 más rentable pa opinar y argumentar. Exemplu modelu:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
-> ("Na mio opinión, aprender eusquera ye importante porque ye la llingua del nuesu pueblu".)
+> ("Na mio opinión, deprender eusquera ye importante porque ye la llingua del nuesu pueblu".)

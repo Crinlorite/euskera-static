@@ -136,7 +136,7 @@ Gramatycznym zagadnieniem tej lekcji jest **przypadek przeznaczeniowy (destynaty
 | O której godzinie trzeba opuścić pokój? | *Zer ordutan utzi behar da gela?* |
 | Czy są wolne pokoje? | *Gelarik badago libre?* |
 | Pokój ma ładne widoki | *Gelak bista ederra du* |
-| Czy może mnie Pan/Pani obudzić o 7? | *Zazpietan esnatuko nauzu, mesedez?* |
+| Czy może mnie pan/pani obudzić o 7? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Wszystko w porządku, dziękuję | *Dena primeran, eskerrik asko* |
 
-> **Uwaga:** *landetxeak* (agroturystyka) to perełki baskijskiej turystyki: tradycyjny dom, wiejskie śniadanie i cisza. Jeśli zarezerwujesz jeden z nich, przyjedziesz mówiąc *gela bikoitz bat nahi nuke*, a wyjedziesz mówiąc *datorren urtean itzuliko gara*. 😄
+> **Uwaga:** *landetxeak* (agroturystyka) to perełki baskijskiej turystyki: tradycyjny dom, wiejskie śniadanie i cisza. Jeśli zarezerwujesz jeden z nich, przyjedziesz, mówiąc *gela bikoitz bat nahi nuke*, a wyjedziesz, mówiąc *datorren urtean itzuliko gara*. 😄

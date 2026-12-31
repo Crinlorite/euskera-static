@@ -127,10 +127,10 @@ exercises:
 
 | النمط | مثال | العربية |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | التقيت بـ Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | اتفقت على اللقاء مع Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | سألتقي بـ Egoitz |
 
-> اللاحقة `-ekin` تلتصق بالاسم. إذا انتهى بحرف ساكن، تُضاف *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*، *Aitor + ekin = Aitorrekin*. إذا انتهى بحرف متحرك، تُضاف *-rekin*: *Garazirekin, Anerekin*.
+> اللاحقة `-ekin` تلتصق بالاسم. إذا انتهى بحرف ساكن، تُضاف *-ekin*: *Mikel + ekin = Mikelekin*، *Maialenekin*، *Aitor + ekin = Aitorrekin*. إذا انتهى بحرف علة، تُضاف *-rekin*: *Garazirekin, Anerekin*.
 
 ## الاتفاق على الوقت
 
@@ -180,4 +180,4 @@ exercises:
 - *Ezin dut, gaixorik nago**elako**.* — لا أستطيع، **لأنني** مريض.
 - *Ezin dut, amarekin egon behar duda**lako**.* — لا أستطيع، **لأن** عليّ أن أكون مع أمي.
 
-> **ملاحظة ثقافية:** في مدارس اللغة الباسكية (*euskaltegis*) والبيئات الرسمية، تُستخدم كلمة *hitzordua* للمواعيد المحددة (طبيب، حلاق). بين الأصدقاء، من الطبيعي أكثر استخدام *geratu* + *-ekin*، بدون كلمة *hitzordua* إلا إذا كنت تريد التأكيد على أن الأمر رسمي.
+> **ملاحظة ثقافية:** في مدارس اللغة الباسكية (*euskaltegi*) والبيئات الرسمية، تُستخدم كلمة *hitzordua* للمواعيد المحددة (طبيب، حلاق). بين الأصدقاء، من الطبيعي أكثر استخدام *geratu* + *-ekin*، بدون كلمة *hitzordua* إلا إذا كنت تريد التأكيد على أن الأمر رسمي.

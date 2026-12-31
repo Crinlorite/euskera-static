@@ -115,7 +115,7 @@ En un país an que puede fer sol, plever y tornar a salir o sol en o mesmo mait�
 |---|---|
 | L'orache | *eguraldia* |
 | O sol | *eguzkia* |
-| A plebia | *euria* |
+| A plevia | *euria* |
 | A nieu | *elurra* |
 | L'aire | *haizea* |
 | A boira | *lainoa* |
@@ -129,7 +129,7 @@ En un país an que puede fer sol, plever y tornar a salir o sol en o mesmo mait�
 
 | Inte | Construcción | Eixemplo |
 |---|---|---|
-| **Agora mesmo** | fenomeno + ***ari du*** | *Euria **ari du**.* — Ye pleviendo. |
+| **Agora mesmo** | fenomeno + ***ari du*** | *Euria **ari du**.* — Ye plevendo. |
 | **En cheneral / hue** | fenomeno + ***egiten du*** | *Hotz handia **egiten du**.* — Fa muita fredor. |
 | **Previsión (futuro)** | fenomeno + ***egingo du*** | *Bihar euria **egingo du**.* — Manyana pleverá. |
 
@@ -141,7 +141,7 @@ Atras piezas con o suyo propio verbo:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — Ye anublau / asolau.
 
-> **Para cuenta:** l'orache en basco "**fa**" cosas con *egin* y auxiliar **du** (sin subchecto visible): *euria egingo du*, *bero handia egiten du*. Ye como l'aragonés «fa calor» — nomás que tamién a plebia se «fa».
+> **Para cuenta:** l'orache en basco "**fa**" cosas con *egin* y auxiliar **du** (sin subchecto visible): *euria egingo du*, *bero handia egiten du*. Ye como l'aragonés "fa calor" — nomás que tamién a plevia se "fa".
 
 ## Cómo se pregunta
 
@@ -149,13 +149,13 @@ Atras piezas con o suyo propio verbo:
 >
 > ***Zer dio iragarpenak** biharko?* — Qué diz a previsión pa manyana?
 >
-> ***Zenbat gradu daude** kanpoan?* — Cuantos graus bi ha difuera?
+> ***Zenbat gradu daude** kanpoan?* — Cuántos graus bi ha difuera?
 
 ## Una previsión de verdat (como en a tele)
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(Boira de maitins en a costa, sol a meyodía, nubles por o ponient, plebia de nueiz, baixada de temperatura, manyana aire y ruixazos isolaus — o clasico menú atlantico. 😄)
+(Boira de maitins en a costa, sol a meyodía, nubles por o ponient, plevia de nueiz, baixada de temperatura, manyana aire y ruixazos isolaus — o clasico menú atlantico. 😄)
 
 ## Dialogo: o plan pende d'o cielo
 

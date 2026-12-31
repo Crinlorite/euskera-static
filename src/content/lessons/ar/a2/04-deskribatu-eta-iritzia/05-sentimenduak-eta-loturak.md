@@ -89,12 +89,12 @@ exercises:
     es: أتوتّر / أصير متوتراً
 ---
 
-يدمج هذا الدرس قسمين مهمين جداً من المستوى A2:
+يدمج هذا الدرس قسمين مهمين جدًا من المستوى A2:
 
 1. **المشاعر** والحالات المزاجية (تعرف الأساسيات من المستوى A1؛ وهنا تتوسع فيها).
 2. **الروابط الخطابية** لتقديم الحجج وتوضيحها: *gainera, hala ere, beraz, alde batetik...*
 
-بهذا تختتم الوحدة وتحصل على أدوات لآراء أكثر تفصيلاً.
+بهذا تختتم الوحدة وتحصل على أدوات لآراء أكثر تفصيلًا.
 
 ## المشاعر: الصيغة مع *egon* + الحالة
 
@@ -112,7 +112,7 @@ exercises:
 | خجلان | *Lotsatuta nago* |
 | مغرم | *Maitemindurik nago* |
 
-> هذا هو نفس نمط المستوى A1 (*pozik, triste, lasai*) موسعاً بـ *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> هذا هو نفس نمط المستوى A1 (*pozik, triste, lasai*) موسعًا بـ *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
 ## المشاعر مع *izan*: *beldur naiz*
 
@@ -130,7 +130,7 @@ exercises:
 
 ## المشاعر مع *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
-صيغة شائعة جداً في اللغة الباسكية: الشعور "يعطيك":
+صيغة شائعة جدًا في اللغة الباسكية: الشعور "يعطيك":
 
 | العربية | الباسكية |
 |---|---|
@@ -145,12 +145,12 @@ exercises:
 
 ## *Jartzen naiz / jarri naiz*
 
-للتعبير عن **تغير الحالة** ("أصبح متوتراً، سعيداً، حزيناً"):
+للتعبير عن **تغير الحالة** ("أصبح متوترًا، سعيدًا، حزينًا"):
 
 | العربية | الباسكية |
 |---|---|
-| أتوتّر (أصير متوتراً) | *Urduri **jartzen naiz*** |
-| أصبح حزيناً | *Triste **jarri zen*** |
+| أتوتّر (أصير متوترًا) | *Urduri **jartzen naiz*** |
+| أصبح حزينًا | *Triste **jarri zen*** |
 | أصبحنا سعداء | *Pozik **jarri ginen*** |
 | يغضب لأتفه الأسباب | *Edozergatik haserretzen da* |
 
@@ -169,7 +169,7 @@ exercises:
 | *triste jarri* / *atsekabetu* | يحزن |
 | *kezkatu* | يقلق |
 
-> *Asko **maite ditut** nire gurasoak.* — أحب والديّ كثيراً.
+> *Asko **maite ditut** nire gurasoak.* — أحب والديّ كثيرًا.
 >
 > *Ez **kezkatu**, dena ondo aterako da.* — لا تقلق، كل شيء سيكون على ما يرام.
 
@@ -182,10 +182,10 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | بالإضافة إلى ذلك | *gainera* |
-| وأيضاً | *eta baita ere* / *...ere* |
-| خصوصاً | *batez ere* |
+| وأيضًا | *eta baita ere* / *...ere* |
+| خصوصًا | *batez ere* |
 
-> *Gainera, prezioa ere ona da.* — بالإضافة إلى ذلك، السعر جيد أيضاً.
+> *Gainera, prezioa ere ona da.* — بالإضافة إلى ذلك، السعر جيد أيضًا.
 
 ### السبب / النتيجة
 
@@ -213,8 +213,8 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | من ناحية... ومن ناحية أخرى | *Alde batetik... bestetik...* |
-| أولاً... ثم... | *Lehenengo... gero...* |
-| أخيراً | *Azkenik* |
+| أولًا... ثم... | *Lehenengo... gero...* |
+| أخيرًا | *Azkenik* |
 | باختصار | *Laburbilduz* |
 
 ## التراكيب المنسقة A2
@@ -225,8 +225,8 @@ exercises:
 |---|---|
 | لا... ولا... | *Ez... ez...* |
 | سواء... أو... | *Bai... bai...* / *Hala... nola...* |
-| ليس فقط... بل أيضاً... | *Ez bakarrik..., baita ... ere* |
-| ...أيضاً (متضمن) | *...ere bai* |
+| ليس فقط... بل أيضًا... | *Ez bakarrik..., baita ... ere* |
+| ...أيضًا (متضمن) | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — لم يأتِ لا Anboto ولا Olatz.
 >

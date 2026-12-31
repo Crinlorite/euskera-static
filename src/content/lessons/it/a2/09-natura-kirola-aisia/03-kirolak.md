@@ -111,7 +111,7 @@ Seconda tappa dell'unità: **lo sport** — quello da fare e quello da guardare.
 | *arrauna* | il canottaggio — le *traineras* e la bandiera de La Concha |
 | *herri kirolak* | sport rurale: *aizkora* (ascia), *harri-jasotzea* (pietra), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Sabato c'è una partita di palla basca nel frontone del paese.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Sabato c'è una partita di palla basca nello sferisterio del paese.
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — A settembre guardiamo le regate: a tifare per la *trainera* del nostro paese!
 

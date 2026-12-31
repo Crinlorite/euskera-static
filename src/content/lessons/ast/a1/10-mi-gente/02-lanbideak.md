@@ -100,7 +100,7 @@ exercises:
     es: ¿En qué trabayes?
 ---
 
-Nesta lleición **amplíense** les profesiones que yá visti na unidá de descripción personal. Equí tienes un repertoriu mayor, centráu nes qu'apaecen n'hestories y conversaciones cotidianes sobre vecinos.
+Nesta lleición **amplíense** les profesiones que yá visti na unidá de descripción personal. Equí tienes un repertoriu mayor, centráu nes qu'apaecen n'histories y conversaciones cotidianes sobre vecinos.
 
 ## Repasu rápidu
 
@@ -122,13 +122,13 @@ Nesta lleición **amplíense** les profesiones que yá visti na unidá de descri
 | *kazetaria* | periodista |
 | *idazlea* | escritor/a |
 | *abokatua* | abogáu/a |
-| *arkitektoa* | arquitectu/a |
+| *arkitektoa* | arquiteutu/a |
 | *polizia* | policía |
 | *suhiltzailea* | bomberu/a |
 | *dendaria* | dependiente/a |
 | *zerbitzaria* | camareru/a |
 | *mekanikaria* | mecánicu/a |
-| *igeltseroa* | arbañil |
+| *igeltseroa* | albañil |
 | *nekazaria* | agricultor/a |
 | *arrantzalea* | pescador/a |
 | *gidaria* | conductor/a |

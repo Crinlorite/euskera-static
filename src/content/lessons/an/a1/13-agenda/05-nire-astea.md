@@ -157,4 +157,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Nota cultural:** en muitos puestos veyerás cartels de l'estilo *"Asteburu honetan jaiak"* u *"Datorren ostiralean kontzertua"*. Os marcadors temporals como *datorren* y *asteburu honetan* amaneixen tanto en a conversación como en cualsiquier panel informativo d'o barrio. Cuan a orella los reconoixe, leyer a carrera se fa muito mas fácil.
+> **Nota cultural:** en muitos puestos veyerás cartels de l'estilo *"Asteburu honetan jaiak"* u *"Datorren ostiralean kontzertua"*. Os marcadors temporals como *datorren* y *asteburu honetan* amaneixen tanto en a conversación como en cualsiquier panel informativo d'o barrio. Cuan a orella los reconoixe, leyer a carrera se fa muito más fácil.

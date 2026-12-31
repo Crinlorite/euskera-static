@@ -117,7 +117,7 @@ Falar de **estilu de vida** y **mediu ambiente** ye un bloque clásicu del A2: a
 
 > Frases típiques:
 >
-> - *Kirola egiten dut astean hiru aldiz.* — Fago deporte tres vegaes a la selmana.
+> - *Kirola egiten dut astean hiru aldiz.* — Faigo deporte tres vegaes a la selmana.
 > - *Erretzeari utzi diot.* — Dexé de fumar.
 > - *Ez dut alkoholik edaten astegunetan.* — Nun bebo alcohol ente selmana.
 
@@ -142,7 +142,7 @@ Pa dicir "X vegaes" uses la fórmula **númberu + aldiz**:
 | Mediu ambiente | *ingurumena* |
 | Naturaleza | *natura* |
 | Contaminación | *kutsadura* |
-| Basoria | *zaborra* |
+| Basura | *zaborra* |
 | Reciclar | *birziklatu* |
 | Amenorgar | *gutxitu* / *murriztu* |
 | Reutilizar | *berrerabili* |

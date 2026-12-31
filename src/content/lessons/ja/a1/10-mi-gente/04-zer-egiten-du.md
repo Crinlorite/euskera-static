@@ -151,7 +151,7 @@ exercises:
 
 ## 簡単な日課
 
-誰かが普段していることを説明するには、家事の課ですでに見た **`-ten` / `-tzen` + du** のパターンを復習しましょう：
+誰かが普段していることを説明するには、家事のレッスンですでに見た **`-ten` / `-tzen` + du** のパターンを復習しましょう：
 
 - *Goizean **lana hasten du** zortzietan.* — 8時に仕事を始めます。
 - *Eguerdian **etxean bazkaltzen du**.* — 昼に家で昼食をとります。

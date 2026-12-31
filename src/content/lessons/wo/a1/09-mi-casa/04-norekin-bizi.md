@@ -98,9 +98,9 @@ Boo dëkkee yow rekk, soxlawul nga jëfandikoo `-rekin`:
 - **Bakarrik bizi naiz.** — Maa ngi dëkk man rekk.
 - **Bakarrik bizi naiz, baina katu batekin.** — Maa ngi dëkk man rekk, waaye ak benn muus.
 
-## Xeeti dëkkin yu gën a bari
+## Xeeti dëkkin yu gën a bare
 
-| Nekkin | Naka lañu ko wax |
+| Nekkin | Naka lañu ko waxe |
 |---|---|
 | Man rekk | *Bakarrik bizi naiz.* |
 | Ak waajur yi | *Gurasoekin bizi naiz.* |

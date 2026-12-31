@@ -108,7 +108,7 @@ exercises:
 
 This lesson teaches the phrases that are repeated over and over again in a shop. With four or five formulas, you can handle almost any situation.
 
-## The Turn-Taking Ritual
+## The turn-taking ritual
 
 In small shops, people take turns. The basic formula upon entering is:
 
@@ -119,7 +119,7 @@ When it's your turn, they'll say:
 - **Zer nahi duzu?** — What do you want?
 - **Esan!** — Go ahead! / How can I help? (lit. 'Tell me!')
 
-## Asking for What You Want
+## Asking for what you want
 
 Three common ways, from more colloquial to more polite:
 
@@ -131,7 +131,7 @@ Three common ways, from more colloquial to more polite:
 
 > *-Ko / -go* is the future tense marker: *jarri → jarriko*, *hartu → hartuko*. It's very commonly used to soften requests.
 
-## The Shopkeeper's Questions
+## The shopkeeper's questions
 
 - **Nolakoa nahi duzu?** — What kind do you want? (what quality / type)
 - **Zenbat nahi duzu?** — How much do you want?
@@ -142,7 +142,7 @@ And to finish:
 
 - **Ez, besterik ez. Eskerrik asko.** — No, nothing else. Thank you very much.
 
-## Finalizing the Purchase
+## Finalizing the purchase
 
 - **Zenbat da dena?** — How much is it all together?
 - **Tori!** — Here you go! (when handing over money)

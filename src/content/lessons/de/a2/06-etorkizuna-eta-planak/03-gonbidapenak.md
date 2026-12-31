@@ -105,7 +105,7 @@ exercises:
     es: Das Abendessen geht auf mich
 ---
 
-Die Zukunft zu kennen ist schön und gut, aber das soziale Leben verlangt nach etwas Konkreterem: **einladen, Pläne vorschlagen, sich verabreden und antworten** — zusagen, absagen, auf einen anderen Tag verschieben. Diese Lektion ist pures Konversationstraining.
+Das Futur zu kennen ist schön und gut, aber das soziale Leben verlangt nach etwas Konkreterem: **einladen, Pläne vorschlagen, sich verabreden und antworten** — zusagen, absagen, auf einen anderen Tag verschieben. Diese Lektion ist pures Konversationstraining.
 
 ## Einladen und vorschlagen
 

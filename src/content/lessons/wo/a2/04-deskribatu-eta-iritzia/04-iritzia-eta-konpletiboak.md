@@ -156,7 +156,7 @@ Mbind yii di boole *argi dago / egia da / garrantzitsua da…* + kàddu ak -ela 
 
 Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 
-### Sufiks -**lako** (bu dugg, bi gën a bari)
+### Sufiks -**lako** (bu dugg, bi gën a bare)
 
 > **jëf + -lako**
 
@@ -201,7 +201,7 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 | Ndax feebar na | *Gaixorik **dagoelako*** |
 | Ndax sedd na | *Hotz **egiten duelako*** |
 
-## Fiir yi gën a bari
+## Fiir yi gën a bare
 
 1. **Bul fàtte ñaari wàll: -ela ci dëggal, -enik ci negasooŋ bu xalaat.**
 2. **Sufiks -ela taq na ci jëf bu ñu soppi**, du ci partisip (participe): *etorriko da → etorriko **dela***.

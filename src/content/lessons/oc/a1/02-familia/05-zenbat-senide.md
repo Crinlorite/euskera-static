@@ -74,7 +74,7 @@ exercises:
 
 Entà parlar de quanti membres a ua familha, emplegam:
 
-- **Zenbat senide zarete?** → "Quanti germans ètz?" (se demane en plurau: eth totau de germans, damb tu inclós)
+- **Zenbat senide zarete?** → "Quanti germans ètz?" (se demane en plurau: eth totau de germans, damb tu includit)
 - **Familia handi/txiki bat dut.** → "È ua familha grana/petita."
 
 ## Numèros der 1 ath 10
@@ -94,19 +94,19 @@ Entà parlar de quanti membres a ua familha, emplegam:
 
 ## Díder quanti n'as
 
-Aciu vedem ua prumèra forma deth vèrb **ukan** (auer), que vederam a hons enes pròplèu leccions:
+Aciu vedem ua prumèra forma deth vèrb **ukan** (auer), que veiram a hons enes pròplèus leçons:
 
 - **Anaia bat dut.** — È un frair.
 - **Bi anaia ditut.** — È dus frairs.
 - **Hiru seme ditut.** — È tres hilhs.
 - **Ez dut anaiarik.** — Non è cap de frair. (forma negativa)
 
-> **dut** s'emplègue quan çò qu'as ei **ua soleta causa** o un substantiu en singular. **ditut** s'emplègue quan son **mès d'ua causa**. Ei coma era diferéncia entre "è un libre" (singular) e "è libres" (plurau).
+> **dut** s'emplegue quan çò qu'as ei **ua soleta causa** o un substantiu en singular. **ditut** s'emplegue quan son **mès d'ua causa**. Ei coma era diferéncia entre "è un libre" (singular) e "è libres" (plurau).
 
 ## Frases tipiques enes presentacions
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — È ua familha grana: dus frairs e ua sòr.
-- *Seme bakarra / alaba bakarra naiz.* — Sò hilh unic.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — È ua familha grana: dus frairs e ua fraia.
+- *Seme bakarra / alaba bakarra naiz.* — Sò hilh unic / hilha unica.
 - *Zure familia handia da?* — Era tua familha ei grana?
 
 ## Edat

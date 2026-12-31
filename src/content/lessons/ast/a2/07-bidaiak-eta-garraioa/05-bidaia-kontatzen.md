@@ -105,9 +105,9 @@ Zarru de la unidá viaxera: la vuelta. Porque un viaxe nun acaba al aterrizar �
 >
 > ***Eguraldi ona** egin zuen?* — ¿Fixo bon tiempu?
 
-## El relatu: la estructura que funciona
+## El rellatu: la estructura que funciona
 
-**Cuándo + ónde + qué ficistis + una anécdota + el veredictu.**
+**Cuándo + ónde + qué fixistis + una anécdota + el veredictu.**
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
@@ -120,7 +120,7 @@ Fíxate nel amiestu de tiempos, que yá controles: *joan ginen* (puntual) + *jai
 | Pasámoslo xenial | *Primeran pasatu genuen* |
 | Valió la pena | *Merezi izan zuen* |
 | Volveremos seguru | *Itzuliko gara, seguru* |
-| Nun me gustó nada | *Ez zitzaidan batere gustatu* |
+| Nun me prestó nada | *Ez zitzaidan batere gustatu* |
 | Demasiada xente | *Jende gehiegi* |
 | La próxima vegada, contigo | *Hurrengoan, zurekin* |
 

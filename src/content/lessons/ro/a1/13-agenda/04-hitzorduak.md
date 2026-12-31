@@ -98,7 +98,7 @@ exercises:
     es: ne vom întâlni
 ---
 
-O agendă activă este plină de întâlniri și programări. Această lecție te învață să vorbești despre ele: să ai o programare, să te întâlnești cu cineva, să spui dacă ești liber.
+O agendă activă este plină de întâlniri și programări. Această lecție te învață să vorbești despre ele: să ai o programare, să te întâlnești cu cineva, să spui dacă ai timp.
 
 ## Vocabular cheie
 

@@ -116,7 +116,7 @@ Jóge kayit ba piksel: njàng bu **teknolosi bu bés**. Kos nga jëfandikoo tée
 | Imeel bi | *posta elektronikoa* |
 | Jëfandikukat bi | *erabiltzailea* |
 | Baatu-jàll bi | *pasahitza* |
-| Aplikasooŋ bi | *aplikazioa* |
+| Aplikasiyoŋ bi | *aplikazioa* |
 | Dalu web | *webgunea* |
 
 > ***Zein da wifiaren pasahitza**?* — Ban la baatu-jàll bu wifi?

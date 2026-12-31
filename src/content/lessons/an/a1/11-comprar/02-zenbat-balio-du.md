@@ -105,20 +105,20 @@ Bi ha dos estructuras frecuents:
 - **Kiloa X eurotan dago** — O kilo ye a X euros.
    - *Kiloa hamar eurotan dago.* → O kilo ye a 10 euros.
 
-> *Eurotan* ye "en euros" (inesivo); tamién se diz *euroan*: *Kiloa hamar euroan dago*. En a fabla diaria tamién ye muito común sentir simplament "*Hamar euro*" sin verbo, igual que en aragonés.
+> *Eurotan* ye "en euros" (inesivo); tamién se diz *euroan*: *Kiloa hamar euroan dago*. En a fabla diaria tamién ye muito común sentir simplement "*Hamar euro*" sin verbo, igual que en aragonés.
 
-## Si lo ves caro u barato
+## Si lo veyes caro u barato
 
 - **Garestia da** — Ye caro.
 - **Merkea da** — Ye barato.
 - **Hau garestia da!** — Isto ye caro!
 - **Merkeak ere ez!** — Tampoco no son baratos! (literal: "ni baratos sisquiera")
 
-## Pagar y o cambeo
+## Pagar y o cambio
 
-- **Zenbat da dena?** — Cuánto ye todo?
+- **Zenbat da dena?** — Cuánto ye tot?
 - **Tori!** — Toma! (en dar os diners, muito común)
 - **Txartelaz ordain dezaket?** — Puedo pagar con tarcheta?
-- **Hemen daukazu kanbioa.** — Aquí tien o cambeo.
+- **Hemen daukazu kanbioa.** — Aquí tien o cambio.
 
 > **Nota cultural:** en muitas botigas chicotas de barrio o pago en efectivo contina estando l'habitual, asinas que *txartelaz ordain dezaket?* ye una pregunta útil cuan dentras por primera vegada.

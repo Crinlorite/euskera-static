@@ -106,13 +106,13 @@ exercises:
 
 | 특성 (izan) | 상태 (egon) |
 |---|---|
-| *Alaia da.* (활발해요, 원래 그런 성격이에요) | *Pozik dago.* (기분이 좋아요) |
+| *Alaia da.* (쾌활해요, 원래 그런 성격이에요) | *Pozik dago.* (기분이 좋아요) |
 | *Urduria naiz.* (저는 성격이 예민해요) | *Urduri nago.* (오늘 초조해요) |
 | *Lasaia da.* (그는 차분한 사람이에요) | *Lasai dago.* (지금은 차분해요) |
 | *Ona da.* (좋은 사람이에요) | *Ondo dago.* (괜찮아요/잘 지내요) |
 | *Gaixotia da.* (병약해요) | *Gaixorik dago.* (아파요) |
 
-> 주의: **alaia**와 **pozik**은 둘 다 "활발한/기쁜"으로 번역되지만, 서로 바꿔 쓸 수 없습니다. *Alaia*는 성격을 묘사하고, *pozik*은 순간의 기분 상태를 나타냅니다.
+> 주의: **alaia**와 **pozik**은 둘 다 "쾌활한/기쁜"으로 번역되지만, 서로 바꿔 쓸 수 없습니다. *Alaia*는 성격을 묘사하고, *pozik*은 순간의 기분 상태를 나타냅니다.
 
 ## 맞히기 위한 팁
 
@@ -128,7 +128,7 @@ exercises:
 
 ## 올바르게 질문하기
 
-- **Nolakoa zara?** → 당신의 성격/외모를 묘사하세요 (*izan* 사용).
+- **Nolakoa zara?** → 자신의 성격/외모를 묘사하세요 (*izan* 사용).
 - **Nola zaude?** 또는 **Zer moduz?** → 오늘 어떻게 지내는지 말하세요 (*egon* 사용).
 
 > **참고:** 한국어에서도 "예민한 성격이다"와 "(지금) 긴장했다"는 다르게 말하죠. 바스크어에서는 단어가 바뀝니다 (*urduria* vs *urduri*). 처음에는 어렵지만, 매일 연습하면 저절로 됩니다. 실제 대화에서 헷갈린다면, 관사 없는 형태 중 하나와 함께 *egon*을 사용하는 것이 안전한 방법입니다: *haserre nago*, *triste nago*, *nekatuta nago* — 이 표현들은 항상 맞습니다.

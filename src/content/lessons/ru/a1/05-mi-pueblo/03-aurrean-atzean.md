@@ -141,7 +141,7 @@ exercises:
 - **Katua aulkiaren azpian dago.** — Кошка под стулом.
 - **Eliza plazaren erdian dago.** — Церковь в центре площади.
 - **Botika eskolaren ondoan dago.** — Аптека рядом со школой.
-- **Ni Maiteren eta Anaren artean nago.** — Я нахожусь между Maite и Ana.
+- **Ni Maiteren eta Anaren artean nago.** — Я нахожусь между Майте и Аной.
 
 ## Наречия места: hemen / hor / han
 

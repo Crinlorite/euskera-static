@@ -79,7 +79,7 @@ exercises:
     es: ¿Conócesla/lu?
 ---
 
-Hasta agora aprendisti a falar de ti (*Ni X naiz*) y del to interlocutor (*Zu X zara*). Nesta lleición amiestes la pieza que falta: **falar d'otra persona**, presentala, dicir quién ye y qué fai.
+Hasta agora deprendisti a falar de ti (*Ni X naiz*) y del to interlocutor (*Zu X zara*). Nesta lleición amiestes la pieza que falta: **falar d'otra persona**, presentala, dicir quién ye y qué fai.
 
 ## Los demostrativos
 
@@ -128,7 +128,7 @@ Cuando yá presentasti a daquién, o cuando fales d'una persona que nun ta delan
 
 ## Combinando too
 
-Mira esta presentación tipo, frecuente en clase o nuna primer presentación con vecinos nuevos:
+Mira esta presentación tipu, frecuente en clase o nuna primer presentación con vecinos nuevos:
 
 > — *Kaixo, **hau Maite da**. **Bera** Bilbokoa da, baina orain hemen bizi da. **Bera** kazetaria da.*
 >

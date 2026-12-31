@@ -161,6 +161,6 @@ Pentru a forma negația, adaugă *ez* înaintea auxiliarului, care se mută imed
 Și întrebarea:
 
 - ***Etorriko al zara**?* — Vei veni?
-- ***Joango al gara** mendira?* — Mergem la munte?
+- ***Joango al gara** mendira?* — Vom merge la munte?
 
-> **Notă culturală:** în limba bască, viitorul cu *-ko/-go* se folosește și pentru multe situații în care în română se folosește prezentul simplu: *Zer hartuko duzu?* — „Ce servești / ce vei servi?”. Este una dintre cele mai caracteristice trăsături ale limbii; cu cât te obișnuiești mai repede cu ea, cu atât mai bine.
+> **Notă culturală:** în limba bască, viitorul cu *-ko/-go* se folosește și pentru multe situații în care româna folosește pur și simplu prezentul: *Zer hartuko duzu?* — „Ce servești / ce vei servi?”. Este una dintre cele mai caracteristice trăsături ale limbii; cu cât te obișnuiești mai repede cu ea, cu atât mai bine.

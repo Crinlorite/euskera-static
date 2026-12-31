@@ -142,7 +142,7 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 |---|---|
 | Din ce în ce mai scump | *Gero eta **garestiagoa*** |
 | Din ce în ce mai frig | *Gero eta **hotzagoa*** |
-| Din ce în ce mai bun(ă) | *Gero eta **hobea*** |
+| Din ce în ce mai bun/ă | *Gero eta **hobea*** |
 | Din ce în ce mai rău | *Gero eta **okerragoa*** |
 | Din ce în ce mai mult | *Gero eta **gehiago*** |
 | Din ce în ce mai puțin | *Gero eta **gutxiago*** |
@@ -187,7 +187,7 @@ Pentru a nuanța comparațiile:
 
 ## *Hain... ezen* (registru elevat) / *hainbeste...*
 
-Dincolo de nivelul A2 strict, este util să recunoașteți:
+Dincolo de nivelul A2 strict, este util să recunoști:
 
 - *Hain* + adjectiv + *non/ezen* — atât de... încât: *Hain pozik zegoen, non kantatzen hasi zen* (era atât de fericit încât a început să cânte).
 - *Hainbeste* — atât/atâta (cantitate emfatică): *Hainbeste lan dago!*

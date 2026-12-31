@@ -82,7 +82,7 @@ exercises:
     es: 发生在我身上
 ---
 
-**NOR-NORI** 动词指的是某事 (NOR) “发生在某人身上” (NORI) 的情况。语法主语是**事物**，而不是人——有点像中文的“电影让我喜欢”：主语是电影。
+**NOR-NORI** 动词指的是某事 (NOR) “发生在某人身上” (NORI) 的情况。语法主语是**事物**，而不是人——有点像中文的“电影吸引我”：主语是电影。
 
 在 A1 级别你已经学过 *gustatzen zait*。在 A2 级别，你将把这个模式扩展到其他非常有用的动词上。
 
@@ -151,11 +151,11 @@ exercises:
 
 用于谈论过去的喜好：
 
-> *Filma asko **gustatu zitzaidan**.* — 我非常喜欢那部电影。
+> *Filma asko **gustatu zitzaidan**.* — 我当时非常喜欢那部电影。
 >
-> *Ez zitzaion gustatu opari hori.* — 他/她不喜欢那个礼物。
+> *Ez zitzaion gustatu opari hori.* — 他/她当时不喜欢那个礼物。
 
-> 注意：*gustatu zitzaidan* (= 我喜欢过，已完成的动作) vs *gustatzen zitzaidan* (= （过去）我（一直）喜欢，习惯性动作)。
+> 注意：*gustatu zitzaidan* （= 我喜欢过，已完成的动作） vs *gustatzen zitzaidan* （= （过去）我（一直）喜欢，习惯性动作）。
 
 ## *Iruditu* (觉得) — 个人观点
 
@@ -194,4 +194,4 @@ A2 级别最有用的句式之一：
 2. **NOR 的一致性。** 如果事物是复数，助动词也要用复数形式：*zaizkit, zaizkio, zaizkigu...*
 3. **此外还有一种亲近的称呼，*hitanoa* 或 *hika***，有自己的形式（*zait* → *zaidak / zaidan*，视对男性还是女性说话而定）。它也是 *batua*，但只在非常亲近的人之间使用；在 A2 阶段，知道它存在并使用表中的形式就够了。
 
-> **文化小贴士：** 说巴斯克语的人通常会（善意地）频繁使用 *iruditzen zait* 来谨慎地表达观点，例如：*interesgarria iruditzen zait*（我觉得很有趣），*bitxia iruditzen zait*（我觉得很奇怪），*ez zait ondo iruditzen*（我觉得不太好）。这相当于巴斯克语中委婉表达的“我觉得……”。
+> **文化小贴士：** 说巴斯克语的人总爱过多地使用（这话是带着喜爱说的）*iruditzen zait* 来谨慎地表达观点，例如：*interesgarria iruditzen zait*（我觉得很有趣），*bitxia iruditzen zait*（我觉得很奇怪），*ez zait ondo iruditzen*（我觉得不太好）。这相当于巴斯克语中委婉表达的“我觉得……”。

@@ -94,7 +94,7 @@ Très productif en basque. Il signifie "membre / camarade" :
 
 Les deux se traduisent par "voisin", mais il y a une nuance :
 
-- **bizilaguna** → celui/celle qui vit dans ton même immeuble / ta même entrée. Tu le/la vois dans l'ascenseur, dans l'escalier.
+- **bizilaguna** → celui/celle qui vit dans le même immeuble / la même entrée que toi. Tu le/la vois dans l'ascenseur, dans l'escalier.
 - **auzokidea** → voisin du quartier, dans un sens plus large.
 
 Dans la conversation de tous les jours, ils se mélangent, mais dans des contextes formels (réunions de copropriété, avis dans l'entrée), c'est **bizilaguna** qui apparaît généralement.

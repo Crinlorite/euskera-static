@@ -77,7 +77,7 @@ exercises:
   explanation: '*Ez bakarrik X, baita Y ere* = "du X rekk, Y itam": *baita* dafay jiitu li ñuy yokk, te *ere* dafa koy topp.'
 ---
 
-Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamono ak bérab** ("bu njëkk... léegi", "ci X ak ci Y, ñoom ñaar"). Kos bi la soxla ci bépp waxtaan ci aada ci A2.
+Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamono ak barab** ("bu njëkk... léegi", "ci X ak ci Y, ñoom ñaar"). Kos bi la soxla ci bépp waxtaan ci aada ci A2.
 
 ## Xew yu Bask: kos bu digg
 
@@ -85,7 +85,7 @@ Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamo
 |---|---|---|
 | 23 suweŋ | *San Joan sua* | Taalu San Juan |
 | 31 desàmbar | *Urtezahar* | Guddi bu muju at |
-| 24 desàmbar | *Olentzero* | Nit kuy defar këriñ, kuy indi ay kadóo |
+| 24 desàmbar | *Olentzero* | Nit kuy defar këriñ, kuy indi ay kado |
 | Feebiriyee / mars | *Inauteriak / Aratusteak* | Karnawal |
 | 4 feebiriyee (guddi gi ko jiitu) | *Santa Agata* (ni ko nit ñi di waxe: *Santa Ageda*) | Woy bu cosaan ci kër yi |
 | Ñaari at yu nekk | *Korrika* | Rawante bu nit ñi ngir euskera |
@@ -139,7 +139,7 @@ Méngale ci aada jaare na ci ñaari baat yii:
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Bu yàgg, lépp ci euskera lañu ko daan def; ci bés yii, ci espàñool itam lu bare lañuy def.
 
-## Méngale bérab: *bai... bai...*, *baita... ere*
+## Méngale barab: *bai... bai...*, *baita... ere*
 
 | Wolof | Euskera |
 |---|---|
@@ -184,4 +184,4 @@ Anam bu am njariñ:
 | Niroo na ak | *X (NOREN) antzekoa da* |
 | Wuute na lool | *Oso ezberdina da* |
 
-> **Kàddu ci aada:** xew yu Bask bokk nañu ci téema A2 yu gën a dellu ci egzame yu ofisel ak ci waxtaan yu dëgg. Bindal **melal sa xew bu la gën a neex** ci juróomi kàddu: kañ, fan, lan lañuy def, lan la neex, te méngaleel ko ak beneen. Egzersis bu boole bu baax la.
+> **Kàddu ci aada:** xew yu Bask bokk nañu ci téema A2 yu gën a dellu ci egzame yu ofisel ak ci waxtaan yu dëgg. Bindal **melal sa xew bu la gën a neex** ci juróomi kàddu: kañ, fan, lan lañuy def, lan moo la neex, te méngaleel ko ak beneen. Egzersis bu boole bu baax la.

@@ -100,13 +100,13 @@ Pa cada vecín, sigue siempre istas piezas. Si las tiens, a descripción se cons
 
 1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'an ye)
 2. **Edat / estau civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
-3. **Profesión** — *Bera Y da.* o *Y-an lan egiten du.*
-4. **Caracter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
-5. **Detalle propio** — bella cosa que tu observas: cuan lo ves, qué fa.
+3. **Profesión** — *Bera Y da.* u *Y-an lan egiten du.*
+4. **Carácter** — *Oso jatorra da.* u *Lasaia / Berritsua da.*
+5. **Detalle propio** — bella cosa que tu observas: cuan lo veyes, qué fa.
 
 > No cal que digas as cinco cosas. Con tres ya bi ha descripción.
 
-## Vocabulario pa o caracter d'o vecín
+## Vocabulario pa o carácter d'o vecín
 
 | Basco | Aragonés |
 |---|---|
@@ -132,7 +132,7 @@ Pa cada vecín, sigue siempre istas piezas. Si las tiens, a descripción se cons
 
 ## Agora tu: describe a tres vecins tuyos
 
-Sigue ista plantilla y completa con os tuyos datos reals (u inventaus, si prefieres):
+Sigue ista plantilla y completa con os tuyos datos reyals (u inventaus, si prefieres):
 
 > *Nire bizilagunetatik hiru aukeratuko ditut.*
 >
@@ -153,6 +153,6 @@ Sigue ista plantilla y completa con os tuyos datos reals (u inventaus, si prefie
 | *adibidez* | por eixemplo |
 | *batzuetan* | a vegadas |
 
-> Ex.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
+> Eix.: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
-> **Consello final:** as primeras descripcions a vecins no serán perfectas. Lo important ye que qui escuita entienda **qui ye**, **qué fa** y **cómo lo ves tu**. Con ixa base, as correccions de gramatica vienen solas con a practica.
+> **Consello final:** as primeras descripcions a vecins no serán perfectas. Lo important ye que qui escuita entienda **quí ye**, **qué fa** y **cómo lo veyes tu**. Con ixa base, as correccions de gramatica vienen solas con a practica.

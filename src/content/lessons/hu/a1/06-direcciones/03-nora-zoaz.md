@@ -116,7 +116,7 @@ exercises:
     es: Vásárolni
 ---
 
-A **NORA eset** (más néven *allatívusz*) a mozgás **célját** jelöli: hová mész. A magyarban ennek a **-ba/-be** (vagy *-ra/-re*, *-hoz/-hez/-höz*) rag felel meg ("megyek haza", "*Bilbaóba*", "*a parkba*").
+A **NORA eset** (más néven *allatívusz*) a mozgás **célját** jelöli: hová mész. A magyarban ennek a **-ba/-be** (vagy *-ra/-re*, *-hoz/-hez/-höz*) rag felel meg ("*az iskolába* megyek", "*Bilbaóba*", "*a parkba*").
 
 ## A kérdés: Nora?
 
@@ -151,7 +151,7 @@ A válaszhoz a célhoz hozzátesszük a **`-ra`** toldalékot. A minta a szó v�
 | Madril | **Madrilera** | *Madrilera doaz.* — Madridba mennek. |
 | mendi (hegy) | **mendira** | *Mendira goaz larunbatean.* — Szombaton a hegyekbe megyünk. |
 
-> **Mini-trükk:** a *non* → *nora* ugyanazt a mintát követi, mint a *kale-an* → *kale-ra*. Ha tudod képezni a *Bilbon* (Bilbaóban) alakot, a *Bilbora* (Bilbaóba) alakot is tudod: cseréld a *-n* végződést *-ra*-ra. Ha tudod a *Madrilen* alakot, tudod a *Madrilera* alakot is. Vigyázz az *Iruñea*-val: a végső *-a* a névelő, és *-ra* előtt elmarad: *Iruñean*, de *Iruñera*.
+> **Mini-trükk:** a *non* → *nora* ugyanazt a mintát követi, mint a *kale-an* → *kale-ra*. Ha tudod képezni a *Bilbon* (Bilbaóban) alakot, a *Bilbora* (Bilbaóba) alakot is tudod: cseréld az *-n* végződést *-ra*-ra. Ha tudod a *Madrilen* alakot, tudod a *Madrilera* alakot is. Vigyázz az *Iruñea*-val: a végső *-a* a névelő, és *-ra* előtt elmarad: *Iruñean*, de *Iruñera*.
 
 ## Zertara? — "Miért? Mit csinálni?"
 

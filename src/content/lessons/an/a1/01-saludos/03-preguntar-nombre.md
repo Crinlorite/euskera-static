@@ -55,11 +55,11 @@ exercises:
 Bi ha dos trazas igualment correctas de preguntar o nombre:
 
 - **Zein da zure izena?** — "Cuál ye o tuyo nombre?"
-- **Zure izena zein da?** — l'orden d'as parolas puet variar; totas dos son naturals.
+- **Zure izena zein da?** — l'orden d'as parolas puede variar; totas dos son naturals.
 
 ## Estructura
 
-- **Zein** = cuál / qué (en preguntas d'elección)
+- **Zein** = cuál / qué (en preguntas d'eslección)
 - **izena** = o nombre (a `-a` final ye l'articlo "o/a")
 - **zure** = tuyo / tuya
 - **da** = ye
@@ -69,6 +69,6 @@ Bi ha dos trazas igualment correctas de preguntar o nombre:
 Tiens dos opcions, igualment validas:
 
 1. **Nire izena Egoitz da.** — "O mío nombre ye Egoitz."
-2. **Egoitz naiz.** — "Soi Egoitz." (o patrón d'a lición anterior)
+2. **Egoitz naiz.** — "Soi Egoitz." (o patrón d'a lección anterior)
 
-> Os posesivos basicos son *nire* (mío), *zure* (tuyo), *bere* (suyo). Os veyerás muitas vegadas mas adebant — prencipia a familiarizar-te con éls ya.
+> Os posesivos basicos son *nire* (mío), *zure* (tuyo), *bere* (suyo). Os veyerás muitas vegadas más adebant — prencipia a familiarizar-te con éls ya.

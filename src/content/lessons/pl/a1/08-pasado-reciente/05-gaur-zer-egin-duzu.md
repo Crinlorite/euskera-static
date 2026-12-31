@@ -120,8 +120,8 @@ Przybliżone tłumaczenie:
 
 Postępuj według tego samego szablonu, ale użyj swoich prawdziwych informacji. Pisząc, sprawdzaj te dwie rzeczy:
 
-1. **Czy czasownik jest przechodni czy nieprzechodni?** Jeśli ma dopełnienie → *dut/duzu/du…* (z podmiotem z końcówką -k). Jeśli nie → *naiz/zara/da…*. Uwaga: *gosaldu*, *bazkaldu*, *afaldu* i czasowniki z *egin* (*lan egin*, *hitz egin*) łączą się z *dut* nawet bez dopełnienia.
-2. **Czy czynność jest zwyczajowa czy niedawno miniona?** Zwyczajowa = *-tzen/-ten + czasownik posiłkowy*. Przeszła niedawna = imiesłów bez przyrostka + czasownik posiłkowy.
+1. **Czy czasownik jest przechodni, czy nieprzechodni?** Jeśli ma dopełnienie → *dut/duzu/du…* (z podmiotem z końcówką -k). Jeśli nie → *naiz/zara/da…*. Uwaga: *gosaldu*, *bazkaldu*, *afaldu* i czasowniki z *egin* (*lan egin*, *hitz egin*) łączą się z *dut* nawet bez dopełnienia.
+2. **Czy czynność jest zwyczajowa, czy niedawno miniona?** Zwyczajowa = *-tzen/-ten + czasownik posiłkowy*. Przeszła niedawna = imiesłów bez przyrostka + czasownik posiłkowy.
 
 ## Typowe błędy, których należy unikać
 
@@ -130,9 +130,9 @@ Postępuj według tego samego szablonu, ale użyj swoich prawdziwych informacji.
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* jest nieprzechodni, łączy się z *izan* (*naiz*). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* jest przechodni: podmiot z końcówką -k, czasownik posiłkowy *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Jeśli chcesz użyć czasu przeszłego niedawnego, pomiń *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (czas przeszły prosty) | Z *atzo* i innymi zakończonymi okresami w Hegoalde używa się czasu przeszłego prostego; czas przeszły niedawny jest dla „dzisiaj”. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (czas przeszły dokonany) | Z *atzo* i innymi zakończonymi okresami w Hegoalde używa się czasu przeszłego dokonanego; czas przeszły niedawny jest dla „dzisiaj”. |
 
-> **Uwaga:** dla czynności z wczoraj używa się czasu przeszłego prostego (*joan nintzen*, *jan nuen*), który jest charakterystyczny dla poziomu A2. Na poziomie A1 skup się na opowiadaniu o **dzisiejszym** dniu, używając czasu przeszłego niedawnego; jeśli kiedyś powiesz *atzo joan naiz*, zrozumieją cię (w Iparralde tak się mówi), ale w Hegoalde zwykle jest *atzo joan nintzen*.
+> **Uwaga:** dla czynności z wczoraj używa się czasu przeszłego dokonanego (*joan nintzen*, *jan nuen*), który jest charakterystyczny dla poziomu A2. Na poziomie A1 skup się na opowiadaniu o **dzisiejszym** dniu, używając czasu przeszłego niedawnego; jeśli kiedyś powiesz *atzo joan naiz*, zrozumieją cię (w Iparralde tak się mówi), ale w Hegoalde zwykle jest *atzo joan nintzen*.
 
 ## Łączenie z czasem teraźniejszym (czynności zwyczajowe)
 

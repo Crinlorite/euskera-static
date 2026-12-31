@@ -92,7 +92,7 @@ exercises:
   explanation: '"On" significa "buono" e compare in molti saluti: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
-In basco, i saluti cambiano a seconda del momento della giornata. La formula universale e più comune è **Kaixo**, che si usa a qualsiasi ora con quasi chiunque — proprio come "ciao" in italiano. **Hepa** o **Aupa** sono alternative ancora più informali, soprattutto tra giovani e amici.
+In basco, i saluti cambiano a seconda del momento della giornata. La formula universale e più comune è **Kaixo**, che si usa a qualsiasi ora con quasi chiunque — un po' come "ciao" in italiano. **Hepa** o **Aupa** sono alternative ancora più informali, soprattutto tra giovani e amici.
 
 ## Saluti per momento della giornata
 

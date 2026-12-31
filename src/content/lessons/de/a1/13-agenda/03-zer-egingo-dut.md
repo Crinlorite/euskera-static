@@ -117,7 +117,7 @@ Beispiele:
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Wenn du dich irrst und *joan-ko* sagst, versteht dich trotzdem jeder. Aber die richtige und natürliche Form ist *joan**go***.
+> Wenn du dich irrst und *joan-ko* sagst, verstehen dich trotzdem alle. Aber die richtige und natürliche Form ist *joan**go***.
 
 ## Das Hilfsverb steht im **Präsens**
 

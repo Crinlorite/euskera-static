@@ -106,7 +106,7 @@ exercises:
     es: euro
 ---
 
-Pour demander les prix en basque et comprendre ce qu'on vous dit au moment de payer, vous avez besoin de deux choses : la formule **Zenbat balio du?** et les nombres jusqu'à 100. Le système de numération du basque est **vigésimal** (il repose sur des groupes de 20), il demande donc un peu d'habitude.
+Pour demander les prix en basque et comprendre ce qu'on te dit au moment de payer, tu as besoin de deux choses : la formule **Zenbat balio du?** et les nombres jusqu'à 100. Le système de numération du basque est **vigésimal** (il repose sur des groupes de 20), il demande donc un peu d'habitude.
 
 ## La question clé
 
@@ -117,11 +117,11 @@ Pour demander les prix en basque et comprendre ce qu'on vous dit au moment de pa
 | *Zenbat dira denera?* | Ça fait combien en tout ? |
 | *Pagatu daiteke?* | On peut payer ? |
 
-> **Zenbat** signifie « combien » — vous l'avez déjà vu avec *Zenbat urte dituzu?* (« Quel âge as-tu ? »). **Balio du** = « vaut / coûte ».
+> **Zenbat** signifie « combien » — tu l'as déjà vu avec *Zenbat urte dituzu?* (« Quel âge as-tu ? »). **Balio du** = « vaut / coûte ».
 
 ## Les nombres jusqu'à 20 (rappel)
 
-Vous avez déjà vu ceux de 1 à 10 dans l'unité sur la famille. Voici ceux de 11 à 20 :
+Tu as déjà vu ceux de 1 à 10 dans l'unité sur la famille. Voici ceux de 11 à 20 :
 
 | Nombre | Basque |
 |---|---|
@@ -136,7 +136,7 @@ Vous avez déjà vu ceux de 1 à 10 dans l'unité sur la famille. Voici ceux de 
 | 19 | *hemeretzi* |
 | 20 | *hogei* |
 
-> De 12 à 17, observez comment c'est *hamar* (« dix ») + le chiffre : *hamabi* = « dix-deux » = douze. *Hamaika* (11) et *hemezortzi*/*hemeretzi* (18, 19) sont irréguliers.
+> De 12 à 17, observe comment c'est *hamar* (« dix ») + le chiffre : *hamabi* = « dix-deux » = douze. *Hamaika* (11) et *hemezortzi*/*hemeretzi* (18, 19) sont irréguliers.
 
 ## Les dizaines : le système vigésimal
 
@@ -154,7 +154,7 @@ Voilà la surprise du basque. Les dizaines se comptent **par groupes de 20** :
 | 90 | *laurogeita hamar* | « quatre 20 et 10 » |
 | 100 | *ehun* | base |
 
-> Pour les nombres intermédiaires, vous suivez la même logique : 25 = *hogeita bost* (« 20 et 5 »), 67 = *hirurogeita zazpi* (« trois 20 et 7 »). C'est un peu difficile au début ; avec la pratique au bar et avec les prix, ça vient tout seul.
+> Pour les nombres intermédiaires, tu suis la même logique : 25 = *hogeita bost* (« 20 et 5 »), 67 = *hirurogeita zazpi* (« trois 20 et 7 »). C'est un peu difficile au début ; avec la pratique au bar et avec les prix, ça vient tout seul.
 
 ## Dire un prix
 
@@ -166,11 +166,11 @@ Voilà la surprise du basque. Les dizaines se comptent **par groupes de 20** :
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Remarquez que **euro** ne prend pas le `-a` quand il est précédé d'un nombre (comme dans *bi lagun*, « deux amis »). Les montants exacts en centimes se disent comme en français : *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Remarque que **euro** ne prend pas le `-a` quand il est précédé d'un nombre (comme dans *bi lagun*, « deux amis »). Les montants exacts en centimes se disent comme en français : *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Acheter plusieurs articles
 
-Quand vous commandez plus d'un article, pensez à utiliser **ditut** ou **ditugu** au lieu de *dut*/*dugu* :
+Quand tu commandes plus d'un article, pense à utiliser **ditut** ou **ditugu** au lieu de *dut*/*dugu* :
 
 - *Bi kafe hartuko ditut.* — Je vais prendre deux cafés.
 - *Hiru ogitarteko hartuko ditugu.* — Nous allons prendre trois sandwichs.

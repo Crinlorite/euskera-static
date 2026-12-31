@@ -112,7 +112,7 @@ exercises:
     es: 빌바오에서 도노스티아로
 ---
 
-지난 강의에서 **NORA**(어디로 가는지)를 배웠다면, 이번에는 그 짝인 **NONDIK**, 즉 *어디에서* 오는지를 배울 차례입니다. 접미사는 <strong>`-tik`</strong>입니다. 이 자체는 어렵지 않지만, **NORA**와 **헷갈리지 않는 것**이 중요합니다.
+지난 과에서 **NORA**(어디로 가는지)를 배웠다면, 이번에는 그 짝인 **NONDIK**, 즉 *어디에서* 오는지를 배울 차례입니다. 접미사는 <strong>`-tik`</strong>입니다. 이 자체는 어렵지 않지만, **NORA**와 **헷갈리지 않는 것**이 중요합니다.
 
 ## 질문: Nondik?
 
@@ -135,7 +135,7 @@ exercises:
 | 마지막이 -a가 아닌 모음 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | 자음 (*Madril*, *lan*) | + etik. 지명에서는 + tik도 가능 (-n이나 -l 뒤에는 + dik) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
-> 주의: 자음으로 끝나는 지명에는 두 가지 형태(*Madriletik* / *Madrildik*)가 있고 둘 다 맞습니다. 규범은 어느 쪽도 선호하지 않습니다. 보통 명사는 `-etik`만 됩니다(*lanetik*). 이 형태는 틀리지 않습니다.
+> 주의: 자음으로 끝나는 지명에는 두 가지 형태(*Madriletik* / *Madrildik*)가 있고 둘 다 맞습니다. 규범은 어느 쪽도 선호하지 않습니다. 보통 명사는 `-etik`만 됩니다(*lanetik*). 따라서 `-etik`을 쓰면 틀릴 일이 없습니다.
 
 ## 예시
 
@@ -152,7 +152,7 @@ exercises:
 
 - **Hegazkina Bilbotik Madrilera doa.** — 비행기가 빌바오에서 마드리드로 가요.
 - **Autobusa Iruñetik Tuterara doa.** — 버스가 팜플로나에서 투델라로 가요.
-- **Idoia bankutik supermerkatura doa.** — 이도이아는 은행에서 슈퍼마켓으로 가요.
+- **Idoia bankutik supermerkatura doa.** — Idoia는 은행에서 슈퍼마켓으로 가요.
 
 일반적인 질문은 <strong>Nondik nora?</strong>이며, "어디에서 어디로?"라는 뜻입니다.
 

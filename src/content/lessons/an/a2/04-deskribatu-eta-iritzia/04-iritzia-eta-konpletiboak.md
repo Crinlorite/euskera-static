@@ -80,7 +80,7 @@ exercises:
     es: Ye claro que ye dificil
 ---
 
-Pa A2 exprisar opinión ye una d'as **competencias clau**. Ista lección te da:
+Pa A2 expresar opinión ye una d'as **competencias clau**. Ista lección te da:
 
 1. As formulas pa encetar una opinión.
 2. A completiva con **-ela** (que…).
@@ -119,13 +119,13 @@ Cuan a opinión introduce una atra frase, o verbo subordinau leva o sufixo **-(e
 
 > *Uste dut Anboto pozik **dagoela**.* — Creigo que Anboto ye contento.
 >
-> *Badakit gauza zailak gertatu **direla**.* — Sé que han pasau cosas dificils.
+> *Badakit gauza zailak gertatu **direla**.* — Sé que han pasau cosas difícils.
 >
 > *Argi dago euskaraz hobeto hitz egiten **duela**.* — Ye claro que charra millor en basco.
 
 ## Negación d'opinión: -**enik**
 
-Cuan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambia a **-enik**:
+Cuan dices "**no creigo que** + verbo", o sufixo d'o subordinau cambea a **-enik**:
 
 | Aragonés | Basco |
 |---|---|
@@ -146,7 +146,7 @@ Istas estructuras combinan *argi dago / egia da / garrantzitsua da…* + frase c
 | Ye verdat que… | *Egia da + -(e)la* |
 | Ye posible que… | *Posible da + -tzea* |
 | Ye lochico que… | *Logikoa da + -tzea* |
-| Ye intresant… | *Interesgarria da + -tzea* |
+| Ye interesant… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — Ye claro que yes estudiando.
 >
@@ -154,16 +154,16 @@ Istas estructuras combinan *argi dago / egia da / garrantzitsua da…* + frase c
 
 ## Causals: *-lako* y *zeren*
 
-Pa exprisar **causa** ("porque"), tiens dos vías:
+Pa expresar **causa** ("porque"), tiens dos vías:
 
-### Sufixo -**lako** (subordinau, o mas común)
+### Sufixo -**lako** (subordinau, o más común)
 
 > **verbo + -lako**
 
 | Aragonés | Basco |
 |---|---|
 | Porque ha veniu | *Etorri **delako*** |
-| Porque tiengo fambre | *Goseak nagoelako* (o *gose naizelako*) |
+| Porque tiengo fambre | *Goseak nagoelako* (u *gose naizelako*) |
 | Porque ye important | *Garrantzitsua **delako*** |
 | Porque no me fa goyo | *Ez zaidalako gustatzen* |
 
@@ -171,14 +171,14 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 >
 > *Bilbora joaten naiz lana **bertan dudalako**.* — Voi ta Bilbau porque tiengo o treballo allí.
 
-### Conchunción *zeren* (a o principio d'a frase)
+### Conchunción *zeren* (a o prencipio d'a frase)
 
 | Aragonés | Basco |
 |---|---|
 | Porque ye important | *…, **zeren** garrantzitsua baita* |
 | …, ya que ha veniu | *…, **zeren** etorri baita* |
 
-> Ye a forma "romana" de causa, mas formal u periodistica. En a fabla se prefiere *-lako*.
+> Ye a forma "romana" de causa, más formal u periodistica. En a fabla se prefiere *-lako*.
 
 ## Mini-debat
 
@@ -207,7 +207,7 @@ Pa exprisar **causa** ("porque"), tiens dos vías:
 2. **O sufixo -ela s'apega a o verbo conchugau**, no a o participio: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
 
-> **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 mas rentable pa opinar y argumentar. Eixemplo modelo:
+> **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 más rentable pa opinar y argumentar. Eixemplo modelo:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("En a mía opinión, aprender basco ye important porque ye a luenga d'o nuestro pueblo".)

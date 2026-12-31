@@ -87,7 +87,7 @@ Além de pais, irmãos e filhos, a família se estende com tios, primos, sobrinh
 ## Padrões de uso
 
 - *Nire osaba Bilbon bizi da.* — Meu tio mora em Bilbao.
-- *Bere lehengusinak hamabi urte ditu.* — Sua prima tem doze anos.
+- *Bere lehengusinak hamabi urte ditu.* — A prima dele tem doze anos.
 - *Zure koinata euskalduna da?* — Sua cunhada é basca?
 
 > As palavras para a família por afinidade são frequentemente formadas pela combinação de palavras existentes (*aita-* + *ginarreba*). Não é preciso memorizar a lógica interna; com o uso, elas se fixam.

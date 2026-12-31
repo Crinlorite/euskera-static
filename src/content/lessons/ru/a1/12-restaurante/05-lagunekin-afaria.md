@@ -154,7 +154,7 @@ exercises:
 >
 > — *Eta niretzat arrain-zopa.* — А мне — рыбный суп.
 >
-> — *Bigarrenerako, niretzat legatza saltsan.* — На второе, мне хека в соусе.
+> — *Bigarrenerako, niretzat legatza saltsan.* — На второе, мне мерлузу в соусе.
 >
 > — *Niri, txuleta. Eta edateko, botila bat ardo beltz, mesedez.* — Мне — стейк на кости. И из напитков — бутылку красного вина, пожалуйста.
 

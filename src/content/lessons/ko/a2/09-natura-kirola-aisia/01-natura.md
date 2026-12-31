@@ -116,7 +116,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 강 | *ibaia* |
-| 저수지 / 댐 | *urtegia* |
+| 저수지 | *urtegia* |
 | 폭포 | *ur-jauzia* |
 | 바다 | *itsasoa* |
 | 해변 | *hondartza* |
@@ -143,4 +143,4 @@ exercises:
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **참고:** *mendizaletasuna*(등산 애호)는 순수한 정체성입니다. 각 마을마다 '자신만의' 산이 있고, 정상에는 우체통이 있습니다. *hamaiketakoa*라는 단어 — 11시의 점심 — 가 많은 사람들이 산을 오르는 진짜 이유죠. 너무 크게 말하지는 마세요.
+> **참고:** *mendizaletasuna*(등산 애호)는 순수한 정체성입니다. 각 마을마다 '자신만의' 산이 있고, 정상에는 우체통이 있습니다. *hamaiketakoa*라는 단어 — 11시의 간식 — 가 많은 사람들이 산을 오르는 진짜 이유죠. 너무 크게 말하지는 마세요.

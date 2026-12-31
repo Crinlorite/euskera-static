@@ -142,14 +142,14 @@ exercises:
 | Zuek | **ikusi duzue** | 당신들이 봤습니다 |
 | Haiek | **ikusi dute** | 그들이 봤습니다 |
 
-> 타동사의 주어는 **NORK** 표시(-k)를 가집니다: *nik, zuk, hark, guk, zuek, haiek*. 특히 주어가 이름일 때 자주 보게 될 것입니다: *Mikelek* (미켈이…), *Maialenek* (마이알렌이…). 헷갈린다면, A1 단계에서는 대명사를 생략하고 동사만 사용해도 됩니다. 문맥으로 충분합니다.
+> 타동사의 주어는 **NORK** 표시(-k)를 가집니다: *nik, zuk, hark, guk, zuek, haiek*. 특히 주어가 이름일 때 자주 보게 될 것입니다: *Mikelek* (Mikel이…), *Maialenek* (Maialen이…). 헷갈린다면, A1 단계에서는 대명사를 생략하고 동사만 사용해도 됩니다. 문맥으로 충분합니다.
 
 ## 대표적인 문장들
 
 - *Gaur goizean egunkaria irakurri dut.* — 오늘 아침에 신문을 읽었어요.
 - *Bazkaltzeko arraina jan dut.* — 점심으로 생선을 먹었어요.
 - *Lagunekin kafea hartu dut.* — 친구들과 커피를 마셨어요.
-- *Mikelek ardoa erosi du.* — 미켈이 와인을 샀어요.
+- *Mikelek ardoa erosi du.* — Mikel이 와인을 샀어요.
 - *Guk pelikula bat ikusi dugu.* — 우리는 영화 한 편을 봤어요.
 - *Haiek euskara ikasi dute gaur.* — 그들은 오늘 바스크어를 공부했어요.
 

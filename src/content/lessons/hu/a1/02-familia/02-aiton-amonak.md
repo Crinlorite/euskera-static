@@ -62,7 +62,7 @@ A baszk elegánsan beszél azonos típusú párokról/csoportokról: a két kife
 
 - **anai-arrebak** — fiú- és lánytestvérek
 - **aitona-amonak** — nagyszülők
-- **seme-alabak** — fiai és lányai, gyerekei
+- **seme-alabak** — fiai és lányai (valakinek)
 
 > Ha azt akarod mondani, hogy "a nagyszüleim átjöttek hozzánk", elég ennyi: **Nire aitona-amonak etxera etorri ziren** — nem kell külön nagyapát és nagymamát mondanod.
 

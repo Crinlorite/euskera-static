@@ -87,21 +87,21 @@ exercises:
   - { eu: 'Larunbatean lan egingo dut', es: 'Eth dissabte trabalharè' }
 ---
 
-Eth **futur** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leccion desblòques quasi quinsevolh "harèi, anarèi, veirèi...".
+Eth **futur** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e manties er auxiliar conjugat en present. Damb aguesta leçon desblòques quasi quinsevolh "harè, anarè, veirè...".
 
-## La règla en ua linha
+## Era règla en ua linha
 
 > **Vèrb de basa + `-ko` o `-go` + auxiliar (present)**
 
 | Vèrb | Forma de basa | Futur | Exemple |
 |---|---|---|---|
-| *joan* (anar) | joan | joan**go** | *Bilbora **joango naiz*** (Anarèi a Bilbo) |
+| *joan* (anar) | joan | joan**go** | *Bilbora **joango naiz*** (Anarè tà Bilbao) |
 | *etorri* (vier) | etorri | etorri**ko** | *Bihar **etorriko da*** (Vierà deman) |
-| *ikusi* (veir) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Veirèi eth filme) |
+| *ikusi* (veir) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Veirè eth film) |
 | *jan* (minjar) | jan | jan**go** | *Pizza **jango dugu*** (Minjaram pizza) |
-| *eskatu* (demanar) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Demanarèi cafè) |
+| *eskatu* (demanar) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Demanarè cafè) |
 
-## La règla deth `-ko` vs `-go`
+## Era règla deth `-ko` vs `-go`
 
 Ei ua causida purament fonetica:
 
@@ -117,11 +117,11 @@ Exemples:
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Se t’enganhes e dides *joan-ko*, tot eth mon ac compren. Mès la forma corrècta e naturau ei *joan**go***.
+> Se t'enganhes e dides *joan-ko*, tot eth mon ac compren. Mès la forma corrècta e naturau ei *joan**go***.
 
 ## Er auxiliar va en **present**
 
-Maugrat que la frasa guarde entath futur, er auxiliar **non cambie**:
+Maugrat qu'era frasa guarde entath futur, er auxiliar **non càmbie**:
 
 | Persona | Auxiliar (NOR) | Exemple |
 |---|---|---|
@@ -145,22 +145,22 @@ Eth madeish damb er auxiliar transitiu (*ukan*) quan i a un objècte:
 
 ## Exemples en contèxte
 
-- *Bihar mendira **joango naiz**.* — Deman anarè ara montanha.
-- *Datorren astean klasera **etorriko zara**?* — Vieràs a classa la setmana que ven?
-- *Asteburuan film bat **ikusiko dugu**.* — Aguest cap de setmana veiram un filme.
-- *Etzi familia **etorriko da**.* — Delà deman vierà la familha.
-- *Larunbatean **lan egingo dut**.* — Eth dissabte trabalharèi.
+- *Bihar mendira **joango naiz**.* — Deman anarè tara montanha.
+- *Datorren astean klasera **etorriko zara**?* — Vieràs tà classa era setmana que ven?
+- *Asteburuan film bat **ikusiko dugu**.* — Aguest cap de setmana veiram un film.
+- *Etzi familia **etorriko da**.* — Deman passat vierà la familha.
+- *Larunbatean **lan egingo dut**.* — Eth dissabte trabalharè.
 
-## La negacion
+## Era negacion
 
-Tà negar ahig *ez* dauant der auxiliar (que passe en prumèra posicion):
+Tà negar ahig *ez* deuant der auxiliar (que passe en prumèra posicion):
 
-- *Bihar **ez naiz** Bilbora **joango**.* — Deman non anarèi a Bilbo.
-- *Filma **ez dut** ikusi**ko**.* — Non veirèi eth filme.
+- *Bihar **ez naiz** Bilbora **joango**.* — Deman non anarè tà Bilbao.
+- *Filma **ez dut** ikusi**ko**.* — Non veirè eth film.
 
-E la qüestion:
+E era qüestion:
 
 - ***Etorriko al zara**?* — Vieràs?
-- ***Joango al gara** mendira?* — Anaram ara montanha?
+- ***Joango al gara** mendira?* — Anaram tara montanha?
 
-> **Nòta culturau:** en basc eth futur damb *-ko/-go* s’emplègue tanben tà fòrça causes qu'en aranés son simple present: *Zer hartuko duzu?* — "Qué prenes / vas a préner?". Ei ua des "votzes" mès caracteristiques dera lengua; quant abans s’i acostume era aurelha, melhor.
+> **Nòta culturau:** en basc eth futur damb *-ko/-go* s'emplegue tanben tà fòrça causes qu'en aranés son simple present: *Zer hartuko duzu?* — "Qué prenes / vas a préner?". Ei ua des "votzes" mès caracteristiques dera lengua; quant abans s'i acostume era aurelha, milhor.

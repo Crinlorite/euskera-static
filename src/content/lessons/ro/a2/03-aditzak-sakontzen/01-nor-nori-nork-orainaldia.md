@@ -129,11 +129,11 @@ Citește formele urmând această ordine internă:
 
 > Mărcile NORI sunt **-t/-da- (mie), -zu- (ție), -o- (lui), -gu- (nouă), -zue- (vouă), -e- (lor)**.
 
-## Acordul cu OBIECTUL (NOR)
+## Acordul cu COMPLEMENTUL (NOR)
 
-Dacă obiectul este la **plural** („îi/le”), forma se schimbă. Pentru A2 este util să recunoști perechea:
+Dacă complementul este la **plural** („îi/le”), forma se schimbă. Pentru A2 este util să recunoști perechea:
 
-| Obiect singular | Obiect plural | Română |
+| Complement singular | Complement plural | Română |
 |---|---|---|
 | dizut | **dizkizut** | ți-l/o / ți-i/le |
 | diot | **dizkiot** | i-l/o / i-i/le |
@@ -171,7 +171,7 @@ Compară cele trei tipuri de „a da”:
 
 | Tip | Structură | Exemplu |
 |---|---|---|
-| NOR (fără obiect): nu se aplică la *eman* | — | — |
+| NOR (fără complement): nu se aplică la *eman* | — | — |
 | NOR-NORK (tranzitiv simplu) | *Opari bat eman dut.* | Am dat un cadou. |
 | NOR-NORI-NORK (cu destinatar) | *Opari bat eman diot Ainarari.* | I-am dat un cadou Ainarei. |
 

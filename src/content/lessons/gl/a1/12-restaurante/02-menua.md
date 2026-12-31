@@ -124,7 +124,7 @@ O camareiro adoita preguntar:
 | *postrea* | sobremesa |
 | *edaria* | bebida |
 
-> *Lehen* = primeiro. *Bigarren* = segundo. *Postrea* é un préstamo claro e úsase igual.
+> *Lehen* = primeiro. *Bigarren* = segundo. *Postrea* é un préstamo claro do castelán (*postre*) e úsase igual.
 
 ## Lehen platera (típicos)
 

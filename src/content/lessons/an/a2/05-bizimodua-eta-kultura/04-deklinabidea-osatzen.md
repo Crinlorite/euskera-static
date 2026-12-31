@@ -81,7 +81,7 @@ exercises:
 
 Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a o repertorio d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que amaneixen en cualsiquier examen A2 y completan a "rosa" d'o basco.
 
-## NORENTZAT — pa qui (destinativo)
+## NORENTZAT — pa quí (destinativo)
 
 > **-(r)entzat** sobre o substantivo determinau
 
@@ -107,7 +107,7 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 
 ## NORAINO — dica (limite)
 
-> **-(r)aino** sobre o substantivo (sigue a regla d'o NORA: vocal → +raino, consonante → +eraino)
+> **-(r)aino** sobre o substantivo (sigue a regla d'o NORA: vocal → +raino, consonant → +eraino)
 
 | Aragonés | Basco |
 |---|---|
@@ -119,7 +119,7 @@ Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a 
 
 > *Korrika egin dugu **plazaraino**.* — Hemos corriu dica a plaza.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — Vinió dica Bilbau y dimpués tornó.
+> *Bilbo**raino** etorri zen eta gero itzuli.* — Venió dica Bilbau y dimpués tornó.
 
 ## NORANTZ — enta (dirección)
 
@@ -150,13 +150,13 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 | Lander | *Landerrengatik* | por Lander |
 | a mai | *amarengatik* | por la mai |
 | l'amor | *maitasunarengatik* | por l'amor |
-| a plebia | *euriagatik* | por a plebia |
+| a plevia | *euriagatik* | por a plevia |
 
 > *Eskerrik asko **etorri zarelako, niregatik**!* — Gracias por venir, por yo!
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — Plegué tardi por culpa d'o trafico.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo ficiés? — Por tu.
+> *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo faciés? — Por tu.
 
 > **Nota:** distingue *-gatik* (causa: "por", "por culpa de") de *-rentzat* (destinatario: "pa"). Coincide con l'aragonés: *zuregatik egin dut* = lo he feito **por** tu; *zuretzat egin dut* = lo he feito **pa** tu.
 
@@ -167,7 +167,7 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 | Aragonés | Basco |
 |---|---|
 | A chent **de** Bilbau | *Bilbo**ko** jendea* |
-| O museu **de** Donosti | *Donostia**ko** museoa* |
+| O museu **de** Donostia | *Donostia**ko** museoa* |
 | O periodico **de** hue | *Gaur**ko** egunkaria* |
 | L'examen **de** manyana | *Bihar**ko** azterketa* |
 | A fiesta **de** chulio | *Uztaileko jaia* |
@@ -189,10 +189,10 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 
 | Caso | Sufixo | Pregunta | Eixemplo |
 |---|---|---|---|
-| NORENTZAT | -rentzat | pa qui? | *Garazirentzat* |
+| NORENTZAT | -rentzat | pa quí? | *Garazirentzat* |
 | NORAINO | -raino | dica an? | *Bilboraino* |
 | NORANTZ | -rantz | enta an? | *etxerantz* |
-| NORENGATIK | -a(ren)gatik / -engatik | por causa de qui/qué? | *euriagatik* |
+| NORENGATIK | -a(ren)gatik / -engatik | por causa de quí/qué? | *euriagatik* |
 | NONGO | -ko | d'an (atributo)? | *Donostiako* |
 | NOIZKO | -ko / -go | de cuan? | *gaurko, atzoko, oraingo* |
 
@@ -202,26 +202,26 @@ Ya viés *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un puesto u un
 
 ## Repaso visual: a rosa de l'A2
 
-Agora ya maneyas toz os casos basicos:
+Agora ya manullas toz os casos basicos:
 
 | Caso | Pregunta | Sufixo | Eixemplo (etxe) |
 |---|---|---|---|
-| NOR | qui? | -a | *etxea* |
-| NORK | qui fa? | -ak | *etxeak* (subchecto) |
-| NORI | a qui? | -ari | *etxeari* |
+| NOR | quí? | -a | *etxea* |
+| NORK | quí fa? | -ak | *etxeak* (subchecto) |
+| NORI | a quí? | -ari | *etxeari* |
 | NON | an? | -an | *etxean* |
 | NORA | t'an? | -ra | *etxera* |
 | NONDIK | d'an? | -tik | *etxetik* |
-| NOREKIN | con qui? | -arekin | *etxearekin* |
-| NOREN | de qui? | -aren | *etxearen* |
+| NOREKIN | con quí? | -arekin | *etxearekin* |
+| NOREN | de quí? | -aren | *etxearen* |
 | NONGO | d'an (at.)? | -ko | *etxeko* |
-| NORENTZAT | pa qui? | -arentzat | *etxearentzat* |
+| NORENTZAT | pa quí? | -arentzat | *etxearentzat* |
 | NORAINO | dica an? | -raino | *etxeraino* |
 | NORANTZ | enta an? | -rantz | *etxerantz* |
-| NORENGATIK | por qui? | -arengatik | *etxearengatik* |
+| NORENGATIK | por quí? | -arengatik | *etxearengatik* |
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivo (negación) | -rik | *etxerik (ez dago)* |
 
 > **Reto A2:** escribe una frase con cada caso fendo servir o substantivo *herri* (lugar). Veyerás cómo funciona toda a maquinaria d'o basco en una sola parola.
 
-> **Nota pedagochica:** istas declinacions son a "puerta ta B1": si las dominas, ya puez construir frases ricas en información (destín, motivo, atributo, dirección). En B1 s'afondan os usos abstractos y se'n adhiben bellas mas (instrumental con valor causal, partitivo extendiu).
+> **Nota pedagochica:** istas declinacions son a "puerta ta B1": si las dominas, ya puez construir frases ricas en información (destín, motivo, atributo, dirección). En B1 s'afondan os usos abstractos y se'n adhiben bellas más (instrumental con valor causal, partitivo estendiu).

@@ -91,7 +91,7 @@ exercises:
     es: Amb qui vius?
 ---
 
-Aquesta lliçó integra tot el del tema 9: les habitacions, els mobles, les tasques i amb qui vius. L'objectiu és que puguis **descriure casa teva** en frases senzilles, com si t'ho preguntessin a classe o en una conversa informal.
+Aquesta lliçó integra tot el que hem vist al tema 9: les habitacions, els mobles, les tasques i amb qui vius. L'objectiu és que puguis **descriure casa teva** en frases senzilles, com si t'ho preguntessin a classe o en una conversa informal.
 
 ## Les preguntes bàsiques
 

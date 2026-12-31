@@ -116,7 +116,7 @@ exercises:
     es: 去买东西
 ---
 
-**NORA格**（也称作*向格*）表示动作的**目的地**：你要去哪里。中文通常用<strong>“去/到”</strong>来表达（例如“回家”、“去毕尔巴鄂”、“去公园”）。
+**NORA格**（也称作*向格*）表示动作的**目的地**：你要去哪里。中文通常用<strong>“去/到”</strong>来表达（例如“去学校”、“去毕尔巴鄂”、“去公园”）。
 
 ## 提问：Nora?
 
@@ -133,7 +133,7 @@ exercises:
 
 | 地点的结尾 | 规则 | 例子 |
 |---|---|---|
-| -a（原生的，如*eskola*） | + ra | eskola → **eskolara** |
+| -a（词干自带的，如*eskola*） | + ra | eskola → **eskolara** |
 | 非-a的元音结尾（如*Bilbo*, *etxe*） | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | 辅音（如*Madril*, *Gasteiz*） | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
@@ -166,7 +166,7 @@ exercises:
 
 > **规则：** *（动词词根：去掉分词的 -i、-tu、-du 或 -n） + -t(z)era*：*erosi → erostera*，*jan → jatera*，*ikasi → ikastera*，*ikusi → ikustera*，*bisitatu → bisitatzera*。这基本上相当于中文的“去 + 动词”（去买、去吃）。
 
-## 小对话
+## 迷你对话
 
 > — *Nora zoaz, Maialen?* — Maialen，你去哪儿？
 >

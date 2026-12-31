@@ -125,10 +125,10 @@ Euskal Herria 사회생활의 상당 부분은 **taberna**(바)에서 이루어�
 |---|---|
 | *ogia* | 빵 |
 | *gazta* | 치즈 |
-| *urdaiazpikoa* | 하몽 |
+| *urdaiazpikoa* | 하몬 |
 | *tortilla* | 토르티야 (감자 오믈렛) |
 | *patata frijituak* | 감자튀김 |
-| *gozokia* | 단 것 (일반) |
+| *gozokia* | 단것 (일반) |
 | *txokolatea* | 초콜릿 |
 
 ## 정관사 `-a`

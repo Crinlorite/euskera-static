@@ -139,7 +139,7 @@ Fixa't en les dues formes: **lan egin dut** (amb *dut* perquè "treballar" porta
 | zuek (vosaltres) | duzue | *jan **duzue*** (heu menjat) |
 | haiek (ells/elles) | dute | *ikusi **dute*** (han vist) |
 
-## Mini-conversa
+## Miniconversa
 
 > *— Kaixo, Maialen! Zer moduz?*
 >

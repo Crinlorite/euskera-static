@@ -76,20 +76,20 @@ exercises:
     es: مهندس معماري
 ---
 
-A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أنا أستاذ". دابا غادي تهضر على:
+A2 كيحل ليك عالم **الخدمة** كثر من "أنا طالب / أنا أستاذ". دابا غادي تهضر على:
 
 - أنواع الخدمة والأوقات ديالها.
 - المقابلة ديال الخدمة.
-- الـCV والتجربة.
+- الـ CV والتجربة.
 - تدير **وصف للخدمة** اللي عندك ولا اللي بغيتي.
 
 ## المهن — مراجعة موسعة
 
-فـA1 شفنا المهن المعروفين (*medikua, ikaslea, irakaslea, sukaldaria*). فـA2 كتزيد:
+فـ A1 شفنا المهن المعروفين (*medikua, ikaslea, irakaslea, sukaldaria*). فـ A2 كتزيد:
 
 | الدارجة | الباسكية |
 |---|---|
-| صحفي | *kazetaria* |
+| صحافي | *kazetaria* |
 | مبرمج | *programatzailea* |
 | ديزاينر | *diseinatzailea* |
 | مهندس | *ingeniaria* |
@@ -99,7 +99,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | مول شركة | *enpresaria* |
 | تاجر | *merkataria* |
 | شيفور | *gidaria* |
-| بومبيي (رجل المطافئ) | *suhiltzailea* |
+| پومپيي (رجل المطافئ) | *suhiltzailea* |
 | موظف فالدولة | *funtzionarioa* |
 | مساعد | *laguntzailea* |
 | بياع | *saltzailea* |
@@ -116,7 +116,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | الدارجة | الباسكية |
 |---|---|
 | اللي كيهضر الباسكية | *euskalduna* |
-| البطل (اللي عندو الـtxapela) | *txapelduna* |
+| البطل (اللي عندو الـ txapela) | *txapelduna* |
 | مول الكاميو | *kamioiduna* |
 
 ## الهضرة على الخدمة
@@ -127,7 +127,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | خدام فبيرو | *Bulego batean lan egiten dut* |
 | خدام على راسي | *Autonomoa naiz* |
 | ما خدامش (شوماج) | *Langabezian nago* |
-| فـكونجي مرضي | *Bajan nago* |
+| فكونجي مرضي | *Bajan nago* |
 | عندي كونترا دايم | *Kontratu mugagabea daukat* |
 | عندي كونترا مؤقت | *Kontratu mugatua daukat* |
 | خدام بالنوبة | *Txandaka egiten dut lan* |
@@ -139,7 +139,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | الوقت الكامل | *Lanaldi osoa* |
 | نص الوقت | *Lanaldi erdia* |
 | ساعة زايدة | *Aparteko ordua* |
-| نخدم من 9 حتى لـ5 | *Bederatzietatik bostetara lan egin* |
+| نخدم من 9 حتى لـ 5 | *Bederatzietatik bostetara lan egin* |
 | نوبة الصباح / العشية / الليل | *Goizeko / arratsaldeko / gaueko txanda* |
 | العطلة | *Oporrak* |
 | رخصة | *Baimena* |
@@ -167,13 +167,13 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 | عاود ليا شي حاجة عليك | *Konta iezadazu zerbait zuri buruz* |
 | علاش بغيتي هاد المنصب؟ | *Zergatik nahi duzu lanpostu hau?* |
 | شنو هي التجربة ديالك؟ | *Zer esperientzia daukazu?* |
-| كنهضر الباسكية، الإسبانية والنكليزية | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
+| كنهضر الباسكية، الإسبانية والنگليزية | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | واجد من يونيو | *Ekainetik aurrera lanean hasteko moduan nago* |
 | شحال بغيتي فالخلصة؟ | *Zer **soldata** nahi duzu?* |
 
 ## جمل الصلة بـ -**(e)n**
 
-باش توصف الخدمة ديالك بطريقة كتر تفصيل، مزيان تستعمل **جملة الصلة**:
+باش توصف الخدمة ديالك بطريقة كثر تفصيل، مزيان تستعمل **جملة الصلة**:
 
 > **فعل مصرف + -(e)n + اسم**
 
@@ -189,7 +189,7 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (إلا كان ديجا كيسالي بـ -n، ما كنزيدو والو).
 
-> هادي حاجة مهمة فـA2 وكتبان فالوحدة 5 ببزاف ديال الاستعمالات: فالمقابلة (*duzun esperientzia*) وفالتقديم (*ezagutzen dudan jendea*). فـB1 غادي نتعمقو فيها.
+> هادي حاجة مهمة فـ A2 وكتبان فالوحدة 5 ببزاف ديال الاستعمالات: فالمقابلة (*duzun esperientzia*) وفالتقديم (*ezagutzen dudan jendea*). فـ B1 غادي نتعمقو فيها.
 
 ## حوار صغير: lan-elkarrizketa
 
@@ -205,4 +205,4 @@ A2 كيحل ليك عالم **الخدمة** كتر من "أنا طالب / أن
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **ملاحظة ثقافية:** فـEuskal Herria بزاف ديال عروض الخدمة العمومية (Osakidetza، Eusko Jaurlaritza، الجماعات) كيعطيو نقط على معرفة الباسكية بنظام ديال **"perfiles"** (PL1، PL2، PL3، PL4). تعلم الباسكية ماشي غير ثقافة: فبزاف ديال المناصب العمومية كتعطيك أفضلية.
+> **ملاحظة ثقافية:** فـ Euskal Herria بزاف ديال عروض الخدمة العمومية (Osakidetza، Eusko Jaurlaritza، الجماعات) كيعطيو نقط على معرفة الباسكية بنظام ديال **"perfiles"** (PL1، PL2، PL3، PL4). تعلم الباسكية ماشي غير ثقافة: فبزاف ديال المناصب العمومية كتعطيك أفضلية.

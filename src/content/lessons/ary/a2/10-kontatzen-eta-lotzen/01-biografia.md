@@ -90,7 +90,7 @@ exercises:
     es: تقاعد ف 2020
 ---
 
-آخر وحدة ف هاد المستوى — ديال **جمع الخيوط**. غادي نبداو بأكبر امتحان للماضي ديالك: **تحكي حياة كاملة**، ديالك ولا ديال أي واحد. هادا هو التمرين الكلاسيكي ديال امتحان A2، وزيدون أحسن طريقة باش تعرف شي واحد.
+آخر وحدة فهاد المستوى — ديال **جمع الخيوط**. غادي نبداو بأكبر امتحان فالزمن الماضي: **تحكي حياة كاملة**، ديالك ولا ديال أي واحد. هادا هو التمرين الكلاسيكي ديال امتحان A2، وزيدون أحسن طريقة باش تعرف شي واحد.
 
 ## المراحل ديال الحياة
 
@@ -109,11 +109,11 @@ exercises:
 
 ## التواريخ والمراحل
 
-> *1990**ean** jaio nintzen.* — تزاديت ف 1990. (العام + *-ean* إلا الرقم سالا بحرف ساكن ملي تقراه، بحال 1990ean؛ و<em>-an</em> إلا سالا بحرف علة، بحال 1982an؛ وغير *-n* إلا كان أصلا سالا ب *-a*، بحال 2000n و 2011n)
+> *1990**ean** jaio nintzen.* — تزاديت فـ 1990. (العام + *-ean* إلا الرقم سالا بحرف ساكن ملي تقراه، بحال 1990ean؛ و<em>-an</em> إلا سالا بحرف علة، بحال 1982an؛ وغير *-n* إلا كان أصلا سالا بـ *-a*، بحال 2000n و 2011n)
 >
-> ***Gaztaroan** Iruñean bizi izan zen.* — ف الشباب ديالو عاش ف Pamplona.
+> ***Gaztaroan** Iruñean bizi izan zen.* — فالشباب ديالو عاش فـ Pamplona.
 >
-> ***Garai hartan** ez zegoen Internetik.* — ف داك الوقت ماكانش الأنترنيت.
+> ***Garai hartan** ez zegoen Internetik.* — فداك الوقت ما كانش الأنترنيت.
 >
 > ***Urte askoan** irakasle ibili zen.* — بزاف ديال السنين خدمات أستاذة.
 
@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-شوف الفرقة كاملة: *jaio zen / hazi zen* (NOR)، *egin zituen / irakasten zien* (NORK و NORI)، *zeuden / zegoen* (الوصف)… **الماضي ديال A2 كامل ف فقرة وحدة.**
+شوف الفرقة كاملة: *jaio zen / hazi zen* (NOR)، *egin zituen / irakasten zien* (NORK و NORI)، *zeuden / zegoen* (الوصف)… **الماضي ديال A2 كامل ففقرة وحدة.**
 
 ## دابا نوبتك: الهيكل
 
@@ -139,4 +139,4 @@ exercises:
 >
 > ***Noiz hasi zinen** lanean?* — فوقاش بديتي تخدم؟
 >
-> ***Nolakoa zen** zure herria garai hartan?* — كيفاش كانت البلاد ديالك ف داك الوقت؟
+> ***Nolakoa zen** zure herria garai hartan?* — كيفاش كانت البلاد ديالك فداك الوقت؟

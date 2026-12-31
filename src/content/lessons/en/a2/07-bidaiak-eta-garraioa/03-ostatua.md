@@ -115,7 +115,7 @@ You already know how to get there; now it's time to **sleep**. From the hotel to
 
 The grammar point of this lesson is the **destinative case -rako / -(e)tarako** (for): *gau baterako* (for one night), *astebururako* (for the weekend). You saw it in A1 with *norentzat* (for whom); this is its cousin for time and things.
 
-## At the reception
+## At the reception desk
 
 > *— Arratsalde on! **Erreserba bat daukat**, Etxeberriaren izenean.*
 >

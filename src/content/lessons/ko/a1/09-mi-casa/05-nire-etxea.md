@@ -130,7 +130,7 @@ exercises:
 >
 > *Bikotekidearekin bizi naiz. Berak bazkaria prestatzen du, eta nik ontziak garbitzen ditut. Asteburuetan biok elkarrekin egiten ditugu erosketak.*
 
-## 이제 당신 차례: 당신의 집을 묘사해 보세요
+## 이제 여러분 차례: 여러분의 집을 묘사해 보세요
 
 다음 순서에 따라 답하면서 자신만의 문단을 만들어 보세요:
 

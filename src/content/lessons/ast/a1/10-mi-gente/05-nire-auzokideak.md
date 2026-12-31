@@ -93,21 +93,21 @@ exercises:
     es: Siempre ta contentu/a
 ---
 
-Esta lleición integra tolo del tema 10. Equí prautiques daqué concreto y útil: **describir a tres vecinos tuyos** con frases simples pero coneutaes. Ye la prueba de fueu d'A1 — y ye exautamente lo que se trabaya nes primeres presentaciones d'aula.
+Esta lleición integra tolo del tema 10. Equí prautiques daqué concreto y útil: **describir a tres vecinos tuyos** con frases simples pero conectaes. Ye la prueba de fueu d'A1 — y ye exautamente lo que se trabaya nes primeres presentaciones d'aula.
 
-## Estructura tipo (orde recomendáu)
+## Estructura tipu (orde recomendáu)
 
 Pa cada vecín, sigui siempre estes pieces. Si les tienes, la descripción constrúise sola:
 
 1. **Presentación** — *Hau nire bizilaguna da. Bera X-koa da.* (d'ónde ye)
 2. **Edá / estáu civil** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **Oficiu** — *Bera Y da.* o *Y-an lan egiten du.*
-4. **Caráuter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
+4. **Calter** — *Oso jatorra da.* o *Lasaia / Berritsua da.*
 5. **Detalle propiu** — daqué que tu observes: cuándo lu ves, qué fai.
 
 > Nun precises dicir les cinco coses. Con tres yá hai descripción.
 
-## Vocabulariu pal caráuter del vecín
+## Vocabulariu pal calter del vecín
 
 | Eusquera | Asturianu |
 |---|---|
@@ -131,7 +131,7 @@ Pa cada vecín, sigui siempre estes pieces. Si les tienes, la descripción const
 >
 > ***Hirugarrena Hodei eta Maialen dira.*** *Hauek nire ikaskideak ere badira: euskaltegira elkarrekin joaten gara. Hirugarren solairuan bizi dira eta ikasleak dira. Alaiak eta zaratatsuak dira: asteburuetan musika ozen entzuten dute.*
 
-## Agora tu: describe a tres vecinos tuyos
+## Agora tu: describi a tres vecinos tuyos
 
 Sigui esta plantía y completa colos tos datos reales (o inventaos, si quies):
 

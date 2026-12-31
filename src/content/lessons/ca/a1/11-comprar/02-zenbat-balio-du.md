@@ -117,7 +117,7 @@ Hi ha dues estructures freqüents:
 ## Pagar i el canvi
 
 - **Zenbat da dena?** — Quant és tot?
-- **Tori!** — Tingui! (en donar els diners, molt comú)
+- **Tori!** — Té! (en donar els diners, molt comú)
 - **Txartelaz ordain dezaket?** — Puc pagar amb targeta?
 - **Hemen daukazu kanbioa.** — Aquí té el canvi.
 

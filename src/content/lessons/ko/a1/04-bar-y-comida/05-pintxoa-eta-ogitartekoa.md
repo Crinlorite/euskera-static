@@ -131,7 +131,7 @@ exercises:
 >
 > — *Eta zuretzat?* — 너는?
 >
-> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — 나는 치즈 한 접시랑 레드 와인 한 잔 마실게.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — 나는 치즈 한 접시랑 레드 와인 한 잔 할게.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — 나는 정식 하나: 계란, 초리소, 그리고 감자튀김.
 >
@@ -144,4 +144,4 @@ exercises:
 - **Nik gonbidatzen zaitut.** — 내가 살게.
 - **Erdi bana.** — 반반씩 내자. (나눠 내기)
 
-> **문화 노트:** 핀초는 도노스티아, 빌바오, 이루녜아에서 특히 강한 전통입니다. 각 바는 보통 그 집만의 특별 메뉴가 있습니다. **poteo**라는 관습은 이 바에서 저 바로 옮겨 다니며 각 바에서 핀초 하나와 음료 한 잔을 마시는 것으로, 매우 사교적이고 바스크적인 전통입니다.
+> **문화 노트:** 핀초는 도노스티아, 빌바오, 팜플로나에서 특히 강한 전통입니다. 각 바는 보통 그 집만의 특별 메뉴가 있습니다. **poteo**라는 관습은 이 바에서 저 바로 옮겨 다니며 각 바에서 핀초 하나와 음료 한 잔을 마시는 것으로, 매우 사교적이고 바스크적인 전통입니다.

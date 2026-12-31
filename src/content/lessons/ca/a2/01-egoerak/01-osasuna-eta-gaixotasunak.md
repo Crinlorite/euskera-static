@@ -120,7 +120,7 @@ Com a l'A1, els símptomes es construeixen amb *eduki* (tenir):
 | Tinc tos | *Eztula **daukat*** |
 | Tinc refredat | *Katarroa **daukat*** |
 | Tinc grip | *Gripea **daukat*** |
-| Estic marejat/da | *Zorabiatuta nago* |
+| Estic marejat/ada | *Zorabiatuta nago* |
 | Tinc nàusees | *Goragalea **daukat*** |
 
 ## Mal: *mina*

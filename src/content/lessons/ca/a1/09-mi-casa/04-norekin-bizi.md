@@ -66,7 +66,7 @@ exercises:
     - { eu: "nire pisua da", es: "és el meu pis (en propietat)" }
 ---
 
-Una de les preguntes bàsiques per conèixer algú és **Norekin bizi zara?** — «Amb qui vius?». La resposta fa servir el sufix **`-(r)ekin`**, anomenat **sociatiu**, que és el «amb» de companyia en basc.
+Una de les preguntes bàsiques per conèixer algú és **Norekin bizi zara?** — "Amb qui vius?". La resposta fa servir el sufix **`-(r)ekin`**, anomenat **sociatiu**, que és l'"amb" de companyia en basc.
 
 ## El sufix `-rekin`
 
@@ -80,7 +80,7 @@ S'afegeix al substantiu, ja amb el seu article:
 | txakurra (el gos) | **txakurrarekin** | amb el gos |
 | bikotekidea (la parella) | **bikotekidearekin** | amb la parella |
 
-> Amb noms propis i amb *bat* s'afegeix **-(r)ekin** directament, sense article (*-ekin* rere consonant, *-rekin* rere vocal): *Miren + ekin → Mirenekin* (amb Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (amb Ane), *lagun batekin* (amb un amic).
+> Amb noms propis i amb *bat* s'afegeix **-(r)ekin** directament, sense article (*-ekin* rere consonant, *-rekin* rere vocal): *Miren + ekin → Mirenekin* (amb la Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (amb l'Ane), *lagun batekin* (amb un amic).
 
 ## Plural
 
@@ -126,4 +126,4 @@ Si vius sense companyia, no cal fer servir `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Nota:** *bikotekide* és una paraula moderna i neutra, vàlida tant per a parelles casades com no casades, hetero o homosexuals. Per a «marit» i «dona» se segueixen fent servir **senarra** i **emaztea**.
+> **Nota:** *bikotekide* és una paraula moderna i neutra, vàlida tant per a parelles casades com no casades, hetero o homosexuals. Per a "marit" i "dona" se segueixen fent servir **senarra** i **emaztea**.

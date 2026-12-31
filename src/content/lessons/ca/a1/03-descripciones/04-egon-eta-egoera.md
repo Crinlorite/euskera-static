@@ -101,7 +101,7 @@ exercises:
     es: tranquil (ara)
 ---
 
-En basc hi ha dos verbs que reparteixen d'una altra manera el que en català diem amb «ser» i «estar». Ja coneixes **izan** ("ser/estar" per a qualitats). Ara toca **egon**, que es tradueix com a "estar" quan parlem d'**estats passatgers**: com està algú avui, ara mateix, en aquest moment.
+En basc hi ha dos verbs que reparteixen d'una altra manera el que en català diem amb "ser" i "estar". Ja coneixes **izan** ("ser/estar" per a qualitats). Ara toca **egon**, que es tradueix com a "estar" quan parlem d'**estats passatgers**: com està algú avui, ara mateix, en aquest moment.
 
 ## El paradigma d'egon
 

@@ -101,7 +101,7 @@ Az A2 szint megnyitja előtted az utat, hogy arról beszélj, hogy érzed magad 
 
 ## Hogyan mondjuk, hogy "beteg vagyok"
 
-Baszkul több gyakori mód van:
+A baszkban több gyakori mód van:
 
 - **Gaixorik nago.** — Beteg vagyok. (pillanatnyi állapot, az *egon* igével)
 - **Ez nago ondo.** — Nem vagyok jól.
@@ -161,7 +161,7 @@ Egy másik nagyon gyakori forma, főleg ha valami "éppen most" fáj:
 | A kórház | *ospitalea* |
 | Sürgősségi osztály | *larrialdiak* |
 | A háziorvos | *familia-medikua* |
-| Az ápolónő | *erizaina* |
+| Az ápoló | *erizaina* |
 | A gyógyszerész | *botikaria* |
 | A gyógyszertár | *botika* / *farmazia* |
 | Előzetes időpont | *aurretiazko hitzordua* |

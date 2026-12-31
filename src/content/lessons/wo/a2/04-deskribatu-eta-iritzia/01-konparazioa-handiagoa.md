@@ -109,7 +109,7 @@ Méngale mbir yi, benn jëf bu bés bu nekk la: *kii gën a mag kale*, *maa la g
 | Kafe bi gën a seer te bi | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi moo ma gën a gaaw ci daw | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Toftalin:** ci euskera, *baino* nekk na ci ginnaaw li ñuy méngale ak moom te ci kanam melokaan bi, du gannaaw melokaan bi. **X baino Y-agoa** baat ak baat mooy "X, Y gën a".
+> **Toftalin:** ci euskera, *baino* nekk na ci ginnaaw li ñuy méngale ak moom te ci kanamu melokaan bi, du gannaaw melokaan bi. **X baino Y-agoa** baat ak baat mooy "X, Y gën a".
 
 ## Melokaan yu toppul sàrt bi
 
@@ -135,7 +135,7 @@ Bu nga méngale **jëf** walla **dayo**, *gehiago / gutxiago* dox na ni abverb:
 | Gën a néew a jàng bu njëkk | *Lehen **baino gutxiago** ikasten du* |
 | Gën a lekk meeñ lujum | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* ak *gutxiago* nekk nañu **ci ginnaaw** tur bi (*fruta gehiago*), te su amul tur, ci kanam jëf bi (*gehiago ikasten du*); *baino* toog na ci barabam, ci ginnaaw ñaareelu mbir bi (*barazkiak baino*).
+> *Gehiago* ak *gutxiago* nekk nañu **ci ginnaaw** tur bi (*fruta gehiago*), te su amul tur, ci kanamu jëf bi (*gehiago ikasten du*); *baino* toog na ci barabam, ci ginnaaw ñaareelu mbir bi (*barazkiak baino*).
 
 ## Konparatif ak abverb
 
@@ -164,7 +164,7 @@ Walla nga wëlbati konparatif bi:
 
 ## Negasooŋ ak *hain* — "du ni"
 
-Kàddu bu bari lu mu mën:
+Kàddu bu bare lu mu mën:
 
 | Wolof | Euskera |
 |---|---|
@@ -192,4 +192,4 @@ Dencal kàddu bi ni lenn lu booloo:
 
 Te yu toppul sàrt bi: **hobea, okerragoa, gehiago**. Loolu muur na 95% ci méngale yu gën a mag ci A2.
 
-> **Kàddu ci aada:** ci wax bu bés bu nekk, dinga dégg it kàddu yu dëgër: *askoz handiagoa* (gën a mag lool), *pixka bat handiagoa* (gën a mag tuuti), *dezente handiagoa* (gën a mag bu bari). Du A2 bu dëgër rekk, waaye di nañu feeñ ci gépp waxtaan.
+> **Kàddu ci aada:** ci wax bu bés bu nekk, dinga dégg it kàddu yu dëgër: *askoz handiagoa* (gën a mag lool), *pixka bat handiagoa* (gën a mag tuuti), *dezente handiagoa* (gën a mag bu bare). Du A2 bu dëgër rekk, waaye di nañu feeñ ci gépp waxtaan.

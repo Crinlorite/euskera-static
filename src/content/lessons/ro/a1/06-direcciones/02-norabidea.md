@@ -121,7 +121,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 | **Sartu** | sartu | intră |
 | **Irten** | irten | ieși |
 | **Zeharkatu** | zeharkatu | traversează |
-| **Iritsi** / **heldu** | iritsi / heldu | ajunge (…-raino = "până la…") |
+| **Iritsi** / **heldu** | iritsi / heldu | ajungi (…-raino = "până la…") |
 
 > *Jo* înseamnă literal "a lovi", dar se folosește metaforic ca "a te îndrepta spre": **jo ezkerrera** = "fă la stânga".
 
@@ -137,7 +137,7 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 | *gora* | în sus |
 | *behera* | în jos |
 
-> Fii atent: pentru a indica **direcția spre** se folosește sufixul `-ra` (pe care îl vei vedea în detaliu în lecția 03): *ezkerre-ra* (la stânga), *aurre-ra* (înainte), *atze-ra* (înapoi). La fel și pentru *gora*, *behera*.
+> Observă: pentru a indica **direcția spre** se folosește sufixul `-ra` (pe care îl vei vedea în detaliu în lecția 03): *ezkerre-ra* (la stânga), *aurre-ra* (înainte), *atze-ra* (înapoi). La fel și pentru *gora*, *behera*.
 
 ## Locuri de referință tipice
 
@@ -172,4 +172,4 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Da, foarte aproape. Cinci minute pe jos.
 
-> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*) sau, cu *zeharkatu*, obiectul fără sufix (*zebra-bidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.
+> **Sfat:** multe indicații urmează un model fix: imperativ (*jo*, *segi*, *zeharkatu*) + loc cu sufix (*ezkerrera*, *semaforora*) sau, cu *zeharkatu*, complementul direct fără sufix (*zebra-bidea*). Dacă memorezi modelul, poți înlănțui instrucțiuni lungi combinând piese.

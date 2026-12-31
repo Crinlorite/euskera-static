@@ -74,7 +74,7 @@ Il verbo **izan** ("essere/stare") cambia a seconda della persona. Per ora memor
 
 ## "Come va?"
 
-Una volta che ti sei presentato, è naturale chiedere come sta l'altra persona:
+Dopo le presentazioni, è naturale chiedere come sta l'altra persona:
 
 - *Zer moduz?* → Come va?
 - *Ondo, eskerrik asko.* → Bene, grazie.

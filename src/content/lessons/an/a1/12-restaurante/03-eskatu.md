@@ -76,7 +76,7 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimo mas o peix que a carne' }
 ---
 
-Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, decir "pa mí" y amostrar preferencias.
+Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, decir "pa yo" y amostrar preferencias.
 
 ## A pregunta d'o cambrero
 
@@ -109,14 +109,14 @@ Eixemplo completo:
 |---|---|---|
 | **... hartuko dut** | *Legatza hartuko dut* | voi a prener... |
 | **... nahi dut** | *Legatza nahi dut* | quiero... |
-| **Niretzat...** | *Niretzat, legatza* | pa mí... |
+| **Niretzat...** | *Niretzat, legatza* | pa yo... |
 
-`Niretzat` ye muito útil cuan un comensal demanda pa toz: "*Niretzat legatza, eta zuretzat?*" (Pa mí, merluza, ¿y pa tu?).
+`Niretzat` ye muito útil cuan un comensal demanda pa toz: "*Niretzat legatza, eta zuretzat?*" (Pa yo, merluza, ¿y pa tu?).
 
 ## Preferencias
 
-- **Nahiago dut...** — M'estimo mas...
-   - *Nahiago dut arraina haragia baino.* — M'estimo mas o peix que a carne.
+- **Nahiago dut...** — M'estimo más...
+   - *Nahiago dut arraina haragia baino.* — M'estimo más o peix que a carne.
 - **Ez dut ... nahi.** — No quiero...
 - **Ez zait gustatzen.** — No me fa goyo.
 - **... gustatzen zait.** — Me fa goyo...
@@ -141,4 +141,4 @@ Eixemplo completo:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Nota cultural:** en restaurants chicoz ye muito frecuent que un comensal demande pa tot o grupo (*Niretzat legatza eta beretzat haragia* — pa mí merluza y pa él/ella carne). Por ixo *niretzat / zuretzat / beretzat* son palabras de muito proveito dende o primer día.
+> **Nota cultural:** en restaurants chicoz ye muito frecuent que un comensal demande pa tot o grupo (*Niretzat legatza eta beretzat haragia* — pa yo merluza y pa él/ella carne). Por ixo *niretzat / zuretzat / beretzat* son parolas de muito proveito dende o primer día.

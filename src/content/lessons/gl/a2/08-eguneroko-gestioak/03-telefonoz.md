@@ -118,7 +118,7 @@ Falar por teléfono noutro idioma impón — non ves a cara, non hai xestos. Por
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Fíxate: *esan behar diot* (teño que lle dicir), *esango diot* (heille dicir), *deitzeko* (que me chame: os recados que son unha petición van con *-t(z)eko*; os que son unha información, con *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK da unidade 03 mandando no teléfono. Chamar é *deitu* + NORI: *deitu diot* (chameille), *deituko dizut* (chamareite).
+Fíxate: *esan behar diot* (teño que lle dicir), *esango diot* (heille dicir), *deitzeko* (que me chame: os recados que son unha petición van con *-t(z)eko*; os que son unha información, con *-la*, como *bilera bihar dela*) — o NOR-NORI-NORK da unidade 03 mandando no teléfono. Chamar é *deitu* + NORI: *deitu diot* (chameino), *deituko dizut* (chamareite).
 
 ## Problemas técnicos (os clásicos)
 

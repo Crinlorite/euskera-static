@@ -116,7 +116,7 @@ Ultima lezione dell'unità — e la chiusura di un ciclo enorme: con il futuro g
 Due appunti:
 
 1. **Nelle frasi affermative la posizione è fissa**: tra participio e ausiliare. *Joan ohi naiz* ✓ — mai *ohi joan naiz*. In quelle negative va subito dopo *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (di solito non vado).
-2. Con l'**ausiliare al passato** ottieni l'imperfetto che indica un'abitudine passata: *joan ohi nintzen* (ero solito andare). È cugino di primo grado dell'imperfetto che già conosci (*joaten nintzen*) — *ohi* sottolinea l'abitudine.
+2. Con l'**ausiliare al passato** ottieni "ero solito": *joan ohi nintzen* (ero solito andare). È cugino di primo grado dell'imperfetto che già conosci (*joaten nintzen*) — *ohi* sottolinea l'abitudine.
 
 > **E senza "ohi"?** Il presente abituale (*joaten naiz*) esprime già un'abitudine. *Ohi* è un rafforzativo elegante, molto usato nei testi scritti e negli esami. Usalo quando vuoi sembrare più ricercato: *Igandeetan hondartzara joan ohi gara.*
 
@@ -139,7 +139,7 @@ Due appunti:
 | Vado (abitudine) | *joaten naiz* / *joan ohi naiz* | presente abituale |
 | Sto andando | *joaten ari naiz* | presente progressivo |
 | Sono andato (oggi) | *joan naiz* | passato prossimo |
-| Andai (un giorno) | *joan nintzen* | passato remoto |
+| Andai (un giorno) | *joan nintzen* | passato completo |
 | Andavo / ero solito andare | *joaten nintzen* / *joan ohi nintzen* | imperfetto / passato abituale |
 | Andrò | ***joango naiz*** | **futuro** |
 

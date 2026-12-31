@@ -112,7 +112,7 @@ exercises:
 
 > *Etor naiteke?* — 와도 될까요?
 >
-> *Joan zaitezke?* — 가도 되니?
+> *Joan zaitezke?* — 갈 수 있니?
 >
 > *Hori egia izan daiteke.* — 그건 사실일 수 있다.
 

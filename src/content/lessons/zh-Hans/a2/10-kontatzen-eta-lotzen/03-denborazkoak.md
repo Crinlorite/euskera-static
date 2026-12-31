@@ -111,11 +111,11 @@ exercises:
 | *iristen naiz* | *iristen naiz**enean*** — 当我到达时 |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — 当我到达时（过去） |
 | *euria egiten du* | *euria egiten du**enean*** — 当下雨时 |
-| *txikia nintzen* | *txikia nintzen**ean*** — 当我小时候 |
+| *txikia nintzen* | *txikia nintzen**ean*** — 当我小的时候 |
 
 > *Etxera **iristen naizenean**, kafe bat hartzen dut.* — 当我到家时，我会喝杯咖啡。
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — 当我小时候，我们住在村里。
+> ***Txikia nintzenean**, herrian bizi ginen.* — 当我小的时候，我们住在村里。
 >
 > *Deitu **duzunean**, bileran nengoen.* — 你打电话来的时候，我正在开会。
 

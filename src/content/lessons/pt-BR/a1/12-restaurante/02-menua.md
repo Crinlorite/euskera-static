@@ -124,7 +124,7 @@ O garçom costuma perguntar:
 | *postrea* | sobremesa |
 | *edaria* | bebida |
 
-> *Lehen* = primeiro. *Bigarren* = segundo. *Postrea* é um empréstimo claro e se usa da mesma forma.
+> *Lehen* = primeiro. *Bigarren* = segundo. *Postrea* é um empréstimo claro do espanhol (*postre*) e se usa da mesma forma.
 
 ## Lehen platera (típicos)
 

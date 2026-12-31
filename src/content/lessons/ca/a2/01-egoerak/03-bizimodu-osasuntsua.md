@@ -123,7 +123,7 @@ Parlar d'**estil de vida** i **medi ambient** és un bloc clàssic de l'A2: es b
 
 ## Freqüència: *X aldiz*
 
-Per dir «X cops» fas servir la fórmula **número + aldiz**:
+Per dir "X cops" fas servir la fórmula **número + aldiz**:
 
 | Català | Basc |
 |---|---|
@@ -167,7 +167,7 @@ Per dir «X cops» fas servir la fórmula **número + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* — És necessari reduir la contaminació.
 - *Ez dut uste plastikoa ona denik.* — No crec que el plàstic sigui bo.
 
-> Aquestes estructures (*-tzea + adjectiu + da*) són la fórmula de l'A2 per a «és important / convé / és necessari fer X». Les treballarem a fons a la unitat 4.
+> Aquestes estructures (*-tzea + adjectiu + da*) són la fórmula de l'A2 per a "és important / convé / és necessari fer X". Les treballarem a fons a la unitat 4.
 
 ## Vida del barri
 

@@ -109,9 +109,9 @@ Tres maneiras, todas correctas:
 
 > *Eskudiru* = "diñeiro á man" → en efectivo. *Txartel* = tarxeta. *Kanbio* é un préstamo e úsase con normalidade.
 
-## Gorxetas
+## Propinas
 
-En Euskal Herria **a gorxeta non é obrigatoria**. O habitual:
+En Euskal Herria **a propina non é obrigatoria**. O habitual:
 
 - En bares e comidas informais: deixar as moedas soltas do cambio (de 50 céntimos a 1 euro).
 - En restaurantes con conta máis alta: 1-2 euros por persoa se che gustou.
@@ -137,4 +137,4 @@ En Euskal Herria **a gorxeta non é obrigatoria**. O habitual:
 >
 > — *Zuri! Agur!*
 
-> **Nota cultural:** deixar a moeda do café como pequena gorxeta para o camareiro é un xesto bastante estendido nos bares vascos, sobre todo se quedas un anaco a charlar. Non se espera, pero agradécese.
+> **Nota cultural:** deixar a moeda do café como pequena propina para o camareiro é un xesto bastante estendido nos bares vascos, sobre todo se quedas un anaco a charlar. Non se espera, pero agradécese.

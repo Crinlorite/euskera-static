@@ -142,7 +142,7 @@ Les adjectifs viennent presque toujours par paires d'opposés :
 | *lotsatia* | timide | — |
 | *bikaina* | excellent, super | — |
 
-> Beaucoup de ces adjectifs proviennent d'un nom + suffixe. Par exemple, *langile* vient de *lan* ("travail") ; *beldurti* vient de *beldur* ("peur"). Vous n'avez pas besoin d'apprendre la logique interne au niveau A1, mais cela vous aidera à mémoriser.
+> Beaucoup de ces adjectifs proviennent d'un nom + suffixe. Par exemple, *langile* vient de *lan* ("travail") ; *beldurti* vient de *beldur* ("peur"). Tu n'as pas besoin d'apprendre la logique interne au niveau A1, mais cela t'aidera à mémoriser.
 
 ## Structure : comme pour le physique
 

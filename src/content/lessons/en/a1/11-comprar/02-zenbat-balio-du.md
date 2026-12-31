@@ -105,7 +105,7 @@ There are two common structures:
 - **Kiloa X eurotan dago** — The kilo is X euros.
    - *Kiloa hamar eurotan dago.* → The kilo is 10 euros.
 
-> *Eurotan* is "in euros" (inessive); *euroan* is also used: *Kiloa hamar euroan dago*. In daily speech, it's also very common to just hear "*Hamar euro*" without a verb, just like in English.
+> *Eurotan* is "in euros" (locative); *euroan* is also used: *Kiloa hamar euroan dago*. In daily speech, it's also very common to just hear "*Hamar euro*" without a verb, just like in English.
 
 ## If you find it expensive or cheap
 

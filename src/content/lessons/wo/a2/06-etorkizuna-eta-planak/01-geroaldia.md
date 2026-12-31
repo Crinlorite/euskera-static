@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (dina jeex)
 ---
 
-Ba tay xam nga wax prezan ak pase. Unite bii ubbi na bunt bu ñetteel: **futir** (*geroaldia*). Xibaar bu baax: bu nga moom **partisip** (participe) yi (moom nga leen dale ko A1!), futir bi nekk na kadóo — dañu koy tabax **ci partisip**, te amul anam yu bees ci **jëf ju taxaw** (auxiliaire).
+Ba tey xam nga wax prezan ak pase. Unite bii ubbi na bunt bu ñetteel: **futir** (*geroaldia*). Xibaar bu baax: bu nga moom **partisip** (participe) yi (moom nga leen dale ko ci A1!), futir bi nekk na kado — dañu koy tabax **ci partisip**, te amul anam yu bees ci **jëf ju taxaw** (auxiliaire).
 
 ## Kàddu bi
 
@@ -123,9 +123,9 @@ Ba tay xam nga wax prezan ak pase. Unite bii ubbi na bunt bu ñetteel: **futir**
 | Partisip jeex na ci… | Sufiks | Misaal |
 |---|---|---|
 | **-n** | **-go** (n bi des na) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
-| woyel walla konsonan (li ci des) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
+| vokàl walla konsonan (li ci des) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci wàllu -go). Batua itam la bu baax (ndomb 85 bu Euskaltzaindia); ci kurs bii **-go** lañu jëfandikoo, melo bu gën a yaatu.
+> **Kàddu ci làkk bu gox:** ci Navarra ak Iparralde dinga dégg *eginen, joanen* (-en ci palaasu -go). Batua itam la bu baax (yoon 85 bu Euskaltzaindia); ci kurs bii **-go** lañu jëfandikoo, melo bu gën a yaatu.
 
 ## Ñett yu mag: izan, ukan, egon
 

@@ -112,7 +112,7 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 | *Ona da.* (Sie/Er ist ein guter Mensch) | *Ondo dago.* (Es geht ihr/ihm gut) |
 | *Gaixotia da.* (Sie/Er ist kränklich) | *Gaixorik dago.* (Sie/Er ist krank) |
 
-> Achtung: **alaia** und **pozik** werden beide mit "fröhlich/zufrieden" übersetzt, sind aber nicht austauschbar. *Alaia* beschreibt den Charakter; *pozik* die momentane Stimmung.
+> Achtung: **alaia** und **pozik** werden beide mit „fröhlich/zufrieden“ übersetzt, sind aber nicht austauschbar. *Alaia* beschreibt den Charakter; *pozik* die momentane Stimmung.
 
 ## Tricks, um es richtig zu machen
 
@@ -131,4 +131,4 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 - **Nolakoa zara?** → beschreibe deinen Charakter / dein Aussehen (Verwendung von *izan*).
 - **Nola zaude?** oder **Zer moduz?** → erzähle, wie es dir heute geht (Verwendung von *egon*).
 
-> **Hinweis:** Im Deutschen ändert sich das Wort "nervös" nicht, egal ob man sagt "ich bin nervös" (Charakter) oder "ich bin nervös" (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* — das klappt immer.
+> **Hinweis:** Im Deutschen ändert sich das Wort „nervös“ nicht, egal ob man sagt „ich bin nervös“ (Charakter) oder „ich bin nervös“ (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* — das klappt immer.

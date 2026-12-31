@@ -90,11 +90,11 @@ exercises:
     es: Se chubiló en 2020
 ---
 
-Zaguera unidat d'o livel — la de **ligar cabos**. Prencipiamos con a preba reina d'o tuyo pasau: **contar una vida entera**, a tuya u la de cualsiquiera. Ye O exercicio clasico d'examen A2 y, de paso, a millor traza de conoixer a belún.
+Zaguera unidat d'o ran — a de **ligar cabos**. Prencipiamos con a preba reina d'o tuyo pasau: **contar una vida entera**, a tuya u a de cualsiquiera. Ye O exercicio clasico d'examen A2 y, de paso, a millor traza de conoixer a belún.
 
 ## As fitas d'una vida
 
-| Aragonés | Eusquera |
+| Aragonés | Basco |
 |---|---|
 | Naixer | *jaio* (jaio nintzen/zen) |
 | Creixer | *hazi* |

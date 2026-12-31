@@ -146,7 +146,7 @@ At first glance, *oinez* seems like a special case ("with foot"), but it's actua
 
 ## Final review of the NORA / NONDIK / NOLA block
 
-| Question | Suffix | Sample Question | Sample Answer |
+| Question | Suffix | Sample question | Sample answer |
 |---|---|---|---|
 | **Nora?** | -ra | Where to? | *Bilbo**ra** noa.* |
 | **Nondik?** | -tik | From where? | *Bilbo**tik** nator.* |

@@ -74,7 +74,7 @@ exercises:
     es: gën a baax lool
 ---
 
-Njàng bii mottali na méngale yi ak yeneen ñaari cér:
+Njàng bii mottali na méngale yi ak yeneen ñaari cër:
 
 1. **Ëpp ak néew** (-egi, gehiegi, gutxiegi).
 2. **Konparatif (comparatif) bu di yokk** (di gën a / di gën a néew: *gero eta...*).
@@ -163,13 +163,13 @@ Ngir leeral méngale yi:
 |---|---|---|
 | Tuuti | *pixka bat* | *Pixka bat handiagoa* (gën a mag tuuti) |
 | Lenn | *zerbait / zertxobait* | *Zertxobait txikiagoa* (gën a tuuti tuuti) |
-| Bu bari | *dezente* | *Dezente hobea* (gën a baax bu bari) |
+| Bu bare | *dezente* | *Dezente hobea* (gën a baax bu bare) |
 | Bu bare | *askoz* | *Askoz hobea* (gën a baax lool) |
 | Bu bare lool | *askoz ere* | *Askoz ere hobea* (gën a baax lool sax) |
 
 > *Etxe hau zurea **baino askoz** handiagoa da.* — Kër gii gën a mag sa kër lool.
 >
-> *Pixka bat goizago etorriko naiz.* — Dinaa ñëw tuuti bu gaaw.
+> *Pixka bat goizago etorriko naiz.* — Dinaa gën a teel a ñëw tuuti.
 
 ## *Hain... ezen* (anam bu kawe) / *hainbeste...*
 

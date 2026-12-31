@@ -80,7 +80,7 @@ Die große baskische Barkultur dreht sich um drei Hauptformate: den **pintxo** (
 
 | Baskisch | Deutsch | Größe |
 |---|---|---|
-| *pintxoa* | Pincho / Tapa | klein, an der Theke |
+| *pintxoa* | Pintxo / Tapa | klein, an der Theke |
 | *ogitartekoa* | belegtes Brot | mittel, im Brot |
 | *plater konbinatua* | kombinierter Teller | komplette Mahlzeit |
 | *errazioa* | Portion | zum Teilen |
@@ -106,7 +106,7 @@ Das sind die häufigsten Füllungen, die du auf einer Tafel in einer Bar sehen w
 
 Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was es enthält) steht davor.
 
-- *Tortilla **pintxo bat**, mesedez.* — Einen Tortilla-Pincho, bitte.
+- *Tortilla **pintxo bat**, mesedez.* — Einen Tortilla-Pintxo, bitte.
 - *Gazta **ogitartekoa**, mesedez.* — Ein belegtes Brot mit Käse, bitte.
 - *Txistor **errazio bat** hartuko dugu.* — Wir nehmen eine Portion Txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Ein gemischtes belegtes Brot, bitte.
@@ -121,19 +121,19 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - **hotza** — kalt / **beroa** — heiß:
   - *Ogitarteko beroa* — warmes belegtes Brot (vom Grill)
 - **eta...** — und... (um hinzuzufügen):
-  - *Tortilla pintxoa **eta** ardo beltz bat* — ein Tortilla-Pincho und ein Rotwein
+  - *Tortilla pintxoa **eta** ardo beltz bat* — ein Tortilla-Pintxo und ein Rotwein
 
 ## Am Tisch mit Freunden
 
 > — *Zer hartuko dugu?* — Was nehmen wir?
 >
-> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pincho und ein Zurito.
+> — *Niretzat tortilla pintxoa eta zurito bat.* — Für mich einen Tortilla-Pintxo und ein Zurito.
 >
 > — *Eta zuretzat?* — Und für dich?
 >
 > — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Ich nehme eine Portion Käse und einen Rotwein.
 >
-> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Ich, einen kombinierten Teller: Eier, Chorizo und Pommes frites.
+> — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Ich einen kombinierten Teller: Eier, Chorizo und Pommes frites.
 >
 > — *Bale, hiru eskaera dira.* — Okay, das sind drei Bestellungen.
 
@@ -144,4 +144,4 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - **Nik gonbidatzen zaitut.** — Ich lade dich ein.
 - **Erdi bana.** — Halbe-halbe, jeder die Hälfte. (teilen)
 
-> **Kultureller Hinweis:** Pintxos sind eine besonders starke Tradition in Donostia, Bilbao und Iruñea. Jede Bar hat normalerweise eine Spezialität des Hauses. Der Brauch des **poteo** besteht darin, von Bar zu Bar zu ziehen und in jeder einen Pintxo und ein Getränk zu sich zu nehmen – eine sehr soziale und sehr baskische Tradition.
+> **Kultureller Hinweis:** Pintxos sind eine besonders starke Tradition in Donostia, Bilbao und Pamplona. Jede Bar hat normalerweise eine Spezialität des Hauses. Der Brauch des **poteo** besteht darin, von Bar zu Bar zu ziehen und in jeder einen Pintxo und ein Getränk zu sich zu nehmen – eine sehr soziale und sehr baskische Tradition.

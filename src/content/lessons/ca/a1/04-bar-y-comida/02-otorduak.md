@@ -119,9 +119,9 @@ Cada àpat del dia té el seu nom en basc, i conèixer-los t'ajudarà a parlar d
 
 Per dir "tinc gana" / "tinc set" en basc, el més senzill és fer servir el verb **izan** ("ser"), no "tenir" (també sentiràs *gosea dut*, "tinc gana"):
 
-- **Gose naiz.** — Tinc gana. (literal: "soc afamat/da")
-- **Egarri naiz.** — Tinc set. (literal: "soc assedegat/da")
-- **Maialen gose da.** — Maialen té gana.
+- **Gose naiz.** — Tinc gana. (literal: "soc afamat/ada")
+- **Egarri naiz.** — Tinc set. (literal: "soc assedegat/ada")
+- **Maialen gose da.** — La Maialen té gana.
 - **Gu egarri gara.** — Nosaltres tenim set.
 
 > Aquesta construcció et pot sorprendre. En basc, les sensacions físiques com la gana, la set o la son s'expressen sovint amb *gose / egarri* + *izan*, com si fossin un estat de ser. També ho veuràs amb *logura naiz* (tinc son). Compte: "tinc fred" no segueix aquest patró — es diu *hotzak nago*, amb *egon*.

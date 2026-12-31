@@ -93,7 +93,7 @@ exercises:
     es: Este mereu bucuros/bucuroasă
 ---
 
-Această lecție integrează totul din tema 10. Aici exersezi ceva concret și util: **să descrii trei dintre vecinii tăi** cu propoziții simple, dar conectate. Este testul de foc pentru nivelul A1 — și este exact ceea ce se lucrează la primele prezentări în clasă.
+Această lecție integrează totul din tema 10. Aici exersezi ceva concret și util: **să descrii trei dintre vecinii tăi** cu propoziții simple, dar conectate. Este proba de foc pentru nivelul A1 — și este exact ceea ce se lucrează la primele prezentări în clasă.
 
 ## Structură tip (ordine recomandată)
 

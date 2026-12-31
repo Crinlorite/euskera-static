@@ -98,7 +98,7 @@ Pa os minutos en basco bi ha tres construccions que dominan cuasi tot: **eta erd
 
 ## "Y meya" — o caso especial
 
-A diferencia d'a resta, con "y meya" o plural no va en a hora sino en a parola "meya": o numero se queda sin *-ak* y ye *erdiak* la que leva o plural. O verbo sigue en plural (*dira*), tamién a la una y meya:
+A diferencia d'a resta, con "y meya" o plural no va en a hora sino en a parola "meya": o numero se queda sin *-ak* y ye *erdiak* a que leva o plural. O verbo sigue en plural (*dira*), tamién a la una y meya:
 
 | Hora | Basco |
 |---|---|
@@ -109,7 +109,7 @@ A diferencia d'a resta, con "y meya" o plural no va en a hora sino en a parola "
 | 5:30 | **Bost eta erdiak dira** |
 | 7:30 | **Zazpi eta erdiak dira** |
 
-> Para cuenta: con *eta erdiak* o numero va **sin o -ak** (*bost eta erdiak*, no *bostak eta erdiak*), porque nomás *erdiak* leva o plural. Con a una y as dos, igual: *ordu bat eta erdiak*, *ordu bi eta erdiak* (no *ordu bata…* ni *ordu biak…*). Ye a forma d'o batua; en Iparralde sentirás o plural en os dos puestos (*bost orenak eta erdiak*, *bostak eta erdiak*).
+> Para cuenta: con *eta erdiak* o numero va **sin o -ak** (*bost eta erdiak*, no *bostak eta erdiak*), porque nomás *erdiak* leva o plural. Con la una y as dos, igual: *ordu bat eta erdiak*, *ordu bi eta erdiak* (no *ordu bata…* ni *ordu biak…*). Ye a forma d'o batua; en Iparralde sentirás o plural en os dos puestos (*bost orenak eta erdiak*, *bostak eta erdiak*).
 
 ## "Y cuarto" y minutos pasaus
 
@@ -138,7 +138,7 @@ A partir d'a meya enta devant, charramos en función d'a hora siguient con a par
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Pa qui charra aragonés, lo mas raro ye que **gutxi** vaiga **dezaga** d'o numero, no devant. *Bederatziak laurden gutxi* literalment ye "as nueu cuarto menos".
+> Pa qui charra aragonés, lo más raro ye que **gutxi** vaiga **dezaga** d'o numero, no devant. *Bederatziak laurden gutxi* literalment ye "as nueu cuarto menos".
 
 ## Tabla resumen
 

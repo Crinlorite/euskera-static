@@ -131,7 +131,7 @@ Por telefono u presencial, bi ha un guión cuasi fixo:
 >
 > — *Erreserba bat egin nahi dut, bihar gauerako.* — Quiero fer una reserva, pa manyana por a nueit.
 >
-> — *Zenbat lagunentzat?* — Pa cuantas personas?
+> — *Zenbat lagunentzat?* — Pa cuántas personas?
 >
 > — *Lau lagun izango gara.* — Seremos cuatro personas.
 >
@@ -139,7 +139,7 @@ Por telefono u presencial, bi ha un guión cuasi fixo:
 >
 > — *Bederatziak aldera.* — Enta as nueu.
 >
-> — *Noren izenean?* — A nombre de qui?
+> — *Noren izenean?* — A nombre de quí?
 >
 > — *Mikelen izenean.* — A nombre de Mikel.
 
@@ -150,4 +150,4 @@ Por telefono u presencial, bi ha un guión cuasi fixo:
 - **Hemen daukazue.** — Aquí lo tienen.
 - **Karta nahi duzue?** — Quieren a carta?
 
-> **Nota cultural:** os **elkarteak** u sociedaz gastronomicas son espacios tipicos d'Euskal Herria an do a mincha la prepara y limpia o mesmo grupo de socios. No funcionan como restaurants publicos, pero conviene saber que existen porque sentirás a parola a embute.
+> **Nota cultural:** os **elkarteak** u sociedaz gastronomicas son espacios tipicos d'Euskal Herria an do a comida la prepara y limpia o mesmo grupo de socios. No funcionan como restaurants publicos, pero conviene saber que existen porque sentirás a parola a embute.

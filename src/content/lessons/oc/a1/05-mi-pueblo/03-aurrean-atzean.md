@@ -101,13 +101,13 @@ exercises:
     es: alià
 ---
 
-Un còp sabs díder "ei en X", eth següent pas ei díder **a on exactament**: dessús, dejós, ath costat, darrèr… En basc aguestes posicions se bastissen tostemp damb eth patron **lòc de referéncia + posicion**.
+Un còp sabes díder "ei en X", eth següent pas ei díder **a on exactament**: dessús, dejós, ath costat, darrèr… En basc aguestes posicions se bastissen tostemp damb eth patron **lòc de referéncia + posicion**.
 
 ## Es posicions basiques
 
 | Basc | Aranés |
 |---|---|
-| *aurrean* | davant |
+| *aurrean* | deuant |
 | *atzean* | darrèr |
 | *ondoan* | ath costat |
 | *gainean* | dessús, sus |
@@ -126,7 +126,7 @@ Era formula basica ei **(referéncia)-(r)en + posicion**. Era referéncia pren e
 | Basc | Aranés (literau) |
 |---|---|
 | **mahaiaren gainean** | dessús dera taula (lit. "dera taula, dessús") |
-| **etxearen aurrean** | davant dera casa |
+| **etxearen aurrean** | deuant dera casa |
 | **elizaren atzean** | darrèr dera glèisa |
 | **parkearen ondoan** | ath costat deth parc |
 | **kutxaren barruan** | laguens dera caisha |
@@ -135,12 +135,12 @@ Era formula basica ei **(referéncia)-(r)en + posicion**. Era referéncia pren e
 
 Patron: era referéncia va prumèr, **dempús** era posicion. Ei exactament ath revèrs qu'er aranés.
 
-## Exemples complets
+## Exemples complèts
 
 - **Liburua mahaiaren gainean dago.** — Eth libre ei dessús dera taula.
-- **Katua aulkiaren azpian dago.** — Eth gat ei dejós dera cadira.
+- **Katua aulkiaren azpian dago.** — Eth gat ei dejós dera cagira.
 - **Eliza plazaren erdian dago.** — Era glèisa ei en centre dera plaça.
-- **Botika eskolaren ondoan dago.** — Era farmacia ei ath costat dera escòla.
+- **Botika eskolaren ondoan dago.** — Era farmàcia ei ath costat dera escòla.
 - **Ni Maiteren eta Anaren artean nago.** — Jo sò entre Maite e Ana.
 
 ## Advèrbis de lòc: hemen / hor / han
@@ -149,26 +149,26 @@ Entà senhalar de forma rapida i a tres advèrbis — son **tres distàncies**:
 
 | Basc | Aranés | Quan |
 |---|---|---|
-| *hemen* | ací | près de qui parla |
-| *hor* | aquí | près de qui escote |
-| *han* | alià | luenh des dus |
+| *hemen* | ací | apròp de qui parla |
+| *hor* | aquí | apròp de qui escote |
+| *han* | aquiu delà | luenh des dus |
 
-> Aguesti tres advèrbis se corresponen damb es demostratius *hau / hori / hura* e damb es sues formes locatives longues *honetan / horretan / hartan* ("en aguest / en aqueth [d'aquí] / en aqueth [d'alià]").
+> Aguesti tres advèrbis se corresponen damb es demostratius *hau / hori / hura* e damb es sues formes locatiues longues *honetan / horretan / hartan* ("en aguest / en aqueth [d'aquí] / en aqueth [d'aquiu delà]").
 
 Exemples rapids:
 
 - **Hemen** taberna bat dago. — Ací i a un bar.
 - **Hor** parkea dago. — Aquí ei eth parc.
-- **Han** dago euskaltegia. — Er euskaltegi ei alià.
+- **Han** dago euskaltegia. — Er euskaltegi ei aquiu delà.
 
 ## Mini-conversacion: jogar a amagar
 
-> — *Pilota mahaiaren azpian dago?* — Era pelòta ei dejós dera taula?
+> — *Pilota mahaiaren azpian dago?* — Era pilòta ei dejós dera taula?
 >
-> — *Ez, pilota ez dago mahaiaren azpian.* — Non, era pelòta non ei dejós dera taula.
+> — *Ez, pilota ez dago mahaiaren azpian.* — Non, era pilòta non ei dejós dera taula.
 >
-> — *Aulkiaren atzean dago?* — Ei darrèr dera cadira?
+> — *Aulkiaren atzean dago?* — Ei darrèr dera cagira?
 >
-> — *Bai, hor dago!* — Óc, aquí ei!
+> — *Bai, hor dago!* — Òc, aquí ei!
 
-> **Truc:** totes es posicions pòrten ja eth sufix `-an` incorporat (*aurre-an*, *atze-an*, *azpi-an*…). Non as d'ahíger arren mès.
+> **Truc:** totes es posicions pòrten ja eth sufixe `-an` incorporat (*aurre-an*, *atze-an*, *azpi-an*…). Non as d'ahíger arren mès.

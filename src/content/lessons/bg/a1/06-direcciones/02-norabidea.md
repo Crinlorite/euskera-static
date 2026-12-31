@@ -160,13 +160,13 @@ exercises:
 - **Zeharkatu zebra-bidea.** — Пресечи по пешеходната пътека.
 - **Igo eskailerak eta sartu eraikinean.** — Качи се по стълбите и влез в сградата.
 - **Jaitsi aldapa, eta gero jo eskuinera.** — Слез по нанадолнището и после завий надясно.
-- **Egin atzera; gehiegi joan zara.** — Върни се назад; подминал си.
+- **Egin atzera; gehiegi joan zara.** — Върни се назад; подмина мястото.
 
 ## Как се пита и дава упътване
 
 > — *Barkatu, **non dago** udaletxea?* — Извинете, къде е кметството?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Върви направо до светофара. Там завий надясно и пресечи площада. Кметството е до църквата.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Вървете направо до светофара. Там завийте надясно и пресечете площада. Кметството е до църквата.
 >
 > — *Eta gertu **dago**?* — Близо ли е?
 >

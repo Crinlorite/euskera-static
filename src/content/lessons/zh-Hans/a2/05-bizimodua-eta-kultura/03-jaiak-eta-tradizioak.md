@@ -84,7 +84,7 @@ exercises:
 | 日期 | 节日 | 中文简介 |
 |---|---|---|
 | 6月23日 | *San Joan sua* | 圣胡安篝火 |
-| 12月31日 | *Urtezahar* | 除夕 |
+| 12月31日 | *Urtezahar* | 新年前夜 |
 | 12月24日 | *Olentzero* | 送礼物的烧炭工角色 |
 | 2月/3月 | *Inauteriak / Aratusteak* | 狂欢节 |
 | 2月4日 (前夕) | *Santa Agata*（俗称：*Santa Ageda*） | 挨家挨户唱传统歌曲 |

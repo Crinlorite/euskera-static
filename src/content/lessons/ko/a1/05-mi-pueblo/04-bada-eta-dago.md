@@ -138,13 +138,13 @@ exercises:
 | *Ez dago **kafetegirik**.* | 카페가 없어요. |
 | *Ez dago **komun publikorik**.* | 공중 화장실이 없어요. |
 
-> 접미사 **`-rik`**(자음 뒤에서는 `-ik`)은 "부분격"으로, 의문문과 부정문에서 불특정 명사를 나타냅니다. 다른 동사와 함께 쓰이는 것도 보게 될 것입니다 (*Ez dut anaiarik* — "저는 형제가 없어요").
+> 접미사 **`-rik`**(자음 뒤에서는 `-ik`)은 "부분격"으로, 의문문과 부정문에서 불특정 명사를 나타냅니다. 다른 동사와 함께 쓰이는 것도 보게 될 것입니다 (*Ez dut anaiarik* — "저는 남자 형제가 없어요").
 
 ## 존재한다는 것을 알게 된 후 — 위치 묻기
 
 존재한다는 것을 확인했다면, 자연스럽게 **어디에 있는지** 묻게 됩니다. 이때는 이전 과의 패턴으로 바뀝니다:
 
-> — *Ba al dago kutxazain automatikorik herrian?* — 마을에 현금 인출기가 있나요?
+> — *Ba al dago kutxazain automatikorik herrian?* — 마을에 현금 자동 입출금기가 있나요?
 >
 > — *Bai, badago.* — 네, 있어요.
 >

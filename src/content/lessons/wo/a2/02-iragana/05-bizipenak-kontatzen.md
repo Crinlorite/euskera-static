@@ -105,9 +105,9 @@ Nettali bu bare ci pase dafay boole jamono yu wuute ci seen liggéey:
 
 | Liggéey | Jamono | Misaal |
 |---|---|---|
-| Nataal bu jamono ak bér | pase bu jeexul | *Garai hartan Bilbon **bizi ginen*** |
+| Nataal bu jamono ak barab | pase bu jeexul | *Garai hartan Bilbon **bizi ginen*** |
 | Naka mu nekke | pase bu jeexul | *Iluna **zen** kalea* |
-| Lan la am (benn yoon) | burutua | *Bat-batean atea **jo zuten*** |
+| Lan moo am (benn yoon) | burutua | *Bat-batean atea **jo zuten*** |
 | Jëf bu ci yoon | ari nintzen / bu sintetik | *Afaria **prestatzen ari nintzen*** |
 | Li ci topp | burutua | *Eta gauza guztiak **gertatu ziren*** |
 

@@ -110,7 +110,7 @@ Pa preguntar **an ye…?** femos servir:
 
 - **Non dago …?** — An ye + (subchecto singular)?
 - **Non daude …?** — An son + (subchecto plural)?
-- **Non zaude?** — An yes (tú)?
+- **Non zaude?** — An yes (tu)?
 - **Non nago?** — An soi?
 
 O verbo ye **egon** ("estar"), que ya viés en os saludos. Recuerda as formas:
@@ -134,7 +134,7 @@ Pa decir **an ye** bella cosa, adhibe o sufixo **`-(e)an`** a o puesto:
 | Vocal sin -a final (*mendi*, *kale-*, *Bilbo*) | + an (nombres comuns) / + n (nombres propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonant (*Madril*, *lur*) | + en (nombres propios) / + ean (nombres comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
-> Aviso pa parolas como *kale* (carrera): cuan levan l'articlo *kalea* ("a carrera"), se quita a `-a` de l'articlo antes d'adhibir o sufixo: *kalea* → *kale-an* = **kalean** ("en a carrera").
+> Aviso pa parolas como *kale* (carrera): cuan levan l'articlo *kalea* ("a carrera"), se quita a `-a` de l'articlo antis d'adhibir o sufixo: *kalea* → *kale-an* = **kalean** ("en a carrera").
 
 ## Eixemplos completos
 

@@ -103,7 +103,7 @@ exercises:
 2. **나이 / 결혼 여부** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
 3. **직업** — *Bera Y da.* 또는 *Y-an lan egiten du.*
 4. **성격** — *Oso jatorra da.* 또는 *Lasaia / Berritsua da.*
-5. **개인적인 세부 사항** — 당신이 관찰한 것: 언제 보는지, 무엇을 하는지.
+5. **개인적인 세부 사항** — 여러분이 관찰한 것: 언제 보는지, 무엇을 하는지.
 
 > 다섯 가지를 모두 말할 필요는 없습니다. 세 가지만으로도 충분히 묘사할 수 있습니다.
 
@@ -131,7 +131,7 @@ exercises:
 >
 > ***Hirugarrena Hodei eta Maialen dira.*** *Hauek nire ikaskideak ere badira: euskaltegira elkarrekin joaten gara. Hirugarren solairuan bizi dira eta ikasleak dira. Alaiak eta zaratatsuak dira: asteburuetan musika ozen entzuten dute.*
 
-## 이제 당신 차례: 당신의 이웃 세 명을 묘사해 보세요
+## 이제 여러분 차례: 여러분의 이웃 세 명을 묘사해 보세요
 
 이 템플릿에 따라 실제 정보(또는 원한다면 가상의 정보)로 완성해 보세요:
 
@@ -158,4 +158,4 @@ exercises:
 
 > 예: *Bera lasaia da, **baina** asteburuetan zaratatsua bihurtzen da. **Adibidez**, ostiraletan musika entzuten du gauean.*
 
-> **마지막 조언:** 이웃에 대한 첫 묘사는 완벽하지 않을 것입니다. 중요한 것은 듣는 사람이 **누구인지**, **무엇을 하는지**, 그리고 **당신이 그를 어떻게 보는지** 이해하는 것입니다. 이 기초 위에서 연습을 통해 문법 교정은 자연스럽게 이루어질 것입니다.
+> **마지막 조언:** 이웃에 대한 첫 묘사는 완벽하지 않을 것입니다. 중요한 것은 듣는 사람이 **누구인지**, **무엇을 하는지**, 그리고 **여러분이 그를 어떻게 보는지** 이해하는 것입니다. 이 기초 위에서 연습을 통해 문법 교정은 자연스럽게 이루어질 것입니다.

@@ -113,7 +113,7 @@ exercises:
     es: baxar
 ---
 
-Tres verbos básicos van apaecer tol tiempu: **joan** (dir), **etorri** (venir) ya **ibili** (andar, "movese d'un llau pa otru"). Los tres tienen formes **sintétiques** (ensin auxiliar) que s'usen muncho en presente — y convien deprendeles como bloque.
+Tres verbos básicos van apaecer tol tiempu: **joan** (dir), **etorri** (venir) ya **ibili** (andar, "movese d'un llau pa otru"). Los tres tienen formes **sintétiques** (ensin auxiliar) que s'usen muncho en presente — y convién deprendeles como bloque.
 
 ## Joan — dir
 

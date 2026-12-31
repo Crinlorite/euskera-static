@@ -104,7 +104,7 @@ exercises:
 | واش Ane كاينة؟ | *Ane dago?* |
 | أنا Mikel | *Mikel naiz* |
 | دقيقة، دابا تجي | *Une batez, orain jarriko da* |
-| ماكايناش دابا | *Orain ez dago* |
+| ما كايناش دابا | *Orain ez dago* |
 
 ## ملي ما تقدرش تجي
 
@@ -131,11 +131,11 @@ exercises:
 | تقطعات | *Deia moztu da* |
 | نمرة غالطة | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — سمح ليا، ما كيتسمعش مزيان. أنا فالسانسور — نعيط ليك من بعد!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — سمح ليا، ما كيتسمعش مزيان. أنا فالأسانسور — نعيط ليك من بعد!
 
 ## الميساجات (gaur egungo bizitza)
 
-> ***Mezu bat bidali dizut** WhatsAppez.* — صيفطت ليك ميساج فWhatsApp.
+> ***Mezu bat bidali dizut** WhatsAppez.* — صيفطت ليك ميساج فـ WhatsApp.
 >
 > ***Audioa entzun duzu**?* — واش سمعتي الأوديو؟
 >

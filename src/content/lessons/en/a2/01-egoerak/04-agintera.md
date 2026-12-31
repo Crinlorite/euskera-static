@@ -135,7 +135,7 @@ When you give a command with a double object ("give me this", "tell him that"), 
 | Give us | *Emaguzu* |
 | Give me (plural you) | *Emadazue* |
 
-These forms are long to learn; at A2 level, it's enough to know **emadazu / esadazu / emaiozu / esaiozu** and understand that they come from the verbs *eman* / *esan*.
+These forms take time to learn; at A2 level, it's enough to know **emadazu / esadazu / emaiozu / esaiozu** and understand that they come from the verbs *eman* / *esan*.
 
 ## "Please" and softeners
 

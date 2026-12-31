@@ -83,7 +83,7 @@ A2 ubbi na la àdduna bu **liggéey**, gannaaw "ndongo laa / jàngalekat laa". L
 - Kurikulum ak esperiyaas.
 - **Melal liggéey** bi nga am walla bi nga bëgg.
 
-## Metiye — seetati bu yaatu
+## Métiye — seetati bu yaatu
 
 A1 jàppoon na yi ñu gën a xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci A2 dinga ci yokk:
 
@@ -107,11 +107,11 @@ A1 jàppoon na yi ñu gën a xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci
 | Plombiyee | *iturgina* |
 | Elektrisiyeŋ | *elektrikaria* |
 
-> **Pexe:** metiye yu bare jeex nañu ci **-le**, **-tzaile** walla **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ay **sufiks** (suffixe) yu jur baat yu bare lañu.
+> **Pexe:** métiye yu bare jeex nañu ci **-le**, **-tzaile** walla **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Ay **sufiks** (suffixe) yu jur baat yu bare lañu.
 
 ## Sufiks -**dun** ("ku am")
 
-Fàttalikul sufiks bii ci A1 — jur na metiye:
+Fàttalikul sufiks bii ci A1 — jur na métiye:
 
 | Wolof | Euskera |
 |---|---|
@@ -127,7 +127,7 @@ Fàttalikul sufiks bii ci A1 — jur na metiye:
 | Ci biro laay liggéeye | *Bulego batean lan egiten dut* |
 | Sama bopp laay liggéeyal | *Autonomoa naiz* |
 | Amuma liggéey | *Langabezian nago* |
-| Maa ngi ci kongé feebar | *Bajan nago* |
+| Maa ngi ci konje feebar | *Bajan nago* |
 | Am naa kontra bu amul àpp | *Kontratu mugagabea daukat* |
 | Am naa kontra bu am àpp | *Kontratu mugatua daukat* |
 | Ci ay tuur laay liggéeye | *Txandaka egiten dut lan* |

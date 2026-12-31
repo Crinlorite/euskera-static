@@ -91,7 +91,7 @@ exercises:
     es: Staraj się zachować spokój
 ---
 
-Ta lekcja łączy trzy tematy z tego rozdziału: udzielamy **rad**, zakazów i zaleceń dotyczących zdrowego trybu życia. Nauczysz się **trybu rozkazującego przeczącego** i kilku bardzo przydatnych formuł na poziomie A2, aby wyrażać opinie o tym, co warto robić.
+Ta lekcja łączy trzy tematy z tego rozdziału: udzielamy **rad** oraz podajemy zakazy i zalecenia dotyczące zdrowego trybu życia. Nauczysz się **trybu rozkazującego przeczącego** i kilku bardzo przydatnych formuł na poziomie A2, aby wyrażać opinie o tym, co warto robić.
 
 ## Tryb rozkazujący przeczący: *ez* + imiesłów
 

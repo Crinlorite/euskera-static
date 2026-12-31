@@ -101,7 +101,7 @@ Antes de falar sobre planos e agenda, vamos revisar os dias da semana e aprender
 | Basco | Português | Dica |
 |---|---|---|
 | *astelehena* | segunda-feira | aste + lehen = "primeiro dia da semana" |
-| *asteartea* | terça-feira | aste + arte = "entre semana" |
+| *asteartea* | terça-feira | aste + arte = "meio da semana" |
 | *asteazkena* | quarta-feira | aste + azken = "último dia da semana de trabalho" (hist.) |
 | *osteguna* | quinta-feira | egun = dia |
 | *ostirala* | sexta-feira | compartilha a raiz *ortzi/osti-* (céu) com *osteguna* |
@@ -152,7 +152,7 @@ Para frequência regular:
 `Asteburua` (fim de semana) é uma palavra muito útil:
 
 - *Asteburuan zer egingo duzu?* — O que você vai fazer no fim de semana?
-- *Asteburu honetan mendira joango naiz.* — Neste fim de semana, irei à montanha.
+- *Asteburu honetan mendira joango naiz.* — Neste fim de semana, irei ao monte.
 - *Asteburu pasa egitea gustatzen zait.* — Gosto de fazer viagens de fim de semana.
 
 > **Nota cultural:** junto com *igandea*, você verá frequentemente *jaieguna* (feriado): a fórmula *igandeak eta jaiegunak* é típica em horários de ônibus, comércios e avisos da prefeitura.

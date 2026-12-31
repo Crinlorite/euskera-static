@@ -165,7 +165,7 @@ exercises:
 - **oso** alaia → とても陽気な
 - **nahiko** isila → かなり無口な
 - **ez** oso urduria → あまり神経質ではない
-- **ez** zara batere alferra → 君は全く怠け者ではない (*batere* は否定を強調します)
+- **ez** zara batere alferra → あなたは全く怠け者ではない (*batere* は否定を強調します)
 
 ## 全文例
 

@@ -95,7 +95,7 @@ exercises:
 
 否定するには、動詞の前に**ez**を置きます：
 
-- *Ni ez naiz Egoitz.* — 私はEgoitzではありません。
+- *Ni ez naiz Egoitz.* — 私はエゴイツではありません。
 - *Hau ez da nire kalea.* — これは私の通りではありません。
 - *Gu ez gara ikasleak.* — 私たちは学生ではありません。
 

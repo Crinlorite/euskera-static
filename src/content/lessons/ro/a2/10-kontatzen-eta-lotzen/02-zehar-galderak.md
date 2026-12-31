@@ -140,7 +140,7 @@ Acest ultim *ea…!* de sine stătător este bască pur vorbită: dorință + su
 | Știi dacă…? | *Badakizu … -(e)n?* |
 | Întreabă-l dacă… | *Galdetu (iezaiozu) ea … -(e)n* |
 | Nu-mi amintesc dacă… | *Ez naiz gogoratzen … -(e)n* |
-| Nu sunt sigur dacă… | *Ez nago ziur … -(e)n* |
+| Nu sunt sigur/ă dacă… | *Ez nago ziur … -(e)n* |
 
 ## În acțiune
 
@@ -160,4 +160,4 @@ Nu confunda întrebarea indirectă cu afirmația indirectă (unitatea 04):
 >
 > *Galdetu dit **ea** etorriko **den**.* — M-a întrebat **dacă** va veni. (întrebare → **-n**)
 
-**Că = -la · Dacă = (ea) -n.** Cu acest pont, lecția este ca și câștigată.
+**Că = -la · Dacă = (ea) -n.** Cu această fițuică, lecția este ca și câștigată.

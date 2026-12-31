@@ -101,7 +101,7 @@ Cada refeição do dia tem seu nome em basco, e conhecê-los ajudará você a fa
 | *askaria* | lanche da tarde | tarde |
 | *afaria* | jantar | noite |
 
-> **Hamaiketakoa** literalmente é "o das onze" (*hamaika* = onze). É a pausa típica basca no meio da manhã: um *pintxo*, um café ou um *zurito* com alguma coisa. Não é um café da manhã reforçado nem um almoço; é algo intermediário que se faz na rua, na taverna, com colegas de trabalho ou com a turma.
+> **Hamaiketakoa** literalmente é "o das onze" (*hamaika* = onze). É a pausa típica basca no meio da manhã: um *pintxo*, um café ou um *zurito* com alguma coisa. Não é um café da manhã reforçado nem um almoço; é algo intermediário que se faz na rua, no bar, com colegas de trabalho ou com a turma.
 
 ## Verbos: jan, edan e os específicos
 

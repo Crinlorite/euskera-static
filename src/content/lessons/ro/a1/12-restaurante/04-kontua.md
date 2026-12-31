@@ -120,7 +120,7 @@ Trei moduri, toate corecte:
 ## Cum să îți iei la revedere
 
 - **Eskerrik asko, oso goxo zegoen!** — Mulțumesc mult, a fost foarte bun!
-- **Zuri! Agur!** — Ție! La revedere!
+- **Zuri! Agur!** — Eu îți mulțumesc! La revedere!
 - **Hurrengora arte!** — Pe data viitoare!
 
 ## Mini-secvență completă
@@ -137,4 +137,4 @@ Trei moduri, toate corecte:
 >
 > — *Zuri! Agur!*
 
-> **Notă culturală:** a lăsa moneda de la cafea ca un mic bacșiș pentru chelner este un gest destul de răspândit în barurile basce, mai ales dacă rămâi un timp la o discuție. Nu este așteptat, dar este apreciat.
+> **Notă culturală:** a lăsa moneda de la cafea ca un mic bacșiș pentru ospătar este un gest destul de răspândit în barurile basce, mai ales dacă rămâi un timp la o discuție. Nu este așteptat, dar este apreciat.

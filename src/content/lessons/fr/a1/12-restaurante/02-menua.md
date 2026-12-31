@@ -101,14 +101,14 @@ exercises:
     es: carte
 ---
 
-Savoir lire le menu vous ouvre des portes. Dans la plupart des jatetxeak, vous verrez la structure classique en trois parties : entrée, plat principal et dessert.
+Savoir lire le menu t'ouvre des portes. Dans la plupart des jatetxeak, tu verras la structure classique en trois parties : entrée, plat principal et dessert.
 
 ## Les deux options pour manger
 
 | Basque | Français | Quand |
 |---|---|---|
 | *eguneko menua* | menu du jour | prix fixe, options limitées |
-| *karta* | carte | à la carte, vous choisissez librement |
+| *karta* | carte | à la carte, tu choisis librement |
 
 Le serveur demande généralement :
 
@@ -124,7 +124,7 @@ Le serveur demande généralement :
 | *postrea* | dessert |
 | *edaria* | boisson |
 
-> *Lehen* = premier. *Bigarren* = deuxième. *Postrea* est un emprunt évident et s'utilise de la même manière.
+> *Lehen* = premier. *Bigarren* = deuxième. *Postrea* est un emprunt évident à l'espagnol (*postre*) et s'utilise de la même manière.
 
 ## Lehen platera (typiques)
 
@@ -133,7 +133,7 @@ Les salades, soupes et légumineuses sont courantes :
 - *entsalada mistoa* — salade composée
 - *entsalada errusiarra* — salade russe
 - *zopa* — soupe
-- *porrusalda* — soupe de poireaux et pomme de terre
+- *porrusalda* — soupe de poireaux et de pommes de terre
 - *babarrunak* — haricots
 - *paella* — paella
 
@@ -169,4 +169,4 @@ Desserts classiques dans les jatetxeak basques :
 - *ura* — eau
 - *kafea* — café
 
-> **Note culturelle :** **arroz-esnea, mamia et gazta-intxaurrak** sont les trois desserts les plus « du pays ». Si vous les voyez sur la carte, c'est bon signe : vous êtes dans un endroit qui propose une cuisine traditionnelle.
+> **Note culturelle :** **arroz-esnea, mamia et gazta-intxaurrak** sont les trois desserts les plus « du pays ». Si tu les vois sur la carte, c'est bon signe : tu es dans un endroit qui propose une cuisine traditionnelle.

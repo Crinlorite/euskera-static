@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Non nago?', es: 'A on sò?' }
 ---
 
-Ja coneishes eth sufix **`-(e)n`** dera leccion "A on viues" (*Bilbon bizi naiz*). Aciu l'apliquem ath barri: a on ei cada causa.
+Ja coneishes eth sufixe **`-(e)n`** dera leçon "A on viues" (*Bilbon bizi naiz*). Aciu l'aplicam ath barri: a on ei cada causa.
 
 ## Era qüestion: Non dago…?
 
@@ -113,7 +113,7 @@ Entà preguntar **a on ei…?** emplegam:
 - **Non zaude?** — A on ès (tu)?
 - **Non nago?** — A on sò?
 
-Eth vèrb ei **egon** ("èster"), que ja vegueres enes salutacions. Bremba-te des formes:
+Eth vèrb ei **egon** ("èster"), que ja vederes enes salutacions. Bremba-te des formes:
 
 | Persona | Forma |
 |---|---|
@@ -126,7 +126,7 @@ Eth vèrb ei **egon** ("èster"), que ja vegueres enes salutacions. Bremba-te de
 
 ## Era responsa: lòc + `-(e)an` + dago
 
-Entà díder **a on ei** quauquarren, hige eth sufix **`-(e)an`** ath lòc:
+Entà díder **a on ei** quauquarren, ahig eth sufixe **`-(e)an`** ath lòc:
 
 | Finau deth lòc | Patron | Exemple |
 |---|---|---|
@@ -134,16 +134,16 @@ Entà díder **a on ei** quauquarren, hige eth sufix **`-(e)an`** ath lòc:
 | Vocau sense -a finau (*mendi*, *kale-*, *Bilbo*) | + an (nòms comuns) / + n (nòms pròpris) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consonanta (*Madril*, *lur*) | + en (nòms pròpris) / + ean (nòms comuns) | Madril → **Madrilen**; lur → **lurrean** |
 
-> Avís entàs paraules coma *kale* (carrèr): quan amien er article *kalea* ("eth carrèr"), se trè era `-a` der article abans de higer eth sufix: *kalea* → *kale-an* = **kalean** ("en carrèr").
+> Avís entàs paraules coma *kale* (carrèr): quan amien er article *kalea* ("eth carrèr"), se trè era `-a` der article abans de ahíger eth sufixe: *kalea* → *kale-an* = **kalean** ("en carrèr").
 
 ## Exemples complèts
 
 - **Botika kalean dago.** — Era farmàcia ei en carrèr.
 - **Liburuak mahaian daude.** — Es libres son ena taula.
 - **Ikaslea ikasgelan dago.** — Er alumne ei ena aula.
-- **Aita tabernan dago.** — Eth pair ei en eth bar.
-- **Ni euskaltegian nago.** — Jo sò en er euskaltegi.
-- **Bilbo Bizkaian dago.** — Bilbo ei en Bizkaia.
+- **Aita tabernan dago.** — Eth pair ei en bar.
+- **Ni euskaltegian nago.** — Jo sò en euskaltegi.
+- **Bilbo Bizkaian dago.** — Bilbao ei en Bizkaia.
 
 ## Mini-dialòg
 
@@ -153,4 +153,4 @@ Entà díder **a on ei** quauquarren, hige eth sufix **`-(e)an`** ath lòc:
 >
 > — *Eskerrik asko!*
 
-> **Truc:** *non* = "a on" en basc. Tota responsa a *non…?* pòrte un substantiu damb eth sufix `-(e)an` o un advèrbi de lòc (*hemen*, *hor*, *han* — les veiràs ena leccion següenta).
+> **Truc:** *non* = "a on" en basc. Tota responsa a *non…?* pòrte un substantiu damb eth sufixe `-(e)an` o un advèrbi de lòc (*hemen*, *hor*, *han* — les veiràs ena leçon següenta).

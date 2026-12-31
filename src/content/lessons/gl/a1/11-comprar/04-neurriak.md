@@ -112,7 +112,7 @@ Saber pedir cantidades concretas é a diferenza entre "unha mazá" e "un quilo d
 | *botila bat ardo* | unha botella de viño |
 | *lata bat tomate* | unha lata de tomate |
 
-> **Atención:** o produto vai **sen artigo** (*sagar*, non *sagarra*). Isto é distinto do galego e apréndese coa práctica.
+> **Atención:** o produto vai **sen artigo** (*sagar*, non *sagarra*). A diferenza do galego, tampouco hai "de": apréndese coa práctica.
 
 ## O número antes, o produto despois
 

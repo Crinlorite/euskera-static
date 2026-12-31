@@ -105,7 +105,7 @@ Vergleichen ist eine der alltäglichsten Sprachhandlungen: *dieser ist größer 
 |---|---|
 | Lander ist größer als Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Dieses Haus ist größer als jenes | *Etxe hau hura **baino** handi**agoa** da* |
-| Bilbao ist größer als Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
+| Bilbao ist größer als Donostia | *Bilbo Donostia **baino** handi**agoa** da* |
 | Der Kaffee ist teurer als der Tee | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi läuft schneller als ich | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 

@@ -78,7 +78,7 @@ exercises:
     es: Autre chose ?
 ---
 
-Cette leçon intègre ce que vous avez appris dans l'unité. Nous allons créer une **liste de courses**, répartir les produits par magasin et simuler un mini-dialogue.
+Cette leçon intègre ce que tu as appris dans l'unité. Nous allons créer une **liste de courses**, répartir les produits par magasin et simuler un mini-dialogue.
 
 ## La liste de courses (erosketa-zerrenda)
 
@@ -95,7 +95,7 @@ Avant de sortir, on regarde le frigo (*hozkailua*) et le placard (*armairua*). O
 
 ## Demander s'il y a quelque chose (avec `-(r)ik`)
 
-Pour demander si un magasin a un produit, utilisez le **partitif `-(r)ik`** :
+Pour demander si un magasin a un produit, utilise le **partitif `-(r)ik`** :
 
 - *Ogi**rik** baduzu?* — As-tu du pain ?
 - *Sagar**rik** ba al duzue?* — Avez-vous des pommes ?
@@ -151,4 +151,4 @@ Une conversation typique lors de la planification :
 3. **Conclure l'achat :** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Négation avec un produit :** *Ez dago ...rik* (avec le partitif).
 
-> **Note culturelle :** de nombreuses familles font les courses "du jour" dans les commerces de quartier (fruta-denda, harategia) et ne vont au supermarché que pour les produits emballés. C'est un mélange de canaux de distribution très courant, particulièrement visible le samedi matin dans n'importe quel village.
+> **Note culturelle :** de nombreuses familles font les courses « du jour » dans les commerces de quartier (fruta-denda, harategia) et ne vont au supermarché que pour les produits emballés. C'est un mélange de canaux de distribution très courant, particulièrement visible le samedi matin dans n'importe quel village.

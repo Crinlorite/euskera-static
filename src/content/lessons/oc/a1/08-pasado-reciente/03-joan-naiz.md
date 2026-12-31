@@ -112,42 +112,42 @@ Aguesta ei **era règla fondamentau** deth basc e era dificultat principau d'agu
 
 | Tipe | A objècte | Auxiliar | Exemple |
 |---|---|---|---|
-| Intransitiu (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (è anada/anat) |
-| Transitiu (NOR-NORK) | ÒC | *ukan* (dut/duzu/du…) | *jan dut* (è menjat quauquarren) |
+| Intransitiu (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (è anat) |
+| Transitiu (NOR-NORK) | ÒC | *ukan* (dut/duzu/du…) | *jan dut* (è minjat quauquarren) |
 
-> **Conselh practic:** se pòdes demandar "qué?" dempús deth vèrb (qué è menjat? qué è vist?), ei transitiu e va damb *dut*. Se non se pòt ("qué è anada/anat?" non foncione), ei intransitiu e va damb *naiz*. Atencion: es vèrbs formats damb *egin* (*lan egin*, *lo egin*, *hitz egin*) van damb *dut* encara qu'en aranés non admetin eth "qué?": *lan egin dut*, *lo egin dut*.
+> **Conselh practic:** se pòs demanar "qué?" dempús deth vèrb (qué è minjat? qué è vist?), ei transitiu e va damb *dut*. Se non se pòt ("qué è anat?" non foncione), ei intransitiu e va damb *naiz*. Atencion: es vèrbs formats damb *egin* (*lan egin*, *lo egin*, *hitz egin*) van damb *dut* encara qu'en aranés non admetin eth "qué?": *lan egin dut*, *lo egin dut*.
 
 ## Vèrbs intransitius basics
 
 | Participi | Jo (è…) | Aranés |
 |---|---|---|
-| *joan* | **joan naiz** | è anada/anat |
-| *etorri* | **etorri naiz** | è venguda/vengut |
-| *ibili* | **ibili naiz** | è anada/anat / è estat per aquiu |
-| *sartu* | **sartu naiz** | è entrada/entrat |
-| *atera* | **atera naiz** | è gessuda/gessut |
-| *igo* | **igo naiz** | è pujada/pujat |
-| *jaitsi* | **jaitsi naiz** | è baishada/baishat |
-| *itzuli* | **itzuli naiz** | è tornada/tornat |
-| *bueltatu* | **bueltatu naiz** | è tornada/tornat (varianta) |
-| *iritsi* | **iritsi naiz** | è arribada/arribat |
-| *esnatu* | **esnatu naiz** | m'è desvelhada/desvelhat |
-| *jaiki* | **jaiki naiz** | m'è lheuada/lheuat |
-| *altxatu* | **altxatu naiz** | m'è lheuada/lheuat |
+| *joan* | **joan naiz** | è anat |
+| *etorri* | **etorri naiz** | è vengut |
+| *ibili* | **ibili naiz** | è anat / è estat per aquiu |
+| *sartu* | **sartu naiz** | è entrat |
+| *atera* | **atera naiz** | è gessut |
+| *igo* | **igo naiz** | è pujat |
+| *jaitsi* | **jaitsi naiz** | è baishat |
+| *itzuli* | **itzuli naiz** | è tornat |
+| *bueltatu* | **bueltatu naiz** | è tornat (varianta) |
+| *iritsi* | **iritsi naiz** | è arribat |
+| *esnatu* | **esnatu naiz** | m'è desvelhat |
+| *jaiki* | **jaiki naiz** | m'è lheuat |
+| *altxatu* | **altxatu naiz** | m'è lheuat |
 | *dutxatu* | **dutxatu naiz** | m'è dochat |
-| *jantzi* | **jantzi naiz** | m'è vestida/vestit |
-| *oheratu* | **oheratu naiz** | m'è anada/anat a dormir |
-| *lokartu* | **lokartu naiz** | m'è adormida/adormit |
-| *erori* | **erori naiz** | è cadut |
-| *eseri* | **eseri naiz** | m'è assetada/assetat |
-| *gaixotu* | **gaixotu naiz** | m'è malautida/malautit |
-| *egon* | **egon naiz** | è estada/estat |
+| *jantzi* | **jantzi naiz** | m'è vestit |
+| *oheratu* | **oheratu naiz** | m'è anat a dormir |
+| *lokartu* | **lokartu naiz** | m'è adormit |
+| *erori* | **erori naiz** | è queigut |
+| *eseri* | **eseri naiz** | m'è seigut |
+| *gaixotu* | **gaixotu naiz** | m'è emmalautit |
+| *egon* | **egon naiz** | è estat |
 
-## Conjugacion completa
+## Conjugason complèta
 
 Damb *joan* (anar):
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
 | Ni | **joan naiz** | È anat |
 | Zu | **joan zara** | As anat |
@@ -156,31 +156,31 @@ Damb *joan* (anar):
 | Zuek | **joan zarete** | Auetz anat |
 | Haiek | **joan dira** | An anat |
 
-> Es pronoms aciu van **sense -k** (van damb NOR, non damb NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. En aguest patron es nòms pròpis van coma tau: *Egoitz etorri da* (Egoitz a vengut), *Maialen joan da* (Maialen a anat).
+> Es pronòms aciu van **sense -k** (van damb NOR, non damb NORK): *ni*, non *nik*; *Maialen*, non *Maialenek*. En aguest patron es nòms pròpris van coma tau: *Egoitz etorri da* (Egoitz a vengut), *Maialen joan da* (Maialen a anat).
 
 ## Comparason costat a costat
 
 | Intransitiu (NAIZ) | Transitiu (DUT) |
 |---|---|
-| *joan naiz* (è anada/anat) | *eraman dut* (è menat) |
-| *etorri naiz* (è venguda/vengut) | *ekarri dut* (è portat) |
-| *esnatu naiz* (m'è desvelhada/desvelhat) | *esnatu dut umea* (è desvelhat er enfant) |
-| *jaiki naiz* (m'è lheuada/lheuat) | *jaso dut* (è arrecuelhut) |
+| *joan naiz* (è anat) | *eraman dut* (è emportat) |
+| *etorri naiz* (è vengut) | *ekarri dut* (è portat) |
+| *esnatu naiz* (m'è desvelhat) | *esnatu dut umea* (è desvelhat eth mainatge) |
+| *jaiki naiz* (m'è lheuat) | *jaso dut* (è recuelhut) |
 
-> Bèri vèrbs pòden èster intransitius **o** transitius segontes eth contèxte: *esnatzen naiz* = me desvelhi; *umea esnatu dut* = è desvelhat er enfant. En A1, centra-te enes parelhes mès comunes.
+> Bèri vèrbs pòden èster intransitius **o** transitius segontes eth contèxte: *esnatzen naiz* = me desvelhi; *umea esnatu dut* = è desvelhat eth mainatge. En A1, centra-te enes parelhes mès comunes.
 
 ## Frases tipiques
 
-- *Goizeko zazpietan esnatu naiz.* — M'è desvelhada/desvelhat a sèt ores deth maitin.
-- *Lanera autobusez joan naiz.* — È anada/anat ath trabalh en autobús.
-- *Etxera oinez etorri naiz.* — È venguda/vengut a casa a pè.
+- *Goizeko zazpietan esnatu naiz.* — M'è desvelhat as sèt deth maitin.
+- *Lanera autobusez joan naiz.* — È anat ath trabalh en autobús.
+- *Etxera oinez etorri naiz.* — È vengut tà casa a pè.
 - *Egoitz berandu jaiki da gaur.* — Egoitz s'a lheuat tard aué.
 - *Gu zinera joan gara.* — Nosati/Nosates auem anat ath cinèma.
-- *Haiek tabernan egon dira.* — Eri an estat ena tavèrna.
+- *Haiek tabernan egon dira.* — Eri an estat en bar.
 
 ## Negacion
 
-> *Ez naiz lanera joan.* — Non è anada/anat ath trabalh.
+> *Ez naiz lanera joan.* — Non è anat ath trabalh.
 >
 > *Ez da etorri.* — Non a vengut.
 >
@@ -192,6 +192,6 @@ Damb *joan* (anar):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Fixa-te en coma cambie er auxiliar entre vèrbs: *joan **naiz*** (intransitiu) vs *bazkaldu **dut*** (transitiu). Ei era coreografia constanta deth basc.
+Fixa-te en com càmbie er auxiliar entre vèrbs: *joan **naiz*** (intransitiu) vs *bazkaldu **dut*** (transitiu). Ei era coreografia constanta deth basc.
 
-> **Entà fixar era idèa:** memoriza en blòc "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ei eth peloton des **NAIZ**. Es auti (jan, edan, ikusi, hartu, egin, erosi…) quèien quasi toti ena equipa **DUT**.
+> **Entà fixar era idèa:** memoriza en blòc "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ei eth peloton des **NAIZ**. Es auti (jan, edan, ikusi, hartu, egin, erosi…) quèn quasi toti ena equipa **DUT**.

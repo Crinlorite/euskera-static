@@ -100,7 +100,7 @@ exercises:
     es: En qué treballas?
 ---
 
-Ista lección **amplía** as profesions que ya viés en a unidat de descripción personal. Aquí tiens un repertorio mayor, centrando-se en as que amaneixen en historias y conversacions cotidianas sobre vecins.
+Ista lección **amplía** as profesions que ya viés en a unidat de descripción personal. Aquí tiens un repertorio mayor, centrando-se en as que amaneixen en historias y conversacions cutianas sobre vecins.
 
 ## Repaso rapido
 
@@ -117,11 +117,11 @@ Ista lección **amplía** as profesions que ya viés en a unidat de descripción
 
 | Basco | Aragonés |
 |---|---|
-| *erizaina* | infermero/a |
+| *erizaina* | enfermero/a |
 | *sukaldaria* | cocinero/a |
 | *kazetaria* | periodista |
 | *idazlea* | escritor/a |
-| *abokatua* | advogau/advogada |
+| *abokatua* | avogau/avogada |
 | *arkitektoa* | arquitecto/a |
 | *polizia* | policía |
 | *suhiltzailea* | bombero/a |

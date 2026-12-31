@@ -105,5 +105,5 @@ A tagadáshoz az ige elé teszed az **ez** szót:
 - **Zu** irakaslea **zara**. — Te tanár vagy.
 - **Hura** medikua **da**. — Ő orvos.
 - **Gu** lagunak **gara**. — Mi barátok vagyunk.
-- **Zuek** anaiak **zarete**. — Ti testvérek vagytok.
+- **Zuek** anaiak **zarete**. — Ti fiútestvérek vagytok.
 - **Haiek** umeak **dira**. — Ők gyerekek.

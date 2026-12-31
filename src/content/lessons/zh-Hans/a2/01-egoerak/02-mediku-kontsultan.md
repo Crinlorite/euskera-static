@@ -140,7 +140,7 @@ exercises:
 - *Min handia daukat hemen.* — 我这里很疼。
 - *Duela bi egun hasi zen.* — 两天前开始的。
 - *Errezeta emango dizut.* — 我会给您开个处方。
-- *Errezetarik gabe saltzen al duzue?* — 这个没有处方卖吗？
+- *Errezetarik gabe saltzen al duzue?* — 这个没有处方也卖吗？
 - *Bajan nago.* — 我在休病假。
 
 > **文化小贴士：** Osakidetza（巴斯克地区的公共卫生服务机构）有其自己的双语术语；许多表格和标牌上，巴斯克语会首先出现。熟悉像 *anbulatorioa*、*larrialdiak* 或 *errezeta* 这样的词可以帮助你在任何医疗中心找到方向。

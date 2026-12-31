@@ -94,7 +94,7 @@ exercises:
     es: dimenge
 ---
 
-Abantes de parlar de plans e agenda, repassam es dies dera setmana e aprenem a associar-les damb es activitats quotidianes.
+Abans de parlar de plans e agenda, repassam es dies dera setmana e aprenem a associar-les damb es activitats quotidianes.
 
 ## Es sèt dies
 
@@ -110,7 +110,7 @@ Abantes de parlar de plans e agenda, repassam es dies dera setmana e aprenem a a
 
 > **Pista de memòria:** eth mot **aste** (setmana) apareish ath començament des dies laboraus. *Astelehen-, astearte-, asteazken-* compden quasi en votz nauta eth començament, miei e finau dera setmana.
 
-## Díder "eth deluns" — sufix `-(e)an`
+## Díder "eth deluns" — sufixe `-(e)an`
 
 Entà datar un eveniment s'ahig `-(e)an` ath dia:
 
@@ -127,32 +127,32 @@ Entà datar un eveniment s'ahig `-(e)an` ath dia:
 - *Astelehenean lan egiten dut.* — Trabalhi eth deluns.
 - *Larunbatean afaltzera joango gara.* — Eth dissabte anaram a sopar.
 
-## Díder "toti es X" — sufix `-ero`
+## Díder "toti es X" — sufixe `-ero`
 
-Entà frequéncia regulara:
+Entà freqüéncia regulara:
 
 - *astelehenero* — toti es deluns
 - *larunbatero* — toti es dissabtes
 - *egunero* — cada dia
 - *astero* — cada setmana
-- *asteburuero* — cada fin de setmana
+- *asteburuero* — cada cap de setmana
 
 ## Dia + activitat: exemples
 
 | Basc | Aranés |
 |---|---|
 | *Astelehenean kiroldegira noa.* | Eth deluns vau ath poliesportiu. |
-| *Asteartean euskara klasea dut.* | Eth dimars è classe de basc. |
-| *Ostiralean parranda egiten dugu.* | Eth diuendres gessim de hèsta. |
-| *Larunbatean familiaren etxera joango naiz.* | Eth dissabte anarè a casa dera familha. |
+| *Asteartean euskara klasea dut.* | Eth dimars è classa de basc. |
+| *Ostiralean parranda egiten dugu.* | Eth diuendres gessem de hèsta. |
+| *Larunbatean familiaren etxera joango naiz.* | Eth dissabte anarè tà casa dera familha. |
 | *Igandean lasai gelditzen naiz etxean.* | Eth dimenge demori tranquil en casa. |
 
-## Asteburua — era fin de setmana
+## Asteburua — eth cap de setmana
 
-`Asteburua` (fin de setmana) ei un mot fòrça util:
+`Asteburua` (cap de setmana) ei un mot fòrça util:
 
-- *Asteburuan zer egingo duzu?* — Qué vas a hèr era fin de setmana?
-- *Asteburu honetan mendira joango naiz.* — Aguesta fin de setmana anarè ara montanha.
-- *Asteburu pasa egitea gustatzen zait.* — M'agrade hèr escapades de fin de setmana.
+- *Asteburuan zer egingo duzu?* — Qué vas a hèr eth cap de setmana?
+- *Asteburu honetan mendira joango naiz.* — Aguest cap de setmana anarè tara montanha.
+- *Asteburu pasa egitea gustatzen zait.* — M'agrade hèr escapades de cap de setmana.
 
-> **Nòta culturau:** ath costat de *igandea* veiràs soent *jaieguna* (dia festiu): era formula *igandeak eta jaiegunak* ei tipica en oraris d'autobuses, comèrcis e cartèls d'ajuntament.
+> **Nòta culturau:** ath costat de *igandea* veiràs soent *jaieguna* (dia festiu): era formula *igandeak eta jaiegunak* ei tipica en oraris d'autobuses, comèrcis e cartèus d'ajuntament.

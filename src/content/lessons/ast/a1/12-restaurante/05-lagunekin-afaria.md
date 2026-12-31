@@ -145,10 +145,10 @@ Frases pa escusase cuando nun puedes:
 
 Saludos al sentase:
 
-- **On egin!** — ¡Que aproveche!
+- **On egin!** — ¡Qu'aproveche!
 - **Topa!** — ¡Salú! (al brindar)
 
-Pedir, yá con toles pieces:
+Pidir, yá con toles pieces:
 
 > — *Hasteko, niretzat entsalada mistoa, mesedez.*
 >
@@ -187,9 +187,9 @@ Pedir, yá con toles pieces:
 ```
 1. Quedar:      Etorri nahi duzu afaltzera?  →  Bai, ados!
 2. Reserva:     Erreserba egin nahi dut...   →  Noren izenean?
-3. Pedir:       Hasteko... Bigarrenerako...  →  Postrerako...
+3. Pidir:       Hasteko... Bigarrenerako...  →  Postrerako...
 4. Disfrutar:   On egin! / Topa! / Goxoa zegoen!
 5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Nota cultural:** la fórmula *On egin!* úsase tamién si pases al llau de xente que ta comiendo nun sitiu públicu (terraza, frutería, cualquier sitiu). Ye un xestu educáu mui típicu que convien oyer y devolver: la respuesta natural ye *Eskerrik asko!*.
+> **Nota cultural:** la fórmula *On egin!* úsase tamién si pases al llau de xente que ta comiendo nun sitiu públicu (terraza, frutería, cualquier sitiu). Ye un xestu educáu mui típicu que convién oyer y devolver: la respuesta natural ye *Eskerrik asko!*.

@@ -74,7 +74,7 @@ exercises:
 
 Per parlare di quanti membri ha una famiglia, usiamo:
 
-- **Zenbat senide zarete?** → "Quanti fratelli siete?" (si chiede al plurale: il totale dei fratelli, te compreso)
+- **Zenbat senide zarete?** → "Quanti fratelli siete?" (si chiede al plurale: il totale dei fratelli, contando anche te)
 - **Familia handi/txiki bat dut.** → "Ho una famiglia grande/piccola."
 
 ## Numeri da 1 a 10
@@ -106,7 +106,7 @@ Qui entra in gioco una prima forma del verbo **ukan** (avere), che vedremo a fon
 ## Frasi tipiche nelle presentazioni
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Ho una famiglia grande: due fratelli e una sorella.
-- *Seme bakarra / alaba bakarra naiz.* — Sono figlio unico.
+- *Seme bakarra / alaba bakarra naiz.* — Sono figlio unico / figlia unica.
 - *Zure familia handia da?* — La tua famiglia è grande?
 
 ## Età

@@ -105,7 +105,7 @@ Comparar é un dos actos máis cotiáns da linguaxe: *este é máis grande ca aq
 |---|---|
 | Lander é máis alto ca Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Esta casa é máis grande ca aquela | *Etxe hau hura **baino** handi**agoa** da* |
-| Bilbo é máis grande ca Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
+| Bilbao é máis grande ca Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
 | O café está máis caro có té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre máis rápido ca min | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 

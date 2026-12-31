@@ -84,7 +84,7 @@ exercises:
     es: livraria
 ---
 
-Quando você vai fazer compras em Euskal Herria, cada produto costuma ter sua loja especializada, principalmente em vilas e bairros. Aprender os nomes ajuda você a se locomover e também a entender as placas.
+Quando você vai fazer compras em Euskal Herria, cada produto costuma ter sua loja especializada, principalmente em vilarejos e bairros. Aprender os nomes ajuda você a se locomover e também a entender as placas.
 
 ## Lojas de comida
 

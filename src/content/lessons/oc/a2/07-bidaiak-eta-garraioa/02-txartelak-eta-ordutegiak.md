@@ -101,21 +101,21 @@ exercises:
     es: Auem arribat a temps
 ---
 
-Dusau parada: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues armes der A1 — *zenbat balio du?* (prètzi) e es ores — e es hès a trabalhar ena bilheteria.
+Dusau parada: **crompar eth bilhet e non pèrder eth tren**. Ací recicles dues armes der A1 — *zenbat balio du?* (prètzi) e es ores — e les hès a trabalhar ena taquilha.
 
-## Ena bilheteria
+## Ena taquilha
 
 | Aranés | Basc |
 |---|---|
 | Eth bilhet | *txartela* |
 | Sonque anar | *joaneko txartela* |
 | Anar e tornar | *joan-etorria* |
-| Era bilheteria / finestrèla | *leihatila* |
+| Era taquilha / eth hiestron | *leihatila* |
 | Era maquina expenedora | *makina* |
 | Er orari | *ordutegia* |
 | Era andana | *nasa* |
 
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Adiu, un bilhet d'anar e tornar a Bilbao, se vos platz.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Adiu, un bilhet d'anar e tornar tà Bilbao, se vos platz.
 >
 > *— **Zenbat balio du**?* — Quant còste?
 >
@@ -127,7 +127,7 @@ Dusau parada: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues 
 >
 > ***Noiz iritsiko gara** Gasteizera?* — Quan arribaram a Vitòria?
 >
-> ***Zenbat denbora** behar da Iruñera?* — Quant de temps se met entà anar a Pamplona?
+> ***Zenbat denbora** behar da Iruñera?* — Quant de temps se met entà anar tà Pampalona?
 >
 > *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Eth darrèr autobús ges as onze dera net.
 
@@ -136,7 +136,7 @@ Dusau parada: **comprar eth bilhet e non pèrder eth tren**. Ací recicles dues 
 | Aranés | Basc |
 |---|---|
 | Va damb retard | *berandu dabil* |
-| Ei arribat a temps | *garaiz iritsi da* |
+| A arribat a temps | *garaiz iritsi da* |
 | S'a anullat | *bertan behera geratu da* |
 | I a grèva | *greba dago* |
 

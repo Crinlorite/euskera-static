@@ -92,7 +92,7 @@ exercises:
   - { eu: 'Zer ordutan afaltzen duzu?', es: 'A quina ora sopes?' }
 ---
 
-Aguesta leccion amasse tot çò dera unitat: era ora, es moments deth dia, es vèrbs de rutina e era frequéncia. Er objectiu ei que pogues contar eth tòn dia complet en basc deth principi ara fin.
+Aguesta leçon amasse tot çò dera unitat: era ora, es moments deth dia, es vèrbs de rutina e era freqüéncia. Er objectiu ei que pogues condar eth tòn dia complèt en basc deth principi ara fin.
 
 ## Era qüestion clau: "Zer ordutan…?"
 
@@ -102,15 +102,15 @@ Aguesta leccion amasse tot çò dera unitat: era ora, es moments deth dia, es v�
 | *Zer ordutan jaikitzen zara?* | A quina ora te lhèues? |
 | *Zer ordutan gosaltzen duzu?* | A quina ora esdejoes? |
 | *Zer ordutan bazkaltzen duzu?* | A quina ora dines? |
-| *Zer ordutan ateratzen zara etxetik?* | A quina ora ges de casa? |
+| *Zer ordutan ateratzen zara etxetik?* | A quina ora gesses de casa? |
 | *Zer ordutan afaltzen duzu?* | A quina ora sopes? |
 | *Zer ordutan oheratzen zara?* | A quina ora te gites? |
 
 > Atencion ath cambi d'auxiliar: *esnatzen **zara*** (NOR), mès *gosaltzen **duzu*** (NOR-NORK). Te tòque anar notant era parelha vèrb + auxiliar.
 
-## "As X" — cossí díder-ac
+## "As X" — com díder-ac
 
-Entà respóner "as (ores)", pren era ora en plurau e cambia *-ak* per **-etan** (*hiru* e *lau* mantien era -r-: *hiruretan*, *lauretan*):
+Entà respóner "as (ores)", pren era ora en plurau e càmbia *-ak* per **-etan** (*hiru* e *lau* mantien era -r-: *hiruretan*, *lauretan*):
 
 | Ora | "As…" |
 |---|---|
@@ -123,25 +123,25 @@ Entà respóner "as (ores)", pren era ora en plurau e cambia *-ak* per **-etan**
 | hirurak | **hiruretan** |
 | bost eta erdiak | **bost eta erdietan** (as cinc e mieja) |
 | zazpiak eta laurden | **zazpiak eta laurdenetan** (as sèt e quart) |
-| zazpiak eta bost | **zazpiak eta bostean** (as sèt e cinc: damb minutes, eth cas va en singular) |
+| zazpiak eta bost | **zazpiak eta bostean** (as sèt e cinc: damb menutes, eth cas va en singular) |
 | zortziak laurden gutxi | **zortziak laurden gutxitan** (as ueit mens quart) |
 
-## Un dia complet — modèl
+## Un dia complèt — modèl
 
-Liei aguest exemple de tèxte e fixa-te en cossí s'enlacen totes es pèces:
+Lieg aguest exemple de tèxte e fixa-te en com s'enlacen totes es pèces:
 
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Traduccion aproximada:
-> *Jo me desvelhi as sèt deth maitin. Me lhèui a plaser e vau ath banh. Me dochi, me vestissi e vau tara codina. Ena codina prepari er esdejoar e esdejoi tranquillament. Dempús gessi de casa e vau ath trabalh. As dues deth meddia dini. Peth vrèspe, bèri còps vau ath cinèma; d'auti còps, estau damb es amics. Pera net, sopi en casa, guardi era television e me giti as onze.*
+> *Jo me desvelhi as sèt deth maitin. Me lhèui a plaser e vau ath banh. Me dochi, me vestisqui e vau tara codina. Ena codina prepari er esdejoar e esdejoi tranquillament. Dempús gessi de casa e vau ath trabalh. As dues deth meddia dini. Peth vrèspe, bèri còps vau ath cinèma; d'auti còps, sò damb es amics. Pera net, sopi en casa, guardi era television e me giti as onze.*
 
 ## Construís eth tòn
 
-Seguís aguest modèl damb era tua informacion reau. Ei era melhor manèra de fixar çò aprés:
+Seguís aguest modèl damb era tua informacion reau. Ei era milhor manèra de fixar çò aprenut:
 
 1. **A quina ora te desvelhes:** *Goizeko ___ esnatzen naiz.*
-2. **Qué hès en lhèuar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
-3. **Cossí vas ath trabalh o a estudiar:** *... oinez / autoz / autobusez joaten naiz.*
+2. **Qué hès en lheuar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
+3. **Com vas ath trabalh o a estudiar:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Qué hès peth vrèspe:** *Arratsaldean ...*
 5. **A quina ora sopes e te gites:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
@@ -156,4 +156,4 @@ Seguís aguest modèl damb era tua informacion reau. Ei era melhor manèra de fi
 - *Beti* — tostemp
 - *Inoiz ez* — jamès
 
-> **Nòta culturau:** en Euskal Herria fòrça gent dine (*bazkaldu*) entre es 14:00 e es 15:00 e sope (*afaldu*) pro tard, ar entorn des 21:00-22:00. *Hamaiketakoa* — er esmorzar des onze deth maitin, generaument un pintxo o entrepan — ei ua institucion. Se vas a ua cuadrilla e as 11h quauquarrés ditz *hamaiketakoa egitera goaz*, ja sabes çò que tòque.
+> **Nòta culturau:** en Euskal Herria fòrça gent dine (*bazkaldu*) entre es 14:00 e es 15:00 e sope (*afaldu*) pro tard, ar entorn des 21:00-22:00. *Hamaiketakoa* — er esmorzar des onze deth maitin, generaument un pintxo o entrepan — ei ua institucion. Se vas a ua kuadrila e as 11h quauquarrés ditz *hamaiketakoa egitera goaz*, ja sabes çò que tòque.

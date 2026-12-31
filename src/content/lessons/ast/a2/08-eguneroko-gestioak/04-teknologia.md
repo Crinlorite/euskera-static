@@ -92,7 +92,7 @@ exercises:
     es: compartir
 ---
 
-Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que uses cien veces al día — agora n'eusquera, que amás presume de pallabres tresparentes y bien construyíes (*pasahitza* = pallabra de pasu; *sakelakoa* = "el de bolsu").
+Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu qu'uses cien veces al día — agora n'eusquera, qu'amás presume de pallabres tresparentes y bien construyíes (*pasahitza* = pallabra de pasu; *sakelakoa* = "el de bolsu").
 
 ## Los aparatos
 
@@ -158,4 +158,4 @@ Del papel al píxel: la lleición de **teunoloxía cotidiana**. Vocabulariu que 
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Nota:** l'eusquera dixital ta muy vivu: el software llibre y la Wikipedia n'eusquera son potentes, y el to móvil enteru pue dir n'eusquera (*Ezarpenak → Hizkuntza*). Ponelo ye, de fechu, un truquín d'estudiu brutal: inmersión diaria gratis.
+> **Nota:** l'eusquera dixital ta mui vivu: el software llibre y la Wikipedia n'eusquera son potentes, y el to móvil enteru pue dir n'eusquera (*Ezarpenak → Hizkuntza*). Ponelo ye, de fechu, un truquín d'estudiu brutal: inmersión diaria gratis.

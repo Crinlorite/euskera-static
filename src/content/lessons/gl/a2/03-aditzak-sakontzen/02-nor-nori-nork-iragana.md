@@ -103,7 +103,7 @@ Táboa pasado, NOR singular ("o"):
 | zuei | **nizuen** | — | **zizuen** | **genizuen** | — | **zizueten** |
 | haiei | **nien** | **zenien** | **zien** | **genien** | **zenieten** | **zieten** |
 
-> Os catro recadros que máis utilizarás en A2: **nion (eu llo), zion (el llo), nizun (eu cho), zidan (el mo)**. A partir de aí constrúense as demais.
+> As catro casas que máis utilizarás en A2: **nion (eu llo), zion (el llo), nizun (eu cho), zidan (el mo)**. A partir de aí constrúense as demais.
 
 ## Pista mnemotécnica
 
@@ -138,7 +138,7 @@ Compara presente e pasado:
 | Díxencho a semana pasada | *Esan **nizun** joan den astean* |
 | Deille as chaves | *Giltzak eman **nizkion*** |
 | Regaloumo miña avoa | *Amonak oparitu **zidan*** |
-| Ensinounolo o profesor | *Irakasleak erakutsi **zigun*** |
+| Ensinóunolo o profesor | *Irakasleak erakutsi **zigun*** |
 | Escribinlles unha carta | *Eskutitz bat idatzi **nien*** |
 | Por que non mo dixeches? | *Zergatik ez **zenidan** esan?* |
 
@@ -150,7 +150,7 @@ Algúns verbos cotiáns van case sempre en NOR-NORI-NORK:
 - *Eman zidan* — deume
 - *Galdetu zion* — preguntoulle
 - *Erantzun nion* — contesteille
-- *Ekarri ziguten* — trouxéronnolo
+- *Ekarri ziguten* — trouxéronnos
 - *Erosi nion* — compreille (a el/ela)
 
 ## Mini-narración
@@ -175,6 +175,6 @@ Unha narración A2 mestura os tres patróns:
 
 1. **Distingue *zion* (auxiliar "llo", pasado: *eman zion* = deulle) de *zen* (era/estaba, pasado).** Soan parecido; o contexto e a presenza de obxecto + destinatario axúdanche.
 2. **A negación vai con *ez* antes**: *Ez nion ezer esan* (non lle dixen nada). Para dicir «ningún» aparece *-rik*: *Ez nion liburu**rik** eman*.
-3. **Para falar a nivel A2** chéganche **nion, zion, zidan, nizun**. Os demais recadros recoñécense ao ler.
+3. **Para falar a nivel A2** chéganche **nion, zion, zidan, nizun**. As demais casas recoñécense ao ler.
 
 > **Nota pedagóxica:** a táboa NOR-NORI-NORK pasado é densa, pero o seu rendemento é enorme: ábreche a narración con tres argumentos, que é moi frecuente en calquera historia. Se memorizas un só verbo modelo (por exemplo *eman*), as demais formas cálcanse.

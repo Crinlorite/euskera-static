@@ -89,7 +89,7 @@ Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról*
 | február / március | *Inauteriak / Aratusteak* | Farsang |
 | február 4. (előeste) | *Santa Agata* (népiesen: *Santa Ageda*) | Hagyományos házról házra éneklés |
 | Kétévente | *Korrika* | Népi futás a baszk nyelvért |
-| Augusztus | *Aste Nagusia* | A bilbaói Nagy Hét |
+| Augusztus | *Aste Nagusia* | Bilbao nagy ünnepi hete |
 | Helyi (minden faluban) | *Herriko jaiak* | A falu ünnepe (búcsú) |
 
 ## Az ünnepek szókincse

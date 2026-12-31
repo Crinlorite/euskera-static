@@ -127,7 +127,7 @@ Până acum știai să vorbești despre prezent și trecut. Această unitate des
 
 > **Notă dialectală:** în Navarra și Iparralde vei auzi *eginen, joanen* (-en în loc de -go). Este și batua corect (norma 85 a Euskaltzaindia); în acest curs folosim **-go**, forma cea mai răspândită.
 
-## Cei trei granzi: izan, ukan, egon
+## Cei trei mari: izan, ukan, egon
 
 | Prezent | Viitor | Exemplu |
 |---|---|---|
@@ -139,7 +139,7 @@ Observă: *izan* servește pentru **a fi** și pentru **a avea** — le distinge
 
 ## Exemple în context
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Mâine dimineață voi face sport, iar apoi voi lua prânzul cu prietenii.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Mâine-dimineață voi face sport, iar apoi voi lua prânzul cu prietenii.
 >
 > *Datorren astean amona **ikusiko dugu**.* — Săptămâna viitoare o vom vedea pe bunica.
 >

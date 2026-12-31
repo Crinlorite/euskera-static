@@ -138,7 +138,7 @@ Um **„es gibt keine/n“** zu sagen, verwenden wir den Partitiv **`-rik`** am 
 | *Ez dago **kafetegirik**.* | Es gibt kein Café. |
 | *Ez dago **komun publikorik**.* | Es gibt keine öffentlichen Toiletten. |
 
-> Das Suffix **`-rik`** (oder `-ik` nach einem Konsonanten) ist der „Partitiv“: Es kennzeichnet ein unbestimmtes Substantiv in Fragen und Verneinungen. Wir werden es auch bei anderen Verben sehen (*Ez dut anaiarik* — „ich habe keine Geschwister“).
+> Das Suffix **`-rik`** (oder `-ik` nach einem Konsonanten) ist der „Partitiv“: Es kennzeichnet ein unbestimmtes Substantiv in Fragen und Verneinungen. Wir werden es auch bei anderen Verben sehen (*Ez dut anaiarik* — „ich habe keine Brüder“).
 
 ## Wenn du schon weißt, dass es existiert – Frage nach dem Ort
 

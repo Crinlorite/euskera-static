@@ -111,9 +111,9 @@ exercises:
     es: właśnie teraz
 ---
 
-Aby dobrze opowiedzieć o tym, co się wydarzyło, musisz powiedzieć **kiedy**. W tej lekcji poznasz znaczniki czasu, które łączą się z czasem przeszłym niedawnym, aby umiejscowić czynności w czasie.
+Aby dobrze opowiedzieć o tym, co się wydarzyło, musisz powiedzieć **kiedy**. W tej lekcji poznasz określenia czasu, które łączą się z czasem przeszłym niedawnym, aby umiejscowić czynności w czasie.
 
-## Podstawowe znaczniki czasu
+## Podstawowe określenia czasu
 
 | Baskijski | Polski |
 |---|---|
@@ -130,7 +130,7 @@ Aby dobrze opowiedzieć o tym, co się wydarzyło, musisz powiedzieć **kiedy**.
 
 ## Łączenie z porami dnia
 
-Znaczniki te łączą się z *goizean*, *arratsaldean*, *gauean* i podobnymi z poprzedniej lekcji. Wzór jest następujący: **znacznik + pora dnia**.
+Określenia te łączą się z *goizean*, *arratsaldean*, *gauean* i podobnymi z poprzedniego rozdziału. Wzór jest następujący: **określenie + pora dnia**.
 
 | Baskijski | Polski |
 |---|---|
@@ -155,11 +155,11 @@ Znaczniki te łączą się z *goizean*, *arratsaldean*, *gauean* i podobnymi z p
 | *askotan* | często, wiele razy |
 | *batzuetan* | czasami |
 | *inoiz ez* | nigdy |
-| *gaur goizetik* | od dziś rana |
+| *gaur goizetik* | od dzisiejszego ranka |
 | *aste honetan* | w tym tygodniu |
 | *hilabete honetan* | w tym miesiącu |
 
-## Zdania z czasem przeszłym niedawnym i znacznikami czasu
+## Zdania z czasem przeszłym niedawnym i określeniami czasu
 
 > *Gaur goizean lanera joan naiz autoz.* — Dziś rano pojechałem/am do pracy samochodem.
 >
@@ -173,7 +173,7 @@ Znaczniki te łączą się z *goizean*, *arratsaldean*, *gauean* i podobnymi z p
 
 ## Szyk zdania
 
-W języku baskijskim typowy szyk zdania ze znacznikiem czasu to:
+W języku baskijskim typowy szyk zdania z określeniem czasu to:
 
 > **KIEDY + GDZIE + CO + CZASOWNIK**
 
@@ -181,7 +181,7 @@ W języku baskijskim typowy szyk zdania ze znacznikiem czasu to:
 
 To nie jedyna możliwość — język baskijski pozwala na przesuwanie elementów w celu ich podkreślenia — ale jeśli będziesz trzymać się tego szyku, nie popełnisz błędu.
 
-## Mini-rozmowa
+## Minirozmowa
 
 > *— Eta gaur zer egin duzu, Maialen?*
 >

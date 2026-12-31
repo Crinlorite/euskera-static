@@ -98,7 +98,7 @@ exercises:
 
 | 質問 | 日本語 |
 |---|---|
-| *Zer ordutan esnatzen zara?* | 何時に起きますか？ |
+| *Zer ordutan esnatzen zara?* | 何時に目が覚めますか？ |
 | *Zer ordutan jaikitzen zara?* | 何時にベッドから出ますか？ |
 | *Zer ordutan gosaltzen duzu?* | 何時に朝食をとりますか？ |
 | *Zer ordutan bazkaltzen duzu?* | 何時に昼食をとりますか？ |
@@ -139,7 +139,7 @@ exercises:
 
 このテンプレートにあなたの実際の情報を入れてみましょう。学んだことを定着させる一番の方法です：
 
-1. **何時に起きるか：** *Goizeko ___ esnatzen naiz.*
+1. **何時に目が覚めるか：** *Goizeko ___ esnatzen naiz.*
 2. **起きてから何をするか：** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **仕事や学校にどうやって行くか：** *... oinez / autoz / autobusez joaten naiz.*
 4. **午後に何をするか：** *Arratsaldean ...*

@@ -90,7 +90,7 @@ exercises:
 
 一日について語るには、この流れに従いましょう：
 
-1. **いつ起きたか** → *Gaur ___ esnatu naiz.*
+1. **いつ目が覚めたか** → *Gaur ___ esnatu naiz.*
 2. **午前中に何をしたか** → *Goizean ...*
 3. **どこかへどうやって行ったか** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
 4. **何を食べたり飲んだりしたか** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
@@ -108,7 +108,7 @@ exercises:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 大まかな訳：
-> *今日、私は朝7時に起きました。すぐに起きてシャワーを浴びました。朝食にカフェオレを飲み、トーストを食べました。それから家を出て、歩いてeuskaltegiに行きました。午前中はバスク語を勉強し、仲間と話しました。*
+> *今日、私は朝7時に目が覚めました。すぐに起きてシャワーを浴びました。朝食にカフェオレを飲み、トーストを食べました。それから家を出て、歩いてバスク語学校に行きました。午前中はバスク語を勉強し、仲間と話しました。*
 >
 > *正午に家に帰りました。昼食にサラダと魚を食べました。その後、昼寝をしました。*
 >
@@ -138,7 +138,7 @@ exercises:
 
 これが鍵です。2つのシステムは共存し、しばしば同じ会話の中で混ざり合います。
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — 毎日7時に起きますが、今日は7時半に起きました。
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — 毎日7時に目が覚めますが、今日は7時半に目が覚めました。
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — 普段はコーヒーを飲みますが、今日は紅茶を飲みました。
 

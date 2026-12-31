@@ -141,7 +141,7 @@ Outras peças com seu próprio verbo:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — Está nublado / ensolarado.
 
-> **Note:** o tempo em basco "**faz**" coisas com *egin* e o auxiliar **du** (sem sujeito visível): *euria egingo du*, *bero handia egiten du*. É como o português «faz calor» — só que em basco a chuva também se «faz».
+> **Note:** o tempo em basco "**faz**" coisas com *egin* e o auxiliar **du** (sem sujeito visível): *euria egingo du*, *bero handia egiten du*. É como o português "faz calor" — só que em basco a chuva também se "faz".
 
 ## Como se pergunta
 

@@ -144,7 +144,7 @@ Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lecc
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — No me'n xublidaré de brenca... espero!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Pillarás o cargador? L'anyo pasau te'n xublidés. (Zas: pasau + futuro en a mesma frase, livel A2 desbloquiau.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Pillarás o cargador? L'anyo pasau te'n xublidés. (Zas: pasau + futuro en a mesma frase, ran A2 desbloquiau.)
 
 ## Dialogo: o plan d'a puent
 

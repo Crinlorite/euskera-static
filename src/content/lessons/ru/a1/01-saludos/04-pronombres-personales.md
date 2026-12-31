@@ -95,7 +95,7 @@ exercises:
 
 Для отрицания поставьте **ez** перед глаголом:
 
-- *Ni ez naiz Egoitz.* — Я не Egoitz.
+- *Ni ez naiz Egoitz.* — Я не Эгойц.
 - *Hau ez da nire kalea.* — Это не моя улица.
 - *Gu ez gara ikasleak.* — Мы не студенты.
 

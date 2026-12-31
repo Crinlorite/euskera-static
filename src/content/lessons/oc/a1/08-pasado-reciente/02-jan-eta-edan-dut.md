@@ -100,7 +100,7 @@ exercises:
     es: è dromit
 ---
 
-Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minje *quauquarren*, ved *quauquarren*, lieg *quauquarren*. En basc, aguesti vèrbs empleguen er auxiliar **ukan** (dut, duzu, du…). En passat recent, era formula ei:
+Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minge *quauquarren*, ve *quauquarren*, lieg *quauquarren*. En basc, aguesti vèrbs empleguen er auxiliar **ukan** (dut, duzu, du…). En passat recent, era formula ei:
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
@@ -108,17 +108,17 @@ Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minje 
 
 | Participi | Jo (è…) | Aranés |
 |---|---|---|
-| *jan* | **jan dut** | è manjat |
+| *jan* | **jan dut** | è minjat |
 | *edan* | **edan dut** | è begut |
 | *ikusi* | **ikusi dut** | è vist |
-| *irakurri* | **irakurri dut** | è legit |
+| *irakurri* | **irakurri dut** | è liejut |
 | *entzun* | **entzun dut** | è escotat |
 | *erosi* | **erosi dut** | è crompat |
-| *egin* | **egin dut** | è hèit |
-| *hartu* | **hartu dut** | è pres / agafat |
+| *egin* | **egin dut** | è hèt |
+| *hartu* | **hartu dut** | è pres / gahat |
 | *ekarri* | **ekarri dut** | è portat |
 | *eraman* | **eraman dut** | è emportat |
-| *ikasi* | **ikasi dut** | è aprés / è estudiat |
+| *ikasi* | **ikasi dut** | è aprenut / è estudiat |
 | *eskatu* | **eskatu dut** | è demanat |
 | *ordaindu* | **ordaindu dut** | è pagat |
 | *idatzi* | **idatzi dut** | è escrit |
@@ -129,11 +129,11 @@ Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minje 
 | *afaldu* | **afaldu dut** | è sopat |
 | *lan egin* | **lan egin dut** | è trabalhat |
 
-## Conjugacion completa d'un vèrb
+## Conjugason complèta d'un vèrb
 
 Prenem *ikusi* (véder) coma exemple:
 
-| Pronom + subjècte | Forma | Aranés |
+| Pronòm + subjècte | Forma | Aranés |
 |---|---|---|
 | Nik | **ikusi dut** | È vist |
 | Zuk | **ikusi duzu** | As vist |
@@ -142,24 +142,24 @@ Prenem *ikusi* (véder) coma exemple:
 | Zuek | **ikusi duzue** | Auetz vist |
 | Haiek | **ikusi dute** | An vist |
 
-> Eth subjècte des vèrbs transitius pòrte era marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veiràs soent, sustot quan eth subjècte ei un nòm: *Mikelek* (Mikel a…), *Maialenek* (Maialen a…). Se te confon, en A1 pòdes omitir eth pronom e meter sonque eth vèrb: eth contèxte ei pro.
+> Eth subjècte des vèrbs transitius pòrte era marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veiràs soent, sustot quan eth subjècte ei un nòm: *Mikelek* (Mikel a…), *Maialenek* (Maialen a…). Se te confon, en A1 pòs omitir eth pronòm e méter sonque eth vèrb: eth contèxte ei pro.
 
 ## Frases tipiques
 
-- *Gaur goizean egunkaria irakurri dut.* — Aguest maitin è legit eth jornau.
-- *Bazkaltzeko arraina jan dut.* — Tà dinar è manjat peish.
+- *Gaur goizean egunkaria irakurri dut.* — Aguest maitin è liejut eth jornau.
+- *Bazkaltzeko arraina jan dut.* — Tà dinar è minjat peish.
 - *Lagunekin kafea hartu dut.* — È pres un cafè damb es amics.
 - *Mikelek ardoa erosi du.* — Mikel a crompat vin.
-- *Guk pelikula bat ikusi dugu.* — Auem vist un filme.
+- *Guk pelikula bat ikusi dugu.* — Auem vist un film.
 - *Haiek euskara ikasi dute gaur.* — An estudiat basc aué.
 
 ## Negacion
 
-Tà díder "non è hèit X", **ez** se met deuant der auxiliar:
+Tà díder "non è hèt X", **ez** se met deuant der auxiliar:
 
 > *Ez dut bazkaldu.* — Non è dinat.
 >
-> *Ez du egunkaria irakurri.* — Non a legit eth jornau.
+> *Ez du egunkaria irakurri.* — Non a liejut eth jornau.
 >
 > *Ez dugu ardorik edan.* — Non auem begut vin. (Fixa-te en *ardorik*: damb era negacion, er objècte soent pòrte eth partitiu **-rik**.)
 
@@ -171,4 +171,4 @@ Tà díder "non è hèit X", **ez** se met deuant der auxiliar:
 >
 > *— Nik tortilla egin dut, baina ez dut postrerik jan.*
 
-> **Resum visuau:** se era accion a un objècte explicit o implicit (manjar quauquarren, véder quauquarren, hèr quauquarren), er auxiliar ei **dut** (e derivats). Memoriza aguesti parelhs vèrb-auxiliar e eth rèste gesserà tot solet.
+> **Resum visuau:** se era accion a un objècte explicit o implicit (minjar quauquarren, véder quauquarren, hèr quauquarren), er auxiliar ei **dut** (e derivats). Memoriza aguestes parelhes vèrb-auxiliar e era rèsta gesserà tota soleta.

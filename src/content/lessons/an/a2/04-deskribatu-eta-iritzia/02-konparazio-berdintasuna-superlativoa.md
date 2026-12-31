@@ -87,7 +87,7 @@ exercises:
 En ista lección completas a familia d'as comparanzas con dos piezas:
 
 1. **Igualdat** ("tan... como", "tanto como"): *bezain*, *adina*, *beste*.
-2. **Superlativo** ("o mas..."): *-en + a*.
+2. **Superlativo** ("o más..."): *-en + a*.
 
 ## Igualdat: *bezain*
 
@@ -135,15 +135,15 @@ Atra forma d'igualdat, ista vegada de **modo** u **manera**:
 >
 > - *Zu **bezain** altua* — tan alto como tu (cualidat)
 > - *Zuk **bezala** hitz egiten du* — charra como tu (modo)
-> - *Zuk **adina** ikasten du* — estudeya tanto como tu (cantidat)
+> - *Zuk **adina** ikasten du* — estudia tanto como tu (cantidat)
 
 ## Superlativo: *-en + a*
 
-Pa "o mas..." adhibes **-en** a l'adchectivo u adverbio + l'articlo **-a**:
+Pa "o más..." adhibes **-en** a l'adchectivo u adverbio + l'articlo **-a**:
 
 | Adchectivo | Superlativo |
 |---|---|
-| *handia* (gran) | *handi**ena*** (o mas gran) |
+| *handia* (gran) | *handi**ena*** (o más gran) |
 | *txikia* (chicot) | *txiki**ena*** |
 | *polita* (poliu) | *polit**ena*** |
 | *zaharra* (viello) | *zaharr**ena*** |
@@ -152,9 +152,9 @@ Pa "o mas..." adhibes **-en** a l'adchectivo u adverbio + l'articlo **-a**:
 | *ona* (bueno) | **onena** (irregular: **hoberena**) |
 | *txarra* (malo) | **txarrena** / **okerrena** |
 
-> *Liburu hau **politena** da.* — Iste libro ye o mas poliu.
+> *Liburu hau **politena** da.* — Iste libro ye o más poliu.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia ye a ciudat mas polida d'Euskal Herria, seguntes muitos.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia ye a ciudat más polida d'Euskal Herria, seguntes muitos.
 
 ## Superlativo + grupo: *-etan / -etako*
 
@@ -162,41 +162,41 @@ Cuan indicas **drento de qué grupo**, fas servir o caso locativo u o chenitivo:
 
 | Aragonés | Basco |
 |---|---|
-| O mas alto d'a clase | *Klaseko **altuena*** |
-| A mas rapida d'o mundo | *Munduko **azkarrena*** |
+| O más alto d'a clase | *Klaseko **altuena*** |
+| A más rapida d'o mundo | *Munduko **azkarrena*** |
 | O millor de toz | *Denetan **onena*** / *Guztietan **onena*** |
 | O pior d'os días | *Egunetan **txarrena*** |
 
-> *Klaseko ikasle **azkarrena** da.* — Ye l'alumno mas rapido d'a clase.
+> *Klaseko ikasle **azkarrena** da.* — Ye l'alumno más rapido d'a clase.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — A montanya mas alta d'Euskal Herria ye Hiru Erregeen Mahaia (a Mesa d'os Tres Reis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — A montanya más alta d'Euskal Herria ye Hiru Erregeen Mahaia (a Mesa d'os Tres Reis).
 
-## *Gehien / gutxien* — o que mas / o que menos
+## *Gehien / gutxien* — o que más / o que menos
 
 Equivalents superlativos de cantidat u frecuencia:
 
 | Aragonés | Basco |
 |---|---|
-| O que mas me fa goyo | *Gehien gustatzen zaidana* |
+| O que más me fa goyo | *Gehien gustatzen zaidana* |
 | O que menos faigo | *Gutxien egiten dudana* |
-| Qui mas estudeya | *Gehien ikasten duena* |
+| Qui más estudia | *Gehien ikasten duena* |
 
 ## Mini-comparanza cultural
 
 Frases tipicas:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (a Mesa d'os Tres Reis) ye o mont mas alto d'Euskal Herria.
-- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ye l'acción mas gran a favor d'o basco.
-- *Sanferminak festa famatuenak dira.* — Sant Fermín ye a fiesta mas famosa.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (a Mesa d'os Tres Reis) ye o mont más alto d'Euskal Herria.
+- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ye l'acción más gran a favor d'o basco.
+- *Sanferminak festa famatuenak dira.* — Sant Fermín ye a fiesta más famosa.
 
 ## Truco pa memorizar
 
 | Forma | Eixemplo |
 |---|---|
-| Comparativo (mas X que Y) | *Y baino X-**agoa*** |
+| Comparativo (más X que Y) | *Y baino X-**agoa*** |
 | Igualdat (tan X como Y) | *Y bezain X* |
 | Igualdat de cantidat (tanto X como Y) | *Y adina X* |
-| Superlativo (o mas X) | *X-**ena*** |
+| Superlativo (o más X) | *X-**ena*** |
 | Superlativo en grupo | *Z-ko / Z-etan + X-**ena*** |
 
 ## Mini-dialogo

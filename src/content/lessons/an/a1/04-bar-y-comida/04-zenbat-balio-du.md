@@ -106,7 +106,7 @@ exercises:
     es: euro
 ---
 
-Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenestas dos cosas: a formula **Zenbat balio du?** y os numers dica 100. O sistema de numers d'o basco ye **vichesimal** (se basa en grupos de 20), asinas que requiere un poquet de costumbre.
+Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenistas dos cosas: a formula **Zenbat balio du?** y os numeros dica 100. O sistema de numeros d'o basco ye **vichesimal** (se basa en grupos de 20), asinas que requiere un poquet de costumbre.
 
 ## A pregunta clau
 
@@ -115,11 +115,11 @@ Pa preguntar precios en basco y entender lo que te dicen cuan te cobran, amenest
 | *Zenbat balio du?* | Cuánto cuesta? |
 | *Zenbat da?* | Cuánto ye? |
 | *Zenbat dira denera?* | Cuánto ye en total? |
-| *Pagatu daiteke?* | Se puet pagar? |
+| *Pagatu daiteke?* | Se puede pagar? |
 
 > **Zenbat** ye "cuánto / cuántos" — ya lo viés con *Zenbat urte dituzu?* ("Cuántos anyos tiens?"). **Balio du** = "vale / cuesta".
 
-## Numers dica 20 (recordatorio)
+## Numeros dica 20 (recordatorio)
 
 Ya viés os d'o 1 a o 10 en a unidat d'a familia. Aquí os d'o 11 a o 20:
 
@@ -154,9 +154,9 @@ Aquí ye a sorpresa d'o basco. As decenas se cuentan **en grupos de 20**:
 | 90 | *laurogeita hamar* | "cuatro 20 y 10" |
 | 100 | *ehun* | base |
 
-> Pa os numers intermeyos, sigues a mesma lochica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). A o prencipio cuesta; con a practica d'o bar y os precios sale solo.
+> Pa os numeros intermeyos, sigues a mesma lochica: 25 = *hogeita bost* ("20 y 5"), 67 = *hirurogeita zazpi* ("tres 20 y 7"). A o prencipio cuesta; con a practica d'o bar y os precios sale solo.
 
-## Decir un pre
+## Decir un precio
 
 | Precio | Basco |
 |---|---|
@@ -166,29 +166,29 @@ Aquí ye a sorpresa d'o basco. As decenas se cuentan **en grupos de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixa-te que **euro** no leva a `-a` cuan va precediu d'un numero (igual que en *bi lagun*, "dos amigos"). As cantidatz exactas en centimos se dicen como en aragonés: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa-te que **euro** no leva a `-a` cuan va precediu d'un numero (igual que en *bi lagun*, "dos amigos"). As cantidaz exactas en centimos se dicen como en aragonés: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Mercar varios elementos
 
-Cuan demandas mas d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta de *dut*/*dugu*:
+Cuan demandas más d'un, acuerda-te d'emplegar **ditut** u **ditugu** en cuenta de *dut*/*dugu*:
 
-- *Bi kafe hartuko ditut.* — Prenderé dos cafés.
-- *Hiru ogitarteko hartuko ditugu.* — Prenderemos tres entrepans.
+- *Bi kafe hartuko ditut.* — Preneré dos cafés.
+- *Hiru ogitarteko hartuko ditugu.* — Preneremos tres entropans.
 
-## Adchetivos pa charrar de precios
+## Adchectivos pa charrar de precios
 
 - **garesti** — caro (tamién *garestia* con articlo)
 - **merke** — barato (*merkea* con articlo)
 - **doan** — de baldes
 
 > *Hau oso garestia da!* — Isto ye muito caro!
-> *Bilbon kafea merkea da.* — En Bilbo o café ye barato.
+> *Bilbon kafea merkea da.* — En Bilbau o café ye barato.
 
 ## Mini-dialogo
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> Un café solo y un entrepán. Cuánto ye en total?
+> Un café solo y un entropán. Cuánto ye en total?
 >
 > — *Lau euro eta berrogeita hamar.*
 >

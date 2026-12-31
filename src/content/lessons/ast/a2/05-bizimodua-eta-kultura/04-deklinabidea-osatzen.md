@@ -79,7 +79,7 @@ exercises:
     es: el periódicu d'hoi
 ---
 
-Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta al repertoriu d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son les qu'apaecen en cualquier exame A2 y completen la "rosa" del eusquera.
+Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta al repertoriu d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son les qu'apaecen en cualquier esame A2 y completen la "rosa" del eusquera.
 
 ## NORENTZAT — pa quién (destinativu)
 
@@ -119,7 +119,7 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 
 > *Korrika egin dugu **plazaraino**.* — Corrimos hasta la plaza.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — Vieno hasta Bilbao y depués volvió.
+> *Bilbo**raino** etorri zen eta gero itzuli.* — Vieno hasta Bilbao y dempués volvió.
 
 ## NORANTZ — escontra (direición)
 
@@ -132,7 +132,7 @@ Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta 
 | Escontra'l sur | *hego**rantz*** |
 | Escontra ti | *zu**ganantz*** (con personas, *-ntz* va detrás de *-gana*, como en *zugana*) |
 
-> *Etxe**rantz** abiatu nintzen.* — Dirixime escontra casa.
+> *Etxe**rantz** abiatu nintzen.* — Dirixíme escontra casa.
 >
 > *Itsaso**rantz** dago etxea.* — La casa ta empobinada escontra la mar.
 
@@ -148,7 +148,7 @@ Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustant
 | zu | *zugatik* | por ti |
 | bera / hura | *beragatik* / *harengatik* | por él/ella |
 | Lander | *Landerrengatik* | por Lander |
-| la madre | *amarengatik* | por la madre |
+| la madre | *amarengatik* | pola madre |
 | l'amor | *maitasunarengatik* | pol amor |
 | la lluvia | *euriagatik* | pola lluvia |
 
@@ -158,7 +158,7 @@ Pa preguntar el motivu: **zergatik?** (¿por qué?). Pa responder con un sustant
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — ¿Por qué lo fixisti? — Por ti.
 
-> **Nota:** estrema *-gatik* (causa: "por", "por culpa de") de *-rentzat* (destinatariu: "pa"). Coincide col asturianu: *zuregatik egin dut* = fícelo **por** ti; *zuretzat egin dut* = fícelo **pa** ti.
+> **Nota:** estrema *-gatik* (causa: "por", "por culpa de") de *-rentzat* (destinatariu: "pa"). Coincide col asturianu: *zuregatik egin dut* = fíxilo **por** ti; *zuretzat egin dut* = fíxilo **pa** ti.
 
 ## NONGO / NOIZKO — de qué llugar / momentu
 
@@ -167,9 +167,9 @@ Yá visti *NON* (-an: en) n'A1. **NONGO** y **NOIZKO** converten un llugar o un 
 | Asturianu | Eusquera |
 |---|---|
 | La xente **de** Bilbao | *Bilbo**ko** jendea* |
-| El muséu **de** Donosti | *Donostia**ko** museoa* |
-| El periódicu **d**'hoi | *Gaur**ko** egunkaria* |
-| L'exame **de** mañana | *Bihar**ko** azterketa* |
+| El muséu **de** Donostia | *Donostia**ko** museoa* |
+| El periódicu **de** güei | *Gaur**ko** egunkaria* |
+| L'esame **de** mañana | *Bihar**ko** azterketa* |
 | La fiesta **de** xunetu | *Uztaileko jaia* |
 
 > Ye'l casu **NONGO/NOIZKO** (-ko tres vocal: *Bilboko, etxeko*; -eko tres consonante: *uztaileko*; con alverbios, -ko o -go: *gaurko, oraingo*): "d'ónde" / "de cuándo" en sentíu atributivu.
@@ -222,6 +222,6 @@ Agora yá remanes tolos casos básicos:
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitivu (negación) | -rik | *etxerik (ez dago)* |
 
-> **Retu A2:** escribe una frase con cada casu usando'l sustantivu *herri* (pueblu). Vas ver cómo funciona tola maquinaria del eusquera nuna sola pallabra.
+> **Retu A2:** escribi una frase con cada casu usando'l sustantivu *herri* (pueblu). Vas ver cómo funciona tola maquinaria del eusquera nuna sola pallabra.
 
 > **Nota pedagóxica:** estes declinaciones son la "puerta a B1": si les domines, yá pues construyir frases riques n'información (destín, motivu, atributu, direición). En B1 afóndense los usos astrautos y amiéstense dalgunes más (instrumental con valor causal, partitivu estendíu).

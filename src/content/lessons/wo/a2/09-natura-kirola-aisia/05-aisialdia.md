@@ -95,14 +95,14 @@ exercises:
 
 Tëj bu unite: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak fer. Fii lépp dafa dajee: plaan yi (unite 06), dajee (unite 06), bëgg-bëgg (njàng bu jiitu) ak xaalisu tike (A1). A2 tàmbali na mel ni dund bu dëgg.
 
-## Menu bu diw-ayubés
+## Menu bu wikën
 
 | Wolof | Euskera |
 |---|---|
 | Konsër bi | *kontzertua* |
 | Teatër (kër) | *antzokia* |
 | Pées bu teatër | *antzezlana* |
-| Sinima bi | *zinema* |
+| Sinemaa bi | *zinema* |
 | Mize bi | *museoa* |
 | Eksposisyoŋ bi | *erakusketa* |
 | Festibal bi | *jaialdia* |
@@ -146,4 +146,4 @@ Tëj bu unite: **waxtu bu féex ci dëkk bu mag** — konsër, teatër, mize ak 
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Ci fer jënd nanu fromaas, mburu ak sidar. Jaroon na ko.
 
-> **Kàddu:** ajenda bu aada bu Bask am na baatam: *gaztetxea* («txoko» bu ñu yor seen bopp, bu konsër yu tuuti njëg), *bertso-saioa* (ndaje bu bertsolari), *herriko jaiak*… Ak *Azoka* bu gën a mag: **Durangoko Azoka**, fer bu téere ak disku bu Bask ci desàmbar — aj bu at bu jàngkat bu euskaldun.
+> **Kàddu:** ajeenda bu aada bu Bask am na baatam: *gaztetxea* («txoko» bu ñu yor seen bopp, bu konsër yu tuuti njëg), *bertso-saioa* (ndaje bu bertsolari), *herriko jaiak*… Ak *Azoka* bu gën a mag: **Durangoko Azoka**, fer bu téere ak disku bu Bask ci desàmbar — aj bu at bu jàngkat bu euskaldun.

@@ -141,7 +141,7 @@ Altres peces amb el seu propi verb:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — Està ennuvolat / assolellat.
 
-> **Fixa-t'hi:** el temps en basc "**fa**" coses amb *egin* i l'auxiliar **du** (sense subjecte visible): *euria egingo du*, *bero handia egiten du*. És calcat al català «fa calor» — només que la pluja també es «fa».
+> **Fixa-t'hi:** el temps en basc "**fa**" coses amb *egin* i l'auxiliar **du** (sense subjecte visible): *euria egingo du*, *bero handia egiten du*. És calcat al català "fa calor" — només que la pluja també es "fa".
 
 ## Com es pregunta
 

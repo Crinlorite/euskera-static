@@ -158,7 +158,7 @@ O imperativo é a forma padrão em:
 - **Sala de aula:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
 - **Médico:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
-## Mini-texto
+## Minitexto
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >

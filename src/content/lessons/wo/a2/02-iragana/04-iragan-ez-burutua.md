@@ -90,7 +90,7 @@ exercises:
 
 Seetal prezan ak pase bu jeexul:
 
-| Prezan (lu doon téy) | Pase bu jeexul (lu doon ci pase) |
+| Prezan (lu doon tey) | Pase bu jeexul (lu doon ci pase) |
 |---|---|
 | *Lan egiten dut* (damay liggéey) | *Lan egiten **nuen*** (daan naa liggéey) |
 | *Bilbon bizi naiz* (damay dëkk) | *Bilbon bizi **nintzen*** (daan naa dëkk) |
@@ -119,11 +119,11 @@ Seetal prezan ak pase bu jeexul:
 | Wuutu-tur | Pase bu jeexul | Wolof |
 |---|---|---|
 | nik | *egiten* **nuen** | daan naa ko def |
-| zuk | *egiten* **zenuen** | yow ko daan |
-| hark | *egiten* **zuen** | moom ko daan |
-| guk | *egiten* **genuen** | nun ko daan |
-| zuek | *egiten* **zenuten** | yeen ko daan |
-| haiek | *egiten* **zuten** | ñoom ko daan |
+| zuk | *egiten* **zenuen** | daan nga ko def |
+| hark | *egiten* **zuen** | daan na ko def |
+| guk | *egiten* **genuen** | daan nanu ko def |
+| zuek | *egiten* **zenuten** | daan ngeen ko def |
+| haiek | *egiten* **zuten** | daan nañu ko def |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Baay bi daan na togg reer bu rafet dibéer bu ne.
 
@@ -178,12 +178,12 @@ Firndeer yii dañuy dëddu kàddu gi jëm pase bu jeexul / lu doon:
 >
 > **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Bu njëkk daan naa dem kër Irati ayubés bu ne. Fa daan nanu naan kafe te daan nanu wax lu yàgg.
 >
-> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Démb, bi ñu doon naan kafe, telefon bi woo na.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Démb, bi nu doon naan kafe, telefon bi woo na.
 
-## Fiir yi gën a bari
+## Fiir yi gën a bare
 
 1. **Jëf bu dëppoo + -tzen** dafay dox lu bare. Moytul: *jan → jaten* (du *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Yii dañu leen denc ci A1.
 2. **Bul tekki baat ci baat "doon nekk"**: ci euskera pase bu jeexul dafay ëmb lu bare ci nettali bu pase, soxlawul nga yokk *ari*.
 3. **Jëf ju taxaw bi mooy benn** ak bu partisip (participe) (*nintzen, nuen*); li soppeeku rekk mooy anam bu jëf bu mag.
 
-> **Tënk bu gàtt:** bu kàddu gi tontu "lan la am?" → *partizipio + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez-burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (progresiboa).
+> **Tënk bu gàtt:** bu kàddu gi tontu "lan moo am?" → *partizipio + jëf ju taxaw* (burutua). Bu tontu "lan nga daan def?" walla "naka mu nekke?" → *-tzen + jëf ju taxaw ci pase* (ez-burutua). Bu tontu "lan nga doon def ci waxtu woowu?" → *-tzen ari + izan ci pase* (progresiboa).

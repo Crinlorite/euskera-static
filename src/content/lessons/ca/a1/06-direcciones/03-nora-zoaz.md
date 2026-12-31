@@ -151,7 +151,7 @@ Per respondre, afegim **`-ra`** al lloc de destinació. El patró s'adapta segon
 | Madril | **Madrilera** | *Madrilera doaz.* — Van a Madrid. |
 | mendi (muntanya) | **mendira** | *Mendira goaz larunbatean.* — Anem a la muntanya dissabte. |
 
-> **Mini-truc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (estant a Bilbao), ja saps formar *Bilbora* (cap a Bilbao): canvia *-n* per *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*. Compte amb *Iruñea*: la seva *-a* final és l'article i es perd davant de *-ra*: *Iruñean*, però *Iruñera*.
+> **Minitruc:** *non* → *nora* segueixen el mateix patró que *kale-an* → *kale-ra*. Si saps formar *Bilbon* (estant a Bilbao), ja saps formar *Bilbora* (cap a Bilbao): canvia *-n* per *-ra*. Si saps formar *Madrilen*, saps formar *Madrilera*. Compte amb *Iruñea*: la seva *-a* final és l'article i es perd davant de *-ra*: *Iruñean*, però *Iruñera*.
 
 ## Zertara? — "A què?"
 

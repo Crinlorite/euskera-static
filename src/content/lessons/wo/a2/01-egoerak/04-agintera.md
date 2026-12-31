@@ -88,7 +88,7 @@ exercises:
 
 **Ndigal** (*agintera*) (impératif) di taxaw ngir jox ay ndigal, laaj, ak jox digal. Ci euskera **dafa gën a yomb ni mu mel**: anam bu gën a bare dafa tollu ak **partisip** (participe) bu jëf (verbe).
 
-## Sàrti bu ñu miin: jëfandikool partisip
+## Sàrt bu ñu miin: jëfandikool partisip
 
 Ci ndigal yu bare ci bés bi, jëf bi di feeñ ci anamu partisip, ñàkk jëf ju taxaw (auxiliaire):
 
@@ -142,7 +142,7 @@ Anam yii gudd lañu ngir jàng; ci A2 doy na **emadazu / esadazu / emaiozu / esa
 Ndigal ci euskera **du metti** boo yokkee baat bu yaru:
 
 - *Mesedez* — ngir Yàlla
-- *Ahal baduzu* — boo mënée
+- *Ahal baduzu* — boo mënee
 - *Faborez* (meneen waxin, ci waxu mbedd)
 - *Eskerrik asko aldez aurretik* — jërejëf bu njëkk
 
@@ -164,4 +164,4 @@ Ndigal mooy anam bu taxaw ci:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak bér bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak muuñ, doy na. Boo bëggee lu gën a yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinga ma jox...?).
+> **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak barab bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak muuñ, doy na. Boo bëggee lu gën a yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinga ma jox...?).

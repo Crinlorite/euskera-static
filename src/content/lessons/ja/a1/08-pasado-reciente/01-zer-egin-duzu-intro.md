@@ -122,10 +122,10 @@ exercises:
 | 代名詞 | 助動詞 | 例 |
 |---|---|---|
 | ni (私) | naiz | *joan **naiz*** (行きました) |
-| zu (君) | zara | *etorri **zara*** (来ました) |
+| zu (あなた) | zara | *etorri **zara*** (来ました) |
 | hura (彼/彼女) | da | *esnatu **da*** (目が覚めました) |
 | gu (私たち) | gara | *joan **gara*** (行きました) |
-| zuek (君たち) | zarete | *etorri **zarete*** (来ました) |
+| zuek (あなたたち) | zarete | *etorri **zarete*** (来ました) |
 | haiek (彼ら/彼女ら) | dira | *joan **dira*** (行きました) |
 
 ### ukan (NOR-NORK) を使う場合 — dut / duzu / du / dugu / duzue / dute
@@ -133,10 +133,10 @@ exercises:
 | 代名詞 | 助動詞 | 例 |
 |---|---|---|
 | nik (私が) | dut | *jan **dut*** (食べました) |
-| zuk (君が) | duzu | *ikusi **duzu*** (見ました) |
+| zuk (あなたが) | duzu | *ikusi **duzu*** (見ました) |
 | hark (彼/彼女が) | du | *erosi **du*** (買いました) |
 | guk (私たちが) | dugu | *egin **dugu*** (しました) |
-| zuek (君たちが) | duzue | *jan **duzue*** (食べました) |
+| zuek (あなたたちが) | duzue | *jan **duzue*** (食べました) |
 | haiek (彼ら/彼女らが) | dute | *ikusi **dute*** (見ました) |
 
 ## ミニ会話

@@ -44,7 +44,7 @@ exercises:
   - { eu: 'Bi biloba ditu', es: 'Am na ñaari sët' }
 ---
 
-Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aitona-amonak** lañu gën a taamu, te maanaam mooy "maam yi" (ñaar yépp). Dinga gis itam *aiton-amonak*, melo bu cosaan; diksoneer bu Euskaltzaindia jox na *aitona-amonak*.
+Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aitona-amonak** lañu gën a taamu, te maanaam mooy "maam yi" (ñaar yépp). Dinga gis itam *aiton-amonak*, melo bu cosaan; diksiyoner bu Euskaltzaindia jox na *aitona-amonak*.
 
 ## Kos
 

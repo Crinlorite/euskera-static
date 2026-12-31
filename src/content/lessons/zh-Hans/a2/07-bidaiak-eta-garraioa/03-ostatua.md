@@ -113,7 +113,7 @@ exercises:
 >
 > ***Zenbat da gaua**?* — 一晚多少钱？
 
-本课的语法点是**目的格 -rako / -(e)tarako**（为了）：*gau baterako*（一晚），*astebururako*（一个周末）。你在A1级别学过 *norentzat*（为了谁）；这个是它的“亲戚”，用于时间和事物。
+本课的语法点是**目的格 -rako / -(e)tarako**（为了）：*gau baterako*（一晚），*astebururako*（为周末）。你在A1级别学过 *norentzat*（为了谁）；这个是它的“亲戚”，用于时间和事物。
 
 ## 在前台
 
@@ -139,4 +139,4 @@ exercises:
 | 能7点叫醒我吗？ | *Zazpietan esnatuko nauzu, mesedez?* |
 | 一切都很好，谢谢 | *Dena primeran, eskerrik asko* |
 
-> **注意：** *landetxeak*（农家乐）是巴斯克旅游的瑰宝：农庄、乡村早餐和宁静。如果你预订一家，你来的时候会说 *gela bikoitz bat nahi nuke*，走的时候会说 *datorren urtean itzuliko gara*。 😄
+> **注意：** *landetxeak*（农家乐）是巴斯克旅游的瑰宝：农舍、乡村早餐和宁静。如果你预订一家，你来的时候会说 *gela bikoitz bat nahi nuke*，走的时候会说 *datorren urtean itzuliko gara*。 😄

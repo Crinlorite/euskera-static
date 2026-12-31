@@ -116,7 +116,7 @@ exercises:
     es: La cumpărături
 ---
 
-**Cazul NORA** (numit și *adlativ*) marchează **destinația** unei mișcări: încotro te duci. În română se traduce de obicei cu prepoziția **„la”** („*la* Bilbao”, „*la* parc”) sau cu adverbul *acasă* („mă duc *acasă*”).
+**Cazul NORA** (numit și *alativ*) marchează **destinația** unei mișcări: încotro te duci. În română se traduce de obicei cu prepoziția **„la”** („*la* Bilbao”, „*la* parc”) sau cu adverbul *acasă* („mă duc *acasă*”).
 
 ## Întrebarea: Nora?
 

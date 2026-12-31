@@ -94,7 +94,7 @@ Ci njàng bii, dinga jàng jëf (verbe) yu ñu miin ngir wax ci **etxeko lanak**
 
 ## Liggéey yu bare
 
-| Liggéey | Naka lañu ko wax |
+| Liggéey | Naka lañu ko waxe |
 |---|---|
 | Defar lal bi | *ohea egin* / *ohea jantzi* |
 | Raxas ndab yi | *ontziak garbitu* / *harrikoa egin* |

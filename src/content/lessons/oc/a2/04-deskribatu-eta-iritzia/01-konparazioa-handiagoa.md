@@ -81,14 +81,14 @@ exercises:
     es: mès rapid
 ---
 
-Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu'aqueth*, *jo sò mès baish que tu*, *era truita ei melhor qu'ager*. En basc era formula ei fòrça regulara e, un còp la mestreges, da accès a un sarròt de frases naues.
+Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu'aqueth*, *jo sò mès baish que tu*, *era truita ei milhor qu'ager*. En basc era formula ei fòrça regulara e, un còp la mestreges, da accès a un sarròt de frases naues.
 
 ## Era formula
 
 > **X baino Y-AGO(A)**
 
 - **baino** equival a "que" e va just darrèr deth dusau tèrme dera comparason (X): *Olatz **baino** altuagoa* = mès naut qu'Olatz.
-- **-ago** s'apond ar adjectiu o advèrbi (coma er "-er" anglés).
+- **-ago** s'ahig ar adjectiu o advèrbi (coma er "-er" anglés).
 - S'acompanhe un substantiu determinat, er adjectiu pòrte era sua **-a** abituau: *altuago**a***.
 
 | Aranés | Basc |
@@ -109,19 +109,19 @@ Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu
 | Eth cafè ei mès car qu'eth tè | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corr mès rapid que jo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Òrde:** en basc eth "que" (*baino*) va darrèr d'açò damb qué se compare e dauant der adjectiu, non darrèr der adjectiu. **X baino Y-agoa** literaument "X que Y-mès".
+> **Orde:** en basc eth "que" (*baino*) va darrèr d'açò damb qué se compare e deuant der adjectiu, non darrèr der adjectiu. **X baino Y-agoa** literaument "X que Y-mès".
 
 ## Adjectius irregulars
 
-Quauqui adjectius non seguissen era nòrma regulara e conven de memorizar-los:
+Quauqui adjectius non seguissen era nòrma regulara e conven memorizar-les:
 
 | Aranés | Basc |
 |---|---|
-| Bon → melhor | *ona → **hobea*** |
-| Maishant → pièger | *txarra → **okerragoa** / **txarragoa*** |
+| Bon → milhor | *ona → **hobea*** |
+| Maishant → pitjor | *txarra → **okerragoa** / **txarragoa*** |
 | Fòrça → mès | *asko → **gehiago*** |
 
-> *Liburu hau hura **baino hobea** da.* — Aguest libre ei melhor qu'aqueth.
+> *Liburu hau hura **baino hobea** da.* — Aguest libre ei milhor qu'aqueth.
 >
 > *Garazik nik **baino gehiago** ikasten du.* — Garazi estudie mès que jo.
 
@@ -133,9 +133,9 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 |---|---|
 | Trabalhi mès que tu | *Zuk **baino gehiago** lan egiten dut* |
 | Estudie mens qu'abans | *Lehen **baino gutxiago** ikasten du* |
-| Mengi mès fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
+| Mingi mès fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
-> *Gehiago* e *gutxiago* van **darrèr** deth substantiu (*fruta gehiago*) e, se non i a substantiu, dauant deth vèrb (*gehiago ikasten du*); *baino* contunhe en sòn lòc, darrèr deth dusau tèrme (*barazkiak baino*).
+> *Gehiago* e *gutxiago* van **darrèr** deth substantiu (*fruta gehiago*) e, se non i a substantiu, deuant deth vèrb (*gehiago ikasten du*); *baino* contunhe en sòn lòc, darrèr deth dusau tèrme (*barazkiak baino*).
 
 ## Comparatiu damb advèrbis
 
@@ -144,13 +144,13 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 | *azkar* (rapid) | *azkarrago* |
 | *poliki* (a plaser) | *polikiago* |
 | *ondo* (ben) | *hobeto* (irregular) |
-| *gaizki* (maument) | *okerrago* |
+| *gaizki* (mau) | *okerrago* |
 | *berandu* (tard) | *beranduago* |
-| *goiz* (de d'ora) | *goizago* |
+| *goiz* (d'ora) | *goizago* |
 
-> *Hobeto egiten duzu lan.* — Trabalhes melhor.
+> *Hobeto egiten duzu lan.* — Trabalhes milhor.
 >
-> *Goizago etorriko naiz bihar.* — Vierè mès de d'ora deman.
+> *Goizago etorriko naiz bihar.* — Vierè mès d'ora deman.
 
 ## Negacion: "mens que"
 
@@ -172,7 +172,7 @@ Ua formula fòrça productiva:
 | Non tan rapid | *Ez **hain** azkar* |
 | Non ei tan gran coma pensaues | *Ez da uste zenuen **bezain** handia* |
 
-> *Hain* servís tà "tan" (= atau de). Combinat damb *ez* foncione tà suavizar comparacions.
+> *Hain* servís tà "tan" (= atau de). Combinat damb *ez* foncione tà suavizar comparasons.
 
 ## Mini-dialòg
 
@@ -186,10 +186,10 @@ Ua formula fòrça productiva:
 
 ## Truc mnemotecnic
 
-Memorize era formula coma un blòc:
+Memoriza era formula coma un blòc:
 
 > **X baino Y-agoa da.**
 
-E tàs irregulars: **hobea, okerragoa, gehiago**. Damb açò cobrisses eth 95% des comparacions de superioritat de A2.
+E tàs irregulars: **hobea, okerragoa, gehiago**. Damb aquerò cobrisses eth 95% des comparasons de superioritat d'A2.
 
-> **Nòta culturau:** en parlar quotidian tanben sentiràs expressions arrefortilhades: *askoz handiagoa* (fòrça mès gran), *pixka bat handiagoa* (un shinhau mès gran), *dezente handiagoa* (pro mès gran). Son matisi que, sense èster estrictament de A2, apareishen en totes es converses.
+> **Nòta culturau:** en parlar quotidian tanben senteràs expressions arrefortides: *askoz handiagoa* (fòrça mès gran), *pixka bat handiagoa* (un shinhau mès gran), *dezente handiagoa* (pro mès gran). Son matisi que, sense èster estrictament d'A2, apareishen en totes es converses.

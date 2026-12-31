@@ -100,15 +100,15 @@ exercises:
 
 ## A2レベルで最も役立つ活用形
 
-NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰が (NORK):
+NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰が (NORK)：
 
-| NORI ↓ / NORK → | nik (私) | zuk (君) | hark (彼/彼女) | guk (私たち) | zuek (君たち) | haiek (彼ら) |
+| NORI ↓ / NORK → | nik (私) | zuk (あなた) | hark (彼/彼女) | guk (私たち) | zuek (あなたたち) | haiek (彼ら) |
 |---|---|---|---|---|---|---|
 | niri (私に) | — | **didazu** | **dit** | — | **didazue** | **didate** |
-| zuri (君に) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
+| zuri (あなたに) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
 | hari (彼/彼女に) | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
 | guri (私たちに) | — | **diguzu** | **digu** | — | **diguzue** | **digute** |
-| zuei (君たちに) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
+| zuei (あなたたちに) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (彼らに) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
 > **表全体を一度に暗記しないでください**。A2レベルでは、まず**dizut, diot, dit, dio**の4つのマスに集中しましょう。この4つとその派生形（digu, dizu, didate, diote）で、会話の80%はカバーできます。
@@ -121,13 +121,13 @@ NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰�
 
 | 形 | 読み方 | 意味 |
 |---|---|---|
-| **d-i-zu-t** | 「現在 + [i] + 君に + 私」 | 私が君にそれを |
+| **d-i-zu-t** | 「現在 + [i] + あなたに + 私」 | 私があなたにそれを |
 | **d-i-o-t** | 「現在 + [i] + 彼に + 私」 | 私が彼/彼女にそれを |
 | **d-i-t** | 「現在 + [i] + 私に + (彼)」 | 彼/彼女が私にそれを |
 | **d-i-o** | 「現在 + [i] + 彼に + (彼)」 | 彼/彼女が彼/彼女にそれを |
 | **d-i-gu-te** | 「現在 + [i] + 私たちに + 彼ら」 | 彼らが私たちにそれを |
 
-> NORIのマーカーは **-t/-da- (私に), -zu- (君に), -o- (彼/彼女に), -gu- (私たちに), -zue- (君たちに), -e- (彼らに)** です。
+> NORIのマーカーは **-t/-da- (私に), -zu- (あなたに), -o- (彼/彼女に), -gu- (私たちに), -zue- (あなたたちに), -e- (彼らに)** です。
 
 ## 目的語 (NOR) との一致
 
@@ -135,12 +135,12 @@ NORが単数（「それ」）の場合の表。行 = 誰に (NORI)、列 = 誰�
 
 | 単数目的語 | 複数目的語 | 日本語 |
 |---|---|---|
-| dizut | **dizkizut** | 君にそれを / 君にそれらを |
+| dizut | **dizkizut** | あなたにそれを / あなたにそれらを |
 | diot | **dizkiot** | 彼/彼女にそれを / 彼/彼女にそれらを |
 | dit | **dizkit** | 私にそれを / 私にそれらを |
 | digute | **dizkigute** | 私たちにそれを / 私たちにそれらを |
 
-> *Eman dizkizut bi liburuak.* — 君にその2冊の本をあげたよ。
+> *Eman dizkizut bi liburuak.* — あなたにその2冊の本をあげたよ。
 
 ## そしてもちろん、**NORK**には-kがつきます
 
@@ -190,7 +190,7 @@ NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 ## よくある間違い
 
 1. ***dut*と*diot*を混同しないこと。** *Dut* = NOR-NORK（「それを」）。*Diot* = NOR-NORI-NORK（「彼/彼女にそれを」）。文に**受け手**（誰かに）がいる場合、通常はNOR-NORI-NORKです。
-2. **受け手は-(r)i/-eiをとる**: *Anboto**ri** esan diot*（アンボトに）、*Anbotok*ではありません（それは主語になります）。
-3. **主語は引き続き-kをとる**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
+2. **受け手は-(r)i/-eiをとる**：*Anboto**ri** esan diot*（アンボトに）、*Anbotok*ではありません（それは主語になります）。
+3. **主語は引き続き-kをとる**：*Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **学習上の注意：** NOR-NORI-NORKの活用表はその密度の高さで有名です。A2レベルの戦略は、**まず最もよく使われる4つか5つのマスを内在化させ**、その他は読解で認識できるようにすることです。話していくうちに自然と身についていきます。

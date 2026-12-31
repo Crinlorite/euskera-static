@@ -162,10 +162,10 @@ Un mod foarte natural de a prezenta pe cineva este să spui 3-4 trăsături la r
 
 ## "Oso" și "nahiko" pentru a nuanța
 
-- **oso** alaia → foarte vesel(ă)
-- **nahiko** isila → destul de tăcut(ă)
-- **ez** oso urduria → nu foarte agitat/agitată
-- **ez** zara batere alferra → nu ești deloc leneș(ă) (*batere* întărește negația)
+- **oso** alaia → foarte vesel/ă
+- **nahiko** isila → destul de tăcut/ă
+- **ez** oso urduria → nu foarte agitat/ă
+- **ez** zara batere alferra → nu ești deloc leneș/ă (*batere* întărește negația)
 
 ## Exemplu complet
 

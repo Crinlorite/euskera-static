@@ -79,7 +79,7 @@ exercises:
     es: toi llibre
 ---
 
-Lleición final de la unidá: vamos montar **una selmana entera** xuntando too lo aprendío. Díes, futuros, cites, marcadores de cuándo... el llinguaxe de planificar.
+Lleición final de la unidá: vamos montar **una selmana entera** xuntando tolo deprendío. Díes, futuros, cites, marcadores de cuándo... el llinguaxe de planificar.
 
 ## Entruga abierta
 
@@ -89,7 +89,7 @@ Una respuesta natural usaría'l día + futuru:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> El llunes voi dir al polideportivu. El martes tengo clas d'eusquera. El miércoles voi tener una xunta. El xueves voi tar tranquilu. El vienres vamos dir a cenar colos amigos. La fin de selmana vamos dir al monte.
+> El llunes voi dir al polideportivu. El martes tengo clase d'eusquera. El miércoles voi tener una xunta. El xueves voi tar tranquilu. El vienres vamos dir a cenar colos amigos. La fin de selmana vamos dir al monte.
 
 ## Plantía básica
 

@@ -183,7 +183,7 @@ Dois verbos muito frequentes mantêm a forma **sintética** no passado, assim co
 
 > Quando o objeto de uma frase negativa é indefinido, ele geralmente aparece no partitivo (**-ik** após consoante, **-rik** após vogal): *filmik*, *ogirik*. *Ezer* ("nada") não leva sufixo: é um pronome próprio de negativas e perguntas. É o mesmo partitivo que você viu no A1.
 
-## Mini-narrativa
+## Mininarrativa
 
 > *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 

@@ -127,7 +127,7 @@ Ngir ànd ak looy naan:
 | *gazta* | fromaas |
 | *urdaiazpikoa* | jambóŋ |
 | *tortilla* | tortilla (pombiteer) |
-| *patata frijituak* | pombiteer bu ñaw |
+| *patata frijituak* | pombiteer firit |
 | *gozokia* | ñam bu suukër |
 | *txokolatea* | sokola |
 

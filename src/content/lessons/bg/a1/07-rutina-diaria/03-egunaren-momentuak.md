@@ -120,7 +120,7 @@ exercises:
 | *eguerdia* | обедът |
 | *arratsaldea* | следобедът |
 | *iluntzea* | здрачът |
-| *gaua* | нощта |
+| *gaua* | вечерта / нощта |
 
 ## "Сутринта / следобед" — локатив `-(e)an`
 
@@ -132,7 +132,7 @@ exercises:
 | по обяд | **eguerdian** |
 | следобед | **arratsaldean** |
 | привечер | **iluntzean** |
-| през нощта | **gauean** |
+| вечерта / през нощта | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Сутрин пия кафе.
 >

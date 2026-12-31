@@ -142,7 +142,7 @@ Die Adjektive kommen fast immer in gegensätzlichen Paaren vor:
 | *lotsatia* | schüchtern | — |
 | *bikaina* | ausgezeichnet, hervorragend | — |
 
-> Viele dieser Adjektive stammen von einem Substantiv + Suffix ab. Zum Beispiel kommt *langile* von *lan* ("Arbeit"); *beldurti* kommt von *beldur* ("Angst"). Du musst die interne Logik auf A1-Niveau nicht lernen, aber sie wird dir beim Auswendiglernen helfen.
+> Viele dieser Adjektive stammen von einem Substantiv + Suffix ab. Zum Beispiel kommt *langile* von *lan* („Arbeit“); *beldurti* kommt von *beldur* („Angst“). Du musst die interne Logik auf A1-Niveau nicht lernen, aber sie wird dir beim Auswendiglernen helfen.
 
 ## Struktur: genau wie bei den körperlichen Eigenschaften
 
@@ -154,13 +154,13 @@ Die Adjektive kommen fast immer in gegensätzlichen Paaren vor:
 
 ## Mehrere Adjektive aneinanderreihen
 
-Eine sehr natürliche Art, jemanden vorzustellen, ist, 3-4 Eigenschaften hintereinander aufzuzählen. Im Baskischen wird dafür die Konjunktion **eta** ("und") nur vor der letzten Eigenschaft verwendet:
+Eine sehr natürliche Art, jemanden vorzustellen, ist, 3–4 Eigenschaften hintereinander aufzuzählen. Im Baskischen wird dafür die Konjunktion **eta** („und“) nur vor der letzten Eigenschaft verwendet:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
 > Meine Schwester ist fröhlich, sympathisch und fleißig.
 
-## "Oso" und "nahiko" zur Abstufung
+## „Oso“ und „nahiko“ zur Abstufung
 
 - **oso** alaia → sehr fröhlich
 - **nahiko** isila → ziemlich still

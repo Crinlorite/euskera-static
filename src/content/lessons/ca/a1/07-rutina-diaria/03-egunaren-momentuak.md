@@ -169,7 +169,7 @@ Aquests et sortiran cada dia:
 | *gero* | després |
 | *lehen* | abans |
 
-> Atenció: vés amb compte amb **bihar** (l'endemà, "demà") i **goiza** (el matí, fins al migdia). En català fem servir la mateixa paraula, en basc no.
+> Atenció: ves amb compte amb **bihar** (l'endemà, "demà") i **goiza** (el matí, fins al migdia). En castellà es diuen amb la mateixa paraula ("mañana"); en basc, com en català, no.
 
 ## Combinant-ho tot
 
@@ -179,4 +179,4 @@ Aquests et sortiran cada dia:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Avui a les deu de la nit soparé.
 
-> **Nota cultural:** Euskal Herria és famosa pel seu *iluntze* — aquella hora del capvespre en què les *cuadrillas* surten a fer el *poteo* (ronda de *potes*/*zuritos*). No és la tarda ni la nit: és un moment del dia amb identitat pròpia.
+> **Nota cultural:** Euskal Herria és famosa pel seu *iluntze* — aquella hora del capvespre en què les colles surten a fer el *poteo* (ronda de *potes*/*zuritos*). No és la tarda ni la nit: és un moment del dia amb identitat pròpia.

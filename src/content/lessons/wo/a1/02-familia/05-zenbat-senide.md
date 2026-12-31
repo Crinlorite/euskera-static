@@ -72,10 +72,10 @@ exercises:
   - { eu: 'Hogeita hamar urte ditut', es: 'Am naa ñett-fukki at' }
 ---
 
-Ngir wax ñaata nit njaboot am, lii lañu jëfandikoo:
+Ngir wax ñaata nit la njaboot am, lii lañu jëfandikoo:
 
 - **Zenbat senide zarete?** → "Ñaata ngeen, mag ak rakk?" (laaj ci plireer (pluriel): mag yi ak rakk yi yépp, yow itam ci biir)
-- **Familia handi/txiki bat dut.** → "Am naa njaboot bu mag walla bu tuuti."
+- **Familia handi/txiki bat dut.** → "Am naa njaboot gu mag walla gu tuuti."
 
 ## Lim yi, 1 ba 10
 
@@ -105,7 +105,7 @@ Fii, benn mbind bu njëkk ci jëf (verbe) **ukan** (am). Dinañu ko seet bu baax
 
 ## Kàddu yu ñuy faral ci wax sa bopp
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot bu mag: ñaari rakk yu góor ak benn rakk bu jigéen.
+- *Familia handi bat dut: bi anaia eta arreba bat.* — Am naa njaboot gu mag: ñaari rakk yu góor ak benn rakk bu jigéen.
 - *Seme bakarra / alaba bakarra naiz.* — Man rekk la samay waajur am.
 - *Zure familia handia da?* — Sa njaboot mag na?
 

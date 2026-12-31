@@ -171,4 +171,4 @@ Un portrait type mélange plusieurs structures :
 >
 > Maialen est petite et mince. Elle a les cheveux roux et bouclés. Elle a les yeux verts. Elle porte des lunettes.
 
-Remarquez comment cela se répartit : **izan** pour les qualités générales (*txikia da*), **ukan** pour les cheveux/yeux (*ile … du*, *begi … ditu*), et *-dun*-a de nouveau avec **izan** pour les accessoires.
+Remarque comment cela se répartit : **izan** pour les qualités générales (*txikia da*), **ukan** pour les cheveux/yeux (*ile … du*, *begi … ditu*), et *-dun*-a de nouveau avec **izan** pour les accessoires.

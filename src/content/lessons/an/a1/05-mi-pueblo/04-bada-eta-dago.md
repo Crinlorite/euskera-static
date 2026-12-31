@@ -92,7 +92,7 @@ exercises:
     es: An ye a tabierna?
 ---
 
-En aragonés femos servir dos verbos diferents, "haber" y "ser", pa dos ideas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco fa servir o mesmo verbo, *egon*, pa as dos, pero las distingue muit clarament por a forma d'a frase, y ye bella cosa que conviene fixar luego.
+En aragonés femos servir dos verbos diferents, "haber" y "ser", pa dos ideas: **existir** ("bi ha una farmacia en o barrio?") y **ubicar-se** ("a farmacia ye en a carrera Mayor"). O basco fa servir o mesmo verbo, *egon*, pa as dos, pero las distingue muito clarament por a forma d'a frase, y ye bella cosa que conviene fixar luego.
 
 ## Existir vs estar
 
@@ -108,7 +108,7 @@ Cuan preguntas si bella cosa **existe** (no si an ye, sino si bi ha), fa servir 
 As dos formas son frecuents:
 
 - **Ba al dago + X-rik?** — forma estándar (con a particla interrogativa *al*).
-- **Bada(go) + X-rik?** — forma cotidiana, sin *al*.
+- **Bada(go) + X-rik?** — forma cutiana, sin *al*.
 
 Eixemplos:
 
@@ -138,11 +138,11 @@ Pa decir **"no bi ha"** femos servir o partitivo **`-rik`** sobre o substantivo:
 | *Ez dago **kafetegirik**.* | No bi ha cafetería. |
 | *Ez dago **komun publikorik**.* | No bi ha escusaus publicos. |
 
-> O sufixo **`-rik`** (u `-ik` dezaga d'una consonant) ye o "partitivo": marca un substantivo indefiniu en preguntas y negacions. Lo veremos tamién con atros verbos (*Ez dut anaiarik* — "no tiengo chirmans").
+> O sufixo **`-rik`** (u `-ik` dezaga d'una consonant) ye o "partitivo": marca un substantivo indefiniu en preguntas y negacions. Lo veyeremos tamién con atros verbos (*Ez dut anaiarik* — "no tiengo chirmans").
 
 ## Cuan ya sabes que existe — pregunta por a ubicación
 
-Una vegada te confirman que existe, lo natural ye preguntar **an ye**, y allora cambias a o patrón d'a lección anterior:
+Una vegada te confirman que existe, lo natural ye preguntar **an ye**, y allora cambeas a o patrón d'a lección anterior:
 
 > — *Ba al dago kutxazain automatikorik herrian?* — Bi ha un caixero automatico en o lugar?
 >

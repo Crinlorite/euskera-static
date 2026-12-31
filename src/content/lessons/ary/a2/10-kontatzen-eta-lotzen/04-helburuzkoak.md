@@ -103,13 +103,13 @@ exercises:
 
 ## -TZEKO: "باش" (الهدف، الاستعمال)
 
-> *Betaurrekoak **irakurtzeko** dira.* — النظاظر باش تقرا.
+> *Betaurrekoak **irakurtzeko** dira.* — النظاضر باش تقرا.
 >
 > *Euskara **ikasteko** aplikazioa.* — تطبيق باش تتعلم الباسكية. (مرحبا. 👋)
 >
 > *Denbora **aurrezteko**, trenez joango gara.* — باش نربحو الوقت، غادي نمشيو فالتران.
 >
-> *Ez daukat dirurik **sarrera ordaintzeko**.* — ماعنديش الفلوس باش نخلص الدخلة.
+> *Ez daukat dirurik **sarrera ordaintzeko**.* — ما عنديش الفلوس باش نخلص الدخلة.
 
 السؤال: ***Zertarako**?* (علاش؟ باش ندير شنو؟) → *Horretarako* (لهادشي).
 
@@ -121,7 +121,7 @@ exercises:
 >
 > *Euskara **ikastera** etorri naiz.* — جيت نتعلم الباسكية.
 >
-> *Lagunak **bisitatzera** joango gara.* — غادي نمشيو نزوروا الصحاب.
+> *Lagunak **bisitatzera** joango gara.* — غادي نمشيو نزورو الصحاب.
 >
 > *Atera zaitez **arnasa hartzera**!* — خرج تشم شوية الهوا!
 

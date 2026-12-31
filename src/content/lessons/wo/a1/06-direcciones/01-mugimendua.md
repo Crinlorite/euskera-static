@@ -113,7 +113,7 @@ exercises:
     es: wàcc
 ---
 
-Ñetti jëf (verbe) yu ñu miin dañuy feeñ saa su ne: **joan** (dem), **etorri** (ñëw) ak **ibili** (dox, "doxantu"). Ñett ñi am nañu anam yu **sintetik** (synthétique) — ñàkk jëf ju taxaw (auxiliaire) — yu ñuy faral a jëfandikoo ci prezan (présent). War nga leen a jàng ñu bokk.
+Ñetti jëf (verbe) yu ñu miin dañuy feeñ saa su ne: **joan** (dem), **etorri** (ñëw) ak **ibili** (dox, "doxantu"). Ñett yi am nañu anam yu **sintetik** (synthétique) — ñàkk jëf ju taxaw (auxiliaire) — yu ñuy faral a jëfandikoo ci prezan (présent). War nga leen a jàng ñu bokk.
 
 ## Joan — dem
 

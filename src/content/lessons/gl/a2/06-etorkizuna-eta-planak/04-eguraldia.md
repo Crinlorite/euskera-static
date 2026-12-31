@@ -120,7 +120,7 @@ Nun país onde pode facer sol, chover e volver saír o sol na mesma mañá, **fa
 | O vento | *haizea* |
 | A néboa | *lainoa* |
 | As nubes | *hodeiak* |
-| O chaparrón | *zaparrada* |
+| O ballón | *zaparrada* |
 | A temperatura | *tenperatura* |
 | Os graos | *graduak* |
 | A previsión | *iragarpena* |
@@ -155,7 +155,7 @@ Outras pezas co seu propio verbo:
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(Néboa pola mañá na costa, sol ao mediodía, nubes polo oeste, chuvia de noite, baixada de temperatura, mañá vento e chaparróns illados — o clásico menú atlántico. 😄)
+(Néboa pola mañá na costa, sol ao mediodía, nubes polo oeste, chuvia de noite, baixada de temperatura, mañá vento e ballóns illados — o clásico menú atlántico. 😄)
 
 ## Diálogo: o plan depende do ceo
 

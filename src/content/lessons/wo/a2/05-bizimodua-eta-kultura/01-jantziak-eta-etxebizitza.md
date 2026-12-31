@@ -80,7 +80,7 @@ exercises:
     es: manto
 ---
 
-Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: **taay, kabin, aksesoar**, ak **logamaa ni bérab bu nit ñiy dundandoo** (luwaas, boroom, gox, jardin).
+Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: **taay, kabin, aksesoar**, ak **logamaa ni barab bu nit ñiy dundandoo** (luwaas, boroom, gox, jardin).
 
 ## Yére: kos A2
 
@@ -149,12 +149,12 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 
 | Wolof | Euskera |
 |---|---|
-| Teras | *terraza* |
+| Teraas | *terraza* |
 | Balkoŋ | *balkoia* |
 | Jardin | *lorategia* |
 | Garaas | *garajea* |
 | Debaras | *trastelekua* |
-| Asaasëer | *igogailua* |
+| Asaŋsëer | *igogailua* |
 | Bunt bu mag | *atari* |
 
 ## Luwaas / jënd
@@ -210,4 +210,4 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tay. *Dendari* ak *bezeroa* (kiliyaŋ) dañuy waxante bu jege: laaj yi jub nañu, protokol bi néew na, te mën nga waxaale ci bitik yu tuuti. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.
+> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tey. *Dendari* ak *bezeroa* (kiliyaan) dañuy waxante bu jege: laaj yi jub nañu, protokol bi néew na, te mën nga waxaale ci bitik yu tuuti. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.

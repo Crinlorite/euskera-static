@@ -88,7 +88,7 @@ exercises:
     es: il/elle a quitté son travail
 ---
 
-Cette leçon est **intégrative** : elle combine le passé complet, l'imparfait et l'aspect progressif pour que tu apprennes à **raconter une expérience** avec la chorégraphie des temps qu'utilise le basque.
+Cette leçon est **intégrative** : elle combine le passé accompli, l'imparfait et l'aspect progressif pour que tu apprennes à **raconter une expérience** avec la chorégraphie des temps qu'utilise le basque.
 
 Ce que tu as déjà :
 

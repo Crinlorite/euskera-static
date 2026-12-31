@@ -126,7 +126,7 @@ Per raccontare bene ciò che è successo, devi dire **quando**. Questa lezione t
 | *lehen* | prima |
 | *gero* | poi, dopo |
 
-> Se ci hai fatto caso, *atzo* (ieri) e *bihar* (domani) sono due parole così corte che si imparano in un attimo. *Etzi* (dopodomani) è, come l'italiano «dopodomani», una sola parola — facile da ricordare.
+> Se ci hai fatto caso, *atzo* (ieri) e *bihar* (domani) sono due parole così corte che si imparano in un attimo. *Etzi* (dopodomani) è, come l'italiano "dopodomani", una sola parola — facile da ricordare.
 
 ## Combinazioni con i momenti della giornata
 

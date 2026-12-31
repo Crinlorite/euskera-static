@@ -81,7 +81,7 @@ Esta lleición cubre dos preguntes que s'entemecen de cutiu: **d'ónde yes** (or
 
 ## Orixe: Nongoa zara? → ...koa naiz
 
-Pal orixe usa **Nongoa zara?** y respuende col llugar + sufixu **`-ko`** (con artículu: `-koa`):
+Pal orixe usa **Nongoa zara?** y respuendi col llugar + sufixu **`-ko`** (con artículu: `-koa`):
 
 | Llugar | Procedencia |
 |---|---|

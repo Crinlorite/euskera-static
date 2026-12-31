@@ -91,7 +91,7 @@ exercises:
     es: Con chi vivi?
 ---
 
-Questa lezione integra tutto ciò che è stato trattato nel tema 9: le stanze, i mobili, le faccende e con chi vivi. L'obiettivo è che tu sappia **descrivere la tua casa** in frasi semplici, come se ti stessero facendo domande in classe o in una conversazione informale.
+Questa lezione integra tutto ciò che è stato trattato nell'unità 9: le stanze, i mobili, le faccende e con chi vivi. L'obiettivo è che tu sappia **descrivere la tua casa** in frasi semplici, come se ti stessero facendo domande in classe o in una conversazione informale.
 
 ## Le domande di base
 

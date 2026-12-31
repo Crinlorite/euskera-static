@@ -116,7 +116,7 @@ exercises:
     es: A mercar
 ---
 
-O **caso NORA** (tamién clamau *adlativo*) marca **o destín** d'un movimiento: t'an vas. En aragonés se traduce normalment con a preposición **"ta"** ("voi *ta* casa", "*ta* Bilbao", "*ta'l* parque").
+O **caso NORA** (tamién clamau *adlativo*) marca **o destín** d'un movimiento: t'an vas. En aragonés se traduce normalment con a preposición **"ta"** ("voi *ta* casa", "*ta* Bilbau", "*ta o* parque").
 
 ## A pregunta: Nora?
 
@@ -133,7 +133,7 @@ Pa responder, adhibimos **`-ra`** a o puesto de destín. O patrón s'adapta segu
 
 | Final d'o puesto | Patrón | Eixemplo |
 |---|---|---|
-| -a (orgánica, *eskola*) | + ra | eskola → **eskolara** |
+| -a (organica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
 | Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
@@ -146,12 +146,12 @@ Pa responder, adhibimos **`-ra`** a o puesto de destín. O patrón s'adapta segu
 | euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Imos a l'euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — ¿Vas a o bar? |
 | lan (treballo) | **lanera** | *Lanera nator.* — Viengo a o treballo. (igualment -era dezaga de consonant) |
-| Bilbo | **Bilbora** | *Bilbora doa.* — Va ta Bilbao. |
+| Bilbo | **Bilbora** | *Bilbora doa.* — Va ta Bilbau. |
 | Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Imos ta Donostia a fin de semana. |
 | Madril | **Madrilera** | *Madrilera doaz.* — Van ta Madrit. |
-| mendi (monte) | **mendira** | *Mendira goaz larunbatean.* — Imos ta o mont o sabado. |
+| mendi (mont) | **mendira** | *Mendira goaz larunbatean.* — Imos ta o mont o sabado. |
 
-> **Mini-truco:** *non* → *nora* siguen o mesmo patrón que *kale-an* → *kale-ra*. Si sabes formar *Bilbon* (en Bilbao), ya sabes formar *Bilbora* (ta Bilbao): cambea *-n* por *-ra*. Si sabes formar *Madrilen*, sabes formar *Madrilera*. Cuenta con *Iruñea*: a suya *-a* final ye l'articlo y se pierde devant de *-ra*: *Iruñean*, pero *Iruñera*.
+> **Mini-truco:** *non* → *nora* siguen o mesmo patrón que *kale-an* → *kale-ra*. Si sabes formar *Bilbon* (en Bilbau), ya sabes formar *Bilbora* (ta Bilbau): cambea *-n* por *-ra*. Si sabes formar *Madrilen*, sabes formar *Madrilera*. Cuenta con *Iruñea*: a suya *-a* final ye l'articlo y se pierde devant de *-ra*: *Iruñean*, pero *Iruñera*.
 
 ## Zertara? — "¿A qué?"
 
@@ -193,4 +193,4 @@ Os demostrativos tamién tienen a suya forma NORA:
 - **Hona zatoz?** — Viens aquí?
 - **Hara doaz.** — Van enta allí.
 
-> **Recordatorio important:** confunde a muita chent a o principio: *etxean* (en casa) ≠ *etxera* (ta casa) ≠ *etxetik* (de casa, lección 04). As tres s'asemellan porque todas charran de "casa", pero a información ye de tot diferent. Marca mentalment: **NON = -an (estar)**, **NORA = -ra (ir)**, **NONDIK = -tik (venir, lección 4)**.
+> **Recordatorio important:** confunde a muita chent a o prencipio: *etxean* (en casa) ≠ *etxera* (ta casa) ≠ *etxetik* (de casa, lección 04). As tres s'asemellan porque todas charran de "casa", pero a información ye de tot diferent. Marca mentalment: **NON = -an (estar)**, **NORA = -ra (ir)**, **NONDIK = -tik (venir, lección 4)**.

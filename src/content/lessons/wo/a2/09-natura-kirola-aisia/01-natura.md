@@ -123,7 +123,7 @@ Unite bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak gé
 | Duus yi | *olatuak* |
 | Xeer bu géej | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Noor bii dinanu sangu ci dex bi, ndax ci tefes nit yu bare torop a ngi. (*-egi* ak *eta* bu sabab, di liggéey.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Noor bii dinanu sangu ci dex bi, ndax ci tefes nit ñu bare torop a ngi. (*-egi* ak *eta* bu sabab, di liggéey.)
 
 ## Melosuuf bi
 

@@ -112,11 +112,11 @@ exercises:
     es: 'eth nivèu B1!'
 ---
 
-Darrèra leccion deth A2. **Non i a gramatica nava** — i a quauquarren de melhor: era pròva que tot çò qu'as aprés foncione ENSEMBLE. Format examen: lieg, escota era tua votz interiora en basc e respon. *Ea zer moduz!*
+Darrèra leçon der A2. **Non i a gramatica naua** — i a quauquarren de milhor: era pròva que tot çò qu'as aprenut foncione AMASSA. Format examen: lieg, escota era tua votz interiora en basc e respon. *Ea zer moduz!*
 
-## Era mapa de çò que ja ei tiu
+## Era mapa de çò que ja ei tòn
 
-**Der A1 portères**: present, NOR-NORK, casi, ores, crompes, gòsts.
+**Der A1 portères**: present, NOR-NORK, cassi, ores, crompes, gusti.
 
 **Er A2 t'a dat:**
 
@@ -130,23 +130,23 @@ Darrèra leccion deth A2. **Non i a gramatica nava** — i a quauquarren de melh
 | **Futur e plans** | *joango naiz · asmoa dut* |
 | **Viatges** | *joan-etorria, erreserba* |
 | **Gestions** | *hitzordua, transferentzia* |
-| **Lésers e gòsts** | *irakurtzea gustatzen zait* |
+| **Lésers e gusti** | *irakurtzea gustatzen zait* |
 | **Ligar** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
 ## Eth tèxte finau (tot eth nivèu en un paragraf)
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noraino iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
-L'as entenut sancer? Aquò, exactament, ei auer un A2.
+L'as entenut sancer? Aquerò, exactament, ei auer un A2.
 
 ## Era autoavaloracion onèsta
 
-Pòdes díder que mestreges er A2 se sabs hèr açò sense mirar:
+Pòs díder que mestreges er A2 se sabes hèr açò sense guardar:
 
-1. ✅ Explicar **qué hères** eth darrèr cap de setmana (3 frases en passat).
+1. ✅ Explicar **qué heres** eth darrèr cap de setmana (3 frases en passat).
 2. ✅ Explicar **qué haràs** eth pròplèu (3 frases en futur).
 3. ✅ Demanar quauquarren en ua botiga **e retornà'c** eth dia següent.
-4. ✅ Deishar un **messatge telefonic**: qui ès, qué vòs, que te truquen.
+4. ✅ Deishar un **messatge telefonic**: qui ès, qué vòs, que t'apèren.
 5. ✅ Explicar **era tua vida** en sies frases (passat → present → plans).
 6. ✅ Plànher-te deth **temps** damb coneishement de causa. ☔
 

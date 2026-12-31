@@ -171,4 +171,4 @@ Exemple rapide:
 >
 > — *Bai, hor dago!* — Da, este acolo!
 
-> **Pont:** toate pozițiile au deja sufixul `-an` încorporat (*aurre-an*, *atze-an*, *azpi-an*…). Nu trebuie să mai adaugi nimic.
+> **Sfat:** toate pozițiile au deja sufixul `-an` încorporat (*aurre-an*, *atze-an*, *azpi-an*…). Nu trebuie să mai adaugi nimic.

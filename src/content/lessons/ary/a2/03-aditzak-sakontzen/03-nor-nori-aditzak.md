@@ -84,7 +84,7 @@ exercises:
 
 الأفعال **NOR-NORI** هوما اللي فيهم شي حاجة (NOR) "كتوقع لشي واحد" (NORI). الفاعل النحوي هو **الحاجة**، ماشي الشخص — بحال *عجب* فالدارجة: *كتعجبني السينما* (السينما هي اللي كتعجبني).
 
-ف A1 شفتي *gustatzen zait*. ف A2 غادي توسع هاد النمط لأفعال أخرى مفيدة بزاف.
+فـ A1 شفتي *gustatzen zait*. فـ A2 غادي توسع هاد النمط لأفعال أخرى مفيدة بزاف.
 
 ## أشكال المساعد NOR-NORI فالحاضر
 
@@ -145,7 +145,7 @@ exercises:
 | طاح ليه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | تنساو ليا السوارت | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **حيلة:** الشخص المعني كيكون ف NORI (-(r)i/-ei: *Jon → Joni*، *Ana → Anari*، *laguna → lagunari*، *lagunak → lagunei*) وغالبا كيجي فالأول. الحاجة هي الفاعل النحوي، والفعل كيتطابق معاها.
+> **حيلة:** الشخص المعني كيكون فـ NORI (-(r)i/-ei: *Jon → Joni*، *Ana → Anari*، *laguna → lagunari*، *lagunak → lagunei*) وغالبا كيجي فالأول. الحاجة هي الفاعل النحوي، والفعل كيتطابق معاها.
 
 ## *Gustatzen zait* فالماضي — *gustatu zitzaidan*
 
@@ -159,7 +159,7 @@ exercises:
 
 ## *Iruditu* (بان) — الرأي الشخصي
 
-وحدة من أنفع العبارات ف A2:
+وحدة من أنفع العبارات فـ A2:
 
 | الدارجة | الباسكية |
 |---|---|
@@ -167,7 +167,7 @@ exercises:
 | كيبان ليا مثير للاهتمام | *Interesgarria iruditzen zait* |
 | شنو بان ليك؟ | *Zer iruditzen zaizu?* |
 | كيبان ليا غريب | *Bitxia iruditzen zait* |
-| كيبان ليا اه | *Baietz iruditzen zait* |
+| كيبان ليا آه | *Baietz iruditzen zait* |
 
 ## *Ahaztu zait* — تنسات ليا
 
@@ -192,6 +192,6 @@ exercises:
 
 1. **الفاعل الإرغاتيفي ما كاينش هنا.** ما تقولش *\*Nik gustatzen dut* (غلطة معروفة بزاف): الصحيح هو *Niri gustatzen zait*. الشخص ماشي هو اللي كيدير الفعل.
 2. **التطابق مع NOR.** إلا كانت الحاجة فالجمع، المساعد كيكون فالجمع: *zaizkit, zaizkio, zaizkigu...*
-3. **وكاين حتى أسلوب ديال القرابة، *hitanoa* ولا *hika***، بأشكال ديالو (*zait* → *zaidak / zaidan*، على حساب واش كتهضر مع راجل ولا مع مرا). وحتى هو *batua*، ولكن كيتستعمل غير بين ناس قراب بزاف؛ ف A2 يكفي تعرف بلي كاين وتستعمل أشكال الجدول.
+3. **وكاين حتى أسلوب ديال القرابة، *hitanoa* ولا *hika***، بأشكال ديالو (*zait* → *zaidak / zaidan*، على حساب واش كتهضر مع راجل ولا مع مرا). وحتى هو *batua*، ولكن كيتستعمل غير بين ناس قراب بزاف؛ فـ A2 يكفي تعرف بلي كاين وتستعمل أشكال الجدول.
 
-> **ملاحظة ثقافية:** اللي كيهضرو الباسكية كيكثرو (بمحبة) من *iruditzen zait* باش يعطيو رأيهم بشوية د الحذر: *interesgarria iruditzen zait*، *bitxia iruditzen zait*، *ez zait ondo iruditzen*. هي النسخة الباسكية ديال "كيبان ليا بلي..." بلطافة.
+> **ملاحظة ثقافية:** اللي كيهضرو الباسكية كيكثرو (كنقولوها بمحبة) من *iruditzen zait* باش يعطيو رأيهم بشوية ديال الحذر: *interesgarria iruditzen zait*، *bitxia iruditzen zait*، *ez zait ondo iruditzen*. هي النسخة الباسكية ديال "كيبان ليا بلي..." بلطافة.

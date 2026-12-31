@@ -122,7 +122,7 @@ Az *egon* igének múlt időben is vannak szintetikus alakjai, a jelen idejű *n
 | zuek | **zeundeten** | voltatok |
 | haiek | **zeuden** | voltak |
 
-> Vigyázat: a *nengoen* azt jelenti, "voltam" (milyen voltam, vagy hol voltam abban a pillanatban). A lezárt tényre ("ott voltam / ott töltöttem") a particípium + segédige áll: **egon nintzen / egon zen** stb. Hasonlítsd össze: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (tegnap otthon voltam, és megszólalt a telefon) / *Atzo egun osoan etxean **egon nintzen*** (tegnap egész nap otthon voltam).
+> Vigyázat: a *nengoen* azt jelenti: "voltam" (milyen voltam, vagy hol voltam abban a pillanatban). A lezárt tényre ("ott voltam / ott töltöttem") a particípium + segédige áll: **egon nintzen / egon zen** stb. Hasonlítsd össze: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (tegnap otthon voltam, és megszólalt a telefon) / *Atzo egun osoan etxean **egon nintzen*** (tegnap egész nap otthon voltam).
 
 ## A különbség: *izan* vagy *egon* múlt időben
 

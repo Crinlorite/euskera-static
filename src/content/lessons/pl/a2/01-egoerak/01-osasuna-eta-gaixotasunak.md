@@ -97,7 +97,7 @@ exercises:
     es: apteka
 ---
 
-A2 otwiera drzwi do mówienia o tym, jak się czujesz fizycznie: kiedy jesteś chory, co cię boli i co zalecił ci lekarz. Podstawowa struktura, którą już znasz z poziomu A1 (*mina daukat*), zostaje rozszerzona o specjalistyczne słownictwo, personel medyczny i dialogi w gabinecie lekarskim.
+A2 otwiera drzwi do mówienia o tym, jak się czujesz fizycznie: kiedy chorujesz, co cię boli i co zalecił ci lekarz. Podstawowa struktura, którą już znasz z poziomu A1 (*mina daukat*), zostaje rozszerzona o specjalistyczne słownictwo, personel medyczny i dialogi w gabinecie lekarskim.
 
 ## Jak powiedzieć „jestem chory”
 
@@ -166,7 +166,7 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 | Apteka | *botika* / *farmazia* |
 | Umówiona wizyta | *aurretiazko hitzordua* |
 
-## Mini-dialog
+## Minidialog
 
 > *— Egun on. **Zer duzu**?*
 >
@@ -178,4 +178,4 @@ Inna bardzo częsta forma, zwłaszcza gdy coś cię boli „w tej chwili”:
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Wskazówka kulturowa:** w Kraju Basków *"botikaria"* (farmaceuta/farmaceutka) wciąż jest, w wielu małych miejscowościach, pierwszym miejscem konsultacji w przypadku łagodnych problemów: przeziębienia, ukąszeń, zawrotów głowy. Apteka działa jako filtr przed wizytą u lekarza rodzinnego.
+> **Wskazówka kulturowa:** w Kraju Basków *„botikaria”* (farmaceuta/farmaceutka) wciąż jest, w wielu małych miejscowościach, pierwszym miejscem konsultacji w przypadku łagodnych problemów: przeziębienia, ukąszeń, zawrotów głowy. Apteka działa jako filtr przed wizytą u lekarza rodzinnego.

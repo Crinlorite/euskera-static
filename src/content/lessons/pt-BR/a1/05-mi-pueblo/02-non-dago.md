@@ -130,7 +130,7 @@ Para dizer **onde está** algo, acrescente o sufixo **`-(e)an`** ao lugar:
 
 | Final do lugar | Padrão | Exemplo |
 |---|---|---|
-| -a (orgânica, como *Donostia*) | + n | Donostia → **Donostian** |
+| -a (orgânico, como *Donostia*) | + n | Donostia → **Donostian** |
 | Vogal sem -a final (*mendi*, *kale-*, *Bilbo*) | + an (nomes comuns) / + n (nomes próprios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consoante (*Madril*, *lur*) | + en (nomes próprios) / + ean (nomes comuns) | Madril → **Madrilen**; lur → **lurrean** |
 

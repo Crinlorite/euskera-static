@@ -123,7 +123,7 @@ Un răspuns natural ar folosi ziua + viitorul:
 
 ## Mini-povestire: săptămâna lui Iratxe
 
-Citește această agendă inventată și fii atent la marcatorii temporali:
+Citește această agendă inventată și observă marcatorii temporali:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
@@ -143,7 +143,7 @@ Citește această agendă inventată și fii atent la marcatorii temporali:
 
 ## Expresii cheie pentru a coordona săptămâna
 
-- **Libre zaude X-(e)an?** — Ești liber(ă) (în/pe) X?
+- **Libre zaude X-(e)an?** — Ești liber/ă (în/pe) X?
 - **Hamarretan ondo?** — La zece e bine?
 - **Beste egun batean izan beharko du.** — Va trebui să fie în altă zi.
 - **Konforme, X-(e)an geratuko gara.** — De acord, ne vedem X.

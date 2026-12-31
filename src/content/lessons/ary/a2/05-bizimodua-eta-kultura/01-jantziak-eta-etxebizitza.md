@@ -91,7 +91,7 @@ exercises:
 | | بولو | *poloa* |
 | السراول | سروال | *galtzak* / *prakak* |
 | | دجين | *bakeroak* |
-| | ليݣينݣ | *galtza elastikoak* |
+| | ليگينگ | *galtza elastikoak* |
 | الصايات والكسوات | صاية | *gona* |
 | | كسوة | *soineko* |
 | حوايج البرد | تريكو | *jertsea* |
@@ -106,7 +106,7 @@ exercises:
 | الإكسسوارات | سمطة | *gerrikoa* |
 | | كرافاط | *gorbata* |
 | | شال | *bufanda / lepokoa* |
-| | ليݣات | *eskularruak* |
+| | ليگات | *eskularruak* |
 | | تقاشر | *galtzerdiak* |
 | | كاسكيطة | *txapela* (البيري التقليدي) / *kapela* |
 
@@ -154,7 +154,7 @@ exercises:
 | جردة | *lorategia* |
 | كاراج | *garajea* |
 | بيت الخزين | *trastelekua* |
-| سانسور | *igogailua* |
+| أسانسور | *igogailua* |
 | باب العمارة | *atari* |
 
 ## الكرا / الشرا

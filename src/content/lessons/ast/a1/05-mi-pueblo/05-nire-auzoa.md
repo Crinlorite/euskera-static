@@ -142,7 +142,7 @@ Una descripción típica de barriu o pueblu sigue esti orde:
 
 Traducción llibre:
 
-> Vivu en Pamplona, nel barriu Txantrea. El barriu nun ye pergrande, pero ye tranquilu y guapu. Nel barriu hai un supermercáu pequeñu, dos chigres y una panadería. La escuela ta al llau de la plaza, y la biblioteca detrás de la escuela. El parque ye grande, y perbonu pa los neños. Nel barriu nun hai cine, pero eso nun ye problema: el cine ta nel centru, y queda cerca. La mio casa ta nel segundu pisu, nuna cai tranquila.
+> Vivo en Pamplona, nel barriu Txantrea. El barriu nun ye pergrande, pero ye tranquilu y guapu. Nel barriu hai un supermercáu pequeñu, dos chigres y una panadería. La escuela ta al llau de la plaza, y la biblioteca detrás de la escuela. El parque ye grande, y perbonu pa los neños. Nel barriu nun hai cine, pero eso nun ye problema: el cine ta nel centru, y queda cerca. La mio casa ta nel segundu pisu, nuna cai tranquila.
 
 ## Entrugues que te van facer
 
@@ -164,4 +164,4 @@ Imaxina que la to compañera o'l to compañeru nun conoz el to barriu. Describi:
 4. Qué tres coses **nun hai** (con *ez dago … rik*).
 5. Ónde ta la to casa concretamente (cai, planta, al llau de qué).
 
-> **Nota cultural:** munchos barrios y pueblos vascos tienen como referencia el **frontoia** (frontón) y la **eliza** (ilesia), davezu unu al llau del otru y cerca de la plaza principal. Si'l to barriu tien plaza, frontón o ilesia, ye la meyor referencia p'orientar a daquién.
+> **Nota cultural:** munchos barrios y pueblos vascos tienen como referencia el **frontoia** (frontón) y la **eliza** (ilesia), davezu ún al llau del otru y cerca de la plaza principal. Si'l to barriu tien plaza, frontón o ilesia, ye la meyor referencia p'orientar a daquién.

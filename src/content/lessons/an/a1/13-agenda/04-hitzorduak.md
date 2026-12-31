@@ -119,7 +119,7 @@ Pa "tiengo X" s'emplega o verbo *ukan* (`dut, du, dugu, ...`):
 - **Hitzordua dut medikuarekin.** — Tiengo cita con o medico.
 - **Osasun-azterketa du semearekin.** — Tien revisión medica con o suyo fillo.
 
-> Si quieres especificar a hora, simplament l'adhibes a o principio u a la fin: *Bostetan bilera dut* / *Bilera dut bostetan*.
+> Si quiers especificar a hora, simplement l'adhibes a o prencipio u a la fin: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
 ## Quedar con belún — `geratu` + `-ekin`
 
@@ -142,9 +142,9 @@ Frases tipicas pa concretar:
 - **Bederatziak aldera.** — Sobre as nueu.
 - **Hamabietan.** — A as doce.
 
-`Aldera` = "arredol de", "sobre". Muito útil cuan no quieres comprometer-te con una hora exacta.
+`Aldera` = "arredol de", "sobre". Muito útil cuan no quiers comprometer-te con una hora exacta.
 
-## Aceptar y refusar
+## Acceptar y refusar
 
 | Sí | No / excusa |
 |---|---|
@@ -180,4 +180,4 @@ Cuan refusas bella cosa, lo natural ye dar a razón con o sufixo **-(e)lako** (p
 - *Ezin dut, gaixorik nago**elako**.* — No puedo, **porque** soi malauto.
 - *Ezin dut, amarekin egon behar duda**lako**.* — No puedo, **porque** he d'estar con a mía mai.
 
-> **Nota cultural:** en euskaltegis y entornos formals se reserva *hitzordua* pa citas concretas (medico, peluquería). Entre amigos ye mas natural emplegar *geratu* + *-ekin*, sin a palabra *hitzordua* fueras si quieres subrayar que ye bella cosa formal.
+> **Nota cultural:** en euskaltegis y entornos formals se reserva *hitzordua* pa citas concretas (medico, peluquería). Entre amigos ye más natural emplegar *geratu* + *-ekin*, sin a parola *hitzordua* fueras si quiers subrayar que ye bella cosa formal.

@@ -121,9 +121,9 @@ exercises:
     es: simpatico
 ---
 
-Dimpués de describir cómo ye belún fisicament, lo natural ye contar **cómo ye por adintro**: o suyo caracter, a suya traza d'estar. En basco istos adchectivos tamién se construyen con **izan** + adchectivo + `-a`, igual que os fisicos.
+Dimpués de describir cómo ye belún fisicament, lo natural ye contar **cómo ye por adintro**: o suyo carácter, a suya traza d'estar. En basco istos adchectivos tamién se construyen con **izan** + adchectivo + `-a`, igual que os fisicos.
 
-## Vocabulario base de caracter
+## Vocabulario base de carácter
 
 Os adchectivos vienen cuasi siempre por parellas de contrarios:
 
@@ -154,7 +154,7 @@ Os adchectivos vienen cuasi siempre por parellas de contrarios:
 
 ## Encadenar cuantos adchectivos
 
-Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O basco lo fa con a conchunción **eta** ("y") nomás antes d'o zaguer:
+Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O basco lo fa con a conchunción **eta** ("y") nomás antis d'o zaguer:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
@@ -163,7 +163,7 @@ Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O ba
 ## "Oso" y "nahiko" pa matizar
 
 - **oso** alaia → muito alegre
-- **nahiko** isila → pro callada
+- **nahiko** isila → prou callada
 - **ez** oso urduria → no guaire nerviosa
 - **ez** zara batere alferra → no yes brenca vaga (*batere* refuerza a negación)
 
@@ -171,4 +171,4 @@ Una traza muito natural de presentar a belún ye soltar 3-4 rasgos seguius. O ba
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> A mía mai ye muito maja y amable. Ye tranquila, pero o mío pai ye nervioso. O mío chirmán ye pro trapacero, ¡pero yo soi formal!
+> A mía mai ye muito maja y amable. Ye tranquila, pero o mío pai ye nervioso. O mío chirmán ye prou trapacero, ¡pero yo soi formal!

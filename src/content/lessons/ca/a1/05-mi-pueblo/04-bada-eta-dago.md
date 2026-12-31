@@ -92,7 +92,7 @@ exercises:
     es: On és el bar?
 ---
 
-En català també fem servir dos verbs diferents, «haver-hi» i «ser/estar», per a dues idees: **existir** («hi ha una farmàcia al barri?») i **ubicar-se** («la farmàcia és al carrer Major»). El basc fa servir el mateix verb, *egon*, per a totes dues, però les distingeix molt clarament per la forma de la frase, i és un concepte que convé fixar aviat.
+En català també fem servir dos verbs diferents, "haver-hi" i "ser/estar", per a dues idees: **existir** ("hi ha una farmàcia al barri?") i **ubicar-se** ("la farmàcia és al carrer Major"). El basc fa servir el mateix verb, *egon*, per a totes dues, però les distingeix molt clarament per la forma de la frase, i és un concepte que convé fixar aviat.
 
 ## Existir vs. ser/estar
 

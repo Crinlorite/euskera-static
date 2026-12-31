@@ -150,7 +150,7 @@ Po baskijsku typowe „hej / proszę pana/pani”, aby zwrócić na siebie uwag�
 - *Eskerrik asko!* — Dziękuję bardzo!
 - *Ez horregatik.* — Nie ma za co.
 
-## Mini-dialog w barze
+## Minidialog w barze
 
 > — *Kaixo! Zer nahi duzu?* — Cześć, co podać?
 >
@@ -162,4 +162,4 @@ Po baskijsku typowe „hej / proszę pana/pani”, aby zwrócić na siebie uwag�
 >
 > — *Ederki!* — Świetnie!
 
-> **Wskazówka kulturowa:** w baskijskim barze normalne jest zamawianie przy ladzie, picie na stojąco i głośne rozmawianie. *Mesedez* i *eskerrik asko* są podstawowe, ale nie obowiązkowe w każdym zdaniu — w przeciwieństwie do polskiego, rzucone od niechcenia „*ebakia*” nie jest uważane za niegrzeczne, o ile ton jest serdeczny.
+> **Wskazówka kulturowa:** w baskijskim barze normalne jest zamawianie przy ladzie, picie na stojąco i głośne rozmawianie. *Mesedez* i *eskerrik asko* są podstawowe, ale nie obowiązkowe w każdym zdaniu — w przeciwieństwie do polskiego rzucone od niechcenia „*ebakia*” nie jest uważane za niegrzeczne, o ile ton jest serdeczny.

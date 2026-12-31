@@ -96,7 +96,7 @@ exercises:
 | Може ли да го пробвам? | *Probatu dezaket?* |
 | Пробната | *probagela* |
 | Размерът | *neurria* |
-| Какъв размер носиш? | *Zein neurri erabiltzen duzu?* |
+| Какъв размер носите? | *Zein neurri erabiltzen duzu?* |
 | Стои ми добре / зле | *Ondo / gaizki geratzen zait* |
 | Прекалено голямо / малко | *Handiegia / txikiegia* |
 | Имате ли го в друг цвят? | *Beste kolore batean baduzue?* |

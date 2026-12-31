@@ -58,7 +58,7 @@ Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefí
 
 ## O patrón "X-Y-ak"
 
-O éuscaro ten unha forma elegante de falar de parellas/grupos do mesmo tipo combinando ambos termos en plural:
+O éuscaro ten unha forma elegante de falar de parellas/grupos do mesmo tipo combinando ambos os termos en plural:
 
 - **anai-arrebak** — irmáns e irmás
 - **aitona-amonak** — avós

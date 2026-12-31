@@ -102,7 +102,7 @@ exercises:
 | عادة | *ohitura* |
 | شعالة | *sua* |
 | الشهب الاصطناعية | *su artifizialak* |
-| سهرة شعبية | *dantzaldia* |
+| سهرة ديال الرقص | *dantzaldia* |
 | موكب ديني | *prozesioa* |
 | مسابقة | *lehiaketa* |
 | الرايات الصغار | *banderatxoak* |
@@ -116,7 +116,7 @@ exercises:
 | تريكيتيلاري (عازف الأكورديون) | *trikitilaria* |
 | تشيستولاري (عازف الناي التقليدي) | *txistularia* |
 | راقص | *dantzaria* |
-| لاعب البيلوطا | *pilotaria* |
+| لاعب الپيلوطا | *pilotaria* |
 | أيزكولاري (اللي كيقطع الجذوع) | *aizkolaria* |
 | Harri-jasotzaile (اللي كيهز الحجر) | *harri-jasotzailea* |
 

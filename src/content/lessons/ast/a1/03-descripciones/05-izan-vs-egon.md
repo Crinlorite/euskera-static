@@ -117,7 +117,7 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 ## Trucos p'acertar
 
 1. **¿Pása-y güei o ye asina siempre?** Si ye d'un momentu puntual → *egon*. Si ye la so manera de ser → *izan*.
-2. **¿La pallabra acaba en `-ik`, `-tuta`, `-duta`, o ye un alverbiu (`ondo`, `gaizki`)?** Casi siempre va con *egon*.
+2. **¿La pallabra acaba en `-ik`, `-tuta`, `-duta`, o ye un alverbiu (`ondo`, `gaizki`)?** Cuasi siempre va con *egon*.
 3. **¿Toi describiendo una traza física permanente (altu, gordu, mozu)?** Va con *izan* + `-a`.
 
 ## Casos típicos d'A1
@@ -129,6 +129,6 @@ Mira cómo camuda la pallabra escoyida según fales de cualidá o d'estáu:
 ## Pregunta correutamente
 
 - **Nolakoa zara?** → describe'l to calter / físicu (usu *izan*).
-- **Nola zaude?** o **Zer moduz?** → cuenta cómo tas güei (usu *egon*).
+- **Nola zaude?** o **Zer moduz?** → cunta cómo tas güei (usu *egon*).
 
 > **Nota:** n'asturianu diríase "soi nerviosu" o "toi nerviosu" ensin camudar la pallabra. N'eusquera la pallabra camuda (*urduria* vs *urduri*). De primeres cuesta; cola práutica diaria sal solo. Si duldes nuna conversación real, una salida segura ye usar *egon* con una d'eses formes ensin artículu: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionen.

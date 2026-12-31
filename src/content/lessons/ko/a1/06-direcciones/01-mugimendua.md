@@ -152,7 +152,7 @@ exercises:
 | zuek | **zabiltzate** | 다니다 (너희) |
 | haiek | **dabiltza** | 다니다 (그들) |
 
-> *Ibili*는 "요즘 뭐하고 지내?"라고 물을 때도 사용됩니다: **Zer zabiltza?** — 어떻게 지내? / 뭐하고 다녀? 서로 아는 사람들 사이에서 흔한 인사말입니다.
+> *Ibili*는 "요즘 뭐 하고 지내?"라고 물을 때도 사용됩니다: **Zer zabiltza?** — 어떻게 지내? / 뭐 하고 다녀? 서로 아는 사람들 사이에서 흔한 인사말입니다.
 
 ## 기타 유용한 이동 동사
 
@@ -176,7 +176,7 @@ exercises:
 >
 > — *Lanetik **nator**.* — 직장에서 오는 길이야.
 >
-> — *Eta Lide? Zer **dabil**?* — Lide는? 뭐하고 지내?
+> — *Eta Lide? Zer **dabil**?* — Lide는? 뭐 하고 지내?
 >
 > — *Enkargutan **dabil**, batetik bestera.* — 심부름하러 이리저리 다니고 있어.
 

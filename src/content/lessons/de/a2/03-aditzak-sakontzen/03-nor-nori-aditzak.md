@@ -145,7 +145,7 @@ Für NOR **Plural**:
 | Ihm/Ihr ist ein Buch heruntergefallen | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Ich habe die Schlüssel vergessen | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Tipp:** Die betroffene Person steht im NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb wird damit konjugiert.
+> **Tipp:** Die betroffene Person steht im NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb richtet sich nach ihr.
 
 ## *Gustatzen zait* in der Vergangenheit — *gustatu zitzaidan*
 
@@ -153,7 +153,7 @@ Um über Vorlieben in der Vergangenheit zu sprechen:
 
 > *Filma asko **gustatu zitzaidan**.* — Der Film hat mir sehr gut gefallen.
 >
-> *Ez zitzaion gustatu opari hori.* — Dieses Geschenk hat ihm/ihr nicht gefallen.
+> *Ez zitzaion gustatu opari hori.* — Das Geschenk da hat ihm/ihr nicht gefallen.
 
 > Achtung: *gustatu zitzaidan* (= es hat mir gefallen, abgeschlossene Handlung) vs. *gustatzen zitzaidan* (= es gefiel mir, Gewohnheit).
 
@@ -190,8 +190,8 @@ Eine der nützlichsten Formeln für A2:
 
 ## Häufige Fehler
 
-1. **Das Ergativ-Subjekt gibt es hier NICHT.** Sage nicht *\*Nik gustatzen dut* (das ist ein sehr häufiger Fehler): es heißt *Niri gustatzen zait*. Die Person ist nicht diejenige, die handelt.
+1. **Das Ergativ-Subjekt gibt es hier NICHT.** Sage nicht *\*Nik gustatzen dut* (das ist ein sehr häufiger Fehler): Es heißt *Niri gustatzen zait*. Die Person ist nicht diejenige, die handelt.
 2. **NOR-Kongruenz.** Wenn die Sache im Plural steht, steht auch das Hilfsverb im Plural: *zaizkit, zaizkio, zaizkigu...*
 3. **Es gibt außerdem eine vertraute Anrede, das *hitanoa* oder *hika***, mit eigenen Formen (*zait* → *zaidak / zaidan*, je nachdem, ob man zu einem Mann oder einer Frau spricht). Auch das ist *batua*, wird aber nur unter sehr vertrauten Menschen verwendet; auf A2 reicht es zu wissen, dass es sie gibt, und die Formen aus der Tabelle zu benutzen.
 
-> **Kultureller Hinweis:** Baskisch-Sprecher neigen dazu, *iruditzen zait* (liebevoll) übermäßig zu verwenden, um ihre Meinung vorsichtig auszudrücken: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Es ist die baskische Version des nuancierten „ich finde, dass...“.
+> **Kultureller Hinweis:** Baskischsprecher neigen dazu (liebevoll gemeint), *iruditzen zait* übermäßig zu verwenden, um ihre Meinung vorsichtig auszudrücken: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Es ist die baskische Version des nuancierten „ich finde, dass...“.

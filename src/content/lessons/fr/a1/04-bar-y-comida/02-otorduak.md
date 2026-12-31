@@ -113,7 +113,7 @@ Chaque repas de la journée a son nom en basque, et les connaître t'aidera à p
 | *bazkaldu* | déjeuner (le midi) |
 | *afaldu* | dîner |
 
-> Il existe des verbes spécifiques pour chaque repas (tout comme en français "prendre le petit-déjeuner / déjeuner / dîner"). Au niveau A1, tu les reconnaîtras plus que tu ne les conjugueras — pour l'instant, il suffit de savoir qu'ils existent.
+> Il existe des verbes spécifiques pour chaque repas (tout comme en français "petit-déjeuner / déjeuner / dîner"). Au niveau A1, tu les reconnaîtras plus que tu ne les conjugueras — pour l'instant, il suffit de savoir qu'ils existent.
 
 ## Faim et soif
 

@@ -106,7 +106,7 @@ Tà parlar de plans cau dominar es marcaires temporaus. Ací as es der ais passa
 | *etzi* | deman passat |
 | *etzidamu* | "delà deman passat" (pòc emplegat) |
 
-Tres mots cuerts (*atzo, gaur, bihar*) e *etzi* — damb açò resolgues quasi quinsevolha conversacion quotidiana sus dates.
+Tres mots cuerti (*atzo, gaur, bihar*) e *etzi* — damb aquerò resòlves quasi quinsevolha conversacion quotidiana sus dates.
 
 ## `Datorren` (que ven)
 
@@ -123,10 +123,10 @@ Tà parlar de "era setmana que ven", "eth mes que ven" s'emplegue **datorren** +
 
 ## "Aguest/aguesta" — `hau` / `honetan`
 
-Tà "aguesta setmana", "aguesta fin de setmana":
+Tà "aguesta setmana", "aguest cap de setmana":
 
 - *aste honetan* — aguesta setmana
-- *asteburu honetan* — aguesta fin de setmana
+- *asteburu honetan* — aguest cap de setmana
 - *hilabete honetan* — aguest mes
 
 ## Auti marcaires clau
@@ -141,7 +141,7 @@ Tà "aguesta setmana", "aguesta fin de setmana":
 | *gaur gauean* | aguesta net |
 | *bihar goizean* | deman peth maitin |
 
-> *Goiza* = maitin (part deth dia). *Bihar* = deman (dia següent). Son dus mots diferents, non es confonesques!
+> *Goiza* = maitin (part deth dia). *Bihar* = deman (dia següent). Son dus mots diferents, non les confones!
 
 ## Hèr qüestions sus eth temps
 
@@ -149,11 +149,11 @@ Tà "aguesta setmana", "aguesta fin de setmana":
 - **Noiz etorriko zara?** — Quan vieràs?
 - **Noiz egingo dugu afaria?** — Quan haram eth sopar?
 
-## Exemples en contèxt
+## Exemples en contèxte
 
-- *Bihar mendira joango naiz.* — Deman anarè ara montanha.
+- *Bihar mendira joango naiz.* — Deman anarè tara montanha.
 - *Etzi euskara klasea dut.* — Deman passat è classa de basc.
 - *Datorren astean lan asko izango dut.* — Era setmana que ven aurè fòrça trabalh.
-- *Asteburu honetan ez dut planik.* — Aguesta fin de setmana non è cap de plan.
+- *Asteburu honetan ez dut planik.* — Aguest cap de setmana non è cap de plan.
 
-> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus. Enes prumères conversacions ei fòrça frequent falhar aguest matís, donques conven fixar-lo des deth començament.
+> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus. Enes prumères conversacions ei fòrça freqüent falhar aguest matís, donques conven fixar-lo des deth començament.

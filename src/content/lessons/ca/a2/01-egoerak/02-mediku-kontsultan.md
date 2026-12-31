@@ -80,7 +80,7 @@ Variants:
 
 - *Hitzordua emango didazu?* — Em pot donar hora?
 - *Larrialdietara joan behar dut.* — He d'anar a urgències.
-- *Bihar goizerako badago tarterik?* — Hi ha lloc per demà al matí?
+- *Bihar goizerako badago tarterik?* — Hi ha lloc per a demà al matí?
 
 ## Freqüència amb -**ero** / -**ro**
 

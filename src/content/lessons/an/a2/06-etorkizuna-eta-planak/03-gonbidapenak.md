@@ -105,7 +105,7 @@ exercises:
     es: A cena la convido yo
 ---
 
-Saber o futuro ye bien, pero a vida social pide bella cosa mas concreta: **convidar, proposar plans, quedar y responder** — que sí, que no, que unatro día. Ista lección ye puro musclo conversacional.
+Saber o futuro ye bien, pero a vida social pide bella cosa más concreta: **convidar, proposar plans, quedar y responder** — que sí, que no, que unatro día. Ista lección ye puro musclo conversacional.
 
 ## Convidar y proposar
 
@@ -117,7 +117,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa mas concreta: **convi
 | Te convido | ***Gonbidatzen zaitut*** |
 | Convido yo (pago yo) | ***Nire kontu*** |
 
-> **Truco:** a propuesta mas natural entre amigos ye simplament o futuro en pregunta: *Kafe bat hartuko dugu?* (¿mos prenem un café?), *Mendira joango gara larunbatean?* (¿imos a o mont o sabado?).
+> **Truco:** a propuesta más natural entre amigos ye simplement o futuro en pregunta: *Kafe bat hartuko dugu?* (¿nos prenemos un café?), *Mendira joango gara larunbatean?* (¿imos a o mont o sabado?).
 
 ## Quedar: an y cuan
 
@@ -131,7 +131,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa mas concreta: **convi
 
 *Geratu* y *gelditu* son intercambiables aquí; sentirás as dos seguntes a zona.
 
-## Aceptar
+## Acceptar
 
 > ***Ondo iruditzen zait!*** — ¡Me pareix bien!
 >
@@ -167,7 +167,7 @@ Saber o futuro ye bien, pero a vida social pide bella cosa mas concreta: **convi
 
 ## Pa fixar
 
-Tres piezas y tienes cualsiquier conversación de plans resolta:
+Tres piezas y tienes cualsiquier conversación de plans resuelta:
 
 1. **Proposar**: *…nahi duzu?* / *Zergatik ez…?* / futuro en pregunta.
 2. **Concretar**: *Non? Zer ordutan? — X-etan, Y-n.*

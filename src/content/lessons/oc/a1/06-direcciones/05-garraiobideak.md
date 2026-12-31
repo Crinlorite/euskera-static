@@ -83,24 +83,24 @@ exercises:
     - { eu: "ibilbide", es: "trajecte / itinerari" }
 ---
 
-Per acabar era unitat mos cau ua pèça: **cossi te mòves**. En aranés utilizam "en + transpòrt" ("en veitura", "en autobús"). En basc s'utilize eth sufix **`-z`** (cas *instrumentau*), que s'apond ath miei de transpòrt e, susprenentament, tanben ara paraula per "pè".
+Entà acabar era unitat mos cau ua pèça: **com te botges**. En aranés utilizam "en + transpòrt" ("en coche", "en autobús"). En basc s'utilize eth sufixe **`-z`** (cas *instrumentau*), que s'ahig ath miei de transpòrt e, susprenentament, tanben ara paraula per "pè".
 
 ## Era qüestion
 
 | Qüestion | Aranés |
 |---|---|
-| ***Nola* zoaz?** | Cossi vas? |
+| ***Nola* zoaz?** | Com vas? |
 | ***Zerez* zoaz?** | Damb quin (miei) vas? |
-| ***Nola* doa Iruñera?** | Cossi va a Pamplona? |
+| ***Nola* doa Iruñera?** | Com va tà Pampalona? |
 
-Es dues formes (*Nola* e *Zerez*) son valides e frecuentes. *Nola* ei mès generau; *zerez* implique dirèctament "damb qué miei".
+Es dues formes (*Nola* e *Zerez*) son valides e freqüentes. *Nola* ei mès generau; *zerez* implique dirèctament "damb qué miei".
 
 ## Es mieis de transpòrt
 
 | Miei | Forma damb -z | Aranés |
 |---|---|---|
 | oin (pè) | **oinez** | a pè |
-| auto | **autoz** | en veitura |
+| auto | **autoz** | en coche |
 | autobus | **autobusez** | en autobús |
 | tren | **trenez** | en tren |
 | metro | **metroz** | en metro |
@@ -112,44 +112,44 @@ Es dues formes (*Nola* e *Zerez*) son valides e frecuentes. *Nola* ei mès gener
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (chivau) | **zaldiz** | a chivau |
 
-> Eth sufix ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, fòrça nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**. Ena carrèra tanben ausiràs *kotxez*; Euskaltzaindia recomane *auto* (*autoz*).
+> Eth sufixe ei **`-z`** darrèr vocau e **`-ez`** darrèr consonanta (*autobus → autobusez*). Ena practica, fòrça nòms de transpòrt acaben en vocau, donques era formula basica ei: **miei + z**. Ena carrèra tanben senteràs *kotxez*; Euskaltzaindia recomane *auto* (*autoz*).
 
-## Exemples complets
+## Exemples complèts
 
 - **Oinez noa lanera.** — Vau a pè ath trabalh.
-- **Iruñera trenez goaz.** — Anam a Pamplona en tren.
-- **Bilbora hegazkinez doaz.** — Van a Bilbao en avion.
+- **Iruñera trenez goaz.** — Vam tà Pampalona en tren.
+- **Bilbora hegazkinez doaz.** — Van tà Bilbao en avion.
 - **Eskolara bizikletaz dator alaba.** — Era hilha ven ara escòla en bicicleta.
-- **Mendira oinez igotzen gara.** — Pujem a pè ara montanha.
+- **Mendira oinez igotzen gara.** — Pujam a pè ara montanha.
 
 ## En tot combinar NONDIK + NORA + NOLA
 
-Ua frasa tipica de viatge sòl auer tres pèces: **d'on + a on + cossi**.
+Ua frasa tipica de viatge sòl auer tres pèces: **d'on + entà on + com**.
 
-- **Iruñetik Donostiara autobusez doa.** — Va de Pamplona tà Donostia en autobús.
-- **Bilbotik Madrilera trenez gatoz.** — Venim de Bilbao a Madrid en tren.
+- **Iruñetik Donostiara autobusez doa.** — Va de Pampalona tà Donostia en autobús.
+- **Bilbotik Madrilera trenez gatoz.** — Viem de Bilbao tà Madrid en tren.
 - **Etxetik euskaltegira oinez noa.** — Vau de casa ar euskaltegi a pè.
 
 ## Mini-conversacion
 
-> — *Aupa! Bihar Bilbora **noa**.* — Adiu! Deman vau a Bilbao.
+> — *Aupa! Bihar Bilbora **noa**.* — Adiu! Deman vau tà Bilbao.
 >
-> — *Eta **nola** zoaz?* — E cossi vas?
+> — *Eta **nola** zoaz?* — E com vas?
 >
 > — *Trenez. Oso erosoa da.* — En tren. Ei fòrça comòde.
 >
-> — *Ni autoz noa beti, baina garestia da gasolina.* — Jo vau tostemp en veitura, mès era gasolina ei cara.
+> — *Ni autoz noa beti, baina garestia da gasolina.* — Jo vau tostemp en coche, mès era gasolina ei cara.
 
 ## Sus "oinez"
 
-A prumèra vista *oinez* semble un cas a despart ("damb pè"), mès en realitat ei exactament eth madeish patron qu'era rèsta: *oin* (pè) + *ez* (sufix instrumentau). Eth basc tracte "anar a pè" coma quinsevolh aute mòde de transpòrt: en tot utilizar eth miei que te pòrte.
+A prumèra vista *oinez* semble un cas a despart ("damb pè"), mès en realitat ei exactament eth madeish patron qu'era rèsta: *oin* (pè) + *ez* (sufixe instrumentau). Eth basc tracte "anar a pè" coma quinsevolh aute mòde de transpòrt: en tot utilizar eth miei que te pòrte.
 
 ## Repàs finau deth blòc NORA / NONDIK / NOLA
 
-| Qüestion | Sufix | Qüestion-tipe | Responsa-tipe |
+| Qüestion | Sufixe | Qüestion-tipe | Responsa-tipe |
 |---|---|---|---|
-| **Nora?** | -ra | A on? | *Bilbo**ra** noa.* |
+| **Nora?** | -ra | Entà on? | *Bilbo**ra** noa.* |
 | **Nondik?** | -tik | D'on? | *Bilbo**tik** nator.* |
-| **Nola? / Zerez?** | -z | Cossi? / Damb qué? | *Tren**ez** noa.* |
+| **Nola? / Zerez?** | -z | Com? / Damb qué? | *Tren**ez** noa.* |
 
-> **Truc:** es tres sufixes amassa formen quasi quina frasa de viatge que sigue. Per exemple: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Anam de Bilbao a Donostia en autobús, a visitar un amic." S'as per man aguesti tres sufixes + es formes sintetiques de *joan* e *etorri*, pòdes parlar de quin desplaçament que sigue deth tòn dia a dia.
+> **Truc:** es tres sufixes amassa formen quasi quina frasa de viatge que sigue. Per exemple: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Vam de Bilbao tà Donostia en autobús, a visitar un amic." S'as per man aguesti tres sufixes + es formes sintetiques de *joan* e *etorri*, pòs parlar de quin desplaçament que sigue deth tòn dia a dia.

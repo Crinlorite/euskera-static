@@ -102,7 +102,7 @@ exercises:
 | جيد مثل والده | *Aita **bezain** ona* |
 | ليس بالسرعة التي اعتقدتها | *Uste nuen **bezain** azkarra ez da* |
 
-> جملة كاملة: *Lander **zu bezain altua** da.* — لاندر طويل مثلك (بنفس طولك).
+> جملة كاملة: *Lander **zu bezain altua** da.* — Lander طويل مثلك (بنفس طولك).
 
 ## مساواة الكمية: *adina / beste*
 
@@ -112,11 +112,11 @@ exercises:
 |---|---|
 | بقدرك أنت | *Zuk **adina*** / *Zuk **beste*** |
 | مال بقدري | *Nik **adina** diru* |
-| نفس عدد سنوات أنبوتو | *Anbotok **adina** urte* |
+| نفس عدد سنوات Anboto | *Anbotok **adina** urte* |
 
 > *Zuk adina urte ditut.* — عمري نفس عمرك.
 >
-> *Garazik nik beste irakurtzen du.* — غارازي تقرأ بقدر ما أقرأ أنا.
+> *Garazik nik beste irakurtzen du.* — Garazi تقرأ بقدر ما أقرأ أنا.
 
 > **الفرق:** تُستخدم *bezain* مع الصفات والظروف. وتُستخدم *Adina/beste* مع الكميات (أسماء قابلة للعد أو كميات). يخطئ الناس أحيانًا — القاعدة العملية: إذا كانت الكلمة التالية **صفة** → *bezain*؛ وإذا كانت **اسمًا أو رقمًا** → *adina/beste*.
 
@@ -150,7 +150,7 @@ exercises:
 | *azkarra* (سريع) | *azkarr**ena*** |
 | *garestia* (غالٍ) | *garesti**ena*** |
 | *ona* (جيد) | **onena** (شاذ: **hoberena**) |
-| *txarra* (سيء) | **txarrena** / **okerrena** |
+| *txarra* (سيئ) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — هذا الكتاب هو الأجمل.
 >

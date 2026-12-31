@@ -84,7 +84,7 @@ Aquesta lliçó et dona les eines per parlar de **festes i costums** i per **com
 | Data | Festa | Català breu |
 |---|---|---|
 | 23 de juny | *San Joan sua* | Foguera de Sant Joan |
-| 31 de desembre | *Urtezahar* | Cap d'Any |
+| 31 de desembre | *Urtezahar* | Nit de Cap d'Any |
 | 24 de desembre | *Olentzero* | Personatge carboner que porta regals |
 | Febrer / març | *Inauteriak / Aratusteak* | Carnavals |
 | 4 de febrer (vigília) | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionals per les cases |
@@ -160,7 +160,7 @@ Estructura útil:
 
 > *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Mini-text comparatiu
+## Minitext comparatiu
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 

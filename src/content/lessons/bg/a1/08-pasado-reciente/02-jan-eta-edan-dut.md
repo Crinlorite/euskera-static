@@ -136,7 +136,7 @@ exercises:
 | Местоимение + подлог | Форма | Български |
 |---|---|---|
 | Nik | **ikusi dut** | Видях |
-| Zuk | **ikusi duzu** | Видя |
+| Zuk | **ikusi duzu** | Видя (ти) |
 | Hark | **ikusi du** | Видя (той/тя) |
 | Guk | **ikusi dugu** | Видяхме |
 | Zuek | **ikusi duzue** | Видяхте |

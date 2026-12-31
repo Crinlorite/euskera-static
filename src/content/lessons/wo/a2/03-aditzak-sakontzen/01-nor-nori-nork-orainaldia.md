@@ -85,7 +85,7 @@ exercises:
 
 **NOR-NORI-NORK** mooy jëf (verbe) bu am ñetti mbir: kenn (NORK) mooy def lenn (NOR) **ci kenn** (NORI). Maanaa yi ci wolof mooy ni *damay la ko jox*, *wax naa ko moom*, *won na ma ko*.
 
-Jëf bi gën a jafe ci euskera la. Waaye ci A2, doy na nga xam modeelu kàddu yi gën a bari.
+Jëf bi gën a jafe ci euskera la. Waaye ci A2, doy na nga xam modeelu kàddu yi gën a bare.
 
 ## Kàddu bi
 
@@ -187,10 +187,10 @@ Méngaleel ñetti xeet yu "jox":
 >
 > *— Ez, oraindik ez **diot esan**. Bihar **kontatuko diot**.*
 
-## Fiir yi gën a bari
+## Fiir yi gën a bare
 
 1. **Bul jaxase *dut* ak *diot*.** *Dut* = NOR-NORK ("ko"). *Diot* = NOR-NORI-NORK ("ko ci moom"). Bu kàddu gi am ku ko jot (ci kenn), lu bare NOR-NORI-NORK la.
 2. **Ku ko jot bi am na -(r)i/-ei**: *Anboto**ri** esan diot* (ci Anboto), du *Anbotok* (loolu sije la).
 3. **Sije bi it am na -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Kàddu ci njàng:** tablo bu NOR-NORI-NORK siiw na ndax fees na lool. Pexe bu A2 mooy jëkk a mokkal ñeent walla juróomi kës yi gën a bari, te xam yeneen yi bu nga jàng. Bu nga wax, dinga leen di boole.
+> **Kàddu ci njàng:** tablo bu NOR-NORI-NORK siiw na ndax fees na lool. Pexe bu A2 mooy jëkk a mokkal ñeent walla juróomi kës yi gën a bare, te xam yeneen yi bu nga jàng. Bu nga wax, dinga leen di boole.

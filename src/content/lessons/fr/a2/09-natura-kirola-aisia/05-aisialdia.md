@@ -93,7 +93,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Clôture de l'unité : **les loisirs urbains** — concerts, théâtre, musées et foires. Ici, tout converge : les projets (unité 06), se donner rendez-vous (unité 06), les goûts (leçon précédente) et l'argent pour les billets (A1). Le A2 commence à ressembler à la vraie vie.
+Clôture de l'unité : **les loisirs urbains** — concerts, théâtre, musées et foires. Ici, tout converge : les projets (unité 06), se donner rendez-vous (unité 06), les goûts (leçon précédente) et l'argent pour les billets (A1). Le niveau A2 commence à ressembler à la vraie vie.
 
 ## Le menu du week-end
 

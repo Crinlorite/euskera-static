@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'ho visto' }
 ---
 
-In basco, per raccontare ciò che hai fatto da poco — soprattutto oggi — si usa l'**orainaldi burutua** (letteralmente "presente perfetto"), che equivale al *ho mangiato / sono andato* dell'italiano. È ciò che si conosce come **passato prossimo**.
+In basco, per raccontare ciò che hai fatto da poco — soprattutto oggi — si usa l'**orainaldi burutua** (letteralmente "presente perfetto"), che equivale al *ho mangiato / sono andato* dell'italiano. È ciò che si conosce come **passato prossimo**. A differenza di quello italiano, però, di norma non si usa per ieri: per quello c'è il passato completo, che vedrai più avanti.
 
 ## La formula è molto semplice
 
@@ -98,20 +98,20 @@ Rispetto all'aspetto abituale che hai visto nell'unità precedente, l'unica cosa
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | faccio colazione → ho fatto colazione |
 | *jaten dut* | **jan dut** | mangio → ho mangiato |
-| *joaten naiz* | **joan naiz** | vado → sono andato |
-| *etortzen naiz* | **etorri naiz** | vengo → sono venuto |
+| *joaten naiz* | **joan naiz** | vado → sono andato/a |
+| *etortzen naiz* | **etorri naiz** | vengo → sono venuto/a |
 | *ikusten dut* | **ikusi dut** | vedo → ho visto |
 
 > **È la stessa differenza che c'è in italiano** tra presente abituale e passato prossimo:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Ogni giorno vado all'euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Stamattina sono andato all'euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Stamattina sono andato/a all'euskaltegi.
 
 ## La domanda più naturale
 
 > *— **Zer egin duzu gaur?*** — Cosa hai fatto oggi?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Ho lavorato, e poi sono andato al cinema.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Ho lavorato, e poi sono andato/a al cinema.
 
 Nota le due forme: **lan egin dut** (con *dut* perché "lavorare" regge l'oggetto in basco) e **joan naiz** (con *naiz* perché "andare" non regge l'oggetto).
 
@@ -121,12 +121,12 @@ Nota le due forme: **lan egin dut** (con *dut* perché "lavorare" regge l'oggett
 
 | Pronome | Ausiliare | Esempio |
 |---|---|---|
-| ni (io) | naiz | *joan **naiz*** (sono andato) |
-| zu (tu) | zara | *etorri **zara*** (sei venuto) |
-| hura (lui/lei) | da | *esnatu **da*** (si è svegliato) |
-| gu (noi) | gara | *joan **gara*** (siamo andati) |
-| zuek (voi) | zarete | *etorri **zarete*** (siete venuti) |
-| haiek (loro) | dira | *joan **dira*** (sono andati) |
+| ni (io) | naiz | *joan **naiz*** (sono andato/a) |
+| zu (tu) | zara | *etorri **zara*** (sei venuto/a) |
+| hura (lui/lei) | da | *esnatu **da*** (si è svegliato/a) |
+| gu (noi) | gara | *joan **gara*** (siamo andati/e) |
+| zuek (voi) | zarete | *etorri **zarete*** (siete venuti/e) |
+| haiek (loro) | dira | *joan **dira*** (sono andati/e) |
 
 ### Con ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
 

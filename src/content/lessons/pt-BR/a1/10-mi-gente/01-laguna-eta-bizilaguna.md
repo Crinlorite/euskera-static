@@ -63,7 +63,7 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "a turma dos jovens" }
 ---
 
-Nesta unidade, vamos focar nas pessoas que te rodeiam: os **bizilagunak** (vizinhos), os **lagunak** (amigos), os colegas de trabalho e de aula. O basco tem palavras precisas para distinguir esses tipos de relação, e muitas compartilham o sufixo **`-kide`** ("companheiro/membro").
+Nesta unidade, vamos focar nas pessoas que te rodeiam: os **bizilagunak** (vizinhos), os **lagunak** (amigos), os colegas de trabalho e de classe. O basco tem palavras precisas para distinguir esses tipos de relação, e muitas compartilham o sufixo **`-kide`** ("companheiro/membro").
 
 ## As palavras-chave
 
@@ -94,7 +94,7 @@ Muito produtivo em basco. Significa "membro / companheiro":
 
 Ambas se traduzem como "vizinho", mas há uma nuance:
 
-- **bizilaguna** → quem mora no seu mesmo prédio / na sua mesma entrada. Você o vê no elevador, na escada.
+- **bizilaguna** → quem mora no mesmo prédio / na mesma entrada que você. Você o vê no elevador, na escada.
 - **auzokidea** → vizinho do bairro, em sentido mais amplo.
 
 Na conversa cotidiana elas se misturam, mas em contextos formais (assembleias de condomínio, avisos na entrada) costuma aparecer **bizilaguna**.
@@ -106,4 +106,4 @@ A **kuadrilla** é uma instituição social muito típica de Euskal Herria: um g
 - **Nire kuadrillarekin afaltzera noa.** — Vou jantar com a minha turma.
 - **Bera nire kuadrillakidea da.** — Ela é da minha turma.
 
-> **Nota cultural:** a diferença entre "amigos" e "kuadrilla" é que a turma se reúne **regularmente** (semana sim, semana também), tem rituais próprios (o almoço de domingo, as festas do povoado, a rodada em bares específicos) e muitas vezes é herdada: filhos e filhas se conhecem e formam sua própria turma seguindo a dos pais.
+> **Nota cultural:** a diferença entre "amigos" e "kuadrilla" é que a turma se reúne **regularmente** (semana sim, semana também), tem rituais próprios (o almoço de domingo, as festas do vilarejo, a rodada em bares específicos) e muitas vezes é herdada: filhos e filhas se conhecem e formam sua própria turma seguindo a dos pais.

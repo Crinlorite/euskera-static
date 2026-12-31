@@ -183,8 +183,8 @@ Para dizer "X vezes" você usa a fórmula **número + aldiz**:
 
 > *Gure auzoan jaiak antolatzeko bilera dago ostegunean. Ainarak parte hartzen du beti.*
 
-## Mini-texto modelo
+## Minitexto modelo
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Nota cultural:** as *auzo-elkarteak* (associações de bairro) são uma peça fundamental da vida social em muitos povoados de Euskal Herria. Elas organizam festas, oficinas de basco, passeios à montanha e campanhas ambientais. Participar é uma das melhores formas de praticar a língua em uso real.
+> **Nota cultural:** as *auzo-elkarteak* (associações de bairro) são uma peça fundamental da vida social em muitos vilarejos de Euskal Herria. Elas organizam festas, oficinas de basco, passeios à montanha e campanhas ambientais. Participar é uma das melhores formas de praticar a língua em uso real.

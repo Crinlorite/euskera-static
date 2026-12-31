@@ -87,7 +87,7 @@ exercises:
   - { eu: 'Larunbatean lan egingo dut', es: 'El sábadu trabayaré' }
 ---
 
-El **futuru** n'eusquera ye perregular: añades una partícula al verbu na so forma base y mantienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies casi cualquier "faré, diré, veré...".
+El **futuru** n'eusquera ye perregular: añades una partícula al verbu na so forma base y caltienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies cuasi cualquier "faré, diré, veré...".
 
 ## La regla nuna llinia
 
@@ -99,7 +99,7 @@ El **futuru** n'eusquera ye perregular: añades una partícula al verbu na so fo
 | *etorri* (venir) | etorri | etorri**ko** | *Bihar **etorriko da*** (Vendrá mañana) |
 | *ikusi* (ver) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Veré la película) |
 | *jan* (comer) | jan | jan**go** | *Pizza **jango dugu*** (Comeremos pizza) |
-| *eskatu* (pidir) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Pediré café) |
+| *eskatu* (pidir) | eskatu | eskatu**ko** | *Kafea **eskatuko dut*** (Pidiré café) |
 
 ## La regla del `-ko` vs `-go`
 
@@ -147,13 +147,13 @@ Lo mesmo col auxiliar transitivu (*ukan*) cuando hai oxetu:
 
 - *Bihar mendira **joango naiz**.* — Mañana diré al monte.
 - *Datorren astean klasera **etorriko zara**?* — ¿Vendrás a clase la selmana que vien?
-- *Asteburuan film bat **ikusiko dugu**.* — Esti fin de selmana veremos una película.
-- *Etzi familia **etorriko da**.* — Pasáu mañana vendrá la familia.
+- *Asteburuan film bat **ikusiko dugu**.* — Esta fin de selmana veremos una película.
+- *Etzi familia **etorriko da**.* — Pasao mañana vendrá la familia.
 - *Larunbatean **lan egingo dut**.* — El sábadu trabayaré.
 
 ## La negación
 
-Pa negar, añade *ez* delantre del auxiliar (que pasa a la primer posición):
+Pa negar, añadi *ez* delantre del auxiliar (que pasa a la primer posición):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Mañana nun diré a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Nun veré la película.
@@ -163,4 +163,4 @@ Y la entruga:
 - ***Etorriko al zara**?* — ¿Vendrás?
 - ***Joango al gara** mendira?* — ¿Diremos al monte?
 
-> **Nota cultural:** n'eusquera el futuru con *-ko/-go* úsase tamién pa munches coses que n'asturianu son presente simple: *Zer hartuko duzu?* — "¿Qué tomes / vas tomar?". Ye una de les "voces" más carauterístiques del idioma; cuanto antes s'avece l'oyíu, meyor.
+> **Nota cultural:** n'eusquera'l futuru con *-ko/-go* úsase tamién pa munches coses que n'asturianu son presente simple: *Zer hartuko duzu?* — "¿Qué tomes / vas tomar?". Ye una de les "voces" más carauterístiques del idioma; cuanto antes s'avece l'oyíu, meyor.

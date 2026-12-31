@@ -100,24 +100,24 @@ exercises:
     es: sense esdejoar
 ---
 
-Es tues frases ja saben QUÉ passèc; aguesta leccion les ensenhe a díder **QUAN** damb precision de relotgèr: *quan arribèri*, *abans de sortir*, *dempús de dinar*, *mentre dormies*. Tres pèces e es combinacions gessen soletes.
+Es tues frases ja saben QUÉ passèc; aguesta leçon les ensenhe a díder **QUAN** damb precision de relotgèr: *quan arribè*, *abans de gésser*, *dempús de dinar*, *mentre dormies*. Tres pèces e es combinacions gessen soletes.
 
 ## Pèça 1: -NEAN (quan)
 
-Se monte sus eth **-n** qu'aprengueres ager enes zehar-galderak (ves coma encaishe tot?):
+Se monte sus eth **-n** qu'apreneres ager enes zehar-galderak (ves com encaishe tot?):
 
 | Dirècta | Damb "quan" |
 |---|---|
-| *iristen naiz* | *iristen naiz**enean*** — quan arribe |
-| *iritsi nintzen* | *iritsi nintzen**ean*** — quan arribèri |
-| *euria egiten du* | *euria egiten du**enean*** — quan plou |
-| *txikia nintzen* | *txikia nintzen**ean*** — quan èri petit |
+| *iristen naiz* | *iristen naiz**enean*** — quan arribi |
+| *iritsi nintzen* | *iritsi nintzen**ean*** — quan arribè |
+| *euria egiten du* | *euria egiten du**enean*** — quan plò |
+| *txikia nintzen* | *txikia nintzen**ean*** — quan èra petit |
 
-> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Quan arribe a casa, me preni un cafè.
+> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Quan arribi a casa, me preni un cafè.
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — Quan èri petit, viuíem en pòble.
+> ***Txikia nintzenean**, herrian bizi ginen.* — Quan èra petit, viuíem en pòble.
 >
-> *Deitu **duzunean**, bileran nengoen.* — Quan as trucat, èri en ua amassada.
+> *Deitu **duzunean**, bileran nengoen.* — Quan as aperat, èra en ua amassada.
 
 ## Pèça 2: AURRETIK / BAINO LEHEN (abans de)
 
@@ -125,7 +125,7 @@ Se monte sus eth **-n** qu'aprengueres ager enes zehar-galderak (ves coma encais
 
 > *Lanera joan **aurretik**, kirola egiten dut.* — Abans d'anar a trabalhar, hèi espòrt.
 >
-> *Atera **baino lehen**, leihoak itxi.* — Abans de sortir, barra es fenèstres.
+> *Atera **baino lehen**, leihoak itxi.* — Abans de gésser, barra es hièstres.
 
 ## Pèça 3: ONDOREN / ETA GERO (dempús de)
 
@@ -137,9 +137,9 @@ Se monte sus eth **-n** qu'aprengueres ager enes zehar-galderak (ves coma encais
 
 ## Eth bonus: BITARTEAN (mentre)
 
-> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre eth mainatge dòrm, es grands prenen cafè.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Mentre eth mainatge dormís, es pairins prenen cafè.
 >
-> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre te prepares, jo vau trèient era veitura.
+> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Mentre te prepares, jo vau trèient eth coche.
 
 ## Era rotina, ara damb costures
 

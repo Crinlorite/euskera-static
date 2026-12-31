@@ -93,7 +93,7 @@ Pa zarrar a unidat nos falta una pieza: **cómo te mueves**. En aragonés s'empl
 | ***Zerez* zoaz?** | ¿Con qué (medio) vas? |
 | ***Nola* doa Iruñera?** | ¿Cómo va ta Pamplona? |
 
-As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye mas cheneral; *zerez* implica directament "con qué medio".
+As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye más cheneral; *zerez* implica directament "con qué medio".
 
 ## Os medios de transporte
 
@@ -112,13 +112,13 @@ As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye mas cheneral
 | furgoneta | **furgonetaz** | en furgoneta |
 | zaldi (caballo) | **zaldiz** | a caballo |
 
-> O sufixo ye **`-z`** dimpués de vocal y **`-ez`** dimpués de consonant (*autobus → autobusez*). En a practica, muitos nombres de transporte rematan en vocal, asinas que la formula basica ye: **medio + z**. En a carrera sentirás tamién *kotxez*; Euskaltzaindia aconsella *auto* (*autoz*).
+> O sufixo ye **`-z`** dimpués de vocal y **`-ez`** dimpués de consonant (*autobus → autobusez*). En a practica, muitos nombres de transporte rematan en vocal, asinas que a formula basica ye: **medio + z**. En a carrera sentirás tamién *kotxez*; Euskaltzaindia aconsella *auto* (*autoz*).
 
 ## Eixemplos completos
 
 - **Oinez noa lanera.** — Voi a piet a o treballo.
 - **Iruñera trenez goaz.** — Imos ta Pamplona en tren.
-- **Bilbora hegazkinez doaz.** — Van ta Bilbao en avión.
+- **Bilbora hegazkinez doaz.** — Van ta Bilbau en avión.
 - **Eskolara bizikletaz dator alaba.** — A filla viene ta la escuela en bicicleta.
 - **Mendira oinez igotzen gara.** — Puyamos a piet a o mont.
 
@@ -127,12 +127,12 @@ As dos formas (*Nola* y *Zerez*) son validas y frecuents. *Nola* ye mas cheneral
 Una frase tipica de viache gosa tener tres piezas: **d'an + t'an + cómo**.
 
 - **Iruñetik Donostiara autobusez doa.** — Va de Pamplona ta Donostia en autobús.
-- **Bilbotik Madrilera trenez gatoz.** — Venimos de Bilbao ta Madrid en tren.
+- **Bilbotik Madrilera trenez gatoz.** — Venimos de Bilbau ta Madrit en tren.
 - **Etxetik euskaltegira oinez noa.** — Voi de casa a l'euskaltegi a piet.
 
 ## Mini-conversación
 
-> — *Aupa! Bihar Bilbora **noa**.* — Ola! Maitín voi ta Bilbao.
+> — *Aupa! Bihar Bilbora **noa**.* — Ola! Manyana voi ta Bilbau.
 >
 > — *Eta **nola** zoaz?* — ¿Y cómo vas?
 >
@@ -152,4 +152,4 @@ A primera vista *oinez* pareixe un caso aparte ("con piet"), pero en realidat ye
 | **Nondik?** | -tik | D'an? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | ¿Cómo? / ¿Con qué? | *Tren**ez** noa.* |
 
-> **Truco:** os tres sufixos chuntos forman cuasi cualsiquier frase de viache. Por eixemplo: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Imos de Bilbao ta Donostia en autobús, a visitar a un amigo." Si dominas istos tres sufixos + as formas sinteticas de *joan* y *etorri*, puedes fablar de cualsiquier desplazamiento d'o tuyo día a día.
+> **Truco:** os tres sufixos chuntos forman cuasi cualsiquier frase de viache. Por eixemplo: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Imos de Bilbau ta Donostia en autobús, a visitar a un amigo." Si dominas istos tres sufixos + as formas sinteticas de *joan* y *etorri*, puez fablar de cualsiquier desplazamiento d'o tuyo día a día.

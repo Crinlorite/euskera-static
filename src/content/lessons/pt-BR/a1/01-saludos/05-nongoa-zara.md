@@ -119,7 +119,7 @@ Para dizer onde você mora atualmente, use **Non bizi zara?** ("onde você mora?
 
 ## Vocabulário útil
 
-- **herri** — povoado, cidade pequena
+- **herri** — vilarejo, cidade pequena
 - **hiri** — cidade
 - **herrialde** — território / província
 - **estatu** — estado / país

@@ -117,10 +117,10 @@ exercises:
 | 人称代名詞 | 形 | 日本語 |
 |---|---|---|
 | ni | **nindoan** | 行っていた |
-| zu | **zindoazen** | 君は行っていた |
+| zu | **zindoazen** | あなたは行っていた |
 | hura | **zihoan** | 彼/彼女は行っていた |
 | gu | **gindoazen** | 私たちは行っていた |
-| zuek | **zindoazten** | 君たちは行っていた |
+| zuek | **zindoazten** | あなたたちは行っていた |
 | haiek | **zihoazen** | 彼ら/彼女らは行っていた |
 
 > *Egunero zortzietan lanera **nindoan**.* — 毎日8時に職場へ行っていました。
@@ -130,13 +130,13 @@ exercises:
 | 人称代名詞 | 形 | 日本語 |
 |---|---|---|
 | ni | **nentorren** | 来ていた |
-| zu | **zentozen** | 君は来ていた |
+| zu | **zentozen** | あなたは来ていた |
 | hura | **zetorren** | 彼/彼女は来ていた |
 | gu | **gentozen** | 私たちは来ていた |
-| zuek | **zentozten** | 君たちは来ていた |
+| zuek | **zentozten** | あなたたちは来ていた |
 | haiek | **zetozen** | 彼ら/彼女らは来ていた |
 
-> *Lagunak Donostiatik **zetozen**.* — 友人たちはサン・セバスティアンから来ていました。
+> *Lagunak Donostiatik **zetozen**.* — 友人たちはドノスティアから来ていました。
 
 ## *Ibili* (歩く、動き回る)
 
@@ -147,7 +147,7 @@ exercises:
 | gu | **genbiltzan** | 私たちは歩き回っていた |
 | haiek | **zebiltzan** | 彼ら/彼女らは歩き回っていた |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garaziは友達と山を歩き回っていました。
+> *Garazi mendian **zebilen** lagunekin.* — ガラシは友達と山を歩き回っていました。
 
 ## *nindoan* と *joan nintzen* はいつ使い分ける？
 
@@ -160,11 +160,11 @@ exercises:
 
 > **簡単なルール**：統合形 (*nindoan, nentorren, nenbilen*) は過去の**情景**を描写します。分詞を使った形 (*joan nintzen, etorri nintzen*) は過去の**出来事**を伝えます。この違いは、日本語の「向かっていた／行っていた」（情景）と「行った」（出来事）の違いに似ています。
 
-## NOR-NORK 型の統合動詞: *neukan*, *nekien*
+## NOR-NORK 型の統合動詞：*neukan*, *nekien*
 
 この2つは前回のレッスンで学びましたが、これらも *trinkoak* ファミリーに属します：
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitzは赤い自転車を持っていました。
+> *Egoitzek bizikleta gorri bat **zeukan**.* — エゴイツは赤い自転車を持っていました。
 >
 > *Inork ez **zekien** zergatik etorri zen.* — なぜ彼が来たのか誰も知りませんでした。
 
@@ -174,4 +174,4 @@ exercises:
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **学習上の注意**：A2レベルで全ての統合動詞の形をマスターする必要はありません。重要なのは、出てきた時に**見分けられる**こと、そして少なくとも *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* を使いこなせることです。残りは読解を通じて定着していきます。
+> **学習上の注意**：A2レベルですべての統合動詞の形をマスターする必要はありません。重要なのは、出てきた時に**見分けられる**こと、そして少なくとも *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen* を使いこなせることです。残りは読解を通じて定着していきます。

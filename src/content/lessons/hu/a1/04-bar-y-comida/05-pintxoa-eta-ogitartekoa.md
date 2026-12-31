@@ -144,4 +144,4 @@ A formula: **jelző + forma + bat (mesedez)**. A jelző (ami benne van) elöl á
 - **Nik gonbidatzen zaitut.** — Meghívlak.
 - **Erdi bana.** — Felezzük, fele-fele. (megosztás)
 
-> **Kulturális megjegyzés:** a pintxók hagyománya különösen erős Donostiában, Bilbaóban és Iruñeában. Minden bárnak általában megvan a maga házi különlegessége. A **poteo** szokása abból áll, hogy bárról bárra járnak, és mindegyikben elfogyasztanak egy pintxót és egy italt — nagyon társasági és nagyon euskaldun hagyomány.
+> **Kulturális megjegyzés:** a pintxók hagyománya különösen erős Donostiában, Bilbaóban és Pamplonában. Minden bárnak általában megvan a maga házi különlegessége. A **poteo** szokása abból áll, hogy bárról bárra járnak, és mindegyikben elfogyasztanak egy pintxót és egy italt — nagyon társasági és nagyon euskaldun hagyomány.

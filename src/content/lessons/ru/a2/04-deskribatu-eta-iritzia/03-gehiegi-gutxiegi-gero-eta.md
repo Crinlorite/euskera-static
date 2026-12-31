@@ -210,4 +210,4 @@ exercises:
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 > — Найти хорошее жильё **всё сложнее**. Цены **всё выше**, а на всё хорошее жильё **слишком большая** конкуренция.
 
-> **Культурная справка:** нехватка доступного жилья (*etxebizitza*) — частая тема в любом разговоре на актуальные темы на уровне А2: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Этот урок даёт вам лексику для участия в таком разговоре.
+> **Культурная заметка:** нехватка доступного жилья (*etxebizitza*) — частая тема в любом разговоре на актуальные темы на уровне А2: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Этот урок даёт вам лексику для участия в таком разговоре.

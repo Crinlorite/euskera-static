@@ -132,8 +132,8 @@ exercises:
 | 月に3回 | *Hilean hiru aldiz* |
 | よく、何度も | *Askotan* |
 | 時々 | *Batzuetan* |
-| めったに～ない | *Gutxitan* |
-| 決して～ない | *Inoiz ez* |
+| めったに〜ない | *Gutxitan* |
+| 決して〜ない | *Inoiz ez* |
 
 ## 環境 — *ingurumena*
 

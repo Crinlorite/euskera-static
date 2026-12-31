@@ -80,9 +80,9 @@ Változatok:
 
 - *Hitzordua emango didazu?* — Tudna adni időpontot?
 - *Larrialdietara joan behar dut.* — El kell mennem a sürgősségire.
-- *Bihar goizerako badago tarterik?* — Van szabad hely holnap délelőttre?
+- *Bihar goizerako badago tarterik?* — Van szabad időpont holnap délelőttre?
 
-## Gyakoriság a -**ero** / -**ro** toldalékkal
+## Gyakoriság az -**ero** / -**ro** toldalékkal
 
 A "minden + időegység" kifejezésére a baszk az időt jelölő főnévhez az **-ero** toldalékot teszi (**-ro**, ha *-a*, *-e* vagy *-i* végű). Ha szám áll előtte, a toldalék elmarad: *X orduan behin* ("X óránként egyszer"):
 

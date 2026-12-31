@@ -97,7 +97,7 @@ exercises:
     es: a farmacia
 ---
 
-O nivel A2 t'ubre a puerta a charrar de cómo te sientes fisicament: cuan yes malo, qué te fa mal y qué t'ha mandau o medico. A estructura basica que ya conoixes de l'A1 (*mina daukat*) s'amplía con vocabulario especifico, profesionals sanitarios y dialogos de consulta.
+O ran A2 t'ubre a puerta a charrar de cómo te sientes fisicament: cuan yes malo, qué te fa mal y qué t'ha mandau o medico. A estructura basica que ya conoixes de l'A1 (*mina daukat*) s'amplía con vocabulario especifico, profesionals sanitarios y dialogos de consulta.
 
 ## Cómo decir que yes malo
 
@@ -120,7 +120,7 @@ Como en l'A1, os simptomas se construyen con *eduki* (tener):
 | Tiengo tos | *Eztula **daukat*** |
 | Tiengo catarro | *Katarroa **daukat*** |
 | Tiengo gripe | *Gripea **daukat*** |
-| Soi mareau/da | *Zorabiatuta nago* |
+| Soi mareau/ada | *Zorabiatuta nago* |
 | Tiengo ansias | *Goragalea **daukat*** |
 
 ## Dolor: *mina*
@@ -138,7 +138,7 @@ O **dolor** ye un substantivo en basco (*mina*) y se combina con a parte d'o cue
 | Me fa mal a espalda | *Bizkarreko mina daukat* |
 | Me fan mal os piez | *Oinetako mina daukat* |
 
-Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
+Atra forma muito frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 
 - *Buruak min ematen dit.* — A cabeza me da dolor.
 
@@ -161,7 +161,7 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 | L'hespital | *ospitalea* |
 | Urchencias | *larrialdiak* |
 | O medico de cabecera | *familia-medikua* |
-| A infermera | *erizaina* |
+| A enfermera | *erizaina* |
 | O farmaceutico | *botikaria* |
 | A farmacia | *botika* / *farmazia* |
 | Cita previa | *aurretiazko hitzordua* |
@@ -178,4 +178,4 @@ Atra forma muit frecuent, sobre tot cuan bella cosa te fa mal "agora mesmo":
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Nota cultural:** en Euskal Herria *"botikaria"* (farmaceutico/a) contina estando, en muitos lugars chicoz, a primera consulta pa problemas leves: catarros, fizaduras, mareos. A farmacia funciona como filtro antes d'o medico de cabecera.
+> **Nota cultural:** en Euskal Herria *"botikaria"* (farmaceutico/a) contina estando, en muitos lugars chicoz, a primera consulta pa problemas leves: catarros, fizaduras, mareos. A farmacia funciona como filtro antis d'o medico de cabecera.

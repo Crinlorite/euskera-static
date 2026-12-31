@@ -118,7 +118,7 @@ Exemples :
 
 ## La réponse affirmative
 
-Pour répondre **"oui, il y en a"** on utilise la fusion **bai, badago** :
+Pour répondre **« oui, il y en a »** on utilise la fusion **bai, badago** :
 
 - **Bai, badago.** — Oui, il y en a (un).
 - **Bai, badaude.** — Oui, il y en a (plusieurs).
@@ -129,7 +129,7 @@ Et on peut développer :
 
 ## La réponse négative : -rik
 
-Pour dire **"il n'y a pas"** on utilise le partitif **`-rik`** sur le nom :
+Pour dire **« il n'y a pas »** on utilise le partitif **`-rik`** sur le nom :
 
 | Basque | Français |
 |---|---|
@@ -138,7 +138,7 @@ Pour dire **"il n'y a pas"** on utilise le partitif **`-rik`** sur le nom :
 | *Ez dago **kafetegirik**.* | Il n'y a pas de café. |
 | *Ez dago **komun publikorik**.* | Il n'y a pas de toilettes publiques. |
 
-> Le suffixe **`-rik`** (ou `-ik` après une consonne) est le "partitif" : il marque un nom indéfini dans les questions et les négations. Nous le verrons aussi avec d'autres verbes (*Ez dut anaiarik* — "je n'ai pas de frères").
+> Le suffixe **`-rik`** (ou `-ik` après une consonne) est le « partitif » : il marque un nom indéfini dans les questions et les négations. Nous le verrons aussi avec d'autres verbes (*Ez dut anaiarik* — « je n'ai pas de frères »).
 
 ## Quand tu sais déjà que ça existe — demander l'emplacement
 

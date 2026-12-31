@@ -112,7 +112,7 @@ Zobacz, jak zmienia się wybrane słowo w zależności od tego, czy mówisz o ce
 | *Ona da.* (Jest dobrym człowiekiem) | *Ondo dago.* (Ma się dobrze) |
 | *Gaixotia da.* (Jest chorowity) | *Gaixorik dago.* (Jest chory) |
 
-> Uwaga: **alaia** i **pozik** oba tłumaczy się jako "wesoły/zadowolony", ale nie są one wymienne. *Alaia* opisuje charakter; *pozik* chwilowy nastrój.
+> Uwaga: **alaia** i **pozik** oba tłumaczy się jako „wesoły/zadowolony”, ale nie są one wymienne. *Alaia* opisuje charakter; *pozik* chwilowy nastrój.
 
 ## Triki, żeby się nie mylić
 

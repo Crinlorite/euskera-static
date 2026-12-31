@@ -106,44 +106,44 @@ exercises:
     es: banhèra
 ---
 
-Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria** (en plurau *altzariak*). Anam a percórrer er ostau per pèces.
+Cada abitacion a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria** (en plurau *altzariak*). Vam a percórrer er ostau per pèces.
 
-## Egongelan — Ena sala
+## Egongelan — En salon
 
 | Basc | Aranés |
 |---|---|
 | *sofa* | sofà |
-| *besaulkia* | poltrona / butaca |
+| *besaulkia* | fautulh / butaca |
 | *mahaia* | taula |
-| *aulkia* | cadièra |
+| *aulkia* | cagira |
 | *kuxina* | coishin |
 | *lanpara* | lampa |
 | *telebista* | television |
-| *apalategia* | estantèra |
+| *apalategia* | estatgeria |
 
 ## Logelan — Ena cramba
 
 | Basc | Aranés |
 |---|---|
-| *ohea* | lheit |
+| *ohea* | lhet |
 | *gau-mahaia* | tauleta de net |
 | *armairua* | armari |
 | *iratzargailua* | despertador |
-| *ordenagailua* | ordinador |
+| *ordenagailua* | ordenador |
 | *posterra* | pòster |
 
 ## Sukaldean — Ena codina
 
 | Basc | Aranés |
 |---|---|
-| *hozkailua* | frigorific |
+| *hozkailua* | gelèra |
 | *labea* | horn |
 | *mikrouhina* | microones |
 | *garbigailua* | lauadora |
 | *ontzi-garbigailua* | lauavaishèra |
-| *zartagina* | sartan |
+| *zartagina* | padena |
 | *edalontzia* | gòt |
-| *koilara / sardexka / labana* | culhèr / horqueta / cotèth |
+| *koilara / sardexka / labana* | culhèra / horqueta / cotèth |
 
 ## Komunean — En banh
 
@@ -152,16 +152,16 @@ Cada cramba a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria**
 | *dutxa* | docha |
 | *bainuontzia* | banhèra |
 | *konketa* | lavabo |
-| *ispilua* | espilh |
-| *eskuoihala* | toalha |
+| *ispilua* | miralh |
+| *eskuoihala* | tovalha |
 | *komuneko papera* | papèr igienic |
 
 ## Com combinar-ac en ua frasa
 
-Recòrda çò que ja sàs de **ukan** (auer) e aplica-ac:
+Recòrda çò que ja sabes de **ukan** (auer) e aplica-ac:
 
-- *Sukaldean hozkailu bat dut.* — Ena codina è un frigorific.
-- *Egongelan bi besaulki ditugu.* — Ena sala auem dues poltrones.
+- *Sukaldean hozkailu bat dut.* — Ena codina è ua gelèra.
+- *Egongelan bi besaulki ditugu.* — En salon auem dus fautulhs.
 - *Logelan ez dut posterrik.* — Ena cramba non è pòsters. *(negacion damb `-rik`)*
 
-> **Nòta:** *garbigailua* (lauadora) e *ontzi-garbigailua* (lauavaishèra) compartissen era arraïtz *garbi-* (netear). Ei un bon exemple de coma eth basc bastís mots compausadi fòrça transparents.
+> **Nòta:** *garbigailua* (lauadora) e *ontzi-garbigailua* (lauavaishèra) compartissen era arraïtz *garbi-* (netejar). Ei un bon exemple de com eth basc bastís mots compausadi fòrça transparents.

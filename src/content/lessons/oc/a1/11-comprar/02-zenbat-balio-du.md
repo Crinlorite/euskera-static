@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Hemen daukazu kanbioa', es: 'Aciu auetz eth cambi' }
 ---
 
-Tà anar a crompar que cau saber demandar eth prètz e enténer era responsa. En basc i a dues qüestions basiques, segontes se guardes un producte en mostrador o se ja vòs pagar.
+Tà anar a crompar cau saber demanar eth prètz e enténer era responsa. En basc i a dues qüestions basiques, segontes se guardes un producte en mostrador o se ja vòs pagar.
 
 ## Es dues qüestions clau
 
@@ -92,33 +92,33 @@ Tà anar a crompar que cau saber demandar eth prètz e enténer era responsa. En
 |---|---|---|
 | *Zenbat balio du?* | Quant vau? | en tot guardar un producte concrèt |
 | *Zenbat da?* | Quant ei? | ara fin, en tot pagar |
-| *Zenbatean dago kiloa?* | A quant ei eth quilò? | en tot demandar eth prètz per unitat |
+| *Zenbatean dago kiloa?* | A quant ei eth quilò? | en tot demanar eth prètz per unitat |
 
 `Zenbat` vò díder "quant/quanti". *Balio* ei "valer". *Du* ei eth sòn auxiliar (deth vèrb *ukan*, "auer").
 
 ## Respóner damb eth prètz
 
-I a dues estructures frequentes:
+I a dues estructures freqüentes:
 
 - **X euro balio du** — Vau X èuros.
    - *Botilak lau euro balio du.* → Era botelha vau 4 èuros.
 - **Kiloa X eurotan dago** — Eth quilò ei a X èuros.
    - *Kiloa hamar eurotan dago.* → Eth quilò ei a 10 èuros.
 
-> *Eurotan* ei "en èuros" (inesiu); tanben se ditz *euroan*: *Kiloa hamar euroan dago*. Ena parla de cada dia tanben ei fòrça comun sentir simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
+> *Eurotan* ei "en èuros" (inesiu); tanben se ditz *euroan*: *Kiloa hamar euroan dago*. Ena parla de cada dia tanben ei fòrça comun sénter simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
 
-## Se te semble car o bon mercat
+## Se te semble car o barat
 
 - **Garestia da** — Ei car.
-- **Merkea da** — Ei bon mercat.
+- **Merkea da** — Ei barat.
 - **Hau garestia da!** — Açò ei car!
-- **Merkeak ere ez!** — Tampòc son bon mercat! (literaument: "ne sonque bon mercat")
+- **Merkeak ere ez!** — Tanpòc son barats! (literaument: "ne tansevolh barats")
 
-## Pagar e eth retorn
+## Pagar e eth cambi
 
 - **Zenbat da dena?** — Quant ei tot?
 - **Tori!** — Tè! (en tot dar es sòs, fòrça comun)
 - **Txartelaz ordain dezaket?** — Pòdi pagar damb targeta?
-- **Hemen daukazu kanbioa.** — Aciu auetz eth retorn.
+- **Hemen daukazu kanbioa.** — Aciu auetz eth cambi.
 
 > **Nòta culturau:** en fòrça botigues petites de quartièr eth pagament en efectiu seguís en tot èster çò d'abituau, atau que *txartelaz ordain dezaket?* ei ua qüestion util quan entres peth prumèr còp.

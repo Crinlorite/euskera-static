@@ -142,20 +142,20 @@ Jël *ikusi* (gis) ni misaal:
 | Zuek | **ikusi duzue** | Gis ngeen |
 | Haiek | **ikusi dute** | Gis nañu |
 
-> Sije bu jëf yu am obje am na marku **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Dinga ko gis lu bare, rawatina bu sije bi di tur: *Mikelek* (Mikel def na…), *Maialenek* (Maialen def na…). Bu la jaxal, ci A1 mën nga dindi wuutu-tur bi te bàyyi jëf bi rekk: kontekst bi doy na.
+> Sije bu jëf yu am obje am na marku **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Dinga ko gis lu bare, rawatina bu sije bi di tur: *Mikelek* (Mikel def na…), *Maialenek* (Maialen def na…). Bu la jaaxalee, ci A1 mën nga dindi wuutu-tur bi te bàyyi jëf bi rekk: kontekst bi doy na.
 
 ## Kàddu yu bare
 
-- *Gaur goizean egunkaria irakurri dut.* — Téy ci suba jàng naa jurnaal bi.
+- *Gaur goizean egunkaria irakurri dut.* — Tey ci suba jàng naa jurnaal bi.
 - *Bazkaltzeko arraina jan dut.* — Ngir añ, lekk naa jën.
 - *Lagunekin kafea hartu dut.* — Naan naa kafe ak ay xarit.
 - *Mikelek ardoa erosi du.* — Mikel jënd na biiñ.
 - *Guk pelikula bat ikusi dugu.* — Gis nanu benn film.
-- *Haiek euskara ikasi dute gaur.* — Jàng nañu euskera téy.
+- *Haiek euskara ikasi dute gaur.* — Jàng nañu euskera tey.
 
 ## Negasooŋ (négation)
 
-Ngir wax "defuma X", **ez** ci kanam jëf ju taxaw bi la:
+Ngir wax "defuma X", **ez** ci kanamu jëf ju taxaw bi la:
 
 > *Ez dut bazkaldu.* — Añuma.
 >

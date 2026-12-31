@@ -106,7 +106,7 @@ exercises:
     es: cómo se fa → no sé cómo se fa
 ---
 
-Dica hue preguntabas directament: *Etorriko da?* Agora aprenderás a preguntar **de costau**: *no sé **si venrá***, *pregunta-le **si tiene tiempo***. Son as *zehar-galderak* (preguntas indirectas), y o suyo truco ye una sola letra: **-n**.
+Dica hue preguntabas directament: *Etorriko da?* Agora aprenderás a preguntar **de costau**: *no sé **si vendrá***, *pregunta-le **si tiene tiempo***. Son as *zehar-galderak* (preguntas indirectas), y o suyo truco ye una sola letra: **-n**.
 
 ## A regla: l'auxiliar prene -n
 
@@ -120,17 +120,17 @@ Dica hue preguntabas directament: *Etorriko da?* Agora aprenderás a preguntar *
 
 Cómo s'apega a **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (No bi ha regla d'una linia: *da, gara, zara, dira* cambean a *-a* por *-en*; *du, dago* y as rematadas en consonant adhiben *-en*; as que rematan en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; a *-t* final pasa a *-da-*. O tuyo oyiu lo ferá solo en dos días.)
 
-## "Ea" — a palabra comodín
+## "Ea" — a parola comodín
 
 Pa as preguntas de sí/no, o basco adhibe ***ea*** (= "a veyer si / si"):
 
 > *Galdetu diot **ea gurekin bazkalduko duen**.* — Le he preguntau si minchará con nusatros.
 >
-> *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Veyeremos a veyer si fa buen tiempo.
+> *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Veyeremos a veyer si fa buen orache.
 >
 > ***Ea garaiz iristen garen**!* — ¡A veyer si plegamos a tiempo!
 
-Ixe zaguer *ea…!* suelto ye basco charrau puro: deseyo + suspense en una palabra.
+Ixe zaguer *ea…!* suelto ye basco charrau puro: deseyo + suspense en una parola.
 
 ## Os verbos que las piden
 
@@ -156,8 +156,8 @@ Ixe zaguer *ea…!* suelto ye basco charrau puro: deseyo + suspense en una palab
 
 No confundas a pregunta indirecta con l'afirmación indirecta (unidat 04):
 
-> *Esan dit etorriko **dela**.* — M'ha dito **que** venrá. (afirmación → **-la**)
+> *Esan dit etorriko **dela**.* — M'ha dito **que** vendrá. (afirmación → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — M'ha preguntau **si** venrá. (pregunta → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* — M'ha preguntau **si** vendrá. (pregunta → **-n**)
 
 **Que = -la · Si = (ea) -n.** Con ista chuleta, ista lección ye ganada.

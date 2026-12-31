@@ -76,7 +76,7 @@ exercises:
     - { eu: "astean behin", es: "einmal pro Woche" }
 ---
 
-In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** (Hausarbeiten) zu sprechen. Im Baskischen stehen die Verben normalerweise im **Partizip** (`-tu`, `-i`, `-n`, `-o`…), der „Wörterbuchform“: *garbitu*, *prestatu*, *jaso*…
+In dieser Lektion lernst du die grundlegenden Verben, um über **etxeko lanak** (Hausarbeiten) zu sprechen. Im Baskischen gibt man die Verben normalerweise im **Partizip** an (`-tu`, `-i`, `-n`, `-o`…), der „Wörterbuchform“: *garbitu*, *prestatu*, *jaso*…
 
 ## Schlüsselverben
 

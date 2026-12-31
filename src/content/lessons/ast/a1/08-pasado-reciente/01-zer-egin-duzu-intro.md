@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'vi' }
 ---
 
-N'eusquera, pa cuntar lo que tienes fecho hai poco —sobremanera güei— úsase l'**orainaldi burutua** (lliteralmente «presente perfeutu»), qu'equival al *tengo comío / tengo dío* del asturianu. Ye lo que se conoz como **pasáu recién**.
+N'eusquera, pa cuntar lo que fixisti hai poco —sobre manera güei— úsase l'**orainaldi burutua** (lliteralmente «presente perfeutu»), qu'equival al pretéritu del asturianu: *comí / fui*. Ye lo que se conoz como **pasáu recién**.
 
 ## La fórmula ye persimple
 
@@ -96,11 +96,11 @@ Comparada col aspeutu habitual que visti na unidá anterior, lo único que camud
 
 | Habitual | Pasáu recién | Asturianu |
 |---|---|---|
-| *gosaltzen dut* | **gosaldu dut** | almuerzo → tengo almorzao |
-| *jaten dut* | **jan dut** | como → tengo comío |
-| *joaten naiz* | **joan naiz** | voi → tengo dío |
-| *etortzen naiz* | **etorri naiz** | vengo → tengo venío |
-| *ikusten dut* | **ikusi dut** | veo → tengo visto |
+| *gosaltzen dut* | **gosaldu dut** | almuerzo → almorcé |
+| *jaten dut* | **jan dut** | como → comí |
+| *joaten naiz* | **joan naiz** | voi → fui |
+| *etortzen naiz* | **etorri naiz** | vengo → vini |
+| *ikusten dut* | **ikusi dut** | veo → vi |
 
 > **N'asturianu usamos el pasáu simple** pa estremar lo habitual d'una aición acabada güei:
 >
@@ -109,9 +109,9 @@ Comparada col aspeutu habitual que visti na unidá anterior, lo único que camud
 
 ## La entruga más natural
 
-> *— **Zer egin duzu gaur?*** — ¿Qué tienes fecho güei?
+> *— **Zer egin duzu gaur?*** — ¿Qué fixisti güei?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Tengo trabayao, y dempués tengo dío al cine.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Trabayé, y dempués fui al cine.
 
 Fíxate nes dos formes: **lan egin dut** (con *dut* porque «trabayar» lleva oxetu n'eusquera) y **joan naiz** (con *naiz* porque «dir» nun lleva oxetu).
 
@@ -121,23 +121,23 @@ Fíxate nes dos formes: **lan egin dut** (con *dut* porque «trabayar» lleva ox
 
 | Pronome | Auxiliar | Exemplu |
 |---|---|---|
-| ni (yo) | naiz | *joan **naiz*** (tengo dío) |
-| zu (tú) | zara | *etorri **zara*** (tienes venío) |
+| ni (yo) | naiz | *joan **naiz*** (fui) |
+| zu (tu) | zara | *etorri **zara*** (vinisti) |
 | hura (él/ella) | da | *esnatu **da*** (espertó) |
-| gu (nós) | gara | *joan **gara*** (tenemos dío) |
-| zuek (vós) | zarete | *etorri **zarete*** (tenéis venío) |
-| haiek (ellos) | dira | *joan **dira*** (tienen dío) |
+| gu (nós) | gara | *joan **gara*** (fuimos) |
+| zuek (vós) | zarete | *etorri **zarete*** (vinistis) |
+| haiek (ellos) | dira | *joan **dira*** (foron) |
 
 ### Con ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
 
 | Pronome | Auxiliar | Exemplu |
 |---|---|---|
-| nik (yo) | dut | *jan **dut*** (tengo comío) |
-| zuk (tú) | duzu | *ikusi **duzu*** (tienes visto) |
-| hark (él/ella) | du | *erosi **du*** (tien mercao) |
-| guk (nós) | dugu | *egin **dugu*** (tenemos fecho) |
-| zuek (vós) | duzue | *jan **duzue*** (tenéis comío) |
-| haiek (ellos) | dute | *ikusi **dute*** (tienen visto) |
+| nik (yo) | dut | *jan **dut*** (comí) |
+| zuk (tu) | duzu | *ikusi **duzu*** (visti) |
+| hark (él/ella) | du | *erosi **du*** (mercó) |
+| guk (nós) | dugu | *egin **dugu*** (fiximos) |
+| zuek (vós) | duzue | *jan **duzue*** (comistis) |
+| haiek (ellos) | dute | *ikusi **dute*** (vieron) |
 
 ## Mini-conversación
 

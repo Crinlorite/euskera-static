@@ -228,7 +228,7 @@ exercises:
 | 〜だけでなく〜も | *Ez bakarrik..., baita ... ere* |
 | 〜もまた（含めて） | *...ere bai* |
 
-> *Ez Anboto, ez Olatz ez dira etorri.* — AnbotoもOlatzも来ませんでした。
+> *Ez Anboto, ez Olatz ez dira etorri.* — アンボトもオラツも来ませんでした。
 >
 > *Bai goizean, bai arratsaldean, lan egin behar dut.* — 午前も午後も働かなければなりません。
 
@@ -242,13 +242,13 @@ A2レベルで意見を求められたら、このテンプレートに従って
 
 > **1. Nire ustez**、+ 意見（普通の文）。または：**Uste dut** + 意見 + **-(e)la**。
 >
-> **2. Alde batetik**, + 理由1 + **-lako**.
+> **2. Alde batetik**, + 理由1 + **-lako**
 >
-> **3. Bestetik**, + 理由2.
+> **3. Bestetik**, + 理由2
 >
-> **4. Hala ere**, + ニュアンス.
+> **4. Hala ere**, + ニュアンス
 >
-> **5. Beraz**, + 結論.
+> **5. Beraz**, + 結論
 
 これでA2レベルの完全な段落が作れます。
 

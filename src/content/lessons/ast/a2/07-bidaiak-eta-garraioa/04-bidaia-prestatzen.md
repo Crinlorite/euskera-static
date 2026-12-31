@@ -105,7 +105,7 @@ exercises:
     es: '¿De cuánto ye''l presupuestu?'
 ---
 
-Un viaxe disfrútase dos vegaes: al vivilu y **al planialu**. Esta lleición ye futuru aplicáu puru: el plan, la llista y la maleta — con too lo qu'aprendisti na unidá 06 trabayando de verdá.
+Un viaxe disfrútase dos vegaes: al vivilu y **al planialu**. Esta lleición ye futuru aplicáu puru: el plan, la llista y la maleta — con tolo que deprendisti na unidá 06 trabayando de verdá.
 
 ## Les decisiones del plan
 
@@ -140,7 +140,7 @@ Un viaxe disfrútase dos vegaes: al vivilu y **al planialu**. Esta lleición ye 
 
 ## Verbos del preparativu
 
-> *Dena **prestatuko dut** asteazkenean.* — Voi preparalo too el miércoles.
+> *Dena **prestatuko dut** asteazkenean.* — Voi preparalo too'l miércoles.
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — ¡Nun voi escaecer nada… espero!
 >

@@ -85,11 +85,11 @@ exercises:
     - { eu: "bizikletaz", es: "فالبشكليط" }
 ---
 
-كاتبدا الوحدة ديال السفر. أول محطة: **وسائل النقل** والأفعال باش تستعملهم. بالـ instrumental *-z* اللي عرفتي فـ A1، باش تقول "فالتران" ولا "فالبشكليط" غير زيد لاحقة.
+كتبدا الوحدة ديال السفر. أول محطة: **وسائل النقل** والأفعال باش تستعملهم. بحالة الوسيلة *-z* اللي عرفتي فـ A1، باش تقول "فالتران" ولا "فالبشكليط" غير زيد لاحقة.
 
 ## الوسائل
 
-| الدارجة | الباسكية | "ف…" (instrumental) |
+| الدارجة | الباسكية | "ف…" (حالة الوسيلة) |
 |---|---|---|
 | التران | *trena* | *trenez* |
 | الطوبيس | *autobusa* | *autobusez* |
@@ -117,7 +117,7 @@ exercises:
 >
 > *Hegazkina berandu **atera da**.* — الطيارة خرجات معطّلة.
 >
-> *Trena Gasteizen **gelditzen da**.* — التران كايوقف فـ Vitoria.
+> *Trena Gasteizen **gelditzen da**.* — التران كيوقف فـ Vitoria.
 >
 > *Bidaiariak trenera **igo dira**.* — المسافرين طلعو للتران.
 >
@@ -125,7 +125,7 @@ exercises:
 
 *Igo* (طلع) و *jaitsi* (هبط) هوما الزوج المهم: *trenera igo* (طلع للتران)، *trenetik jaitsi* (هبط من التران). رد البال للحالات: **-ra** باش تطلع لـ، و **-tik** باش تهبط من.
 
-## كيفاش كاتمشي؟
+## كيفاش كتمشي؟
 
 > *— **Nola joaten zara** lanera?*
 >
@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **ملاحظة:** فـ Euskal Herria، التران ديال الضواحي المعروف من زمان هو *topoa* ("topo" يعني الخلد، بين Donostia و Hendaia، حيت كايمشي تحت الأرض)، و *Euskotren* كايربط الساحل. إلا سمعتي *«topoa hartuko dugu»*، راك عرفتي: التران الصغير الخضر.
+> **ملاحظة:** فـ Euskal Herria، التران ديال الضواحي المعروف من زمان هو *topoa* ("topo" يعني الخلد، بين Donostia و Hendaia، حيت كيمشي تحت الأرض)، و *Euskotren* كيربط الساحل. إلا سمعتي *«topoa hartuko dugu»*، راك عرفتي: التران الصغير الخضر.

@@ -81,11 +81,11 @@ exercises:
     - { eu: "tea", es: "té" }
 ---
 
-Una buena part d'a vida social en Euskal Herria pasa por a **taberna** (o bar). Coneixer as bebidas y minchadas basicas en basco t'ubrirá puertas a l'inte: una colla d'amigos, una visita a un lugar nuevo, un *poteo*. Empecipiamos por o vocabulario.
+Una buena part d'a vida social en Euskal Herria pasa por a **taberna** (o bar). Conoixer as bebidas y minchadas basicas en basco t'ubrirá puertas a l'inte: una cuadrilla d'amigos, una visita a un lugar nuevo, un *poteo*. Prencipiamos por o vocabulario.
 
 ## O café y as suyas variants
 
-O café ye probablement o que mas demandarás. Tiene cuantas formas:
+O café ye probablement o que más demandarás. Tiene cuantas formas:
 
 | Basco | Aragonés |
 |---|---|
@@ -112,7 +112,7 @@ O café ye probablement o que mas demandarás. Tiene cuantas formas:
 | *garagardoa* | cervesa |
 | *zuritoa* | zurito (media canya: a cervesa chicota tipica) |
 | *sagardoa* | sidra |
-| *txakolina* | txakoli (vin blanco vasco) |
+| *txakolina* | txakoli (vin blanco basco) |
 | *patxarana* | pacharán |
 
 > Tres parolas curiosas: **sagardo** (sidra) = *sagar* (mazana) + *ardo* (vin); **garagardo** (cervesa) = *garagar* (ordio) + *ardo*; **txakolina** ye un vin blanco choven y lichero, marca d'a casa en Euskadi.
@@ -133,12 +133,12 @@ Pa acompanyar o que bebes:
 
 ## L'articlo `-a`
 
-Cuasi todas estas parolas levan **`-a`** a la fin cuan amaneixen "neutras" en una frase: ye l'articlo "o / a".
+Cuasi todas istas parolas levan **`-a`** a la fin cuan amaneixen "neutras" en una frase: ye l'articlo "o / a".
 
 - *Ardoa gustatzen zait.* — M'agrada o vin.
 - *Ura nahi dut.* — Quiero augua.
 
-Cuan pides "un", desaparixe a `-a` y dentra **bat** ("un/una"):
+Cuan demandas "un", desapareixe a `-a` y dentra **bat** ("un/una"):
 
 - *Kafe **bat**, mesedez.* — Un café, por favor.
 - *Garagardo **bat**.* — Una cervesa.

@@ -124,7 +124,7 @@ exercises:
 | *postrea* | 甜点 |
 | *edaria* | 饮料 |
 
-> *Lehen* = 第一。*Bigarren* = 第二。*Postrea* 是个外来词，意思是“甜点”。
+> *Lehen* = 第一。*Bigarren* = 第二。*Postrea* 是来自西班牙语（*postre*）的外来词，意思是“甜点”。
 
 ## *Lehen platera*（典型菜肴）
 
@@ -146,7 +146,7 @@ exercises:
 | *legatza* (无须鳕) | *oilaskoa* (鸡肉) |
 | *bakailaoa* (鳕鱼) | *txuleta* (肉排) |
 | *antxoak* (凤尾鱼) | *xerra* (肉扒) |
-| *itsas zapoa* (鮟鱇鱼) | *arkume txuletak* (羊排) |
+| *itsas zapoa* (安康鱼) | *arkume txuletak* (羊排) |
 
 ## *Postrea*
 

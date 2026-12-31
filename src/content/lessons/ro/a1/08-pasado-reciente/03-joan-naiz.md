@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Au mers' }
 ---
 
-**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La perfect compus, formula este:
+**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La trecutul recent, formula este:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -149,10 +149,10 @@ Cu *joan* (a merge):
 
 | Pronume | Formă | Română |
 |---|---|---|
-| Ni | **joan naiz** | Am mers |
+| Ni | **joan naiz** | Eu am mers |
 | Zu | **joan zara** | Ai mers |
 | Hura | **joan da** | A mers |
-| Gu | **joan gara** | Am mers |
+| Gu | **joan gara** | Noi am mers |
 | Zuek | **joan zarete** | Ați mers |
 | Haiek | **joan dira** | Au mers |
 

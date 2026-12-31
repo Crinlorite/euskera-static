@@ -113,7 +113,7 @@ A többitől eltérően az "és fél" esetén nem az óra kerül többes számba
 
 ## "És negyed" és az eltelt percek
 
-Ha az egész óra után már eltelt néhány perc, a **ÓRA-ak eta PERCEK** formulát használod:
+Ha az egész óra után már eltelt néhány perc, az **ÓRA-ak eta PERCEK** formulát használod:
 
 | Idő | Baszk |
 |---|---|

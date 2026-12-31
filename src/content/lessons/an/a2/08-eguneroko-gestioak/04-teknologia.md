@@ -92,7 +92,7 @@ exercises:
     es: compartir
 ---
 
-D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que fas servir cient vegadas a o día — agora en basco, que antimás presume de parolas transparents y bien construyidas (*pasahitza* = parola de paso; *sakelakoa* = "o de pocha").
+D'o paper a o píxel: a lección de **tecnolochía cutiana**. Vocabulario que fas servir cient vegadas a o día — agora en basco, que antimás presume de parolas transparents y bien construyidas (*pasahitza* = parola de paso; *sakelakoa* = "o de pocha").
 
 ## Os aparatos
 
@@ -111,7 +111,7 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 | Aragonés | Basco |
 |---|---|
-| A ret / internet | *sarea / Internet* |
+| O ret / internet | *sarea / Internet* |
 | O wifi | *wifia* |
 | O correu electronico | *posta elektronikoa* |
 | O usuario | *erabiltzailea* |
@@ -129,16 +129,16 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 
 | Aragonés | Basco |
 |---|---|
-| Prender / amortar | *piztu / itzali* |
+| Encender / amortar | *piztu / itzali* |
 | Descargar | *deskargatu / jaitsi* |
 | Instalar | *instalatu* |
 | Alzar | *gorde* |
 | Borrar | *ezabatu* |
 | Ninviar / compartir | *bidali / partekatu* |
-| Buscar (en a ret) | *bilatu* |
+| Buscar (en o ret) | *bilatu* |
 | Funcionar | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — L'ordinador va malament; amorta-lo y prende-lo — a solución de siempre.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — L'ordinador va malament; amorta-lo y encende-lo — a solución de siempre.
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Has alzau as fotos? ¡No borres cosa!
 >
@@ -158,4 +158,4 @@ D'o paper a o píxel: a lección de **tecnolochía cotidiana**. Vocabulario que 
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Nota:** o basco dichital ye bien vivo: o software libre y a Wikipedia en basco son potents, y o tuyo móbil entero puet ir en basco (*Ezarpenak → Hizkuntza*). Meter-lo ye, de feito, un truco d'estudio brutal: inmersión diaria de gratis.
+> **Nota:** o basco dichital ye bien vivo: o software libre y a Wikipedia en basco son potents, y o tuyo móbil entero puede ir en basco (*Ezarpenak → Hizkuntza*). Meter-lo ye, de feito, un truco d'estudio brutal: inmersión diaria de gratis.

@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Deuxième arrêt de l'unité : **le sport** — celui qu'on pratique et celui qu'on regarde. Et en Euskal Herria, cela inclut des sports que vous ne verrez nulle part ailleurs dans le monde.
+Deuxième arrêt de l'unité : **le sport** — celui qu'on pratique et celui qu'on regarde. Et en Euskal Herria, cela inclut des sports que tu ne verras nulle part ailleurs dans le monde.
 
 ## Les sports de toujours
 

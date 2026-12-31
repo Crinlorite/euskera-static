@@ -102,7 +102,7 @@ Questa lezione ti fornisce gli strumenti per parlare di **feste e usanze** e per
 | Usanza | *ohitura* |
 | Falò | *sua* |
 | Fuochi d'artificio | *su artifizialak* |
-| Festa popolare (verbena) | *dantzaldia* |
+| Ballo popolare all'aperto | *dantzaldia* |
 | Processione | *prozesioa* |
 | Gara | *lehiaketa* |
 | Bandierine | *banderatxoak* |

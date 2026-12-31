@@ -212,8 +212,8 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 一方面…另一方面 | *Alde batetik... bestetik...* |
-| 首先…然后… | *Lehenengo... gero...* |
+| 一方面……另一方面 | *Alde batetik... bestetik...* |
+| 首先……然后…… | *Lehenengo... gero...* |
 | 最后 | *Azkenik* |
 | 总而言之 | *Laburbilduz* |
 
@@ -223,10 +223,10 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 既不…也不… | *Ez... ez...* |
-| 既…又… | *Bai... bai...* / *Hala... nola...* |
-| 不但…而且… | *Ez bakarrik..., baita ... ere* |
-| …也（包括在内） | *...ere bai* |
+| 既不……也不…… | *Ez... ez...* |
+| 既……又…… | *Bai... bai...* / *Hala... nola...* |
+| 不但……而且…… | *Ez bakarrik..., baita ... ere* |
+| ……也（包括在内） | *...ere bai* |
 
 > *Ez Anboto, ez Olatz ez dira etorri.* — Anboto和Olatz都没来。
 >
@@ -242,11 +242,11 @@ exercises:
 
 > **1. Nire ustez**，+ 看法（普通句子）。或者：**Uste dut** + 看法 + **-(e)la**。
 >
-> **2. Alde batetik**, + 理由1 + **-lako**.
+> **2. Alde batetik**, + 理由1 + **-lako**。
 >
-> **3. Bestetik**, + 理由2.
+> **3. Bestetik**, + 理由2。
 >
-> **4. Hala ere**, + 补充/细化.
+> **4. Hala ere**, + 补充/细化。
 >
 > **5. Beraz**, + 结论。
 

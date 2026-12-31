@@ -92,7 +92,7 @@ exercises:
     es: هادي عام
 ---
 
-ديجا كتعرف **الماضي القريب** (*joan naiz*، *jan dut*) من A1. ف A2 غادي تدير خطوة مهمة: **الماضي الكامل** (*iragan burutua*). هو اللي كتستعمل باش تحكي على حوايج سالات، بعيدة ولا فاتت بزاف فالوقت: "مشيت / كنت / درت / قلت".
+ديجا كتعرف **الماضي القريب** (*joan naiz*، *jan dut*) من A1. فـ A2 غادي تدير خطوة مهمة: **الماضي الكامل** (*iragan burutua*). هو اللي كتستعمل باش تحكي على حوايج سالات، بعيدة ولا فاتت بزاف فالوقت: "مشيت / كنت / درت / قلت".
 
 هاد الدرس الأول كيركز على أفعال NOR: **izan** و **egon** فالماضي. رد البال: *nintzen, zinen, zen…* حتى هو المساعد اللي كيتكون بيه الماضي الكامل ديال أفعال NOR: **partizipioa + nintzen** (*joan nintzen* = مشيت، *etorri zen* = جا، *egon ginen* = بقينا).
 
@@ -107,7 +107,7 @@ exercises:
 | zuek | **zineten** | كنتو |
 | haiek | **ziren** | كانو |
 
-> حيلة: الحرف **n** فالآخر كاين ف جميع الصيغ (nintze**n**، zine**n**، ze**n**، gine**n**، zinete**n**، zire**n**). هادي هي العلامة الكلاسيكية ديال الماضي فالباسكية.
+> حيلة: الحرف **n** فالآخر كاين فجميع الصيغ (nintze**n**، zine**n**، ze**n**، gine**n**، zinete**n**، zire**n**). هادي هي العلامة الكلاسيكية ديال الماضي فالباسكية.
 
 ## الماضي ديال *egon* (كان: الحالة/البلاصة) — تركيبي
 
@@ -122,14 +122,14 @@ exercises:
 | zuek | **zeundeten** | كنتو |
 | haiek | **zeuden** | كانو |
 
-> رد البال: *nengoen* هي "كنت" (كيفاش كنت ولا فين كنت فداك الوقت). و"بقيت" (حاجة سالات) كيتقال بـpartizipioa + المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (البارح كنت فالدار وصونا التيليفون) / *Atzo egun osoan etxean **egon nintzen*** (البارح بقيت فالدار النهار كامل).
+> رد البال: *nengoen* هي "كنت" (كيفاش كنت ولا فين كنت فداك الوقت). و"بقيت" (حاجة سالات) كيتقال بـ partizipioa + المساعد: **egon nintzen / egon zen**، إلخ. قارن: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (البارح كنت فالدار وصونا التيليفون) / *Atzo egun osoan etxean **egon nintzen*** (البارح بقيت فالدار النهار كامل).
 
 ## الفرق: *izan* فالماضي و *egon* فالماضي
 
 بحال فالحاضر، فالماضي كتحافظ على الفرق بين:
 
 - **الصفة / الهوية** → *izan*: *Egoitz medikua zen* (Egoitz كان طبيب).
-- **حالة مؤقتة / البلاصة** → *egon*: *Egoitz pozik zegoen* (Egoitz كان فرحان) / *Egoitz Bilbon zegoen* (Egoitz كان ف Bilbao).
+- **حالة مؤقتة / البلاصة** → *egon*: *Egoitz pozik zegoen* (Egoitz كان فرحان) / *Egoitz Bilbon zegoen* (Egoitz كان فـ Bilbao).
 
 ## علامات الماضي الكامل
 
@@ -146,13 +146,13 @@ exercises:
 | هادي عامين | *Duela bi urte* |
 | هادي شحال هادي | *Aspaldi* / *Duela urte asko* |
 | ديك الساعة | *Orduan* |
-| ف 2010 | *2010ean* |
+| فـ 2010 | *2010ean* |
 
 ## أمثلة معروفة
 
 > *Atzo ni etxean **nintzen** goiz osoan.* — البارح كنت فالدار الصباح كامل.
 >
-> *Joan den urtean Garazi Frantzian **zegoen**.* — العام اللي فات Garazi كانت ف فرنسا.
+> *Joan den urtean Garazi Frantzian **zegoen**.* — العام اللي فات Garazi كانت ففرنسا.
 >
 > *Duela hamar urte ikaskideak **ginen**.* — هادي عشر سنين كنا صحاب فالقسم.
 >
@@ -164,11 +164,11 @@ exercises:
 
 بحال فالحاضر: **ez** قبل الفعل.
 
-> *Atzo ez nintzen lanean egon.* — البارح ماكنتش فالخدمة.
+> *Atzo ez nintzen lanean egon.* — البارح ما كنتش فالخدمة.
 >
-> *Ainara ez zegoen pozik orduan.* — Ainara ماكانتش فرحانة ديك الساعة.
+> *Ainara ez zegoen pozik orduan.* — Ainara ما كانتش فرحانة ديك الساعة.
 >
-> *Gu ez ginen ikaskideak.* — حنا ماكناش صحاب فالقسم.
+> *Gu ez ginen ikaskideak.* — حنا ما كناش صحاب فالقسم.
 
 ## نص صغير
 

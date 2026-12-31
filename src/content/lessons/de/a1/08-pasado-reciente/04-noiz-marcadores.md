@@ -143,7 +143,7 @@ Die Marker werden mit *goizean*, *arratsaldean*, *gauean* und den anderen aus de
 | *atzo gauean* | gestern Abend / letzte Nacht |
 | *bihar goizean* | morgen früh |
 
-> **Achtung:** *gaur gauean* ist "heute Abend/Nacht" (die Nacht, die vor dir liegt oder die du gerade erlebst); *atzo gauean* ist "gestern Abend/letzte Nacht". Das Baskische unterscheidet hier sehr klar.
+> **Achtung:** *gaur gauean* ist „heute Abend/Nacht“ (die Nacht, die vor dir liegt oder die du gerade erlebst); *atzo gauean* ist „gestern Abend/letzte Nacht“. Das Baskische unterscheidet hier sehr klar.
 
 ## Häufigkeit und Male
 
@@ -181,10 +181,10 @@ Im Baskischen ist die typische Satzstellung mit einem Zeitmarker:
 
 Das ist nicht die einzige Möglichkeit – das Baskische erlaubt es, die Elemente zu verschieben, um sie zu betonen – aber wenn du dich an diese Reihenfolge hältst, machst du nichts falsch.
 
-## Mini-Konversation
+## Mini-Dialog
 
 > *— Eta gaur zer egin duzu, Maialen?*
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Hinweis:** *gaur* umfasst den gesamten aktuellen Tag. Wenn du es präzisieren möchtest, füge den Zeitpunkt hinzu (*gaur goizean*, *gaur arratsaldean*). In normalen Gesprächen wird *Zer egin duzu gaur?* als "Was hast du heute im Allgemeinen gemacht?" verstanden.
+> **Hinweis:** *gaur* umfasst den gesamten aktuellen Tag. Wenn du es präzisieren möchtest, füge den Zeitpunkt hinzu (*gaur goizean*, *gaur arratsaldean*). In normalen Gesprächen wird *Zer egin duzu gaur?* als „Was hast du heute im Allgemeinen gemacht?“ verstanden.

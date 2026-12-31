@@ -144,4 +144,4 @@ D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y o
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — O gato no fa cosa… y encara asinas, tot ye suyo. 😄
 
-> **Nota:** os animals pueblan o basco entero: *Otsoa aipatu eta otsoa atarian* (charrando d'o lupo, o lupo en a puerta = mentar a o ruín y se presenta), *azeria baino azkarragoa* (mas espabilau que una rabosa)… Y apellius, como Otxoa (lupo). Os animals levan sieglos aquí, tamién en os nombres.
+> **Nota:** os animals pueblan o basco entero: *Otsoa aipatu eta otsoa atarian* (charrando d'o lupo, o lupo en a puerta = mentar a o ruín y se presenta), *azeria baino azkarragoa* (más espabilau que una rabosa)… Y apellius, como Otxoa (lupo). Os animals levan sieglos aquí, tamién en os nombres.

@@ -91,7 +91,7 @@ exercises:
 
 هاد الدرس كيجمع جوج ديال البلوكات ديال A2 مفيدين بزاف:
 
-1. **المشاعر** والحالات النفسية (الأساسيات عرفتيهم ف A1؛ هنا غادي تزيد).
+1. **المشاعر** والحالات النفسية (الأساسيات عرفتيهم فـ A1؛ هنا غادي تزيد).
 2. **أدوات الربط** باش تقدم حجج وتدقق كلامك: *gainera, hala ere, beraz, alde batetik...*
 
 بهادشي كتسالي الوحدة وكتاخد أدوات باش تعبر على آراء مفصلة كثر.
@@ -195,7 +195,7 @@ exercises:
 | داكشي علاش | *horregatik* |
 | لهاد السبب | *arrazoi horregatik* |
 
-> *Berandu da; **beraz**, joango naiz.* — تعطلات؛ إذن، غادي نمشي.
+> *Berandu da; **beraz**, joango naiz.* — مشى الحال؛ إذن، غادي نمشي.
 
 ### التناقض / المعارضة
 
@@ -206,7 +206,7 @@ exercises:
 | من جهة أخرى | *bestetik* |
 | بالعكس | *aldiz* / *berriz* |
 
-> *Berandu da; **hala ere**, etorriko naiz.* — تعطلات؛ ومع ذلك، غادي نجي.
+> *Berandu da; **hala ere**, etorriko naiz.* — مشى الحال؛ ومع ذلك، غادي نجي.
 
 ### تنظيم الكلام
 
@@ -217,7 +217,7 @@ exercises:
 | فالأخير | *Azkenik* |
 | باختصار | *Laburbilduz* |
 
-## تراكيب العطف ف A2
+## تراكيب العطف فـ A2
 
 هادو تراكيب كيبانو فأي امتحان A2:
 
@@ -236,9 +236,9 @@ exercises:
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 
-## حيلة ل A2: "الهيكل ديال الرأي"
+## حيلة لـ A2: "الهيكل ديال الرأي"
 
-ملي يطلبو منك تعطي رأيك ف A2، تبع هاد النموذج:
+ملي يطلبو منك تعطي رأيك فـ A2، تبع هاد النموذج:
 
 > **1. Nire ustez**، + الرأي (جملة عادية). ولا: **Uste dut** + الرأي + **-(e)la**.
 >

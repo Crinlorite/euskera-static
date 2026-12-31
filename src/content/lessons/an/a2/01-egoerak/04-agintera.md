@@ -86,7 +86,7 @@ exercises:
     es: Repite, por favor
 ---
 
-L'**imperativo** (*agintera*) sirve pa dar instruccions, fer demandas y dar conseyos. En basco ye **muito mas sencillo de lo que pareix**: a forma mas emplegada coincide cuasi siempre con o **participio** d'o verbo.
+L'**imperativo** (*agintera*) sirve pa dar instruccions, fer demandas y dar consellos. En basco ye **muito más sencillo de lo que pareix**: a forma más emplegada coincide cuasi siempre con o **participio** d'o verbo.
 
 ## A regla basica: emplega o participio
 
@@ -105,15 +105,15 @@ Pa muitas ordens de cada día, o verbo amaneix en a suya forma de participio sin
 | Zarra a puerta | *Itxi atea* |
 | Ubre a finestra | *Ireki leihoa* |
 
-> Ista ye a **forma mas emplegada** en l'aula, en a carrera y en as instruccions escritas. Sirve tanto pa *zu* como pa *zuek*.
+> Ista ye a **forma más emplegada** en l'aula, en a carrera y en as instruccions escritas. Sirve tanto pa *zu* como pa *zuek*.
 
-## Formas sintéticas (trinkoak): *zatoz*, *zoaz*
+## Formas sinteticas (trinkoak): *zatoz*, *zoaz*
 
-Bells verbos muit freqüents tienen formas sintéticas especificas pa l'imperativo. Istas son as que conviene memorizar:
+Bells verbos muito frecuents tienen formas sinteticas especificas pa l'imperativo. Istas son as que conviene memorizar:
 
-| Verbo | Tú (zu) | Vusatros (zuek) |
+| Verbo | Tu (zu) | Vusatros (zuek) |
 |---|---|---|
-| *etorri* (vinir) | **Zatoz** | **Zatozte** |
+| *etorri* (venir) | **Zatoz** | **Zatozte** |
 | *joan* (ir) | **Zoaz** | **Zoazte** |
 | *ekarri* (trayer) | **Ekarri** / **Ekarzu** | **Ekarzue** |
 | *eraman* (levar) | **Eraman** / **Eramazu** | **Eramazue** |
@@ -124,7 +124,7 @@ Bells verbos muit freqüents tienen formas sintéticas especificas pa l'imperati
 
 ## Imperativo NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Cuan das una orden con dople obchecto ("da-me isto", "di-le allo"), o basco tiene formas compactas muit útils:
+Cuan das una orden con dople obchecto ("da-me isto", "di-le allo"), o basco tiene formas compactas muito útils:
 
 | Aragonés | Basco |
 |---|---|
@@ -133,7 +133,7 @@ Cuan das una orden con dople obchecto ("da-me isto", "di-le allo"), o basco tien
 | Da-le | *Emaiozu* / *Eman iezaiozu* |
 | Di-le | *Esaiozu* / *Esan iezaiozu* |
 | Da-nos | *Emaguzu* |
-| Datz-me | *Emadazue* |
+| Daz-me | *Emadazue* |
 
 Istas formas son largas d'aprender; en A2 en bi ha prou con **emadazu / esadazu / emaiozu / esaiozu** y con entender que vienen d'o verbo *eman* / *esan*.
 
@@ -142,7 +142,7 @@ Istas formas son largas d'aprender; en A2 en bi ha prou con **emadazu / esadazu 
 L'imperativo en basco **no suena brusco** si i adhibes bella parola de cortesía:
 
 - *Mesedez* — por favor
-- *Ahal baduzu* — si puetz
+- *Ahal baduzu* — si puez
 - *Faborez* (variant coloquial)
 - *Eskerrik asko aldez aurretik* — gracias por adebant
 
@@ -151,7 +151,7 @@ L'imperativo en basco **no suena brusco** si i adhibes bella parola de cortesía
 
 ## Instruccions (recetas, anuncios, aula)
 
-L'imperativo ye a forma estandar en:
+L'imperativo ye a forma estándar en:
 
 - **Recetas:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
 - **Cartels:** *Itxi atea. Ez ukitu. Erabili maskara.*
@@ -164,4 +164,4 @@ L'imperativo ye a forma estandar en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nota cultural:** en basco o tono **mandón** de l'imperativo s'atenúa con l'entonación y o contexto, no tantas vegadas con perifrasis ("podrías..."). Acompanyar a orden con *mesedez* u con una sonrisa gosa estar prou. Si quiers bella cosa mas cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (me das...?, me darás...?).
+> **Nota cultural:** en basco o tono **mandón** de l'imperativo s'atenúa con l'entonación y o contexto, no tantas vegadas con perifrasis ("podrías..."). Acompanyar a orden con *mesedez* u con una sonrisa gosa estar prou. Si quiers bella cosa más cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (me das...?, me darás...?).

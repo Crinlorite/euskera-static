@@ -166,7 +166,7 @@ The general question is **Nondik nora?**: "from where to where?".
 | **Nora?** (where to?) | **-ra** | joan (to go) | *Etxe**ra** noa.* — I am going home. |
 | **Nondik?** (from where?) | **-tik** | etorri (to come) | *Etxe**tik** nator.* — I come from home. |
 
-## NONDIK Adverbs and Demonstratives
+## NONDIK adverbs and demonstratives
 
 The three distances also have their NONDIK form:
 

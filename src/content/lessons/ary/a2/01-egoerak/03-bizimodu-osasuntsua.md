@@ -107,7 +107,7 @@ exercises:
 | دير الرياضة | *kirola egin* |
 | تمشى / تسارا | *paseatu* / *ibili* |
 | جري | *korrika egin* |
-| سير بالبيكالة | *bizikletaz ibili* |
+| سير بالبشكليط | *bizikletaz ibili* |
 | كول الفواكه والخضرة | *fruta eta barazkiak jan* |
 | شرب الما | *ura edan* |
 | نعس مزيان | *ondo lo egin* |
@@ -187,4 +187,4 @@ exercises:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **ملاحظة ثقافية:** الـ *auzo-elkarteak* (جمعيات الحومة) حاجة أساسية فالحياة الاجتماعية فبزاف ديال القرى ف Euskal Herria. كينظمو الحفلات، ورشات ديال الباسكية، خرجات للجبل وحملات على البيئة. المشاركة فيهم من أحسن الطرق باش تمارس اللغة فالحياة الحقيقية.
+> **ملاحظة ثقافية:** الـ *auzo-elkarteak* (جمعيات الحومة) حاجة أساسية فالحياة الاجتماعية فبزاف ديال القرى فـ Euskal Herria. كينظمو الحفلات، ورشات ديال الباسكية، خرجات للجبل وحملات على البيئة. المشاركة فيهم من أحسن الطرق باش تمارس اللغة فالحياة الحقيقية.

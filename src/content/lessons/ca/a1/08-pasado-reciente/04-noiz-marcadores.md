@@ -126,7 +126,7 @@ Per explicar bé el que ha passat, necessites dir **quan**. Aquesta lliçó et d
 | *lehen* | abans |
 | *gero* | després |
 
-> Si t'hi has fixat, *atzo* (ahir) i *bihar* (demà) són dues paraules tan curtes que s'aprenen de cop. *Etzi* (demà passat) és una paraula que el català no té en una sola peça — un petit regal del basc.
+> Si t'hi has fixat, *atzo* (ahir) i *bihar* (demà) són dues paraules tan curtes que s'aprenen de cop. *Etzi* (demà passat) diu en una sola paraula el que en català solem dir amb dues — un petit regal del basc.
 
 ## Combinant amb moments del dia
 

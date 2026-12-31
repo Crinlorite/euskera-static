@@ -180,4 +180,4 @@ En basque, la plupart des verbes se conjuguent avec un **auxiliaire** : *jan dut
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Elle fait des courses, elle va d'un endroit à l'autre.
 
-> **Note :** les formes synthétiques sont un élément central du niveau A1. Mémorisez-les par blocs de 2 (ni/zu) ou de 3 (gu/zuek/haiek) en chantant, en écrivant, en répétant. L'automatisme viendra tout seul avec la pratique.
+> **Note :** les formes synthétiques sont un élément central du niveau A1. Mémorise-les par blocs de 2 (ni/zu) ou de 3 (gu/zuek/haiek) en chantant, en écrivant, en répétant. L'automatisme viendra tout seul avec la pratique.

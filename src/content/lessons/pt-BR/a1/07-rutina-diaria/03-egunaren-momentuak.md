@@ -166,10 +166,10 @@ Estes vão aparecer todos os dias:
 | *bihar* | amanhã (dia seguinte) |
 | *etzi* | depois de amanhã |
 | *orain* | agora |
-| *gero* | logo, depois |
+| *gero* | depois, mais tarde |
 | *lehen* | antes |
 
-> Atenção: tome cuidado com **bihar** (o dia seguinte, "amanhã") e **goiza** (a manhã, até o meio-dia). São duas palavras diferentes, como «amanhã» e «manhã» em português.
+> Atenção: tome cuidado com **bihar** (o dia seguinte, "amanhã") e **goiza** (a manhã, até o meio-dia). São duas palavras diferentes, como "amanhã" e "manhã" em português.
 
 ## Combinando tudo
 

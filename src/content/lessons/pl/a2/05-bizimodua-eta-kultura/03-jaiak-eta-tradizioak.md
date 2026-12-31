@@ -89,7 +89,7 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | Luty / marzec | *Inauteriak / Aratusteak* | Karnawał |
 | 4 lutego (wigilia święta) | *Santa Agata* (popularnie: *Santa Ageda*) | Tradycyjne śpiewy po domach |
 | Co dwa lata | *Korrika* | Bieg ludowy na rzecz języka baskijskiego |
-| Sierpień | *Aste Nagusia* | Wielki Tydzień w Bilbao |
+| Sierpień | *Aste Nagusia* | Tydzień fiesty w Bilbao |
 | Lokalne (każda miejscowość) | *Herriko jaiak* | Święta wiejskie / miejskie |
 
 ## Słownictwo związane ze świętami
@@ -102,7 +102,7 @@ Ta lekcja da ci narzędzia do mówienia o **świętach i zwyczajach** oraz do **
 | Zwyczaj | *ohitura* |
 | Ognisko | *sua* |
 | Fajerwerki | *su artifizialak* |
-| Festyn / zabawa ludowa | *dantzaldia* |
+| Festyn / zabawa taneczna | *dantzaldia* |
 | Procesja | *prozesioa* |
 | Konkurs | *lehiaketa* |
 | Chorągiewki | *banderatxoak* |
@@ -148,7 +148,7 @@ Porównanie kulturowe opiera się na tych dwóch słowach:
 | Ani w X, ani w Y | *Ez X (NON), ez Y (NON)* |
 | Nie tylko X, ale również Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Ognisko w Noc Świętojańską obchodzi się zarówno w Donostii, jak i w Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Ognisko w Noc Świętojańską pali się zarówno w Donostii, jak i w Bilbao.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — Korrika odbywa się zarówno w Hegoalde, jak i w Iparralde.
 
@@ -160,7 +160,7 @@ Przydatna struktura:
 
 > *San Joan sua **ekainaren 23an** ospatzen da. Herri askotan **plaza nagusian** egur pila bat egiten da, eta gauean **sua pizten dute**. Jendeak **suaren gainetik salto egiten du**, eta **dantzan eta kantuan** aritzen da gauerdi arte. Familia eta lagun arteko ospakizuna da, eta **udaren hasiera** ospatzen du.*
 
-## Mini-tekst porównawczy
+## Minitekst porównawczy
 
 > *Lehen, herriko **jaiak** ohikoak ziren udazkenean. Familia osoa elkartzen zen plaza nagusian, **bertsolariak** eta **trikitilariak** entzuten zituen, eta **dantzan** aritzen zen gauerdi arte. **Gaur egun**, jaiak antolatzea zailagoa da: jendea sakabanatuta dago, gazteek bestelako gustuak dituzte, eta **lehen baino** diru **gutxiago** dago. Hala ere, **tradizioa** mantentzen ahalegintzen dira: **bai herri txikietan, bai hiri handietan**, urtero programa **politak** prestatzen dituzte.*
 

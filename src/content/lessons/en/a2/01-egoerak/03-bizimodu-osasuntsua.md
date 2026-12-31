@@ -158,7 +158,7 @@ To say "X times" you use the formula **number + aldiz**:
 | Yellow | *edukiontzi horia* | plastikoa / plastic |
 | Green | *edukiontzi berdea* | beira / glass |
 | Brown | *edukiontzi marroia* | organikoa / organic |
-| Grey | *edukiontzi grisa* | hondakinak / other waste |
+| Gray | *edukiontzi grisa* | hondakinak / other waste |
 
 ## Useful phrases for giving opinions
 

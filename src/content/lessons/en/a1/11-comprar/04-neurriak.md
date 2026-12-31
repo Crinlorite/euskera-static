@@ -105,14 +105,14 @@ Knowing how to ask for specific quantities is the difference between "an apple" 
 | *bi kilo tomate* | two kilos of tomatoes |
 | *kilo erdi piper* | half a kilo of peppers |
 | *200 g txorizo* | 200 grams of chorizo |
-| *litro bat ur* | a litre of water |
-| *litro erdi esne* | half a litre of milk |
+| *litro bat ur* | a liter of water |
+| *litro erdi esne* | half a liter of milk |
 | *dozena bat arrautza* | a dozen eggs |
 | *pakete bat makarroi* | a packet of macaroni |
 | *botila bat ardo* | a bottle of wine |
 | *lata bat tomate* | a can of tomatoes |
 
-> **Attention:** the product goes **without an article** (*sagar*, not *sagarra*). This differs from English and is learned with practice.
+> **Attention:** the product goes **without an article** (*sagar*, not *sagarra*). English doesn't use an article here either, but it does use the plural ("a kilo of apples"); Basque keeps the bare word. It's learned with practice.
 
 ## The number first, the product after
 
@@ -141,7 +141,7 @@ Typical examples at the greengrocer's:
 ## Example phrases
 
 - *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Give me a kilo of apples and a dozen eggs, please.
-- *Litro bat esne hartuko dut.* — I'll take a litre of milk.
+- *Litro bat esne hartuko dut.* — I'll take a liter of milk.
 - *Bi botila ur, mesedez.* — Two bottles of water, please.
 
 > **Cultural note:** in markets (azoka) and traditional market squares, everything is still weighed "by eye": you ask for *kilo bat sagar* and the seller adjusts it to the exact weight. It's common to hear *pixka bat gehiago, mesedez* as the scale goes up.

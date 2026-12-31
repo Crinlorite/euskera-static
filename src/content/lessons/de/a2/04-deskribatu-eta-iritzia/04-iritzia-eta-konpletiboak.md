@@ -103,7 +103,7 @@ Für A2 ist es eine der **Schlüsselkompetenzen**, die eigene Meinung auszudrüc
 
 ## Der Kompletivsatz mit -**ela**
 
-Wenn die Meinung einen weiteren Satz einleitet, trägt das untergeordnete Verb das Suffix **-(e)la** ("dass..."). Die Änderung ist sehr regelmäßig:
+Wenn die Meinung einen weiteren Satz einleitet, trägt das untergeordnete Verb das Suffix **-(e)la** („dass...“). Die Änderung ist sehr regelmäßig:
 
 | Ohne Suffix | Mit -ela | Deutsch |
 |---|---|---|
@@ -125,7 +125,7 @@ Wenn die Meinung einen weiteren Satz einleitet, trägt das untergeordnete Verb d
 
 ## Verneinung der Meinung: -**enik**
 
-Wenn du "**ich glaube nicht, dass** + Verb" sagst, ändert sich das Suffix des untergeordneten Verbs zu **-enik**:
+Wenn du „**ich glaube nicht, dass** + Verb“ sagst, ändert sich das Suffix des untergeordneten Verbs zu **-enik**:
 
 | Deutsch | Baskisch |
 |---|---|
@@ -154,7 +154,7 @@ Diese Strukturen kombinieren *argi dago / egia da / garrantzitsua da…* + Satz 
 
 ## Kausalsätze: *-lako* und *zeren*
 
-Um einen **Grund** auszudrücken ("weil"), hast du zwei Möglichkeiten:
+Um einen **Grund** auszudrücken („weil“), hast du zwei Möglichkeiten:
 
 ### Suffix -**lako** (untergeordnet, am gebräuchlichsten)
 
@@ -210,4 +210,4 @@ Um einen **Grund** auszudrücken ("weil"), hast du zwei Möglichkeiten:
 > **Pädagogischer Hinweis:** Die Formel *Nire ustez + Satz + -lako + Satz* ist wahrscheinlich das nützlichste A2-Werkzeug, um Meinungen zu äußern und zu argumentieren. Musterbeispiel:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
-> ("Meiner Meinung nach ist es wichtig, Baskisch zu lernen, weil es die Sprache unseres Volkes ist".)
+> („Meiner Meinung nach ist es wichtig, Baskisch zu lernen, weil es die Sprache unseres Volkes ist“.)

@@ -106,7 +106,7 @@ Aquí entra una primera forma del verb **ukan** (tenir), que veurem a fons en pr
 ## Frases típiques en presentacions
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tinc una família gran: dos germans i una germana.
-- *Seme bakarra / alaba bakarra naiz.* — Soc fill únic.
+- *Seme bakarra / alaba bakarra naiz.* — Soc fill únic / filla única.
 - *Zure familia handia da?* — La teva família és gran?
 
 ## L'edat

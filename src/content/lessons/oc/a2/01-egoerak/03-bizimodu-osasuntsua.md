@@ -98,7 +98,7 @@ exercises:
     es: òli
 ---
 
-Parlar de **estil de vida** e **miei ambient** ei un blòc classic deth A2: se barrege vocabulari nau damb frases d'obligacion e conselh (*behar dugu*, *komeni da*, *garrantzitsua da*) que ja mènes des deth A1.
+Parlar d'**estil de vida** e **miei ambient** ei un blòc classic deth A2: se barrege vocabulari nau damb frases d'obligacion e conselh (*behar dugu*, *komeni da*, *garrantzitsua da*) que ja mènes des deth A1.
 
 ## Abituds saludables
 
@@ -112,16 +112,16 @@ Parlar de **estil de vida** e **miei ambient** ei un blòc classic deth A2: se b
 | Béuer aigua | *ura edan* |
 | Dromir ben | *ondo lo egin* |
 | Humar | *erre* |
-| Béuer alcòl | *alkohola edan* |
+| Béuer alcoòl | *alkohola edan* |
 | Non abusar dera sau | *gatzaz ez abusatu* |
 
 > Frases tipiques:
 >
 > - *Kirola egiten dut astean hiru aldiz.* — Hèi espòrt tres còps ara setmana.
 > - *Erretzeari utzi diot.* — È deishat de humar.
-> - *Ez dut alkoholik edaten astegunetan.* — Non beui alcòl entre setmana.
+> - *Ez dut alkoholik edaten astegunetan.* — Non beui alcoòl entre setmana.
 
-## Frequéncia: *X aldiz*
+## Freqüéncia: *X aldiz*
 
 Entà díder "X còps" emplegues era formula **nombre + aldiz**:
 
@@ -154,20 +154,20 @@ Entà díder "X còps" emplegues era formula **nombre + aldiz**:
 
 | Color abituau | Basc | Entà qué |
 |---|---|---|
-| Blau | *edukiontzi urdina* | papera / papèr |
+| Blu | *edukiontzi urdina* | papera / papèr |
 | Jaune | *edukiontzi horia* | plastikoa / plastic |
 | Verd | *edukiontzi berdea* | beira / veire |
 | Marron | *edukiontzi marroia* | organikoa / organic |
-| Gris | *edukiontzi grisa* | hondakinak / rèste |
+| Gris | *edukiontzi grisa* | hondakinak / rèsta |
 
 ## Frases utiles entà opinar
 
 - *Garrantzitsua da birziklatzea.* — Ei important reciclar.
-- *Komeni da kirola egitea.* — Convien hèr espòrt.
+- *Komeni da kirola egitea.* — Conven hèr espòrt.
 - *Beharrezkoa da kutsadura gutxitzea.* — Ei de besonh redusir era contaminacion.
-- *Ez dut uste plastikoa ona denik.* — Non credi que eth plastic sigue bon.
+- *Ez dut uste plastikoa ona denik.* — Non creigui qu'eth plastic sigue bon.
 
-> Aguestes estructures (*-tzea + adjectiu + da*) son era formula A2 entà "ei important / convien / ei de besonh hèr X". Es trabalharam a hons ena unitat 4.
+> Aguestes estructures (*-tzea + adjectiu + da*) son era formula A2 entà "ei important / conven / ei de besonh hèr X". Les trabalharam a hons ena unitat 4.
 
 ## Vida deth barri
 
@@ -187,4 +187,4 @@ Entà díder "X còps" emplegues era formula **nombre + aldiz**:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **Nòta culturau:** es *auzo-elkarteak* (associacions de vesins) son ua pèça fondamentau dera vida sociau en fòrça pòbles d'Euskal Herria. Organizen hèstes, talhèrs de basc, gessudes ara montanha e campanhes deth miei ambient. Participar ei ua des melhores manères de practicar era lengua en usatge reau.
+> **Nòta culturau:** es *auzo-elkarteak* (associacions de vesins) son ua pèça fondamentau dera vida sociau en fòrça pòbles d'Euskal Herria. Organizen hèstes, talhèrs de basc, gessudes tara montanha e campanhes deth miei ambient. Participar ei ua des milhores manères de practicar era lengua en usatge reau.

@@ -116,7 +116,7 @@ exercises:
     es: باش نتقضّى
 ---
 
-**الحالة NORA** (كيسميوها حتى *adlativo*) كتبيّن **الوجهة** ديال الحركة: فين غادي. فالدارجة كتقابلها عادةً **"لـ"** ("غادي *لـ*لدار"، "*لـ*بلباو"، "*لـ*لجردة")، بحال *à* و *al* فالفرنسية والإسبانية.
+**الحالة NORA** (كيسميوها حتى *adlativo*) كتبيّن **الوجهة** ديال الحركة: فين غادي. فالدارجة كتقابلها عادة **"لـ"** ("غادي *لـ*لدار"، "*لـ*بلباو"، "*لـ*لجردة")، بحال *à* و *al* فالفرنسية والإسبانية.
 
 ## السؤال: Nora?
 
@@ -143,7 +143,7 @@ exercises:
 |---|---|---|
 | etxe (دار) | **etxera** | *Etxera noa.* — غادي للدار. |
 | eskola | **eskolara** | *Eskolara doaz.* — غاديين للمدرسة. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — غاديين للeuskaltegi. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — غاديين للـ euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — واش غادي للبار؟ |
 | lan (خدمة) | **lanera** | *Lanera nator.* — جاي للخدمة. (حتى هنا -era من بعد حرف ساكن) |
 | Bilbo | **Bilbora** | *Bilbora doa.* — غادي لبلباو. |
@@ -164,17 +164,17 @@ exercises:
 | *Zertara goaz mendira?* | *Ibiltzera.* — باش نتمشاو. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — باش يعومو. |
 
-> **الطريقة:** *(جدر الفعل: partizipioa بلا -i ولا -tu ولا -du ولا -n) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هي تقريباً "باش + فعل" فالدارجة.
+> **الطريقة:** *(جذر الفعل: partizipioa بلا -i ولا -tu ولا -du ولا -n) + -t(z)era*: *erosi → erostera*، *jan → jatera*، *ikasi → ikastera*، *ikusi → ikustera*، *bisitatu → bisitatzera*. هي تقريبا "باش + فعل" فالدارجة.
 
 ## حوار صغير
 
 > — *Nora zoaz, Maialen?* — فين غادية، Maialen؟
 >
-> — *Euskaltegira noa.* — غادية للeuskaltegi.
+> — *Euskaltegira noa.* — غادية للـ euskaltegi.
 >
 > — *Eta zertara?* — وعلاش؟
 >
-> — *Klasera, noski! Euskara ikastera.* — للقسم، طبعاً! باش نتعلم الباسكية.
+> — *Klasera, noski! Euskara ikastera.* — للقسم، طبعا! باش نتعلم الباسكية.
 >
 > — *Eta gero?* — ومن بعد؟
 >
@@ -193,4 +193,4 @@ exercises:
 - **Hona zatoz?** — واش جاي لهنا؟
 - **Hara doaz.** — غاديين لهيه.
 
-> **تذكير مهم:** بزاف ديال الناس كيتلفو فالأول: *etxean* (فالدار) ≠ *etxera* (للدار) ≠ *etxetik* (من الدار، الدرس 04). بتلاتة كيتشابهو حيت كلهم كيهضرو على "الدار"، ولكن المعلومة مختالفة تماماً. حفظ فراسك: **NON = -an (كاين)**، **NORA = -ra (مشى)**، **NONDIK = -tik (جا، الدرس 4)**.
+> **تذكير مهم:** بزاف ديال الناس كيتلفو فالأول: *etxean* (فالدار) ≠ *etxera* (للدار) ≠ *etxetik* (من الدار، الدرس 04). بتلاتة كيتشابهو حيت كلهم كيهضرو على "الدار"، ولكن المعلومة مختالفة تماما. حفظ فراسك: **NON = -an (كاين)**، **NORA = -ra (مشى)**، **NONDIK = -tik (جا، الدرس 4)**.

@@ -101,7 +101,7 @@ Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon
 | Aranés | Basc |
 |---|---|
 | Eth compde | *kontua* |
-| Dubrir un compde | *kontua ireki / zabaldu* |
+| Daurir un compde | *kontua ireki / zabaldu* |
 | Trèir sòs | *dirua atera* |
 | Ingressar sòs | *dirua sartu* |
 | Era transferéncia | *transferentzia* |
@@ -109,13 +109,13 @@ Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon
 | Eth caishèr automatic | *kutxazaina* |
 | Era comission | *komisioa* |
 
-> *Egun on, **kontu bat ireki nahi nuke**.* — Bon dia, voleria dubrir un compde.
+> *Egun on, **kontu bat ireki nahi nuke**.* — Bon dia, voleria daurir un compde.
 >
-> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — È de besonh hèr ua transferéncia en Alemanha. I a comission?
+> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — È de besonh hèr ua transferéncia tà Alemanha. I a comission?
 >
-> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Eth caishèr ei estragalhat; podetz trèir sòs laguens.
+> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Eth caishèr ei estropiat; podetz trèir sòs laguens.
 
-*Hondatuta dago* = ei estragalhat. Paraula utila entàs caishèrs, es maquines de bilhets e es paraigües en Bilbao.
+*Hondatuta dago* = ei estropiat. Paraula utila entàs caishèrs, es maquines de bilhets e es paraigües en Bilbao.
 
 ## En corrèus (postetxea)
 
@@ -124,25 +124,25 @@ Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon
 | Era letra | *gutuna* |
 | Eth paquet | *paketea* |
 | Eth sagèth | *zigilua* |
-| Trameter / arrecéber | *bidali / jaso* |
+| Enviar / recéber | *bidali / jaso* |
 | Certificat | *ziurtatua* |
 | Era bóstia | *postontzia* |
 
-> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Vòi trameter aguest paquet a Pamplona. Quant còste?
+> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Voi enviar aguest paquet tà Pampalona. Quant còste?
 >
 > *— **Arrunta ala ziurtatua**?* — Normau o certificat?
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Perhèit. Signatz ací, se vos platz.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Perfècte. Signatz ací, se vos platz.
 
 ## Avís de paquet (eth paperet dera discòrdia)
 
-> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Podetz arrecéber eth vòste paquet en corrèus, de deluns a diuendres, de 8:30 a 14:30. Portatz eth DNI, se vos platz.
+> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Podetz recéber eth vòste paquet en corrèus, de deluns a diuendres, de 8:30 a 14:30. Portatz eth DNI, se vos platz.
 
 Òc: orari de maitin. Bères causes son parières en totes es lengües. 😄
 
-## Dialòg complet
+## Dialòg complèt
 
 > *— Egun on! Pakete bat **jasotzeko** etorri naiz. Hau da abisua.*
 >

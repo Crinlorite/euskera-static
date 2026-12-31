@@ -120,7 +120,7 @@ Molts noms de botiga acaben en **-tegi** (o **-degi** rere *n* o *l*, com a *oki
 
 ## Dir on vas
 
-Per anar a una botiga, fes servir el cas **NORA** amb el sufix `-ra` (destí):
+Per anar a una botiga, fes servir el cas **NORA** amb el sufix `-ra` (destinació):
 
 - *Okindegi**ra** noa.* — Vaig al forn de pa.
 - *Harategi**ra** joango naiz.* — Aniré a la carnisseria.

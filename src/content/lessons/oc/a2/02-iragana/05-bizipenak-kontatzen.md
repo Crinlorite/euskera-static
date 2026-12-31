@@ -88,20 +88,20 @@ exercises:
     es: deishèc eth trabalh
 ---
 
-Aguesta leccion ei **integradora**: combine eth passat complet, imperfècte e aspècte progressiu entà qu'aprengues a **compdar ua experiéncia** damb era coreografia de temps verbals qu'utilize eth basc.
+Aguesta leçon ei **integradora**: combine eth passat complèt, imperfècte e aspècte progressiu entà qu'aprengues a **condar ua experiéncia** damb era coreografia de temps verbaus qu'utilize eth basc.
 
 Çò que ja as:
 
-- *Iragan burutua* (leccion 1 e 2): hèt puntuau.
-- *Iragan ez-burutua* (leccion 4): abitud o descripcion.
-- Vèrbs sintetics en passat (leccion 3): descriuen scènes en cors.
+- *Iragan burutua* (leçon 1 e 2): hèt puntuau.
+- *Iragan ez-burutua* (leçon 4): abitud o descripcion.
+- Vèrbs sintetics en passat (leçon 3): descriuen scènes en cors.
 - Marcadors temporaus deth passat (atzo, joan den astean, duela...).
 
 Ara aprenes a **encadenar-les**.
 
 ## Era coreografia narrativa
 
-Ua narracion tipica en passat barrege temps segons era foncion:
+Ua narracion tipica en passat barrege temps segontes era foncion:
 
 | Foncion | Temps | Exemple |
 |---|---|---|
@@ -129,20 +129,20 @@ Entà encadenar çò que succedic:
 
 ## Frases biografiques clau
 
-Aguestes estructures apareishen en quinsevolh biografia o relat personau:
+Aguestes estructures apareishen en quinsevolha biografia o relat personau:
 
 | Aranés | Basc |
 |---|---|
-| Neishegui en 1990 | *1990ean **jaio nintzen*** |
-| Me crièri en Tolosa | *Tolosan **hazi nintzen*** |
-| Estudièri basc | *Euskara **ikasi nuen*** |
-| Comencèri a trabalhar as 22 ans | *22 urterekin lanean **hasi nintzen*** |
+| Neishí en 1990 | *1990ean **jaio nintzen*** |
+| Me criè en Tolosa | *Tolosan **hazi nintzen*** |
+| Estudiè basc | *Euskara **ikasi nuen*** |
+| Comencè a trabalhar as 22 ans | *22 urterekin lanean **hasi nintzen*** |
 | Coneishí Anboto | *Anboto **ezagutu nuen*** |
-| M'enamorèri | *Maitemindu **nintzen*** |
+| M'enamorè | *Maitemindu **nintzen*** |
 | Mos maridèrem en 2015 | *2015ean **ezkondu ginen*** |
 | Auérem ua hilha | *Alaba bat **izan genuen*** |
-| Cambièri de trabalh | *Lana **aldatu nuen*** |
-| Tornèrem a Bilbao | *Bilbora **itzuli ginen*** |
+| Cambiè de trabalh | *Lana **aldatu nuen*** |
+| Tornèrem tà Bilbao | *Bilbora **itzuli ginen*** |
 
 ## Marcadors biografics
 
@@ -172,23 +172,23 @@ Fixa-te ena coreografia:
 
 Ua recèpta practica entà A2:
 
-1. **Marc temporau**: comence damb un marcador (*Duela X urte... / X-(e)an...*).
+1. **Marc temporau**: comença damb un marcador (*Duela X urte... / X-(e)an...*).
 2. **Scèna**: descriu en imperfècte com ère tot (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
-3. **Hèts clau**: encadene en burutua es punts dera istòria (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Connectors**: hig-i un shinhau de *lehenengo, gero, ondoren, bitartean, azkenean* entà que fluisque.
-5. **Barrada**: acabe en present entà connectar damb er ara (*eta orain... bizi naiz / ari naiz / nago*).
+3. **Hèts clau**: encadena en burutua es punts dera istòria (*ezagutu nuen, joan ginen, hasi nintzen...*).
+4. **Connectors**: ahig-i un shinhau de *lehenengo, gero, ondoren, bitartean, azkenean* entà que fluisque.
+5. **Barrada**: acaba en present entà connectar damb er ara (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Qüestions entà entrevistar a bèth un
 
 | Aranés | Basc |
 |---|---|
-| A on neishegueres? | *Non jaio zinen?* |
+| A on neisheres? | *Non jaio zinen?* |
 | Quan comencères a trabalhar? | *Noiz hasi zinen lanean?* |
-| Qué heies de petit? | *Zer egiten zenuen txikitan?* |
+| Qué hèges de petit? | *Zer egiten zenuen txikitan?* |
 | A qui coneisheres prumèr, a Lander o a Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | Com ère eth tòn pòble? | *Nolakoa zen zure herria?* |
 | Per qué te mudères? | *Zergatik aldatu zinen etxez?* |
 
-> **Rèpte A2:** escriu era tua pròpria mini-biografia en cinc frases en barrejant burutua e ez-burutua. Comence per *jaio nintzen*, seguís damb era scèna dera tua enfança (*bizi ginen, etxean...*), encadene tres hèts clau e barre en present.
+> **Rèpte A2:** escriu era tua pròpria mini-biografia en cinc frases en barrejant burutua e ez-burutua. Comença per *jaio nintzen*, seguís damb era scèna dera tua mainadesa (*bizi ginen, etxean...*), encadena tres hèts clau e barra en present.
 
-> **Nòta culturau:** es biografies e *bizipen-kontaketak* son un genre fòrça frequent en aprendissatge deth basc adult. Gaireben toti es manuaus A2 includissen entrevistes a persones granes, escrivans, esportistes. Ei era melhor manèra de consolidar eth passat e, ath madeish temps, descurbir referents culturaus coma Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.
+> **Nòta culturau:** es biografies e *bizipen-kontaketak* son un genre fòrça freqüent en aprendissatge deth basc adult. Gaireben toti es manuaus A2 includissen entrevistes a persones granes, escrivans, esportistes. Ei era milhor manèra de consolidar eth passat e, ath madeish temps, descurbir referents culturaus coma Bernardo Atxaga, Itziar Ituño o Mikel Erentxun.

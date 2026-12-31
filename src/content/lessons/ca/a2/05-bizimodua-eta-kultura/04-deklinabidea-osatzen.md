@@ -136,7 +136,7 @@ Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afege
 >
 > *Itsaso**rantz** dago etxea.* — La casa està orientada cap al mar.
 
-> **Diferència amb NORA (-ra):** *NORA* indica un destí concret ("vaig a Bilbao"); *NORANTZ* indica una direcció aproximada ("vaig cap a Bilbao", sense garantia d'arribar-hi).
+> **Diferència amb NORA (-ra):** *NORA* indica una destinació concreta ("vaig a Bilbao"); *NORANTZ* indica una direcció aproximada ("vaig cap a Bilbao", sense garantia d'arribar-hi).
 
 ## ZERGATIK / NORENGATIK — per causa de (motivatiu)
 
@@ -196,7 +196,7 @@ Ja vas veure *NON* (-an: a) a l'A1. **NONGO** i **NOIZKO** converteixen un lloc 
 | NONGO | -ko | d'on (atribut)? | *Donostiako* |
 | NOIZKO | -ko / -go | de quan? | *gaurko, atzoko, oraingo* |
 
-## Mini-text integrador
+## Minitext integrador
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
@@ -224,4 +224,4 @@ Ara ja domines tots els casos bàsics:
 
 > **Repte A2:** escriu una frase amb cada cas fent servir el substantiu *herri* (poble). Veuràs com funciona tota la maquinària del basc en una sola paraula.
 
-> **Nota pedagògica:** aquestes declinacions són la "porta al B1": si les domines, ja pots construir frases riques en informació (destí, motiu, atribut, direcció). Al B1 s'aprofundeixen els usos abstractes i se n'afegeixen algunes més (instrumental amb valor causal, partitiu estès).
+> **Nota pedagògica:** aquestes declinacions són la "porta al B1": si les domines, ja pots construir frases riques en informació (destinació, motiu, atribut, direcció). Al B1 s'aprofundeixen els usos abstractes i se n'afegeixen algunes més (instrumental amb valor causal, partitiu estès).

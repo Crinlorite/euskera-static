@@ -142,7 +142,7 @@ Tomamos *ikusi* (ver) como exemplo:
 | Zuek | **ikusi duzue** | Vistes |
 | Haiek | **ikusi dute** | Viron |
 
-> O suxeito dos verbos transitivos leva a marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Verála con frecuencia, sobre todo cando o suxeito é un nome: *Mikelek* (Mikel…), *Maialenek* (Maialen…). Se te confunde, en A1 podes omitir o pronome e deixar só o verbo: o contexto abonda.
+> O suxeito dos verbos transitivos leva a marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Verala con frecuencia, sobre todo cando o suxeito é un nome: *Mikelek* (Mikel…), *Maialenek* (Maialen…). Se te confunde, en A1 podes omitir o pronome e deixar só o verbo: o contexto abonda.
 
 ## Frases típicas
 

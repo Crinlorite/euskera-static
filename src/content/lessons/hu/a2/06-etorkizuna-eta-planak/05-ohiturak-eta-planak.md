@@ -111,12 +111,12 @@ Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jöv
 | Biciklivel szoktam munkába járni | *Lanera bizikletaz joan **ohi** naiz* |
 | A nagymamánál szoktunk ebédelni | *Amonaren etxean bazkaldu **ohi** dugu* |
 | Későn szokott jönni | *Berandu etorri **ohi** da* |
-| Dohányozni szoktam (már nem) | *Erre **ohi** nuen* |
+| Régen dohányoztam (már nem) | *Erre **ohi** nuen* |
 
 Két megjegyzés:
 
 1. **Állító mondatban a helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*. Tagadó mondatban közvetlenül az *ez* után áll: *ez ohi naiz joan* = *ez naiz joan ohi* (nem szoktam menni).
-2. **Múlt idejű segédigével** a "régen szoktam" jelentést kapod: *joan ohi nintzen* (járni szoktam régen). Ez közeli rokona a már ismert folyamatos múltnak (*joaten nintzen*) — az *ohi* a szokást hangsúlyozza.
+2. **Múlt idejű segédigével** a "régen rendszeresen" jelentést kapod: *joan ohi nintzen* (régen rendszeresen jártam). Ez közeli rokona a már ismert folyamatos múltnak (*joaten nintzen*) — az *ohi* a szokást hangsúlyozza.
 
 > **És "ohi" nélkül?** A szokásos jelen (*joaten naiz*) már önmagában is szokást fejez ki. Az *ohi* elegáns nyomatékosítás, nagyon jellemző az írott szövegekre és a vizsgákra. Akkor használd, ha választékosan akarsz hangzani: *Igandeetan hondartzara joan ohi gara.*
 
@@ -140,7 +140,7 @@ Két megjegyzés:
 | Éppen megyek | *joaten ari naiz* | folyamatban lévő jelen |
 | Elmentem (ma) | *joan naiz* | közelmúlt |
 | Elmentem (egy napon) | *joan nintzen* | egyszeri múlt |
-| Jártam / járni szoktam | *joaten nintzen* / *joan ohi nintzen* | szokásos múlt |
+| Jártam / rendszeresen jártam | *joaten nintzen* / *joan ohi nintzen* | szokásos múlt |
 | Menni fogok | ***joango naiz*** | **jövő** |
 
 Hat cella. Egyetlen ige. **Mind a tiéd.**

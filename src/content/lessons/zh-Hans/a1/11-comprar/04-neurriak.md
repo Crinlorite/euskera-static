@@ -103,7 +103,7 @@ exercises:
 |---|---|
 | *kilo bat sagar* | 一公斤苹果 |
 | *bi kilo tomate* | 两公斤西红柿 |
-| *kilo erdi piper* | 半公斤辣椒 |
+| *kilo erdi piper* | 半公斤甜椒 |
 | *200 g txorizo* | 200克西班牙香肠 |
 | *litro bat ur* | 一升水 |
 | *litro erdi esne* | 半升牛奶 |

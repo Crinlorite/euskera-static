@@ -123,7 +123,7 @@ exercises:
 
 전체 구성을 살펴보세요: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK 및 NORI), *zeuden / zegoen* (묘사)… **A2 레벨의 모든 과거 시제가 한 문단에 다 들어있습니다.**
 
-## 이제 당신 차례: 기본 구조
+## 이제 여러분 차례: 기본 구조
 
 > *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
@@ -137,6 +137,6 @@ exercises:
 >
 > ***Zer ikasi zenuen**?* — 무엇을 공부했나요?
 >
-> ***Noiz hasi zinen** lanean?* — 언제부터 일을 시작했나요?
+> ***Noiz hasi zinen** lanean?* — 언제 일을 시작했나요?
 >
 > ***Nolakoa zen** zure herria garai hartan?* — 그 시절 당신의 고향은 어땠나요?

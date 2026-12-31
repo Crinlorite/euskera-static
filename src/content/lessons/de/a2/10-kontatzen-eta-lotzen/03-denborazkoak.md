@@ -100,13 +100,13 @@ exercises:
     es: ohne zu frühstücken
 ---
 
-Deine Sätze können schon sagen, WAS passiert ist; in dieser Lektion lernst du, **WANN** etwas passiert, und das mit uhrmacherischer Präzision: *als ich ankam*, *bevor ich losgehe*, *nach dem Essen*, *während du schliefst*. Drei Bausteine, und die Kombinationen ergeben sich von selbst.
+Deine Sätze können schon sagen, WAS passiert ist; in dieser Lektion lernst du zu sagen, **WANN** etwas passiert, und das mit uhrmacherischer Präzision: *als ich ankam*, *bevor ich losgehe*, *nach dem Essen*, *während du schliefst*. Drei Bausteine, und die Kombinationen ergeben sich von selbst.
 
 ## Baustein 1: -NEAN (wenn/als)
 
 Es wird an das **-n** angehängt, das du gestern bei den *zehar-galderak* gelernt hast (siehst du, wie alles zusammenpasst?):
 
-| Direkt | Mit "wenn/als" |
+| Direkt | Mit „wenn/als“ |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — wenn ich ankomme |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — als ich ankam |

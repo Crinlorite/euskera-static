@@ -123,12 +123,12 @@ exercises:
 
 ## 誰かと会う — `geratu` + `-ekin`
 
-`Geratu` は「会う、とどまる」を意味し、共格の `-ekin`（〜と）と組み合わせます：
+`Geratu` は「会う約束をする、とどまる」を意味し、共格の `-ekin`（〜と）と組み合わせます：
 
 | パターン | 例 | 日本語 |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Egoitzと会いました |
-| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Egoitzと会う予定です |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | エゴイツと会う約束をしました |
+| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | エゴイツと会う予定です |
 
 > 接尾辞 `-ekin` は名前に付きます。子音で終わる場合は *-ekin* を加えます：*Mikel + ekin = Mikelekin*、*Maialenekin*、*Aitor + ekin = Aitorrekin*。母音で終わる場合は *-rekin* を加えます：*Garazirekin, Anerekin*。
 

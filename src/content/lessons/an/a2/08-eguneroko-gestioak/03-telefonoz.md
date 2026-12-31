@@ -100,7 +100,7 @@ Charrar por telefono en un atro idioma imposa — no veyes a cara, no bi ha ches
 | Aragonés | Basco |
 |---|---|
 | Sí? Diga-me? | *Bai, esan?* |
-| Qui ye? | *Nor da?* |
+| Quí ye? | *Nor da?* |
 | Ye Ane? | *Ane dago?* |
 | Soi Mikel | *Mikel naiz* |
 | Un momento, agora se mete | *Une batez, orain jarriko da* |
@@ -143,6 +143,6 @@ Para cuenta: *esan behar diot* (le he de decir), *esango diot* (le diré), *deit
 
 ## O contestador / a locución
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Ola! Agora no puedo pillar o telefono. Deixa un mensache dimpués d'o sinyal y te clamaré tan luego como pueda. ¡Gracias!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Ola! Agora no puedo pillar o telefono. Dixa un mensache dimpués d'o sinyal y te clamaré tan luego como pueda. ¡Gracias!
 
-*Lehenbailehen* = tan luego como pueda. Parola elegant que puya o tuyo livel percibiu dos puntos. 😄
+*Lehenbailehen* = tan luego como pueda. Parola elegant que puya o tuyo ran percibiu dos puntos. 😄

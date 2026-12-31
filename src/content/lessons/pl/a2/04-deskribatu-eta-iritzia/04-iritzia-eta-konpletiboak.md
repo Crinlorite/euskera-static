@@ -84,7 +84,7 @@ Dla poziomu A2 wyrażanie opinii jest jedną z **kluczowych kompetencji**. Ta le
 
 1. Formuły do rozpoczynania opinii.
 2. Zdanie dopełniające z **-ela** (że…).
-3. Zaprzeczenie opinii za pomocą **-enik** (nie sądzę, że…).
+3. Zaprzeczenie opinii za pomocą **-enik** (nie sądzę, żeby…).
 4. Przyczynę z **-lako** i **zeren** (ponieważ…).
 
 ## Rozpoczynanie opinii
@@ -125,7 +125,7 @@ Gdy opinia wprowadza inne zdanie, czasownik w zdaniu podrzędnym otrzymuje przyr
 
 ## Zaprzeczenie opinii: -**enik**
 
-Gdy mówisz „**nie sądzę, że** + czasownik”, przyrostek w zdaniu podrzędnym zmienia się na **-enik**:
+Gdy mówisz „**nie sądzę, żeby** + czasownik”, przyrostek w zdaniu podrzędnym zmienia się na **-enik**:
 
 | Polski | Baskijski |
 |---|---|
@@ -180,7 +180,7 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 
 > To „romańska” forma wyrażania przyczyny, bardziej formalna lub publicystyczna. W mowie potocznej preferuje się *-lako*.
 
-## Mini-debata
+## Minidebata
 
 > *— Olatz, **uste dut** Bilbo Donostia baino interesgarriagoa **dela**.*
 >
@@ -205,7 +205,7 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 
 1. **Nie zapominaj o podwójnej naturze: -ela w twierdzeniu, -enik w przeczeniu opinii.**
 2. **Przyrostek -ela dołącza się do odmienionego czasownika**, a nie do imiesłowu: *etorriko da → etorriko **dela***.
-3. *Uste dut ondo dagoela* (myślę, że jest dobrze) i *ez dut uste ondo dagoenik* (nie sądzę, że jest dobrze) używają różnych przyrostków, ale nie formalnego „trybu łączącego”.
+3. *Uste dut ondo dagoela* (myślę, że jest dobrze) i *ez dut uste ondo dagoenik* (nie sądzę, żeby było dobrze) używają różnych przyrostków, ale nie formalnego „trybu łączącego”.
 
 > **Wskazówka pedagogiczna:** formuła *Nire ustez + zdanie + -lako + zdanie* jest prawdopodobnie najbardziej użytecznym narzędziem na poziomie A2 do wyrażania opinii i argumentowania. Przykładowy model:
 >

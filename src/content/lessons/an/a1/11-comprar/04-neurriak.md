@@ -93,7 +93,7 @@ exercises:
   - { eu: 'lata bat tomate', es: 'una lata de tomate' }
 ---
 
-Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quilo de mazanas". O patrón en basco ye muit regular y siempre o mesmo.
+Saber demandar cantidaz concretas ye a diferencia entre "una mazana" y "un kilo de mazanas". O patrón en basco ye muito regular y siempre o mesmo.
 
 ## O patrón basico
 
@@ -101,9 +101,9 @@ Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quil
 
 | Basco | Aragonés |
 |---|---|
-| *kilo bat sagar* | un quilo de mazanas |
-| *bi kilo tomate* | dos quilos de tomate |
-| *kilo erdi piper* | meyo quilo de pimientos |
+| *kilo bat sagar* | un kilo de mazanas |
+| *bi kilo tomate* | dos kilos de tomate |
+| *kilo erdi piper* | meyo kilo de pimientos |
 | *200 g txorizo* | 200 gramos de chorizo |
 | *litro bat ur* | un litro d'augua |
 | *litro erdi esne* | meyo litro de leit |
@@ -112,20 +112,20 @@ Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quil
 | *botila bat ardo* | una botella de vin |
 | *lata bat tomate* | una lata de tomate |
 
-> **Atención:** o producto va **sin articlo** (*sagar*, no *sagarra*). Isto ye distinto de l'aragonés y s'aprende con a practica.
+> **Atención:** o producto va **sin articlo** (*sagar*, no *sagarra*). A diferencia de l'aragonés, tampoco no bi ha "de": s'aprende con a practica.
 
 ## O numero antis, o producto dezaga
 
 Ye important l'orden:
 
-- *Bi kilo sagar* — dos quilos de mazanas (CORRECTO)
+- *Bi kilo sagar* — dos kilos de mazanas (CORRECTO)
 - ~~Sagar bi kilo~~ — no ye l'orden normal
 
-## Cantidatz aproximadas
+## Cantidaz aproximadas
 
 | Basco | Aragonés |
 |---|---|
-| *gehiago* | mas |
+| *gehiago* | más |
 | *gutxiago* | menos |
 | *pixka bat* | un poquet |
 | *asko* | muito |
@@ -134,13 +134,13 @@ Ye important l'orden:
 
 Eixemplos tipicos en a frutería:
 
-- *Pixka bat gehiago, mesedez.* — Un poquet mas, por favor.
+- *Pixka bat gehiago, mesedez.* — Un poquet más, por favor.
 - *Hori da, nahikoa da.* — Ixo ye, ya ye prou.
 - *Gutxiago, mesedez.* — Menos, por favor.
 
 ## Frases tipo
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Da-me un quilo de mazanas y una docena de uegos, por favor.
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Da-me un kilo de mazanas y una docena de uegos, por favor.
 - *Litro bat esne hartuko dut.* — Me'n levaré un litro de leit.
 - *Bi botila ur, mesedez.* — Dos botellas d'augua, por favor.
 

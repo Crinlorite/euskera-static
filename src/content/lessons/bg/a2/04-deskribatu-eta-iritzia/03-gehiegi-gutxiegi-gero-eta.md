@@ -187,7 +187,7 @@ exercises:
 
 ## *Hain... ezen* (официален стил) / *hainbeste...*
 
-Отвъд строгото A2, е добре да разпознаваш:
+Отвъд строгото A2 е добре да разпознаваш:
 
 - *Hain* + прилагателно + *non/ezen* — толкова…, че: *Hain pozik zegoen, non kantatzen hasi zen* (беше толкова доволен, че запя).
 - *Hainbeste* — толкова много (подчертано количество): *Hainbeste lan dago!*

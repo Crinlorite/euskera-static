@@ -89,7 +89,7 @@ exercises:
     es: beber
 ---
 
-Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a charrar d'a tuya rutina diaria. Bi ha amás una minchada especificament vasca que en aragonés no tien equivalent dreito: o **hamaiketako**.
+Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a charrar d'a tuya rutina diaria. Bi ha amás una minchada especificament basca que en aragonés no tien equivalent dreito: o **hamaiketako**.
 
 ## As cinco minchadas d'o día
 
@@ -101,7 +101,7 @@ Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a 
 | *askaria* | a brendiella | tardi |
 | *afaria* | a cena | nueit |
 
-> **Hamaiketakoa** literalment ye "o d'as once" (*hamaika* = once). Ye a pausa tipica vasca a meyo maitín: un *pintxo*, un café u un *zurito* con bella cosa. No ye un almuerzo fuerte ni una minchada; ye bella cosa intermeya que se fa en a carrera, en a tabierna, con os companyers de treballo u a cuadrilla.
+> **Hamaiketakoa** literalment ye "o d'as once" (*hamaika* = once). Ye a pausa tipica basca a meyo maitín: un *pintxo*, un café u un *zurito* con bella cosa. No ye un almuerzo fuerte ni una minchada; ye bella cosa intermeya que se fa en a carrera, en a tabierna, con os companyers de treballo u a cuadrilla.
 
 ## Verbos: jan, edan y os especificos
 
@@ -113,11 +113,11 @@ Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a 
 | *bazkaldu* | minchar (a o meyodía) |
 | *afaldu* | cenar |
 
-> Bi ha verbos especificos pa cada minchada (igual que en aragonés "almorzar / minchar / cenar"). En A1 los reconoixerás mas que los conchugarás — por agora ya prou con saber que existen.
+> Bi ha verbos especificos pa cada minchada (igual que en aragonés "almorzar / minchar / cenar"). En A1 los reconoixerás más que los conchugarás — por agora ye prou con saber que existen.
 
 ## Fambre y set
 
-Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o verbo **izan** ("ser"), no "tener" (tamién oirás *gosea dut*, "tiengo fambre"):
+Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o verbo **izan** ("ser"), no "tener" (tamién sentirás *gosea dut*, "tiengo fambre"):
 
 - **Gose naiz.** — Tiengo fambre. (literal: "soi fambriento/a")
 - **Egarri naiz.** — Tiengo set. (literal: "soi setiento/a")
@@ -134,4 +134,4 @@ Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o 
 - *Afari ona prestatu dugu.* — Hemos parau una buena cena.
 - *Gose naiz, zer dago jateko?* — Tiengo fambre, qué bi ha pa minchar?
 
-> **Nota cultural:** as horas d'as minchadas en Euskal Herria gosan estar pareixidas a la resta d'a peninsula: l'almuerzo luego, *hamaiketako* enta as once, *bazkaria* sobre as 13h-15h, a brendiella enta as 18h, y a cena a as 21h u mas tardi.
+> **Nota cultural:** as horas d'as minchadas en Euskal Herria gosan estar pareixidas a la resta d'a peninsula: l'almuerzo luego, *hamaiketako* enta as once, *bazkaria* sobre as 13h-15h, a brendiella enta as 18h, y a cena a as 21h u más tardi.

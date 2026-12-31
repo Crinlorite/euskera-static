@@ -145,7 +145,7 @@ O mesmo com o auxiliar transitivo (*ukan*) quando há objeto:
 
 ## Exemplos em contexto
 
-- *Bihar mendira **joango naiz**.* — Amanhã irei à montanha.
+- *Bihar mendira **joango naiz**.* — Amanhã irei ao monte.
 - *Datorren astean klasera **etorriko zara**?* — Você virá à aula na semana que vem?
 - *Asteburuan film bat **ikusiko dugu**.* — Neste fim de semana veremos um filme.
 - *Etzi familia **etorriko da**.* — Depois de amanhã a família virá.
@@ -161,6 +161,6 @@ Para negar, adicione *ez* antes do auxiliar (que passa para antes do verbo princ
 E a pergunta:
 
 - ***Etorriko al zara**?* — Você virá?
-- ***Joango al gara** mendira?* — Iremos à montanha?
+- ***Joango al gara** mendira?* — Iremos ao monte?
 
 > **Nota cultural:** em basco, o futuro com *-ko/-go* também é usado em muitas situações em que, em português, usaríamos o presente: *Zer hartuko duzu?* — "O que você toma / vai tomar?". É uma das marcas mais características do idioma; quanto antes o ouvido se acostumar, melhor.

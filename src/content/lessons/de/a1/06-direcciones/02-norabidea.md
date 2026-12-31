@@ -114,7 +114,7 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 | Form | Grundverb | Bedeutung |
 |---|---|---|
 | **Jo** | jo | schlagen / sich richten (jo ezkerrera = biege links ab) |
-| **Segi** / **Jarraitu** | segitu / jarraitu | folge, mach weiter |
+| **Segi** / **Jarraitu** | segitu / jarraitu | geh weiter, mach weiter |
 | **Hartu** | hartu | nimm (hartu kale hau = nimm diese Straße) |
 | **Igo** | igo | geh hinauf |
 | **Jaitsi** | jaitsi | geh hinunter |

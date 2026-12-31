@@ -135,12 +135,12 @@ Te struktury pojawiają się w każdej biografii lub opowieści osobistej:
 |---|---|
 | Urodziłem/am się w 1990 roku | *1990ean **jaio nintzen*** |
 | Wychowałem/am się w Tolosie | *Tolosan **hazi nintzen*** |
-| Uczyłem/am się baskijskiego | *Euskara **ikasi nuen*** |
+| Nauczyłem/am się baskijskiego | *Euskara **ikasi nuen*** |
 | Zacząłem/zaczęłam pracować w wieku 22 lat | *22 urterekin lanean **hasi nintzen*** |
 | Poznałem/am Anboto | *Anboto **ezagutu nuen*** |
 | Zakochałem/am się | *Maitemindu **nintzen*** |
 | Pobraliśmy się w 2015 roku | *2015ean **ezkondu ginen*** |
-| Mieliśmy córkę | *Alaba bat **izan genuen*** |
+| Urodziła nam się córka | *Alaba bat **izan genuen*** |
 | Zmieniłem/am pracę | *Lana **aldatu nuen*** |
 | Wróciliśmy do Bilbao | *Bilbora **itzuli ginen*** |
 
@@ -189,6 +189,6 @@ Praktyczny przepis na poziomie A2:
 | Jaka była twoja miejscowość? | *Nolakoa zen zure herria?* |
 | Dlaczego się przeprowadziłeś/aś? | *Zergatik aldatu zinen etxez?* |
 
-> **Wyzwanie A2:** napisz własną mini-biografię w pięciu zdaniach, mieszając *burutua* i *ez-burutua*. Zacznij od *jaio nintzen*, kontynuuj sceną z dzieciństwa (*bizi ginen, etxean...*), połącz trzy kluczowe fakty i zakończ w czasie teraźniejszym.
+> **Wyzwanie A2:** napisz własną minibiografię w pięciu zdaniach, mieszając *burutua* i *ez-burutua*. Zacznij od *jaio nintzen*, kontynuuj sceną z dzieciństwa (*bizi ginen, etxean...*), połącz trzy kluczowe fakty i zakończ w czasie teraźniejszym.
 
 > **Wskazówka kulturowa:** biografie i *bizipen-kontaketak* to bardzo częsty gatunek w nauce języka baskijskiego przez dorosłych. Prawie wszystkie podręczniki na poziomie A2 zawierają wywiady z osobami starszymi, pisarzami, sportowcami. To najlepszy sposób na utrwalenie czasu przeszłego i, przy okazji, odkrycie postaci ze świata kultury, takich jak Bernardo Atxaga, Itziar Ituño czy Mikel Erentxun.

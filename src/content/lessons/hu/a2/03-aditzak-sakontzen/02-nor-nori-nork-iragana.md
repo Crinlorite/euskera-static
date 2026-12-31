@@ -174,7 +174,7 @@ Egy A2-es elbeszélés a három mintát keveri:
 ## Gyakori csapdák
 
 1. **Különböztesd meg a *zion* (a "neki azt" segédige, múlt: *eman zion* = adta neki) és a *zen* (volt, múlt) alakot.** Hasonlóan hangzanak; a szövegkörnyezet és a tárgy + címzett jelenléte segít.
-2. **A tagadás *ez*-zel kezdődik**: *Ez nion ezer esan* (nem mondtam neki semmit). Ha azt mondjuk, „semmilyen, egy sem”, megjelenik a *-rik*: *Ez nion liburu**rik** eman*.
+2. **A tagadás *ez*-zel kezdődik**: *Ez nion ezer esan* (nem mondtam neki semmit). Ha azt mondjuk, "semmilyen, egy sem", megjelenik a *-rik*: *Ez nion liburu**rik** eman*.
 3. **Az A2 szintű beszédhez** elég a **nion, zion, zidan, nizun**. A többi cellát olvasáskor ismered fel.
 
 > **Pedagógiai megjegyzés:** a NOR-NORI-NORK múlt idejű táblázat sűrű, de nagyon kifizetődő: megnyitja előtted a háromszereplős elbeszélést, amely minden történetben gyakori. Ha egyetlen mintaigét (például az *eman*-t) megjegyzel, a többi alak ugyanígy képezhető.

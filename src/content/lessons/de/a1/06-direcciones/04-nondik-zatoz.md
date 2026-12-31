@@ -148,13 +148,13 @@ Es wird an den Herkunftsort angehängt. Das Muster passt sich je nach Endung an:
 
 ## NORA und NONDIK zusammen: nondik nora?
 
-Es ist sehr üblich, beide in einem Satz zu kombinieren: **"von wo nach wo"**.
+Es ist sehr üblich, beide in einem Satz zu kombinieren: **„von wo nach wo“**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Das Flugzeug fliegt von Bilbao nach Madrid.
 - **Autobusa Iruñetik Tuterara doa.** — Der Bus fährt von Pamplona nach Tudela.
 - **Idoia bankutik supermerkatura doa.** — Idoia geht von der Bank zum Supermarkt.
 
-Die allgemeine Frage lautet **Nondik nora?**: "von wo nach wo?".
+Die allgemeine Frage lautet **Nondik nora?**: „von wo nach wo?“.
 
 > **Kleiner Trick:** Die drei grundlegenden Fragen zum Ort sind: ***Non?*** (sein), ***Nora?*** (gehen/fahren), ***Nondik?*** (kommen). Und die drei entsprechenden Suffixe sind: **-an / -ra / -tik**. Fast alles, was du über Orte sagen wirst, passt in dieses Trio.
 
@@ -180,7 +180,7 @@ Die drei Entfernungen haben auch ihre NONDIK-Form:
 - **Handik nator.** — Ich komme von dort.
 - **Hortik aurrera, jo eskuinera.** — Biege von dort aus rechts ab.
 
-## Mini-Konversation
+## Mini-Dialog
 
 > — *Aupa, **nondik zatoz**?* — Hallo! Woher kommst du?
 >

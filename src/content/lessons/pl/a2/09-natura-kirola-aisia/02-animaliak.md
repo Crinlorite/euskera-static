@@ -144,4 +144,4 @@ Od krajobrazu do jego mieszkańców: **zwierzęta** — te domowe, te z gospodar
 >
 > *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Kot nic nie robi… a i tak wszystko jest jego. 😄
 
-> **Uwaga:** zwierzęta są obecne w całym języku baskijskim: *Otsoa aipatu eta otsoa atarian* (o wilku mowa, a wilk tuż tuż), *azeria baino azkarragoa* (sprytniejszy niż lis)… I nazwiska, jak Otxoa (wilk). Zwierzęta są tu od wieków, również w nazwach.
+> **Uwaga:** zwierzęta są obecne w całym języku baskijskim: *Otsoa aipatu eta otsoa atarian* (o wilku mowa, a wilk tuż), *azeria baino azkarragoa* (sprytniejszy niż lis)… I nazwiska, jak Otxoa (wilk). Zwierzęta są tu od wieków, również w nazwach.

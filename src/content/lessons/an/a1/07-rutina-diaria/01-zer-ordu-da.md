@@ -91,11 +91,11 @@ exercises:
   - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
-En basco la hora se construye con o verbo **izan** (ser) y, sacando o caso de "la una", la hora va siempre **en plural**. Literalment: *"son as cincos"*, *"son as ueitos"*. Sona raro a o principio, pero o patrón ye muito regular.
+En basco a hora se construye con o verbo **izan** (ser) y, sacando o caso de "la una", a hora va siempre **en plural**. Literalment: *"son as cincos"*, *"son as ueitos"*. Sona raro a o prencipio, pero o patrón ye muito regular.
 
 ## A pregunta
 
-Pa preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
+Pa preguntar a hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
 
 > *— Zer ordu da?*
 >
@@ -121,14 +121,14 @@ Pa preguntar la hora s'emplega **Zer ordu da?** ("¿qué hora ye?").
 ## Por qué la una y as dos son especials
 
 - **Ordu bata** (la una) ye **singular**, asinas que se diz con **da**: *Ordu bata da*.
-- **Ordu biak** (as dos) tamién leva *ordu* devant: *biak* sola significa amás "os dos / entrambos". Ye la forma habitual en batua (tamién s'admite *biak* sola). A partir d'as tres ya no s'adhibe *ordu*: *hirurak*, *laurak*, *bostak*… (no *hiru orduak*).
+- **Ordu biak** (as dos) tamién leva *ordu* devant: *biak* sola significa amás "os dos / entrambos". Ye a forma habitual en batua (tamién s'admite *biak* sola). A partir d'as tres ya no s'adhibe *ordu*: *hirurak*, *laurak*, *bostak*… (no *hiru orduak*).
 
 ## O sufixo `-ak`
 
-¿D'an sale ixe **-ak** final? Ye o plural euskérico (lo viemos en *gurasoak*, *aitona-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("son").
+¿D'an sale ixe **-ak** final? Ye o plural basco (lo viemos en *gurasoak*, *aitona-amonak*). Aquí tamién: *bost* (cinco) → *bostak* ("as cincos") + *dira* ("son").
 
-> **Nota:** muita chent cuenta la hora d'o día con o reloch de 12 horas, igual que en aragonés. Pa distinguir maitín u tardi, ye prou con adhibir *goizeko* (d'o maitín) u *arratsaldeko* (d'a tardi) devant: *goizeko zortziak* (as ueito d'o maitín). Lo veyeremos en a lección 3.
+> **Nota:** muita chent cuenta a hora d'o día con o reloch de 12 horas, igual que en aragonés. Pa distinguir maitín u tardi, ye prou con adhibir *goizeko* (d'o maitín) u *arratsaldeko* (d'a tardi) devant: *goizeko zortziak* (as ueito d'o maitín). Lo veyeremos en a lección 3.
 
-## Prautica
+## Practica
 
-Mira o reloch d'o tuyo móbil agora mesmo y diz-lo en voz alta. Si son as once: *hamaikak dira*. Si ye la una: *ordu bata da*. Fe-lo toda la semana cada vegada que mires o reloch — ye la millor traza d'automatizar-lo.
+Mira o reloch d'o tuyo móbil agora mesmo y diz-lo en voz alta. Si son as once: *hamaikak dira*. Si ye la una: *ordu bata da*. Fe-lo toda a semana cada vegada que mires o reloch — ye a millor traza d'automatizar-lo.

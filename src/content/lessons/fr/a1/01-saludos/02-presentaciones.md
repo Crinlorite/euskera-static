@@ -74,7 +74,7 @@ Le verbe **izan** (« être ») change selon la personne. Pour l'instant, mémor
 
 ## « Comment ça va ? »
 
-Une fois que tu t'es présenté, le plus naturel est de demander comment va l'autre personne :
+Une fois les présentations faites, le plus naturel est de demander comment va l'autre personne :
 
 - *Zer moduz?* → Comment ça va ?
 - *Ondo, eskerrik asko.* → Bien, merci.

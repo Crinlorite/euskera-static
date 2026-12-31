@@ -95,7 +95,7 @@ O **futuro** en éuscaro é moi regular: engades unha partícula ao verbo na sú
 
 | Verbo | Forma base | Futuro | Exemplo |
 |---|---|---|---|
-| *joan* (ir) | joan | joan**go** | *Bilbora **joango naiz*** (Irei a Bilbo) |
+| *joan* (ir) | joan | joan**go** | *Bilbora **joango naiz*** (Irei a Bilbao) |
 | *etorri* (vir) | etorri | etorri**ko** | *Bihar **etorriko da*** (Virá mañá) |
 | *ikusi* (ver) | ikusi | ikusi**ko** | *Filma **ikusiko dut*** (Verei a película) |
 | *jan* (comer) | jan | jan**go** | *Pizza **jango dugu*** (Comeremos pizza) |
@@ -155,7 +155,7 @@ O mesmo co auxiliar transitivo (*ukan*) cando hai obxecto:
 
 Para negar engade *ez* diante do auxiliar (que pasa á primeira posición):
 
-- *Bihar **ez naiz** Bilbora **joango**.* — Mañá non irei a Bilbo.
+- *Bihar **ez naiz** Bilbora **joango**.* — Mañá non irei a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Non verei a película.
 
 E a pregunta:

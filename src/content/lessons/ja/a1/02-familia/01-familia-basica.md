@@ -79,13 +79,13 @@ exercises:
 
 つまり、
 
-> **Egoitz**はこう言います。*"Nire arreba Maialen da."*（私の姉妹はMaialenです。）
+> **エゴイツ**はこう言います。*"Nire arreba Maialen da."*（私の姉妹はマイアレンです。）
 >
-> **Maialen**はこう言います。*"Nire ahizpa Naia da."*（私の姉妹はNaiaです。）
+> **マイアレン**はこう言います。*"Nire ahizpa Naia da."*（私の姉妹はナイアです。）
 >
-> EgoitzもMaialenもこう言います。*"Nire anaia Hodei da."*（私の兄弟はHodeiです。）
+> エゴイツもマイアレンもこう言います。*"Nire anaia Hodei da."*（私の兄弟はオデイです。）
 >
-> 大切なのは誰の姉妹かであって、誰が話すかではありません。Egoitz の姉妹は誰もが *arreba* と言い、Maialen の姉妹は *ahizpa* と言います。
+> 大切なのは誰の姉妹かであって、誰が話すかではありません。エゴイツの姉妹のことは誰もが *arreba* と言い、マイアレンの姉妹のことは *ahizpa* と言います。
 
 これはバスク語の非常に古い区別を反映しています。日本語に直接対応する言葉はなく、使いながら覚えていくものです。最初は間違えても大丈夫です。みんな理解してくれますから。
 

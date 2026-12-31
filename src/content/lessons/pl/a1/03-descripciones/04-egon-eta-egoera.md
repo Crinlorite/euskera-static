@@ -156,7 +156,7 @@ Wielka pułapka: słowa stanu, które występują z **egon** (*pozik*, *lasai*�
 
 ## Egon do określania lokalizacji
 
-Oprócz stanów, **egon** używa się, by powiedzieć, **gdzie** ktoś lub coś się znajduje:
+Oprócz stanów **egon** używa się, by powiedzieć, **gdzie** ktoś lub coś się znajduje:
 
 - *Etxean nago.* — Jestem w domu.
 - *Maialen lanean dago.* — Maialen jest w pracy.

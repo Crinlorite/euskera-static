@@ -182,7 +182,7 @@ Quando você pede mais de um item, lembre-se de usar **ditut** ou **ditugu** em 
 - **doan** — grátis
 
 > *Hau oso garestia da!* — Isto é muito caro!
-> *Bilbon kafea merkea da.* — Em Bilbo o café é barato.
+> *Bilbon kafea merkea da.* — Em Bilbao o café é barato.
 
 ## Minidiálogo
 

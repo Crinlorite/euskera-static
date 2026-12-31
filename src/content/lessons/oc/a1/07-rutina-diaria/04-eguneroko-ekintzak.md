@@ -105,18 +105,18 @@ exercises:
     es: jamès
 ---
 
-Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**: prènes eth vèrb (participi) e li ahiges **-tzen** o **-ten**, dempús combines damb eth vèrb auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
+Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**: prenes eth vèrb (participi) e li ahiges **-tzen** o **-ten**, dempús combines damb eth vèrb auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).
 
 ## Era règla
 
-| Finau deth vèrb | Sufix abituau | Exemple |
+| Finau deth vèrb | Sufixe abituau | Exemple |
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` darrèr de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
-| `-i` enes auti casi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
+| `-i` enes auti cassi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
-> Dus avisi: darrèr de *s, z, x, ts, tz, tx* tanben es vèrbs en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); e es que non acaben en *-tu/-du*, *-n* ni *-i* prenen simplament **-tzen** (*atera* → *ateratzen*).
+> Dus avisi: darrèr de *s, z, x, ts, tz, tx* tanben es vèrbs en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); e es que non acaben en *-tu/-du*, *-n* ne *-i* prenen simplament **-tzen** (*atera* → *ateratzen*).
 
 > Eth vèrb *jan* (minjar) **non** se convertís en *janten* senon en *jaten* — era "n" finau desapareish. Eth madeish damb *edan* → *edaten*, *egon* → *egoten*.
 
@@ -132,11 +132,11 @@ Aguesti van **damb izan** perque son intransitius — eth subjècte experimente 
 | *jaiki* | *jaikitzen naiz* | me lhèui |
 | *altxatu* | *altxatzen naiz* | me lhèui (varianta de *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | me dochi |
-| *jantzi* | *janzten naiz* | me vestissi |
+| *jantzi* | *janzten naiz* | me vestisqui |
 | *joan* | *joaten naiz* | vau |
 | *etorri* | *etortzen naiz* | vengui |
 | *oheratu* | *oheratzen naiz* | me giti |
-| *lokartu* | *lokartzen naiz* | m'adromi |
+| *lokartu* | *lokartzen naiz* | m'adormisqui |
 
 ### NOR-NORK (auxiliar **ukan**: dut, duzu, du…)
 
@@ -147,32 +147,32 @@ Aguesti van **damb ukan** perque an subjècte e objècte:
 | *gosaldu* | *gosaltzen dut* | esdejoi |
 | *bazkaldu* | *bazkaltzen dut* | dini |
 | *afaldu* | *afaltzen dut* | sopi |
-| *jan* | *jaten dut* | minji |
+| *jan* | *jaten dut* | mingi |
 | *edan* | *edaten dut* | beui |
 | *lan egin* | *lan egiten dut* | trabalhi |
-| *lo egin* | *lo egiten dut* | dromi |
-| *ikusi* | *ikusten dut* | vedi |
+| *lo egin* | *lo egiten dut* | dormisqui |
+| *ikusi* | *ikusten dut* | veigui |
 | *irakurri* | *irakurtzen dut* | liegi |
 | *erosi* | *erosten dut* | crompi |
 
-> **Per qué quauqui uns van damb NAIZ e auti damb DUT?** Ei era distincion clau deth basc. *Esnatzen naiz* (me desvelhi) ei quauquarren que me passe a jo: non i a un objècte. *Jaten dut* (minji) a un objècte: *ogia jaten dut* (minji pan). Aguest tèma se ve en pregondor ena pròplèu unitat — de moment, memoriza es parelhes vèrb + auxiliar.
+> **Perqué quauqu'uns van damb NAIZ e d'auti damb DUT?** Ei era distincion clau deth basc. *Esnatzen naiz* (me desvelhi) ei quauquarren que me passe a jo: non i a un objècte. *Jaten dut* (mingi) a un objècte: *ogia jaten dut* (mingi pan). Aguest tèma se ve en pregondor ena pròplèu unitat — de moment, memoriza es parelhes vèrb + auxiliar.
 
-## Marcaires de frequéncia
+## Marcaires de freqüéncia
 
 | Basc | Aranés |
 |---|---|
 | *egunero* | cada dia / toti es dies |
-| *beti* | tostemps |
+| *beti* | tostemp |
 | *askotan* | soent |
-| *batzuetan* | de viatges |
+| *batzuetan* | a viatges |
 | *normalean* | normaument |
 | *gehienetan* | era majoria de viatges |
-| *gutxitan* | pògui viatges |
+| *gutxitan* | pòqui viatges |
 | *inoiz ez* | jamès |
 | *astero* | cada setmana |
 | *hilero* | cada mes |
 
-## Exemples religadi
+## Exemples enlaçadi
 
 > *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Cada dia me desvelhi as sèt e me dochi.
 >
@@ -180,6 +180,6 @@ Aguesti van **damb ukan** perque an subjècte e objècte:
 >
 > *Askotan lagunekin afaltzen dut.* — Soent sopi damb amics.
 >
-> *Batzuetan lo-kuluxka egiten dut bazkalostean.* — De viatges hèi era becada dempús de dinar.
+> *Batzuetan lo-kuluxka egiten dut bazkalostean.* — A viatges hèi era becada dempús de dinar.
 
-> **Nòta:** *bazkalostean* = "dempús de dinar" (literaument: "dempús deth dinar"). Era cultura basca a paraules compactes tà concèptes quotidians coma aquera becada cuerta — *lo-kuluxka* ei justament açò.
+> **Nòta:** *bazkalostean* = "dempús de dinar" (literaument: "dempús deth dinar"). Era cultura basca a paraules compactes tà concèptes quotidians coma aquera becada cuerta — *lo-kuluxka* ei justament aquerò.

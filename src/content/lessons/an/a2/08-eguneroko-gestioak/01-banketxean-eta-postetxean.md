@@ -94,7 +94,7 @@ exercises:
     es: Signe aquí, por favor
 ---
 
-Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mundo remata en o banco u en correyos. Prencipiamos por astí — y veyerás cuánto A1 reciclas: numeros, precios, *nahi dut*, *behar dut*…
+Nueva unidat: **a vida practica**. Denguno no viacha toz os días, pero tot o mundo remata en o banco u en correyos. Prencipiamos por astí — y veyerás cuánto A1 reciclas: numeros, precios, *nahi dut*, *behar dut*…
 
 ## En o banco (banketxea)
 
@@ -113,9 +113,9 @@ Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mu
 >
 > ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — He de fer una transferencia ta Alemanya. Bi ha comisión?
 >
-> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — O caixero ye espatarrau; puede quitar diners adintro.
+> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — O caixero ye estricallau; puede quitar diners adintro.
 
-*Hondatuta dago* = ye espatarrau. Palabra útil pa caixeros, maquinas de billez y paraugas en Bilbau.
+*Hondatuta dago* = ye estricallau. Parola útil pa caixeros, maquinas de billez y guardaguas en Bilbau.
 
 ## En correyos (postetxea)
 
@@ -128,13 +128,13 @@ Nueva unidat: **a vida practica**. Dengún no viacha toz os días, pero tot o mu
 | Certificau | *ziurtatua* |
 | O buzón | *postontzia* |
 
-> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero ninviar este paquet ta Pamplona. Cuánto vale?
+> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Quiero ninviar iste paquet ta Pamplona. Cuánto vale?
 >
 > *— **Arrunta ala ziurtatua**?* — Normal u certificau?
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Perfecto. Signe aquí, por favor.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Perfecto. Sinye aquí, por favor.
 
 ## Aviso de paquet (o paperet d'a discordia)
 

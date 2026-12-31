@@ -105,13 +105,13 @@ exercises:
 | 人称代名詞 | 半過去 | 日本語 |
 |---|---|---|
 | ni | *joaten* **nintzen** | 私は行っていた |
-| zu | *joaten* **zinen** | 君は行っていた |
+| zu | *joaten* **zinen** | あなたは行っていた |
 | hura | *joaten* **zen** | 行っていた |
 | gu | *joaten* **ginen** | 私たちは行っていた |
-| zuek | *joaten* **zineten** | 君たちは行っていた |
+| zuek | *joaten* **zineten** | あなたたちは行っていた |
 | haiek | *joaten* **ziren** | 彼らは行っていた |
 
-> *Garai hartan Donostian **bizi nintzen**.* — その頃、私はサン・セバスティアンに住んでいました。
+> *Garai hartan Donostian **bizi nintzen**.* — その頃、私はドノスティアに住んでいました。
 >
 > 注意：*bizi* は *-tzen* を付けません（*bizi naiz* → *bizi nintzen*、住んでいた）。「だった」は単に *nintzen* です（*irakasle nintzen*、教師だった）。
 
@@ -120,10 +120,10 @@ exercises:
 | 人称代名詞 | 半過去 | 日本語 |
 |---|---|---|
 | nik | *egiten* **nuen** | 私はそれをしていた |
-| zuk | *egiten* **zenuen** | 君はそれをしていた |
-| hark | *egiten* **zuen** | 彼・彼女はそれをしていた |
+| zuk | *egiten* **zenuen** | あなたはそれをしていた |
+| hark | *egiten* **zuen** | 彼/彼女はそれをしていた |
 | guk | *egiten* **genuen** | 私たちはそれをしていた |
-| zuek | *egiten* **zenuten** | 君たちはそれをしていた |
+| zuek | *egiten* **zenuten** | あなたたちはそれをしていた |
 | haiek | *egiten* **zuten** | 彼らはそれをしていた |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — 父は毎週日曜日に特別な夕食を準備していました。
@@ -144,7 +144,7 @@ exercises:
 | 土曜日に映画を一本観ました | *Larunbatean film bat **ikusi nuen*** |
 | 毎週土曜日に映画を観ていました | *Larunbatero filmak **ikusten nituen*** |
 
-## 進行相: *ari nintzen*
+## 進行相：*ari nintzen*
 
 「〜していた」と言うには、**ari** を使った迂言法を用います：
 

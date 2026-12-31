@@ -107,11 +107,11 @@ exercises:
 
 > これは教室や街中、書き言葉の指示で**最もよく使われる形**です。*zu* と *zuek* の両方に使えます。
 
-## 総合形 (trinkoak): *zatoz*, *zoaz*
+## 統合形 (trinkoak)：*zatoz*, *zoaz*
 
-非常によく使われるいくつかの動詞には、命令形に特有の総合形があります。これらは覚えておくと便利です。
+非常によく使われるいくつかの動詞には、命令形に特有の統合形があります。これらは覚えておくと便利です。
 
-| 動詞 | 君 (zu) | 君たち (zuek) |
+| 動詞 | あなた (zu) | あなたたち (zuek) |
 |---|---|---|
 | *etorri* (来る) | **Zatoz** | **Zatozte** |
 | *joan* (行く) | **Zoaz** | **Zoazte** |
@@ -122,7 +122,7 @@ exercises:
 > *— **Zatoz** hona, mesedez.*
 > *— **Zoazte** lehenbailehen.*
 
-## NOR-NORI-NORK の命令形: *emadazu*, *esadazu*
+## NOR-NORI-NORK の命令形：*emadazu*, *esadazu*
 
 二重目的語（「これを私にくれ」「あれを彼に言え」）を持つ命令を出すとき、バスク語には非常に便利な短い形があります。
 
@@ -133,7 +133,7 @@ exercises:
 | 彼/彼女にちょうだい | *Emaiozu* / *Eman iezaiozu* |
 | 彼/彼女に言って | *Esaiozu* / *Esan iezaiozu* |
 | 私たちにちょうだい | *Emaguzu* |
-| (君たちが)私にちょうだい | *Emadazue* |
+| (あなたたちが)私にちょうだい | *Emadazue* |
 
 これらの形は覚えるのが大変です。A2レベルでは、**emadazu / esadazu / emaiozu / esaiozu** を覚え、これらが動詞 *eman* / *esan* から来ていることを理解すれば十分です。
 
@@ -153,10 +153,10 @@ exercises:
 
 命令形は次のような場面で標準的に使われます。
 
-- **レシピ:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
-- **掲示:** *Itxi atea. Ez ukitu. Erabili maskara.*
-- **教室:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
-- **医者:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
+- **レシピ：** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
+- **掲示：** *Itxi atea. Ez ukitu. Erabili maskara.*
+- **教室：** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
+- **医者：** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
 ## ミニテキスト
 
@@ -164,4 +164,4 @@ exercises:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **文化メモ:** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、未来形で尋ねます：*emango didazu...?* / *emango al didazu...?*（くれますか？、くれませんか？）。
+> **文化メモ：** バスク語では、命令形の**命令的な響き**は、イントネーションや文脈によって和らぎ、（「〜していただけますか？」のような）回りくどい言い方はあまり使いません。命令に *mesedez* を付け加えたり、笑顔を添えたりするだけで十分な場合が多いです。もっと丁寧に言いたい場合は、未来形で尋ねます：*emango didazu...?* / *emango al didazu...?*（くれますか？、くれませんか？）。

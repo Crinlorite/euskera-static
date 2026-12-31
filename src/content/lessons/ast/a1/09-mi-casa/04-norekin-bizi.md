@@ -76,7 +76,7 @@ Añádese al sustantivu, yá col so artículu:
 |---|---|---|
 | laguna (l'amigu/a) | **lagunarekin** | col amigu/a |
 | ama (la madre) | **amarekin** | cola madre |
-| anaia (el hermanu) | **anaiarekin** | col hermanu |
+| anaia (l'hermanu) | **anaiarekin** | col hermanu |
 | txakurra (el perru) | **txakurrarekin** | col perru |
 | bikotekidea (la pareya) | **bikotekidearekin** | cola pareya |
 

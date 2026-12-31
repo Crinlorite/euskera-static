@@ -61,7 +61,7 @@ exercises:
   explanation: '"Osaba" = tío; "izeba" ye "tía".'
 ---
 
-Dillá de pais, chirmans y fillos, a familia s'estendilla con tíos, primos, sobrins y a familia politica. Aquí tiens o vocabulario mas emplegau.
+Dillá de pais, chirmans y fillos, a familia s'estendilla con tíos, primos, sobrins y a familia politica. Aquí tiens o vocabulario más emplegau.
 
 ## Tíos y primos
 

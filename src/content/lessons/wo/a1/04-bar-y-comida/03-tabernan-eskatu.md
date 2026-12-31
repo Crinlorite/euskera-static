@@ -162,4 +162,4 @@ Ci euskera "yow" bu ñuy woo mooy **Aizu!** (bu ñàkkar, te bare) walla **Mesed
 >
 > — *Ederki!* — Baax na lool!
 
-> **Kàddu ci aada:** ci bar bu Bask, li ñu miin mooy laaj ci kontwaar, naan te taxaw, wax ca kaw. *Mesedez* ak *eskerrik asko* am nañu solo waaye duñu war ci bépp kàddu — wuute na ak espàñool, "*ebakia*" bu wow duñu ko jàppe ku ñàkk yaru, bu baat bi nooy.
+> **Kàddu ci aada:** ci bar bu Bask, li ñu miin mooy laaj ci kontwaar, naan te taxaw, wax ca kaw. *Mesedez* ak *eskerrik asko* am nañu solo waaye duñu war ci bépp kàddu — wuute na ak espàñool, "*ebakia*" bu wow duñu ko jàppe ku ñàkk yaru, bu baat bi nooyee.

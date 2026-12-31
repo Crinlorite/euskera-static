@@ -124,7 +124,7 @@ Einige sehr häufige Verben haben spezifische synthetische Imperativformen. Dies
 
 ## Imperativ NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Wenn du einen Befehl mit doppeltem Objekt gibst ("gib mir das", "sag ihm jenes"), hat das Baskische sehr nützliche kompakte Formen:
+Wenn du einen Befehl mit doppeltem Objekt gibst („gib mir das“, „sag ihm jenes“), hat das Baskische sehr nützliche kompakte Formen:
 
 | Deutsch | Baskisch |
 |---|---|
@@ -137,7 +137,7 @@ Wenn du einen Befehl mit doppeltem Objekt gibst ("gib mir das", "sag ihm jenes")
 
 Diese Formen sind aufwendig zu lernen; auf A2-Niveau genügt es, **emadazu / esadazu / emaiozu / esaiozu** zu kennen und zu verstehen, dass sie von den Verben *eman* / *esan* kommen.
 
-## "Bitte" und Milderungen
+## „Bitte“ und Milderungen
 
 Der Imperativ im Baskischen **klingt nicht unhöflich**, wenn du ein Höflichkeitswort hinzufügst:
 
@@ -164,4 +164,4 @@ Der Imperativ ist die Standardform:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen ("könntest du..."). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, frag im Futur: *emango didazu...?* / *emango al didazu...?* (gibst du mir...?, wirst du mir geben...?).
+> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen („könntest du...“). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, frag im Futur: *emango didazu...?* / *emango al didazu...?* (gibst du mir...?, wirst du mir geben...?).

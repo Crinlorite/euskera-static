@@ -104,12 +104,12 @@ Compare present vs. imperfect:
 
 | Pronoun | Imperfect | English |
 |---|---|---|
-| ni | *joaten* **nintzen** | I was going |
-| zu | *joaten* **zinen** | you were going |
-| hura | *joaten* **zen** | he/she was going |
-| gu | *joaten* **ginen** | we were going |
-| zuek | *joaten* **zineten** | you (pl.) were going |
-| haiek | *joaten* **ziren** | they were going |
+| ni | *joaten* **nintzen** | I used to go |
+| zu | *joaten* **zinen** | you used to go |
+| hura | *joaten* **zen** | he/she used to go |
+| gu | *joaten* **ginen** | we used to go |
+| zuek | *joaten* **zineten** | you (pl.) used to go |
+| haiek | *joaten* **ziren** | they used to go |
 
 > *Garai hartan Donostian **bizi nintzen**.* — At that time, I lived in San Sebastián.
 >
@@ -119,12 +119,12 @@ Compare present vs. imperfect:
 
 | Pronoun | Imperfect | English |
 |---|---|---|
-| nik | *egiten* **nuen** | I was doing it |
-| zuk | *egiten* **zenuen** | you were doing it |
-| hark | *egiten* **zuen** | he/she was doing it |
-| guk | *egiten* **genuen** | we were doing it |
-| zuek | *egiten* **zenuten** | you (pl.) were doing it |
-| haiek | *egiten* **zuten** | they were doing it |
+| nik | *egiten* **nuen** | I used to do it |
+| zuk | *egiten* **zenuen** | you used to do it |
+| hark | *egiten* **zuen** | he/she used to do it |
+| guk | *egiten* **genuen** | we used to do it |
+| zuek | *egiten* **zenuten** | you (pl.) used to do it |
+| haiek | *egiten* **zuten** | they used to do it |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — Dad used to prepare a special dinner every Sunday.
 

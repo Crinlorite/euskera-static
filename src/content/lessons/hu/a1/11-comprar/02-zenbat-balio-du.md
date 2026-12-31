@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Hemen daukazu kanbioa', es: 'Tessék, a visszajáró' }
 ---
 
-A bevásárláshoz tudni kell rákérdezni az árra, és megérteni a választ. Baszkul két alapkérdés van, attól függően, hogy egy terméket nézel-e a pultnál, vagy már fizetni szeretnél.
+A bevásárláshoz tudni kell rákérdezni az árra, és megérteni a választ. A baszkban két alapkérdés van, attól függően, hogy egy terméket nézel-e a pultnál, vagy már fizetni szeretnél.
 
 ## A két kulcskérdés
 
@@ -112,7 +112,7 @@ Két gyakori szerkezet van:
 - **Garestia da** — Drága.
 - **Merkea da** — Olcsó.
 - **Hau garestia da!** — Ez drága!
-- **Merkeak ere ez!** — Még csak olcsók sem! (szó szerint: "még olcsók sem")
+- **Merkeak ere ez!** — Nem is olcsók! (szó szerint: "olcsók sem")
 
 ## Fizetés és a visszajáró
 

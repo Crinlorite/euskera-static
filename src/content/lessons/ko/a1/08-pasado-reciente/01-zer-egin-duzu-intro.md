@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: '봤다' }
 ---
 
-바스크어에서는 최근에, 특히 오늘 한 일에 대해 말할 때 **orainaldi burutua**(문자 그대로 '현재 완료')를 사용합니다. 이는 한국어의 "(오늘) 먹었다 / 갔다"에 해당하며, **최근 과거** 시제로 알려져 있습니다.
+바스크어에서는 최근에, 특히 오늘 한 일에 대해 말할 때 **orainaldi burutua**(문자 그대로 '현재완료')를 사용합니다. 이는 한국어의 "(오늘) 먹었다 / 갔다"에 해당하며, **최근 과거** 시제로 알려져 있습니다.
 
 ## 공식은 매우 간단합니다
 
@@ -123,7 +123,7 @@ exercises:
 |---|---|---|
 | ni (나) | naiz | *joan **naiz*** (갔다) |
 | zu (너) | zara | *etorri **zara*** (왔다) |
-| hura (그/그녀) | da | *esnatu **da*** (일어났다) |
+| hura (그/그녀) | da | *esnatu **da*** (잠에서 깼다) |
 | gu (우리) | gara | *joan **gara*** (갔다) |
 | zuek (너희) | zarete | *etorri **zarete*** (왔다) |
 | haiek (그들) | dira | *joan **dira*** (갔다) |

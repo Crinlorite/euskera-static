@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: '그들은 갔다' }
 ---
 
-**자동사**는 **목적어를 갖지 않는** 동사입니다. 누구도 *무언가를 가지* 않습니다 — 그냥 *일어나고*, *가고*, *옵니다*. 바스크어에서는 이런 동사들은 **izan** (naiz, zara, da…) 조동사를 사용합니다. 최근 과거 시제의 공식은 다음과 같습니다:
+**자동사**는 **목적어를 갖지 않는** 동사입니다. 누구도 *무언가를 가지* 않습니다 — 그냥 *잠에서 깨고*, *가고*, *옵니다*. 바스크어에서는 이런 동사들은 **izan** (naiz, zara, da…) 조동사를 사용합니다. 최근 과거 시제의 공식은 다음과 같습니다:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -164,14 +164,14 @@ exercises:
 |---|---|
 | *joan naiz* (갔다) | *eraman dut* (가져갔다) |
 | *etorri naiz* (왔다) | *ekarri dut* (가져왔다) |
-| *esnatu naiz* (일어났다) | *esnatu dut umea* (아이를 깨웠다) |
+| *esnatu naiz* (잠에서 깼다) | *esnatu dut umea* (아이를 깨웠다) |
 | *jaiki naiz* (일어났다) | *jaso dut* (주웠다 / 정리했다) |
 
-> 일부 동사는 문맥에 따라 자동사 **또는** 타동사가 될 수 있습니다: *esnatzen naiz* = 나는 일어난다; *umea esnatu dut* = 나는 아이를 깨웠다. A1 레벨에서는 가장 흔한 쌍에 집중하세요.
+> 일부 동사는 문맥에 따라 자동사 **또는** 타동사가 될 수 있습니다: *esnatzen naiz* = 나는 잠에서 깬다; *umea esnatu dut* = 나는 아이를 깨웠다. A1 레벨에서는 가장 흔한 쌍에 집중하세요.
 
 ## 대표적인 문장들
 
-- *Goizeko zazpietan esnatu naiz.* — 아침 7시에 일어났습니다.
+- *Goizeko zazpietan esnatu naiz.* — 아침 7시에 잠에서 깼습니다.
 - *Lanera autobusez joan naiz.* — 버스 타고 회사에 갔습니다.
 - *Etxera oinez etorri naiz.* — 걸어서 집에 왔습니다.
 - *Egoitz berandu jaiki da gaur.* — Egoitz는 오늘 늦게 일어났습니다.
@@ -184,7 +184,7 @@ exercises:
 >
 > *Ez da etorri.* — 오지 않았습니다.
 >
-> *Ez gara goiz esnatu.* — 우리는 일찍 일어나지 않았습니다.
+> *Ez gara goiz esnatu.* — 우리는 일찍 잠에서 깨지 않았습니다.
 
 ## 짧은 대화
 

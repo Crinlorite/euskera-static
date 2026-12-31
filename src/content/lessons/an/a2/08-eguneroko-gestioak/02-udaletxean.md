@@ -127,7 +127,7 @@ O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien t
 
 ## Demandar cita (o ritual moderno)
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cal demandar cita antes, en a web u por telefono.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Cal demandar cita antis, en a web u por telefono.
 >
 > *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Tiengo cita pa hue, a as once, pa o padrón.
 
@@ -151,6 +151,6 @@ O chefe final d'a vida adulta: **o paperamen**. Respira: con diez parolas bien t
 >
 > ***Noiz arte** daukat epea?* — Dica cuan tiengo de plazo?
 >
-> ***Nork sinatu behar du**?* — Qui ha de sinyar?
+> ***Nork sinatu behar du**?* — Quí ha de sinyar?
 
 > **Nota:** *hitzordua* ye literalment "hora d'a parola" (*hitza* + *ordua*) — a cita de medico, de concello u romantica: a mesma parola. O contexto (y a cara que metas) fa a resta. 😄

@@ -143,7 +143,7 @@ Os marcadors se combinan con *goizean*, *arratsaldean*, *gauean* y companyía d'
 | *atzo gauean* | anueit |
 | *bihar goizean* | manyana de maitins |
 
-> **Para cuenta:** *gaur gauean* ye "ista nueit" (a nueit que tienes por devant u a que yes vivindo); *atzo gauean* ye "anueit". O basco distingue muit clarament.
+> **Para cuenta:** *gaur gauean* ye "ista nueit" (a nueit que tienes por devant u a que yes vivindo); *atzo gauean* ye "anueit". O basco distingue muito clarament.
 
 ## Frecuencia y vegadas
 
@@ -165,7 +165,7 @@ Os marcadors se combinan con *goizean*, *arratsaldean*, *gauean* y companyía d'
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Ista tardi he estau con Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Hue m'he dispertau muit tardi.
+> *Gaur oso berandu esnatu naiz.* — Hue m'he dispertau muito tardi.
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — Hue a meyodía he minchau en casa.
 >
@@ -175,7 +175,7 @@ Os marcadors se combinan con *goizean*, *arratsaldean*, *gauean* y companyía d'
 
 En basco l'orden tipico d'una frase con marcador temporal ye:
 
-> **CUAN + AON + QUÉ + VERBO**
+> **CUAN + AN + QUÉ + VERBO**
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Iste maitín he estudiau basco en l'euskaltegi.
 

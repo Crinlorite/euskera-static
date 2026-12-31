@@ -93,7 +93,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y ferias. Aquí confluye tot: os plans (unidat 06), o quedar (unidat 06), os gustos (lección anterior) y os diners d'as entradas (A1). L'A2 prencipia a sonar a vida real.
+Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y ferias. Aquí confluye tot: os plans (unidat 06), o quedar (unidat 06), os gustos (lección anterior) y os diners d'as entradas (A1). L'A2 prencipia a sonar a vida reyal.
 
 ## O menú d'a fin de semana
 
@@ -144,6 +144,6 @@ Zarradura d'a unidat: **o tiempo libre urbano** — conciertos, teatro, museus y
 >
 > *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — A obra yera polida, pero masiau larga: ¡tres horas! (O *-egi*, siempre fiel.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — En a feria mercamos queso, pan y sidra. Valió a pena.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — En a feria merquemos queso, pan y sidra. Valió a pena.
 
 > **Nota:** l'achenda cultural basca tiene parola propia: *gaztetxea* (o "txoko" autogestionau de conciertos baratos), *bertso-saioa* (sesión de bertsolaris), *herriko jaiak*… Y l'*Azoka* mayor de toz: **Durangoko Azoka**, a feria d'o libro y disco basco d'aviento — pelegrinache anyal d'o euskaldun lector.

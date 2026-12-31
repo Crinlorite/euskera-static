@@ -115,7 +115,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 |---|---|---|
 | **Jo** | jo | truca / diriche (jo ezkerrera = chira a la ezquierda) |
 | **Segi** / **Jarraitu** | segitu / jarraitu | sigue, contina |
-| **Hartu** | hartu | prende (hartu kale hau = prende ista carrera) |
+| **Hartu** | hartu | prene (hartu kale hau = prene ista carrera) |
 | **Igo** | igo | puya |
 | **Jaitsi** | jaitsi | baixa |
 | **Sartu** | sartu | dentra |
@@ -164,9 +164,9 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 
 ## Demandar y dar indicacions
 
-> — *Barkatu, **non dago** udaletxea?* — Perdona, an ye a casa de a villa?
+> — *Barkatu, **non dago** udaletxea?* — Perdona, an ye a casa d'a villa?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Astí chira a la dreita y cruza a plaza. A casa de a villa ye a o costau d'a ilesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Astí chira a la dreita y cruza a plaza. A casa d'a villa ye a o costau d'a ilesia.
 >
 > — *Eta gertu **dago**?* — Y ye amán?
 >

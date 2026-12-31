@@ -105,7 +105,7 @@ exercises:
     - { eu: "urrun", es: "sori" }
 ---
 
-Bu kenn laajee naka ngay àgge barab — walla bu réeree te nga laaj — soxla nga ay ndigal (impératif) ak ay abverb (adverbe) yu jëm. Ci njàng bii danuy boole li am solo.
+Bu kenn laajee naka ngay àgge barab — walla boo réeree te nga laaj — soxla nga ay ndigal (impératif) ak ay abverb (adverbe) yu jëm. Ci njàng bii danuy boole li am solo.
 
 ## Ndigal yu ñu miin
 
@@ -172,4 +172,4 @@ Ci euskera, ndigal bu waaw ci jëf (verbe) yu dox jub na lool:
 >
 > — *Bai, oso gertu. Bost minutu oinez.* — Waaw, jege na lool. Juróomi minit ci tànk.
 
-> **Ndimbal:** yoon yu bare topp nañu benn modeel: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*) walla, ak *zeharkatu*, li ñuy jéggi te amul sufiks (*zebra-bidea*). Bu dencoo modeel bi, mën nga boole ndigal yu gudd.
+> **Ndimbal:** yoon yu bare topp nañu benn modeel: ndigal (*jo*, *segi*, *zeharkatu*) + barab bu am sufiks (*ezkerrera*, *semaforora*) walla, ak *zeharkatu*, li ñuy jéggi te amul sufiks (*zebra-bidea*). Boo dencee modeel bi, mën nga boole ndigal yu gudd.

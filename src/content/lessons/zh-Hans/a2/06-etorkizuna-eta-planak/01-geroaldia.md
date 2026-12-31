@@ -120,12 +120,12 @@ exercises:
 
 ## 用 -ko 还是 -go？唯一需要记住的规则
 
-| 分词词尾... | 后缀 | 例子 |
+| 分词词尾…… | 后缀 | 例子 |
 |---|---|---|
 | **-n** | **-go** (n保留) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | 元音或其他辅音 | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **方言提示：** 在纳瓦拉和伊帕拉德地区，你会听到 *eginen, joanen*（用 -en 代替 -go）。这在 batua 中也是正确的（Euskaltzaindia 第 85 条规范）；在本课程中，我们使用 **-go**，这是最普遍的形式。
+> **方言提示：** 在纳瓦拉和北巴斯克地区，你会听到 *eginen, joanen*（用 -en 代替 -go）。这在 batua 中也是正确的（Euskaltzaindia 第 85 条规范）；在本课程中，我们使用 **-go**，这是最普遍的形式。
 
 ## 三大动词：izan, ukan, egon
 

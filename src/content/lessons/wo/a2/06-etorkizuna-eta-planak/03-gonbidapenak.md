@@ -105,26 +105,26 @@ exercises:
     es: Man maa koy fey reer bi
 ---
 
-Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaa, dajee, tontu** — waaw, déedéet, beneen bés. Njàng bii doole bu waxtaan la.
+Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaan, dajee, tontu** — waaw, déedéet, beneen bés. Njàng bii doole bu waxtaan la.
 
 ## Woo ak jox
 
 | Wolof | Euskera |
 |---|---|
 | Bëgg nga reer ak man? | *Nirekin afaldu **nahi duzu**?* |
-| Lutax ñu dul dem sinemaa? | ***Zergatik ez** goaz zinemara?* |
-| Ñu naan kafe? | *Kafe bat **hartuko dugu**?* |
+| Lutax nu dul dem sinemaa? | ***Zergatik ez** goaz zinemara?* |
+| Nu naan kafe? | *Kafe bat **hartuko dugu**?* |
 | Maa lay woo | ***Gonbidatzen zaitut*** |
 | Man maa koy fey | ***Nire kontu*** |
 
-> **Pexe:** jox plaa bu gën a yoon ci xarit yi mooy futir ci laaj rekk: *Kafe bat hartuko dugu?* (ñu naan kafe?), *Mendira joango gara larunbatean?* (ñu dem tund gaawu?).
+> **Pexe:** jox plaan bu gën a yoon ci xarit yi mooy futir ci laaj rekk: *Kafe bat hartuko dugu?* (nu naan kafe?), *Mendira joango gara larunbatean?* (nu dem tund gaawu?).
 
 ## Dajee: fan ak kañ
 
 | Wolof | Euskera |
 |---|---|
-| Ñu dajee? | ***Geratuko gara?*** |
-| Fan la ñuy dajee? | ***Non** geratuko gara?* |
+| Nu dajee? | ***Geratuko gara?*** |
+| Fan lanuy dajee? | ***Non** geratuko gara?* |
 | Ban waxtu? | ***Zer ordutan?*** |
 | Ci juróom-ñetti waxtu ci pénc | *Zortzietan plazan* |
 | Dinaa la xaar | *Zure **zain egongo naiz*** |
@@ -145,11 +145,11 @@ Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaa, daj
 
 > ***Ezin dut**, sentitzen dut. Lana daukat.* — Mënuma, baal ma. Am naa liggéey.
 >
-> *Gaur ezin dut, baina **beste egun batean** bai?* — Téy mënuma, waaye beneen bés waaw?
+> *Gaur ezin dut, baina **beste egun batean** bai?* — Tey mënuma, waaye beneen bés waaw?
 >
-> *Eskerrik asko, baina **beste plan bat daukat**.* — Jërejëf, waaye am naa beneen plaa.
+> *Eskerrik asko, baina **beste plan bat daukat**.* — Jërejëf, waaye am naa beneen plaan.
 
-> **Kàddu ci aada:** ci Euskal Herria plaa bu nit ñi gën a xam mooy ***poteo*** (*poteoa*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
+> **Kàddu ci aada:** ci Euskal Herria plaan bu nit ñi gën a xam mooy ***poteo*** (*poteoa*): dem bar ba bar, di naan *potes* ak sa mbooloo. Bu ñu la wax *«Poteoa egingo dugu?»*, xam nga naka nga nangu: *Primeran!*
 
 ## Waxtaan bu mat
 
@@ -167,7 +167,7 @@ Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaa, daj
 
 ## Ngir denc
 
-Ñetti pàcc, te bépp waxtaan ci plaa jeex na:
+Ñetti pàcc, te bépp waxtaan ci plaan jeex na:
 
 1. **Jox:** *…nahi duzu?* / *Zergatik ez…?* / futir ci laaj.
 2. **Dëggal:** *Non? Zer ordutan? — X-etan, Y-n.*

@@ -153,7 +153,7 @@ Noonu itam ci jëf ju taxaw bi (*ukan*) bu am obje:
 
 ## Negasooŋ
 
-Ngir wax ne déedéet, yokk *ez* ci kanam jëf ju taxaw bi (mu jëm ndoorte):
+Ngir wax ne déedéet, yokk *ez* ci kanamu jëf ju taxaw bi (mu jëm ndoorte):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Ëllëg duma dem Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Duma gis film bi.

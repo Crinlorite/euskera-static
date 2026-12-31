@@ -119,7 +119,7 @@ exercises:
     es: stasooŋu esaŋs
 ---
 
-Balaa nga xam a won yoon, soxla nga kos bu ñu miin ngir wax ci gox bi (**auzoa**) ak ci dëkk bi (**herria**). Ci njàng bii danuy boole barab ak sàrwis yu gën a bari.
+Balaa nga xam a won yoon, soxla nga kos bu ñu miin ngir wax ci gox gi (**auzoa**) ak ci dëkk bi (**herria**). Ci njàng bii danuy boole barab ak sàrwis yu gën a bare.
 
 ## Bitik yi ak njaay
 

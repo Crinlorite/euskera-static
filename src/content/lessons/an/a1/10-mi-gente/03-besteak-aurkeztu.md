@@ -79,11 +79,11 @@ exercises:
     es: La/lo conoixes?
 ---
 
-Dica agora has aprendiu a charrar de tu (*Ni X naiz*) y d'o tuyo interlocutor (*Zu X zara*). En ista lección adhibes a pieza que falta: **charrar d'una atra persona**, presentar-la, decir qui ye y qué fa.
+Dica agora has aprendiu a charrar de tu (*Ni X naiz*) y d'o tuyo interlocutor (*Zu X zara*). En ista lección adhibes a pieza que falta: **charrar d'una atra persona**, presentar-la, decir quí ye y qué fa.
 
 ## Os demostrativos
 
-En basco bi ha tres livels de cercanía con tres demostrativos. Os farás servir de contino pa presentar a belún.
+En basco bi ha tres rans de cercanía con tres demostrativos. Los ferás servir de contino pa presentar a belún.
 
 | Demostrativo | Distancia | Aragonés |
 |---|---|---|
@@ -116,7 +116,7 @@ A formula basica ye:
 
 ## Hura y bera
 
-Cuan ya has presentau a belún, u cuan charras d'una persona que no ye devant, fas servir **hura** (forma estándard) u **bera** (forma cotidiana, muito mas frecuent).
+Cuan ya has presentau a belún, u cuan charras d'una persona que no ye devant, fas servir **hura** (forma estándar) u **bera** (forma cutiana, muito más frecuent).
 
 | Frase | Aragonés |
 |---|---|
@@ -138,7 +138,7 @@ Mira ista presentación tipo, frecuent en clase u en una primera presentación c
 
 ## Negación: iste NO ye...
 
-Igual que ya sabes con *izan*, a negación va antes d'o verbo:
+Igual que ya sabes con *izan*, a negación va antis d'o verbo:
 
 - *Hau **ez da** Egoitz.* — Iste no ye Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Él/ella no ye medico, ye mayestro/a.

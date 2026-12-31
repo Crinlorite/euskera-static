@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'ich habe gesehen' }
 ---
 
-Im Baskischen verwendet man, um zu erzählen, was man vor Kurzem – vor allem heute – gemacht hat, das **orainaldi burutua** (wörtlich „vollendete Gegenwart“), was dem deutschen Perfekt (*ich habe gegessen / ich bin gegangen*) entspricht. Man nennt diese Zeitform auch die **nahe Vergangenheit**.
+Im Baskischen verwendet man, um zu erzählen, was man vor Kurzem – vor allem heute – gemacht hat, das **orainaldi burutua** (wörtlich „vollendete Gegenwart“), was dem deutschen Perfekt (*ich habe gegessen / ich bin gegangen*) entspricht. Man nennt diese Zeitform auch die **nahe Vergangenheit**. Anders als das deutsche Perfekt nimmt man sie normalerweise nicht für gestern: Dafür gibt es eine eigene Vergangenheit (A2).
 
 ## Die Formel ist sehr einfach
 
@@ -149,4 +149,4 @@ Achte auf die beiden Formen: **lan egin dut** (mit *dut*, weil „arbeiten“ im
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Zusammenfassung:** Der ganze Trick besteht darin, zu wissen, welches Hilfsverb jedes Verb verwendet (das sehen wir in den nächsten beiden Lektionen) und das Partizip ohne die übliche Endung *-tzen/-ten* zu benutzen.
+> **Zusammenfassung:** Der ganze Trick besteht darin, zu wissen, welches Hilfsverb jedes Verb verwendet (das sehen wir in den nächsten beiden Lektionen) und das Partizip ohne die habituelle Endung *-tzen/-ten* zu benutzen.

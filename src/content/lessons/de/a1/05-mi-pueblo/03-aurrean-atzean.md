@@ -161,7 +161,7 @@ Schnelle Beispiele:
 - **Hor** parkea dago. — Da ist der Park.
 - **Han** dago euskaltegia. — Das *euskaltegi* ist dort.
 
-## Mini-Konversation: Verstecken spielen
+## Mini-Dialog: Verstecken spielen
 
 > — *Pilota mahaiaren azpian dago?* — Ist der Ball unter dem Tisch?
 >

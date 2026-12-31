@@ -123,7 +123,7 @@ Para soar um pouco mais natural e menos "robótico", existem outras formas igual
 - **Hartuko dut...** — *Vou tomar...* (literal: "tomarei"). Muito usado.
   - *Ebakia hartuko dut.* — Vou tomar um café pingado.
   - *Garagardo bat hartuko dut.* — Vou tomar uma cerveja.
-- **Niretzat...** — *Para mim...* (quando vocês estão pedindo para várias pessoas).
+- **Niretzat...** — *Para mim...* (quando várias pessoas estão pedindo).
   - *Niretzat kafe hutsa, mesedez.* — Para mim um café puro, por favor.
 - **Nahi dut...** — *Eu quero...* (mais direto, em alguns contextos pode soar rude; é melhor usar *hartuko dut*).
 
@@ -162,4 +162,4 @@ Em basco, o "ei / licença" típico para chamar a atenção é **Aizu!** (inform
 >
 > — *Ederki!* — Ótimo!
 
-> **Nota cultural:** em uma taverna basca, o normal é pedir no balcão, beber em pé e falar alto. *Mesedez* e *eskerrik asko* são básicos, mas não obrigatórios em cada frase — ao contrário do português, não se considera falta de educação um "*ebakia*" seco, desde que o tom seja cordial.
+> **Nota cultural:** em um bar basco, o normal é pedir no balcão, beber em pé e falar alto. *Mesedez* e *eskerrik asko* são básicos, mas não obrigatórios em cada frase — ao contrário do português, não se considera falta de educação um "*ebakia*" seco, desde que o tom seja cordial.

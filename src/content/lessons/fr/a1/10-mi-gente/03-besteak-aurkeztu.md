@@ -99,7 +99,7 @@ Et leurs pluriels :
 | **horiek** | ceux-là, celles-là (près de toi) |
 | **haiek** | ceux-là, celles-là (loin) |
 
-## Présenter quelqu'un avec "Hau ... da"
+## Présenter quelqu'un avec « Hau ... da »
 
 La formule de base est :
 

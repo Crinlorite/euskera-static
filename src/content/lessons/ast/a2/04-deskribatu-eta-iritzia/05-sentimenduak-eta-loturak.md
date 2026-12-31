@@ -130,7 +130,7 @@ Dellos sentimientos fondos van con *izan*:
 
 ## Sentimientos con *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
-Una fórmula mui del eusquera: el sentimientu "te da":
+Una fórmula mui del eusquera: el sentimientu "date":
 
 | Asturianu | Eusquera |
 |---|---|
@@ -213,13 +213,13 @@ Pa filvanar opiniones y argumentos:
 | Asturianu | Eusquera |
 |---|---|
 | Per un llau… per otru | *Alde batetik... bestetik...* |
-| Primero… depués… | *Lehenengo... gero...* |
+| Primero… dempués… | *Lehenengo... gero...* |
 | A lo último | *Azkenik* |
 | En resume | *Laburbilduz* |
 
 ## Estructures coordinaes A2
 
-Estes son construcciones qu'apaecen en cualquier exame A2:
+Estes son construcciones qu'apaecen en cualquier esame A2:
 
 | Asturianu | Eusquera |
 |---|---|
@@ -238,7 +238,7 @@ Estes son construcciones qu'apaecen en cualquier exame A2:
 
 ## Trucu p'A2: la "cadarma d'opinión"
 
-Cuando te pidan opinar n'A2, sigue esta plantía:
+Cuando te pidan opinar n'A2, sigui esta plantía:
 
 > **1. Nire ustez**, + opinión (frase normal). O bien: **Uste dut** + opinión + **-(e)la**.
 >
@@ -252,4 +252,4 @@ Cuando te pidan opinar n'A2, sigue esta plantía:
 
 Con eso construyes un párrafu completu d'A2.
 
-> **Nota cultural:** munchos testos A2 oficiales (carta al editor, foru, redaición d'exame) piden esta estructura argumentativa. Prautícala con temes cotidianes: el deporte, la comida, les redes sociales, el trabayu, les fiestes del pueblu.
+> **Nota cultural:** munchos testos A2 oficiales (carta al editor, foru, redaición d'esame) piden esta estructura argumentativa. Prautícala con temes cotidianes: el deporte, la comida, les redes sociales, el trabayu, les fiestes del pueblu.

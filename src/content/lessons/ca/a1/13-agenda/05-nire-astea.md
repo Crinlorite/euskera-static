@@ -121,7 +121,7 @@ Una resposta natural usaria el dia + futur:
 | eraman | eramango dut | (ho) portaré |
 | erosi | erosiko dut | (ho) compraré |
 
-## Mini-història: la setmana de la Iratxe
+## Minihistòria: la setmana de la Iratxe
 
 Llegeix aquesta agenda inventada i fixa't en els marcadors temporals:
 
@@ -144,7 +144,7 @@ Llegeix aquesta agenda inventada i fixa't en els marcadors temporals:
 ## Frases clau per coordinar la setmana
 
 - **Libre zaude X-(e)an?** — Estàs lliure el X?
-- **Hamarretan ondo?** — A les deu bé?
+- **Hamarretan ondo?** — A les deu va bé?
 - **Beste egun batean izan beharko du.** — Haurà de ser un altre dia.
 - **Konforme, X-(e)an geratuko gara.** — D'acord, quedem el X.
 

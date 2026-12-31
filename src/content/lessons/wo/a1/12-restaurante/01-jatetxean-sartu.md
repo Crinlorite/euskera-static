@@ -91,7 +91,7 @@ exercises:
 
 Jéego bu njëkk bu nga dem restoraŋ: dugg, nuyu, laaj taabal, walla dëggal résërwe bi. Fii nga am kàddu yi ñu miin.
 
-## Xeetu bérab yu ñuy lekke
+## Xeetu barab yu ñuy lekke
 
 | Euskera | Wolof |
 |---|---|
@@ -119,7 +119,7 @@ Kàddu yu am njariñ:
 
 - **Mahai bat, mesedez.** — Benn taabal, ngir Yàlla.
 - **Bi lagunentzat / lau lagunentzat.** — Ngir ñaari nit / ngir ñeenti nit.
-- **Eserlekurik baduzue?** — Ndax am ngeen bérab?
+- **Eserlekurik baduzue?** — Ndax am ngeen barab?
 
 ## Def résërwe
 
@@ -150,4 +150,4 @@ Ci telefon walla kanam ak kanam, am na anam bu jege a sax:
 - **Hemen daukazue.** — Fii ngeen ko am.
 - **Karta nahi duzue?** — Ndax bëgg ngeen kartu ñam bi?
 
-> **Kàddu ci aada:** **elkarteak** walla mbootaayu ñam ay bérab yu ñu miin lañu ci Euskal Herria, fa mbootaay mi boppam di togg te di setal. Duñu dox ni restoraŋ yu ñépp mën a dugg, waaye baax na nga xam ne am nañu, ndax dinga dégg baat bi lu bare.
+> **Kàddu ci aada:** **elkarteak** walla mbootaayu ñam ay barab yu ñu miin lañu ci Euskal Herria, fa mbootaay mi boppam di togg te di setal. Duñu dox ni restoraŋ yu ñépp mën a dugg, waaye baax na nga xam ne am nañu, ndax dinga dégg baat bi lu bare.

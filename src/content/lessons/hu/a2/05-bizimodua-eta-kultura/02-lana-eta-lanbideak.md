@@ -81,7 +81,7 @@ Az A2 megnyitja előtted a **munka** világát a "diák vagyok / tanár vagyok" 
 - Milyen munkák és munkaidők vannak.
 - Állásinterjú.
 - Önéletrajz és tapasztalat.
-- Hogyan írd le a **munkádat**, amely van vagy amelyet szeretnél.
+- Hogyan írd le azt a **munkát**, amid van, vagy amelyet szeretnél.
 
 ## Foglalkozások — bővített ismétlés
 
@@ -179,7 +179,7 @@ Ha összetettebben akarod leírni a munkádat, érdemes a **vonatkozó mellékmo
 
 | Magyar | Baszk |
 |---|---|
-| A munka, amelyem van | *Daukadan lana* |
+| A munka, amim van | *Daukadan lana* |
 | A cég, ahol dolgozom | *Lan egiten dudan enpresa* |
 | A munkatársak, akiket ismerek | *Ezagutzen ditudan lankideak* |
 | A fizetés, amit kapok | *Jasotzen dudan soldata* |

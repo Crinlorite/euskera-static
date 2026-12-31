@@ -95,7 +95,7 @@ exercises:
     es: taba yo
 ---
 
-Los **verbos sintéticos** (*aditz trinkoak*) son los pocos verbos eusqueros que se conxuguen **ensin auxiliar**, nuna sola pallabra. Yá conoces les sos formes en presente: *noa, nator, nabil, daukat, dakit, nago*. En pasáu tienen formes paraleles que convien reconocer y, les más frecuentes, remanar.
+Los **verbos sintéticos** (*aditz trinkoak*) son los pocos verbos eusqueros que se conxuguen **ensin auxiliar**, nuna sola pallabra. Yá conoces les sos formes en presente: *noa, nator, nabil, daukat, dakit, nago*. En pasáu tienen formes paraleles que convién reconocer y, les más frecuentes, remanar.
 
 ## Resume visual
 
@@ -103,16 +103,16 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 
 | Verbu | Presente (yo) | Pasáu (yo) | Pasáu (él/ella) |
 |---|---|---|---|
-| *joan* (ir) | noa | **nindoan** | **zihoan** |
+| *joan* (dir) | noa | **nindoan** | **zihoan** |
 | *etorri* (venir) | nator | **nentorren** | **zetorren** |
 | *ibili* (andar) | nabil | **nenbilen** | **zebilen** |
 | *egon* (tar) | nago | **nengoen** | **zegoen** |
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Lo que tienen de mancomún: empiecen por **n-** (yo) o **z-** (3ª persona, tu o vós) y terminen en **-n**, la marca de pasáu: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando'l raigañu acaba en *-a* (*nindoan, neukan*). Ye'l patrón xeneral del pasáu sintéticu.
+> Lo que tienen de mancomún: empiecen por **n-** (yo) o **z-** (3ª persona, tu o vós) y terminen en **-n**, la marca de pasáu: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Ye'l patrón xeneral del pasáu sintéticu.
 
-## *Joan* (ir)
+## *Joan* (dir)
 
 | Pronome | Forma | Asturianu |
 |---|---|---|
@@ -120,7 +120,7 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 | zu | **zindoazen** | dibes |
 | hura | **zihoan** | diba |
 | gu | **gindoazen** | díbamos |
-| zuek | **zindoazten** | díbeis |
+| zuek | **zindoazten** | dibeis |
 | haiek | **zihoazen** | diben |
 
 > *Egunero zortzietan lanera **nindoan**.* — Acaldía diba al trabayu a les ocho.
@@ -136,7 +136,7 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 | zuek | **zentozten** | veníeis |
 | haiek | **zetozen** | veníen |
 
-> *Lagunak Donostiatik **zetozen**.* — Los amigos veníen de San Sebastián.
+> *Lagunak Donostiatik **zetozen**.* — Los amigos veníen de Donostia.
 
 ## *Ibili* (andar)
 
@@ -158,7 +158,7 @@ Ye la entruga clave. Aproximao:
 | **Joan nintzen** (analítica + participiu) | Fechu puntual, zarráu, completu | *Atzo Bilbora **joan nintzen** zortzietan.* (= ayeri fui a Bilbao) |
 | **Nindoan** (sintética) | Aición en cursu, vezu, descripción del pasáu | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= diba pa Bilbao cuando vi a un conocíu) |
 
-> **Regla rápida:** la forma sintética (*nindoan, nentorren, nenbilen*) describe la **escena** del pasáu. La forma con participiu (*joan nintzen, etorri nintzen*) cuenta'l **fechu** del pasáu. La diferencia ye mui asemeyada a diba / fui n'asturianu.
+> **Regla rápida:** la forma sintética (*nindoan, nentorren, nenbilen*) describe la **escena** del pasáu. La forma con participiu (*joan nintzen, etorri nintzen*) cunta'l **fechu** del pasáu. La diferencia ye mui asemeyada a diba / fui n'asturianu.
 
 ## Verbos sintéticos NOR-NORK: *neukan*, *nekien*
 

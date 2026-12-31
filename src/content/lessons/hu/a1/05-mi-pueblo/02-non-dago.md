@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Non nago?', es: 'Hol vagyok?' }
 ---
 
-A **`-(e)n`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.
+Az **`-(e)n`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.
 
 ## A kérdés: Non dago…?
 

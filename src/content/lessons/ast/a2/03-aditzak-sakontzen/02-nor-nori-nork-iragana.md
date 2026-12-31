@@ -137,7 +137,7 @@ Compara presente y pasáu:
 |---|---|
 | Díxitelo la selmana pasada | *Esan **nizun** joan den astean* |
 | Di-y les llaves | *Giltzak eman **nizkion*** |
-| Regalómo mio güela | *Amonak oparitu **zidan*** |
+| Regalómelo mio güela | *Amonak oparitu **zidan*** |
 | Enseñónoslo'l profesor | *Irakasleak erakutsi **zigun*** |
 | Escribí-yos una carta | *Eskutitz bat idatzi **nien*** |
 | ¿Por qué nun me lo dixisti? | *Zergatik ez **zenidan** esan?* |
@@ -169,7 +169,7 @@ Una narración A2 amesta los tres patrones:
 | *Erosi zuen* | NOR-NORK pasáu |
 | *Kontatu zidan* | NOR-NORI-NORK pasáu |
 
-> **Trucu:** si la frase diz qué cosa mercó, vio o fizo daquién → NOR-NORK (*dut/nuen*). Si diz amás a quién → NOR-NORI-NORK (*diot/nion*). Si namás diz que daquién vieno, marchó o cayó → NOR (*naiz/nintzen*).
+> **Trucu:** si la frase diz qué cosa mercó, vio o fixo daquién → NOR-NORK (*dut/nuen*). Si diz amás a quién → NOR-NORI-NORK (*diot/nion*). Si namás diz que daquién vieno, marchó o cayó → NOR (*naiz/nintzen*).
 
 ## Trampes frecuentes
 

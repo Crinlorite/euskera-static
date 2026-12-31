@@ -174,7 +174,7 @@ Una narrazione di livello A2 mescola i tre schemi:
 ## Trappole frequenti
 
 1. **Distingui *zion* (ausiliare "glielo", passato: *eman zion* = glielo diede) da *zen* (era/stava, passato).** Hanno un suono simile; il contesto e la presenza di un oggetto + destinatario ti aiuteranno.
-2. **La negazione si forma con *ez* prima**: *Ez nion ezer esan* (non gli/le ho detto niente). Per dire «nessuno» appare *-rik*: *Ez nion liburu**rik** eman*.
+2. **La negazione si forma con *ez* prima**: *Ez nion ezer esan* (non gli/le ho detto niente). Per dire "nessun" appare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Per parlare a un livello A2** ti bastano **nion, zion, zidan, nizun**. Le altre caselle si riconoscono leggendo.
 
 > **Nota didattica:** la tabella del NOR-NORI-NORK passato è densa, ma il suo rendimento è enorme: ti apre alla narrazione con tre argomenti, che è molto frequente in qualsiasi storia. Se memorizzi un solo verbo modello (ad esempio *eman*), le altre forme si ricalcano.

@@ -87,7 +87,7 @@ Ainsi :
 >
 > Ce qui compte, c'est de qui elle est la sœur, pas qui parle : de la sœur d'Egoitz, tout le monde dit *arreba* ; de celle de Maialen, *ahizpa*.
 
-Cela reflète une distinction très ancienne du basque. Elle n'a pas d'équivalent direct en français et s'apprend par l'usage. Si vous vous trompez au début, ce n'est pas grave — tout le monde vous comprendra.
+Cela reflète une distinction très ancienne du basque. Elle n'a pas d'équivalent direct en français et s'apprend par l'usage. Si tu te trompes au début, ce n'est pas grave — tout le monde te comprendra.
 
 ## Pluriels utiles
 

@@ -91,11 +91,11 @@ exercises:
   - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
-En basc era ora se bastís damb eth vèrb **izan** (èster) e, exceptat en cas de "la ua", era ora va tostemp **en plurau**. Literaument: *"son es cincs"*, *"son es ueits"*. Sòne estranh ath començament, mès eth patron ei plan regular.
+En basc era ora se bastís damb eth vèrb **izan** (èster) e, exceptat en cas de "era ua", era ora va tostemp **en plurau**. Literaument: *"son es cincs"*, *"son es ueits"*. Sone estranh ath començament, mès eth patron ei plan regular.
 
 ## Era qüestion
 
-Entà preguntar era ora s'emplègue **Zer ordu da?** ("quina ora ei?").
+Entà preguntar era ora s'emplegue **Zer ordu da?** ("quina ora ei?").
 
 > *— Zer ordu da?*
 >
@@ -118,17 +118,17 @@ Entà preguntar era ora s'emplègue **Zer ordu da?** ("quina ora ei?").
 | 11:00 | **Hamaikak dira** |
 | 12:00 | **Hamabiak dira** |
 
-## Perqué la ua e es dues son especiales
+## Perqué era ua e es dues son especiaus
 
-- **Ordu bata** (la ua) ei **singular**, atau que se ditz damb **da**: *Ordu bata da*.
-- **Ordu biak** (es dues) tanben pòrte *ordu* dauant: *biak* soleta vò díder, ath delà, "es dus / toti dus". Ei era forma abituau en batua (tanben s'admet *biak* soleta). A compdar des tres ja non s'ahig *ordu*: *hirurak*, *laurak*, *bostak*… (non *hiru orduak*).
+- **Ordu bata** (era ua) ei **singular**, atau que se ditz damb **da**: *Ordu bata da*.
+- **Ordu biak** (es dues) tanben pòrte *ordu* deuant: *biak* soleta vò díder, ath delà, "es dus / toti dus". Ei era forma abituau en batua (tanben s'admet *biak* soleta). A compdar des tres ja non s'ahig *ordu*: *hirurak*, *laurak*, *bostak*… (non *hiru orduak*).
 
-## Eth sufix `-ak`
+## Eth sufixe `-ak`
 
-D'on ges aguest **-ak** finau? Ei eth plurau basc (ac veeres en *gurasoak*, *aitona-amonak*). Ací tanben: *bost* (cinc) → *bostak* ("es cincs") + *dira* ("son").
+D'on ges aqueth **-ak** finau? Ei eth plurau basc (ac vederes en *gurasoak*, *aitona-amonak*). Ací tanben: *bost* (cinc) → *bostak* ("es cincs") + *dira* ("son").
 
-> **Nòta:** fòrça gent compde era ora deth dia damb eth relòtge de 12 ores, parièr coma en aranés. Entà distinguir maitin o vrèspe, basta d'ahíger *goizeko* (deth maitin) o *arratsaldeko* (deth vrèspe) dauant: *goizeko zortziak* (es ueit deth maitin). Ac veiram ena leccion 3.
+> **Nòta:** fòrça gent compde era ora deth dia damb eth relòtge de 12 ores, parièr coma en aranés. Entà distinguir maitin o vrèspe, basta d'ahíger *goizeko* (deth maitin) o *arratsaldeko* (deth vrèspe) deuant: *goizeko zortziak* (es ueit deth maitin). Ac veiram ena leçon 3.
 
 ## Practica
 
-Guarda eth relòtge deth tòn mobil ara madeish e ditz-ac en votz nauta. Se son es onze: *hamaikak dira*. S'ei la ua: *ordu bata da*. Hè-ac pendent tota era setmana cada còp que guardes eth relòtge — ei era melhor manèra d'automatizar-ac.
+Guarda eth relòtge deth tòn mobil ara madeish e ditz-ac en votz nauta. Se son es onze: *hamaikak dira*. S'ei era ua: *ordu bata da*. Hè-ac pendent tota era setmana cada còp que guardes eth relòtge — ei era milhor manèra d'automatizar-ac.

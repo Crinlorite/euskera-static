@@ -70,11 +70,11 @@ exercises:
 
 En basco estándar (*euskara batua*) bi ha siet pronombres personals:
 
-| Pronombre | Quién | Verbo "izan" (NOR) |
+| Pronombre | Quí | Verbo "izan" (NOR) |
 |---|---|---|
 | **ni** | yo | naiz |
-| **hi** | tú (informal/de confianza) | haiz |
-| **zu** | tú (estándar) | zara |
+| **hi** | tu (informal/de confianza) | haiz |
+| **zu** | tu (estándar) | zara |
 | **hura** / **bera** | él, ella | da |
 | **gu** | nusatros, nusatras | gara |
 | **zuek** | vusatros, vusatras | zarete |
@@ -84,10 +84,10 @@ En basco estándar (*euskara batua*) bi ha siet pronombres personals:
 
 ## Hi vs zu (important)
 
-En basco bi ha dos formas de "tú":
+En basco bi ha dos formas de "tu":
 
-- **zu** → tú estándar. Ye lo que s'emplega en clase, con desconoixius, con companyers de treballo, con tot o mundo en cualsiquier rechistro neutro. **En A1 emplega siempre `zu`.**
-- **hi** → tú íntimo (*hitano*). Nomás entre amigos de confianza, familia, u en bells lugars como rechistro habitual. Tien la suya propia conchugación (`haiz`, `duk`/`dun` con marca de chenero de qui escuita). No la treballamos en A1.
+- **zu** → tu estándar. Ye lo que s'emplega en clase, con desconoixius, con companyers de treballo, con tot o mundo en cualsiquier rechistro neutro. **En A1 emplega siempre `zu`.**
+- **hi** → tu intimo (*hitano*). Nomás entre amigos de confianza, familia, u en bels lugars como rechistro habitual. Tien a suya propia conchugación (`haiz`, `duk`/`dun` con marca de chenero de qui escuita). No la treballamos en A1.
 
 Si dandalias, **emplega `zu`** — funciona siempre.
 
@@ -96,13 +96,13 @@ Si dandalias, **emplega `zu`** — funciona siempre.
 Pa negar, anteposas **ez** a o verbo:
 
 - *Ni ez naiz Egoitz.* — Yo no soi Egoitz.
-- *Hau ez da nire kalea.* — Ista no ye la mía carrera.
+- *Hau ez da nire kalea.* — Ista no ye a mía carrera.
 - *Gu ez gara ikasleak.* — Nusatros no somos estudiants.
 
 ## Patrón completo
 
 - **Ni** ikaslea **naiz**. — Yo soi estudiant.
-- **Zu** irakaslea **zara**. — Tú yes mayestro/a.
+- **Zu** irakaslea **zara**. — Tu yes mayestro/a.
 - **Hura** medikua **da**. — Él/ella ye medico.
 - **Gu** lagunak **gara**. — Nusatros somos amigos.
 - **Zuek** anaiak **zarete**. — Vusatros soz chirmans.

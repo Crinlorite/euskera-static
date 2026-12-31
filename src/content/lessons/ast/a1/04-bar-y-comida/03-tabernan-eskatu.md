@@ -97,7 +97,7 @@ exercises:
     es: bonu
 ---
 
-Pedir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera. La fórmula básica ye mui direuta: nome de lo que quies + **bat** (unu) + **mesedez** (por favor). Y yá ta.
+Pidir nel chigre ye una de les coses más útiles que vas saber dicir n'eusquera. La fórmula básica ye mui direuta: nome de lo que quies + **bat** (ún) + **mesedez** (por favor). Y yá ta.
 
 ## La fórmula mínima
 
@@ -124,12 +124,12 @@ Pa sonar un poco más natural y menos "robot", hai otres maneres igualmente corr
   - *Ebakia hartuko dut.* — Voi tomar un cortáu.
   - *Garagardo bat hartuko dut.* — Voi tomar una cerveza.
 - **Niretzat...** — *Pa min...* (cuando tais pidiendo delles persones).
-  - *Niretzat kafe hutsa, mesedez.* — Pa min un café solo, por favor.
+  - *Niretzat kafe hutsa, mesedez.* — Pa min un café solu, por favor.
 - **Nahi dut...** — *Quiero...* (más direutu, en dellos contestos pue sonar bruscu; meyor *hartuko dut*).
 
 ## Ufrir y aceptar
 
-Cuando daquién te ufre daqué:
+Cuando daquién t'ufre daqué:
 
 - **Nahi duzu kafea?** — ¿Quies café?
 - **Bai, mesedez.** — Sí, por favor.
@@ -162,4 +162,4 @@ N'eusquera el "ei" típicu pa llamar l'atención ye **Aizu!** (informal y mui us
 >
 > — *Ederki!* — ¡Estupendu!
 
-> **Nota cultural:** nun chigre vascu lo normal ye pedir na barra, beber de pie y falar alto. *Mesedez* y *eskerrik asko* son básicos pero non obligatorios en cada frase — al contrariu de lo que podríes pensar, nun se considera de mala educación un "*ebakia*" secu, siempre que'l tonu seya cordial.
+> **Nota cultural:** nun chigre vascu lo normal ye pidir na barra, beber de pie y falar alto. *Mesedez* y *eskerrik asko* son básicos pero non obligatorios en cada frase — al contrariu de lo que podríes pensar, nun se considera de mala educación un "*ebakia*" secu, siempre que'l tonu seya cordial.

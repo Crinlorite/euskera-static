@@ -106,14 +106,14 @@ exercises:
     es: benn dëkk bu mag bu rëy
 ---
 
-Njàng bii boole na lépp ci unite bi: kosu barab yi, lokatif (locatif) `-(e)an`, anat yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.
+Njàng bii boole na lépp ci unite bi: kosu barab yi, lokatif (locatif) `-(e)an`, pozisyoŋ yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.
 
 ## Modeelu nettali
 
 Nettali bu gox walla bu dëkk nii lay toppantee:
 
 1. **Naka la mel** barab bi (dayo, jikko): *Nire auzoa txikia eta polita da.*
-2. **Lan am** ak lan amul: *Auzoan badago liburutegia, baina ez dago zinemarik.*
+2. **Lu am** ak lu amul: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **Fan la nekk** lu am solo: *Liburutegia plazaren ondoan dago.*
 4. **Fan nga dëkk** ak ci wetu kan: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
@@ -142,7 +142,7 @@ Nettali bu gox walla bu dëkk nii lay toppantee:
 
 Tekki bu toppul baat ak baat:
 
-> Maa ngi dëkk ci Pamplona, ci gox Txantrea. Gox gi magul lool, waaye teey la te rafet la. Ci gox gi am na benn supermarse bu tuuti, ñaari bar ak benn bitiku mburu. Ekol bi nekk na ci wetu pénc mi, te kër téere bi nekk na ci ginnaawu ekol bi. Parkk bi mag na, te baax na lool ngir xale yi. Ci gox gi amul sinema, waaye loolu du jafe-jafe: sinema bi nekk na ci digg bi, te jege na. Sama kër nekk na ci ñaareelu etaas, ci mbedd mu teey.
+> Maa ngi dëkk ci Pamplona, ci gox Txantrea. Gox gi magul lool, waaye teey na te rafet na. Ci gox gi am na benn supermarse bu tuuti, ñaari bar ak benn bitiku mburu. Ekol bi nekk na ci wetu pénc mi, te kër téere bi nekk na ci ginnaawu ekol bi. Parkk bi mag na, te baax na lool ngir xale yi. Ci gox gi amul sinemaa, waaye loolu du jafe-jafe: sinemaa bi nekk na ci digg bi, te jege na. Sama kër nekk na ci ñaareelu etaas, ci mbedd mu teey.
 
 ## Laaj yu ñu lay def
 

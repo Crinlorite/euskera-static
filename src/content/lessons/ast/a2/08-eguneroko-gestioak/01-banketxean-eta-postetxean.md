@@ -134,7 +134,7 @@ Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu aca
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Perfeuto. Roble equí, por favor.
+> *— Ederki. **Hemen sinatu**, mesedez.* — Perfeuto. Firme equí, por favor.
 
 ## Avisu de paquete (el papelín de la discordia)
 

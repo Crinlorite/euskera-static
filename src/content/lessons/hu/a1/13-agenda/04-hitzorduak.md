@@ -121,9 +121,9 @@ A "van egy X-em" kifejezéséhez az *ukan* igét használjuk (`dut, du, dugu, ..
 
 > Ha meg akarod adni az időpontot, egyszerűen tedd a mondat elejére vagy végére: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
-## Találkozni valakivel — `geratu` + `-ekin`
+## Találkozót megbeszélni valakivel — `geratu` + `-ekin`
 
-A `Geratu` jelentése "megbeszélni egy találkozót, (ott)maradni", és a `-ekin` (-val/-vel) társhatározóval kapcsolódik:
+A `Geratu` jelentése "megbeszélni egy találkozót, (ott)maradni", és az `-ekin` (-val/-vel) társhatározóval kapcsolódik:
 
 | Minta | Példa | Magyar |
 |---|---|---|

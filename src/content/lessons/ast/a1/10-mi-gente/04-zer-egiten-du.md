@@ -103,7 +103,7 @@ Una vez sabes presentar a daquién (*Hau X da*), el siguiente pasu natural ye **
 | *Non egiten du lan?* | ¿Ónde trabaya? |
 | *Ezkonduta dago?* | ¿Ta casáu/ada? |
 
-## Patrones de rempuesta
+## Patrones de respuesta
 
 Combina lo deprendío. La estructura ye: **suxetu + complementos + verbu**.
 
@@ -157,4 +157,4 @@ Pa describir lo que fai daquién davezu, repasa'l patrón **`-ten` / `-tzen` + d
 - *Eguerdian **etxean bazkaltzen du**.* — A mediudía come en casa.
 - *Arratsaldean **kirola egiten du**.* — Pela tarde fai deporte.
 
-> Pa A1 abóndate con frases sueltes; nun fai falta encadenar la xornada completa. Si puedes dicir tres coses clares d'un vecín, yá lu tas presentando bien.
+> P'A1 abóndate con frases sueltes; nun fai falta encadenar la xornada completa. Si puedes dicir tres coses clares d'un vecín, yá lu tas presentando bien.

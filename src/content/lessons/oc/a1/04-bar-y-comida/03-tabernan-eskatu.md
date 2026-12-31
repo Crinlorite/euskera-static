@@ -97,13 +97,13 @@ exercises:
     es: bon
 ---
 
-Comandar en bar ei ua des causes mès utiles que saberàs díder en basc. Era formula basica ei fòrça dirècta: nòm d'acò que vòs + **bat** (un) + **mesedez** (per favor). E ja està.
+Comandar en bar ei ua des causes mès utiles que saberàs díder en basc. Era formula basica ei fòrça dirècta: nòm d'aquerò que vòs + **bat** (un) + **mesedez** (se vos platz). E ja està.
 
 ## Era formula minima
 
-> *Kafe bat, mesedez.* — Un cafè, per favor.
+> *Kafe bat, mesedez.* — Un cafè, se vos platz.
 
-Açò te resòlv eth 80% des situacions. Fixa-te en dues causes:
+Aquerò te resòlv eth 80% des situacions. Fixa-te en dues causes:
 
 1. Eth substantiu pèrd era `-a` finau quan va damb **bat**: *kafea* → *kafe bat*. Se era `-a` ei part deth mot e non er article (*gazta*, *tortilla*), se quede: *gazta bat*, *tortilla bat*.
 2. **mesedez** se place ath finau, separat per ua pausa.
@@ -114,39 +114,39 @@ Açò te resòlv eth 80% des situacions. Fixa-te en dues causes:
 | Un zurito (mieja canha) | *Zurito bat, mesedez.* |
 | Ua aigua | *Ur bat, mesedez.* |
 | Un vin nere | *Ardo beltz bat, mesedez.* |
-| Ua sidra | *Sagardo bat, mesedez.* |
+| Ua cidra | *Sagardo bat, mesedez.* |
 
-## Variants damb vèrbs
+## Variantes damb vèrbs
 
 Tà sonar un shinhau mès naturau e mens "robòt", i a d'autes manères igualment corrèctes:
 
 - **Hartuko dut...** — *Prenerè...* (literaument: "prenerè"). Fòrça emplegat.
   - *Ebakia hartuko dut.* — Prenerè un talhat.
-  - *Garagardo bat hartuko dut.* — Prenerè ua bièrra.
+  - *Garagardo bat hartuko dut.* — Prenerè ua cervesa.
 - **Niretzat...** — *Tà jo...* (quan ètz a comandar diuèrses persones).
-  - *Niretzat kafe hutsa, mesedez.* — Tà jo un cafè solet, per favor.
-- **Nahi dut...** — *Vòi...* (mès dirècte, en bèri contèxtes pòt sonar brusc; melhor *hartuko dut*).
+  - *Niretzat kafe hutsa, mesedez.* — Tà jo un cafè solet, se vos platz.
+- **Nahi dut...** — *Voi...* (mès dirècte, en bèri contèxtes pòt sonar brusc; milhor *hartuko dut*).
 
-## Aufrir e acceptar
+## Ofrir e acceptar
 
-Quan bèth un t'aufrís quauquarren:
+Quan bèth un t'ofrís quauquarren:
 
 - **Nahi duzu kafea?** — Vòs cafè?
-- **Bai, mesedez.** — Òc, per favor.
+- **Bai, mesedez.** — Òc, se vos platz.
 - **Ez, eskerrik asko.** — Non, gràcies.
 - **Beste bat?** — Un aute?
 - **Bai, beste bat hartuko dut.** — Òc, ne prenerè un aute.
 
-## Cridar eth cambrèr
+## Cridar eth crambèr
 
 En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (informau e fòrça emplegat) o **Mesedez!** (un shinhau mès formau):
 
-> *Aizu, ebakia mesedez!* — Escota, un talhat per favor!
+> *Aizu, ebakia mesedez!* — Escota, un talhat, se vos platz!
 
-## Comentar e arregrair
+## Comentar e arregraïr
 
 - *Oso ona dago.* — Ei fòrça bon.
-- *Goxoa da.* — Ei gostós / saborós.
+- *Goxoa da.* — Ei gustós / saborós.
 - *Eskerrik asko!* — Fòrça gràcies!
 - *Ez horregatik.* — D'arren.
 
@@ -154,7 +154,7 @@ En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (inf
 
 > — *Kaixo! Zer nahi duzu?* — Adiu, qué vòs?
 >
-> — *Kafesnea hartuko dut, mesedez.* — Prenerè un cafè damb lèt, per favor.
+> — *Kafesnea hartuko dut, mesedez.* — Prenerè un cafè damb lèit, se vos platz.
 >
 > — *Eta jateko? Ogitarteko bat?* — E tà minjar? Un entrepan?
 >
@@ -162,4 +162,4 @@ En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (inf
 >
 > — *Ederki!* — Super!
 
-> **Nòta culturau:** en ua tavèrna basca, çò normau ei comandar ena barra, béuer de pè e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maueducat un "*ebakia*" sec, tostemps qu'eth ton seja cordiau.
+> **Nòta culturau:** en ua tavèrna basca, çò normau ei comandar ena barra, béuer depès e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maueducat un "*ebakia*" sec, tostemp qu'eth ton sigue cordiau.

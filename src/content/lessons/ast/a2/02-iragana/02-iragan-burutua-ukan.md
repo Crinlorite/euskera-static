@@ -135,7 +135,7 @@ Si l'oxetu ye **plural** (los llibros, les entraes, les cerveces), l'auxiliar ca
 
 ## Verbos sintéticos: *eduki* y *jakin*
 
-Dos verbos mui frecuentes caltienen forma **sintética** en pasáu, igual que en presente (*daukat, dakit*):
+Dos verbos mui frecuentes caltienen forma **sintética** en pasáu, igual qu'en presente (*daukat, dakit*):
 
 ### *Eduki* (tener, posesión)
 
@@ -171,7 +171,7 @@ Dos verbos mui frecuentes caltienen forma **sintética** en pasáu, igual que en
 >
 > *Lander**rek** sarrerak erosi **zituen**.* — Lander mercó les entraes.
 
-**2. Concordancia col oxetu.** Si l'oxetu ye singular → *nuen / zuen*; si ye plural → *nituen / zituen*. Ye la mesma regla que en presente.
+**2. Concordancia col oxetu.** Si l'oxetu ye singular → *nuen / zuen*; si ye plural → *nituen / zituen*. Ye la mesma regla qu'en presente.
 
 ## Negación
 
@@ -181,7 +181,7 @@ Dos verbos mui frecuentes caltienen forma **sintética** en pasáu, igual que en
 >
 > *Ez genituen sarrerak erosi.* — Nun mercamos les entraes.
 
-> Cuando l'oxetu d'una frase negativa ye indefiníu, suel apaecer en partitivu (**-ik** tres consonante, **-rik** tres vocal): *filmik*, *ogirik*. *Ezer* ("nada") nun lleva sufixu: ye un pronome propiu de negatives y preguntes. Ye'l mesmu partitivu que viste n'A1.
+> Cuando l'oxetu d'una frase negativa ye indefiníu, suel apaecer en partitivu (**-ik** tres consonante, **-rik** tres vocal): *filmik*, *ogirik*. *Ezer* ("nada") nun lleva sufixu: ye un pronome propiu de negatives y preguntes. Ye'l mesmu partitivu que visti n'A1.
 
 ## Mini-narración
 

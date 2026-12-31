@@ -114,7 +114,7 @@ W małych sklepach obowiązuje kolejka. Podstawowa formułka przy wejściu to:
 
 - **Azkena, mesedez?** — Kto jest ostatni?
 
-Gdy nadejdzie Twoja kolej, usłyszysz:
+Gdy nadejdzie twoja kolej, usłyszysz:
 
 - **Zer nahi duzu?** — Czego sobie życzysz?
 - **Esan!** — Słucham!
@@ -126,17 +126,17 @@ Trzy popularne sposoby, od najbardziej potocznego do najbardziej uprzejmego:
 | Baskijski | Polski | Ton |
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | Poproszę kilogram jabłek. | bezpośredni, neutralny |
-| **Jarriko al didazu kilo bat sagar?** | Czy poda mi Pan/Pani kilogram jabłek? | uprzejmy (czas przyszły + grzeczność) |
+| **Jarriko al didazu kilo bat sagar?** | Czy poda mi pan/pani kilogram jabłek? | uprzejmy (czas przyszły + grzeczność) |
 | **Hartuko dut kilo bat sagar.** | Wezmę kilogram jabłek. | potwierdzenie wyboru |
 
 > *-Ko / -go* to końcówka czasu przyszłego: *jarri → jarriko*, *hartu → hartuko*. Używa się jej bardzo często, aby złagodzić prośby.
 
 ## Pytania sprzedawcy
 
-- **Nolakoa nahi duzu?** — Jaki/Jaką/Jakie? (jaki rodzaj / jakość)
-- **Zenbat nahi duzu?** — Ile?
+- **Nolakoa nahi duzu?** — Jakie pan/pani chce? (jaki rodzaj / jakość)
+- **Zenbat nahi duzu?** — Ile pan/pani chce?
 - **Besterik?** / **Besterik nahi duzu?** — Coś jeszcze?
-- **Pentsatu duzu?** — Zdecydowany/a?
+- **Pentsatu duzu?** — Już wybrane?
 
 I na zakończenie:
 

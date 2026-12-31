@@ -91,7 +91,7 @@ exercises:
     es: Cu cine locuiești?
 ---
 
-Această lecție integrează tot ce ține de tema 9: camerele, mobilierul, treburile casnice și cu cine locuiești. Scopul este să poți **să-ți descrii casa** în propoziții simple, ca și cum ai fi întrebat la clasă sau într-o conversație informală.
+Această lecție integrează tot ce ține de tema 9: camerele, mobilierul, treburile casnice și cu cine locuiești. Scopul este să poți **să-ți descrii casa** în propoziții simple, ca și cum te-ar întreba cineva la clasă sau într-o conversație informală.
 
 ## Întrebările de bază
 

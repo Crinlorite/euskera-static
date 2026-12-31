@@ -112,7 +112,7 @@ Regarde comment le mot choisi change selon que tu parles d'une qualité ou d'un 
 | *Ona da.* (C'est une bonne personne) | *Ondo dago.* (Il/Elle va bien) |
 | *Gaixotia da.* (Il est maladif) | *Gaixorik dago.* (Il est malade) |
 
-> Attention : **alaia** et **pozik** se traduisent tous les deux par "joyeux/content", mais ils ne sont pas interchangeables. *Alaia* décrit le caractère ; *pozik* l'état d'esprit d'un moment.
+> Attention : **alaia** et **pozik** se traduisent tous les deux par « joyeux/content », mais ils ne sont pas interchangeables. *Alaia* décrit le caractère ; *pozik* l'état d'esprit d'un moment.
 
 ## Astuces pour ne pas se tromper
 

@@ -101,7 +101,7 @@ exercises:
     es: dal (léegi)
 ---
 
-Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan la) bu mel bu sax. Léegi **egon** la: mooy nekk (taxawaay bu léegi), naka la kenn téy, léegi, ci waxtu wii.
+Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan la) bu mel bu sax. Léegi **egon** la: mooy nekk (taxawaay bu léegi), naka la kenn tey, léegi, ci waxtu wii.
 
 ## Konjugesooŋ (conjugaison) bu egon
 
@@ -122,7 +122,7 @@ Ci euskera am na ñaari jëf (verbe) yu wuute. Xam nga **izan**: mooy nekk (kan 
 Li gën a nax: baat yu taxawaay yuy ànd ak **egon** (*pozik*, *lasai*…) amuñu `-a` ci muj. Seetal:
 
 - **Izan** (mel bu sax): *Man bég naa* → *Ni alai**a** naiz.* (ak `-a`)
-- **Egon** (taxawaay bu léegi): *Téy kontaan naa* → *Ni pozik nago.* (amul `-a`)
+- **Egon** (taxawaay bu léegi): *Tey kontaan naa* → *Ni pozik nago.* (amul `-a`)
 
 | Taxawaay | Wolof |
 |---|---|

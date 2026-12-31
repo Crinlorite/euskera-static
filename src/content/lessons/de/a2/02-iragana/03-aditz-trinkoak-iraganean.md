@@ -136,7 +136,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | zuek | **zentozten** | ihr kamt |
 | haiek | **zetozen** | sie kamen |
 
-> *Lagunak Donostiatik **zetozen**.* — Die Freunde kamen aus San Sebastián.
+> *Lagunak Donostiatik **zetozen**.* — Die Freunde kamen aus Donostia.
 
 ## *Ibili* (umhergehen)
 

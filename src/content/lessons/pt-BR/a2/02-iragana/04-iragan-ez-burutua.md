@@ -157,7 +157,7 @@ Para dizer "estava fazendo" você usa a perífrase com **ari**:
 | Estava chovendo | *Euria **ari zuen*** |
 | O que você estava fazendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que no presente *ari naiz*, no passado *ari nintzen*. Serve para indicar que a ação estava **em andamento** em um momento específico. (*Euria ari du* → *euria ari zuen*.)
+> Assim como no presente *ari naiz*, no passado *ari nintzen*. Serve para indicar que a ação estava **em andamento** em um momento específico. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadores que pedem imperfeito
 
@@ -173,7 +173,7 @@ Estes marcadores levam a frase para o imperfeito/hábito:
 | Todo dia | *Egunero* |
 | Frequentemente | *Sarri* / *Askotan* |
 
-## Mini-texto comparativo
+## Minitexto comparativo
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ontem fui à casa de Irati, tomei um café e voltei ao meio-dia.
 >

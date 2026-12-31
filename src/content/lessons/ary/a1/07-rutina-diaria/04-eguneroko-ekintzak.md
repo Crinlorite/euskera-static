@@ -118,7 +118,7 @@ exercises:
 
 > جوج ملاحظات: من بعد *s, z, x, ts, tz, tx* حتى الأفعال اللي كتسالي بـ *-tu* كتاخد **-ten** (*ahaztu* → *ahazten*)؛ واللي ما كتساليش بـ *-tu/-du* ولا *-n* ولا *-i* كتزيد ليها **-tzen** وصافي (*atera* → *ateratzen*).
 
-> الفعل *jan* (كلا) **ما** كيوليش *janten*، كيولي *jaten* — الـ"n" اللي فالآخر كتطيح. نفس الشي مع *edan* → *edaten*، *egon* → *egoten*.
+> الفعل *jan* (كلا) **ما** كيوليش *janten*، كيولي *jaten* — الـ "n" اللي فالآخر كتطيح. نفس الشي مع *edan* → *edaten*، *egon* → *egoten*.
 
 ## أفعال الحياة اليومية
 
@@ -163,10 +163,10 @@ exercises:
 |---|---|
 | *egunero* | كل نهار / كاع النهارات |
 | *beti* | ديما |
-| *askotan* | بزاف د المرات |
+| *askotan* | بزاف ديال المرات |
 | *batzuetan* | شي مرات |
-| *normalean* | عادةً |
-| *gehienetan* | غالبًا |
+| *normalean* | عادة |
+| *gehienetan* | غالبا |
 | *gutxitan* | قليل فين |
 | *inoiz ez* | عمّر |
 | *astero* | كل سيمانة |
@@ -178,8 +178,8 @@ exercises:
 >
 > *Goizean kafea hartzen dut.* — فالصباح كنشرب القهوة.
 >
-> *Askotan lagunekin afaltzen dut.* — بزاف د المرات كنتعشّا مع صحابي.
+> *Askotan lagunekin afaltzen dut.* — بزاف ديال المرات كنتعشّا مع صحابي.
 >
 > *Batzuetan lo-kuluxka egiten dut bazkalostean.* — شي مرات كندير تعسيلة من بعد الغدا.
 
-> **ملاحظة:** *bazkalostean* = "من بعد الغدا" (حرفيًا: "ورا الماكلة"). الثقافة الباسكية عندها كلمات قصيرة لحوايج يومية بحال هاد النعسة الصغيرة — *lo-kuluxka* هي هادي بالضبط.
+> **ملاحظة:** *bazkalostean* = "من بعد الغدا" (حرفيا: "ورا الماكلة"). الثقافة الباسكية عندها كلمات قصيرة لحوايج يومية بحال هاد النعسة الصغيرة — *lo-kuluxka* هي هادي بالضبط.

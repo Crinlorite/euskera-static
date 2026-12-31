@@ -97,17 +97,17 @@ exercises:
     es: 못생겼다
 ---
 
-사람이나 사물의 **변치 않는** 특징(신체적, 일반적)을 묘사하고 싶을 때, 바스크어에서는 **Nolakoa da?**('어때?')라는 질문을 사용하고 **izan** 동사와 끝에 `-a`가 붙는 형용사로 대답합니다.
+사람이나 사물의 **변치 않는** 특징(신체적, 일반적)을 묘사하고 싶을 때, 바스크어에서는 **Nolakoa da?**('어떤 사람/것이야?')라는 질문을 사용하고 **izan** 동사와 끝에 `-a`가 붙는 형용사로 대답합니다.
 
 ## 질문
 
 | 바스크어 | 한국어 |
 |---|---|
 | *Nolakoa zara?* | 어떤 사람이야? (너에게) |
-| *Nolakoa da?* | 어떤 사람이야? (그/그녀에게) |
-| *Nolakoak dira?* | 어떤 사람들이야? (그들에게) |
+| *Nolakoa da?* | 어떤 사람이야? (그/그녀에 대해) |
+| *Nolakoak dira?* | 어떤 사람들이야? (그들에 대해) |
 
-> **Nolakoa** = 어때? (성질의 의미). **nola**('어떻게'라는 상태: *nola dago?* = (그/그녀는) 어때?/어떻게 지내?)와 혼동하지 마세요. *egon*과의 차이점은 4과에서 배우게 됩니다.
+> **Nolakoa** = 어떤? (성질의 의미). **nola**('어떻게'라는 상태: *nola dago?* = (그/그녀는) 어때?/어떻게 지내?)와 혼동하지 마세요. *egon*과의 차이점은 4과에서 배우게 됩니다.
 
 ## 구조: 주어 + 형용사 + izan
 
@@ -136,7 +136,7 @@ exercises:
 ## 사용 예시
 
 - *Nire ama altua eta argala da.* — 우리 엄마는 키가 크고 말랐어.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — 미켈의 형은 젊지만, 나는 나이가 많아.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Mikel의 형은 젊지만, 나는 나이가 많아.
 - *Etxe hau handia da; nire etxea txikia da.* — 이 집은 커. 우리 집은 작아.
 
 ## 부정과 강조

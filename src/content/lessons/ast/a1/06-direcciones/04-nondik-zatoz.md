@@ -143,7 +143,7 @@ Añádese al llugar d'orixe. El patrón adáutase según la terminación:
 - **Lanetik dator.** — Vien del trabayu.
 - **Eskolatik gatoz.** — Venimos de la escuela.
 - **Tabernatik datoz.** — Vienen del chigre.
-- **Bilbotik etorri da.** — Vino de Bilbao.
+- **Bilbotik etorri da.** — Vieno de Bilbao.
 - **Iruñetik Donostiara doa.** — Va de Pamplona a Donostia.
 
 ## NORA y NONDIK xuntos: nondik nora?
@@ -156,7 +156,7 @@ Ye mui frecuente combinar dambos nuna sola frase: **"d'ónde a ónde"**.
 
 La pregunta xeneral ye **Nondik nora?**: "¿d'ónde a ónde?".
 
-> **Mini-trucu:** les tres preguntes básiques del llugar son: ***Non?*** (tar), ***Nora?*** (dir), ***Nondik?*** (venir). Y los tres sufixos correspondientes son: **-an / -ra / -tik**. Casi tolo que digas sobre llugares entra nesti tríu.
+> **Mini-trucu:** les tres preguntes básiques del llugar son: ***Non?*** (tar), ***Nora?*** (dir), ***Nondik?*** (venir). Y los tres sufixos correspondientes son: **-an / -ra / -tik**. Cuasi tolo que digas sobre llugares entra nesti tríu.
 
 ## Tabla resume NON / NORA / NONDIK
 

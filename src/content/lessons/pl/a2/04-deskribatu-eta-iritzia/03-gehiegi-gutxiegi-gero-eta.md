@@ -95,7 +95,7 @@ Ta lekcja uzupełnia porównania o dwa kolejne elementy:
 
 Plus kilka przydatnych modyfikatorów do doprecyzowania (*pixka bat, askoz, dezente*).
 
-## Sufiks -**egi** — "zbyt"
+## Przyrostek -**egi** — „zbyt”
 
 Aby powiedzieć, że coś jest **nadmierne**, dodajesz **-egi** do przymiotnika (*handiegi da* = *handiegia da*; *beroegi dago*):
 
@@ -134,7 +134,7 @@ Jako niezależne przysłówki:
 
 ## Stopniowanie progresywne: *gero eta + -ago*
 
-Dla "**coraz bardziej X**" lub "**coraz mniej X**", język baskijski używa bardzo wyrazistej formuły:
+Dla „**coraz bardziej X**” lub „**coraz mniej X**” język baskijski używa bardzo wyrazistej formuły:
 
 > **gero eta + przymiotnik/przysłówek-ago(a)**
 
@@ -157,7 +157,7 @@ Dla "**coraz bardziej X**" lub "**coraz mniej X**", język baskijski używa bard
 
 > **Sztuczka mnemotechniczna:** *gero eta* dosłownie „potem i” — idea to „potem, i potem, i potem więcej...”. To baskijski sposób wyrażania progresji.
 
-## *Hain* — "tak" (z przeczeniem lub bez)
+## *Hain* — „tak” (z przeczeniem lub bez)
 
 | Polski | Baskijski |
 |---|---|
@@ -177,7 +177,7 @@ Do doprecyzowania porównań:
 |---|---|---|
 | Trochę | *pixka bat* | *Pixka bat handiagoa* (trochę większy) |
 | Nieco / trochę | *zerbait / zertxobait* | *Zertxobait txikiagoa* (nieco mniejszy) |
-| Całkiem / sporo | *dezente* | *Dezente hobea* (całkiem lepszy) |
+| Całkiem / sporo | *dezente* | *Dezente hobea* (sporo lepszy) |
 | Dużo / o wiele | *askoz* | *Askoz hobea* (o wiele lepszy) |
 | O wiele / znacznie | *askoz ere* | *Askoz ere hobea* (o wiele lepszy) |
 
@@ -187,16 +187,16 @@ Do doprecyzowania porównań:
 
 ## *Hain... ezen* (rejestr wysoki) / *hainbeste...*
 
-Poza ścisłym poziomem A2, warto rozpoznać:
+Poza ścisłym poziomem A2 warto rozpoznać:
 
 - *Hain* + przymiotnik + *non/ezen* — tak... że: *Hain pozik zegoen, non kantatzen hasi zen* (był tak zadowolony, że zaczął śpiewać).
 - *Hainbeste* — tyle (ilość emfatyczna): *Hainbeste lan dago!*
 
-## Mini-tekst
+## Minitekst
 
 > *Garazi sukaldari ona da, baina kafea **beroegi** ipintzen du beti. Lehengo egunean **hain bero** zegoen, ezen ezin nuen edan! Eta hori ez da dena: pintxo bakoitzean olio **gehiegi** botatzen du. **Pixka bat gutxiago** beharko luke. Hala ere, hura **gero eta hobea** da: orain dela urtebete askoz **okerragoa** zen.*
 
-## Mini-dialog
+## Minidialog
 
 > *— Olatz, etxe berri hori zer moduz?*
 >

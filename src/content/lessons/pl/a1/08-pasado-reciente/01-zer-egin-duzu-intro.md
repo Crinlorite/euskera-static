@@ -86,32 +86,32 @@ exercises:
   - { eu: 'Ikusi dut', es: 'zobaczyłem/zobaczyłam' }
 ---
 
-W języku baskijskim, aby opowiedzieć o tym, co zrobiłeś niedawno — zwłaszcza dzisiaj — używa się **orainaldi burutua** (dosłownie "teraźniejszy dokonany"), który odpowiada polskiemu *zjadłem / poszedłem*. Jest to tak zwany **czas przeszły niedawny**.
+W języku baskijskim, aby opowiedzieć o tym, co się niedawno zrobiło — zwłaszcza dzisiaj — używa się **orainaldi burutua** (dosłownie "teraźniejszy dokonany"), który odpowiada polskiemu *zjadłem/zjadłam, poszedłem/poszłam*. Jest to tak zwany **czas przeszły niedawny**.
 
 ## Formuła jest bardzo prosta
 
 > **Imiesłów + czasownik posiłkowy (izan lub ukan)**
 
-Porównując z aspektem habitualnym, który poznałeś w poprzednim rozdziale, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
+Porównując z aspektem habitualnym, znanym z poprzedniego rozdziału, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
 
 | Czynności powtarzalne | Czas przeszły niedawny | Polski |
 |---|---|---|
-| *gosaltzen dut* | **gosaldu dut** | jem śniadanie → zjadłem śniadanie |
-| *jaten dut* | **jan dut** | jem → zjadłem |
-| *joaten naiz* | **joan naiz** | idę → poszedłem |
-| *etortzen naiz* | **etorri naiz** | przychodzę → przyszedłem |
-| *ikusten dut* | **ikusi dut** | widzę → zobaczyłem |
+| *gosaltzen dut* | **gosaldu dut** | jem śniadanie → zjadłem/zjadłam śniadanie |
+| *jaten dut* | **jan dut** | jem → zjadłem/zjadłam |
+| *joaten naiz* | **joan naiz** | chodzę → poszedłem/poszłam |
+| *etortzen naiz* | **etorri naiz** | przychodzę → przyszedłem/przyszłam |
+| *ikusten dut* | **ikusi dut** | widzę → zobaczyłem/zobaczyłam |
 
-> **To ta sama różnica, co w języku polskim** między czasem teraźniejszym dla czynności powtarzalnych a czasem przeszłym dokonanym:
+> **To ta sama różnica co w języku polskim** między czasem teraźniejszym dla czynności powtarzalnych a czasem przeszłym dokonanym:
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Codziennie chodzę do euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Dziś rano poszedłem do euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — Dziś rano poszedłem/poszłam do euskaltegi.
 
 ## Najbardziej naturalne pytanie
 
 > *— **Zer egin duzu gaur?*** — Co dzisiaj zrobiłeś?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Pracowałem, a potem poszedłem do kina.
+> *— Lan egin dut, eta gero zinera joan naiz.* — Pracowałem/Pracowałam, a potem poszedłem/poszłam do kina.
 
 Zwróć uwagę na dwie formy: **lan egin dut** (z *dut*, ponieważ "pracować" w języku baskijskim wymaga dopełnienia) i **joan naiz** (z *naiz*, ponieważ "iść" nie wymaga dopełnienia).
 
@@ -121,9 +121,9 @@ Zwróć uwagę na dwie formy: **lan egin dut** (z *dut*, ponieważ "pracować" w
 
 | Zaimek | Czasownik posiłkowy | Przykład |
 |---|---|---|
-| ni (ja) | naiz | *joan **naiz*** (poszedłem) |
-| zu (ty) | zara | *etorri **zara*** (przyszedłeś) |
-| hura (on/ona) | da | *esnatu **da*** (obudził się) |
+| ni (ja) | naiz | *joan **naiz*** (poszedłem/poszłam) |
+| zu (ty) | zara | *etorri **zara*** (przyszedłeś/przyszłaś) |
+| hura (on/ona) | da | *esnatu **da*** (obudził/obudziła się) |
 | gu (my) | gara | *joan **gara*** (poszliśmy) |
 | zuek (wy) | zarete | *etorri **zarete*** (przyszliście) |
 | haiek (oni/one) | dira | *joan **dira*** (poszli) |
@@ -132,14 +132,14 @@ Zwróć uwagę na dwie formy: **lan egin dut** (z *dut*, ponieważ "pracować" w
 
 | Zaimek | Czasownik posiłkowy | Przykład |
 |---|---|---|
-| nik (ja) | dut | *jan **dut*** (zjadłem) |
-| zuk (ty) | duzu | *ikusi **duzu*** (zobaczyłeś) |
-| hark (on/ona) | du | *erosi **du*** (kupił) |
+| nik (ja) | dut | *jan **dut*** (zjadłem/zjadłam) |
+| zuk (ty) | duzu | *ikusi **duzu*** (zobaczyłeś/zobaczyłaś) |
+| hark (on/ona) | du | *erosi **du*** (kupił/kupiła) |
 | guk (my) | dugu | *egin **dugu*** (zrobiliśmy) |
 | zuek (wy) | duzue | *jan **duzue*** (zjedliście) |
 | haiek (oni/one) | dute | *ikusi **dute*** (zobaczyli) |
 
-## Mini-rozmowa
+## Minirozmowa
 
 > *— Kaixo, Maialen! Zer moduz?*
 >

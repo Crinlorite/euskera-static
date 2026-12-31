@@ -111,7 +111,7 @@ exercises:
 | zuek | *joaten* **zineten** | 너희는 가곤 했다 |
 | haiek | *joaten* **ziren** | 그들은 가곤 했다 |
 
-> *Garai hartan Donostian **bizi nintzen**.* — 그 시절에 저는 산 세바스티안에 살았습니다.
+> *Garai hartan Donostian **bizi nintzen**.* — 그 시절에 저는 도노스티아에 살았습니다.
 >
 > 주의: *bizi*는 *-tzen* 없이 씁니다(*bizi naiz* → *bizi nintzen*, 살고 있었다). "~였다"는 그냥 *nintzen*입니다(*irakasle nintzen*, 선생님이었다).
 

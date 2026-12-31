@@ -97,7 +97,7 @@ exercises:
     es: farmacia
 ---
 
-Nivelul A2 îți deschide ușa pentru a vorbi despre cum te simți fizic: când ești bolnav, ce te doare și ce ți-a prescris medicul. Structura de bază pe care o cunoști deja de la A1 (*mina daukat*) se extinde cu vocabular specific, personal sanitar și dialoguri de la cabinet.
+Nivelul A2 îți deschide ușa pentru a vorbi despre cum te simți fizic: când ți-e rău, ce te doare și ce ți-a prescris medicul. Structura de bază pe care o cunoști deja de la A1 (*mina daukat*) se extinde cu vocabular specific, personal sanitar și dialoguri de la cabinet.
 
 ## Cum să spui "sunt bolnav"
 
@@ -118,7 +118,7 @@ Ca la A1, simptomele se construiesc cu *eduki* (a avea):
 |---|---|
 | Am febră | *Sukarra **daukat*** |
 | Am tuse | *Eztula **daukat*** |
-| Am răceală | *Katarroa **daukat*** |
+| Am o răceală | *Katarroa **daukat*** |
 | Am gripă | *Gripea **daukat*** |
 | Sunt amețit/ă | *Zorabiatuta nago* |
 | Am greață | *Goragalea **daukat*** |
@@ -178,4 +178,4 @@ O altă formă foarte frecventă, mai ales când ceva te doare "chiar acum":
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Notă culturală:** în Țara Bascilor, *"botikaria"* (farmacistul/a) continuă să fie, în multe sate mici, prima opțiune pentru probleme minore: răceli, înțepături, amețeli. Farmacia funcționează ca un filtru înainte de medicul de familie.
+> **Notă culturală:** în Țara Bascilor, *"botikaria"* (farmacist/ă) continuă să fie, în multe sate mici, prima opțiune pentru probleme minore: răceli, înțepături, amețeli. Farmacia funcționează ca un filtru înainte de medicul de familie.

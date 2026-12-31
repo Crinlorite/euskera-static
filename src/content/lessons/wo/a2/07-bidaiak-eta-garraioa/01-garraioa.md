@@ -95,7 +95,7 @@ Unite bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi
 | Bus bi | *autobusa* | *autobusez* |
 | Awiyoŋ bi | *hegazkina* | *hegazkinez* |
 | Gaal gi | *itsasontzia* | *itsasontziz* |
-| Wotoor bi | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Wotoor bi | *autoa* (ñàkkar: *kotxea*) | *autoz* |
 | Welo bi | *bizikleta* | *bizikletaz* |
 | Ci tànk | — | *oinez* |
 
@@ -133,4 +133,4 @@ Unite bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Kàddu:** ci Euskal Herria, tren bu jege bi, bu ñu xamoon, mooy *topoa* (rab wu suuf bi, ci diggante Donostia ak Hendaia, ndax dem na ci suuf) te *Euskotren* mooy dajale tefes gi. Bu nga dégg *«topoa hartuko dugu»*, xam nga: tren bu wert bu ndaw bi.
+> **Kàddu:** ci Euskal Herria, tren bu jege bi, bu ñu xamoon, mooy *topoa* (rab wu suuf bi, ci diggante Donostia ak Hendaia, ndax dafay dem ci suuf) te *Euskotren* mooy dajale tefes gi. Bu nga dégg *«topoa hartuko dugu»*, xam nga: tren bu wert bu ndaw bi.

@@ -120,7 +120,7 @@ Em Euskal Herria **a gorjeta não é obrigatória**. O habitual:
 ## Despedir-se
 
 - **Eskerrik asko, oso goxo zegoen!** — Muito obrigado, estava muito bom!
-- **Zuri! Agur!** — A você! Tchau!
+- **Zuri! Agur!** — Eu que agradeço! Tchau!
 - **Hurrengora arte!** — Até a próxima!
 
 ## Minissequência completa

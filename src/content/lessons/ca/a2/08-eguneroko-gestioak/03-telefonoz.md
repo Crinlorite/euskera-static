@@ -143,6 +143,6 @@ Fixa-t'hi: *esan behar diot* (li he de dir), *esango diot* (li diré), *deitzeko
 
 ## El contestador / la locució
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Hola! Ara no puc agafar el telèfon. Deixa un missatge després del senyal i et trucaré tan aviat com pugui. Gràcies!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Hola! Ara no puc agafar el telèfon. Deixa un missatge després del senyal i et trucaré com més aviat millor. Gràcies!
 
-*Lehenbailehen* = tan aviat com pugui. Paraula elegant que apuja el teu nivell percebut dos punts. 😄
+*Lehenbailehen* = com més aviat millor. Paraula elegant que apuja el teu nivell percebut dos punts. 😄

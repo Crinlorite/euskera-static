@@ -52,7 +52,7 @@ exercises:
   - { eu: 'Egoitz naiz', es: 'Sò Egoitz' }
 ---
 
-I a dues manères igualment corrèctes de demandar eth nòm:
+I a dues manères igualment corrèctes de demanar eth nòm:
 
 - **Zein da zure izena?** — "Quin ei eth tòn nòm?"
 - **Zure izena zein da?** — er orde des paraules pòt variar; totes dues son naturaus.
@@ -69,6 +69,6 @@ I a dues manères igualment corrèctes de demandar eth nòm:
 As dues opcions, igualment valides:
 
 1. **Nire izena Egoitz da.** — "Eth mèn nòm ei Egoitz."
-2. **Egoitz naiz.** — "Sò Egoitz." (eth patron dera leccion anteriora)
+2. **Egoitz naiz.** — "Sò Egoitz." (eth patron dera leçon anteriora)
 
-> Es possessius basics son *nire* (mèn), *zure* (tòn), *bere* (sòn). Es veiràs fòrça còps mès endauant — comença a familiarizar-te damb eri ja.
+> Es possessius basics son *nire* (mèn), *zure* (tòn), *bere* (sòn). Les veiràs fòrça còps mès endeuant — comença a familiarizar-te damb eri ja.

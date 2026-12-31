@@ -106,7 +106,7 @@ Tutaj pojawia się pierwsza forma czasownika **ukan** (mieć), którą dokładni
 ## Typowe zdania przy przedstawianiu się
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Mam dużą rodzinę: dwóch braci i jedną siostrę.
-- *Seme bakarra / alaba bakarra naiz.* — Jestem jedynakiem.
+- *Seme bakarra / alaba bakarra naiz.* — Jestem jedynakiem/jedynaczką.
 - *Zure familia handia da?* — Czy twoja rodzina jest duża?
 
 ## Wiek

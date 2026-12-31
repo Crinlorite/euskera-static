@@ -162,6 +162,6 @@ A estrutura comum: **verbo + -t(z)eko + substantivo (asmoa/gogoa)**. Com o que v
 >
 > *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
-## Mini-texto: meus planos
+## Minitexto: meus planos
 
 > *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut — afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*

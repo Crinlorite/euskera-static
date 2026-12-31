@@ -157,4 +157,4 @@ Pentru a descrie ce face cineva în mod obișnuit, recapitulează tiparul **`-te
 - *Eguerdian **etxean bazkaltzen du**.* — La prânz mănâncă acasă.
 - *Arratsaldean **kirola egiten du**.* — După-amiaza face sport.
 
-> Pentru A1 îți sunt suficiente fraze izolate; nu este nevoie să înlănțui activitățile întregii zile. Dacă poți spune trei lucruri clare despre un vecin, deja îl prezinți bine.
+> Pentru A1 îți sunt suficiente propoziții izolate; nu este nevoie să înlănțui activitățile întregii zile. Dacă poți spune trei lucruri clare despre un vecin, deja îl prezinți bine.

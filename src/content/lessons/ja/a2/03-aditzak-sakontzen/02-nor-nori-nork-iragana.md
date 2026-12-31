@@ -83,7 +83,7 @@ NOR-NORI-NORKの過去形は、現在形と同じロジックに従いますが�
 
 ## 形式
 
-> **partizipioa + NORK + i + NORI + n**（語末）— 過去では行為者が前に来ます：*n-i-zu-n*（私が君に）、*zen-i-da-n*（君が私に）、*z-i-da-n*（彼が私に）、*gen-i-o-n*（私たちが彼に）、*z-i-o-te-n*（彼らが彼に）
+> **partizipioa + NORK + i + NORI + n**（語末）— 過去では行為者が前に来ます：*n-i-zu-n*（私があなたに）、*zen-i-da-n*（あなたが私に）、*z-i-da-n*（彼が私に）、*gen-i-o-n*（私たちが彼に）、*z-i-o-te-n*（彼らが彼に）
 
 現在形と比較すると、変化するのは次の点です：
 
@@ -135,7 +135,7 @@ NOR-NORI-NORKの過去形は、現在形と同じロジックに従いますが�
 
 | 日本語 | バスク語 |
 |---|---|
-| 先週、君にそれを言ったよ | *Esan **nizun** joan den astean* |
+| 先週、あなたにそれを言ったよ | *Esan **nizun** joan den astean* |
 | 彼/彼女に鍵を渡した | *Giltzak eman **nizkion*** |
 | 祖母がそれをプレゼントしてくれた | *Amonak oparitu **zidan*** |
 | 先生が私たちにそれを教えてくれた | *Irakasleak erakutsi **zigun*** |

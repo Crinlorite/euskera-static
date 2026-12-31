@@ -94,7 +94,7 @@ exercises:
     es: anul viitor
 ---
 
-Pentru a vorbi despre planuri, trebuie să stăpânești indicatorii temporali. Iată-i pe cei de pe axa trecut-prezent-viitor și pe cei mai folosiți pentru viitorul apropiat.
+Pentru a vorbi despre planuri, trebuie să stăpânești marcatorii temporali. Iată-i pe cei de pe axa trecut-prezent-viitor și pe cei mai folosiți pentru viitorul apropiat.
 
 ## Axa de bază
 
@@ -129,19 +129,19 @@ Pentru „săptămâna aceasta”, „weekendul acesta”:
 - *asteburu honetan* — în acest weekend
 - *hilabete honetan* — luna aceasta
 
-## Alți indicatori cheie
+## Alți marcatori cheie
 
 | Bască | Română |
 |---|---|
 | *orain* | acum |
-| *gero* | apoi, după |
+| *gero* | apoi, după aceea |
 | *lehen* | înainte |
-| *gaur goizean* | azi dimineață |
+| *gaur goizean* | azi-dimineață |
 | *gaur arratsaldean* | azi după-amiază |
 | *gaur gauean* | diseară |
-| *bihar goizean* | mâine dimineață |
+| *bihar goizean* | mâine-dimineață |
 
-> *Goiza* = dimineață (parte a zilei). *Bihar* = mâine (ziua următoare). Sunt două cuvinte diferite, nu le confunda!
+> *Goiza* = dimineață (parte a zilei). *Bihar* = mâine (ziua următoare). Sunt două cuvinte diferite, la fel ca în română.
 
 ## Cum să pui întrebări despre timp
 
@@ -156,4 +156,4 @@ Pentru „săptămâna aceasta”, „weekendul acesta”:
 - *Datorren astean lan asko izango dut.* — Săptămâna viitoare voi avea mult de lucru.
 - *Asteburu honetan ez dut planik.* — În acest weekend nu am niciun plan.
 
-> **Notă culturală:** în bască „dimineață” ca moment al zilei este *goiza* și „mâine” ca ziua următoare este *bihar*. Expresia *bihar goizean* („mâine dimineață”) le combină pe amândouă. În primele conversații este foarte frecvent să greșești această nuanță, așa că este bine să o fixezi de la început.
+> **Notă culturală:** în bască „dimineață” ca moment al zilei este *goiza* și „mâine” ca ziua următoare este *bihar*. Expresia *bihar goizean* („mâine-dimineață”) le combină pe amândouă. Vorbitorii de spaniolă le încurcă des la început, pentru că spaniola are un singur cuvânt pentru amândouă; ție îți va fi mai ușor.

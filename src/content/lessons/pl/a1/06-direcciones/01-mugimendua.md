@@ -113,7 +113,7 @@ exercises:
     es: schodzić
 ---
 
-Trzy podstawowe czasowniki będą pojawiać się cały czas: **joan** (iść), **etorri** (przychodzić) i **ibili** (chodzić, "poruszać się z miejsca na miejsce"). Wszystkie trzy mają formy **syntetyczne** (bez czasownika posiłkowego), które są bardzo często używane w czasie teraźniejszym — i warto nauczyć się ich jako całości.
+Trzy podstawowe czasowniki będą pojawiać się cały czas: **joan** (iść), **etorri** (przychodzić) i **ibili** (chodzić, „poruszać się z miejsca na miejsce”). Wszystkie trzy mają formy **syntetyczne** (bez czasownika posiłkowego), które są bardzo często używane w czasie teraźniejszym — i warto nauczyć się ich jako całości.
 
 ## Joan — iść
 

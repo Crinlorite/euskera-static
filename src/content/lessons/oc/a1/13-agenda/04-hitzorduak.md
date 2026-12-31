@@ -98,7 +98,7 @@ exercises:
     es: mos trobaram
 ---
 
-Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leccion t'ensenhe a parlar-ne: auer un rendètz-vos, quedar damb quauquarrés, díder se ès liure.
+Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leçon t'ensenhe a parlar-ne: auer un rendètz-vos, quedar damb quauquarrés, díder se ès liure.
 
 ## Vocabulari clau
 
@@ -107,7 +107,7 @@ Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leccion t'ensenhe a
 | *hitzordua* | rendètz-vos (acòrd d'ora damb quauquarrés) |
 | *bilera* | reünion |
 | *osasun-azterketa* | revision medica |
-| *medikua* | eth metge |
+| *medikua* | eth mètge |
 | *dentista* | dentista |
 | *kontsulta* | consulta |
 
@@ -116,7 +116,7 @@ Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leccion t'ensenhe a
 Entà "è X" s'emplegue eth vèrb *ukan* (`dut, du, dugu, ...`):
 
 - **Bilera dut.** — È reünion.
-- **Hitzordua dut medikuarekin.** — È un rendètz-vos damb eth metge.
+- **Hitzordua dut medikuarekin.** — È un rendètz-vos damb eth mètge.
 - **Osasun-azterketa du semearekin.** — A ua revision medica damb eth sòn hilh.
 
 > Se vòs especificar era ora, simplament l'ahiges ath començament o ath finau: *Bostetan bilera dut* / *Bilera dut bostetan*.
@@ -130,7 +130,7 @@ Entà "è X" s'emplegue eth vèrb *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | È quedat damb Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedarè damb Egoitz |
 
-> Eth sufix `-ekin` se pegue ath nòm. S'acabe en consonanta s'ahig *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. S'acabe en vocau s'ahig *-rekin*: *Garazirekin, Anerekin*.
+> Eth sufixe `-ekin` se pegue ath nòm. S'acabe en consonanta s'ahig *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. S'acabe en vocau s'ahig *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar era ora
 
@@ -156,7 +156,7 @@ Frases tipiques entà concretar:
 ## Èster liure / ocupat
 
 - **Libre nago.** — Sò liure.
-- **Ordu hori libre dut.** — È aguesta ora liura.
+- **Ordu hori libre dut.** — È aquera ora liura.
 - **Lanpetuta nago.** — Sò ocupat/ada.
 - **Gauza asko egin behar ditut.** — È fòrça causes a hèr.
 
@@ -174,10 +174,10 @@ Frases tipiques entà concretar:
 
 ## Dar excuses damb `-(e)lako`
 
-Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufix **-(e)lako** (perque), que s'apegue ath vèrb conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
+Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufixe **-(e)lako** (perque), que s'apegue ath vèrb conjugat (*dut* → *dudalako*, *nago* → *nagoelako*):
 
 - *Ezin dut, lan egin behar duda**lako**.* — Non pòdi, **perque** è de trabalhar.
 - *Ezin dut, gaixorik nago**elako**.* — Non pòdi, **perque** sò malaut.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Non pòdi, **perque** è d'èster damb era mia mair.
 
-> **Nòta culturau:** en *euskaltegis* e contèxtes formali se resèrve *hitzordua* entà rendètz-vos concrèts (metge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.
+> **Nòta culturau:** en *euskaltegis* e contèxtes formali se resèrve *hitzordua* entà rendètz-vos concrèts (mètge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.

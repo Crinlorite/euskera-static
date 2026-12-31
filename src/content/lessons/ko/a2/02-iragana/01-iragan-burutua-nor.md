@@ -94,7 +94,7 @@ exercises:
 
 A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니다. A2에서는 결정적인 단계인 **완료 과거**(*iragan burutua*)를 배웁니다. 이것은 종결되었거나 시간상으로 먼 사건을 서술할 때 사용하는 "~였다 / ~에 있었다 / 했다 / 말했다"와 같은 의미입니다.
 
-이번 첫 번째 강의에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: <em>nintzen, zinen, zen…</em>은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
+이번 첫 번째 과에서는 NOR 동사, 즉 **izan**과 **egon**의 과거형에 초점을 맞춥니다. 주의: <em>nintzen, zinen, zen…</em>은 NOR 동사의 완료 과거를 만드는 조동사이기도 합니다. **분사 + nintzen** (*joan nintzen* = 갔다, *etorri zen* = 왔다, *egon ginen* = 있었다).
 
 ## *izan* (~이다)의 과거형
 
@@ -144,7 +144,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 | 지난달 | *Joan den hilean* |
 | 작년 | *Joan den urtean* / *Iaz* |
 | 2년 전 | *Duela bi urte* |
-| 오래 전 | *Aspaldi* / *Duela urte asko* |
+| 오래전 | *Aspaldi* / *Duela urte asko* |
 | 그때 | *Orduan* |
 | 2010년에 | *2010ean* |
 
@@ -174,4 +174,4 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 > *Duela hamar urte Anboto Bartzelonan **bizi zen**. Han ikaslea **zen** eta unibertsitateko logelan **zegoen**. Pozik **zegoen** baina urruti **zegoen** familiatik. Asteburuero telefonoz hitz egiten zuen amarekin.*
 
-> **참고:** 이 단락에는 *zen* (였다), *zegoen* (있었다) 및 다음 강의에서 배울 다른 형태들이 함께 사용됩니다. 이것이 바로 서술을 위해 과거형들을 엮어 나가는 2단원의 핵심입니다.
+> **참고:** 이 단락에는 *zen* (였다), *zegoen* (있었다) 및 다음 과에서 배울 다른 형태들이 함께 사용됩니다. 이것이 바로 서술을 위해 과거형들을 엮어 나가는 2단원의 핵심입니다.

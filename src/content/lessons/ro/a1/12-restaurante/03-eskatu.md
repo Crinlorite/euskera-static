@@ -78,9 +78,9 @@ exercises:
 
 Această lecție reunește formulele pentru a comanda la masă: cum să structurezi felurile (*lehen/bigarren/postrea*), cum să spui „pentru mine” și cum să îți exprimi preferințele.
 
-## Întrebarea chelnerului
+## Întrebarea ospătarului
 
-Chelnerul va începe cu una dintre acestea:
+Ospătarul va începe cu una dintre acestea:
 
 - **Zer nahi duzu(e)?** — Ce doriți?
 - **Zer hartuko duzu(e)?** — Ce veți lua?

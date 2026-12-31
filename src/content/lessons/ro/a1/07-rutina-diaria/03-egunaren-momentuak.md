@@ -120,7 +120,7 @@ Părțile zilei în limba bască funcționează cu două sufixe cheie: **`-(e)an
 | *eguerdia* | amiaza |
 | *arratsaldea* | după-amiaza |
 | *iluntzea* | înserarea |
-| *gaua* | noaptea |
+| *gaua* | seara / noaptea |
 
 ## „Dimineața / după-amiaza” — locativul `-(e)an`
 
@@ -132,7 +132,7 @@ Pentru a spune când (în ce moment al zilei) se întâmplă ceva, adaugă **-(e
 | la amiază | **eguerdian** |
 | după-amiaza | **arratsaldean** |
 | la înserat | **iluntzean** |
-| noaptea | **gauean** |
+| seara / noaptea | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Dimineața beau cafea.
 >
@@ -166,14 +166,14 @@ Aceștia îți vor apărea în fiecare zi:
 | *bihar* | mâine (ziua următoare) |
 | *etzi* | poimâine |
 | *orain* | acum |
-| *gero* | apoi, după |
+| *gero* | apoi, după aceea |
 | *lehen* | înainte |
 
 > Atenție: ai grijă cu **bihar** (ziua următoare, „mâine”) și **goiza** (partea zilei, „dimineața”). Sunt două cuvinte diferite, ca „mâine” și „dimineață” în română.
 
 ## Combinând totul
 
-> *Bihar goizean lanera joango naiz.* — Mâine dimineață voi merge la muncă.
+> *Bihar goizean lanera joango naiz.* — Mâine-dimineață voi merge la muncă.
 >
 > *Atzo arratsaldean zinemara joan ginen.* — Ieri după-amiază am fost la film.
 >

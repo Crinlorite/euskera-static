@@ -122,10 +122,10 @@ exercises:
 
 | partizipioa كيسالي بـ… | اللاحقة | أمثلة |
 |---|---|---|
-| **-n** | **-go** (الـn كتبقى) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
+| **-n** | **-go** (الـ n كتبقى) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | حرف علة ولا حرف آخر (الباقي) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **ملاحظة على اللهجات:** فنافارا وإيبارالدي غادي تسمع *eginen, joanen* (-en بلاصت -go). وحتى هي batua صحيحة (القاعدة 85 ديال Euskaltzaindia)؛ فهاد الكورس كنستعملو **-go**، الشكل اللي منتشر كتر.
+> **ملاحظة على اللهجات:** فنافارا وإيبارالدي غادي تسمع *eginen, joanen* (-en بلاصة -go). وحتى هي batua صحيحة (القاعدة 85 ديال Euskaltzaindia)؛ فهاد الكورس كنستعملو **-go**، الشكل اللي منتشر كثر.
 
 ## التلاتة الكبار: izan، ukan، egon
 
@@ -145,7 +145,7 @@ exercises:
 >
 > *Ez kezkatu, garaiz **helduko gara**.* — ما تخافش، غادي نوصلو فالوقت.
 >
-> *Noiz **esango diozu** egia?* — إمتا غادي تقول ليه الحقيقة؟
+> *Noiz **esango diozu** egia?* — إمتى غادي تقول ليه الحقيقة؟
 
 ## حوار
 

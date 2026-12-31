@@ -94,14 +94,14 @@ exercises:
     es: at mi di ñëw
 ---
 
-Ngir wax ci plan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase-prezan-futir, ak yi gën a bare ci futir bu jege.
+Ngir wax ci plaan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase-prezan-futir, ak yi gën a bare ci futir bu jege.
 
 ## Yoon bu ñu miin bi
 
 | Euskera | Wolof |
 |---|---|
 | *atzo* | démb |
-| *gaur* | téy |
+| *gaur* | tey |
 | *bihar* | ëllëg |
 | *etzi* | gannaaw ëllëg |
 | *etzidamu* | gannaaw gannaaw ëllëg (deesu ko faral) |
@@ -119,7 +119,7 @@ Ngir wax "ayubés bi di ñëw", "weer wi di ñëw" dees na jëfandikoo **datorre
 | *datorren hilean* | weer wi di ñëw |
 | *datorren urtean* | at mi di ñëw |
 
-`Datorren` maanaam mooy "bi di ñëw". Melo la bu jëf wi *etorri* (ñëw) di jël. Li am solo mooy jàng ko ni benn anam.
+`Datorren` maanaam mooy "bi di ñëw". Melo la bu jëf bi *etorri* (ñëw) di jël. Li am solo mooy jàng ko ni benn anam.
 
 ## "Bii" — `hau` / `honetan`
 
@@ -136,9 +136,9 @@ Ngir "ayubés bii", "wikën bii":
 | *orain* | léegi |
 | *gero* | gannaaw loolu, ci kanam |
 | *lehen* | bu njëkk |
-| *gaur goizean* | téy ci suba |
-| *gaur arratsaldean* | téy ci ngoon |
-| *gaur gauean* | téy ci guddi |
+| *gaur goizean* | tey ci suba |
+| *gaur arratsaldean* | tey ci ngoon |
+| *gaur gauean* | tey ci guddi |
 | *bihar goizean* | ëllëg ci suba |
 
 > *Goiza* = suba (xaaj bu bés bi). *Bihar* = ëllëg (bés bi ci topp). Ñaari baat yu wuute lañu, bul leen jaxasoo!
@@ -154,6 +154,6 @@ Ngir "ayubés bii", "wikën bii":
 - *Bihar mendira joango naiz.* — Ëllëg dinaa dem tund.
 - *Etzi euskara klasea dut.* — Gannaaw ëllëg am naa njàngu euskera.
 - *Datorren astean lan asko izango dut.* — Ayubés bi di ñëw dinaa am liggéey lu bare.
-- *Asteburu honetan ez dut planik.* — Wikën bii amuma plan.
+- *Asteburu honetan ez dut planik.* — Wikën bii amuma plaan.
 
 > **Kàddu ci aada:** ci euskera "suba" ni xaaj bu bés bi mooy *goiza*, te "ëllëg" ni bés bi ci topp mooy *bihar*. Kàddu gi *bihar goizean* ("ëllëg ci suba") boole na ñaar yi. Ci waxtaan yu njëkk, lu bare la ñu juum ci anam bii, moo tax baax na nga ko denc dale ndoorte.

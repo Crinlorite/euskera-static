@@ -84,7 +84,7 @@ El camareru va empezar con dalguna d'estes:
 
 - **Zer nahi duzu(e)?** — ¿Qué quies/queréis?
 - **Zer hartuko duzu(e)?** — ¿Qué vas/vais tomar?
-- **Pentsatu duzu(e)?** — ¿Tiéneslo/Tenéislo pensao yá?
+- **Pentsatu duzu(e)?** — ¿Pensástilo/Pensástislo yá?
 
 ## Estructurar el pidíu
 

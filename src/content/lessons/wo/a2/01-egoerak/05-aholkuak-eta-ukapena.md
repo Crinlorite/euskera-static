@@ -132,7 +132,7 @@ Ci A2, ñaari kàddu yu war a denc ni benn:
 | Wolof | Euskera |
 |---|---|
 | Li gën mooy nga noppaliku | *Hobe duzu **deskantsatzea*** |
-| Li gën mooy nga dem bu jëkk | *Hobe duzu goiz **joatea*** |
+| Li gën mooy nga dem teel | *Hobe duzu goiz **joatea*** |
 | Li gën mooy nga bañ a lekk lu bare | *Hobe duzu hainbeste **ez jatea*** |
 
 Lu gën a sori: **hobe litzateke** + *-tzea* — "moo doon gën".
@@ -152,7 +152,7 @@ Lu gën a sori: **hobe litzateke** + *-tzea* — "moo doon gën".
 - *Saiatu + -tzen* — Jéem…
 - *Onena da + -tzea* — Li gën a baax mooy…
 
-> *Onena da goizean goiz altxatzea.* — Li gën a baax mooy jóg bu jëkk ci suba.
+> *Onena da goizean goiz altxatzea.* — Li gën a baax mooy jóg teel ci suba.
 
 ## Naka nga jox digal yu toftaliku
 

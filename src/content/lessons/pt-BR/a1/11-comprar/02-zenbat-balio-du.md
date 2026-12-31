@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Hemen daukazu kanbioa', es: 'Aqui está o troco' }
 ---
 
-Para fazer compras, é preciso saber perguntar o preço e entender a resposta. Em basco, há duas perguntas básicas, dependendo se você está olhando um produto no balcão ou se já quer pagar.
+Para fazer compras, é preciso saber perguntar o preço e entender a resposta. Em basco, há duas perguntas básicas, dependendo de se você está olhando um produto no balcão ou se já quer pagar.
 
 ## As duas perguntas-chave
 
@@ -105,7 +105,7 @@ Existem duas estruturas frequentes:
 - **Kiloa X eurotan dago** — O quilo está a X euros.
    - *Kiloa hamar eurotan dago.* → O quilo está a 10 euros.
 
-> *Eurotan* é "em euros" (inesivo); também se diz *euroan*: *Kiloa hamar euroan dago*. Na fala do dia a dia, também é muito comum ouvir simplesmente "*Hamar euro*" sem verbo, assim como em português.
+> *Eurotan* é "em euros" (inessivo); também se diz *euroan*: *Kiloa hamar euroan dago*. Na fala do dia a dia, também é muito comum ouvir simplesmente "*Hamar euro*" sem verbo, assim como em português.
 
 ## Se você achar caro ou barato
 

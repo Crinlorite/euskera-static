@@ -123,7 +123,7 @@ Segue o mesmo modelo pero coa túa información real. Revisa estas dúas cousas 
 1. **O verbo é transitivo ou intransitivo?** Se ten obxecto → *dut/duzu/du…* (co suxeito -k). Se non → *naiz/zara/da…*. Ollo: *gosaldu*, *bazkaldu*, *afaldu* e os de *egin* (*lan egin*, *hitz egin*) van con *dut* aínda que non leven obxecto.
 2. **A acción é habitual ou pasado recente?** Habitual = *-tzen/-ten + auxiliar*. Pasado recente = participio sen sufixo + auxiliar.
 
-## Erros típicos a evitar
+## Erros típicos que evitar
 
 | Incorrecto | Correcto | Por que |
 |---|---|---|
@@ -132,7 +132,7 @@ Segue o mesmo modelo pero coa túa información real. Revisa estas dúas cousas 
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se queres pasado recente, sen *-tzen*. |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasado completo) | Con *atzo* e outros períodos xa pechados úsase en Hegoalde o pasado completo; o pasado recente é para hoxe. |
 
-> **Nota:** para accións de onte úsase o pasado completo (*joan nintzen*, *jan nuen*), que é propio do nivel A2. En A1 céntrate en contar o de **hoxe** co pasado recente; se algunha vez dis *atzo joan naiz* van entenderte (en Iparralde dícese así), pero en Hegoalde o normal é *atzo joan nintzen*.
+> **Nota:** para accións de onte úsase o pasado completo (*joan nintzen*, *jan nuen*), que é propio do nivel A2. En A1 céntrate en contar o de **hoxe** co pasado recente; se algunha vez dis *atzo joan naiz* van entenderte (en Iparralde dise así), pero en Hegoalde o normal é *atzo joan nintzen*.
 
 ## Combinándoo co habitual
 

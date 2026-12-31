@@ -141,7 +141,7 @@ exercises:
 - **Katua aulkiaren azpian dago.** — 猫は椅子の下にいます。
 - **Eliza plazaren erdian dago.** — 教会は広場の真ん中にあります。
 - **Botika eskolaren ondoan dago.** — 薬局は学校の隣にあります。
-- **Ni Maiteren eta Anaren artean nago.** — 私はMaiteとAnaの間にいます。
+- **Ni Maiteren eta Anaren artean nago.** — 私はマイテとアナの間にいます。
 
 ## 場所の副詞：hemen / hor / han
 

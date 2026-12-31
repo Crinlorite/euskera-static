@@ -107,7 +107,7 @@ exercises:
     es: Ye de baldre
 ---
 
-El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventanilla — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
+El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventaniella — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
 
 ## El vocabulariu del papeleo
 
@@ -123,7 +123,7 @@ El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bie
 | Rellenar | *bete* |
 | La cita / la vez | *hitzordua / txanda* |
 | El plazu | *epea* |
-| La ventanilla | *leihatila* |
+| La ventaniella | *leihatila* |
 
 ## Pidir cita (el ritual modernu)
 
@@ -131,7 +131,7 @@ El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bie
 >
 > *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Tengo cita pa güei, a les once, pal padrón.
 
-## Na ventanilla
+## Na ventaniella
 
 > *— Egun on. **Errolda-agiri bat behar dut**, banketxerako.*
 >

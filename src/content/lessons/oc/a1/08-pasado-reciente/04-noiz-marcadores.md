@@ -111,7 +111,7 @@ exercises:
     es: ara madeish
 ---
 
-Entà explicar ben çò que s'a passat, as de besonh de díder **quan**. Aguesta leccion te balhe es marcaires que se combinen damb eth passat recent entà ancorar es accions en temps.
+Entà explicar ben çò que s'a passat, as de besonh de díder **quan**. Aguesta leçon te balhe es marcaires que se combinen damb eth passat recent entà ancorar es accions en temps.
 
 ## Es marcaires basics
 
@@ -126,7 +126,7 @@ Entà explicar ben çò que s'a passat, as de besonh de díder **quan**. Aguesta
 | *lehen* | abans |
 | *gero* | dempús, après |
 
-> S'as estat atent, *atzo* (ager) e *bihar* (deman) son dues paraules tan cuertes que s'aprenen d'un còp. *Etzi* (deman passat) ei ua soleta paraula, quan en aranés ne cau dues — un petit present deth basc.
+> Se t'as fixat, *atzo* (ager) e *bihar* (deman) son dues paraules tan cuertes que s'aprenen d'un còp. *Etzi* (deman passat) ei ua soleta paraula, quan en aranés ne cau dues — un petit present deth basc.
 
 ## En tot combinar damb moments deth dia
 
@@ -145,7 +145,7 @@ Es marcaires se combinen damb *goizean*, *arratsaldean*, *gauean* e companhia de
 
 > **Atencion:** *gaur gauean* ei "aguesta net" (era net que t'espere o era que viues); *atzo gauean* ei "ager de net". Eth basc hè ua distincion fòrça clara.
 
-## Frequéncia e còps
+## Freqüéncia e còps
 
 | Basc | Aranés |
 |---|---|
@@ -161,15 +161,15 @@ Es marcaires se combinen damb *goizean*, *arratsaldean*, *gauean* e companhia de
 
 ## Frases damb passat recent e marcaires
 
-> *Gaur goizean lanera joan naiz autoz.* — Aguest maitin èi anat a trabalhar en veitura.
+> *Gaur goizean lanera joan naiz autoz.* — Aguest maitin è anat a trabalhar en coche.
 >
-> *Gaur arratsaldean Mikelekin egon naiz.* — Aguest vrèspe èi estat damb Mikel.
+> *Gaur arratsaldean Mikelekin egon naiz.* — Aguest vrèspe è estat damb Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Aué m'è despertat fòrça tard.
+> *Gaur oso berandu esnatu naiz.* — Aué m'è desvelhat fòrça tard.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* — Aué a meddia èi dinat en casa.
+> *Gaur eguerdian etxean bazkaldu dut.* — Aué a meddia è dinat en casa.
 >
-> *Aste honetan bi aldiz egon naiz zinean.* — Aguesta setmana èi estat dus còps en cinèma.
+> *Aste honetan bi aldiz egon naiz zinean.* — Aguesta setmana è estat dus còps en cinèma.
 
 ## Er orde dera frasa
 
@@ -177,9 +177,9 @@ En basc, er orde tipic d'ua frasa damb un marcaire temporau ei:
 
 > **QUAN + ON + QUÉ + VÈRB**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Aguest maitin èi estudiat basc en euskaltegi.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Aguest maitin è estudiat basc en euskaltegi.
 
-Non ei era unica possibilitat —eth basc permet de mòir es elements entà emfatizar— mès se seguisses aguest orde, non t'enganaràs.
+Non ei era unica possibilitat —eth basc permet de mòir es elements entà enfatizar— mès se seguisses aguest orde, non t'enganharàs.
 
 ## Mini-conversacion
 

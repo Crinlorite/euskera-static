@@ -126,7 +126,7 @@ A parola pa "pelo" ye **ile** (con articlo: *ilea*). Os adchectivos van dezaga, 
 | *ile lisoa* | pelo liso |
 | *ile kizkurra* | pelo rizau |
 
-> O pelo en basco se tracta como **singular**, igual que en aragonés. Por ixo se fa servir *dut* / *du* (no *ditut* / *ditu*).
+> O pelo en basco se trata como **singular**, igual que en aragonés. Por ixo se fa servir *dut* / *du* (no *ditut* / *ditu*).
 
 - *Ile beltza eta luzea **dut**.* — Tiengo o pelo negro y largo.
 - *Maialenek ile kizkurra **du**.* — Maialen tiene o pelo rizau.
@@ -149,7 +149,7 @@ A diferencia d'o pelo, "os uellos" ye **plural** (*begiak*). Por tanto os adchec
 
 ## Atros rasgos: o sufixo -dun
 
-Pa decir "que leva X" u "con X", o basco tiene un sufixo muit productivo: **-duna** (singular) / **-dunak** (plural). S'adhibe a o substantivo y a persona pasa a estar "o d'as gafas", "o d'a barba"...
+Pa decir "que leva X" u "con X", o basco tiene un sufixo muito productivo: **-duna** (singular) / **-dunak** (plural). S'adhibe a o substantivo y a persona pasa a estar "o d'as gafas", "o d'a barba"...
 
 | Basco | Aragonés |
 |---|---|
@@ -161,9 +161,9 @@ Pa decir "que leva X" u "con X", o basco tiene un sufixo muit productivo: **-dun
 Istos sí que van con **izan**, porque describen una cualidat como un adchectivo:
 
 - *Hura biboteduna da.* — Él leva bigote.
-- *Nire aitona burusoila da.* — O mío lolo ye calvo.
+- *Nire aitona burusoila da.* — O mío güelo ye calvo.
 
-## Combinando-lo todo
+## Combinando-lo tot
 
 Un retrato tipico mezcla cuantas estructuras:
 

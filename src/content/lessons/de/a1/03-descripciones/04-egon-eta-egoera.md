@@ -119,7 +119,7 @@ Im Baskischen gibt es zwei Verben, wo das Deutsche nur „sein“ verwendet. Du 
 
 ## Typische Zustände: ohne das finale -a
 
-Die große Falle: die Zustandswörter, die mit **egon** stehen (*pozik*, *lasai*…), haben **NICHT** die Endung `-a`. Vergleiche:
+Die große Falle: Die Zustandswörter, die mit **egon** stehen (*pozik*, *lasai*…), haben **NICHT** die Endung `-a`. Vergleiche:
 
 - **Izan** (stabile Eigenschaft): *Ich bin fröhlich* → *Ni alai**a** naiz.* (mit `-a`)
 - **Egon** (vorübergehender Zustand): *Ich bin heute froh* → *Ni pozik nago.* (ohne `-a`)
@@ -136,7 +136,7 @@ Die große Falle: die Zustandswörter, die mit **egon** stehen (*pozik*, *lasai*
 | *ondo* | gut |
 | *gaizki* | schlecht |
 
-> Einige von diesen haben Endungen auf `-ik` (*pozik*, *gaixorik*) oder `-ta` (*nekatuta*, *ezkonduta*); andere sind Adverbien (*ondo*, *gaizki*); wieder andere sind Adjektive, die ohne Artikel wie Adverbien verwendet werden (*haserre*, *triste*, *lasai*, *urduri*). Keines von ihnen hat die typische `-a`-Endung der Adjektive, die mit *izan* verwendet werden. Das ist keine allgemeine Regel von *egon*: bei anderen Adjektiven hörst du das `-a` durchaus, vor allem in Hegoalde (*Gazia dago zopa* — „die Suppe ist salzig“; *Oso ona dago* — „es ist sehr gut“).
+> Einige von diesen haben Endungen auf `-ik` (*pozik*, *gaixorik*) oder `-ta` (*nekatuta*, *ezkonduta*); andere sind Adverbien (*ondo*, *gaizki*); wieder andere sind Adjektive, die ohne Artikel wie Adverbien verwendet werden (*haserre*, *triste*, *lasai*, *urduri*). Keines von ihnen hat die typische `-a`-Endung der Adjektive, die mit *izan* verwendet werden. Das ist keine allgemeine Regel von *egon*: Bei anderen Adjektiven hörst du das `-a` durchaus, vor allem in Hegoalde (*Gazia dago zopa* — „die Suppe ist salzig“; *Oso ona dago* — „es ist sehr gut“).
 
 ## Typische Sätze
 
@@ -162,4 +162,4 @@ Neben Zuständen wird **egon** verwendet, um zu sagen, **wo** jemand oder etwas 
 - *Maialen lanean dago.* — Maialen ist bei der Arbeit.
 - *Liburuak mahaian daude.* — Die Bücher sind auf dem Tisch.
 
-> Dies überschneidet sich auf interessante Weise mit *izan*: *Ni ikaslea naiz* („ich bin Schüler/in“ = Beruf, Eigenschaft), aber *Ni ikastetxean nago* („ich bin in der Schule“ = Ort). In der nächsten Lektion sehen wir uns den Kontrast genauer an.
+> Dies überschneidet sich auf interessante Weise mit *izan*: *Ni ikaslea naiz* („ich bin Student/in“ = Beruf, Eigenschaft), aber *Ni ikastetxean nago* („ich bin in der Schule“ = Ort). In der nächsten Lektion sehen wir uns den Kontrast genauer an.

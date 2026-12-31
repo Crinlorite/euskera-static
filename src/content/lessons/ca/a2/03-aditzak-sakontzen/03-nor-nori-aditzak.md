@@ -125,7 +125,7 @@ Per a NOR **plural**:
 
 | Verb | Significat | Exemple |
 |---|---|---|
-| *gustatu* | agradar | *Filmak gustatzen zaizkit* (m'agraden les pel·lis) |
+| *gustatu* | agradar | *Filmak gustatzen zaizkit* (m'agraden les pel·lícules) |
 | *iruditu* | semblar | *Ondo iruditzen zait* (em sembla bé) |
 | *ahaztu* | oblidar-se | *Ahaztu zait izena* (se m'ha oblidat el nom) |
 | *erori* | caure | *Erori zaizu boligrafoa* (t'ha caigut el bolígraf) |
@@ -153,7 +153,7 @@ Per parlar de gustos en el passat:
 
 > *Filma asko **gustatu zitzaidan**.* — La pel·lícula em va agradar molt.
 >
-> *Ez zitzaion gustatu opari hori.* — No li va agradar aquell regal.
+> *Ez zitzaion gustatu opari hori.* — No li va agradar aquest regal.
 
 > Atenció: *gustatu zitzaidan* (= em va agradar, fet tancat) vs. *gustatzen zitzaidan* (= m'agradava, hàbit).
 
@@ -178,7 +178,7 @@ Una de les fórmules més útils per a l'A2:
 | Se li oblida tot | *Dena ahazten zaio* |
 | No ho oblidis! | *Ez ahaztu!* |
 
-## Mini-diàleg
+## Minidiàleg
 
 > *— Olatz, **zer iruditzen zaizu** Bilboko jatetxe berria?*
 >

@@ -135,7 +135,7 @@ O formulă foarte specifică limbii basce: sentimentul „îți dă”:
 | Română | Bască |
 |---|---|
 | Mi-e rușine | *Lotsa ematen dit* |
-| Îmi pare rău | *Pena ematen dit* |
+| Mă întristează | *Pena ematen dit* |
 | Mă enervează | *Amorrua ematen dit* |
 | Îmi provoacă frică | *Beldurra ematen dit* |
 
@@ -240,7 +240,7 @@ Acestea sunt construcții care apar în orice examen A2:
 
 Când ți se cere să-ți exprimi opinia la A2, urmează acest șablon:
 
-> **1. Nire ustez**, + opinie (frază normală). Sau: **Uste dut** + opinie + **-(e)la**.
+> **1. Nire ustez**, + opinie (propoziție normală). Sau: **Uste dut** + opinie + **-(e)la**.
 >
 > **2. Alde batetik**, + motiv1 + **-lako**.
 >

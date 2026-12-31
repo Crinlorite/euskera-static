@@ -97,7 +97,7 @@ Compară prezentul cu imperfectul:
 | *Filmak ikusten ditut* (văd) | *Filmak ikusten **nituen*** (vedeam) |
 | *Egunero joaten naiz* (merg) | *Egunero **joaten nintzen*** (mergeam) |
 
-> Verbul principal este la forma sa **obișnuită** (-tzen / -ten — aceeași de la A1), iar auxiliarul este la **trecut** (formele din lecțiile 1 și 2).
+> Verbul principal este la forma sa **habituală** (-tzen / -ten — aceeași de la A1), iar auxiliarul este la **trecut** (formele din lecțiile 1 și 2).
 
 ## Conjugarea cu auxiliarul NOR (intranzitive)
 
@@ -183,7 +183,7 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 ## Capcane frecvente
 
 1. **Verb regulat + -tzen** funcționează aproape întotdeauna. Atenție: *jan → jaten* (nu *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Acestea se memorează la A1.
-2. **Nu traduce literal „eram fiind”**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
+2. **Nu folosi *ari* peste tot**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
 3. **Auxiliarul este același** ca și cu participiul (*nintzen, nuen*); singurul lucru care se schimbă este forma verbului principal.
 
 > **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *participiu + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (progresiboa).

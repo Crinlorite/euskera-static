@@ -131,7 +131,7 @@ exercises:
 
 | 地点词尾 | 形式 | 例子 |
 |---|---|---|
-| -a (词干自带的, *eskola*) | + tik | eskola → **eskolatik** |
+| -a (词干自带的，*eskola*) | + tik | eskola → **eskolatik** |
 | 非-a的元音结尾 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | 辅音 (*Madril*, *lan*) | + etik；地名还可以 + tik（-n 或 -l 后为 + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；Eibar → **Eibarretik** / **Eibartik**；lan → **lanetik** |
 

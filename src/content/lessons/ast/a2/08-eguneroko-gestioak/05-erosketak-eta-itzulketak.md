@@ -87,7 +87,7 @@ exercises:
     es: Tien un defeutu
 ---
 
-Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: probar ropa, engarrase coles talles y — el xefe final — **cambiar o devolver** ensin sudar. Con dos vieyos amigos trabayando: el *-egi* (demasiáu) y el NOR-NORI (*geratzen zait*).
+Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: probar ropa, engarrase coles talles y — el xefe final — **cambiar o devolver** ensin sudar. Con dos vieyos amigos trabayando: el *-egi* (demasiao) y el NOR-NORI (*geratzen zait*).
 
 ## Nel probador
 
@@ -98,7 +98,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 | La talla | *neurria* |
 | ¿Qué talla uses? | *Zein neurri erabiltzen duzu?* |
 | Quédame bien / mal | *Ondo / gaizki geratzen zait* |
-| Demasiáu grande / pequeñu | *Handiegia / txikiegia* |
+| Demasiao grande / pequeñu | *Handiegia / txikiegia* |
 | ¿Tenéislo n'otru color? | *Beste kolore batean baduzue?* |
 | ¿Y nuna talla más? | *Eta neurri bat handiagoan?* |
 
@@ -110,7 +110,7 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait* — NOR-NORI puru: la prenda (NOR) quédame A MÍ (NORI). En plural: *geratzen zaizkit* (quédenme).
+*Geratzen zait* — NOR-NORI puru: la prenda (NOR) quédame A MIN (NORI). En plural: *geratzen zaizkit* (quédenme).
 
 ## Cambiar y devolver
 
@@ -136,9 +136,9 @@ Comprar yá lo sabíes dende l'A1. Esta lleición ye'l **nivel 2 de tienda**: pr
 
 Fíxate nel NOR-NORI-NORK encadenáu: *itzuliko didazue* (vais devolvémelo), *itzuliko dizugu* (vamos devolvételo). La unidá 03 trabayando na vida real.
 
-## Rebaixes y precios (repasu con chispa)
+## Rebaxes y precios (repasu con chispa)
 
-> ***Merkealdia** dago: dena **% 50ean**!* — ¡Hai rebaixes: too al 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — ¡Hai rebaxes: too al 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Col descuentu, solo 19,95 €.
 >

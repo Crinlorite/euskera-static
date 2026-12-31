@@ -132,15 +132,15 @@ exercises:
 | *nekazaria* | 農家・農業従事者 |
 | *arrantzalea* | 漁師 |
 | *gidaria* | 運転手 |
-| *administrazioko langilea* | 事務員 |
+| *administrazioko langilea* | 行政職員 |
 
 ## 職業を表す接尾辞
 
 よく見ると、多くの職業には典型的な接尾辞が付いています：
 
-- **`-ari` / `-lari`** → 「～を専門とする人」：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
-- **`-le`** → 「～する人」：*irakasle*、*idazle*、*ikasle*。
-- **`-zain`** → 「～の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
+- **`-ari` / `-lari`** → 「〜を専門とする人」：*kazetari*、*dantzari*、*mekanikari*、*sukaldari*。
+- **`-le`** → 「〜する人」：*irakasle*、*idazle*、*ikasle*。
+- **`-zain`** → 「〜の番人・世話人」：*erizain*（病人の世話人 = 看護師）、*atezaina*（ドアマン・門番）。
 - **`-tzaile`** → 新しい語を作りやすい接尾辞（〜する人）：*saltzailea*（販売員）、*suhiltzailea*（消防士）。
 
 これらの接尾辞を見分けられるようになると、辞書なしで新しい職業を**推測する**のに役立ちます。

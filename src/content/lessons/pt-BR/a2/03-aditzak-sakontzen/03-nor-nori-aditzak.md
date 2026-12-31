@@ -82,7 +82,7 @@ exercises:
     es: me aconteceu
 ---
 
-Os verbos **NOR-NORI** são aqueles em que algo (NOR) "acontece a alguém" (NORI). O sujeito gramatical é **a coisa**, não a pessoa — como no português «o cinema me agrada»: o sujeito é o cinema.
+Os verbos **NOR-NORI** são aqueles em que algo (NOR) "acontece a alguém" (NORI). O sujeito gramatical é **a coisa**, não a pessoa — como no português "o cinema me agrada": o sujeito é o cinema.
 
 No A1 você já viu *gustatzen zait*. No A2 você expande o padrão para outros verbos muito úteis.
 
@@ -96,7 +96,7 @@ Para NOR singular:
 | zuri | **zaizu** | te |
 | hari | **zaio** | lhe |
 | guri | **zaigu** | nos |
-| zuei | **zaizue** | vos |
+| zuei | **zaizue** | a vocês |
 | haiei | **zaie** | lhes |
 
 Para NOR **plural**:
@@ -107,7 +107,7 @@ Para NOR **plural**:
 | zuri | **zaizkizu** | te |
 | hari | **zaizkio** | lhe |
 | guri | **zaizkigu** | nos |
-| zuei | **zaizkizue** | vos |
+| zuei | **zaizkizue** | a vocês |
 | haiei | **zaizkie** | lhes |
 
 ## Passado: *zitzaidan, zitzaion*
@@ -153,7 +153,7 @@ Para falar de gostos no passado:
 
 > *Filma asko **gustatu zitzaidan**.* — Gostei muito do filme.
 >
-> *Ez zitzaion gustatu opari hori.* — Ele/ela não gostou daquele presente.
+> *Ez zitzaion gustatu opari hori.* — Ele/ela não gostou desse presente.
 
 > Cuidado: *gustatu zitzaidan* (= gostei, ação concluída) vs *gustatzen zitzaidan* (= gostava, hábito).
 
@@ -194,4 +194,4 @@ Uma das fórmulas mais úteis para o A2:
 2. **Concordância NOR.** Se a coisa for plural, o auxiliar é plural: *zaizkit, zaizkio, zaizkigu...*
 3. **Existe ainda um tratamento de confiança, o *hitanoa* ou *hika***, com formas próprias (*zait* → *zaidak / zaidan*, conforme se fale com um homem ou com uma mulher). Também é *batua*, mas só se usa entre pessoas muito próximas; no A2 basta saber que existe e usar as formas da tabela.
 
-> **Nota cultural:** os falantes de basco costumam usar muito (de forma carinhosa) *iruditzen zait* para opinar com uma certa cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. É a versão basca do "eu acho que..." com ressalvas.
+> **Nota cultural:** os falantes de basco costumam abusar (dito com carinho) de *iruditzen zait* para opinar com uma certa cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. É a versão basca do "eu acho que..." com ressalvas.

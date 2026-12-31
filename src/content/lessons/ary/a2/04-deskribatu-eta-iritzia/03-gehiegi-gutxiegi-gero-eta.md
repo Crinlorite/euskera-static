@@ -68,7 +68,7 @@ exercises:
     - { eu: "askoz hobeto", es: "حسن بزاف" }
 ---
 
-هاد الدرس كيكمّل المقارنات بجوج حوايج خرين:
+هاد الدرس كيكمّل المقارنات بجوج حوايج أخرين:
 
 1. **الزيادة والنقص** (-egi, gehiegi, gutxiegi).
 2. **المقارنة المتدرّجة** (كل مرة كثر / قل: *gero eta...*).
@@ -104,7 +104,7 @@ exercises:
 | كثر من اللازم | *gehiegi* |
 | قليل كثر من اللازم / ما كافيش | *gutxiegi* |
 | ناس كثر من اللازم | *jende **gehiegi*** |
-| الما قليل كتر من اللازم | *ur **gutxiegi*** |
+| الما قليل كثر من اللازم | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — كليت كثر من اللازم.
 >
@@ -135,7 +135,7 @@ exercises:
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — الشباب كل مرة كيهضرو بالباسكية قل.
 
-> **حيلة باش تحفظ:** *gero eta* حرفياً "من بعد و" — الفكرة هي "من بعد، ومن بعد، ومن بعد كثر...". هادي هي الطريقة الباسكية باش تعبّر على التدرّج.
+> **حيلة باش تحفظ:** *gero eta* حرفيا "من بعد و" — الفكرة هي "من بعد، ومن بعد، ومن بعد كثر...". هادي هي الطريقة الباسكية باش تعبّر على التدرّج.
 
 ## *Hain* — "هاد القدّ / بزاف هكا" (مع النفي ولا بلاه)
 
@@ -186,4 +186,4 @@ exercises:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **ملاحظة ثقافية:** قلة السكن اللي يقدر عليه الواحد (*etxebizitza*) موضوع كيرجع ف أي هضرة A2 على الأخبار: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. هاد الدرس كيعطيك الكلمات باش تشارك.
+> **ملاحظة ثقافية:** قلة السكن اللي يقدر عليه الواحد (*etxebizitza*) موضوع كيرجع فأي هضرة A2 على الأخبار: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. هاد الدرس كيعطيك الكلمات باش تشارك.

@@ -152,7 +152,7 @@ To ask for the reason: **zergatik?** (why?). To answer with a noun: **-a(ren)gat
 | love | *maitasunarengatik* | because of love |
 | the rain | *euriagatik* | because of the rain |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Thank you for coming, for me!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — Thank you for coming, for my sake!
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — I arrived late because of the traffic.
 >
@@ -224,4 +224,4 @@ Now you can handle all the basic cases:
 
 > **A2 Challenge:** write a sentence for each case using the noun *herri* (town). You'll see how the whole machinery of Basque works on a single word.
 
-> **Pedagogical note:** these declensions are the "gateway to B1": if you master them, you can already build sentences rich in information (destination, motive, attribute, direction). In B1, the abstract uses are explored more deeply, and a few more are added (instrumental with causal value, extended partitive).
+> **Teaching note:** these declensions are the "gateway to B1": if you master them, you can already build sentences rich in information (destination, motive, attribute, direction). In B1, the abstract uses are explored more deeply, and a few more are added (instrumental with causal value, extended partitive).

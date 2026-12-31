@@ -80,7 +80,7 @@ Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur yu bopp (
 | **zuek** | yeen | zarete |
 | **haiek** | ñoom | dira |
 
-> Ci euskera, amul xàjj ci góor ak jigéen: *hura* mën na doon moom, góor walla jigéen; *haiek*, ñoom. **Bera** ab mbind bu bari la ci *hura*, ci wax bu bés bi.
+> Ci euskera, amul xàjj ci góor ak jigéen: *hura* mën na doon moom, góor walla jigéen; *haiek*, ñoom. **Bera** ab mbind bu bare la ci *hura*, ci wax bu bés bi.
 
 ## Hi ak zu (lu am solo)
 

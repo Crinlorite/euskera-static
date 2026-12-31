@@ -133,7 +133,7 @@ exercises:
 | *altxatu* | *altxatzen naiz* | ставам (вариант на *jaiki*) |
 | *dutxatu* | *dutxatzen naiz* | вземам душ |
 | *jantzi* | *janzten naiz* | обличам се |
-| *joan* | *joaten naiz* | отивам |
+| *joan* | *joaten naiz* | ходя |
 | *etorri* | *etortzen naiz* | идвам |
 | *oheratu* | *oheratzen naiz* | лягам си |
 | *lokartu* | *lokartzen naiz* | заспивам |

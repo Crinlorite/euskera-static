@@ -108,9 +108,9 @@ exercises:
     es: メガネをかけている
 ---
 
-バスク語で髪と目を描写するには、**izan**（～である）は使わず、**ukan**（持っている）を使います。「黒い髪を持っている」「青い目を持っている」という言い方です。
+バスク語で髪と目を描写するには、**izan**（〜である）は使わず、**ukan**（持っている）を使います。「黒い髪を持っている」「青い目を持っている」という言い方です。
 
-## 髪: ile
+## 髪：ile
 
 「髪」を意味する単語は **ile** です（定冠詞付き：*ilea*）。形容詞は後ろに置かれ、最後の形容詞にのみ接尾辞 `-a` が付きます：
 
@@ -129,9 +129,9 @@ exercises:
 > バスク語では、髪は**単数**として扱われます。そのため、*dut* / *du* を使います（*ditut* / *ditu* ではありません）。
 
 - *Ile beltza eta luzea **dut**.* — 私は黒くて長い髪をしています。
-- *Maialenek ile kizkurra **du**.* — Maialenは巻き毛です。
+- *Maialenek ile kizkurra **du**.* — マイアレンは巻き毛です。
 
-## 目: begiak
+## 目：begiak
 
 髪とは異なり、「目」は**複数形** (*begiak*) です。そのため、形容詞も複数形 (`-ak`) になり、**ditut / ditu** を使います：
 
@@ -145,9 +145,9 @@ exercises:
 | *begi ilunak* | 暗い色の目 |
 
 - *Begi urdinak **ditut**.* — 私は青い目をしています。
-- *Mikelek begi marroiak **ditu**.* — Mikelは茶色い目をしています。
+- *Mikelek begi marroiak **ditu**.* — ミケルは茶色い目をしています。
 
-## その他の特徴: 接尾辞 -dun
+## その他の特徴：接尾辞 -dun
 
 「Xを身につけている」や「X付きの」と言うために、バスク語には非常に生産的な接尾辞 **-duna**（単数）/ **-dunak**（複数）があります。これは名詞に付き、その人は「メガネの人」、「ヒゲの人」のようになります…
 
@@ -169,6 +169,6 @@ exercises:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >
-> Maialenは背が低くて痩せています。彼女は赤毛の巻き毛です。緑の目をしています。メガネをかけています。
+> マイアレンは背が低くて痩せています。彼女は赤毛の巻き毛です。緑の目をしています。メガネをかけています。
 
 どのように使い分けられているか見てみましょう：一般的な性質には **izan**（*txikia da*）、髪や目には **ukan**（*ile … du*, *begi … ditu*）、そして、身につけているものには再び **izan** と共に *-dun*-a を使います。

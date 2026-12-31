@@ -58,7 +58,7 @@ exercises:
   explanation: 'Era fraia d''un òme ei "arreba"; era d''ua hemna, "ahizpa".'
 ---
 
-Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era paraula entà "sòr" depen de s'ei sòr d'un òme o d'ua hemna**.
+Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era paraula entà "fraia" depen de s'ei fraia d'un òme o d'ua hemna**.
 
 ## Vocabulari de basa
 
@@ -71,26 +71,26 @@ Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era 
 | *alaba* | hilha |
 | *seme-alabak* | hilhs e hilhes |
 
-## Eth detalh de "frair/sòr"
+## Eth detalh de "frair/fraia"
 
 - **anaia** — frair (d'un òme o d'ua hemna)
-- **arreba** — sòr **d'un òme**
-- **ahizpa** — sòr **d'ua hemna**
+- **arreba** — fraia **d'un òme**
+- **ahizpa** — fraia **d'ua hemna**
 
 Per tant:
 
-> **Egoitz** ditz: *"Nire arreba Maialen da."* (Era mia sòr ei Maialen.)
+> **Egoitz** ditz: *"Nire arreba Maialen da."* (Era mia fraia ei Maialen.)
 >
-> **Maialen** ditz: *"Nire ahizpa Naia da."* (Era mia sòr ei Naia.)
+> **Maialen** ditz: *"Nire ahizpa Naia da."* (Era mia fraia ei Naia.)
 >
-> Tant Egoitz coma Maialen díden: *"Nire anaia Hodei da."* (Eth mèn frair ei Hodei.)
+> Tant Egoitz coma Maialen diden: *"Nire anaia Hodei da."* (Eth mèn frair ei Hodei.)
 >
-> Çò que compde ei de qui ei sòr, non qui parle: dera sòr d'Egoitz toti díden *arreba*; dera de Maialen, *ahizpa*.
+> Çò que compde ei de qui ei fraia, non qui parle: dera fraia d'Egoitz toti diden *arreba*; dera de Maialen, *ahizpa*.
 
-Açò reflectís ua distincion fòrça anciana deth basc. Non a equivalent dirècte en aranés e s'apren peth usatge. Se t'enganhes ath començament, non ei arren: toti te comprenderàn.
+Açò reflectís ua distincion fòrça anciana deth basc. Non a equivalent dirècte en aranés e s'apren damb er usatge. Se t'enganhes ath començament, non ei arren: toti te compreneràn.
 
-## Plurals utils
+## Pluraus utils
 
-- **anai-arrebak** — frairs e sòrs (forma generica, sense distincion)
+- **anai-arrebak** — frairs e fraies (forma generica, sense distincion)
 - **gurasoak** — es pairs
 - **seme-alabak** — hilhs e hilhes

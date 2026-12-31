@@ -83,12 +83,12 @@ exercises:
     es: Si tenesemos
 ---
 
-O **condicional** (*baldintza*) en basco tiene cuantas formas. En A2 nos quedamos con as **dos mas útils**:
+O **condicional** (*baldintza*) en basco tiene cuantas formas. En A2 nos quedamos con as **dos más útils**:
 
 1. **Condición reyal (futuro probable):** *si pleve manyana, no i iré*.
 2. **Condición irreal (hipotesi):** *si tenese diners, mercaría una casa*.
 
-Ista lección ye una **introducción**: en tiens prou con reconoixer as formas y producir frases sencillas. A unidat B1 l'afundeix.
+Ista lección ye una **introducción**: en tiens prou con reconoixer as formas y producir frases sencillas. A unidat B1 l'afonda.
 
 ## Tipo 1: condición reyal — *ba-* + present
 
@@ -108,7 +108,7 @@ Pa hipotesis sobre o **futuro probable** u present, o basco fa servir o prefixo 
 | Verbo | Sin ba- | Con ba- |
 |---|---|---|
 | *naiz* | yo soi | **banaiz** (si soi) |
-| *zara* | tú yes | **bazara** (si yes) |
+| *zara* | tu yes | **bazara** (si yes) |
 | *da* | ye | **bada** (si ye) |
 | *gara* | somos | **bagara** (si somos) |
 | *dut* | yo lo | **badut** (si lo tiengo) |
@@ -126,9 +126,9 @@ Pa hipotesis irreals u bien poco probables ("si yo fuese...", "si tenese..."), o
 | Pronombre | Forma | Aragonés |
 |---|---|---|
 | ni | **banintz** | si yo fuese/estase |
-| zu | **bazina** | si tú fueses/estases |
+| zu | **bazina** | si tu fueses/estases |
 | hura | **balitz** | si él fuese/estase |
-| gu | **bagina** | si nusatros fuesemos/estasemos |
+| gu | **bagina** | si nusatros fuésenos/estásenos |
 | zuek | **bazinete** | si vusatros fuesez/estasez |
 | haiek | **balira** | si éls fuesen/estasen |
 
@@ -137,9 +137,9 @@ Pa hipotesis irreals u bien poco probables ("si yo fuese...", "si tenese..."), o
 | Pronombre | Forma | Aragonés |
 |---|---|---|
 | nik | **banu** | si yo lo tenese |
-| zuk | **bazenu** | si tú lo teneses |
+| zuk | **bazenu** | si tu lo teneses |
 | hark | **balu** | si él lo tenese |
-| guk | **bagenu** | si nusatros lo tenesemos |
+| guk | **bagenu** | si nusatros lo tenésenos |
 | haiek | **balute** | si éls lo tenesen |
 
 > **Memoriza primero istas seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son as que amaneixen en cualsiquier frase condicional irreal.
@@ -153,7 +153,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que o
 | Pronombre | Forma | Aragonés |
 |---|---|---|
 | nik | **nuke** | yo lo —ría |
-| zuk | **zenuke** | tú lo —rías |
+| zuk | **zenuke** | tu lo —rías |
 | hark | **luke** | él lo —ría |
 | guk | **genuke** | lo —ríanos |
 | haiek | **lukete** | lo —rían |
@@ -163,7 +163,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que o
 | Pronombre | Forma | Aragonés |
 |---|---|---|
 | ni | **nintzateke** | yo —ría |
-| zu | **zinateke** | tú —rías |
+| zu | **zinateke** | tu —rías |
 | hura | **litzateke** | él —ría / sería |
 | gu | **ginateke** | —ríanos |
 | haiek | **lirateke** | —rían |
@@ -176,7 +176,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que o
 >
 > *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Si vivise en un país nuevo, aprendería unatro idioma.
 >
-> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Si Anboto estase aquí, seríanos mas tranquilos.
+> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Si Anboto estase aquí, seríanos más tranquilos.
 >
 > *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Si fuesen ricos, visitarían o mundo entero.
 
@@ -200,7 +200,7 @@ O "mercar**ía** / iría / sería" se forma con **-ko/-go** (a mesma marca que o
 | Me faría goyo… | *Gustatuko **litzaidake**…* |
 | Sería poliu… | *Polita **litzateke**…* |
 | Iría de buen implaz | *Gustura **joango nintzateke*** |
-| M'o pensaría | *Pentsatuko **nuke*** |
+| Me lo pensaría | *Pentsatuko **nuke*** |
 
 ## Mini-dialogo
 

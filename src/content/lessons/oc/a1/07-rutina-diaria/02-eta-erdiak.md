@@ -94,7 +94,7 @@ exercises:
   - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
-Entàs minutes en basc i a tres construccions que dominen quasiment tot: **eta erdiak** (e mieja), **eta laurden** (e quart) e **gutxi** (mens). Eth truc ei en saber a on se met cada causa.
+Entàs menutes en basc i a tres construccions que dominen quasi tot: **eta erdiak** (e mieja), **eta laurden** (e quart) e **gutxi** (mens). Eth truc ei en saber a on se met cada causa.
 
 ## "E mieja" — eth cas especiau
 
@@ -109,11 +109,11 @@ A diferéncia dera rèsta, damb "e mieja" eth plurau non va ena ora senon ena pa
 | 5:30 | **Bost eta erdiak dira** |
 | 7:30 | **Zazpi eta erdiak dira** |
 
-> Hè-te'n compde: damb *eta erdiak* eth nombre va **sense eth -ak** (*bost eta erdiak*, non *bostak eta erdiak*), pr'amor qu'eth plurau lo pòrte sonque *erdiak*. Damb era ua e es dues, parièr: *ordu bat eta erdiak*, *ordu bi eta erdiak* (non *ordu bata…* ni *ordu biak…*). Ei era forma deth batua; en Iparralde sentiràs eth plurau enes dus lòcs (*bost orenak eta erdiak*, *bostak eta erdiak*).
+> Hè-te'n compde: damb *eta erdiak* eth nombre va **sense eth -ak** (*bost eta erdiak*, non *bostak eta erdiak*), pr'amor qu'eth plurau lo pòrte sonque *erdiak*. Damb era ua e es dues, parièr: *ordu bat eta erdiak*, *ordu bi eta erdiak* (non *ordu bata…* ne *ordu biak…*). Ei era forma deth batua; en Iparralde senteràs eth plurau enes dus lòcs (*bost orenak eta erdiak*, *bostak eta erdiak*).
 
-## "E quart" e minuts passats
+## "E quart" e menutes passades
 
-Quan an passat minutes dera ora exacta, s'emplegue era formula **ORA-ak eta MINUTES**:
+Quan an passat menutes dera ora exacta, s'emplegue era formula **ORA-ak eta MENUTES**:
 
 | Ora | Basc |
 |---|---|
@@ -128,7 +128,7 @@ Quan an passat minutes dera ora exacta, s'emplegue era formula **ORA-ak eta MINU
 
 ## "Mens" — gutxi va darrèr
 
-A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gutxi** ("mens"). Er orde ei: **ORA-ak + MINUTES + gutxi**.
+A compdar dera mieja, parlam en foncion dera ora següenta damb era paraula **gutxi** ("mens"). Er orde ei: **ORA-ak + MENUTES + gutxi**.
 
 | Ora | Basc |
 |---|---|
@@ -138,7 +138,7 @@ A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gut
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Entà qui parle aranés, çò de mès estranh ei que **gutxi** vage **darrèr** deth nombre, e non pas dauant. *Bederatziak laurden gutxi* literaument ei "es nau quart mens".
+> Entà qui parle aranés, çò de mès estranh ei que **gutxi** vage **darrèr** deth nombre, e non pas deuant. *Bederatziak laurden gutxi* literaument ei "es nau quart mens".
 
 ## Taula resum
 
@@ -146,9 +146,9 @@ A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gut
 |---|---|---|
 | e mieja | *eta erdiak* | dempús dera ora; va damb eth nombre sense -ak |
 | e quart | *eta laurden* | dempús dera ora damb -ak |
-| e X minutes | *eta + nombre* | dempús dera ora damb -ak |
-| mens quart | *laurden gutxi* | dempús dera ora seguenta damb -ak |
-| mens X minutes | *nombre + gutxi* | dempús dera ora seguenta damb -ak |
+| e X menutes | *eta + nombre* | dempús dera ora damb -ak |
+| mens quart | *laurden gutxi* | dempús dera ora següenta damb -ak |
+| mens X menutes | *nombre + gutxi* | dempús dera ora següenta damb -ak |
 
 ## Exemple conversacionau
 
@@ -160,4 +160,4 @@ A compdar dera mieja, parlam en foncion dera ora seguenta damb era paraula **gut
 >
 > *— **Zortziak laurden gutxi dira.*** (Son es ueit mens quart.)
 
-> **Nòta culturau:** en fòrça pòbles bascs es campanes dera glèisa contunhen de marcar es ores e es quarts. Se t'artures a escotar-les, era tua aurelha s'acostumarà ath ritme abans que era tua boca l'automatize.
+> **Nòta culturau:** en fòrça pòbles bascs es campanes dera glèisa contunhen de marcar es ores e es quarts. Se t'artures a escotar-les, era tua aurelha s'acostumarà ath ritme abans qu'era tua boca l'automatize.

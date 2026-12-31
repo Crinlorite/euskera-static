@@ -85,7 +85,7 @@ Per tant:
 >
 > Tant l'Egoitz com la Maialen diuen: *"Nire anaia Hodei da."* (El meu germà és Hodei.)
 >
-> El que compta és de qui és germana, no qui parla: de la germana d'Egoitz tothom diu *arreba*; de la de Maialen, *ahizpa*.
+> El que compta és de qui és germana, no qui parla: de la germana de l'Egoitz tothom diu *arreba*; de la de la Maialen, *ahizpa*.
 
 Això reflecteix una distinció molt antiga del basc. No té un equivalent directe en català i s'aprèn amb l'ús. Si t'equivoques al principi, no passa res: tothom t'entendrà.
 

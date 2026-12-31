@@ -117,7 +117,7 @@ Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi 
 
 | Euskera | Wolof |
 |---|---|
-| *gaur* | téy |
+| *gaur* | tey |
 | *atzo* | démb |
 | *bihar* | ëllëg |
 | *etzi* | gannaaw ëllëg |
@@ -126,7 +126,7 @@ Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi 
 | *lehen* | bu njëkk |
 | *gero* | gannaaw loolu |
 
-> Boo xool, *atzo* (démb) ak *bihar* (ëllëg) ñaari baat yu gàtt lañu, dees na leen jàng ci benn yoon. *Etzi* (gannaaw ëllëg) ab baat bu benn la; wolof amul benn baat bu benn ci lii — kado bu ndaw la, jóge ci euskera.
+> Boo xoolee, *atzo* (démb) ak *bihar* (ëllëg) ñaari baat yu gàtt lañu, dees na leen jàng ci benn yoon. *Etzi* (gannaaw ëllëg) ab baat bu benn la; wolof amul benn baat bu benn ci lii — kado bu ndaw la, jóge ci euskera.
 
 ## Boole ak jamonoy bés bi
 
@@ -134,16 +134,16 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 
 | Euskera | Wolof |
 |---|---|
-| *gaur goizean* | téy ci suba |
-| *gaur eguerdian* | téy ci njolloor |
-| *gaur arratsaldean* | téy ci ngoon |
-| *gaur gauean* | téy ci guddi |
+| *gaur goizean* | tey ci suba |
+| *gaur eguerdian* | tey ci njolloor |
+| *gaur arratsaldean* | tey ci ngoon |
+| *gaur gauean* | tey ci guddi |
 | *atzo goizean* | démb ci suba |
 | *atzo arratsaldean* | démb ci ngoon |
 | *atzo gauean* | démb ci guddi |
 | *bihar goizean* | ëllëg ci suba |
 
-> **Moytu:** *gaur gauean* mooy "téy ci guddi" (guddi gi ci kanam walla gi ngay dund); *atzo gauean* mooy "démb ci guddi". Euskera dafay ràññale bu leer.
+> **Moytu:** *gaur gauean* mooy "tey ci guddi" (guddi gi ci kanam walla gi ngay dund); *atzo gauean* mooy "démb ci guddi". Euskera dafay ràññale bu leer.
 
 ## Ñaata yoon
 
@@ -155,19 +155,19 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 | *askotan* | lu bare, yoon yu bare |
 | *batzuetan* | yenn saa |
 | *inoiz ez* | mukk |
-| *gaur goizetik* | jóge ci suba si téy |
+| *gaur goizetik* | jóge ci suba si tey |
 | *aste honetan* | ayubés bii |
 | *hilabete honetan* | weer wii |
 
 ## Kàddu ak pase bu jege ak marku
 
-> *Gaur goizean lanera joan naiz autoz.* — Téy ci suba dem naa liggéey ci wotoor.
+> *Gaur goizean lanera joan naiz autoz.* — Tey ci suba dem naa liggéey ci wotoor.
 >
-> *Gaur arratsaldean Mikelekin egon naiz.* — Téy ci ngoon nekk naa ak Mikel.
+> *Gaur arratsaldean Mikelekin egon naiz.* — Tey ci ngoon nekk naa ak Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Téy dama yeexa yewwu lool.
+> *Gaur oso berandu esnatu naiz.* — Tey dama yeexa yewwu lool.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* — Téy ci njolloor añ naa ci kër.
+> *Gaur eguerdian etxean bazkaldu dut.* — Tey ci njolloor añ naa ci kër.
 >
 > *Aste honetan bi aldiz egon naiz zinean.* — Ayubés bii nekk naa ñaari yoon ci sinemaa.
 
@@ -177,7 +177,7 @@ Ci euskera, teggukaay bu ñuy faral a jëfandikoo ci kàddu bu am marku waxtu mo
 
 > **KAÑ + FAN + LAN + JËF**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Téy ci suba jàng naa euskera ci euskaltegi.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Tey ci suba jàng naa euskera ci euskaltegi.
 
 Du lii rekk — euskera may na la nga toxal baat yi ngir fésal benn ci ñoom — waaye boo toppee yoon bii, doo juum.
 
@@ -187,4 +187,4 @@ Du lii rekk — euskera may na la nga toxal baat yi ngir fésal benn ci ñoom �
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Kàddu:** *gaur* mooy bés bi yépp, téy. Boo bëggee leeral, yokkal jamono bi (*gaur goizean*, *gaur arratsaldean*). Ci waxtaan yu bare, *Zer egin duzu gaur?* dees na ko dégge ni "lan nga def téy, ci wàll yépp?".
+> **Kàddu:** *gaur* mooy bés bi yépp, tey. Boo bëggee leeral, yokkal jamono bi (*gaur goizean*, *gaur arratsaldean*). Ci waxtaan yu bare, *Zer egin duzu gaur?* dees na ko dégge ni "lan nga def tey, ci wàll yépp?".

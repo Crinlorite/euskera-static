@@ -95,7 +95,7 @@ exercises:
     es: nekkoon naa fi
 ---
 
-**Jëf yu sintetik** (*aditz trinkoak*) (synthétique) ñooy ay jëf (verbe) yu néew ci euskera yu ñuy wax **ñàkk jëf ju taxaw** (auxiliaire), ci benn baat. Xam nga seen anam ci prezan: *noa, nator, nabil, daukat, dakit, nago*. Ci pase am nañu anam yu tollu, yu nga war a xàmmee; yi gën a bare, war nga leen a mëna jëfandikoo.
+**Jëf yu sintetik** (*aditz trinkoak*) (synthétique) ñooy ay jëf (verbe) yu néew ci euskera yu ñuy wax **ñàkk jëf ju taxaw** (auxiliaire), ci benn baat. Xam nga seen anam ci prezan: *noa, nator, nabil, daukat, dakit, nago*. Ci pase am nañu anam yu tollu, yu nga war a xàmmee; yi gën a bare, war nga leen a mën a jëfandikoo.
 
 ## Tënk ci benn tablo
 
@@ -149,7 +149,7 @@ Ci juróom-benni jëf yu sintetik yu am solo, ni la pase bi nekke ci persona 1 a
 
 > *Garazi mendian **zebilen** lagunekin.* — Garazi doon na dox ci tund ak ay xaritam.
 
-## Kañ nga jëfandikoo *nindoan*, kañ *joan nintzen*?
+## Kañ ngay jëfandikoo *nindoan*, kañ *joan nintzen*?
 
 Lii mooy laaj bu am solo. Ci anam bu yaatu:
 
@@ -174,4 +174,4 @@ Yeneen jëf yu sintetik yu NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) gënu�
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **Kàddu ci jàng:** soxlawul nga mën bépp anam bu sintetik ci A2. Li am solo mooy **xàmmee leen** bu ñu feeñee te nga mëna jëfandikoo, lu mu néew-néew, *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Yi ci des dinañu taxaw ci jàng.
+> **Kàddu ci jàng:** soxlawul nga mën bépp anam bu sintetik ci A2. Li am solo mooy **xàmmee leen** bu ñu feeñee te nga mën a jëfandikoo, lu mu néew-néew, *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Yi ci des dinañu taxaw ci jàng.

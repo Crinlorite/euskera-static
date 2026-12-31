@@ -68,7 +68,7 @@ exercises:
   - { eu: 'Gu ez gara ikasleak', es: '우리는 학생이 아닙니다' }
 ---
 
-표준 바스크어(*euskara batua*)에는 7개의 인칭 대명사가 있습니다:
+표준 바스크어(*euskara batua*)에는 7개의 인칭대명사가 있습니다:
 
 | 대명사 | 의미 | "izan" 동사 (NOR) |
 |---|---|---|

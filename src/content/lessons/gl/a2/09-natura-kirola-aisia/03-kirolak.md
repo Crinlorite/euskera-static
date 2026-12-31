@@ -117,7 +117,7 @@ Segunda parada da unidade: **o deporte** — o de facer e o de ver. E en Euskal 
 
 ## Practicar: os verbos
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Fago deporte: adestro dúas veces por semana e os domingos corro.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Fago deporte: adéstrome dúas veces por semana e os domingos corro.
 >
 > ***Igeri badakizu**?* — Sabes nadar? (habilidades con *jakin*: *igeri dakit*, *dantzan dakit*…)
 >

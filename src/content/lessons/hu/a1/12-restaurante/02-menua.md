@@ -101,7 +101,7 @@ exercises:
     es: étlap
 ---
 
-Ha tudod olvasni az étlapot, kapuk nyílnak meg előtted. A legtöbb jatetxe-ben a klasszikus háromrészes szerkezetet látod: első fogás, második fogás és desszert.
+Ha tudod olvasni az étlapot, kapuk nyílnak meg előtted. A legtöbb étteremben a klasszikus háromrészes szerkezetet látod: első fogás, második fogás és desszert.
 
 ## A két étkezési lehetőség
 
@@ -112,7 +112,7 @@ Ha tudod olvasni az étlapot, kapuk nyílnak meg előtted. A legtöbb jatetxe-be
 
 A pincér általában megkérdezi:
 
-- **Menua ala karta nahi duzue?** — Menüt vagy étlapról kértek?
+- **Menua ala karta nahi duzue?** — Menüt kértek, vagy étlapról választotok?
 
 ## A menü részei
 
@@ -150,7 +150,7 @@ Itt **arrainak** (halak) és **haragiak** (húsok) szerint választják szét:
 
 ## Postrea
 
-Klasszikus desszertek a baszk jatetxe-kben:
+Klasszikus desszertek a baszk éttermekben:
 
 - *flana* — karamellpuding
 - *izozkia* — fagylalt

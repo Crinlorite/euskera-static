@@ -108,7 +108,7 @@ exercises:
 | الضمير | Egon | الدارجة |
 |---|---|---|
 | ni | **nago** | أنا |
-| hi | **hago** | نتا (غير رسمي، ما كنستعملوهش ف A1) |
+| hi | **hago** | نتا (غير رسمي، ما كنستعملوهش فـ A1) |
 | zu | **zaude** | نتا |
 | hura | **dago** | هو/هي |
 | gu | **gaude** | حنا |
@@ -136,7 +136,7 @@ exercises:
 | *ondo* | مزيان |
 | *gaizki* | خايب |
 
-> شي وحدين كيساليو ب `-ik` (*pozik*، *gaixorik*) ولا `-ta` (*nekatuta*، *ezkonduta*)؛ وشي وحدين ظروف (*ondo*، *gaizki*)؛ وشي وحدين صفات بلا أداة، بحال الظروف (*haserre*، *triste*، *lasai*، *urduri*). حتى واحد فيهم ما كياخد `-a` ديال الصفات مع *izan*. هادي ماشي قاعدة عامة ديال *egon*: مع صفات أخرين غادي تسمع `-a`، خصوصاً ف Hegoalde (*Gazia dago zopa* — "الشوربة مالحة"؛ *Oso ona dago* — "بنينة بزاف").
+> شي وحدين كيساليو بـ `-ik` (*pozik*، *gaixorik*) ولا `-ta` (*nekatuta*، *ezkonduta*)؛ وشي وحدين ظروف (*ondo*، *gaizki*)؛ وشي وحدين صفات بلا أداة، بحال الظروف (*haserre*، *triste*، *lasai*، *urduri*). حتى واحد فيهم ما كياخد `-a` ديال الصفات مع *izan*. هادي ماشي قاعدة عامة ديال *egon*: مع صفات أخرين غادي تسمع `-a`، خصوصا فـ Hegoalde (*Gazia dago zopa* — "الشوربة مالحة"؛ *Oso ona dago* — "بنينة بزاف").
 
 ## جمل معروفة
 
@@ -160,6 +160,6 @@ exercises:
 
 - *Etxean nago.* — أنا فالدار.
 - *Maialen lanean dago.* — Maialen فالخدمة.
-- *Liburuak mahaian daude.* — الكتوبا فوق الطبلة.
+- *Liburuak mahaian daude.* — الكتوبة فوق الطبلة.
 
 > هادشي كيتداخل مع *izan* بطريقة غريبة: *Ni ikaslea naiz* ("أنا طالب" = مهنة، صفة)، ولكن *Ni ikastetxean nago* ("أنا فالمدرسة" = مكان). فالدرس الجاي غادي نقارنوهم.

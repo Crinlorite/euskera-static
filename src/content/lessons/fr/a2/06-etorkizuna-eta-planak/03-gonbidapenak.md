@@ -129,7 +129,7 @@ Connaître le futur, c'est très bien, mais la vie sociale exige quelque chose d
 | À huit heures sur la place | *Zortzietan plazan* |
 | Je t'attendrai | *Zure **zain egongo naiz*** |
 
-*Geratu* et *gelditu* sont interchangeables ici ; vous entendrez les deux selon la région.
+*Geratu* et *gelditu* sont interchangeables ici ; tu entendras les deux selon la région.
 
 ## Accepter
 
@@ -149,7 +149,7 @@ Connaître le futur, c'est très bien, mais la vie sociale exige quelque chose d
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Merci, mais j'ai un autre programme.
 
-> **Note culturelle :** au Pays Basque, l'activité sociale par excellence est le ***poteo*** (*poteoa*) : aller de bar en bar pour boire des *potes* (verres) avec sa *cuadrilla* (groupe d'amis). Si on vous dit *«Poteoa egingo dugu?»*, vous savez maintenant comment accepter : *Primeran!*
+> **Note culturelle :** au Pays Basque, l'activité sociale par excellence est le ***poteo*** (*poteoa*) : aller de bar en bar pour boire des *potes* (verres) avec sa *kuadrilla* (groupe d'amis). Si on te dit *«Poteoa egingo dugu?»*, tu sais maintenant comment accepter : *Primeran!*
 
 ## Dialogue complet
 
@@ -167,7 +167,7 @@ Connaître le futur, c'est très bien, mais la vie sociale exige quelque chose d
 
 ## Pour retenir
 
-Trois éléments et vous maîtriserez n'importe quelle conversation pour organiser quelque chose :
+Trois éléments et tu maîtriseras n'importe quelle conversation pour organiser quelque chose :
 
 1. **Proposer** : *…nahi duzu?* / *Zergatik ez…?* / le futur sous forme de question.
 2. **Préciser** : *Non? Zer ordutan? — X-etan, Y-n.*

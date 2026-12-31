@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Lo-kuluxka egin dut', es: 'He feito a siesta' }
 ---
 
-Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxiliars, marcadors temporals, partis d'o día y verbos cutianos. L'obchectivo ye que puedas contar o teu día completo.
+Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxiliars, marcadors temporals, partis d'o día y verbos cutianos. L'obchectivo ye que puedas contar o tuyo día completo.
 
 ## L'esquema mental
 
@@ -116,32 +116,32 @@ Traducción aproximada:
 >
 > *He cenau en casa, he visto un poquet a tele y m'he chitau a as once.*
 
-## O teu turno
+## O tuyo turno
 
-Sigue a mesma plantilla pero con a tuya información real. Revisa istas dos cosas mientres escribes:
+Sigue a mesma plantilla pero con a tuya información reyal. Revisa istas dos cosas mientres escribes:
 
 1. **¿O verbo ye transitivo u intransitivo?** Si tien obchecto → *dut/duzu/du…* (con subchecto -k). Si no → *naiz/zara/da…*. Uello: *gosaldu*, *bazkaldu*, *afaldu* y os de *egin* (*lan egin*, *hitz egin*) van con *dut* encara que no leven obchecto.
 2. **¿L'acción ye habitual u pasada recient?** Habitual = *-tzen/-ten + auxiliar*. Pasau recient = participio sin sufixo + auxiliar.
 
 ## Errors tipicos a privar
 
-| Incorreuto | Correuto | Por qué |
+| Incorrecto | Correcto | Por qué |
 |---|---|---|
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ye intransitivo, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ye transitivo: subchecto con -k, auxiliar *du*. |
-| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quieres pasau recient, sin *-tzen*. |
+| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quiers pasau recient, sin *-tzen*. |
 | *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasau completo) | Con *atzo* y atros periodos ya zarraus s'emplega en Hegoalde o pasau completo; o pasau recient ye pa hue. |
 
-> **Nota:** t'accions d'ahiere s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán (en Iparralde se diz asinas), pero en Hegoalde lo normal ye *atzo joan nintzen*.
+> **Nota:** pa accions d'ahiere s'emplega o pasau completo (*joan nintzen*, *jan nuen*), que ye propio d'o ran A2. En A1 centra-te en contar lo de **hue** con o pasau recient; si bella vegada dices *atzo joan naiz* t'entenderán (en Iparralde se diz asinas), pero en Hegoalde lo normal ye *atzo joan nintzen*.
 
 ## Combinando-lo con l'habitual
 
-Isto ye clau: os dos sistemas conviven y a sobén se mesclan en una mesma conversa.
+Isto ye clau: os dos sistemas conviven y a sobén se mezclan en una mesma conversa.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada día me despierto a as siet, pero hue m'he dispertau a as siet y meya.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Cada día me dispierto a as siet, pero hue m'he dispertau a as siet y meya.
 >
-> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalment prengo café, pero hue he preso te.
+> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalment prengo café, pero hue he preso té.
 
 Saber alternar ye a base d'o ran A1: si dominas as dos formas y os dos auxiliars, ya tiens a columna vertebral d'o basco oral cutiano.
 
-> **Pa rematar:** a millor traza de fixar tot isto ye *contar o teu día en voz alta cada nueit antes de chitar-te*, durant una semana. Si te falta una parola, busca-la — pero l'eixercicio mental de pasar-lo tot a o basco ye lo que automatiza o sistema NOR/NOR-NORK. Aurrera!
+> **Pa rematar:** a millor traza de fixar tot isto ye *contar o tuyo día en voz alta cada nueit antis de chitar-te*, durant una semana. Si te falta una parola, busca-la — pero l'exercicio mental de pasar-lo tot a o basco ye lo que automatiza o sistema NOR/NOR-NORK. Aurrera!

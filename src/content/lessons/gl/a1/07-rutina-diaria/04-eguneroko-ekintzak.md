@@ -105,7 +105,7 @@ exercises:
     es: nunca
 ---
 
-Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o verbo (participio) e engádeslle **-tzen** ou **-ten**, despois combinas co verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
+Para dicir o que fas todos os días, o éuscaro usa o **aspecto habitual**: tomas o verbo (participio) e engádeslle **-tzen** ou **-ten**, despois combinas co verbo auxiliar **izan** (naiz, zara, da…) ou **ukan** (dut, duzu, du…).
 
 ## A regra
 
@@ -118,7 +118,7 @@ Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o
 
 > Dous avisos: tras *s, z, x, ts, tz, tx* tamén os verbos en *-tu* toman **-ten** (*ahaztu* → *ahazten*); e os que non rematan en *-tu/-du*, *-n* nin *-i* engaden **-tzen** sen máis (*atera* → *ateratzen*).
 
-> O verbo *jan* (comer) **non** se converte en *janten* senón en *jaten* — a "n" final desaparece. O mesmo con *edan* → *edaten*, *egon* → *egoten*.
+> O verbo *jan* (comer) **non** se converte en *janten* senón en *jaten* — o "n" final desaparece. O mesmo con *edan* → *edaten*, *egon* → *egoten*.
 
 ## Verbos do día a día
 
@@ -155,7 +155,7 @@ Estes van **con ukan** porque teñen suxeito e obxecto:
 | *irakurri* | *irakurtzen dut* | leo |
 | *erosi* | *erosten dut* | compro |
 
-> **Por que algúns van con NAIZ e outros con DUT?** É a distinción clave do vasco. *Esnatzen naiz* (esperto) é algo que me pasa a min: non hai un obxecto. *Jaten dut* (como) ten obxecto: *ogia jaten dut* (como pan). Isto vese a fondo na próxima unidade — de momento memoriza as parellas verbo + auxiliar.
+> **Por que algúns van con NAIZ e outros con DUT?** É a distinción clave do éuscaro. *Esnatzen naiz* (esperto) é algo que me pasa a min: non hai un obxecto. *Jaten dut* (como) ten obxecto: *ogia jaten dut* (como pan). Isto vese a fondo na próxima unidade — de momento memoriza as parellas verbo + auxiliar.
 
 ## Marcadores de frecuencia
 

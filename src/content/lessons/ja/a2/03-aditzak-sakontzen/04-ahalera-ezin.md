@@ -80,34 +80,34 @@ exercises:
 | それが見える？ | *Ikusi **ahal duzu**?* |
 | あなたと話せる？ | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* は形が変わりません。完了と未来には **izan / izango** を足します：*jakin ahal izan dut*（知ることができた）、*etorri ahal izango da*（来られるようになる）。下で見ます。
+> *Ahal* は形が変わりません。完了と未来には **izan / izango** を足します：*jakin ahal izan dut*（知ることができた）、*etorri ahal izango da*（来られるだろう）。下で見ます。
 
 ## 選択肢2：「真の」ahalera — *dezaket / naiteke*
 
 これは可能法そのもので、専用の助動詞を使います。動詞が他動詞か自動詞かによって、2つの系列があります。
 
-### 他動詞 (NOR-NORK): *dezaket*
+### 他動詞 (NOR-NORK)：*dezaket*
 
 | 人称代名詞 | 形 | 日本語 |
 |---|---|---|
 | nik | **dezaket** | 私はそれをできる |
-| zuk | **dezakezu** | 君はそれをできる |
+| zuk | **dezakezu** | あなたはそれをできる |
 | hark | **dezake** | 彼/彼女はそれをできる |
 | guk | **dezakegu** | 私たちはそれをできる |
-| zuek | **dezakezue** | 君たちはそれをできる |
+| zuek | **dezakezue** | あなたたちはそれをできる |
 | haiek | **dezakete** | 彼ら/彼女らはそれをできる |
 
 > **語尾なしの分詞 + dezaket**: *egin → egin dezaket*, *idatzi → idatz dezaket*, *jan → jan dezaket*。
 
-### 自動詞 (NOR): *naiteke*
+### 自動詞 (NOR)：*naiteke*
 
 | 人称代名詞 | 形 | 日本語 |
 |---|---|---|
 | ni | **naiteke** | 私はできる |
-| zu | **zaitezke** | 君はできる |
+| zu | **zaitezke** | あなたはできる |
 | hura | **daiteke** | 彼/彼女はできる |
 | gu | **gaitezke** | 私たちはできる |
-| zuek | **zaitezkete** | 君たちはできる |
+| zuek | **zaitezkete** | あなたたちはできる |
 | haiek | **daitezke** | 彼ら/彼女らはできる |
 
 > *Etor naiteke?* — 来てもいいですか？
@@ -120,7 +120,7 @@ exercises:
 
 | タイプ | 構造 | 例 |
 |---|---|---|
-| 他動詞 | 分詞（典型的な語末なし） + *dezaket* など | *Liburua **irakur dezakezu*** (君はその本を読むことができる) |
+| 他動詞 | 分詞（典型的な語尾なし） + *dezaket* など | *Liburua **irakur dezakezu*** (あなたはその本を読むことができる) |
 | 自動詞 | 分詞（典型的な語尾なし） + *naiteke* など | *Etor **zaitezke**?* (来られますか？) |
 
 > **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。*Jaiki* は *-i* を保ちます：*jaiki → jaiki*（*ireki → ireki*、*itxi → itxi*）。
@@ -154,11 +154,11 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 
 > *Atzo ezin nintzen joan, gaixorik nengoen.* — 昨日は病気だったので行けませんでした。
 
-## 法助動詞 vs 助動詞：「君はそれをできる」の3つの形
+## 法助動詞 vs 助動詞：「あなたはそれをできる」の3つの形
 
 1. **口語：** *Egin ahal duzu.* — 話し言葉で最も自然。
 2. **可能の助動詞：** *Egin dezakezu.* — よりフォーマル、または書き言葉。
-3. **ezinによる否定：** *Ezin duzu egin.* — 「君はそれをできない」の場合。
+3. **ezinによる否定：** *Ezin duzu egin.* — 「あなたはそれをできない」の場合。
 
 3つは共存しています。A2レベルでは、最初の2つを使いこなし、すべてを認識できるようにしましょう。
 
@@ -175,7 +175,7 @@ ahaleraの否定形には専用の単語 **ezin** があります。
 - *Lagunduko didazu, mesedez?* — 手伝ってくれますか？（頼みごとには未来形を使い、*ahal* は使いません）
 - *Bihar ezin naiz etorri.* — 明日は来られません。
 - *Hau uler dezaket.* — これは理解できます。
-- *Ezin duzu hori egin.* — 君はそれをすることはできません。
+- *Ezin duzu hori egin.* — あなたはそれをすることはできません。
 - *Goazen lasai, denbora dugu eta.* — 時間があるから、落ち着いて行こう。
 - *Etxea bihar eros daiteke.* — その家は明日買うことができます。
 

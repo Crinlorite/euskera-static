@@ -117,11 +117,11 @@ Pa preguntar polos precios n'eusquera y entender lo que te dicen al cobrar, prec
 | *Zenbat dira denera?* | ¿Cuánto ye en total? |
 | *Pagatu daiteke?* | ¿Pue pagase? |
 
-> **Zenbat** ye "cuánto / cuántos" — yá lo viste con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio du** = "val / cuesta".
+> **Zenbat** ye "cuánto / cuántos" — yá lo visti con *Zenbat urte dituzu?* ("¿Cuántos años tienes?"). **Balio du** = "val / cuesta".
 
 ## Númberos hasta 20 (recordatoriu)
 
-Yá viste los del 1 al 10 na unidá de la familia. Equí tienes los del 11 al 20:
+Yá visti los del 1 al 10 na unidá de la familia. Equí tienes los del 11 al 20:
 
 | Númberu | Eusquera |
 |---|---|
@@ -170,7 +170,7 @@ Equí ta la sorpresa del eusquera. Les decenes cuéntense **en grupos de 20**:
 
 ## Mercar dellos elementos
 
-Cuando pides más d'unu, recuerda usar **ditut** o **ditugu** en cuenta de *dut*/*dugu*:
+Cuando pides más d'ún, recuerda usar **ditut** o **ditugu** en cuenta de *dut*/*dugu*:
 
 - *Bi kafe hartuko ditut.* — Voi tomar dos cafés.
 - *Hiru ogitarteko hartuko ditugu.* — Vamos tomar tres bocadiellos.
@@ -182,13 +182,13 @@ Cuando pides más d'unu, recuerda usar **ditut** o **ditugu** en cuenta de *dut*
 - **doan** — de baldre
 
 > *Hau oso garestia da!* — ¡Esto ye percaro!
-> *Bilbon kafea merkea da.* — En Bilbo el café ye baratu.
+> *Bilbon kafea merkea da.* — En Bilbao'l café ye baratu.
 
 ## Mini-diálogu
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> Un café solo y un bocadiellu. ¿Cuánto ye en total?
+> Un café solu y un bocadiellu. ¿Cuánto ye en total?
 >
 > — *Lau euro eta berrogeita hamar.*
 >

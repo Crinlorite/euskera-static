@@ -91,7 +91,7 @@ exercises:
     es: O wifi ye de baldes
 ---
 
-Ya sabes plegar; agora toca **dormir**. De l'hotel a la casa rural (*landetxea* — muit tipica d'Euskal Herria), ista lección cubre la reserva, o check-in y as preguntas d'a estada.
+Ya sabes plegar; agora toca **dormir**. De l'hotel a la casa rural (*landetxea* — muito tipica d'Euskal Herria), ista lección cubre a reserva, o check-in y as preguntas d'a estada.
 
 ## An dormir
 
@@ -113,7 +113,7 @@ Ya sabes plegar; agora toca **dormir**. De l'hotel a la casa rural (*landetxea* 
 >
 > ***Zenbat da gaua**?* — Cuánto ye a nueit?
 
-A pieza gramatical d'a lección ye o **destinativo -rako / -(e)tarako** (pa): *gau baterako* (pa una nueit), *astebururako* (pa a fin de semana). Lo viés en A1 con *norentzat* (pa qui); isto ye o suyo primo pa tiempos y cosas.
+A pieza gramatical d'a lección ye o **destinativo -rako / -(e)tarako** (pa): *gau baterako* (pa una nueit), *astebururako* (pa a fin de semana). Lo viés en A1 con *norentzat* (pa quí); isto ye o suyo primo pa tiempos y cosas.
 
 ## En a recepción
 

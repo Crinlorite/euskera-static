@@ -87,7 +87,7 @@ exercises:
 | 12月31日 | *Urtezahar* | 大晦日 |
 | 12月24日 | *Olentzero* | プレゼントを運んでくる炭焼き職人のキャラクター |
 | 2月 / 3月 | *Inauteriak / Aratusteak* | カーニバル |
-| 2月4日 (前夜) | *Santa Agata* (通称: *Santa Ageda*) | 家々を回って歌う伝統的な歌 |
+| 2月4日 (前夜) | *Santa Agata* (通称：*Santa Ageda*) | 家々を回って歌う伝統的な歌 |
 | 2年ごと | *Korrika* | バスク語を支援するための市民マラソン |
 | 8月 | *Aste Nagusia* | ビルバオのセマナ・グランデ（大週間） |
 | 地域ごと（各村） | *Herriko jaiak* | 村祭り |
@@ -181,7 +181,7 @@ exercises:
 | 一方、ここでは... | *Hemen, aldiz, ...* |
 | Xと同じように | *X (NON) bezala* |
 | Xとは違って | *X ez bezala* |
-| ～に似ています | *X (NOREN) antzekoa da* |
+| 〜に似ています | *X (NOREN) antzekoa da* |
 | 全く違います | *Oso ezberdina da* |
 
 > **文化メモ**：バスクの祭りは、公式試験や実際の会話で最も頻繁に出題されるA2レベルのテーマの一つです。**あなた自身の好きな祭りについて**、いつ、どこで、何をするか、何が好きか、そして他の祭りと比較して、5つの文で説明文を作成してみましょう。これは完璧な総合演習になります。

@@ -105,7 +105,7 @@ Kiedy już potrafisz kogoś przedstawić (*Hau X da*), naturalnym kolejnym kroki
 
 ## Wzorce odpowiedzi
 
-Połącz to, czego się nauczyłeś. Struktura to: **podmiot + dopełnienia + czasownik**.
+Połącz to, co już umiesz. Struktura to: **podmiot + dopełnienia + czasownik**.
 
 | Temat | Przykładowe zdanie |
 |---|---|
@@ -117,7 +117,7 @@ Połącz to, czego się nauczyłeś. Struktura to: **podmiot + dopełnienia + cz
 
 ## Miejscownik `-(e)an` dla miejsca pracy
 
-Sufiks **`-(e)an`** („w”) znasz już z lekcji o dzielnicy i o miejscu zamieszkania. Tutaj używasz go, aby powiedzieć, gdzie ktoś pracuje.
+Przyrostek **`-(e)an`** („w”) znasz już z lekcji o dzielnicy i o miejscu zamieszkania. Tutaj używasz go, aby powiedzieć, gdzie ktoś pracuje.
 
 | Miejsce | Zdanie |
 |---|---|
@@ -151,7 +151,7 @@ Połączenie zawodu z miejscem to właśnie to, co nadaje spójności przedstawi
 
 ## Prosta rutyna
 
-Aby opisać, co ktoś zwykle robi, powtórz wzorzec **`-ten` / `-tzen` + du**, który widziałeś już przy obowiązkach domowych:
+Aby opisać, co ktoś zwykle robi, powtórz wzorzec **`-ten` / `-tzen` + du**, znany już z lekcji o obowiązkach domowych:
 
 - *Goizean **lana hasten du** zortzietan.* — Zaczyna pracę o ósmej.
 - *Eguerdian **etxean bazkaltzen du**.* — W południe je obiad w domu.

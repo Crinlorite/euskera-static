@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (rematará)
 ---
 
-Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera puerta: **o futuro** (*geroaldia*). A buena noticia: si ya dominas os participios (y los dominas dende l'A1!), o futuro ye cuasi un regalo — se construye **sobre o participio**, sin formas nuevas de l'auxiliar.
+Dica agora sapebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera puerta: **o futuro** (*geroaldia*). A buena noticia: si ya dominas os participios (y los dominas dende l'A1!), o futuro ye cuasi un regalo — se construye **sobre o participio**, sin formas nuevas de l'auxiliar.
 
 ## A formula
 
@@ -113,10 +113,10 @@ Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera p
 | Iré | *joango naiz* | joan + **-go** + naiz |
 | Mincharé | *jango dut* | jan + **-go** + dut |
 | Mercaré | *erosiko dut* | erosi + **-ko** + dut |
-| Lo veremos | *ikusiko dugu* | ikusi + **-ko** + dugu |
+| Lo veyeremos | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | Plegará | *helduko da* | heldu + **-ko** + da |
 
-**L'auxiliar no cambia**: ye o mesmo *naiz/da/dut/dugu…* de siempre. A sola cosa nueva ye o sufixo d'o participio.
+**L'auxiliar no cambea**: ye o mesmo *naiz/da/dut/dugu…* de siempre. A sola cosa nueva ye o sufixo d'o participio.
 
 ## ¿-ko u -go? A sola regla que cal memorizar
 
@@ -125,7 +125,7 @@ Dica agora sabebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera p
 | **-n** | **-go** (a n se conserva) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocal u consonant (a resta) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota de dialecto:** en Navarra y Iparralde sentirás *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correcto (norma 85 d'Euskaltzaindia); en iste curso femos servir **-go**, a forma mas estendida.
+> **Nota de dialecto:** en Navarra y Iparralde sentirás *eginen, joanen* (-en en cuenta de -go). Tamién ye batua correcto (norma 85 d'Euskaltzaindia); en iste curso femos servir **-go**, a forma más estendida.
 
 ## Os tres grans: izan, ukan, egon
 
@@ -141,11 +141,11 @@ Para cuenta: *izan* sirve pa **ser** y pa **tener** — lo distingue l'auxiliar 
 
 > *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Manyana por o maitín feré esporte, y dimpués mincharé con os amigos.
 >
-> *Datorren astean amona **ikusiko dugu**.* — A semana que viene veremos a la güela.
+> *Datorren astean amona **ikusiko dugu**.* — A semana que viene veyeremos a la güela.
 >
 > *Ez kezkatu, garaiz **helduko gara**.* — No te'n faigas, plegaremos a tiempo.
 >
-> *Noiz **esango diozu** egia?* — ¿Cuándo le dirás a verdat?
+> *Noiz **esango diozu** egia?* — ¿Cuan le dirás a verdat?
 
 ## Dialogo
 

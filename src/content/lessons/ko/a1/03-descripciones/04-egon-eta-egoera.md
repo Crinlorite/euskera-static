@@ -136,7 +136,7 @@ exercises:
 | *ondo* | 좋은, 잘 |
 | *gaizki* | 나쁜, 잘못 |
 
-> 이 단어들 중 일부는 `-ik`(*pozik*, *gaixorik*)나 `-ta`(*nekatuta*, *ezkonduta*)로 끝나고, 일부는 부사(*ondo*, *gaizki*)이며, 또 다른 일부는 부사처럼 관사 없이 쓰는 형용사(*haserre*, *triste*, *lasai*, *urduri*)입니다. 어느 것도 *izan*과 함께 쓰이는 형용사의 특징인 어미 `-a`를 붙이지 않습니다. 이것은 *egon*의 일반 규칙이 아닙니다. 다른 형용사와는 `-a`를 듣게 됩니다. 특히 Hegoalde에서입니다(*Gazia dago zopa* — "수프가 짜다", *Oso ona dago* — "아주 맛있다").
+> 이 단어들 중 일부는 `-ik`(*pozik*, *gaixorik*)나 `-ta`(*nekatuta*, *ezkonduta*)로 끝나고, 일부는 부사(*ondo*, *gaizki*)이며, 또 다른 일부는 부사처럼 관사 없이 쓰는 형용사(*haserre*, *triste*, *lasai*, *urduri*)입니다. 어느 것도 *izan*과 함께 쓰이는 형용사의 특징인 어미 `-a`를 붙이지 않습니다. 이것은 *egon*의 일반 규칙이 아닙니다. 다른 형용사에는 `-a`를 붙여 말하는 것도 듣게 됩니다. 특히 Hegoalde에서 그렇습니다(*Gazia dago zopa* — "수프가 짜다", *Oso ona dago* — "아주 맛있다").
 
 ## 대표적인 문장
 

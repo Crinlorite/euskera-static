@@ -106,7 +106,7 @@ exercises:
   - { eu: 'Zenbat da dena?', es: '¿Cuánto ye too?' }
 ---
 
-Esta lleición enseña les frases que se repiten una y otra vez na tienda. Con cuatro o cinco fórmules puedes resolver casi cualquier situación.
+Esta lleición enseña les frases que se repiten una y otra vez na tienda. Con cuatro o cinco fórmules puedes resolver cuasi cualquier situación.
 
 ## El ritual del turnu
 
@@ -119,15 +119,15 @@ Cuando llegue'l to turnu van dicite:
 - **Zer nahi duzu?** — ¿Qué quies?
 - **Esan!** — ¡Di!
 
-## Pedir lo que quies
+## Pidir lo que quies
 
 Tres maneres frecuentes, de más coloquial a más cortés:
 
 | Eusquera | Asturianu | Tonu |
 |---|---|---|
-| **Eman kilo bat sagar, mesedez.** | Dame un quilu mazanes, por favor. | direutu, neutru |
-| **Jarriko al didazu kilo bat sagar?** | ¿Pónesme un quilu mazanes? | cortés (futuru + cortesía) |
-| **Hartuko dut kilo bat sagar.** | Llevo un quilu mazanes. | confirmando la eleición |
+| **Eman kilo bat sagar, mesedez.** | Dame un quilo mazanes, por favor. | direutu, neutru |
+| **Jarriko al didazu kilo bat sagar?** | ¿Pónesme un quilo mazanes? | cortés (futuru + cortesía) |
+| **Hartuko dut kilo bat sagar.** | Llevo un quilo mazanes. | confirmando la eleición |
 
 > *-Ko / -go* ye la marca del futuru: *jarri → jarriko*, *hartu → hartuko*. Úsase munchísimo p'allandiar los pidimientos.
 

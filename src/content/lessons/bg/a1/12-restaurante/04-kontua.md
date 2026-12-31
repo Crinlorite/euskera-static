@@ -104,7 +104,7 @@ exercises:
 | *Txartelaz ordain dezaket?* | Мога ли да платя с карта? |
 | *Eskudirutan ordainduko dut.* | Ще платя в брой. |
 | *Tori!* | Заповядай! (при подаване на парите) |
-| *Hemen daukazu kanbioa.* | Ето ви рестото. |
+| *Hemen daukazu kanbioa.* | Ето Ви рестото. |
 | *Ez daukat kanbiorik.* | Нямам дребни. |
 
 > *Eskudiru* = "пари в ръка" → в брой. *Txartel* = карта. *Kanbio* е заемка и се използва съвсем нормално.
@@ -120,7 +120,7 @@ exercises:
 ## Сбогуване
 
 - **Eskerrik asko, oso goxo zegoen!** — Много благодаря, беше много вкусно!
-- **Zuri! Agur!** — И аз на вас! Довиждане!
+- **Zuri! Agur!** — И аз на Вас! Довиждане!
 - **Hurrengora arte!** — До следващия път!
 
 ## Цяла минисцена

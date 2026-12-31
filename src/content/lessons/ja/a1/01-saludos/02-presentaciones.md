@@ -60,15 +60,15 @@ exercises:
 
 | バスク語 | 日本語 |
 |---|---|
-| *Ni Egoitz naiz.* | 私はEgoitzです。 |
-| *Ni Maialen naiz.* | 私はMaialenです。 |
-| *Ni Hodei naiz.* | 私はHodeiです。 |
+| *Ni Egoitz naiz.* | 私はエゴイツです。 |
+| *Ni Maialen naiz.* | 私はマイアレンです。 |
+| *Ni Hodei naiz.* | 私はオデイです。 |
 
 動詞 **izan**（「〜である」）は人称によって変化します。今のところ、次の三つの形だけを覚えましょう。
 
 - *Ni* + **naiz** → 私は〜です
 - *Zu* + **zara** → あなたは〜です
-- *Hura* + **da** → 彼／彼女は〜です
+- *Hura* + **da** → 彼/彼女は〜です
 
 > バスク語では動詞に文法上の性がありません。*Hura da* は「彼です」にも「彼女です」にも同じように使えます。文脈や名前で判断します。
 

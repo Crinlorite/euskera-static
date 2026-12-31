@@ -97,7 +97,7 @@ exercises:
 | Примерочная | *probagela* |
 | Размер | *neurria* |
 | Какой у вас размер? | *Zein neurri erabiltzen duzu?* |
-| Мне хорошо / плохо сидит | *Ondo / gaizki geratzen zait* |
+| На мне хорошо / плохо сидит | *Ondo / gaizki geratzen zait* |
 | Слишком большой / маленький | *Handiegia / txikiegia* |
 | У вас есть в другом цвете? | *Beste kolore batean baduzue?* |
 | А на размер больше? | *Eta neurri bat handiagoan?* |
@@ -140,7 +140,7 @@ exercises:
 
 > ***Merkealdia** dago: dena **% 50ean**!* — Распродажа: всё со скидкой 50 %!
 >
-> *Deskontuarekin, **19,95 euro** bakarrik.* — Со скидкой, всего 19,95 €.
+> *Deskontuarekin, **19,95 euro** bakarrik.* — Со скидкой всего 19,95 €.
 >
 > *Bi erosita, **hirugarrena doan**.* — При покупке двух третья вещь бесплатно.
 

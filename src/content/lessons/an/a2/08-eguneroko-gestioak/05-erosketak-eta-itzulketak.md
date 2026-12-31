@@ -87,7 +87,7 @@ exercises:
     es: Tiene un defecto
 ---
 
-Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-te ropa, barallar-te con as tallas y — o chefe final — **cambear u tornar** sin suar. Con dos viellos amigos treballando: o *-egi* (masiau) y o NOR-NORI (*geratzen zait*).
+Mercar ya en sapebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-te ropa, barallar-te con as tallas y — o chefe final — **cambear u tornar** sin suar. Con dos viellos amigos treballando: o *-egi* (masiau) y o NOR-NORI (*geratzen zait*).
 
 ## En o prebador
 
@@ -99,8 +99,8 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 | Qué talla fas servir? | *Zein neurri erabiltzen duzu?* |
 | Me queda bien / mal | *Ondo / gaizki geratzen zait* |
 | Masiau gran / chicot | *Handiegia / txikiegia* |
-| En teniz en unatra color? | *Beste kolore batean baduzue?* |
-| Y en una talla mas? | *Eta neurri bat handiagoan?* |
+| En tenez en unatra color? | *Beste kolore batean baduzue?* |
+| Y en una talla más? | *Eta neurri bat handiagoan?* |
 
 > *— Praka hauek **probatu ditzaket**?*
 >
@@ -134,11 +134,11 @@ Mercar ya en sabebas dende l'A1. Ista lección ye o **ran 2 de botiga**: prebar-
 >
 > *— Primeran, eskerrik asko.*
 
-Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *itzuliko dizugu* (te lo tornaremos). A unidat 03 currando en a vida real.
+Para cuenta en o NOR-NORI-NORK encadenau: *itzuliko didazue* (me lo tornarez), *itzuliko dizugu* (te lo tornaremos). A unidat 03 currando en a vida reyal.
 
 ## Rebaixas y precios (repaso con chispa)
 
-> ***Merkealdia** dago: dena **% 50ean**!* — Bi ha rebaixas: todo a o 50 %!
+> ***Merkealdia** dago: dena **% 50ean**!* — Bi ha rebaixas: tot a o 50 %!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Con o descuento, solo 19,95 €.
 >

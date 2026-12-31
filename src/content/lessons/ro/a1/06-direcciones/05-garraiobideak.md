@@ -108,7 +108,7 @@ Ambele forme (*Nola* și *Zerez*) sunt valide și frecvente. *Nola* este mai gen
 | bizikleta | **bizikletaz** | cu bicicleta |
 | motor | **motorrez** | cu motocicleta |
 | hegazkin | **hegazkinez** | cu avionul |
-| itsasontzi | **itsasontziz** | cu barca |
+| itsasontzi | **itsasontziz** | cu vaporul |
 | furgoneta | **furgonetaz** | cu furgoneta |
 | zaldi (cal) | **zaldiz** | călare |
 
@@ -152,4 +152,4 @@ La prima vedere, *oinez* pare un caz aparte („cu piciorul”), dar în realita
 | **Nondik?** | -tik | De unde? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Cum? / Cu ce? | *Tren**ez** noa.* |
 
-> **Pont:** cele trei sufixe împreună formează aproape orice propoziție de călătorie. De exemplu: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — „Mergem de la Bilbao la Donostia cu autobuzul, să vizităm un prieten.” Dacă stăpânești aceste trei sufixe + formele sintetice ale verbelor *joan* și *etorri*, poți vorbi despre orice deplasare din viața de zi cu zi.
+> **Sfat:** cele trei sufixe împreună formează aproape orice propoziție de călătorie. De exemplu: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — „Mergem de la Bilbao la Donostia cu autobuzul, să vizităm un prieten.” Dacă stăpânești aceste trei sufixe + formele sintetice ale verbelor *joan* și *etorri*, poți vorbi despre orice deplasare din viața de zi cu zi.

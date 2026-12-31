@@ -100,7 +100,7 @@ exercises:
     es: habe geschlafen
 ---
 
-**Transitive Verben** sind solche, die ein Objekt haben: jemand isst *etwas*, sieht *etwas*, liest *etwas*. Im Baskischen verwenden diese Verben das Hilfsverb **ukan** (dut, duzu, du…). In der nahen Vergangenheit lautet die Formel:
+**Transitive Verben** sind solche, die ein Objekt haben: Jemand isst *etwas*, sieht *etwas*, liest *etwas*. Im Baskischen verwenden diese Verben das Hilfsverb **ukan** (dut, duzu, du…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
@@ -161,7 +161,7 @@ Um „ich habe X nicht getan“ zu sagen, steht **ez** vor dem Hilfsverb:
 >
 > *Ez du egunkaria irakurri.* — Er/Sie hat die Zeitung nicht gelesen.
 >
-> *Ez dugu ardorik edan.* — Wir haben keinen Wein getrunken. (Beachte *ardorik*: bei der Verneinung trägt das Objekt oft die partitive Endung **-rik**.)
+> *Ez dugu ardorik edan.* — Wir haben keinen Wein getrunken. (Beachte *ardorik*: Bei der Verneinung trägt das Objekt oft die partitive Endung **-rik**.)
 
 ## Mini-Dialog
 

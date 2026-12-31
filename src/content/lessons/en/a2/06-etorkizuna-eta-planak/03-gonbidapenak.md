@@ -107,19 +107,19 @@ exercises:
 
 Knowing the future is all well and good, but social life calls for something more concrete: **inviting, making plans, meeting up, and responding** — saying yes, saying no, maybe another day. This lesson is pure conversational muscle.
 
-## Inviting and Proposing
+## Inviting and proposing
 
 | English | Basque |
 |---|---|
 | Do you want to have dinner with me? | *Nirekin afaldu **nahi duzu**?* |
 | Why don't we go to the movies? | ***Zergatik ez** goaz zinemara?* |
-| Fancy a coffee? | *Kafe bat **hartuko dugu**?* |
+| Feel like a coffee? | *Kafe bat **hartuko dugu**?* |
 | I'm inviting you | ***Gonbidatzen zaitut*** |
 | It's on me (I'm paying) | ***Nire kontu*** |
 
 > **Tip:** the most natural way to suggest something among friends is simply using the future tense as a question: *Kafe bat hartuko dugu?* (shall we have a coffee?), *Mendira joango gara larunbatean?* (shall we go to the mountains on Saturday?).
 
-## Meeting Up: Where and When
+## Meeting up: where and when
 
 | English | Basque |
 |---|---|
@@ -149,9 +149,9 @@ Knowing the future is all well and good, but social life calls for something mor
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Thanks, but I have other plans.
 
-> **Cultural note:** in the Basque Country, the quintessential social plan is the ***poteo*** (*poteoa*): going from bar to bar having *potes* (small drinks) with your *cuadrilla* (group of friends). If someone asks you *«Poteoa egingo dugu?»*, you know how to accept: *Primeran!*
+> **Cultural note:** in the Basque Country, the quintessential social plan is the ***poteo*** (*poteoa*): going from bar to bar having *potes* (small drinks) with your *kuadrilla* (group of friends). If someone asks you *«Poteoa egingo dugu?»*, you know how to accept: *Primeran!*
 
-## Complete Dialogue
+## Complete dialogue
 
 > *— Aizu, Maite! Larunbatean kontzertu bat dago Kafe Antzokian. **Etorri nahi duzu**?*
 >
@@ -165,7 +165,7 @@ Knowing the future is all well and good, but social life calls for something mor
 >
 > *— **Primeran**! Han **egongo naiz**.*
 
-## To Remember
+## To remember
 
 Three pieces and you've got any conversation about plans sorted:
 

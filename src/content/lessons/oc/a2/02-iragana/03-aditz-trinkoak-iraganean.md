@@ -114,7 +114,7 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 
 ## *Joan* (anar)
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
 | ni | **nindoan** | anaua |
 | zu | **zindoazen** | anaues |
@@ -123,52 +123,52 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 | zuek | **zindoazten** | anàuetz |
 | haiek | **zihoazen** | anauen |
 
-> *Egunero zortzietan lanera **nindoan**.* — Cada dia anèue a trabalhar tàs ueit.
+> *Egunero zortzietan lanera **nindoan**.* — Cada dia anaua a trabalhar as ueit.
 
 ## *Etorri* (vier)
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
-| ni | **nentorren** | via |
-| zu | **zentozen** | vies |
-| hura | **zetorren** | vie |
-| gu | **gentozen** | víem |
-| zuek | **zentozten** | víetz |
-| haiek | **zetozen** | vien |
+| ni | **nentorren** | venguia |
+| zu | **zentozen** | venguies |
+| hura | **zetorren** | venguie |
+| gu | **gentozen** | venguíem |
+| zuek | **zentozten** | venguíetz |
+| haiek | **zetozen** | venguien |
 
-> *Lagunak Donostiatik **zetozen**.* — Es amics vien de Sant Sebastian.
+> *Lagunak Donostiatik **zetozen**.* — Es amics venguien de Donostia.
 
 ## *Ibili* (caminar)
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
 | ni | **nenbilen** | caminaua |
 | hura | **zebilen** | caminaue |
 | gu | **genbiltzan** | caminàuem |
 | haiek | **zebiltzan** | caminauen |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi caminèue pera montanha damb es sòns amics.
+> *Garazi mendian **zebilen** lagunekin.* — Garazi caminaue pera montanha damb es sòns amics.
 
-## Quan utilize *nindoan* e quan *joan nintzen*?
+## Quan utilizi *nindoan* e quan *joan nintzen*?
 
 Ei era qüestion clau. Aproximadament:
 
 | Forma | Tipe de passat | Exemple |
 |---|---|---|
-| **Joan nintzen** (analitica + participi) | Hèt pontuau, barrat, complet | *Atzo Bilbora **joan nintzen** zortzietan.* (= ager anèri a Bilbao) |
-| **Nindoan** (sintetica) | Accion en cors, abitud, descripcion deth passat | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= anèue cap a Bilbao quan vedí un coneishut) |
+| **Joan nintzen** (analitica + participi) | Hèt puntuau, barrat, complèt | *Atzo Bilbora **joan nintzen** zortzietan.* (= ager anè tà Bilbao) |
+| **Nindoan** (sintetica) | Accion en cors, abitud, descripcion deth passat | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= anaua cap a Bilbao quan vedí un coneishut) |
 
-> **Règla rapida:** era forma sintetica (*nindoan, nentorren, nenbilen*) descriu era **scèna** deth passat. Era forma damb participi (*joan nintzen, etorri nintzen*) compde eth **hèt** deth passat. Era diferéncia ei fòrça semblanta a *anèue / anèri* en aranés.
+> **Règla rapida:** era forma sintetica (*nindoan, nentorren, nenbilen*) descriu era **scèna** deth passat. Era forma damb participi (*joan nintzen, etorri nintzen*) conde eth **hèt** deth passat. Era diferéncia ei fòrça semblanta a *anaua / anè* en aranés.
 
 ## Vèrbs sintetics NOR-NORK: *neukan*, *nekien*
 
-Aguesti dus es brembam dera leccion anteriora pr'amor que tanben apartien ara familha *trinkoak*:
+Aguesti dus les brembam dera leçon anteriora pr'amor que tanben apartien ara familha *trinkoak*:
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz auie ua bicicleta arroja.
+> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz auie ua bicicleta ròia.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Arrès non sabie perqué venguec.
+> *Inork ez **zekien** zergatik etorri zen.* — Arrés non sabie perqué venguec.
 
-Auti vèrbs sintetics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareishen mens en A2 quotidian; ne n'i a pro damb reconéisher-les.
+Auti vèrbs sintetics NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) apareishen mens en A2 quotidian; n'i a pro damb reconéisher-les.
 
 ## Mini-tèxte
 

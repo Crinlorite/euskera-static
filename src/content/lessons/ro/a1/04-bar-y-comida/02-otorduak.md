@@ -113,7 +113,7 @@ Fiecare masă a zilei are numele ei în limba bască, și cunoașterea lor te va
 | *bazkaldu* | a lua prânzul |
 | *afaldu* | a cina |
 
-> Există verbe specifice pentru fiecare masă (la fel ca în română „a lua micul dejun / a lua prânzul / a cina”). La nivelul A1 mai degrabă le vei recunoaște decât le vei conjuga — deocamdată este suficient să știi că există.
+> Există verbe specifice pentru fiecare masă (la fel ca în română „a prânzi” sau „a cina”). La nivelul A1 mai degrabă le vei recunoaște decât le vei conjuga — deocamdată este suficient să știi că există.
 
 ## Foame și sete
 
@@ -128,7 +128,7 @@ Pentru a spune „mi-e foame” / „mi-e sete” în bască, cel mai simplu est
 
 ## Expresii tipice
 
-- *Goizean gosaria hartzen dut.* — Dimineața iau micul dejun (literal: „iau micul dejun”).
+- *Goizean gosaria hartzen dut.* — Dimineața iau micul dejun.
 - *Hamaiketakoa egiten dugu lankideekin.* — Luăm *hamaiketako* cu colegii.
 - *Etxean bazkaltzen dut.* — Iau prânzul acasă.
 - *Afari ona prestatu dugu.* — Am pregătit o cină bună.

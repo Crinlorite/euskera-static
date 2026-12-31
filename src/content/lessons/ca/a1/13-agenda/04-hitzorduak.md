@@ -160,7 +160,7 @@ Frases típiques per concretar:
 - **Lanpetuta nago.** — Estic ocupat/ada.
 - **Gauza asko egin behar ditut.** — Tinc moltes coses per fer.
 
-## Mini-diàleg
+## Minidiàleg
 
 > — *Aizu, kafe bat hartuko dugu bihar?*
 >

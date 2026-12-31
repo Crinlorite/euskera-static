@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*。（没有一条单行规则：*da, gara, zara, dira* 把 *-a* 换成 *-en*；*du, dago* 以及以辅音结尾的加上 *-en*；以人称标记结尾的——*duzu, dugu, dute*——以及 *dauka*，只加 *-n*；词尾的 *-t* 变为 *-da-*。两天后你的耳朵就会习惯了。）
+如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*。（没有一句话就能说清的规则：*da, gara, zara, dira* 把 *-a* 换成 *-en*；*du, dago* 以及以辅音结尾的加上 *-en*；以人称标记结尾的——*duzu, dugu, dute*——以及 *dauka*，只加 *-n*；词尾的 *-t* 变为 *-da-*。两天后你的耳朵就会习惯了。）
 
 ## "Ea" — 万能词
 
@@ -136,11 +136,11 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 我不知道是否… | *Ez dakit … -(e)n* |
-| 你知道是否…？ | *Badakizu … -(e)n?* |
-| 问问他/她是否… | *Galdetu (iezaiozu) ea … -(e)n* |
-| 我不记得是否… | *Ez naiz gogoratzen … -(e)n* |
-| 我不确定是否… | *Ez nago ziur … -(e)n* |
+| 我不知道是否…… | *Ez dakit … -(e)n* |
+| 你知道是否……？ | *Badakizu … -(e)n?* |
+| 问问他/她是否…… | *Galdetu (iezaiozu) ea … -(e)n* |
+| 我不记得是否…… | *Ez naiz gogoratzen … -(e)n* |
+| 我不确定是否…… | *Ez nago ziur … -(e)n* |
 
 ## 实战演练
 

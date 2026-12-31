@@ -108,7 +108,7 @@ En basque, les salutations changent selon le moment de la journée. La formule u
 
 ## Se retrouver
 
-Quand vous revoyez quelqu'un après une longue absence, la salutation naturelle est **Aspaldiko!** (« ça fait longtemps ! »).
+Quand tu revois quelqu'un après une longue absence, la salutation naturelle est **Aspaldiko!** (« ça fait longtemps ! »).
 
 ## Pour prendre congé
 
@@ -117,13 +117,13 @@ La formule la plus universelle pour prendre congé est **Agur**, l'équivalent d
 - **Gero arte** — à plus tard
 - **Bihar arte** — à demain
 - **Hurrengora arte** — à la prochaine
-- **Ondo ibili** / **Ondo segi** — portez-vous bien (littéralement : « marchez bien »)
+- **Ondo ibili** / **Ondo segi** — porte-toi bien (littéralement : « marche bien »)
 
 ## « Merci » et « de rien »
 
-Deux phrases que vous utiliserez constamment :
+Deux phrases que tu utiliseras constamment :
 
 - **Eskerrik asko** (ou **Mila esker**) — merci beaucoup
 - **Ez horregatik** — de rien
 
-> **Note culturelle :** au Pays Basque, beaucoup de gens alternent naturellement l'espagnol et le basque. Commencer la conversation avec *Kaixo* ou *Egun on* est une manière aimable de montrer que vous connaissez la langue.
+> **Note culturelle :** au Pays Basque, beaucoup de gens alternent naturellement l'espagnol et le basque. Commencer la conversation avec *Kaixo* ou *Egun on* est une manière aimable de montrer que tu connais la langue.

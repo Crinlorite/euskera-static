@@ -121,7 +121,7 @@ Ngir laaj njëg ci euskera te dégg li ñu lay wax boo dee fey, soxla nga ñaari
 
 ## Lim yi ba 20 (fàttaliku)
 
-Gis nga yi 1 ba 10 ci unitesu njaboot. Fii yi 11 ba 20:
+Gis nga yi 1 ba 10 ci unite bu njaboot. Fii yi 11 ba 20:
 
 | Lim | Euskera |
 |---|---|
@@ -154,7 +154,7 @@ Fii la li jaaxal ci euskera. Fukk yu mag dañu leen di waññ **ci mbooloo yu ñ
 | 90 | *laurogeita hamar* | "ñeenti ñaar-fukk ak fukk" |
 | 100 | *ehun* | ndag |
 
-> Ci lim yi ci diggante, tolluwaay bi mooy noonu: 25 = *hogeita bost* ("ñaar-fukk ak juróom"), 67 = *hirurogeita zazpi* ("ñetti ñaar-fukk ak juróom-ñaar"). Jafe na ci njëlbéen; boo ko jëfënte ci bar bi ak njëg yi, mën nga ko.
+> Ci lim yi ci diggante, tolluwaay bi mooy noonu: 25 = *hogeita bost* ("ñaar-fukk ak juróom"), 67 = *hirurogeita zazpi* ("ñetti ñaar-fukk ak juróom-ñaar"). Jafe na ci njëlbéen; boo ko jëfandikoo ci bar bi ak njëg yi, mën nga ko.
 
 ## Wax njëg
 

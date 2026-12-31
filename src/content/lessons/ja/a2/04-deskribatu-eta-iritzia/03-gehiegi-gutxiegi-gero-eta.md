@@ -82,10 +82,10 @@ exercises:
     - { eu: "askoz hobeto", es: "ずっとよい" }
 ---
 
-このレッスンでは、比較表現をさらに2つの要素で補完します:
+このレッスンでは、比較表現をさらに2つの要素で補完します：
 
 1. **過剰と不足** (*-egi, gehiegi, gutxiegi*)。
-2. **進行比較** (ますます〜 / ますます〜でない: *gero eta...*)。
+2. **進行比較** (ますます〜 / ますます〜でない：*gero eta...*)。
 
 さらに、ニュアンスを加える便利な修飾語 (*pixka bat, askoz, dezente*) も学びます。
 
@@ -126,7 +126,7 @@ exercises:
 >
 > *Hori **gehiegi** da niretzat.* — それは私には多すぎます。
 
-## 進行比較: *gero eta + -ago*
+## 進行比較：*gero eta + -ago*
 
 「**ますますXになる**」や「**ますますXでなくなる**」を表現するために、バスク語では非常に表現豊かな形式を使います：
 
@@ -149,7 +149,7 @@ exercises:
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — 若者たちはますますバスク語を話さなくなっています。
 
-> **記憶のヒント:** *gero eta* は文字通り「そして、それから」という意味です。「そして、それから、さらに…」という考え方です。これは進行を表すバスク語の方法です。
+> **記憶のヒント：** *gero eta* は文字通り「そして、それから」という意味です。「そして、それから、さらに…」という考え方です。これは進行を表すバスク語の方法です。
 
 ## *Hain* — 「それほど」（肯定・否定と共に）
 
@@ -183,8 +183,8 @@ exercises:
 
 厳密なA2レベルを超えますが、覚えておくと便利です：
 
-- *Hain* + 形容詞 + *non/ezen* — とても…なので〜: *Hain pozik zegoen, non kantatzen hasi zen* (彼はとても喜んでいたので歌い始めました)。
-- *Hainbeste* — こんなにたくさんの（量を強調）: *Hainbeste lan dago!*
+- *Hain* + 形容詞 + *non/ezen* — とても…なので〜：*Hain pozik zegoen, non kantatzen hasi zen* (彼はとても喜んでいたので歌い始めました)。
+- *Hainbeste* — こんなにたくさんの（量を強調）：*Hainbeste lan dago!*
 
 ## ミニテキスト
 
@@ -200,4 +200,4 @@ exercises:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **文化メモ:** 手頃な価格の住宅 (*etxebizitza*) の不足は、A2レベルの時事問題に関する会話でよく出る話題です: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*。このレッスンで、会話に参加するための語彙が身につきます。
+> **文化メモ：** 手頃な価格の住宅 (*etxebizitza*) の不足は、A2レベルの時事問題に関する会話でよく出る話題です：*gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*。このレッスンで、会話に参加するための語彙が身につきます。

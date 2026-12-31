@@ -91,7 +91,7 @@ exercises:
     es: Intenta tar tranquilu
 ---
 
-Esta lleición integra los tres temes de la unidá: damos **conseyos**, prohibiciones y recomendaciones pa una vida sana. Vas aprender l'**imperativu negativu** y un puñáu de fórmules A2 bien productives pa opinar sobre lo que convien facer.
+Esta lleición integra los tres temes de la unidá: damos **conseyos**, prohibiciones y recomendaciones pa una vida sana. Vas deprender l'**imperativu negativu** y un puñáu de fórmules A2 bien productives pa opinar sobre lo que convién facer.
 
 ## Imperativu negativu: *ez* + participiu
 
@@ -109,7 +109,7 @@ La forma más cenciella y la que más vas usar:
 | Nun tengas mieu | *Ez izan beldurrik* |
 | Nun corras | *Ez korrika egin* |
 
-> El partitivu (*-ik* tres consonante, *-rik* tres vocal) apaez con frecuencia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como n'asturianu "nun bebas (nada d')alcohol". Vístilo de pasada n'A1 y n'A2 yá convien reconocelo.
+> El partitivu (*-ik* tres consonante, *-rik* tres vocal) apaez con frecuencia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como n'asturianu "nun bebas (nada d')alcohol". Vístilo de pasada n'A1 y n'A2 yá convién reconocelo.
 
 ## Imperativu negativu enfáticu: *ez ezazu*
 
@@ -125,7 +125,7 @@ En testos más formales o cuando quies enfatizar la prohibición, apaez la forma
 
 ## Dar conseyos: *hobe duzu / komeni zaizu*
 
-P'A2, dos fórmules que convien memorizar como un bloque:
+P'A2, dos fórmules que convién memorizar como un bloque:
 
 ### *Hobe duzu + -tzea* — "ye meyor que (tu)..."
 
@@ -137,18 +137,18 @@ P'A2, dos fórmules que convien memorizar como un bloque:
 
 Más distante: **hobe litzateke** + *-tzea* — "sería meyor".
 
-### *Komeni zaizu / komeni da* — "conviénte / convien"
+### *Komeni zaizu / komeni da* — "conviénte / convién"
 
 | Asturianu | Eusquera |
 |---|---|
 | Conviénte andar más | *Gehiago **ibiltzea** komeni zaizu* |
-| Convien comer fruta | *Fruta **jatea** komeni da* |
-| Nun te convien fumar | *Erretzea **ez zaizu komeni*** |
+| Convién comer fruta | *Fruta **jatea** komeni da* |
+| Nun te convién fumar | *Erretzea **ez zaizu komeni*** |
 
 ### Otres fórmules útiles
 
 - *Garrantzitsua da + -tzea* — Ye importante…
-- *Beharrezkoa da + -tzea* — Ye necesariu…
+- *Beharrezkoa da + -tzea* — Ye necesario…
 - *Saiatu + -tzen* — Intentar…
 - *Onena da + -tzea* — Lo meyor ye…
 

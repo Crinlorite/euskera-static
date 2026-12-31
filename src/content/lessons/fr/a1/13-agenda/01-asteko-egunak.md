@@ -110,9 +110,9 @@ Avant de parler de projets et d'agenda, révisons les jours de la semaine et app
 
 > **Astuce mnémonique :** le mot **aste** (semaine) apparaît au début des jours ouvrables. *Astelehen-, astearte-, asteazken-* énumèrent presque à voix haute le début, le milieu et la fin de la semaine.
 
-## Dire "le lundi" — suffixe `-(e)an`
+## Dire "lundi" — suffixe `-(e)an`
 
-Pour dater un événement, on ajoute `-(e)an` au jour :
+Pour dater un événement, on ajoute `-(e)an` au jour ("lundi", sans article ; "le lundi" veut plutôt dire "tous les lundis") :
 
 | Jour | "Le + jour" |
 |---|---|
@@ -124,7 +124,7 @@ Pour dater un événement, on ajoute `-(e)an` au jour :
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut.* — Je travaille le lundi.
+- *Astelehenean lan egiten dut.* — Lundi, je travaille.
 - *Larunbatean afaltzera joango gara.* — Samedi, nous irons dîner.
 
 ## Dire "tous les X" — suffixe `-ero`
@@ -141,11 +141,11 @@ Pour une fréquence régulière :
 
 | Basque | Français |
 |---|---|
-| *Astelehenean kiroldegira noa.* | Le lundi, je vais au complexe sportif. |
-| *Asteartean euskara klasea dut.* | Le mardi, j'ai cours de basque. |
-| *Ostiralean parranda egiten dugu.* | Le vendredi, on sort faire la fête. |
+| *Astelehenean kiroldegira noa.* | Lundi, je vais au complexe sportif. |
+| *Asteartean euskara klasea dut.* | Mardi, j'ai cours de basque. |
+| *Ostiralean parranda egiten dugu.* | Vendredi, on sort faire la fête. |
 | *Larunbatean familiaren etxera joango naiz.* | Samedi, j'irai chez ma famille. |
-| *Igandean lasai gelditzen naiz etxean.* | Le dimanche, je reste tranquille à la maison. |
+| *Igandean lasai gelditzen naiz etxean.* | Dimanche, je reste tranquille à la maison. |
 
 ## Asteburua — le week-end
 
@@ -155,4 +155,4 @@ Pour une fréquence régulière :
 - *Asteburu honetan mendira joango naiz.* — Ce week-end, j'irai à la montagne.
 - *Asteburu pasa egitea gustatzen zait.* — J'aime faire des escapades le week-end.
 
-> **Note culturelle :** à côté de *igandea*, vous verrez souvent *jaieguna* (jour férié) : la formule *igandeak eta jaiegunak* est typique sur les horaires de bus, les devantures de magasins et les panneaux municipaux.
+> **Note culturelle :** à côté de *igandea*, tu verras souvent *jaieguna* (jour férié) : la formule *igandeak eta jaiegunak* est typique sur les horaires de bus, les devantures de magasins et les panneaux municipaux.

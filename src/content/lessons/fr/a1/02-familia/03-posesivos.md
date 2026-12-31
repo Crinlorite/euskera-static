@@ -77,7 +77,7 @@ En basque, les possessifs se placent **avant le nom**, comme en français. Ils n
 
 ## Famille + possessifs
 
-Combinez ce que vous avez appris pour décrire votre famille :
+Combine ce que tu as appris pour décrire ta famille :
 
 - *Nire aita Mattin da.* — Mon père est Mattin.
 - *Zure ama nongoa da?* — D'où vient ta mère ?

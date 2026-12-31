@@ -108,7 +108,7 @@ exercises:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 大致翻译：
-> *我今天早上七点醒的。我马上就起床、洗澡了。早餐我喝了咖啡牛奶，吃了烤面包片。然后我出了家门，走路去了 euskaltegi。上午我学习了巴斯克语，还和同学们聊了天。*
+> *我今天早上七点醒的。我马上就起床、洗澡了。早餐我喝了牛奶咖啡，吃了烤面包片。然后我出了家门，走路去了 euskaltegi。上午我学习了巴斯克语，还和同学们聊了天。*
 >
 > *中午我回家了。午饭我吃了沙拉和鱼。然后我睡了个午觉。*
 >

@@ -91,11 +91,11 @@ exercises:
     es: Intenta estar tranquilo
 ---
 
-Ista lección integra os tres temas d'a unidat: damos **conseyos**, prohibicions y recomendacions pa una vida sana. Aprenderás o **imperativo negativo** y un grapau de formulas A2 muit productivas pa opinar sobre o que cal fer.
+Ista lección integra os tres temas d'a unidat: damos **consellos**, prohibicions y recomendacions pa una vida sana. Aprenderás o **imperativo negativo** y un grapau de formulas A2 muito productivas pa opinar sobre o que cal fer.
 
 ## Imperativo negativo: *ez* + participio
 
-A forma mas sencilla y a que mas farás servir:
+A forma más sencilla y a que más ferás servir:
 
 > **ez + participio**
 
@@ -109,21 +109,21 @@ A forma mas sencilla y a que mas farás servir:
 | No tiengas medrana | *Ez izan beldurrik* |
 | No corras | *Ez korrika egin* |
 
-> O partitivo (*-ik* dezaga de consonant, *-rik* dezaga de vocal) amaneix a sobén: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como en aragonés "no bebas (brenca d') alcol". Lo veyeres de pasada en A1 y en A2 ya cal reconoixer-lo.
+> O partitivo (*-ik* dezaga de consonant, *-rik* dezaga de vocal) amaneix a sobén: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Funciona como en aragonés "no bebas (brenca d') alcol". Lo viés de pasada en A1 y en A2 ya cal reconoixer-lo.
 
 ## Imperativo negativo enfatico: *ez ezazu*
 
-En textos mas formals u cuan quiers enfatizar a prohibición, amaneix a forma con *ezazu* (nomás con verbos que levan obchecto, como *hartu*; con *etorri* u *geratu* se diz *ez zaitez*):
+En textos más formals u cuan quiers enfatizar a prohibición, amaneix a forma con *ezazu* (nomás con verbos que levan obchecto, como *hartu*; con *etorri* u *geratu* se diz *ez zaitez*):
 
 | Aragonés | Basco |
 |---|---|
-| No prendas isto | *Ez ezazu hartu hau* |
+| No prengas isto | *Ez ezazu hartu hau* |
 | No xublides | *Ez ezazu ahatz* |
 | No ubras | *Ez ezazu ireki* |
 
-> Ista forma se veye mas en escritos, en cartels y en rechistro elevau. En a fabla diaria *ez hartu*, *ez ahaztu*, *ez ireki* son perfectament validas y muito mas comuns.
+> Ista forma se veye más en escritos, en cartels y en rechistro elevau. En a fabla diaria *ez hartu*, *ez ahaztu*, *ez ireki* son perfectament validas y muito más comuns.
 
-## Dar conseyos: *hobe duzu / komeni zaizu*
+## Dar consellos: *hobe duzu / komeni zaizu*
 
 Pa A2, dos formulas que cal memorizar como un bloque:
 
@@ -135,13 +135,13 @@ Pa A2, dos formulas que cal memorizar como un bloque:
 | Ye millor que vaigas luego | *Hobe duzu goiz **joatea*** |
 | Ye millor que no minches tanto | *Hobe duzu hainbeste **ez jatea*** |
 
-Mas distant: **hobe litzateke** + *-tzea* — "sería millor".
+Más distant: **hobe litzateke** + *-tzea* — "sería millor".
 
 ### *Komeni zaizu / komeni da* — "te conviene / conviene"
 
 | Aragonés | Basco |
 |---|---|
-| Te conviene caminar mas | *Gehiago **ibiltzea** komeni zaizu* |
+| Te conviene caminar más | *Gehiago **ibiltzea** komeni zaizu* |
 | Conviene minchar fruita | *Fruta **jatea** komeni da* |
 | No te conviene fumar | *Erretzea **ez zaizu komeni*** |
 
@@ -154,7 +154,7 @@ Mas distant: **hobe litzateke** + *-tzea* — "sería millor".
 
 > *Onena da goizean goiz altxatzea.* — Lo millor ye devantar-se luego de maitins.
 
-## Cómo dar conseyos en cadena
+## Cómo dar consellos en cadena
 
 Achunta cuantas formulas: una recomendación + una prohibición + una explicación.
 
@@ -174,8 +174,8 @@ Frases tipicas que veyerás en tabiernas, parques, autobuses:
 
 - *EZ ERRE* — No fumar
 - *EZ UKITU* — No tocar
-- *KONTUZ: ZAKURRA. EZ SARTU* — Atención: can. No entrar.
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atención: can. No dentrar.
 - *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camine por o centro d'a calzada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, no faigaz estrapalucio.
 
-> **Nota cultural:** en muitos lugars bascos, os cartels publicos son **bilingües** u nomás en basco. Reconoixer as prohibicions mas comuns (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'aduya a mover-te con autonomía. Ye un buen exercicio: cuan pases por una localidat *euskaldun*, preba de leyer toz os cartels antes de mirar o castellano.
+> **Nota cultural:** en muitos lugars bascos, os cartels publicos son **bilingües** u nomás en basco. Reconoixer as prohibicions más comuns (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'aduya a mover-te con autonomía. Ye un buen exercicio: cuan pases por una localidat *euskaldun*, preba de leyer toz os cartels antis de mirar o castellano.

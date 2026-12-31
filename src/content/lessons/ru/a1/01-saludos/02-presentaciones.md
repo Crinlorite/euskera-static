@@ -60,9 +60,9 @@ exercises:
 
 | Баскский | Русский |
 |---|---|
-| *Ni Egoitz naiz.* | Я Egoitz. |
-| *Ni Maialen naiz.* | Я Maialen. |
-| *Ni Hodei naiz.* | Я Hodei. |
+| *Ni Egoitz naiz.* | Я Эгойц. |
+| *Ni Maialen naiz.* | Я Майален. |
+| *Ni Hodei naiz.* | Я Одей. |
 
 Глагол **izan** («быть») спрягается по лицам. Пока запомните только три формы:
 

@@ -93,7 +93,7 @@ Acestea sunt cele mai obișnuite umpluturi pe care le vei vedea pe tabla unui ba
 
 | Bască | Română |
 |---|---|
-| *tortilla* | omletă spaniolă (de cartofi) |
+| *tortilla* | omletă (de cartofi) |
 | *txistorra* | txistorra |
 | *txorizoa* | chorizo |
 | *gazta* | brânză |
@@ -142,6 +142,6 @@ Formula este: **descriptor + format + bat (mesedez)**. Descriptorul (ce conține
 - **Pagatzera!** — La plată!
 - **Niri tokatzen zait.** — E rândul meu.
 - **Nik gonbidatzen zaitut.** — Fac eu cinste.
-- **Erdi bana.** — Pe jumătate, fiecare jumătate. (împărțim)
+- **Erdi bana.** — Pe din două, fiecare câte jumătate. (împărțim)
 
 > **Notă culturală:** pintxos sunt o tradiție deosebit de puternică în Donostia, Bilbao și Iruñea. Fiecare bar are de obicei o specialitate a casei. Obiceiul **poteo** constă în a merge din bar în bar, luând un pintxo și o băutură în fiecare — o tradiție foarte socială și foarte bască.

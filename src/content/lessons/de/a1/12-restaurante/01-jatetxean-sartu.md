@@ -105,7 +105,7 @@ Der erste Schritt beim Restaurantbesuch: eintreten, grüßen, nach einem Tisch f
 
 ## Die Personen der Szene
 
-- **Bezeroa** — der Kunde
+- **Bezeroa** — der Gast (im Laden: der Kunde)
 - **Zerbitzaria** — der Kellner / die Kellnerin
 - **Mahaia** — der Tisch
 
@@ -125,7 +125,7 @@ Nützliche Sätze:
 
 Am Telefon oder persönlich gibt es ein fast festes Skript:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ist das das Restaurant "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Ist das das Restaurant „Kutixi“?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Ja. Was wünschen Sie?
 >

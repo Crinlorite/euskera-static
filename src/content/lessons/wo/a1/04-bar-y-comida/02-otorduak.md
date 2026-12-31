@@ -117,7 +117,7 @@ Bépp ñamu bés am na turam ci euskera, te boo leen xamee mën nga wax sa doxal
 
 ## Xiif ak mar
 
-Ngir wax "xiif naa" / "mar naa" ci euskera, li gëna yomb mooy jëfandikoo jëf **izan** ("nekk"), du "am" (dinga dégg itam *gosea dut*, "am naa xiif"):
+Ngir wax "xiif naa" / "mar naa" ci euskera, li gën a yomb mooy jëfandikoo jëf **izan** ("nekk"), du "am" (dinga dégg itam *gosea dut*, "am naa xiif"):
 
 - **Gose naiz.** — Xiif naa. (baat ak baat: "nekk naa ku xiif")
 - **Egarri naiz.** — Mar naa. (baat ak baat: "nekk naa ku mar")
@@ -132,6 +132,6 @@ Ngir wax "xiif naa" / "mar naa" ci euskera, li gëna yomb mooy jëfandikoo jëf 
 - *Hamaiketakoa egiten dugu lankideekin.* — Danuy def *hamaiketako* ak moroomu liggéey yi.
 - *Etxean bazkaltzen dut.* — Ci kër laa lekk añ.
 - *Afari ona prestatu dugu.* — Reer bu baax lanu waajal.
-- *Gose naiz, zer dago jateko?* — Xiif naa, lan am ngir lekk?
+- *Gose naiz, zer dago jateko?* — Xiif naa, lan moo am ngir lekk?
 
 > **Kàddu ci aada:** waxtu ñam ci Euskal Herria lu bare nirook réew yi ci peninsil bi: ndékki bu teel, *hamaiketako* ci wetu fukk ak benn waxtu, *bazkaria* ci 13h-15h, ñamu ngoon ci 18h, reer ci 21h walla gannaaw loolu.

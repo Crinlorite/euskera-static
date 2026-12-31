@@ -133,7 +133,7 @@ Read this example text and notice how all the pieces connect:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Rough translation:
-> *I wake up at seven in the morning. I get up slowly and go to the bathroom. I take a shower, get dressed, and go to the kitchen. In the kitchen, I prepare breakfast and have breakfast calmly. Afterwards, I leave home and go to work. I have lunch at two in the afternoon. In the evening, I sometimes go to the cinema, other times I'm with friends. At night, I have dinner at home, watch TV, and go to bed at eleven.*
+> *I wake up at seven in the morning. I get up slowly and go to the bathroom. I take a shower, get dressed, and go to the kitchen. In the kitchen, I prepare breakfast and have breakfast calmly. Afterwards, I leave home and go to work. I have lunch at two in the afternoon. In the afternoon, I sometimes go to the cinema, other times I'm with friends. At night, I have dinner at home, watch TV, and go to bed at eleven.*
 
 ## Build your own
 
@@ -156,4 +156,4 @@ Follow this template with your own information. It's the best way to solidify wh
 - *Beti* — always
 - *Inoiz ez* — never
 
-> **Cultural note:** In the Basque Country, many people have lunch (*bazkaldu*) between 14:00 and 15:00 and have dinner (*afaldu*) quite late, around 21:00-22:00. The *Hamaiketakoa* — the eleven o'clock snack, usually a *pintxo* or a small sandwich — is an institution. If you are with a *cuadrilla* and at 11:00 someone says *hamaiketakoa egitera goaz*, you know what it's time for.
+> **Cultural note:** In the Basque Country, many people have lunch (*bazkaldu*) between 14:00 and 15:00 and have dinner (*afaldu*) quite late, around 21:00-22:00. The *hamaiketakoa* — the eleven o'clock snack, usually a *pintxo* or a small sandwich — is an institution. If you are with a *kuadrilla* and at 11:00 someone says *hamaiketakoa egitera goaz*, you know what it's time for.

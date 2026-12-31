@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-المحطة الثانية ف هاد الوحدة: **الرياضة** — اللي كاتمارسها واللي كاتفرج فيها. وف Euskal Herria كاينين رياضات ما غاديش تلقاهم ف حتى بلاصة أخرى ف العالم.
+المحطة الثانية فهاد الوحدة: **الرياضة** — اللي كتمارسها واللي كتفرج فيها. وفـ Euskal Herria كاينين رياضات ما غاديش تلقاهم فحتى بلاصة أخرى فالعالم.
 
 ## الرياضات المعروفة
 
@@ -100,28 +100,28 @@ exercises:
 | العوم | *igeriketa* |
 | الدراجات | *txirrindularitza* |
 | الجري | *korrika egin* |
-| المشي ف الجبل | *mendi-ibilia* |
+| المشي فالجبل | *mendi-ibilia* |
 | الصالة ديال الرياضة | *gimnasioa* |
 
 ## الرياضات ديال هنا
 
 | الرياضة | شنو هي |
 |---|---|
-| *pilota* | الكورة الباسكية، ف *frontoia* |
+| *pilota* | الكورة الباسكية، فـ *frontoia* |
 | *arrauna* | التجديف — *traineras* (الفلايك ديال السباق) وبانديرا ديال La Concha |
 | *herri kirolak* | الرياضة القروية: *aizkora* (الشاقور)، *harri-jasotzea* (هزان الحجرة)، *sokatira* (جبيد الحبل) |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — نهار السبت كاين ماتش ديال الكورة الباسكية ف الفرونطون ديال القرية.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — نهار السبت كاين ماتش ديال الكورة الباسكية فالفرونطون ديال القرية.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — ف شتنبر كانتفرجو ف السباقات ديال الفلايك: يالاه نشجعو الفلوكة ديال القرية!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — فشتنبر كنتفرجو فالسباقات ديال الفلايك: يالاه نشجعو الفلوكة ديال القرية!
 
 ## الممارسة: الأفعال
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — كاندير الرياضة: كانتدرب جوج مرات ف السيمانة ونهار الحد كانجري.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — كندير الرياضة: كنتدرب جوج مرات فالسيمانة ونهار الحد كنجري.
 >
-> ***Igeri badakizu**?* — واش كاتعرف تعوم؟ (المهارات ب *jakin*: *igeri dakit*، *dantzan dakit*…)
+> ***Igeri badakizu**?* — واش كتعرف تعوم؟ (المهارات بـ *jakin*: *igeri dakit*، *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — ف الصغر كنت كانلعب الكورة؛ دابا غير كانتفرج.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — فالصغر كنت كنلعب الكورة؛ دابا غير كنتفرج.
 
 ## الماتش
 
@@ -142,7 +142,7 @@ exercises:
 >
 > *— Bai, igandean. **Zelaira joango gara**? Sarrera nire kontu!*
 
-## حوار: تسجل ف شي حاجة
+## حوار: تسجل فشي حاجة
 
 > *— Kirol pixka bat egin nahi dut, baina gimnasioa **aspergarria** iruditzen zait.*
 >

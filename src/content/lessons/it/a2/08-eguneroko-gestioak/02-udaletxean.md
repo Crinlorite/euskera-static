@@ -115,7 +115,7 @@ Il boss finale della vita adulta: **la burocrazia**. Respira: con dieci parole s
 |---|---|
 | Il municipio | *udaletxea* |
 | L'anagrafe / iscriversi all'anagrafe | *errolda / erroldatu* |
-| L'attestazione di iscrizione all'anagrafe (senza firma) | *errolda-agiria* |
+| L'attestazione di iscrizione all'anagrafe | *errolda-agiria* |
 | Il documento / certificato | *agiria* |
 | La carta d'identità | *NANa* |
 | La patente di guida | *gidabaimena* |

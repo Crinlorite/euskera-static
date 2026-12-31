@@ -101,7 +101,7 @@ Un cop saps presentar algú (*Hau X da*), el següent pas natural és **explicar
 | *Zenbat urte ditu?* | Quants anys té? |
 | *Zer da bera?* / *Zer egiten du?* | Què és? / Què fa? |
 | *Non egiten du lan?* | On treballa? |
-| *Ezkonduta dago?* | Està casat/da? |
+| *Ezkonduta dago?* | Està casat/ada? |
 
 ## Patrons de resposta
 
@@ -117,7 +117,7 @@ Combina el que has après. L'estructura és: **subjecte + complements + verb**.
 
 ## Locatiu `-(e)an` per al lloc de treball
 
-El sufix **`-(e)an`** («en») ja el coneixes de la unitat del barri i de la residència. Aquí l'utilitzes per dir on treballa algú.
+El sufix **`-(e)an`** ("en") ja el coneixes de la unitat del barri i de la residència. Aquí l'utilitzes per dir on treballa algú.
 
 | Lloc | Frase |
 |---|---|
@@ -143,10 +143,10 @@ Combinar la professió amb el lloc és el que dona consistència a la presentaci
 
 | Basc | Català |
 |---|---|
-| *ezkonduta dago* | està casat/da |
+| *ezkonduta dago* | està casat/ada |
 | *ezkongabea da* | és solter/a |
-| *banatuta dago* | està separat/da |
-| *dibortziatuta dago* | està divorciat/da |
+| *banatuta dago* | està separat/ada |
+| *dibortziatuta dago* | està divorciat/ada |
 | *alargun da* | és vidu/vídua |
 
 ## Una rutina senzilla

@@ -107,7 +107,7 @@ exercises:
     es: Este gratuit
 ---
 
-Boss-ul final al vieții de adult: **birocrația**. Respiră: cu zece cuvinte bine alese (*agiria, hitzordua, bete, epea…*) supraviețuiești la orice ghișeu — în bască, în plus, cu un zâmbet cadou din partea funcționarului.
+Bossul final al vieții de adult: **birocrația**. Respiră: cu zece cuvinte bine alese (*agiria, hitzordua, bete, epea…*) supraviețuiești la orice ghișeu — în bască, în plus, cu un zâmbet cadou din partea funcționarului.
 
 ## Vocabularul birocrației
 

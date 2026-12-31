@@ -139,14 +139,14 @@ Let's take *ikusi* (to see) as an example:
 | Zuk | **ikusi duzu** | You have seen |
 | Hark | **ikusi du** | He/She has seen |
 | Guk | **ikusi dugu** | We have seen |
-| Zuek | **ikusi duzue** | You (all) have seen |
+| Zuek | **ikusi duzue** | You (pl.) have seen |
 | Haiek | **ikusi dute** | They have seen |
 
 > The subject of transitive verbs takes the **NORK** case marker (-k): *nik, zuk, hark, guk, zuek, haiek*. You will see it frequently, especially when the subject is a name: *Mikelek* (Mikel has…), *Maialenek* (Maialen has…). If this is confusing, at A1 level you can omit the pronoun and just use the verb: the context is enough.
 
 ## Typical sentences
 
-- *Gaur goizean egunkaria irakurri dut.* — This morning I have read the newspaper.
+- *Gaur goizean egunkaria irakurri dut.* — This morning I read the newspaper.
 - *Bazkaltzeko arraina jan dut.* — For lunch I had fish.
 - *Lagunekin kafea hartu dut.* — I have had coffee with friends.
 - *Mikelek ardoa erosi du.* — Mikel has bought wine.

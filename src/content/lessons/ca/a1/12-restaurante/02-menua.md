@@ -124,7 +124,7 @@ El cambrer sol preguntar:
 | *postrea* | postres |
 | *edaria* | beguda |
 
-> *Lehen* = primer. *Bigarren* = segon. *Postrea* és un préstec clar i s'utilitza igual.
+> *Lehen* = primer. *Bigarren* = segon. *Postrea* és un préstec clar del castellà (*postre*) i s'utilitza igual.
 
 ## Lehen platera (típics)
 

@@ -118,7 +118,7 @@ Njàng bii dafay boole lépp ci unite 9: néeg yi, mebel yi, liggéeyu kër yi, 
 | *zaratatsua* | bare coow |
 | *erosoa* | neex |
 | *garestia* | seer |
-| *merkea* | tuuti njëg |
+| *merkea* | yomb |
 
 > Fàttaliku modeelu kàddu **NOLAKOA da?** bi nga gis ci yeneen unite: tontu bi am na melokaan (adjectif) + `-a` ci muj + jëf *izan*. Misaal: *Nire etxea **handia da**.* — Sama kër mag na.
 

@@ -108,8 +108,8 @@ exercises:
 
 要问<strong>……在哪里？</strong>，我们使用：
 
-- **Non dago …?** — ……在哪里？+（单数主语）
-- **Non daude …?** — ……在哪里？+（复数主语）
+- **Non dago …?** — ……在哪里？（单数主语）
+- **Non daude …?** — ……在哪里？（复数主语）
 - **Non zaude?** — 你在哪里？
 - **Non nago?** — 我在哪里？
 

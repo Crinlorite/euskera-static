@@ -154,7 +154,7 @@ exercises:
 | *konketa* | لافابو |
 | *ispilua* | مراية |
 | *eskuoihala* | فوطة |
-| *komuneko papera* | كاغط ديال الطواليط |
+| *komuneko papera* | كاغيط ديال الطواليط |
 
 ## كيفاش تجمعهم فجملة
 
@@ -162,6 +162,6 @@ exercises:
 
 - *Sukaldean hozkailu bat dut.* — فالكوزينة عندي فريجيدير.
 - *Egongelan bi besaulki ditugu.* — فالصالون عندنا جوج فوطويات.
-- *Logelan ez dut posterrik.* — فبيت النعاس ما عنديش بوسطيرات. *(النفي ب `-rik`)*
+- *Logelan ez dut posterrik.* — فبيت النعاس ما عنديش بوسطيرات. *(النفي بـ `-rik`)*
 
 > **ملاحظة:** *garbigailua* (مكينة التصبين) و *ontzi-garbigailua* (مكينة المواعن) فيهم نفس الجذر *garbi-* (نقي / نضف). هادا مثال مزيان على كيفاش الباسكية كتبني كلمات مركبة واضحة بزاف.

@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'vi' }
 ---
 
-No basco, para contar o que você fez há pouco tempo — principalmente hoje — usa-se o **orainaldi burutua** (literalmente "presente perfeito"), que em português equivale a *comi / fui*. É o que conhecemos como **passado recente**.
+No basco, para contar o que você fez há pouco tempo — principalmente hoje — usa-se o **orainaldi burutua** (literalmente "presente perfeito"), que em português equivale a *comi / fui*. É o que conhecemos como **passado recente**. Diferentemente do *comi / fui* do português, normalmente não se usa para ontem: para isso existe o passado completo, que você verá mais adiante.
 
 ## A fórmula é muito simples
 
@@ -139,7 +139,7 @@ Repare nas duas formas: **lan egin dut** (com *dut* porque "trabalhar" leva obje
 | zuek (vocês) | duzue | *jan **duzue*** (vocês comeram) |
 | haiek (eles) | dute | *ikusi **dute*** (viram) |
 
-## Mini-conversa
+## Miniconversa
 
 > *— Kaixo, Maialen! Zer moduz?*
 >

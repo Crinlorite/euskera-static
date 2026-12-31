@@ -106,7 +106,7 @@ exercises:
     es: egy nagyváros
 ---
 
-Ez a lecke az egység minden tudnivalóját összegyűjti: a helyek szókincsét, a `-(e)an` helyhatározó esetet, a térbeli helyzeteket (*aurrean*, *ondoan*…) és a **létezés / hely** megkülönböztetését (*badago* / *dago*). Ha végzel, valódi mondatokkal tudod majd leírni a környékedet vagy a településedet.
+Ez a lecke az egység minden tudnivalóját összegyűjti: a helyek szókincsét, az `-(e)an` helyhatározó esetet, a térbeli helyzeteket (*aurrean*, *ondoan*…) és a **létezés / hely** megkülönböztetését (*badago* / *dago*). Ha végzel, valódi mondatokkal tudod majd leírni a környékedet vagy a településedet.
 
 ## Egy leírás vázlata
 

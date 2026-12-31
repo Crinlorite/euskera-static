@@ -92,7 +92,7 @@ Pa facer la compra fai falta saber entrugar pol preciu y entender la respuesta. 
 |---|---|---|
 | *Zenbat balio du?* | ¿Cuánto val? | mirando un productu concretu |
 | *Zenbat da?* | ¿Cuánto ye? | a la fin, al pagar |
-| *Zenbatean dago kiloa?* | ¿A cuánto ta'l quilu? | entrugando'l preciu por unidá |
+| *Zenbatean dago kiloa?* | ¿A cuánto ta'l quilo? | entrugando'l preciu por unidá |
 
 `Zenbat` significa "cuánto/cuántos". *Balio* ye "valir". *Du* ye'l so auxiliar (del verbu *ukan*, "tener").
 
@@ -102,8 +102,8 @@ Hai dos estructures frecuentes:
 
 - **X euro balio du** — Val X euros.
    - *Botilak lau euro balio du.* → La botella val 4 euros.
-- **Kiloa X eurotan dago** — El quilu ta a X euros.
-   - *Kiloa hamar eurotan dago.* → El quilu ta a 10 euros.
+- **Kiloa X eurotan dago** — El quilo ta a X euros.
+   - *Kiloa hamar eurotan dago.* → El quilo ta a 10 euros.
 
 > *Eurotan* ye "n'euros" (inesivu); tamién se diz *euroan*: *Kiloa hamar euroan dago*. Na fala diaria tamién ye mui común oyer cenciellamente "*Hamar euro*" ensin verbu, igual que n'asturianu.
 

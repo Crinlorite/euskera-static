@@ -162,4 +162,4 @@ En basc l'"escolta / escolti" típic per cridar l'atenció és **Aizu!** (inform
 >
 > — *Ederki!* — Fantàstic!
 
-> **Nota cultural:** en una taverna basca el més normal és demanar a la barra, beure dret i parlar alt. *Mesedez* i *eskerrik asko* són bàsics però no obligatoris a cada frase — al contrari del que podries pensar, no es considera de mala educació un "*ebakia*" sec, sempre que el to sigui cordial.
+> **Nota cultural:** en una taverna basca el més normal és demanar a la barra, beure a peu dret i parlar alt. *Mesedez* i *eskerrik asko* són bàsics però no obligatoris a cada frase — al contrari del que podries pensar, no es considera de mala educació un "*ebakia*" sec, sempre que el to sigui cordial.

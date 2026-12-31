@@ -60,7 +60,7 @@ exercises:
   - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Sunu maam yi dëkk nañu ci Bilbao' }
 ---
 
-Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Soppeekuwuñu ci góor walla jigéen bu li ñu moom (amul "bu góor" ak "bu jigéen", *nire* rekk).
+Moomeel yi ci euskera, nga teg leen **ci kanamu tur bi** (nom), ni ci wolof. Soppeekuwuñu ci góor walla jigéen bu li ñu moom (amul "bu góor" ak "bu jigéen", *nire* rekk).
 
 ## Tablo bu mat
 

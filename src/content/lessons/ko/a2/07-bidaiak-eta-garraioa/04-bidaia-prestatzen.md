@@ -105,7 +105,7 @@ exercises:
     es: '예산은 얼마인가요?'
 ---
 
-여행은 두 번 즐길 수 있습니다. 직접 경험할 때와 **계획할 때**죠. 이번 과는 순수한 응용 미래 시제입니다. 계획, 목록, 그리고 여행 가방까지, 06단원에서 배운 모든 것을 실제로 활용해 볼 거예요.
+여행은 두 번 즐길 수 있습니다. 직접 경험할 때와 **계획할 때**죠. 이번 과는 순수한 응용 미래 시제입니다. 계획, 목록, 그리고 여행 가방까지, 06단원에서 배운 모든 것을 실제로 활용해 볼 것입니다.
 
 ## 계획 결정하기
 
@@ -134,7 +134,7 @@ exercises:
 | (여행자) 보험 | *(bidaia-)asegurua* |
 | 우산 | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — 수영복이랑 자외선 차단제를 넣을 거야… 그리고 우산도. 저는 바스크 지방 출신이거든요. **혹시 모르니까**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — 수영복이랑 자외선 차단제를 넣을 거예요… 그리고 우산도요. 저는 바스크 지방 출신이거든요. **혹시 모르니까**.
 
 *Badaezpada* = 혹시 모르니까. 국민 생존 단어.
 

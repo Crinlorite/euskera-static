@@ -110,7 +110,7 @@ N'eusquera, los saludos camuden según el momentu del día. La fórmula universa
 
 Cuando ves a daquién que llevabes tiempu ensin ver, el saludu natural ye **Aspaldiko!** ("¡cuánto tiempu!").
 
-## Despidíes
+## Despidides
 
 La despidida más universal ye **Agur**, equivalente a "adiós". Tamién son frecuentes:
 
@@ -126,4 +126,4 @@ Dos frases que vas usar de contino:
 - **Eskerrik asko** (o **Mila esker**) — munches gracies
 - **Ez horregatik** — de nada
 
-> **Nota cultural:** n'Euskal Herria muncha xente alterna castellanu y eusquera con naturalidá. Entamar la conversación con *Kaixo* o *Egun on* ye una manera amable d'amosar que conoces la llingua.
+> **Nota cultural:** n'Euskal Herria muncha xente alterna castellán y eusquera con naturalidá. Entamar la conversación con *Kaixo* o *Egun on* ye una manera amable d'amosar que conoces la llingua.

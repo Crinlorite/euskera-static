@@ -100,7 +100,7 @@ exercises:
     es: Mivel foglalkozol?
 ---
 
-Ez a lecke **kibővíti** azokat a foglalkozásokat, amelyeket a személyleírásról szóló egységben már láttál. Itt nagyobb választékot találsz, főleg azokat, amelyek a szomszédokról szóló történetekben és hétköznapi beszélgetésekben előfordulnak.
+Ez a lecke **kibővíti** azokat a foglalkozásokat, amelyeket a személyleírásról szóló egységben már láttál. Itt nagyobb választékot találsz, főleg azokból, amelyek a szomszédokról szóló történetekben és hétköznapi beszélgetésekben előfordulnak.
 
 ## Gyors ismétlés
 
@@ -153,7 +153,7 @@ A mintát már az első egységekből ismered:
 - **Bera kazetaria da.** — Ő újságíró.
 - **Gu ikasleak gara.** — Mi diákok vagyunk.
 
-> Fontos: egy foglalkozás általános megnevezésekor `-a` névelővel áll: *medikua*, *kazetaria*. (A beszédben hallani fogod a névelő nélküli *mediku naiz* alakot is; mindkettő helyes, de ebben a tanfolyamban az `-a` végű alakot használjuk.)
+> Fontos: egy foglalkozás általános megnevezésekor a szó `-a` névelővel áll: *medikua*, *kazetaria*. (A beszédben hallani fogod a névelő nélküli *mediku naiz* alakot is; mindkettő helyes, de ebben a tanfolyamban az `-a` végű alakot használjuk.)
 
 ## Rákérdezni a foglalkozásra
 

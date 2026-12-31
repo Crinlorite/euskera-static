@@ -159,17 +159,17 @@ exercises:
 | zuek | **zenekiten** | 너희는 알고 있었다 |
 | haiek | **zekiten** | 그들은 알고 있었다 |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — 안보토는 어렸을 때 빨간 자전거가 있었다.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto는 어렸을 때 빨간 자전거가 있었다.
 >
 > *Ez **zekien** non bizi ginen.* — 그는 우리가 어디 사는지 몰랐다.
 
 ## NOR-NORK 과거형의 두 가지 핵심 사항
 
-**1. 주어의 -k 표시.** 현재형에서처럼, 행동하는 주어는 능격(ergative case)을 취합니다:
+**1. 주어의 -k 표시.** 현재형에서처럼, 행동하는 주어는 능격을 취합니다:
 
-> *Garazi**k** afaria egin **zuen**.* — 가라시가 저녁을 만들었다.
+> *Garazi**k** afaria egin **zuen**.* — Garazi가 저녁을 만들었다.
 >
-> *Lander**rek** sarrerak erosi **zituen**.* — 란데르가 티켓들을 샀다.
+> *Lander**rek** sarrerak erosi **zituen**.* — Lander가 티켓들을 샀다.
 
 **2. 목적어와의 일치.** 목적어가 단수이면 → *nuen / zuen*; 복수이면 → *nituen / zituen*. 현재형과 같은 규칙입니다.
 
@@ -177,7 +177,7 @@ exercises:
 
 > *Atzo ez nuen filmik ikusi.* — 어제 영화를 한 편도 보지 않았다.
 >
-> *Ainarak ez zuen ezer esan.* — 아이나라는 아무 말도 하지 않았다.
+> *Ainarak ez zuen ezer esan.* — Ainara는 아무 말도 하지 않았다.
 >
 > *Ez genituen sarrerak erosi.* — 우리는 티켓들을 사지 않았다.
 

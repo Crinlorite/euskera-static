@@ -132,7 +132,7 @@ exercises:
 | *alaia* | سعيد، مَرِح | *tristea* (حزين؛ وعند التعبير عن الحالة يأتي بلا أداة: *triste nago*) |
 | *jatorra* | ودود، ظريف | — |
 | *atsegina* | لطيف، دمث | — |
-| *ona* | جيد | *txarra* (سيء) |
+| *ona* | جيد | *txarra* (سيئ) |
 | *isila* | قليل الكلام، صامت | *berritsua* (ثرثار) |
 | *lasaia* | هادئ، مطمئن | *urduria* (متوتر) |
 | *langilea* | مجتهد، عامل | *alferra* (كسول) |
@@ -147,7 +147,7 @@ exercises:
 ## التركيب: تمامًا مثل الصفات الجسدية
 
 - *Maialen oso **alaia** da.* — Maialen سعيدة جدًا.
-- *Egoitz **isila eta serioa** da.* — Egoitz هادئ وجاد.
+- *Egoitz **isila eta serioa** da.* — Egoitz قليل الكلام وجاد.
 - *Gu **langileak** gara.* — نحن مجتهدون.
 - *Haiek **bihurriak** dira.* — هم مشاغبون.
 - *Ni ez naiz oso **lotsatia**.* — أنا لست خجولة جدًا.
@@ -163,7 +163,7 @@ exercises:
 ## "Oso" و "nahiko" للتخصيص
 
 - **oso** alaia → سعيد جدًا
-- **nahiko** isila → هادئة إلى حد ما
+- **nahiko** isila → قليلة الكلام إلى حد ما
 - **ez** oso urduria → ليست متوترة جدًا
 - **ez** zara batere alferra → لستِ كسولة على الإطلاق (*batere* تعزز النفي)
 

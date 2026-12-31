@@ -113,7 +113,7 @@ exercises:
 >
 > ***Noiz aterako gara** eta **noiz itzuliko gara**?* — فوقاش غادي نخرجو وفوقاش غادي نرجعو؟
 >
-> ***Non lo egingo dugu**?* — فين غادي نعسو؟
+> ***Non lo egingo dugu**?* — فين غادي ننعسو؟
 >
 > ***Zenbat gastatuko dugu**? Aurrekontua!* — شحال غادي نصرفو؟ الميزانية!
 
@@ -125,7 +125,7 @@ exercises:
 
 | الدارجة | الباسكية |
 |---|---|
-| الفاليزا / الصاك ديال الضهر | *maleta / motxila* |
+| الفاليزا / الصاك ديال الظهر | *maleta / motxila* |
 | الوثائق | *agiriak* |
 | الباسبور / لاكارط | *pasaportea / NANa* |
 | المايو | *bainujantzia* |
@@ -134,13 +134,13 @@ exercises:
 | التأمين (ديال السفر) | *(bidaia-)asegurua* |
 | الپاراپلوي | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — غادي ندخل المايو والكريمة… والپاراپلوي حتى هو. أنا جاي من Euskal Herria: **احتياطاً**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — غادي ندخل المايو والكريمة… والپاراپلوي حتى هو. أنا جاي من Euskal Herria: **احتياطا**.
 
-*Badaezpada* = احتياطاً / باش ما يكون والو. كلمة ديال البقاء على قيد الحياة تما.
+*Badaezpada* = احتياطا / باش ما يكون والو. كلمة ديال البقاء على قيد الحياة تما.
 
 ## أفعال التوجاد
 
-> *Dena **prestatuko dut** asteazkenean.* — غادي نوجد كلشي نهار لاربع.
+> *Dena **prestatuko dut** asteazkenean.* — غادي نوجد كلشي نهار الأربعاء.
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — ما غادي ننسى والو… إن شاء الله!
 >

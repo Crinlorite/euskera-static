@@ -103,7 +103,7 @@ A comanda la bar este unul dintre cele mai utile lucruri pe care le vei învăț
 
 > *Kafe bat, mesedez.* — O cafea, te rog.
 
-Asta îți rezolvă 80% din situații. Fii atent la două lucruri:
+Asta îți rezolvă 80% din situații. Observă două lucruri:
 
 1. Substantivul pierde `-a` final atunci când este însoțit de **bat**: *kafea* → *kafe bat*. Dacă `-a` face parte din cuvânt și nu este articolul (*gazta*, *tortilla*), rămâne: *gazta bat*, *tortilla bat*.
 2. **mesedez** se plasează la final, separat printr-o pauză.
@@ -121,7 +121,7 @@ Asta îți rezolvă 80% din situații. Fii atent la două lucruri:
 Pentru a suna puțin mai natural și mai puțin "robotic", există și alte moduri la fel de corecte:
 
 - **Hartuko dut...** — *Voi lua...* (literal: "voi lua"). Foarte folosit.
-  - *Ebakia hartuko dut.* — Voi lua o cafea scurtă cu lapte.
+  - *Ebakia hartuko dut.* — Voi lua o cafea scurtă cu puțin lapte.
   - *Garagardo bat hartuko dut.* — Voi lua o bere.
 - **Niretzat...** — *Pentru mine...* (când comandați mai multe persoane).
   - *Niretzat kafe hutsa, mesedez.* — Pentru mine o cafea simplă, te rog.
@@ -141,7 +141,7 @@ Când cineva îți oferă ceva:
 
 În bască, tipicul "hei / auziți" pentru a atrage atenția este **Aizu!** (informal și foarte folosit) sau **Mesedez!** (puțin mai formal):
 
-> *Aizu, ebakia mesedez!* — Hei, o cafea scurtă cu lapte, te rog!
+> *Aizu, ebakia mesedez!* — Hei, o cafea scurtă cu puțin lapte, te rog!
 
 ## A comenta și a mulțumi
 

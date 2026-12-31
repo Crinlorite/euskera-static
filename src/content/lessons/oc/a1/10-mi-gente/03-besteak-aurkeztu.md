@@ -79,7 +79,7 @@ exercises:
     es: La/lo coneishes?
 ---
 
-Enquia ara as aprés a parlar de tu (*Ni X naiz*) e deth tòn interlocutor (*Zu X zara*). En aguesta leccion ahiges era pèça que manca: **parlar d'ua auta persona**, presentar-la, díder qui ei e qué hè.
+Enquia ara as aprenut a parlar de tu (*Ni X naiz*) e deth tòn interlocutor (*Zu X zara*). En aguesta leçon ahiges era pèça que manca: **parlar d'ua auta persona**, presentar-la, díder qui ei e qué hè.
 
 ## Es demostratius
 
@@ -96,8 +96,8 @@ E es sòns pluraus:
 | Plurau | Aranés |
 |---|---|
 | **hauek** | aguesti, aguestes |
-| **horiek** | aquethi, aqueres |
-| **haiek** | aquethi, aqueres |
+| **horiek** | aqueri, aqueres |
+| **haiek** | aqueri, aqueres |
 
 ## Presentar a bèth un damb "Hau ... da"
 
@@ -112,11 +112,11 @@ Era formula basica ei:
 | *Hau nire bizilaguna da.* | Aguest ei eth mèn vesin. |
 | *Hauek nire lankideak dira.* | Aguesti son es mèns companhs de trabalh. |
 
-> Fixa-t'i: entà ua sola persona utilizas **da**, e entà diuèrses **dira**. Ei era madeisha conjugacion de *izan* que ja coneishes, ena tresau persona.
+> Fixa-t'i: entà ua sola persona utilizas **da**, e entà diuèrses **dira**. Ei era madeisha conjugason de *izan* que ja coneishes, ena tresau persona.
 
 ## Hura e bera
 
-Quan ja as presentat a bèth un, o quan parles d'ua persona que non ei dauant, utilizas **hura** (forma estandard) o **bera** (forma quotidiana, fòrça mès frequenta).
+Quan ja as presentat a bèth un, o quan parles d'ua persona que non ei deuant, utilizas **hura** (forma estandard) o **bera** (forma quotidiana, fòrça mès freqüenta).
 
 | Frasa | Aranés |
 |---|---|
@@ -124,11 +124,11 @@ Quan ja as presentat a bèth un, o quan parles d'ua persona que non ei dauant, u
 | *Bera nire bizilaguna da.* | Eth/era ei eth mèn vesin/era mia vesia. |
 | *Bera medikua da.* | Eth/era ei mètge/metgessa. |
 
-> En basc **non i a distincion de genre** enes pronoms: *bera* servís tant entà "eth" coma entà "era". Ac clarifique eth contèxte o eth nòm.
+> En basc **non i a distincion de genre** enes pronòms: *bera* servís tant entà "eth" coma entà "era". Ac clarifique eth contèxte o eth nòm.
 
 ## En tot combinar-ac tot
 
-Agacha aguesta presentacion tipe, frequenta en classa o en ua prumèra presentacion damb vesins naui:
+Guarda aguesta presentacion tipe, freqüenta en classa o en ua prumèra presentacion damb vesins naui:
 
 > — *Kaixo, **hau Maite da**. **Bera** Bilbokoa da, baina orain hemen bizi da. **Bera** kazetaria da.*
 >
@@ -138,9 +138,9 @@ Agacha aguesta presentacion tipe, frequenta en classa o en ua prumèra presentac
 
 ## Negacion: aguest NON ei...
 
-Parier que ja sabes damb *izan*, era negacion va deuant deth vèrb:
+Parièr que ja sabes damb *izan*, era negacion va deuant deth vèrb:
 
 - *Hau **ez da** Egoitz.* — Aguest non ei Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Eth/era non ei mètge, ei professor.
 
-> **Truc:** entà non embolicar-te damb er orde, bremba qu'ena negacion **ez va tostemp just deuant deth vèrb conjugat**: *ez da*, *ez naiz*, *ez gara*.
+> **Truc:** entà non embolhar-te damb er orde, bremba qu'ena negacion **ez va tostemp just deuant deth vèrb conjugat**: *ez da*, *ez naiz*, *ez gara*.

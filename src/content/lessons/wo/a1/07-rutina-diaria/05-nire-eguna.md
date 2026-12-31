@@ -106,7 +106,7 @@ Njàng bii dafay boole lépp ci unite bi: waxtu, jamonoy bés bi, jëf yu yoonu 
 | *Zer ordutan afaltzen duzu?* | Ban waxtu ngay reer? |
 | *Zer ordutan oheratzen zara?* | Ban waxtu ngay tëdd? |
 
-> Xoolal bu baax ni jëf ju taxaw (auxiliaire) bi di soppikoo: *esnatzen **zara*** (NOR), waaye *gosaltzen **duzu*** (NOR-NORK). Yow nga war a gis jëf bu ne ak jëfam ju taxaw.
+> Xoolal bu baax ni jëf ju taxaw (auxiliaire) bi di soppeeku: *esnatzen **zara*** (NOR), waaye *gosaltzen **duzu*** (NOR-NORK). Yow nga war a gis jëf bu ne ak jëfam ju taxaw.
 
 ## "Ci X" — naka nga koy waxe
 
@@ -156,4 +156,4 @@ Toppal misaal bii ak sa xibaari bopp. Lii moo gën a baax ngir dëgëral li nga 
 - *Beti* — saa su ne
 - *Inoiz ez* — mukk
 
-> **Kàddu ci aada:** ci Euskal Herria nit ñu bare dañuy añ (*bazkaldu*) ci diggante 14:00 ak 15:00, te dañuy reer (*afaldu*) mu guddi, ci 21:00-22:00. *Hamaiketakoa* — añu fukk ak benn waxtu ci suba, lu bare pintxo walla sandëwiic — ab aada bu dëgër la. Boo demee ci mbooloom xarit te ci 11h kenn ne *hamaiketakoa egitera goaz*, xam nga lan la war.
+> **Kàddu ci aada:** ci Euskal Herria nit ñu bare dañuy añ (*bazkaldu*) ci diggante 14:00 ak 15:00, te dañuy reer (*afaldu*) mu guddi, ci 21:00-22:00. *Hamaiketakoa* — añu fukk ak benn waxtu ci suba, lu bare pintxo walla sandëwiic — ab aada bu dëgër la. Boo demee ci mbooloom xarit te ci 11h kenn ne *hamaiketakoa egitera goaz*, xam nga lan moo war.

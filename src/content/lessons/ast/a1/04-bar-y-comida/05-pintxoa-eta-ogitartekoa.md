@@ -123,7 +123,7 @@ La fórmula ye: **descriptor + formatu + bat (mesedez)**. El descriptor (lo que 
 - **eta...** — y... (p'añader):
   - *Tortilla pintxoa **eta** ardo beltz bat* — un pinchu de tortiella y un vinu tintu
 
-## Una mesa de cuadrilla
+## Una mesa de cuadriella
 
 > — *Zer hartuko dugu?* — ¿Qué tomamos?
 >

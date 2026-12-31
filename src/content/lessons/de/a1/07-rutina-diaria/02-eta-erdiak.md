@@ -98,7 +98,7 @@ Für die Minuten gibt es im Baskischen drei Konstruktionen, die fast alles abdec
 
 ## „Halb“ — der Sonderfall
 
-Anders als bei den anderen Angaben steht bei „halb“ der Plural nicht an der Stunde, sondern am Wort für „halb“: Die Zahl bleibt ohne *-ak*, und *erdiak* trägt den Plural. Das Verb bleibt im Plural (*dira*), auch um 1:30:
+Achtung: Das Baskische zählt von der vergangenen Stunde aus: *bost eta erdiak* („fünf und halb“) ist **halb sechs**, nicht halb fünf. Anders als bei den anderen Angaben steht bei „halb“ der Plural nicht an der Stunde, sondern am Wort für „halb“: Die Zahl bleibt ohne *-ak*, und *erdiak* trägt den Plural. Das Verb bleibt im Plural (*dira*), auch um 1:30:
 
 | Uhrzeit | Baskisch |
 |---|---|
@@ -144,7 +144,7 @@ Nach der halben Stunde bezieht man sich auf die nächste volle Stunde und verwen
 
 | Konzept | Schlüsselwort | Position |
 |---|---|---|
-| halb | *eta erdiak* | nach der Stunde; steht mit der Zahl ohne -ak |
+| halb | *eta erdiak* | nach der vergangenen Stunde; steht mit der Zahl ohne -ak |
 | Viertel nach | *eta laurden* | nach der Stunde mit -ak |
 | X Minuten nach | *eta + Zahl* | nach der Stunde mit -ak |
 | Viertel vor | *laurden gutxi* | nach der folgenden Stunde mit -ak |

@@ -121,7 +121,7 @@ Exemple complet:
 - **Ez zait gustatzen.** — No m'agrada.
 - **... gustatzen zait.** — M'agrada...
 
-## Mini-diàleg a taula
+## Minidiàleg a taula
 
 > **Zerbitzaria:** *Egun on! Zer nahi duzue bazkaltzeko?*
 >

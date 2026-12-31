@@ -168,7 +168,7 @@ Tres verbs bàsics apareixeran tota l'estona: **joan** (anar), **etorri** (venir
 
 En basc, la majoria dels verbs es conjuguen amb un **auxiliar**: *jan dut* (he menjat), *ikusi dut* (he vist). Però uns quants verbs molt freqüents — entre ells **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — tenen una conjugació pròpia "compacta" (*sintètica*) que es fa servir en present. Com que apareixen tantíssim, és més fàcil memoritzar les sis formes que fer mil giragonses.
 
-## Mini-conversa
+## Miniconversa
 
 > — *Aupa, nora zoaz?* — Hola! A on vas?
 >

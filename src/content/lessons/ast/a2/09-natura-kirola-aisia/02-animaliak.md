@@ -94,7 +94,7 @@ exercises:
     es: esfarrapa'l maizal
 ---
 
-Del paisaxe a los sos habitantes: **los animales** — los de casa, los del caseríu y los del monte. Vocabulariu agradecíu, llenu de pallabres compuestes que cuenten hestories (*basurdea* = "gochu del monte").
+Del paisaxe a los sos habitantes: **los animales** — los de casa, los del caseríu y los del monte. Vocabulariu agradecíu, llenu de pallabres compuestes que cunten histories (*basurdea* = "gochu del monte").
 
 ## En casa
 
@@ -118,7 +118,7 @@ Del paisaxe a los sos habitantes: **los animales** — los de casa, los del case
 | La pita / el gallu | *oiloa / oilarra* |
 | El burru | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — Nel caseríu tienen vaques, oveyes y pites. Pela mañana cueyen lleche y güevos.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — Nel caseríu tienen vaques, oveyes y pites. Cada mañana cueyen lleche y güevos.
 
 ## Nel monte y el cielu
 
@@ -134,7 +134,7 @@ Del paisaxe a los sos habitantes: **los animales** — los de casa, los del case
 
 > *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Nel monte vimos un xabaril — y el xabaril mirándonos. ¡Toos quietos!
 >
-> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Nos Pirineos vuelve a haber osos: pocos, pero hainos.
+> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — Nos Pirineos vuelve a haber osos: pocos, pero hailos.
 
 ## Falar del to animal
 
@@ -142,6 +142,6 @@ Del paisaxe a los sos habitantes: **los animales** — los de casa, los del case
 >
 > *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Sí, tengo un perru. Llévolu al monte a diariu.
 >
-> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — El gatu nun fai nada… y aun así, too ye suyu. 😄
+> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — El gatu nun fai nada… y aun así, too ye suyo. 😄
 
 > **Nota:** los animales pueblen l'eusquera enteru: *Otsoa aipatu eta otsoa atarian* (falando del llobu, el llobu na puerta = falando del rei de Roma), *azeria baino azkarragoa* (más llistu qu'un raposu)… Y apellíos, como Otxoa (llobu). Los animales lleven sieglos equí, tamién nos nomes.

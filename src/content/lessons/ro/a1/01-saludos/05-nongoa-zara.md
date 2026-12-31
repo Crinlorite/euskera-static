@@ -123,4 +123,4 @@ Pentru unde locuiești acum folosește **Non bizi zara?** („unde locuiești?�
 - **hiri** — oraș
 - **herrialde** — teritoriu / provincie
 - **estatu** — stat / țară
-- **norekin bizi zara?** — cu cine locuiești? → *Bakarrik bizi naiz* (locuiesc singur) / *Gurasoekin bizi naiz* (locuiesc cu părinții mei)
+- **norekin bizi zara?** — cu cine locuiești? → *Bakarrik bizi naiz* (locuiesc singur/ă) / *Gurasoekin bizi naiz* (locuiesc cu părinții mei)

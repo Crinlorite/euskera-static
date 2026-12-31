@@ -93,7 +93,7 @@ exercises:
     es: Sempre està content/a
 ---
 
-Aquesta lliçó integra tot el del tema 10. Aquí practicaràs una cosa concreta i útil: **descriure tres veïns teus** amb frases simples però connectades. És la prova de foc de l'A1 — i és exactament el que es treballa a les primeres presentacions a l'aula.
+Aquesta lliçó integra tot el que hem vist al tema 10. Aquí practicaràs una cosa concreta i útil: **descriure tres veïns teus** amb frases simples però connectades. És la prova de foc de l'A1 — i és exactament el que es treballa a les primeres presentacions a l'aula.
 
 ## Estructura tipus (ordre recomanat)
 
@@ -115,9 +115,9 @@ Per a cada veí, segueix sempre aquestes peces. Si les tens, la descripció es c
 | *atsegina* | agradable |
 | *alaia* | alegre |
 | *lasaia* | tranquil/tranquil·la |
-| *isila* | callat/da |
+| *isila* | callat/ada |
 | *berritsua* | xerraire |
-| *zaratatsua* | sorollós/a |
+| *zaratatsua* | sorollós/osa |
 | *zakarra* | brusc/a / esquerp/a |
 | *jakintsua* | savi/sàvia |
 

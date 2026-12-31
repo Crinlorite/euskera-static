@@ -113,7 +113,7 @@ Ngir laaj **fan la nekk…?** danuy wax:
 - **Non zaude?** — Fan nga nekk (yow)?
 - **Non nago?** — Fan laa nekk?
 
-Jëf (verbe) bi mooy **egon** ("nekk"), bi nga gisoon ci nuyu yi. Fàttali anam yi:
+Jëf (verbe) bi mooy **egon** ("nekk"), bi nga gisoon ci nuyu yi. Fàttalikul anam yi:
 
 | Persona | Anam |
 |---|---|

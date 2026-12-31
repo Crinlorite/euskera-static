@@ -84,7 +84,7 @@ Kelner zacznie od jednego z tych zwrotów:
 
 - **Zer nahi duzu(e)?** — Czego pan(i) sobie życzy / państwo sobie życzą?
 - **Zer hartuko duzu(e)?** — Co pan(i) weźmie / państwo wezmą?
-- **Pentsatu duzu(e)?** — Czy już pan(i)/państwo wybrał(a/i)?
+- **Pentsatu duzu(e)?** — Już wybrane?
 
 ## Układanie zamówienia
 
@@ -111,7 +111,7 @@ Pełny przykład:
 | **... nahi dut** | *Legatza nahi dut* | chcę... |
 | **Niretzat...** | *Niretzat, legatza* | dla mnie... |
 
-`Niretzat` jest bardzo przydatne, gdy jedna osoba zamawia za wszystkich: "*Niretzat legatza, eta zuretzat?*" (Dla mnie morszczuk, a dla ciebie?).
+`Niretzat` jest bardzo przydatne, gdy jedna osoba zamawia za wszystkich: „*Niretzat legatza, eta zuretzat?*” (Dla mnie morszczuk, a dla ciebie?).
 
 ## Preferencje
 
@@ -121,7 +121,7 @@ Pełny przykład:
 - **Ez zait gustatzen.** — Nie lubię.
 - **... gustatzen zait.** — Lubię...
 
-## Mini-dialog przy stole
+## Minidialog przy stole
 
 > **Zerbitzaria:** *Egun on! Zer nahi duzue bazkaltzeko?*
 >

@@ -101,7 +101,7 @@ exercises:
     es: Hem arribat a temps
 ---
 
-Segona parada: **comprar el bitllet i no perdre el tren**. Aquí recicles dues armes de l'A1 — *zenbat balio du?* (preus) i les hores— i les poses a treballar a la taquilla.
+Segona parada: **comprar el bitllet i no perdre el tren**. Aquí recicles dues armes de l'A1 — *zenbat balio du?* (preus) i les hores — i les poses a treballar a la taquilla.
 
 ## A la taquilla
 

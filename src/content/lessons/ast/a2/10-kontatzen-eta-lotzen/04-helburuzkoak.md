@@ -107,7 +107,7 @@ Penúltima lleición del nivel: espresar **el propósitu** — pa qué val daqu�
 >
 > *Euskara **ikasteko** aplikazioa.* — Una aplicación pa deprender eusquera. (Hola. 👋)
 >
-> *Denbora **aurrezteko**, trenez joango gara.* — Pa aforrar tiempu, vamos dir en tren.
+> *Denbora **aurrezteko**, trenez joango gara.* — P'aforrar tiempu, vamos dir en tren.
 >
 > *Ez daukat dirurik **sarrera ordaintzeko**.* — Nun tengo perres pa pagar la entrada.
 

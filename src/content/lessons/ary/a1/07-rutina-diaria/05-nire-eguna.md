@@ -99,7 +99,7 @@ exercises:
 | السؤال | الدارجة |
 |---|---|
 | *Zer ordutan esnatzen zara?* | فوقاش كتفيق؟ |
-| *Zer ordutan jaikitzen zara?* | فوقاش كتناض؟ |
+| *Zer ordutan jaikitzen zara?* | فوقاش كتنوض؟ |
 | *Zer ordutan gosaltzen duzu?* | فوقاش كتفطر؟ |
 | *Zer ordutan bazkaltzen duzu?* | فوقاش كتغدا؟ |
 | *Zer ordutan ateratzen zara etxetik?* | فوقاش كتخرج من الدار؟ |
@@ -133,14 +133,14 @@ exercises:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 الترجمة تقريبا:
-> *أنا كنفيق مع السبعة دالصباح. كنناض بشوية وكنمشي لبيت الما. كندوش، كنلبس حوايجي وكنمشي للكوزينة. فالكوزينة كنوجد الفطور وكنفطر على خاطري. من بعد كنخرج من الدار وكنمشي للخدمة. مع الجوج دالزوال كنتغدا. فالعشية مرة مرة كنمشي للسينما، ومرات كنكون مع صحابي. فالليل كنتعشا فالدار، كنتفرج فالتلفزة وكننعس مع الحداش.*
+> *أنا كنفيق مع السبعة دالصباح. كننوض بشوية وكنمشي لبيت الما. كندوش، كنلبس حوايجي وكنمشي للكوزينة. فالكوزينة كنوجد الفطور وكنفطر على خاطري. من بعد كنخرج من الدار وكنمشي للخدمة. مع الجوج دالزوال كنتغدا. فالعشية مرة مرة كنمشي للسينما، ومرات كنكون مع صحابي. فالليل كنتعشا فالدار، كنتفرج فالتلفازة وكننعس مع الحداش.*
 
 ## دير ديالك
 
 تبّع هاد النموذج بالمعلومات ديالك الحقيقية. هادي أحسن طريقة باش تثبت داكشي اللي تعلمتي:
 
 1. **فوقاش كتفيق:** *Goizeko ___ esnatzen naiz.*
-2. **شنو كدير ملي كتناض:** *... dutxatzen naiz / gosaltzen dut / ...*
+2. **شنو كدير ملي كتنوض:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **كيفاش كتمشي للخدمة ولا للقراية:** *... oinez / autoz / autobusez joaten naiz.*
 4. **شنو كدير فالعشية:** *Arratsaldean ...*
 5. **فوقاش كتعشا وكتنعس:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
@@ -152,7 +152,7 @@ exercises:
 - *Eta gero* — ومن بعد
 - *Azkenik* — فالأخير
 - *Egunero* — كل نهار
-- *Batzuetan / Beste batzuetan* — مرة مرة / مرات خرين
+- *Batzuetan / Beste batzuetan* — مرة مرة / مرات أخرين
 - *Beti* — ديما
 - *Inoiz ez* — عمرو
 

@@ -133,7 +133,7 @@ Przeczytaj ten przykładowy tekst i zwróć uwagę, jak łączą się wszystkie 
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Przybliżone tłumaczenie:
-> *Budzę się o siódmej rano. Wstaję powolutku i idę do łazienki. Biorę prysznic, ubieram się i idę do kuchni. W kuchni przygotowuję śniadanie i jem je spokojnie. Następnie wychodzę z domu i idę do pracy. O drugiej w południe jem obiad. Po południu czasem chodzę do kina, innym razem spędzam czas z przyjaciółmi. Wieczorem jem kolację w domu, oglądam telewizję i o jedenastej idę spać.*
+> *Budzę się o siódmej rano. Wstaję powolutku i idę do łazienki. Biorę prysznic, ubieram się i idę do kuchni. W kuchni przygotowuję śniadanie i jem je spokojnie. Następnie wychodzę z domu i idę do pracy. O drugiej po południu jem obiad. Po południu czasem chodzę do kina, innym razem spędzam czas z przyjaciółmi. Wieczorem jem kolację w domu, oglądam telewizję i o jedenastej idę spać.*
 
 ## Zbuduj swój własny
 
@@ -156,4 +156,4 @@ Uzupełnij ten szablon swoimi danymi. To najlepszy sposób na utrwalenie materia
 - *Beti* — zawsze
 - *Inoiz ez* — nigdy
 
-> **Wskazówka kulturowa:** w Kraju Basków wiele osób je obiad (*bazkaldu*) między 14:00 a 15:00, a kolację (*afaldu*) dość późno, około 21:00-22:00. *Hamaiketakoa* — drugie śniadanie około jedenastej, zwykle *pintxo* lub kanapka — to prawdziwa instytucja. Jeśli jesteś z paczką znajomych (*cuadrilla*) i o 11:00 ktoś powie *hamaiketakoa egitera goaz*, już wiesz, o co chodzi.
+> **Wskazówka kulturowa:** w Kraju Basków wiele osób je obiad (*bazkaldu*) między 14:00 a 15:00, a kolację (*afaldu*) dość późno, około 21:00-22:00. *Hamaiketakoa* — drugie śniadanie około jedenastej, zwykle *pintxo* lub kanapka — to prawdziwa instytucja. Jeśli jesteś z paczką znajomych (*kuadrilla*) i o 11:00 ktoś powie *hamaiketakoa egitera goaz*, już wiesz, o co chodzi.

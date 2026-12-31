@@ -105,7 +105,7 @@ exercises:
     - { eu: "urrun", es: "daleko" }
 ---
 
-Gdy ktoś pyta cię, jak gdzieś dotrzeć — lub gdy sam się zgubisz i pytasz o drogę — potrzebujesz garści czasowników w trybie rozkazującym i przysłówków kierunku. W tej lekcji zebraliśmy to, co najważniejsze.
+Gdy ktoś pyta cię, jak gdzieś dotrzeć — lub gdy się zgubisz i pytasz o drogę — potrzebujesz garści czasowników w trybie rozkazującym i przysłówków kierunku. W tej lekcji zebraliśmy to, co najważniejsze.
 
 ## Podstawowe formy trybu rozkazującego
 

@@ -126,7 +126,7 @@ La paraula per a "cabells" és **ile** (amb article: *ilea*). Els adjectius van 
 | *ile lisoa* | cabells llisos |
 | *ile kizkurra* | cabells arrissats |
 
-> Els cabells en basc es tracten com a **singular**, a diferència del català. Per això es fa servir *dut* / *du* (no *ditut* / *ditu*).
+> Els cabells en basc es tracten com a **singular**, com "el cabell" en català i no com "els cabells". Per això es fa servir *dut* / *du* (no *ditut* / *ditu*).
 
 - *Ile beltza eta luzea **dut**.* — Tinc els cabells negres i llargs.
 - *Maialenek ile kizkurra **du**.* — La Maialen té els cabells arrissats.

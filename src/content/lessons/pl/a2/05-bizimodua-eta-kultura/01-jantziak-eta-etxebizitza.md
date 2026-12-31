@@ -188,11 +188,11 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 | Głośne | *Zaratatsua* |
 | W centrum | *Erdialdean dago* |
 
-## Mini-tekst: ogłoszenie o mieszkaniu
+## Minitekst: ogłoszenie o mieszkaniu
 
 > *Donostiako alde zaharrean **etxebizitza** berria **alokairuan**. Hiru logela, sukalde berriztatua, egongela zabala eta bi komun. **Terraza** txiki bat **lorategira** ematen duena. Eraikinak **igogailua** dauka, eta auzoa oso **lasaia eta argitsua** da. Hileko alokairua: 1.100 euro. **Fidantza**: bi hilabete. Interesatuek deitu **jabeari**.*
 
-## Mini-dialog w sklepie
+## Minidialog w sklepie
 
 > *— Egun on. **Galtza beltzak** behar ditut.*
 >

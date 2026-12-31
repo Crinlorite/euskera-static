@@ -146,4 +146,4 @@ exercises:
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — 시장에서 치즈, 빵, 사과주를 샀어요. 그럴 만한 가치가 있었어요.
 
-> **참고:** 바스크 문화 행사에는 고유한 단어들이 있습니다: *gaztetxea* (저렴한 콘서트가 열리는 자치 공간·아지트, 바스크어 *txoko*), *bertso-saioa* (베르촐라리 공연), *herriko jaiak*… 그리고 모든 *Azoka* 중 가장 큰 행사는 12월에 열리는 바스크 책과 음반 박람회인 **Durangoko Azoka**입니다. 책을 사랑하는 바스크인들이 매년 순례처럼 찾아가는 곳이죠.
+> **참고:** 바스크 문화 행사에는 고유한 단어들이 있습니다: *gaztetxea* (저렴한 콘서트가 열리는 자치 공간·아지트, 바스크어 *txoko*), *bertso-saioa* (Bertsolari 공연), *herriko jaiak*… 그리고 모든 *Azoka* 중 가장 큰 행사는 12월에 열리는 바스크 책과 음반 박람회인 **Durangoko Azoka**입니다. 책을 사랑하는 바스크인들이 매년 순례처럼 찾아가는 곳이죠.

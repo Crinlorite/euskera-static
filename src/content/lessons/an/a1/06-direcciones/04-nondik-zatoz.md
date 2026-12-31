@@ -112,7 +112,7 @@ exercises:
     es: De Bilbau ta Donostia
 ---
 
-Si en a lección anterior aprendiemos **NORA** (t'an vas), agora viene a suya parella: **NONDIK** — *d'an* vienes. O sufixo ye **`-tik`**. Por sí mesmo no ye dificil; lo important ye **no mesclar-lo** con NORA.
+Si en a lección anterior aprendiemos **NORA** (t'an vas), agora viene a suya parella: **NONDIK** — *d'an* vienes. O sufixo ye **`-tik`**. Por sí mesmo no ye difícil; lo important ye **no mezclar-lo** con NORA.
 
 ## A pregunta: Nondik?
 

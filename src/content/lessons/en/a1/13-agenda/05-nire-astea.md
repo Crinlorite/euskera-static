@@ -89,7 +89,7 @@ A natural answer would use the day + future tense:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> On Monday I'll go to the sports centre. On Tuesday I have Basque class. On Wednesday I'll have a meeting. On Thursday I'll take it easy. On Friday we'll go out for dinner with friends. On the weekend we'll go to the mountains.
+> On Monday I'll go to the sports center. On Tuesday I have Basque class. On Wednesday I'll have a meeting. On Thursday I'll take it easy. On Friday we'll go out for dinner with friends. On the weekend we'll go to the mountains.
 
 ## Basic template
 

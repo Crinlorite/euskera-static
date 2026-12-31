@@ -66,11 +66,11 @@ exercises:
     - { eu: "nire pisua da", es: "ei eth mèn pis (en proprietat)" }
 ---
 
-Ua des qüestions basiques entà conéisher a quauquarrés ei **Norekin bizi zara?** — "Damb qui viues?". Era responsa emplegue eth sufix **`-(r)ekin`**, nomentat **sociatiu**, qu'ei eth "damb" de companhia en basc.
+Ua des qüestions basiques entà conéisher a quauquarrés ei **Norekin bizi zara?** — "Damb qui viues?". Era responsa emplegue eth sufixe **`-(r)ekin`**, nomentat **sociatiu**, qu'ei eth "damb" de companhia en basc.
 
-## Eth sufix `-rekin`
+## Eth sufixe `-rekin`
 
-S'ahige ath substantiu, ja damb eth sòn article:
+S'ahig ath substantiu, ja damb eth sòn article:
 
 | Substantiu | + -(r)ekin | Significat |
 |---|---|---|
@@ -80,7 +80,7 @@ S'ahige ath substantiu, ja damb eth sòn article:
 | txakurra (eth can) | **txakurrarekin** | damb eth can |
 | bikotekidea (era parelha) | **bikotekidearekin** | damb era parelha |
 
-> Damb nòms pròpris e damb *bat* s'ahige **-(r)ekin** dirèctament, sense article (*-ekin* darrèr consonanta, *-rekin* darrèr vocau): *Miren + ekin → Mirenekin* (damb Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (damb Ane), *lagun batekin* (damb un amic).
+> Damb nòms pròpris e damb *bat* s'ahig **-(r)ekin** dirèctament, sense article (*-ekin* darrèr consonanta, *-rekin* darrèr vocau): *Miren + ekin → Mirenekin* (damb Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (damb Ane), *lagun batekin* (damb un amic).
 
 ## Plurau
 
@@ -91,7 +91,7 @@ S'ahige ath substantiu, ja damb eth sòn article:
 | pisukideak (companhs de pis) | **pisukideekin** | damb es companhs |
 | seme-alabak (es hilhs) | **seme-alabekin** | damb es hilhs |
 
-## Viuer solet
+## Víuer solet
 
 Se viues sense companhia, non cau emplegar `-rekin`:
 
@@ -114,7 +114,7 @@ Se viues sense companhia, non cau emplegar `-rekin`:
 
 - **Alokairuan bizi naiz.** — Viui de loguèr.
 - **Nire pisua da.** — Ei eth mèn pis (de proprietat).
-- **Errenta gora doa.** — Eth loguèr puje. *(colloquiau)*
+- **Errenta gora doa.** — Eth loguèr puge. *(colloquiau)*
 
 ## Convèrsa tipe
 
@@ -126,4 +126,4 @@ Se viues sense companhia, non cau emplegar `-rekin`:
 >
 > — *Ez, txikia. Hiru logela ditu.*
 
-> **Nòta:** *bikotekide* ei un mot modern e neutre, valid tant entà parelhes maridades coma non maridades, etero o omosexuaus. Entà "òme" e "hemna" se contunhen d'emplegar **senarra** e **emaztea**.
+> **Nòta:** *bikotekide* ei un mot modèrn e neutre, valid tant entà parelhes maridades coma non maridades, etero o omosexuaus. Entà "òme" e "hemna" se contunhen d'emplegar **senarra** e **emaztea**.

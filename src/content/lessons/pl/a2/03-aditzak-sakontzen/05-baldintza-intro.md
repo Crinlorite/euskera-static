@@ -88,11 +88,11 @@ exercises:
 1. **Warunek realny (prawdopodobna przyszłość):** *jeśli jutro będzie padać, nie pójdę*.
 2. **Warunek nierzeczywisty (hipoteza):** *gdybym miał pieniądze, kupiłbym dom*.
 
-Ta lekcja jest **wprowadzeniem**: wystarczy, że nauczysz się rozpoznawać te formy i tworzyć proste zdania. W module B1 zagłębimy się w ten temat.
+Ta lekcja jest **wprowadzeniem**: wystarczy, że nauczysz się rozpoznawać te formy i tworzyć proste zdania. Na poziomie B1 zagłębimy się w ten temat.
 
 ## Typ 1: warunek realny — *ba-* + czas teraźniejszy
 
-Dla hipotez dotyczących **prawdopodobnej przyszłości** lub teraźniejszości, w języku baskijskim używa się prefiksu **ba-** z czasownikiem posiłkowym w czasie teraźniejszym.
+Dla hipotez dotyczących **prawdopodobnej przyszłości** lub teraźniejszości w języku baskijskim używa się prefiksu **ba-** z czasownikiem posiłkowym w czasie teraźniejszym.
 
 > **ba- + czas teraźniejszy czasownika posiłkowego, ... + czas przyszły**
 
@@ -119,7 +119,7 @@ Dla hipotez dotyczących **prawdopodobnej przyszłości** lub teraźniejszości,
 
 ## Typ 2: warunek nierzeczywisty — *banintz / banu*
 
-Dla hipotez nierzeczywistych lub bardzo mało prawdopodobnych („gdybym był...”, „gdybym miał...”), w języku baskijskim używa się specjalnych form:
+Dla hipotez nierzeczywistych lub bardzo mało prawdopodobnych („gdybym był...”, „gdybym miał...”) w języku baskijskim używa się specjalnych form:
 
 ### Formy *izan* w trybie warunkowym nierzeczywistym
 
@@ -190,7 +190,7 @@ Formy typu „kupił**bym** / poszedłbym / byłbym” tworzy się za pomocą **
 ## Przykłady porównawcze
 
 - **Warunek realny:** *Astia **baduzu**, lagunduko **dizut**.* — Jeśli masz czas, pomogę ci.
-- **Warunek nierealny:** *Astia **bazenu**, lagunduko **zenidake**.* — Gdybyś miał czas, pomógłbyś mi.
+- **Warunek nierzeczywisty:** *Astia **bazenu**, lagunduko **zenidake**.* — Gdybyś miał czas, pomógłbyś mi.
 
 ## Bardzo przydatne zwroty
 

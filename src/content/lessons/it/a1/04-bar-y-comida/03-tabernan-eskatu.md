@@ -141,7 +141,7 @@ Quando qualcuno ti offre qualcosa:
 
 In basco il tipico "senti / scusi" per richiamare l'attenzione è **Aizu!** (informale e molto usato) o **Mesedez!** (un po' più formale):
 
-> *Aizu, ebakia mesedez!* — Senta, un macchiato per favore!
+> *Aizu, ebakia mesedez!* — Senti, un macchiato per favore!
 
 ## Commentare e ringraziare
 

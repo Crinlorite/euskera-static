@@ -94,14 +94,14 @@ exercises:
 
 对于关于**很可能发生的未来**或现在的假设，巴斯克语在现在时助动词前使用前缀 **ba-**。
 
-> **ba- + 现在时助动词, ... + 将来时**
+> **ba- + 现在时助动词，…… + 将来时**
 
 | 中文 | 巴斯克语 |
 |---|---|
 | 如果下雨，我就不去 | *Euria egiten **badu**, ez naiz joango* |
 | 如果你有时间，就来吧 | *Astia **baduzu**, etorri* |
 | 如果你愿意，就给我打电话 | *Nahi **baduzu**, deitu niri* |
-| 如果有一天我富有了… | *Aberatsa **banaiz** noizbait...* |
+| 如果有一天我富有了…… | *Aberatsa **banaiz** noizbait...* |
 
 ### 带 *ba-* 的形式 (现在时)
 
@@ -111,15 +111,15 @@ exercises:
 | *zara* | 你是 | **bazara** (如果你是) |
 | *da* | 是 | **bada** (如果是) |
 | *gara* | 我们是 | **bagara** (如果我们是) |
-| *dut* | 我...它 | **badut** (如果我有它) |
-| *du* | 他...它 | **badu** (如果他有它) |
-| *dute* | 他们...它 | **badute** (如果他们有它) |
+| *dut* | 我……它 | **badut** (如果我有它) |
+| *du* | 他……它 | **badu** (如果他有它) |
+| *dute* | 他们……它 | **badute** (如果他们有它) |
 
-> **注意！** *Ba-* 也有一个肯定的用法：*bai, badator* = “是的，他来了”。需要根据上下文来区分：如果句子有第二部分（“...那么...”），它就是条件句。
+> **注意！** *Ba-* 也有一个肯定的用法：*bai, badator* = “是的，他来了”。需要根据上下文来区分：如果句子有第二部分（“……那么……”），它就是条件句。
 
 ## 类型2：非真实条件 — *banintz / banu*
 
-对于非真实的或可能性很小的假设（“如果我是...”、“如果我有...”），巴斯克语使用专门的形式：
+对于非真实的或可能性很小的假设（“如果我是……”、“如果我有……”），巴斯克语使用专门的形式：
 
 ### *izan* 的非真实条件形式
 
@@ -148,25 +148,25 @@ exercises:
 
 中文的“会买 / 会去 / 会是”在巴斯克语中由 **-ko/-go**（与将来时标记相同）+ 特殊助动词构成：
 
-### NOR-NORK 条件式 (“我会...它”)
+### NOR-NORK 条件式 (“我会……它”)
 
 | 代词 | 形式 | 中文 |
 |---|---|---|
-| nik | **nuke** | 我会...它 |
-| zuk | **zenuke** | 你会...它 |
-| hark | **luke** | 他会...它 |
-| guk | **genuke** | 我们会...它 |
-| haiek | **lukete** | 他们会...它 |
+| nik | **nuke** | 我会……它 |
+| zuk | **zenuke** | 你会……它 |
+| hark | **luke** | 他会……它 |
+| guk | **genuke** | 我们会……它 |
+| haiek | **lukete** | 他们会……它 |
 
-### NOR 条件式 (“我会...”，不及物)
+### NOR 条件式 (“我会……”，不及物)
 
 | 代词 | 形式 | 中文 |
 |---|---|---|
-| ni | **nintzateke** | 我会... |
-| zu | **zinateke** | 你会... |
-| hura | **litzateke** | 他会... / 他会是 |
-| gu | **ginateke** | 我们会... |
-| haiek | **lirateke** | 他们会... |
+| ni | **nintzateke** | 我会…… |
+| zu | **zinateke** | 你会…… |
+| hura | **litzateke** | 他会…… / 他会是 |
+| gu | **ginateke** | 我们会…… |
+| haiek | **lirateke** | 他们会…… |
 
 ## 句型
 
@@ -190,15 +190,15 @@ exercises:
 ## 对比示例
 
 - **真实:** *Astia **baduzu**, lagunduko **dizut**.* — 如果你有时间，我会帮助你。
-- **非真实:** *Astia **bazenu**, lagunduko **zenidake**.* — 如果你有时间，你会帮助我。
+- **非真实:** *Astia **bazenu**, lagunduko **zenidake**.* — 要是你有时间，你就会帮我了。
 
 ## 非常有用的常用语
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 你想要...吗？ | *Nahi **zenuke**…?* |
-| 我想要... | *Gustatuko **litzaidake**…* |
-| 如果...就太好了 | *Polita **litzateke**…* |
+| 你想要……吗？ | *Nahi **zenuke**…?* |
+| 我想要…… | *Gustatuko **litzaidake**…* |
+| 如果……就太好了 | *Polita **litzateke**…* |
 | 我很乐意去 | *Gustura **joango nintzateke*** |
 | 我会考虑一下 | *Pentsatuko **nuke*** |
 

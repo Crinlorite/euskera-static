@@ -181,7 +181,7 @@ Odpowiedniki w stopniu najwyższym dla ilości lub częstotliwości:
 | To, co robię najmniej | *Gutxien egiten dudana* |
 | Ten, kto uczy się najwięcej | *Gehien ikasten duena* |
 
-## Mini-porównanie kulturowe
+## Miniporównanie kulturowe
 
 Typowe zwroty:
 
@@ -199,7 +199,7 @@ Typowe zwroty:
 | Stopień najwyższy (najbardziej X) | *X-**ena*** |
 | Stopień najwyższy w grupie | *Z-ko / Z-etan + X-**ena*** |
 
-## Mini-dialog
+## Minidialog
 
 > *— Anboto, hau bai pintxoa! Sekula jan dudan **goxoena**.*
 >

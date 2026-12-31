@@ -151,8 +151,8 @@ Dees na ko yokk ci barab bu jóge. Modeel bi soppeeku na ci mujj gi:
 Dañu koy faral a boole ñoom ñaar ci benn kàddu: **"jóge fan, jëm fan"**.
 
 - **Hegazkina Bilbotik Madrilera doa.** — Awiyoŋ bi dafay dem jóge Bilbao ba Madrid.
-- **Autobusa Iruñetik Tuterara doa.** — Bus bi dem na jóge Pamplona ba Tudela.
-- **Idoia bankutik supermerkatura doa.** — Idoia dem na jóge bank bi jëm supermarse bi.
+- **Autobusa Iruñetik Tuterara doa.** — Bus bi dafay dem jóge Pamplona ba Tudela.
+- **Idoia bankutik supermerkatura doa.** — Idoia mu ngi dem jóge bank bi jëm supermarse bi.
 
 Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
 

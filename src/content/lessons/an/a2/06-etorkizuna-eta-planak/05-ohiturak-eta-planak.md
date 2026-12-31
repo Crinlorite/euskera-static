@@ -110,7 +110,7 @@ Zaguera lección d'a unidat — y zarre d'un ciclo enorme: con o futuro ya en a 
 |---|---|
 | Suelo ir en bici a o treballo | *Lanera bizikletaz joan **ohi** naiz* |
 | Solemos minchar en casa d'a güela | *Amonaren etxean bazkaldu **ohi** dugu* |
-| Suele vinir tardi | *Berandu etorri **ohi** da* |
+| Suele venir tardi | *Berandu etorri **ohi** da* |
 | Soleba fumar (ya no) | *Erre **ohi** nuen* |
 
 Dos apuntes:
@@ -118,7 +118,7 @@ Dos apuntes:
 1. **En afirmativa, a posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va chusto dimpués de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (no suelo ir-ie).
 2. Con l'**auxiliar en pasau** obtienes "soleba": *joan ohi nintzen* (soleba ir). Ye primo chirmán de l'imperfecto que ya conoixes (*joaten nintzen*) — *ohi* subraya o costumbre.
 
-> **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muit de texto escrito y d'examen. Fe-lo servir cuan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*
+> **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muito de texto escrito y d'examen. Fe-lo servir cuan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*
 
 ## Os adverbios que acompanyan a l'habito
 

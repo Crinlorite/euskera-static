@@ -124,7 +124,7 @@ Pentru a spune ce faci în fiecare zi, limba bască folosește **aspectul habitu
 
 ### NOR (auxiliarul **izan**: naiz, zara, da…)
 
-Acestea merg **cu izan** pentru că sunt intranzitive — subiectul experimentează acțiunea fără un obiect:
+Acestea merg **cu izan** pentru că sunt intranzitive — subiectul experimentează acțiunea fără un complement direct:
 
 | Partizipioa | Aspect habitual | Semnificație |
 |---|---|---|
@@ -140,7 +140,7 @@ Acestea merg **cu izan** pentru că sunt intranzitive — subiectul experimentea
 
 ### NOR-NORK (auxiliarul **ukan**: dut, duzu, du…)
 
-Acestea merg **cu ukan** pentru că au subiect și obiect:
+Acestea merg **cu ukan** pentru că au subiect și complement direct:
 
 | Partizipioa | Aspect habitual | Semnificație |
 |---|---|---|
@@ -155,7 +155,7 @@ Acestea merg **cu ukan** pentru că au subiect și obiect:
 | *irakurri* | *irakurtzen dut* | citesc |
 | *erosi* | *erosten dut* | cumpăr |
 
-> **De ce unele merg cu NAIZ și altele cu DUT?** Este distincția cheie a limbii basce. *Esnatzen naiz* (mă trezesc) este ceva ce mi se întâmplă mie: nu există un obiect. *Jaten dut* (mănânc) are obiect: *ogia jaten dut* (mănânc pâine). Acest lucru se va aprofunda în unitatea următoare — deocamdată memorează perechile verb + auxiliar.
+> **De ce unele merg cu NAIZ și altele cu DUT?** Este distincția cheie a limbii basce. *Esnatzen naiz* (mă trezesc) este ceva ce mi se întâmplă mie: nu există un complement direct. *Jaten dut* (mănânc) are complement direct: *ogia jaten dut* (mănânc pâine). Acest lucru se va aprofunda în unitatea următoare — deocamdată memorează perechile verb + auxiliar.
 
 ## Marcatori de frecvență
 

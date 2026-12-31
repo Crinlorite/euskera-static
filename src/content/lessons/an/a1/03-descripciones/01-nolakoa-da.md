@@ -103,9 +103,9 @@ Cuan quiers describir cómo ye una persona u una cosa de traza **estable** (fisi
 
 | Basco | Aragonés |
 |---|---|
-| *Nolakoa zara?* | ¿Cómo yes? (a "tú") |
+| *Nolakoa zara?* | ¿Cómo yes? (a "tu") |
 | *Nolakoa da?* | ¿Cómo ye? (a "él/ella") |
-| *Nolakoak dira?* | ¿Cómo son? (a "ellos/ellas") |
+| *Nolakoak dira?* | ¿Cómo son? (a "éls/ellas") |
 
 > **Nolakoa** = ¿cómo? (en sentiu de cualidat). No lo confundas con **nola** ("cómo" en estau: *nola dago?* = ¿cómo está?). A diferencia con *egon* la veyerás en a lección 4.
 
@@ -114,10 +114,10 @@ Cuan quiers describir cómo ye una persona u una cosa de traza **estable** (fisi
 O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 
 - *Ni **altua** naiz.* — Yo soi alto/alta.
-- *Zu **txikia** zara.* — Tú yes chicot/chicota.
+- *Zu **txikia** zara.* — Tu yes chicot/chicota.
 - *Hura **polita** da.* — Él/ella ye guapo/guapa.
-- *Gu **gazteak** gara.* — Nusatros semos chovens. (plural: `-ak`)
-- *Haiek **lodiak** dira.* — Ellos/ellas son gordos/gordas.
+- *Gu **gazteak** gara.* — Nusatros somos chovens. (plural: `-ak`)
+- *Haiek **lodiak** dira.* — Éls/ellas son gordos/gordas.
 
 > En basco no bi ha chenero gramatical. *Altua* sirve igual pa "alto" y "alta".
 
@@ -129,7 +129,7 @@ O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 | *handia* | gran | *txikia* (chicot/a) |
 | *lodia* | gordo/a | *argala* (delgau/delgada) |
 | *gaztea* | choven | *zaharra* / *heldua* (mayor) |
-| *polita* | polito/a, guapo/a | *itsusia* (feo/a) |
+| *polita* | polito/a, guapo/a | *itsusia* (fiero/a) |
 | *ederra* | fermoso/a | — |
 | *dotorea* | elegant | — |
 

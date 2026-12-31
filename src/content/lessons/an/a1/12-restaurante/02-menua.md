@@ -101,7 +101,7 @@ exercises:
     es: carta
 ---
 
-Saber leyer o menú t'ubre puertas. En a mayoría de jatetxeak veyerás a estructura clásica de tres partes: primero, segundo y postre.
+Saber leyer o menú t'ubre puertas. En a mayoría de jatetxeak veyerás a estructura clasica de tres partes: primero, segundo y postre.
 
 ## As dos opcions pa minchar
 
@@ -124,13 +124,13 @@ O cambrero gosa preguntar:
 | *postrea* | postre |
 | *edaria* | bebida |
 
-> *Lehen* = primero. *Bigarren* = segundo. *Postrea* ye un préstamo claro y s'emplega igual.
+> *Lehen* = primero. *Bigarren* = segundo. *Postrea* ye un prestamo claro y s'emplega igual.
 
 ## Lehen platera (tipicos)
 
 Ensaladas, sopas y legumbres son habituals:
 
-- *entsalada mistoa* — ensalada mixta
+- *entsalada mistoa* — ensalada mista
 - *entsalada errusiarra* — ensaladeta rusa
 - *zopa* — sopa
 - *porrusalda* — sopa de puerros y trunfa
@@ -145,7 +145,7 @@ Astí se deseparan entre **arrainak** (peixes) y **haragiak** (carnes):
 |---|---|
 | *legatza* (merluza) | *oilaskoa* (pollo) |
 | *bakailaoa* (bacalau) | *txuleta* (chuleta) |
-| *antxoak* (anchoas) | *xerra* (filet) |
+| *antxoak* (anchovas) | *xerra* (filet) |
 | *itsas zapoa* (rape) | *arkume txuletak* (chuletas de cordero) |
 
 ## Postrea
@@ -169,4 +169,4 @@ Postres clasicos en os jatetxeak bascos:
 - *ura* — augua
 - *kafea* — café
 
-> **Nota cultural:** **arroz-esnea, mamia y gazta-intxaurrak** son os tres postres mas "d'o país". Si los veyes en a carta, ye buena sinyal de que yes en un puesto con cocina tradicional.
+> **Nota cultural:** **arroz-esnea, mamia y gazta-intxaurrak** son os tres postres más "d'o país". Si los veyes en a carta, ye buena sinyal de que yes en un puesto con cocina tradicional.

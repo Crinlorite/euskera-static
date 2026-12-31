@@ -107,7 +107,7 @@ exercises:
 | A face cumpărăturile | *erosketak egin* |
 | A plimba câinele | *txakurra paseatu* |
 
-## De la forma de dicționar la prezentul obișnuit
+## De la forma de dicționar la prezentul habitual
 
 Când o acțiune se repetă în mod obișnuit (în fiecare zi, în fiecare săptămână…), verbul se schimbă la forma cu `-tzen` sau `-ten` (cea pe care ai văzut-o în unitatea 7) + auxiliarul **dut/ditut, duzu/dituzu, du/ditu…** (pe care îl cunoști deja de la *ukan*):
 

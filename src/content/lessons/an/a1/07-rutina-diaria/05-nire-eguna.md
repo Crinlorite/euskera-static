@@ -92,7 +92,7 @@ exercises:
   - { eu: 'Zer ordutan afaltzen duzu?', es: '¿A qué hora cenas?' }
 ---
 
-Esta lección achunta tot lo d'a unidat: hora, momentos d'o día, verbos de rutina y frecuencia. L'obchectivo ye que puedas contar o tuyo día completo en basco de prencipio a fin.
+Ista lección achunta tot lo d'a unidat: hora, momentos d'o día, verbos de rutina y frecuencia. L'obchectivo ye que puedas contar o tuyo día completo en basco de prencipio a fin.
 
 ## A pregunta clau: "Zer ordutan…?"
 
@@ -108,11 +108,11 @@ Esta lección achunta tot lo d'a unidat: hora, momentos d'o día, verbos de ruti
 
 > Para cuenta a o cambio d'auxiliar: *esnatzen **zara*** (NOR), pero *gosaltzen **duzu*** (NOR-NORK). Te toca parar cuenta d'a parella verbo + auxiliar.
 
-## "A las X" — cómo decir-lo
+## "A as X" — cómo decir-lo
 
-Pa responder "a las (horas)", pilla a hora en plural y cambia *-ak* por **-etan** (*hiru* y *lau* mantienen a -r-: *hiruretan*, *lauretan*):
+Pa responder "a as (horas)", pilla a hora en plural y cambea *-ak* por **-etan** (*hiru* y *lau* mantienen a -r-: *hiruretan*, *lauretan*):
 
-| Hora | "A las…" |
+| Hora | "A as…" |
 |---|---|
 | zazpiak (as siet) | **zazpietan** |
 | zortziak | **zortzietan** |
@@ -128,7 +128,7 @@ Pa responder "a las (horas)", pilla a hora en plural y cambia *-ak* por **-etan*
 
 ## Un día completo — modelo
 
-Leye este texto d'eixemplo y para cuenta en cómo s'enlazan todas as piezas:
+Leye iste texto d'eixemplo y para cuenta en cómo s'enlazan todas as piezas:
 
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
@@ -137,7 +137,7 @@ Traducción aproximada:
 
 ## Construye o tuyo
 
-Sigue esta plantilla con a tuya información real. Ye a millor traza de fixar lo aprendiu:
+Sigue ista plantilla con a tuya información reyal. Ye a millor traza de fixar lo aprendiu:
 
 1. **A qué hora te dispiertas:** *Goizeko ___ esnatzen naiz.*
 2. **Qué fas en devantar-te:** *... dutxatzen naiz / gosaltzen dut / ...*
@@ -156,4 +156,4 @@ Sigue esta plantilla con a tuya información real. Ye a millor traza de fixar lo
 - *Beti* — siempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** en Euskal Herria muita chent mincha (*bazkaldu*) entre as 14:00 y as 15:00 y cena (*afaldu*) prou tardi, arredol d'as 21:00-22:00. *Hamaiketakoa* —a comida d'as once d'o maitín, que por un regular ye un pintxo u un entropán— ye una institución. Si vas ta una cuadrilla y a as 11h belún diz *hamaiketakoa egitera goaz*, ya sabes qué cal fer.
+> **Nota cultural:** en Euskal Herria muita chent mincha (*bazkaldu*) entre as 14:00 y as 15:00 y cena (*afaldu*) prou tardi, arredol d'as 21:00-22:00. *Hamaiketakoa* —l'almuerzo d'as once d'o maitín, que por un regular ye un pintxo u un entropán— ye una institución. Si vas ta una cuadrilla y a as 11h belún diz *hamaiketakoa egitera goaz*, ya sabes qué cal fer.

@@ -124,7 +124,7 @@ exercises:
 | bost eta erdiak | **bost eta erdietan** (في الخامسة والنصف) |
 | zazpiak eta laurden | **zazpiak eta laurdenetan** (في السابعة والربع) |
 | zazpiak eta bost | **zazpiak eta bostean** (في السابعة وخمس دقائق: مع الدقائق تأتي الحالة الإعرابية بصيغة المفرد) |
-| zortziak laurden gutxi | **zortziak laurden gutxitan** (في الثامنة إلا ربع) |
+| zortziak laurden gutxi | **zortziak laurden gutxitan** (في الثامنة إلا ربعًا) |
 
 ## يوم كامل — نموذج
 
@@ -147,7 +147,7 @@ exercises:
 
 ## عبارات مفيدة للربط
 
-- *Lehenengo* — أولاً
+- *Lehenengo* — أولًا
 - *Gero / Ondoren* — ثم، بعد ذلك
 - *Eta gero* — وبعد ذلك
 - *Azkenik* — أخيرًا
@@ -156,4 +156,4 @@ exercises:
 - *Beti* — دائمًا
 - *Inoiz ez* — أبدًا
 
-> **ملاحظة ثقافية:** في بلاد الباسك، يتناول الكثير من الناس الغداء (*bazkaldu*) بين الساعة 14:00 و 15:00 ويتناولون العشاء (*afaldu*) في وقت متأخر جدًا، حوالي الساعة 21:00-22:00. *Hamaiketakoa* — وجبة الساعة الحادية عشرة صباحًا، وعادة ما تكون *pintxo* أو شطيرة — هي بمثابة تقليد راسخ. إذا كنت مع مجموعة أصدقاء (*cuadrilla*) وفي الساعة 11 صباحًا قال أحدهم *hamaiketakoa egitera goaz*، فأنت تعرف الآن ما يعنيه ذلك.
+> **ملاحظة ثقافية:** في بلاد الباسك، يتناول الكثير من الناس الغداء (*bazkaldu*) بين الساعة 14:00 و 15:00 ويتناولون العشاء (*afaldu*) في وقت متأخر جدًا، حوالي الساعة 21:00-22:00. *Hamaiketakoa* — وجبة الساعة الحادية عشرة صباحًا، وعادة ما تكون *pintxo* أو ساندويتش — هي بمثابة تقليد راسخ. إذا كنت مع مجموعة أصدقاء (*kuadrilla*) وفي الساعة 11 صباحًا قال أحدهم *hamaiketakoa egitera goaz*، فأنت تعرف الآن ما يعنيه ذلك.

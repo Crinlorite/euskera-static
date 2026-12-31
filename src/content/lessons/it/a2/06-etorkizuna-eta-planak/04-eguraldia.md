@@ -141,7 +141,7 @@ Altri elementi con il loro verbo:
 >
 > ***Hodeitsu / eguzkitsu dago**.* — È nuvoloso / soleggiato.
 
-> **Nota bene:** in basco il tempo "**fa**" le cose con *egin* e l'ausiliare **du** (senza soggetto visibile): *euria egingo du*, *bero handia egiten du*. È identico all'italiano «fa caldo» — solo che anche la pioggia si «fa».
+> **Nota bene:** in basco il tempo "**fa**" le cose con *egin* e l'ausiliare **du** (senza soggetto visibile): *euria egingo du*, *bero handia egiten du*. È identico all'italiano "fa caldo" — solo che anche la pioggia si "fa".
 
 ## Come si domanda
 

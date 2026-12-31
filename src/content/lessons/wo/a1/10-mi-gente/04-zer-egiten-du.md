@@ -129,7 +129,7 @@ Sufiks (suffixe) **`-(e)an`** ("ci") xam nga ko ci unite bu gox ak bu dëkkuwaay
 | euskaltegia (ekolu euskera) | *euskaltegi**an** lan egiten du* |
 | etxean (ci kër) | *etxean lan egiten du* |
 
-> Fàttaliku: bu baat bi jeexe `-a` bu bokk ci baat bi (tabern**a**), dafay des → *tabernan*. Bu jeexe ci konson (hotel), duggal `-e-` → *hotelean*.
+> Fàttaliku: bu baat bi jeexe `-a` bu bokk ci baat bi (tabern**a**), dafay des → *tabernan*. Bu jeexe ci konsonan (hotel), duggal `-e-` → *hotelean*.
 
 ## Métiye + barab = nataal bu mat
 

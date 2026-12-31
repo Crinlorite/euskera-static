@@ -125,7 +125,7 @@ exercises:
 | **-n** | **-go** (n сохраняется) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | гласную или другую согласную | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Диалектное примечание:** в Наварре и Ипарральде вы услышите *eginen, joanen* (-en вместо -go). Это тоже правильный batua (норма 85 Euskaltzaindia); в этом курсе мы используем **-go**, самую распространённую форму.
+> **Диалектное примечание:** в Наварре и Iparralde вы услышите *eginen, joanen* (-en вместо -go). Это тоже правильный batua (норма 85 Euskaltzaindia); в этом курсе мы используем **-go**, самую распространённую форму.
 
 ## Три главных глагола: izan, ukan, egon
 

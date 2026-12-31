@@ -101,8 +101,8 @@ exercises:
 |---|---|
 | Алло? Слушаю? | *Bai, esan?* |
 | Кто это? | *Nor da?* |
-| Можно Ane? | *Ane dago?* |
-| Это Mikel | *Mikel naiz* |
+| Можно позвать Ане? | *Ane dago?* |
+| Это Микель | *Mikel naiz* |
 | Минутку, сейчас подойдёт | *Une batez, orain jarriko da* |
 | Её/его сейчас нет | *Orain ez dago* |
 

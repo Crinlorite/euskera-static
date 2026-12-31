@@ -127,7 +127,7 @@ exercises:
 
 ## طلب موعد (الطقوس الحديثة)
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — يجب طلب موعد مسبقاً، عبر الموقع الإلكتروني أو بالهاتف.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — يجب طلب موعد مسبقًا، عبر الموقع الإلكتروني أو بالهاتف.
 >
 > *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — لدي موعد اليوم، في الساعة الحادية عشرة، بخصوص سجل السكان.
 
@@ -153,4 +153,4 @@ exercises:
 >
 > ***Nork sinatu behar du**?* — من يجب أن يوقع؟
 
-> **ملاحظة:** *hitzordua* تعني حرفياً "ساعة الكلمة" (*hitza* + *ordua*) — موعد الطبيب، أو البلدية، أو الموعد الغرامي: نفس الكلمة. السياق (وتعابير وجهك) يكمل الباقي. 😄
+> **ملاحظة:** *hitzordua* تعني حرفيًا "ساعة الكلمة" (*hitza* + *ordua*) — موعد الطبيب، أو البلدية، أو الموعد الغرامي: نفس الكلمة. السياق (وتعابير وجهك) يكمل الباقي. 😄

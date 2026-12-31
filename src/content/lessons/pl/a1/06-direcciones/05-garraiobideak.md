@@ -83,7 +83,7 @@ exercises:
     - { eu: "ibilbide", es: "trasa / szlak" }
 ---
 
-Na zakończenie tego rozdziału brakuje nam jednego elementu: **jak się poruszasz**. W języku polskim używamy narzędnika („samochodem”, „autobusem”). W języku baskijskim używa się sufiksu **`-z`** (przypadek *narzędnik*), który dodaje się do środka transportu i, co zaskakujące, również do słowa oznaczającego „stopę”.
+Na zakończenie tego rozdziału brakuje nam jednego elementu: **jak się poruszasz**. W języku polskim używamy narzędnika („samochodem”, „autobusem”). W języku baskijskim używa się przyrostka **`-z`** (przypadek *narzędnik*), który dodaje się do środka transportu i, co zaskakujące, również do słowa oznaczającego „stopę”.
 
 ## Pytanie
 
@@ -112,7 +112,7 @@ Obie formy (*Nola* i *Zerez*) są poprawne i często używane. *Nola* jest bardz
 | furgoneta | **furgonetaz** | furgonetką |
 | zaldi (koń) | **zaldiz** | konno |
 
-> Sufiks to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce wiele nazw środków transportu kończy się na samogłoskę, więc podstawowy wzór to: **środek + z**. Na ulicy usłyszysz też *kotxez*; Euskaltzaindia zaleca *auto* (*autoz*).
+> Przyrostek to **`-z`** po samogłosce i **`-ez`** po spółgłosce (*autobus → autobusez*). W praktyce wiele nazw środków transportu kończy się na samogłoskę, więc podstawowy wzór to: **środek + z**. Na ulicy usłyszysz też *kotxez*; Euskaltzaindia zaleca *auto* (*autoz*).
 
 ## Pełne przykłady
 
@@ -130,7 +130,7 @@ Typowe zdanie dotyczące podróży składa się zazwyczaj z trzech części: **s
 - **Bilbotik Madrilera trenez gatoz.** — Przyjeżdżamy z Bilbao do Madrytu pociągiem.
 - **Etxetik euskaltegira oinez noa.** — Idę z domu do euskaltegi pieszo.
 
-## Mini-rozmowa
+## Minirozmowa
 
 > — *Aupa! Bihar Bilbora **noa**.* — Cześć! Jutro jadę do Bilbao.
 >
@@ -140,16 +140,16 @@ Typowe zdanie dotyczące podróży składa się zazwyczaj z trzech części: **s
 >
 > — *Ni autoz noa beti, baina garestia da gasolina.* — Ja zawsze jeżdżę samochodem, ale benzyna jest droga.
 
-## O "oinez"
+## O „oinez”
 
-Na pierwszy rzut oka *oinez* wydaje się osobnym przypadkiem („stopą”), ale w rzeczywistości jest to dokładnie ten sam wzorzec co reszta: *oin* (stopa) + *ez* (sufiks narzędnikowy). Język baskijski traktuje „chodzenie pieszo” jak każdy inny środek transportu: używając środka, który cię przemieszcza.
+Na pierwszy rzut oka *oinez* wydaje się osobnym przypadkiem („stopą”), ale w rzeczywistości jest to dokładnie ten sam wzorzec co reszta: *oin* (stopa) + *ez* (przyrostek narzędnikowy). Język baskijski traktuje „chodzenie pieszo” jak każdy inny środek transportu: używając środka, który cię przemieszcza.
 
 ## Końcowe podsumowanie bloku NORA / NONDIK / NOLA
 
-| Pytanie | Sufiks | Typowe pytanie | Typowa odpowiedź |
+| Pytanie | Przyrostek | Typowe pytanie | Typowa odpowiedź |
 |---|---|---|---|
 | **Nora?** | -ra | Dokąd? | *Bilbo**ra** noa.* |
 | **Nondik?** | -tik | Skąd? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Jak? / Czym? | *Tren**ez** noa.* |
 
-> **Wskazówka:** te trzy sufiksy razem tworzą niemal każde zdanie dotyczące podróży. Na przykład: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — „Jedziemy z Bilbao do Donostii autobusem, żeby odwiedzić przyjaciela”. Jeśli opanujesz te trzy sufiksy oraz formy syntetyczne czasowników *joan* i *etorri*, będziesz w stanie mówić o każdym codziennym przemieszczaniu się.
+> **Wskazówka:** te trzy przyrostki razem tworzą niemal każde zdanie dotyczące podróży. Na przykład: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — „Jedziemy z Bilbao do Donostii autobusem, żeby odwiedzić przyjaciela”. Jeśli opanujesz te trzy przyrostki oraz formy syntetyczne czasowników *joan* i *etorri*, będziesz w stanie mówić o każdym codziennym przemieszczaniu się.

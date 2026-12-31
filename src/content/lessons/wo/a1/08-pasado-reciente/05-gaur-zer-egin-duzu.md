@@ -92,7 +92,7 @@ Ngir nettali bés bi, topp yoon bii:
 
 1. **Kañ nga yewwu** → *Gaur ___ esnatu naiz.*
 2. **Lan nga def ci suba** → *Goizean ...*
-3. **Naka nga dem benn berab** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
+3. **Naka nga dem benn barab** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
 4. **Lan nga lekk / naan** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
 5. **Lan nga def ci ngoon** → *Arratsaldean ...*
 6. **Kañ nga tëdd, ak naka** → *Gauean ___ oheratu naiz.*
@@ -108,7 +108,7 @@ Ngir nettali bés bi, topp yoon bii:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 Tekki bu jege:
-> *Téy yewwu naa ci juróom-ñaari waxtu ci suba. Ci saa si jóg naa te sangu naa. Ngir ndékki, jël naa kafe ak meew te lekk naa mburu bu lakk. Gannaaw loolu, génn naa kër te dem naa euskaltegi ci tànk. Ci suba jàng naa euskera te wax naa ak ay moroom.*
+> *Tey yewwu naa ci juróom-ñaari waxtu ci suba. Ci saa si jóg naa te sangu naa. Ngir ndékki, jël naa kafe ak meew te lekk naa mburu mu ñu lakk. Gannaaw loolu, génn naa kër te dem naa euskaltegi ci tànk. Ci suba jàng naa euskera te wax naa ak ay moroom.*
 >
 > *Ci njolloor dellu naa kër. Ngir añ, lekk naa salaad ak jën. Gannaaw loolu, nelaw naa bu gàtt.*
 >
@@ -130,18 +130,18 @@ Toppal pàttali bi, waaye ak sa dëgg. Seetal ñaari yii booy bind:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* jëf bu amul obje la, ànd na ak *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* jëf bu am obje la: sije bi am na -k, jëf ju taxaw *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Boo bëggee pase bu jege, bul teg *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pase bu jeex (passé accompli)) | Ak *atzo* ak yeneen jamono yu jeex, ci Hegoalde dees na jëfandikoo pase bu jeex; pase bu jege ngir téy la. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pase bu jeex (passé accompli)) | Ak *atzo* ak yeneen jamono yu jeex, ci Hegoalde dees na jëfandikoo pase bu jeex; pase bu jege ngir tey la. |
 
-> **Kàddu:** ngir jëf yu démb dees na jëfandikoo pase bu jeex (*joan nintzen*, *jan nuen*), te mooy niwoo A2. Ci A1, tënku ci nettali **téy** ak pase bu jege; su boo waxee *atzo joan naiz* dinañu la dégge (ci Iparralde noonu lañu koy wax), waaye ci Hegoalde li faral mooy *atzo joan nintzen*.
+> **Kàddu:** ngir jëf yu démb dees na jëfandikoo pase bu jeex (*joan nintzen*, *jan nuen*), te mooy niwoo A2. Ci A1, tënku ci nettali **tey** ak pase bu jege; boo waxee *atzo joan naiz* dinañu la dégg (ci Iparralde noonu lañu koy wax), waaye ci Hegoalde li faral mooy *atzo joan nintzen*.
 
 ## Boole ko ak lu doon
 
 Lii mooy mbóot bi: ñaari yoon yi dañuy ànd, te lu bare dañuy jaxasoo ci benn waxtaan.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Bés bu ne damay yewwu ci juróom-ñaari waxtu, waaye téy yewwu naa ci juróom-ñaari waxtu ak digg.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Bés bu ne damay yewwu ci juróom-ñaari waxtu, waaye tey yewwu naa ci juróom-ñaari waxtu ak digg.
 >
-> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Lu faral damay naan kafe, waaye téy naan naa te.
+> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Damay faral di naan kafe, waaye tey naan naa te.
 
-Mëna soppi ci seen diggante mooy reenu niwoo A1: bu nga mënee ñaari anam yi ak ñaari jëf yu taxaw yi, am nga yaxu euskera bu bés bi, bu ñuy wax.
+Mën a soppi ci seen diggante mooy reenu niwoo A1: bu nga mënee ñaari anam yi ak ñaari jëf yu taxaw yi, am nga yaxu euskera bu bés bi, bu ñuy wax.
 
 > **Ngir jeexal:** li gën a baax ngir dëgëral lépp mooy *nettalil sa bés ci kaw, guddi bu ne, balaa ngay tëdd*, ci benn ayubés. Boo ñàkkee benn baat, seet ko — waaye egzersis bu xel bi, jël lépp jëm euskera, moo dëgëral yoonu NOR/NOR-NORK. Aurrera!

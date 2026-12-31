@@ -142,7 +142,7 @@ De la jumătate încolo, vorbim în funcție de ora următoare cu cuvântul **gu
 
 ## Tabel rezumat
 
-| Concept | Cuvânt cheie | Poziție |
+| Concept | Cuvânt-cheie | Poziție |
 |---|---|---|
 | și jumătate | *eta erdiak* | după oră; merge cu numărul fără -ak |
 | și un sfert | *eta laurden* | după oră cu -ak |

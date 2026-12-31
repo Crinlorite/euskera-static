@@ -165,7 +165,7 @@ Wenn du angibst, **innerhalb welcher Gruppe**, verwendest du den Lokativ- oder G
 | Der/Die Größte der Klasse | *Klaseko **altuena*** |
 | Der/Die/Das Schnellste der Welt | *Munduko **azkarrena*** |
 | Der/Die/Das Beste von allen | *Denetan **onena*** / *Guztietan **onena*** |
-| Der Schlimmste der Tage | *Egunetan **txarrena*** |
+| Der schlimmste der Tage | *Egunetan **txarrena*** |
 
 > *Klaseko ikasle **azkarrena** da.* — Er/Sie ist der/die schnellste Schüler/in der Klasse.
 >

@@ -88,7 +88,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 > **X baino Y-AGO(A)**
 
 - **baino** echivalează cu "decât" și stă chiar după al doilea termen al comparației (X): *Olatz **baino** altuagoa* = mai înalt decât Olatz.
-- **-ago** se adaugă adjectivului sau adverbului (precum "-er" din engleză sau marca de comparativ din română).
+- **-ago** se adaugă adjectivului sau adverbului (precum "-er" din engleză; în română, în schimb, se pune „mai” în față).
 - Dacă este însoțit de un substantiv articulat, adjectivul poartă **-a** sa obișnuită: *altuago**a***.
 
 | Română | Bască |
@@ -113,7 +113,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 
 ## Adjective neregulate
 
-Unele adjective nu urmează regula generală și este bine să le memorați:
+Unele adjective nu urmează regula generală și este bine să le memorezi:
 
 | Română | Bască |
 |---|---|

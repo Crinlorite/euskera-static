@@ -186,7 +186,7 @@ Benn kàddu bu gën a am njariñ ci A2:
 >
 > *— Bai, izenak ez **zaizkit gogoratzen**, baina arraina zen, ziur.*
 
-## Fiir yi gën a bari
+## Fiir yi gën a bare
 
 1. **Sije bu ergatif (ergatif) amul fii.** Bul wax *\*Nik gustatzen dut* (njuumte bu bare la): *Niri gustatzen zait* la. Nit ki du ku koy def.
 2. **Dëppoo NOR.** Bu mbir mi di plireer, jëf ju taxaw bi plireer la: *zaizkit, zaizkio, zaizkigu...*

@@ -106,7 +106,7 @@ Aici apare o primă formă a verbului **ukan** (a avea), pe care o vom vedea în
 ## Fraze tipice în prezentări
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Am o familie mare: doi frați și o soră.
-- *Seme bakarra / alaba bakarra naiz.* — Sunt singur la părinți.
+- *Seme bakarra / alaba bakarra naiz.* — Sunt singur/ă la părinți.
 - *Zure familia handia da?* — Familia ta este mare?
 
 ## Vârsta

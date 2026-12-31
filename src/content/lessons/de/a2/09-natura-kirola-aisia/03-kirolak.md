@@ -107,7 +107,7 @@ Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen
 
 | Sportart | Was es ist |
 |---|---|
-| *pilota* | das baskische Pelota, im *frontoia* |
+| *pilota* | die baskische Pelota, im *frontoia* |
 | *arrauna* | das Rudern — die traditionellen Ruderboote (*traineruak*) und die Flagge von La Concha |
 | *herri kirolak* | ländlicher Sport: *aizkora* (Axt), *harri-jasotzea* (Stein), *sokatira* |
 

@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Han iu' }
 ---
 
-Os **verbos intransitivos** son os que **no levan obchecto**: dengún *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
+Os **verbos intransitivos** son os que **no levan obchecto**: denguno *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -115,7 +115,7 @@ Ista ye **a regla fundamental** d'o basco y a dificultat prencipal d'ista unidat
 | Intransitivo (NOR) | NO | *izan* (naiz/zara/da…) | *joan naiz* (he iu) |
 | Transitivo (NOR-NORK) | SÍ | *ukan* (dut/duzu/du…) | *jan dut* (he minchau bella cosa) |
 
-> **Truco prautico:** si en aragonés puez preguntar "qué?" dimpués d'o verbo (qué he minchau? qué he visto?), ye transitivo y va con *dut*. Si no se puede ("qué he iu?" no funciona), ye intransitivo y va con *naiz*. Cuenta: os verbos formaus con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* encara que en aragonés no admitan o "qué?": *lan egin dut*, *lo egin dut*.
+> **Truco practico:** si en aragonés puez preguntar "qué?" dimpués d'o verbo (qué he minchau? qué he visto?), ye transitivo y va con *dut*. Si no se puede ("qué he iu?" no funciona), ye intransitivo y va con *naiz*. Cuenta: os verbos formaus con *egin* (*lan egin*, *lo egin*, *hitz egin*) van con *dut* encara que en aragonés no admitan o "qué?": *lan egin dut*, *lo egin dut*.
 
 ## Verbos intransitivos basicos
 
@@ -153,7 +153,7 @@ Con *joan* (ir):
 | Zu | **joan zara** | Has iu |
 | Hura | **joan da** | Ha iu |
 | Gu | **joan gara** | Hemos iu |
-| Zuek | **joan zarete** | Habez iu |
+| Zuek | **joan zarete** | Hez iu |
 | Haiek | **joan dira** | Han iu |
 
 > Os pronombres aquí van **sin -k** (van con NOR, no con NORK): *ni*, no *nik*; *Maialen*, no *Maialenek*. En iste patrón os nombres propios van tal cual: *Egoitz etorri da* (Egoitz ha veniu), *Maialen joan da* (Maialen ha iu).
@@ -167,7 +167,7 @@ Con *joan* (ir):
 | *esnatu naiz* (m'he dispertau) | *esnatu dut umea* (he dispertau a o ninón) |
 | *jaiki naiz* (m'he devantau) | *jaso dut* (he replegau) |
 
-> Bels verbos pueden ser intransitivos **o** transitivos seguntes o contexto: *esnatzen naiz* = me dispierto; *umea esnatu dut* = he dispertau a o ninón. En A1 centra-te en as parellas mas comuns.
+> Bels verbos pueden ser intransitivos **u** transitivos seguntes o contexto: *esnatzen naiz* = me dispierto; *umea esnatu dut* = he dispertau a o ninón. En A1 centra-te en as parellas más comuns.
 
 ## Frases tipicas
 
@@ -176,7 +176,7 @@ Con *joan* (ir):
 - *Etxera oinez etorri naiz.* — He veniu ta casa a piet.
 - *Egoitz berandu jaiki da gaur.* — Egoitz s'ha devantau tardi hue.
 - *Gu zinera joan gara.* — Nusatros hemos iu ta o cine.
-- *Haiek tabernan egon dira.* — Éls han estau en a taberna.
+- *Haiek tabernan egon dira.* — Éls han estau en a tabierna.
 
 ## Negación
 
@@ -184,7 +184,7 @@ Con *joan* (ir):
 >
 > *Ez da etorri.* — No ha veniu.
 >
-> *Ez gara goiz esnatu.* — No mos hemos dispertau luego.
+> *Ez gara goiz esnatu.* — No nos hemos dispertau luego.
 
 ## Mini-dialogo
 
@@ -192,6 +192,6 @@ Con *joan* (ir):
 >
 > *— Goizean kiroldegira **joan naiz**, gero etxera **etorri naiz** eta lasai-lasai **bazkaldu dut**. Arratsaldean lagun batekin **egon naiz**.*
 
-Fixa-te cómo cambia l'auxiliar entre verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). Ye a coreografía constant d'o basco.
+Fixa-te cómo cambea l'auxiliar entre verbos: *joan **naiz*** (intransitivo) vs *bazkaldu **dut*** (transitivo). Ye a coreografía constant d'o basco.
 
-> **Pa fixar a ideya:** memoriza en bloque "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ye o pelotón d'os **NAIZ**. Os demás (jan, edan, ikusi, hartu, egin, erosi…) cayen cuasi toz en l'equipo **DUT**.
+> **Pa fixar a idea:** memoriza en bloque "joan naiz, etorri naiz, esnatu naiz, jaiki naiz, dutxatu naiz, oheratu naiz". Ye o pelotón d'os **NAIZ**. Os demás (jan, edan, ikusi, hartu, egin, erosi…) cayen cuasi toz en l'equipo **DUT**.

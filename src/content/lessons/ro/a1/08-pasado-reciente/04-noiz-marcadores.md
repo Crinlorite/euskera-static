@@ -134,14 +134,14 @@ Marcatorii se combină cu *goizean*, *arratsaldean*, *gauean* și altele asemene
 
 | Bască | Română |
 |---|---|
-| *gaur goizean* | în această dimineață / azi dimineață |
+| *gaur goizean* | în această dimineață / azi-dimineață |
 | *gaur eguerdian* | azi la prânz |
 | *gaur arratsaldean* | în această după-amiază / azi după-amiază |
 | *gaur gauean* | în această seară / diseară |
-| *atzo goizean* | ieri dimineață |
+| *atzo goizean* | ieri-dimineață |
 | *atzo arratsaldean* | ieri după-amiază |
 | *atzo gauean* | aseară |
-| *bihar goizean* | mâine dimineață |
+| *bihar goizean* | mâine-dimineață |
 
 > **Atenție:** *gaur gauean* înseamnă "în această seară" (seara care urmează sau pe care o trăiești); *atzo gauean* înseamnă "aseară". Limba bască face o distincție foarte clară.
 
@@ -155,13 +155,13 @@ Marcatorii se combină cu *goizean*, *arratsaldean*, *gauean* și altele asemene
 | *askotan* | deseori, de multe ori |
 | *batzuetan* | uneori |
 | *inoiz ez* | niciodată |
-| *gaur goizetik* | de azi dimineață |
+| *gaur goizetik* | de azi-dimineață |
 | *aste honetan* | săptămâna aceasta |
 | *hilabete honetan* | luna aceasta |
 
 ## Propoziții cu trecutul recent și marcatori
 
-> *Gaur goizean lanera joan naiz autoz.* — Azi dimineață am mers la muncă cu mașina.
+> *Gaur goizean lanera joan naiz autoz.* — Azi-dimineață am mers la muncă cu mașina.
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Azi după-amiază am fost cu Mikel.
 >
@@ -177,7 +177,7 @@ Marcatorii se combină cu *goizean*, *arratsaldean*, *gauean* și altele asemene
 
 > **CÂND + UNDE + CE + VERB**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Azi dimineață am învățat bască la euskaltegi.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Azi-dimineață am învățat bască la euskaltegi.
 
 Nu este singura posibilitate — limba bască permite mutarea elementelor pentru a le accentua — dar dacă urmezi această ordine, nu vei greși.
 

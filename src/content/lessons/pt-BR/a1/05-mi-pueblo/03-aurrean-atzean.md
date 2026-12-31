@@ -101,7 +101,7 @@ exercises:
     es: lá
 ---
 
-Uma vez que você sabe dizer "está em X", o próximo passo é dizer **onde exatamente**: em cima, embaixo, ao lado, atrás… Em basco, essas posições são sempre construídas com o padrão **lugar de referência + posição**.
+Quando você já sabe dizer "está em X", o próximo passo é dizer **onde exatamente**: em cima, embaixo, ao lado, atrás… Em basco, essas posições são sempre construídas com o padrão **lugar de referência + posição**.
 
 ## As posições básicas
 

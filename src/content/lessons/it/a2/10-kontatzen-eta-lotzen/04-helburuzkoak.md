@@ -134,7 +134,7 @@ La domanda: ***Zertara** etorri zara?* (cosa sei venuto/a a fare?) → *Laguntze
 | No — è un "per" | **-tzeko** | *Hau ikasteko da* |
 | Sì — vai/vieni A | **-tzera** | *Ikastera noa* |
 
-> Nota: «vado a comprare» NON è futuro in basco — è movimento: *erostera noa*. Il futuro vero e proprio ce l'hai già: *erosiko dut*.
+> Nota: "vado a comprare" NON è futuro in basco — è movimento: *erostera noa*. Il futuro vero e proprio ce l'hai già: *erosiko dut*.
 
 ## Tutto insieme (e con le temporali di ieri)
 

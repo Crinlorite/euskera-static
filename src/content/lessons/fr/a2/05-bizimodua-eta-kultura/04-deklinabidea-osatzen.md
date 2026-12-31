@@ -79,7 +79,7 @@ exercises:
     es: le journal d'aujourd'hui
 ---
 
-Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** que le niveau A2 ajoute au répertoire du A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ce sont celles que l'on retrouve dans tous les examens A2 et qui complètent la "rose" du basque.
+Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** que le niveau A2 ajoute au répertoire du niveau A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ce sont celles que l'on retrouve dans tous les examens A2 et qui complètent la « rose » du basque.
 
 ## NORENTZAT — pour qui (destinatif)
 
@@ -136,7 +136,7 @@ Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** q
 >
 > *Itsaso**rantz** dago etxea.* — La maison est orientée vers la mer.
 
-> **Différence avec NORA (-ra) :** *NORA* indique une destination concrète ("je vais à Bilbao") ; *NORANTZ* indique une direction approximative ("je vais vers Bilbao", sans garantie d'y arriver).
+> **Différence avec NORA (-ra) :** *NORA* indique une destination concrète (« je vais à Bilbao ») ; *NORANTZ* indique une direction approximative (« je vais vers Bilbao », sans garantie d'y arriver).
 
 ## ZERGATIK / NORENGATIK — à cause de (causal)
 
@@ -158,11 +158,11 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — Pourquoi as-tu fait ça ? — Pour toi.
 
-> **Note :** distinguez *-gatik* (cause : « à cause de », « pour ») de *-rentzat* (destinataire : « pour »). En français, « pour » couvre les deux sens ; les exemples lèvent l'ambiguïté : *zuregatik egin dut* = je l'ai fait **à cause de** toi ; *zuretzat egin dut* = je l'ai fait **pour** toi.
+> **Note :** distingue *-gatik* (cause : « à cause de », « pour ») de *-rentzat* (destinataire : « pour »). En français, « pour » couvre les deux sens ; les exemples lèvent l'ambiguïté : *zuregatik egin dut* = je l'ai fait **à cause de** toi ; *zuretzat egin dut* = je l'ai fait **pour** toi.
 
 ## NONGO / NOIZKO — de quel lieu / moment
 
-Vous avez déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (attribut) :
+Tu as déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (attribut) :
 
 | Français | Basque |
 |---|---|
@@ -200,9 +200,9 @@ Vous avez déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO*
 
 > *Joan den astean **Bilboraino** joan ginen autobusez. Helmuga: hiriko **museorako** sarrera bana erostea. **Bilboko jendea** oso jatorra izan zen. Itzultzeko, taxi bat hartu genuen **etxerantz**: euri-jasa hain handia zen, ezen autoa **euriagatik** hondatu zen. Azkenean, ordu bat **beranduago** iritsi ginen **Donostiako geltokira**. Hori bai, etxean opari bat zegoen zain: **niretzat**, ama maitearen partez.*
 
-## Révision visuelle : la rose du A2
+## Révision visuelle : la rose du niveau A2
 
-Maintenant, vous maîtrisez tous les cas de base :
+Maintenant, tu maîtrises tous les cas de base :
 
 | Cas | Question | Suffixe | Exemple (etxe) |
 |---|---|---|---|
@@ -222,6 +222,6 @@ Maintenant, vous maîtrisez tous les cas de base :
 | ZEREZ / ZERTAZ | instrumental | -z | *etxez* |
 | -RIK | partitif (négation) | -rik | *etxerik (ez dago)* |
 
-> **Défi A2 :** écrivez une phrase avec chaque cas en utilisant le nom *herri* (village). Vous verrez comment toute la mécanique du basque fonctionne sur un seul mot.
+> **Défi A2 :** écris une phrase avec chaque cas en utilisant le nom *herri* (village). Tu verras comment toute la mécanique du basque fonctionne sur un seul mot.
 
-> **Note pédagogique :** ces déclinaisons sont la "porte d'entrée vers le B1" : si vous les maîtrisez, vous pouvez déjà construire des phrases riches en informations (destination, motif, attribut, direction). Au niveau B1, les usages abstraits sont approfondis et quelques autres sont ajoutés (instrumental avec valeur causale, partitif étendu).
+> **Note pédagogique :** ces déclinaisons sont la « porte d'entrée vers le niveau B1 » : si tu les maîtrises, tu peux déjà construire des phrases riches en informations (destination, motif, attribut, direction). Au niveau B1, les usages abstraits sont approfondis et quelques autres sont ajoutés (instrumental avec valeur causale, partitif étendu).

@@ -143,11 +143,11 @@ Par téléphone ou sur place, le script est presque toujours le même :
 >
 > — *Mikelen izenean.* — Au nom de Mikel.
 
-## Phrases que vous entendrez
+## Phrases que tu entendras
 
 - **Itxaron pixka bat, mesedez.** — Attendez un instant, s'il vous plaît.
 - **Jarraitu mesedez.** — Suivez-moi, s'il vous plaît (en montrant la table).
 - **Hemen daukazue.** — Voici.
 - **Karta nahi duzue?** — Voulez-vous la carte ?
 
-> **Note culturelle :** les **elkarteak** ou sociétés gastronomiques sont des espaces typiques du Pays Basque où le repas est préparé et la vaisselle faite par le groupe de membres lui-même. Elles ne fonctionnent pas comme des restaurants publics, mais il est bon de savoir qu'elles existent car vous entendrez ce mot très souvent.
+> **Note culturelle :** les **elkarteak** ou sociétés gastronomiques sont des espaces typiques du Pays Basque où le repas est préparé et la vaisselle faite par le groupe de membres lui-même. Elles ne fonctionnent pas comme des restaurants publics, mais il est bon de savoir qu'elles existent car tu entendras ce mot très souvent.

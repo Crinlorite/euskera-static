@@ -90,7 +90,7 @@ exercises:
 
 하루에 대해 이야기하려면 다음 순서를 따르세요:
 
-1. **언제 일어났는지** → *Gaur ___ esnatu naiz.*
+1. **언제 잠에서 깼는지** → *Gaur ___ esnatu naiz.*
 2. **오전에 무엇을 했는지** → *Goizean ...*
 3. **어딘가에 어떻게 갔는지** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
 4. **무엇을 먹고 마셨는지** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
@@ -108,7 +108,7 @@ exercises:
 > *Etxean afaldu dut, telebista pixka bat ikusi dut eta hamaiketan oheratu naiz.*
 
 대략적인 번역:
-> *오늘 아침 7시에 일어났어요. 바로 일어나서 샤워를 했어요. 아침 식사로 카페라테를 마시고 토스트를 먹었어요. 그다음 집에서 나와서 euskaltegi까지 걸어갔어요. 오전에는 바스크어를 공부하고 친구들과 이야기했어요.*
+> *오늘 아침 7시에 잠에서 깼어요. 바로 일어나서 샤워를 했어요. 아침 식사로 카페라테를 마시고 토스트를 먹었어요. 그다음 집에서 나와서 euskaltegi까지 걸어갔어요. 오전에는 바스크어를 공부하고 친구들과 이야기했어요.*
 >
 > *정오에 집으로 돌아왔어요. 점심으로 샐러드와 생선을 먹었어요. 그러고 나서 낮잠을 잤어요.*
 >
@@ -138,7 +138,7 @@ exercises:
 
 이것이 핵심입니다: 두 시제는 공존하며 종종 같은 대화에서 섞여 사용됩니다.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — 매일 7시에 일어나지만, 오늘은 7시 반에 일어났어요.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — 매일 7시에 잠에서 깨지만, 오늘은 7시 반에 깼어요.
 >
 > *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — 보통은 커피를 마시지만, 오늘은 차를 마셨어요.
 

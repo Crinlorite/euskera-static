@@ -153,7 +153,7 @@ Alguns verbos cotidianos vão quase sempre em NOR-NORI-NORK:
 - *Ekarri ziguten* — nos trouxeram
 - *Erosi nion* — comprei para ele/ela (ou dele/dela)
 
-## Mini-narrativa
+## Mininarrativa
 
 > *Atzo Garazi etorri zen etxera. Ate ondoan zegoela, **eman zidan** opari bat: kafe-poltsatxo eder bat. **Esan zidan** Bilbon erosi zuela, kafetegi berezi batean. Eskerrak **eman nizkion** eta laster **prestatu nion** kafe bat berari ere. Lasai-lasai **kontatu zidan** azkenaldian Donostian zegoela bizitzen.*
 

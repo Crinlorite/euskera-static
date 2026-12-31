@@ -141,7 +141,7 @@ Kàddu bi mooy: **baat biy melal + mel + bat (mesedez)**. Baat biy melal (li ci 
 
 - **Pagatzera!** — Nanu fey!
 - **Niri tokatzen zait.** — Man a ko war.
-- **Nik gonbidatzen zaitut.** — Maa lay fey.
+- **Nik gonbidatzen zaitut.** — Maa lay feyal.
 - **Erdi bana.** — Digg ak digg, ku nekk genn-wàll. (séddoo)
 
 > **Kàddu ci aada:** pintxo yi aada lañu bu am doole ci Donostia, Bilbao ak Iruñea. Bépp bar am na lu kër gi gën a xam. Aada **poteo** mooy dem bar ba bar, jël benn pintxo ak benn naan ci bu ne — aada bu mbooloo te bu euskaldun lool.

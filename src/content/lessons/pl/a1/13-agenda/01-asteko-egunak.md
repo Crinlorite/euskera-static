@@ -110,7 +110,7 @@ Zanim zaczniemy mówić o planach i harmonogramach, powtórzmy dni tygodnia i na
 
 > **Wskazówka do zapamiętania:** słowo **aste** (tydzień) pojawia się na początku dni roboczych. *Astelehen-, astearte-, asteazken-* prawie odliczają na głos początek, środek i koniec tygodnia.
 
-## Jak powiedzieć „w poniedziałek” — sufiks `-(e)an`
+## Jak powiedzieć „w poniedziałek” — przyrostek `-(e)an`
 
 Aby określić datę wydarzenia, do dnia dodaje się `-(e)an`:
 
@@ -127,7 +127,7 @@ Aby określić datę wydarzenia, do dnia dodaje się `-(e)an`:
 - *Astelehenean lan egiten dut.* — W poniedziałek pracuję.
 - *Larunbatean afaltzera joango gara.* — W sobotę pójdziemy na kolację.
 
-## Jak powiedzieć „w każdy X” — sufiks `-ero`
+## Jak powiedzieć „w każdy X” — przyrostek `-ero`
 
 Dla regularnej częstotliwości:
 

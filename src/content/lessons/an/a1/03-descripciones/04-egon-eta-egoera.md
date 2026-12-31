@@ -101,7 +101,7 @@ exercises:
     es: tranquilo (agora)
 ---
 
-En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" pa cualidaz). Agora toca **egon**, que se treslada como "estar" cuan charramos d'**estaus pasachers**: cómo está belún hue, agora mesmo, en iste inte.
+En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" pa cualidaz). Agora toca **egon**, que se traduce como "estar" cuan charramos d'**estaus pasachers**: cómo está belún hue, agora mesmo, en iste inte.
 
 ## O paradigma d'egon
 
@@ -115,7 +115,7 @@ En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" 
 | zuek | **zaudete** | estaz |
 | haiek | **daude** | están |
 
-> Con istas formas ya puez contestar a *zer moduz?* con una frase entera: *ondo nago* ("estoi bien"). Empecipian igual que as d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero a resta ye diferent.
+> Con istas formas ya puez contestar a *zer moduz?* con una frase entera: *ondo nago* ("estoi bien"). Prencipian igual que as d'*izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), pero a resta ye diferent.
 
 ## Estaus tipicos: sin -a final
 
@@ -136,7 +136,7 @@ A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *lasai*…) **N
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Belluns d'istos levan formas rematadas en `-ik` (*pozik*, *gaixorik*) u `-ta` (*nekatuta*, *ezkonduta*); atros son adverbios (*ondo*, *gaizki*); atros son adchectivos usaus sin articlo, como adverbios (*haserre*, *triste*, *lasai*, *urduri*). Dengún no leva l'`-a` tipica d'os adchectivos con *izan*. No ye una regla cheneral d'*egon*: con atros adchectivos sí sentirás l'`-a`, sobre tot en Hegoalde (*Gazia dago zopa* — "a sopa ye salada"; *Oso ona dago* — "ye muit bueno").
+> Bels d'istos levan formas rematadas en `-ik` (*pozik*, *gaixorik*) u `-ta` (*nekatuta*, *ezkonduta*); atros son adverbios (*ondo*, *gaizki*); atros son adchectivos usaus sin articlo, como adverbios (*haserre*, *triste*, *lasai*, *urduri*). Denguno no leva l'`-a` tipica d'os adchectivos con *izan*. No ye una regla cheneral d'*egon*: con atros adchectivos sí sentirás l'`-a`, sobre tot en Hegoalde (*Gazia dago zopa* — "a sopa ye salada"; *Oso ona dago* — "ye muito bueno").
 
 ## Frases tipicas
 
@@ -144,12 +144,12 @@ A gran trampa: as parolas d'estau que van con **egon** (*pozik*, *lasai*…) **N
 - *Maialen triste **dago**.* — Maialen está triste.
 - *Zu nekatuta **zaude**?* — ¿Estás cansau?
 - *Gu haserre **gaude**.* — Estamos enfadaus.
-- *Haiek gaixorik **daude**.* — Els están malautos.
+- *Haiek gaixorik **daude**.* — Éls están malautos.
 
 ## Preguntar por o estau
 
 - **Nola zaude?** — Cómo estás?
-- **Zer moduz?** — Qué tal? (o mas coloquial)
+- **Zer moduz?** — Qué tal? (o más coloquial)
 - **Ondo, eskerrik asko. Eta zu?** — Bien, gracias. Y tu?
 - **Nekatuta nago.** — Estoi cansau.
 - **Pixka bat gaixorik nago.** — Estoi un poquet malauto.
@@ -162,4 +162,4 @@ Amás d'estaus, **egon** se fa servir pa decir **an** está belún u bella cosa:
 - *Maialen lanean dago.* — Maialen está en o treballo.
 - *Liburuak mahaian daude.* — Os libros están en a mesa.
 
-> Isto se solapa con *izan* de traza curiosa: *Ni ikaslea naiz* ("soi estudiant" = profesión, cualidat), pero *Ni ikastetxean nago* ("estoi en a escuela" = ubicación). En a proxima lección lo veremos en contraste.
+> Isto se solapa con *izan* de traza curiosa: *Ni ikaslea naiz* ("soi estudiant" = profesión, cualidat), pero *Ni ikastetxean nago* ("estoi en a escuela" = ubicación). En a proxima lección lo veyeremos en contraste.

@@ -82,7 +82,7 @@ Ista lección integra lo aprendiu en a unidat. Imos a fer una **lista d'a compra
 
 ## A lista d'a compra (erosketa-zerrenda)
 
-Antes de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que falta lo apuntamos. Bellos productos tipicos:
+Antis de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que falta lo apuntamos. Bellos productos tipicos:
 
 | Categoría | Productos |
 |---|---|
@@ -90,7 +90,7 @@ Antes de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que 
 | **Frutak** (fruitas) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carne) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
 | **Arraina** (peix) | legatza, antxoak, izokina, bakailaoa |
-| **Esnekiak** (lactios) | esnea, gazta, jogurta, gurina |
+| **Esnekiak** (lacteos) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (atros) | ogia, arrautzak, olioa, ozpina, gatza |
 
 ## Preguntar si bi ha bella cosa (con `-(r)ik`)
@@ -98,15 +98,15 @@ Antes de salir, miramos a nevera (*hozkailua*) y l'armario (*armairua*). Lo que 
 Pa preguntar si una botiga tiene un producto, fa servir o **partitivo `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — En tienes pan?
-- *Sagar**rik** ba al duzue?* — En teniz manzanas?
-- *Esne**rik** behar al dugu?* — Mos cal leit?
+- *Sagar**rik** ba al duzue?* — En tenez mazanas?
+- *Esne**rik** behar al dugu?* — Nos cal leit?
 
 Y pa decir que NO bi ha:
 
 - *Ez dago ogi**rik**.* — No bi ha pan.
-- *Ez daukat sagar**rik**.* — No tiengo manzanas.
+- *Ez daukat sagar**rik**.* — No tiengo mazanas.
 
-> O partitivo `-(r)ik` se fa servir con cosas indefinidas en preguntas y en negacions; en afirmar se torna a l'articlo (*Esnea behar dugu* — "mos cal leit"). A forma d'o producto va sin articlo (*ogi**rik***, no *ogiarik*).
+> O partitivo `-(r)ik` se fa servir con cosas indefinidas en preguntas y en negacions; en afirmar se torna a l'articlo (*Esnea behar dugu* — "nos cal leit"). A forma d'o producto va sin articlo (*ogi**rik***, no *ogiarik*).
 
 ## Repartir a compra entre botigas
 
@@ -147,8 +147,8 @@ Una conversación tipica en planificar:
 ## Pa repasar
 
 1. **Cantidat + producto:** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
-2. **Pedir cortésment:** *Jarriko al didazu...?* / *Eman..., mesedez*.
+2. **Demandar cortesment:** *Jarriko al didazu...?* / *Eman..., mesedez*.
 3. **Zarrar a compra:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Negación con producto:** *Ez dago ...rik* (con partitivo).
 
-> **Nota cultural:** muitas familias fan as compras "d'o día" en as botigas de vico (fruta-denda, harategia) y van a o supermercau nomás pa os productos envasaus. Ye una mezcla muit habitual de canals que se nota especialment os sabados de maitins en cualsiquier lugar.
+> **Nota cultural:** muitas familias fan as compras "d'o día" en as botigas de vico (fruta-denda, harategia) y van a o supermercau nomás pa os productos envasaus. Ye una mezcla muito habitual de canals que se nota especialment os sabados de maitins en cualsiquier lugar.

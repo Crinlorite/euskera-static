@@ -106,7 +106,7 @@ exercises:
   - { eu: 'Zenbat da dena?', es: 'Ça fait combien en tout ?' }
 ---
 
-Cette leçon enseigne les phrases qui se répètent sans cesse dans un magasin. Avec quatre ou cinq formules, vous pouvez vous sortir de presque toutes les situations.
+Cette leçon enseigne les phrases qui se répètent sans cesse dans un magasin. Avec quatre ou cinq formules, tu peux te sortir de presque toutes les situations.
 
 ## Le rituel du tour
 
@@ -114,12 +114,12 @@ Dans les petits magasins, on prend son tour. La formule de base en entrant est :
 
 - **Azkena, mesedez?** — Le dernier, s'il vous plaît ?
 
-Quand votre tour arrivera, on vous dira :
+Quand ton tour arrivera, on te dira :
 
 - **Zer nahi duzu?** — Que voulez-vous ?
 - **Esan!** — Dites-moi !
 
-## Demander ce que vous voulez
+## Demander ce que tu veux
 
 Trois manières fréquentes, de la plus familière à la plus polie :
 

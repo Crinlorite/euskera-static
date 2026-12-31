@@ -119,7 +119,7 @@ Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (
 | *kuxina* | coxín |
 | *lanpara* | lámpada |
 | *telebista* | televisión |
-| *apalategia* | estantería |
+| *apalategia* | estante |
 
 ## Logelan — No dormitorio
 

@@ -108,15 +108,15 @@ exercises:
 
 | الدارجة | الباسكية |
 |---|---|
-| عادةً كنمشي للخدمة بالبشكليط | *Lanera bizikletaz joan **ohi** naiz* |
-| عادةً كناكلو عند الجدّة | *Amonaren etxean bazkaldu **ohi** dugu* |
-| عادةً كيجي معطّل | *Berandu etorri **ohi** da* |
+| عادة كنمشي للخدمة بالبشكليط | *Lanera bizikletaz joan **ohi** naiz* |
+| عادة كناكلو عند الجدّة | *Amonaren etxean bazkaldu **ohi** dugu* |
+| عادة كيجي معطّل | *Berandu etorri **ohi** da* |
 | كنت كنكمي (دابا لا) | *Erre **ohi** nuen* |
 
 جوج ملاحظات:
 
 1. **فالجملة المثبتة، البلاصة ثابتة**: بين partizipioa والمساعد. *Joan ohi naiz* ✓ — عمّرك ما تقول *ohi joan naiz*. وفالنفي كتجي مباشرة من بعد *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (ما كنمشيش فالعادة).
-2. مع **المساعد فالماضي** كتخرج "كنت متعوّد": *joan ohi nintzen* (كنت كنمشي عادةً). قريبة بزاف للماضي المستمر اللي عارف (*joaten nintzen*) — *ohi* كتأكد على العادة.
+2. مع **المساعد فالماضي** كتخرج "كنت متعوّد": *joan ohi nintzen* (كنت كنمشي عادة). قريبة بزاف للماضي الناقص اللي عارف (*joaten nintzen*) — *ohi* كتأكد على العادة.
 
 > **وبلا "ohi"؟** الحاضر ديال العادة (*joaten naiz*) ديجا كيعبّر على العادة. *Ohi* زيادة أنيقة، بزاف فالكتابة وفالامتحان. استعملها ملي بغيتي تبان مزيان: *Igandeetan hondartzara joan ohi gara.*
 
@@ -124,7 +124,7 @@ exercises:
 
 | الدارجة | الباسكية |
 |---|---|
-| عادةً | *normalean* |
+| عادة | *normalean* |
 | أغلب المرات | *gehienetan* |
 | تقريبا ديما | *ia beti* |
 | مرات | *batzuetan* |

@@ -94,7 +94,7 @@ L'A1 cobria les clàssiques (*medikua, ikaslea, irakaslea, sukaldaria*). A l'A2 
 | Dissenyador/a | *diseinatzailea* |
 | Enginyer/a | *ingeniaria* |
 | Arquitecte/a | *arkitektoa* |
-| Advocat/da | *abokatua* |
+| Advocat/ada | *abokatua* |
 | Notari/ària | *notarioa* |
 | Empresari/ària | *enpresaria* |
 | Comerciant | *merkataria* |

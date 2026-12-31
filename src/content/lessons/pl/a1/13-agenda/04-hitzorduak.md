@@ -98,7 +98,7 @@ exercises:
     es: umówimy się
 ---
 
-Kalendarz pełen jest spotkań i zobowiązań. Ta lekcja nauczy Cię, jak o nich mówić: jak umówić się na spotkanie, spotkać się z kimś, powiedzieć, czy jesteś wolny/a.
+Kalendarz pełen jest spotkań i zobowiązań. Ta lekcja nauczy cię, jak o nich mówić: jak umówić się na spotkanie, spotkać się z kimś, powiedzieć, czy jesteś wolny/a.
 
 ## Kluczowe słownictwo
 
@@ -130,7 +130,7 @@ Aby powiedzieć „mam X”, używa się czasownika *ukan* (`dut, du, dugu, ...`
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Umówiłem/am się z Egoitzem |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Umówię się z Egoitzem |
 
-> Sufiks `-ekin` dołącza się do imienia. Jeśli imię kończy się na spółgłoskę, dodajemy *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Jeśli kończy się na samogłoskę, dodajemy *-rekin*: *Garazirekin, Anerekin*.
+> Przyrostek `-ekin` dołącza się do imienia. Jeśli imię kończy się na spółgłoskę, dodajemy *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Jeśli kończy się na samogłoskę, dodajemy *-rekin*: *Garazirekin, Anerekin*.
 
 ## Ustalanie godziny
 
@@ -160,7 +160,7 @@ Typowe zwroty do ustalania szczegółów:
 - **Lanpetuta nago.** — Jestem zajęty/a.
 - **Gauza asko egin behar ditut.** — Mam dużo rzeczy do zrobienia.
 
-## Mini-dialog
+## Minidialog
 
 > — *Aizu, kafe bat hartuko dugu bihar?*
 >
@@ -174,7 +174,7 @@ Typowe zwroty do ustalania szczegółów:
 
 ## Podawanie wymówek z `-(e)lako`
 
-Kiedy czegoś odmawiasz, naturalne jest podanie powodu za pomocą sufiksu **-(e)lako** (ponieważ), który dokleja się do odmienionego czasownika (*dut* → *dudalako*, *nago* → *nagoelako*):
+Kiedy czegoś odmawiasz, naturalne jest podanie powodu za pomocą przyrostka **-(e)lako** (ponieważ), który dokleja się do odmienionego czasownika (*dut* → *dudalako*, *nago* → *nagoelako*):
 
 - *Ezin dut, lan egin behar duda**lako**.* — Nie mogę, **ponieważ** muszę pracować.
 - *Ezin dut, gaixorik nago**elako**.* — Nie mogę, **ponieważ** jestem chory/a.

@@ -122,7 +122,7 @@ Compară prezentul și trecutul:
 
 ## Acordul cu NOR plural
 
-| Obiect singular | Obiect plural | Română |
+| Complement singular | Complement plural | Română |
 |---|---|---|
 | nion | **nizkion** | eu i-l/o / eu i-i/le |
 | zion | **zizkion** | el i-l/o / el i-i/le |
@@ -173,7 +173,7 @@ O narațiune de nivel A2 amestecă cele trei modele:
 
 ## Capcane frecvente
 
-1. **Distinge *zion* (auxiliarul „i-l”, trecut: *eman zion* = i-a dat) de *zen* (era, trecut).** Sună asemănător; contextul și prezența obiectului + destinatarului te ajută.
+1. **Distinge *zion* (auxiliarul „i-l”, trecut: *eman zion* = i-a dat) de *zen* (era, trecut).** Sună asemănător; contextul și prezența complementului + a destinatarului te ajută.
 2. **Negația merge cu *ez* înainte**: *Ez nion ezer esan* (nu i-am spus nimic). Pentru a spune „niciun” apare *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pentru a vorbi la nivelul A2** îți sunt suficiente **nion, zion, zidan, nizun**. Celelalte căsuțe se recunosc la citire.
 

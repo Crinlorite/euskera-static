@@ -118,7 +118,7 @@ Los **verbos transitivos** son los que lleven oxetu: daquién come *daqué*, ve 
 | *hartu* | **hartu dut** | coyí / tomé |
 | *ekarri* | **ekarri dut** | traxi |
 | *eraman* | **eraman dut** | llevé |
-| *ikasi* | **ikasi dut** | aprendí / estudié |
+| *ikasi* | **ikasi dut** | deprendí / estudié |
 | *eskatu* | **eskatu dut** | pidí |
 | *ordaindu* | **ordaindu dut** | pagué |
 | *idatzi* | **idatzi dut** | escribí |
@@ -147,7 +147,7 @@ Tomamos *ikusi* (ver) como exemplu:
 ## Frases típiques
 
 - *Gaur goizean egunkaria irakurri dut.* — Esta mañana lleí'l periódicu.
-- *Bazkaltzeko arraina jan dut.* — Pa comer comí pexe.
+- *Bazkaltzeko arraina jan dut.* — Pa comer comí pescáu.
 - *Lagunekin kafea hartu dut.* — Tomé café colos amigos.
 - *Mikelek ardoa erosi du.* — Mikel mercó vinu.
 - *Guk pelikula bat ikusi dugu.* — Vimos una película.

@@ -127,7 +127,7 @@ exercises:
 |---|---|---|
 | **Eman kilo bat sagar, mesedez.** | عطيني كيلو ديال التفاح، عافاك. | مباشر، عادي |
 | **Jarriko al didazu kilo bat sagar?** | واش تعطيني كيلو ديال التفاح؟ | مؤدب (المستقبل + الأدب) |
-| **Hartuko dut kilo bat sagar.** | غاناخد كيلو ديال التفاح. | كتأكد الاختيار |
+| **Hartuko dut kilo bat sagar.** | غادي ناخد كيلو ديال التفاح. | كتأكد الاختيار |
 
 > *-Ko / -go* هي علامة المستقبل: *jarri → jarriko*، *hartu → hartuko*. كتستعمل بزاف باش تخفف الطلب.
 
@@ -135,7 +135,7 @@ exercises:
 
 - **Nolakoa nahi duzu?** — كيفاش بغيتيه؟ (الجودة / النوع)
 - **Zenbat nahi duzu?** — شحال بغيتي؟
-- **Besterik?** / **Besterik nahi duzu?** — شي حاجة خرا؟
+- **Besterik?** / **Besterik nahi duzu?** — شي حاجة أخرى؟
 - **Pentsatu duzu?** — واش فكرتي؟
 
 وباش تسالي:
@@ -147,6 +147,6 @@ exercises:
 - **Zenbat da dena?** — شحال كلشي؟
 - **Tori!** — هاك! (ملي كتعطي الفلوس)
 - **Eskerrik asko! Agur!** — شكرا! بسلامة!
-- **Zuri! Agur!** — وانتا! بسلامة! (جواب البياع)
+- **Zuri! Agur!** — الشكر ليك! بسلامة! (جواب البياع)
 
 > **ملاحظة ثقافية:** *Tori* كلمة قصيرة كتستعمل بزاف ملي كتعطي شي حاجة من يد ليد: فلوس، ميكة، ساروت. مزيان تعلمها بكري.

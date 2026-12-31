@@ -123,4 +123,4 @@ exercises:
 - **hiri** — град
 - **herrialde** — територия / провинция
 - **estatu** — държава / страна
-- **norekin bizi zara?** — с кого живееш? → *Bakarrik bizi naiz* (живея сам) / *Gurasoekin bizi naiz* (живея с родителите си)
+- **norekin bizi zara?** — с кого живееш? → *Bakarrik bizi naiz* (живея сам/сама) / *Gurasoekin bizi naiz* (живея с родителите си)

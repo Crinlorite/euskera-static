@@ -123,15 +123,15 @@ exercises:
 | ينتهي partizipioa بـ... | اللاحقة | أمثلة |
 |---|---|---|
 | **-n** | **-go** (يتم الاحتفاظ بحرف n) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
-| حرف صوتي أو ساكن (البقية) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
+| حرف علة أو حرف ساكن (البقية) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **ملاحظة حول اللهجات:** في نافارا وإيبارالدي، ستسمع *eginen, joanen* (باستخدام -en بدلاً من -go). وهذا أيضًا *batua* صحيح (القاعدة 85 من Euskaltzaindia)؛ وفي هذا المساق نستخدم **-go**، الصيغة الأكثر انتشارًا.
+> **ملاحظة حول اللهجات:** في نافارا و Iparralde، ستسمع *eginen, joanen* (باستخدام -en بدلًا من -go). وهذا أيضًا *batua* صحيح (القاعدة 85 من Euskaltzaindia)؛ وفي هذا المساق نستخدم **-go**، الصيغة الأكثر انتشارًا.
 
 ## الأفعال الثلاثة الكبرى: izan, ukan, egon
 
 | الحاضر | المستقبل | مثال |
 |---|---|---|
-| naiz (أنا أكون) | **izango naiz** | *Irakasle izango naiz.* — سأكون معلماً. |
+| naiz (أنا أكون) | **izango naiz** | *Irakasle izango naiz.* — سأكون أستاذًا. |
 | dut (أملك/لدي) | **izango dut** | *Denbora izango dut.* — سيكون لدي وقت. |
 | nago (أنا موجود/أكون) | **egongo naiz** | *Etxean egongo naiz.* — سأكون في المنزل. |
 
@@ -139,7 +139,7 @@ exercises:
 
 ## أمثلة في سياقها
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — غداً صباحاً سأمارس الرياضة، وبعد ذلك سأتغدى مع الأصدقاء.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — غدًا صباحًا سأمارس الرياضة، وبعد ذلك سأتغدى مع الأصدقاء.
 >
 > *Datorren astean amona **ikusiko dugu**.* — الأسبوع القادم سنرى الجدة.
 >
@@ -159,4 +159,4 @@ exercises:
 
 ## نصيحة للمذاكرة
 
-المستقبل في اللغة الباسكية يشبه «سوف + فعل» في العربية من ناحية واحدة: **لا تحتاج إلى تعلم تصريفات جديدة**، فقط المقطع *-ko/-go*. إذا شككت، فكر في صيغة partizipioa (التي تعرفها بالفعل من صيغة الماضي: *erosi dut* = لقد اشتريته) وأضف إليها اللاحقة: *erosiko dut*.
+المستقبل في اللغة الباسكية يشبه «سوف + فعل» في العربية من ناحية واحدة: **لا تحتاج إلى تعلم تصريفات جديدة**، فقط المقطع *-ko/-go*. إذا شككت، ففكر في صيغة partizipioa (التي تعرفها بالفعل من صيغة الماضي: *erosi dut* = لقد اشتريته) وأضف إليها اللاحقة: *erosiko dut*.

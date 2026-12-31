@@ -129,46 +129,46 @@ Es adjectius vien quasi tostemp per parelhes d'opausadi:
 
 | Basc | Aranés | Contrari |
 |---|---|---|
-| *alaia* | alègre | *tristea* (triste; coma estat, sense article: *triste nago*) |
+| *alaia* | alègre | *tristea* (trist; coma estat, sense article: *triste nago*) |
 | *jatorra* | simpatic, agradable | — |
 | *atsegina* | amable, agradable | — |
 | *ona* | bon | *txarra* (maishant) |
-| *isila* | calhat | *berritsua* (parlaire) |
-| *lasaia* | tranquille | *urduria* (nerviós) |
-| *langilea* | trabalhador | *alferra* (mandrós, pigre) |
-| *ausarta* | valent | *beldurtia* (medrós) |
-| *zintzoa* | formau, onrat | *bihurria* (trast, entremaliat) |
+| *isila* | carat | *berritsua* (parlaire) |
+| *lasaia* | tranquil | *urduria* (nerviós) |
+| *langilea* | trabalhador | *alferra* (guiterós, pigre) |
+| *ausarta* | valent | *beldurtia* (paurós) |
+| *zintzoa* | formau, onèst | *bihurria* (trast, revoltós) |
 | *serioa* | seriós | — |
 | *lotsatia* | timid | — |
-| *bikaina* | excellent, estupend | — |
+| *bikaina* | excellent, formidable | — |
 
-> Fòrça d'aguesti adjectius deriven d'un substantiu + sufix. Per exemple, *langile* ven de *lan* ("trabalh"); *beldurti* ven de *beldur* ("paur"). Non cau qu'aprengues era logica intèrna en A1, mès t'ajudarà a memorizar.
+> Fòrça d'aguesti adjectius deriven d'un substantiu + sufixe. Per exemple, *langile* ven de *lan* ("trabalh"); *beldurti* ven de *beldur* ("paur"). Non cau qu'aprengues era logica intèrna en A1, mès t'ajudarà a memorizar.
 
 ## Estructura: parièr qu'es fisics
 
 - *Maialen oso **alaia** da.* — Maialen ei fòrça alègre.
-- *Egoitz **isila eta serioa** da.* — Egoitz ei calhat e seriós.
+- *Egoitz **isila eta serioa** da.* — Egoitz ei carat e seriós.
 - *Gu **langileak** gara.* — Nosati èm trabalhadors.
 - *Haiek **bihurriak** dira.* — Eri son trasts.
 - *Ni ez naiz oso **lotsatia**.* — Jo non sò fòrça timida.
 
 ## Encadenar diuèrsi adjectius
 
-Ua manèra fòrça naturau de presentar a ua persona ei díder 3-4 trèits seguits. Eth basc ac hè damb era conjoncion **eta** ("e") sonque abans deth darrèr:
+Ua manèra fòrça naturau de presentar a ua persona ei díder 3-4 trèts seguits. Eth basc ac hè damb era conjoncion **eta** ("e") sonque abans deth darrèr:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
-> Ma sòr ei alègre, simpatica e trabalhadora.
+> Ma fraia ei alègre, simpatica e trabalhadora.
 
 ## "Oso" e "nahiko" entà matisar
 
 - **oso** alaia → fòrça alègre
-- **nahiko** isila → pro calhada
+- **nahiko** isila → pro carada
 - **ez** oso urduria → non fòrça nerviosa
-- **ez** zara batere alferra → non ès gota mandrosa (*batere* renfòrça era negacion)
+- **ez** zara batere alferra → non ès gota guiterosa (*batere* refòrça era negacion)
 
-## Exemple complet
+## Exemple complèt
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Ma maire ei fòrça simpatica e amable. Ei tranquilla, mès mèn pair ei nerviós. Mèn frair ei pro trast, mès jo sò formau!
+> Ma mair ei fòrça simpatica e amable. Ei tranquilla, mès eth mèn pair ei nerviós. Eth mèn frair ei pro trast, mès jo sò formau!

@@ -138,7 +138,7 @@ exercises:
 | *liburu-denda* | 本屋 |
 | *loradenda* | 花屋 |
 
-> 多くの単語は**製品名 + denda** (「〜の店」) というパターンに従います。例: *fruta-denda*、*liburu-denda*、*jantzi-denda*。製品名を知っていれば、その場所も分かります。
+> 多くの単語は**製品名 + denda** (「〜の店」) というパターンに従います。例：*fruta-denda*、*liburu-denda*、*jantzi-denda*。製品名を知っていれば、その場所も分かります。
 
 ## サービス・施設
 
@@ -173,8 +173,8 @@ exercises:
 
 これらの生産的な接尾辞に注目してください。何度も出てきます。
 
-- **-tegi** → 何かがある場所。例: *euskal·tegi* (バスク語の場所)、*ile-apain·degi* (髪を整える場所)、*liburu·tegi* (本の場所)。
-- **-degi / -tegi** → 同じ考え方の派生形。例: *gasolin·degi*、*okin·degi*。
+- **-tegi** → 何かがある場所。例：*euskal·tegi* (バスク語の場所)、*ile-apain·degi* (髪を整える場所)、*liburu·tegi* (本の場所)。
+- **-degi / -tegi** → 同じ考え方の派生形。例：*gasolin·degi*、*okin·degi*。
 - **-etxe** (「家」) → *udal·etxe* (議会の家)、*osasun·etxe* (健康の家)、*jatetxe* (食べる場所)。
 
-> **文化メモ:** 多くのバスク地方の地区や町では、**taberna** と **plaza** (広場) が最高の待ち合わせ場所であり、**frontoia** (ペロタ競技場) は通常、教会の隣にあります。*euskaltegi* とは、まさにあなたがこの言語を学んでいる学校のことです。
+> **文化メモ：** 多くのバスク地方の地区や町では、**taberna** と **plaza** (広場) が最高の待ち合わせ場所であり、**frontoia** (ペロタ競技場) は通常、教会の隣にあります。*euskaltegi* とは、まさにあなたがこの言語を学んでいる学校のことです。

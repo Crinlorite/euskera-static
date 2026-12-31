@@ -108,7 +108,7 @@ Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Eus
 | Deporte | Qué ye |
 |---|---|
 | *pilota* | la pelota vasca, nel *frontoia* |
-| *arrauna* | el remu — les *traineras* y la bandera de La Concha |
+| *arrauna* | el remu — les *traineres* y la bandera de La Concha |
 | *herri kirolak* | deporte rural: *aizkora* (hachu), *harri-jasotzea* (piedra), *sokatira* |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — El sábadu hai partíu de pelota nel frontón del pueblu.
@@ -117,7 +117,7 @@ Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Eus
 
 ## Prauticar: los verbos
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Fago deporte: entreno dos vegaes per selmana y los domingos corro.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Faigo deporte: entreno dos vegaes per selmana y los domingos corro.
 >
 > ***Igeri badakizu**?* — ¿Sabes nadar? (habilidaes con *jakin*: *igeri dakit*, *dantzan dakit*…)
 >

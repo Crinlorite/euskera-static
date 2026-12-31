@@ -126,17 +126,17 @@ Marea capcană: cuvintele de stare care merg cu **egon** (*pozik*, *lasai*…) *
 
 | Stare | Română |
 |---|---|
-| *pozik* | mulțumit, mulțumită |
-| *triste* | trist |
+| *pozik* | mulțumit/ă |
+| *triste* | trist/ă |
 | *nekatuta* | obosit/ă |
 | *haserre* | supărat/ă |
-| *lasai* | liniștit (în acest moment) |
-| *urduri* | agitat (chiar acum) |
-| *gaixorik* | bolnav |
+| *lasai* | liniștit/ă (în acest moment) |
+| *urduri* | agitat/ă (chiar acum) |
+| *gaixorik* | bolnav/ă |
 | *ondo* | bine |
 | *gaizki* | rău |
 
-> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt adjective folosite fără articol, ca adverbe (*haserre*, *triste*, *lasai*, *urduri*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*. Nu este o regulă generală a lui *egon*: cu alte adjective da, vei auzi `-a`, mai ales în Hegoalde (*Gazia dago zopa* — "supa este sărată"; *Oso ona dago* — "este foarte bun").
+> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt adjective folosite fără articol, ca adverbe (*haserre*, *triste*, *lasai*, *urduri*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*. Nu este o regulă generală a lui *egon*: cu alte adjective însă vei auzi `-a`, mai ales în Hegoalde (*Gazia dago zopa* — "supa este sărată"; *Oso ona dago* — "este foarte bun").
 
 ## Propoziții tipice
 

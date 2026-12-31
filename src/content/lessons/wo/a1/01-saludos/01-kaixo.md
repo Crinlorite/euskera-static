@@ -92,7 +92,7 @@ exercises:
   explanation: '"On" maanaam mooy "baax", te feeñ na ci ay nuyu yu bare: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
-Ci euskera, nuyu yi soppeeku nañu ci jamonoy bés bi. Kàddu bi gën a yaatu te gën a bari mooy **Kaixo**. Dees na ko wax ci bépp waxtu ak daanaka ñépp — ni "Nanga def" ci wolof. **Hepa** walla **Aupa** ay kàddu yu gën a ñàkkar lañu, rawatina ci ndaw yi ak xarit yi.
+Ci euskera, nuyu yi soppeeku nañu ci jamonoy bés bi. Kàddu bi gën a yaatu te gën a bare mooy **Kaixo**. Dees na ko wax ci bépp waxtu ak daanaka ñépp — ni "Nanga def" ci wolof. **Hepa** walla **Aupa** ay kàddu yu gën a ñàkkar lañu, rawatina ci ndaw yi ak xarit yi.
 
 ## Nuyu yu ànd ak jamonoy bés bi
 
@@ -112,7 +112,7 @@ Boo gisee nit koo gisul lu yàgg, nuyu bi mooy **Aspaldiko!** ("Yàgg na!").
 
 ## Tàggu
 
-Tàggu bi gën a yaatu mooy **Agur**, ni "Ba beneen". Yeneen yu bari itam:
+Tàggu bi gën a yaatu mooy **Agur**, ni "Ba beneen". Yeneen yu bare itam:
 
 - **Gero arte** — ba ci kanam
 - **Bihar arte** — ba ëllëg

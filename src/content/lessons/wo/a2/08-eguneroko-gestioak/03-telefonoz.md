@@ -131,7 +131,7 @@ Xoolal: *esan behar diot* (war naa ko wax), *esango diot* (dinaa ko wax), *deitz
 | Woote bi dog na | *Deia moztu da* |
 | Nimero bu ñu juum | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Baal ma, dégg nañu ko bu bon. Maa ngi ci asansër — dinaa la woo ci kanam!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Baal ma, dégg nañu ko bu bon. Maa ngi ci asaŋsëer — dinaa la woo ci kanam!
 
 ## Mesaas (gaur egungo bizitza)
 

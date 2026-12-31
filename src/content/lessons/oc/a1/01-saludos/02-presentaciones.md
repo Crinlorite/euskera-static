@@ -54,7 +54,7 @@ exercises:
   - { eu: 'Ni ere ondo', es: 'Jo tanben plan' }
 ---
 
-Entà presentar-te en basc n'i a pro damb ua formula plan simpla: **Ni** (jo) + ton nòm + **naiz** (sò).
+Entà presentar-te en basc n'i a pro damb ua formula plan simpla: **Ni** (jo) + eth tòn nòm + **naiz** (sò).
 
 ## Eth modèl
 
@@ -64,20 +64,20 @@ Entà presentar-te en basc n'i a pro damb ua formula plan simpla: **Ni** (jo) + 
 | *Ni Maialen naiz.* | Sò Maialen. |
 | *Ni Hodei naiz.* | Sò Hodei. |
 
-Eth vèrb **izan** ("èster/estar") càmbie segon era persona. Per ara memoriza sonque tres formes:
+Eth vèrb **izan** ("èster/estar") càmbie segontes era persona. Per ara memoriza sonque tres formes:
 
 - *Ni* + **naiz** → jo sò
 - *Zu* + **zara** → tu ès
 - *Hura* + **da** → eth/era ei
 
-> En basc non i a genre gramaticau en vèrb: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxt o eth nòm.
+> En basc non i a genre gramaticau en vèrb: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxte o eth nòm.
 
 ## "Quin va?"
 
-Un còp t'as presentat, çò naturau ei demanar cossí va era auta persona:
+Un còp t'as presentat, çò naturau ei demanar com va era auta persona:
 
 - *Zer moduz?* → Quin va?
 - *Ondo, eskerrik asko.* → Plan, mercés.
 - *Ni ere ondo.* → Jo tanben plan.
 
-Damb aguestes tres frases ja pòs mantier ua salutacion educada completa.
+Damb aqueres tres frases ja pòs mantier ua salutacion educada complèta.

@@ -120,9 +120,9 @@ Pory dnia w języku baskijskim działają z dwoma kluczowymi przyrostkami: **`-(
 | *eguerdia* | południe |
 | *arratsaldea* | popołudnie |
 | *iluntzea* | zmierzch |
-| *gaua* | noc |
+| *gaua* | wieczór / noc |
 
-## "Rano / po południu" — miejscownik `-(e)an`
+## „Rano / po południu” — miejscownik `-(e)an`
 
 Aby powiedzieć, kiedy (o jakiej porze dnia) coś się dzieje, dodaj **-(e)an** do rdzenia:
 
@@ -132,7 +132,7 @@ Aby powiedzieć, kiedy (o jakiej porze dnia) coś się dzieje, dodaj **-(e)an** 
 | w południe | **eguerdian** |
 | po południu | **arratsaldean** |
 | o zmierzchu | **iluntzean** |
-| w nocy | **gauean** |
+| wieczorem / w nocy | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Rano piję kawę.
 >
@@ -140,7 +140,7 @@ Aby powiedzieć, kiedy (o jakiej porze dnia) coś się dzieje, dodaj **-(e)an** 
 >
 > *Gauean lo egiten dut.* — W nocy śpię.
 
-## "Określanie pory dnia dla godziny" — przyrostek `-(e)ko`
+## „Określanie pory dnia dla godziny” — przyrostek `-(e)ko`
 
 Aby sprecyzować, **o której porze dnia**, umieść słowo z przyrostkiem **-(e)ko** przed godziną:
 
@@ -149,7 +149,7 @@ Aby sprecyzować, **o której porze dnia**, umieść słowo z przyrostkiem **-(e
 | ósma rano | **goizeko zortziak** |
 | dwunasta w południe | **eguerdiko hamabiak** |
 | piąta po południu | **arratsaldeko bostak** |
-| dziewiąta w nocy | **gaueko bederatziak** |
+| dziewiąta wieczorem | **gaueko bederatziak** |
 
 > *Goizeko zazpietan esnatzen naiz.* — Budzę się o siódmej rano.
 >
@@ -177,6 +177,6 @@ Będziesz ich używać każdego dnia:
 >
 > *Atzo arratsaldean zinemara joan ginen.* — Wczoraj po południu poszliśmy do kina.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — Dziś o dziesiątej w nocy zjem kolację.
+> *Gaur gaueko hamarretan afalduko dut.* — Dziś o dziesiątej wieczorem zjem kolację.
 
-> **Wskazówka kulturowa:** Kraj Basków słynie ze swojego *iluntze* — pory o zmierzchu, kiedy *cuadrillas* (grupy przyjaciół) wychodzą na *poteo* (rundkę po barach na małe piwa lub wina). To nie jest ani popołudnie, ani noc: to pora dnia z własną tożsamością.
+> **Wskazówka kulturowa:** Kraj Basków słynie ze swojego *iluntze* — pory o zmierzchu, kiedy *kuadrillak* (grupy przyjaciół) wychodzą na *poteo* (rundkę po barach na małe piwa lub wina). To nie jest ani popołudnie, ani noc: to pora dnia z własną tożsamością.

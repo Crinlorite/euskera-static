@@ -92,7 +92,7 @@ exercises:
     es: das Foto machen
 ---
 
-Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss und Meer – die im Baskenland keine reine Dekoration ist: Sie ist Sonntagsplan, weltliche Religion und unendliches Gesprächsthema.
+Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss und Meer –, die im Baskenland keine reine Dekoration ist: Sie ist Sonntagsplan, weltliche Religion und unendliches Gesprächsthema.
 
 ## Der Berg
 
@@ -143,4 +143,4 @@ Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss 
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Hinweis:** das *mendizaletasuna* (die Liebe zu den Bergen) ist pure Identität: jedes Dorf hat seinen „eigenen“ Berg und seinen Gipfel mit einem Gipfelbriefkasten. Das Wort *hamaiketakoa* – das zweite Frühstück um elf – ist der wahre Grund, warum viele hinaufsteigen. Aber sag das nicht zu laut.
+> **Hinweis:** Das *mendizaletasuna* (die Liebe zu den Bergen) ist pure Identität: Jedes Dorf hat seinen „eigenen“ Berg und seinen Gipfel mit einem Gipfelbriefkasten. Das Wort *hamaiketakoa* – das zweite Frühstück um elf – ist der wahre Grund, warum viele hinaufsteigen. Aber sag das nicht zu laut.

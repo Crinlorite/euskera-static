@@ -116,7 +116,7 @@ Nuova unità: **aria aperta**. Iniziamo dallo scenario — montagna, bosco, fium
 | Italiano | Basco |
 |---|---|
 | Il fiume | *ibaia* |
-| Il bacino / la diga | *urtegia* |
+| Il bacino artificiale / l'invaso | *urtegia* |
 | La cascata | *ur-jauzia* |
 | Il mare | *itsasoa* |
 | La spiaggia | *hondartza* |

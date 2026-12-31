@@ -71,7 +71,7 @@ Ath delà de pairs, frairs e hilhs, era familha s'esten damb oncles, cosins, neb
 | *izeba* | tia |
 | *lehengusu* | cosin |
 | *lehengusina* | cosia |
-| *iloba* | nebot/a (tanben "net/a" en quauqui dialèctes — eth contèxte ac decidís) |
+| *iloba* | nebot/neboda (tanben "arrehilh/a" en quauqui dialèctes — eth contèxte ac decidís) |
 
 ## Familha politica
 
@@ -79,15 +79,15 @@ Ath delà de pairs, frairs e hilhs, era familha s'esten damb oncles, cosins, neb
 |---|---|
 | *aitaginarreba* | sògre |
 | *amaginarreba* | sògra |
-| *koinatu* | conhat |
-| *koinata* | conhada |
-| *errain* | nora |
+| *koinatu* | cunhat |
+| *koinata* | cunhada |
+| *errain* | nòra |
 | *suhi* | gendre |
 
 ## Patrons d'usatge
 
-- *Nire osaba Bilbon bizi da.* — Mèn oncle viu en Bilbao.
+- *Nire osaba Bilbon bizi da.* — Eth mèn oncle viu en Bilbao.
 - *Bere lehengusinak hamabi urte ditu.* — Sa cosia a dotze ans.
-- *Zure koinata euskalduna da?* — Ta conhada ei basca?
+- *Zure koinata euskalduna da?* — Ta cunhada ei basca?
 
 > Es paraules entara familha politica se formen soent en tot combinar paraules existentes (*aita-* + *ginarreba*). Non cau memorizar era logica intèrna; damb er usatge se fixen.

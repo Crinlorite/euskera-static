@@ -98,7 +98,7 @@ exercises:
     es: on se retrouvera
 ---
 
-Un agenda bien rempli est plein de rendez-vous et d'engagements. Cette leçon vous apprend à en parler : avoir un rendez-vous, retrouver quelqu'un, dire si vous êtes libre.
+Un agenda bien rempli est plein de rendez-vous et d'engagements. Cette leçon t'apprend à en parler : avoir un rendez-vous, retrouver quelqu'un, dire si tu es libre.
 
 ## Vocabulaire clé
 
@@ -119,7 +119,7 @@ Pour dire « j'ai X », on utilise le verbe *ukan* (`dut, du, dugu, ...`) :
 - **Hitzordua dut medikuarekin.** — J'ai rendez-vous avec le médecin.
 - **Osasun-azterketa du semearekin.** — Il/Elle a un contrôle médical avec son fils.
 
-> Si vous voulez préciser l'heure, il suffit de l'ajouter au début ou à la fin : *Bostetan bilera dut* / *Bilera dut bostetan*.
+> Si tu veux préciser l'heure, il suffit de l'ajouter au début ou à la fin : *Bostetan bilera dut* / *Bilera dut bostetan*.
 
 ## Retrouver quelqu'un — `geratu` + `-ekin`
 
@@ -127,7 +127,7 @@ Pour dire « j'ai X », on utilise le verbe *ukan* (`dut, du, dugu, ...`) :
 
 | Modèle | Exemple | Français |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | J'ai retrouvé Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | J'ai rendez-vous avec Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Je retrouverai Egoitz |
 
 > Le suffixe `-ekin` s'attache au nom. S'il se termine par une consonne, on ajoute *-ekin* : *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. S'il se termine par une voyelle, on ajoute *-rekin* : *Garazirekin, Anerekin*.
@@ -142,7 +142,7 @@ Phrases typiques pour convenir d'un moment :
 - **Bederatziak aldera.** — Vers neuf heures.
 - **Hamabietan.** — À douze heures.
 
-`Aldera` = « aux alentours de », « vers ». Très utile quand vous ne voulez pas vous engager sur une heure exacte.
+`Aldera` = « aux alentours de », « vers ». Très utile quand tu ne veux pas t'engager sur une heure exacte.
 
 ## Accepter et refuser
 
@@ -174,7 +174,7 @@ Phrases typiques pour convenir d'un moment :
 
 ## Donner des excuses avec `-(e)lako`
 
-Quand vous refusez quelque chose, il est naturel de donner la raison avec le suffixe **-(e)lako** (parce que), qui se colle au verbe conjugué (*dut* → *dudalako*, *nago* → *nagoelako*) :
+Quand tu refuses quelque chose, il est naturel de donner la raison avec le suffixe **-(e)lako** (parce que), qui se colle au verbe conjugué (*dut* → *dudalako*, *nago* → *nagoelako*) :
 
 - *Ezin dut, lan egin behar duda**lako**.* — Je ne peux pas, **parce que** je dois travailler.
 - *Ezin dut, gaixorik nago**elako**.* — Je ne peux pas, **parce que** je suis malade.

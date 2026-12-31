@@ -141,7 +141,7 @@ Per telèfon o presencialment, hi ha un guió gairebé fix:
 >
 > — *Noren izenean?* — A nom de qui?
 >
-> — *Mikelen izenean.* — A nom de Mikel.
+> — *Mikelen izenean.* — A nom d'en Mikel.
 
 ## Frases que sentiràs
 

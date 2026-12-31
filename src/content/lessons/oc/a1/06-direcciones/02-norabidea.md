@@ -105,7 +105,7 @@ exercises:
     - { eu: "urrun", es: "luenh" }
 ---
 
-Quan bèth un te demande com arribar a un lòc — o quan te pèrdes e demandes tu — as de besonh un bon punhat de vèrbs imperatius e d'advèrbis de direccion. En aguesta leccion amassam çò essenciau.
+Quan bèth un te demane com arribar a un lòc — o quan te pèrdes e demanes tu — as de besonh ua bona grapada de vèrbs imperatius e d'advèrbis de direccion. En aguesta leçon amassam çò essenciau.
 
 ## Imperatius basics
 
@@ -119,11 +119,11 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 | **Igo** | igo | puja |
 | **Jaitsi** | jaitsi | baisha |
 | **Sartu** | sartu | entra |
-| **Irten** | irten | sortís |
+| **Irten** | irten | ges |
 | **Zeharkatu** | zeharkatu | trauèssa |
-| **Iritsi** / **heldu** | iritsi / heldu | arriba (…-raino = "enquià…") |
+| **Iritsi** / **heldu** | iritsi / heldu | arriba (…-raino = "enquia…") |
 
-> *Jo* literaument signifique "trucar", mès s'emplegue metaforicament com "dirigir-se entà": **jo ezkerrera** = "tòrce entà man esquèrra".
+> *Jo* literaument signifique "trucar", mès s'emplegue metaforicament coma "dirigir-se entà": **jo ezkerrera** = "vira entà man esquèrra".
 
 ## Advèrbis e referéncies direccionaus
 
@@ -131,13 +131,13 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 |---|---|
 | *ezkerra* | era man esquèrra |
 | *eskuina* | era man dreta |
-| *aurrera* | entà dauant |
+| *aurrera* | entà deuant |
 | *atzera* | entà darrèr |
 | *zuzen* | dret, tot dret |
 | *gora* | entà naut |
 | *behera* | entà baish |
 
-> Fixa-t'i: entà indicar **direccion entà** s'emplegue eth sufix `-ra` (que veiràs a hons ena leccion 03): *ezkerre-ra* (a man esquèrra), *aurre-ra* (entà dauant), *atze-ra* (entà darrèr). Eth madeish entà *gora*, *behera*.
+> Fixa-t'i: entà indicar **direccion entà** s'emplegue eth sufixe `-ra` (que veiràs a hons ena leçon 03): *ezkerre-ra* (a man esquèrra), *aurre-ra* (entà deuant), *atze-ra* (entà darrèr). Eth madeish entà *gora*, *behera*.
 
 ## Lòcs de referéncia tipics
 
@@ -146,7 +146,7 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 | *semaforoa* | semafòr |
 | *bidegurutzea* | crotzament, interseccion |
 | *zebra-bidea* | pas de pedons |
-| *biribilgunea* | redona |
+| *biribilgunea* | rotonda |
 | *aldapa* | còsta |
 | *eskailerak* | escalèrs |
 | *zubia* | pònt |
@@ -164,12 +164,12 @@ En basc, er imperatiu afirmatiu des vèrbs de movement ei fòrça dirècte:
 
 ## Demanar e dar indicacions
 
-> — *Barkatu, **non dago** udaletxea?* — Perdona, a on ei era casa dera vila?
+> — *Barkatu, **non dago** udaletxea?* — Perdona, a on ei er ajuntament?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Alà vira a man dreta e trauèssa era plaça. Era casa dera vila ei ath costat dera glèisa.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Seguís tot dret enquiath semafòr. Aquiu delà vira a man dreta e trauèssa era plaça. Er ajuntament ei ath costat dera glèisa.
 >
 > — *Eta gertu **dago**?* — E ei apròp?
 >
-> — *Bai, oso gertu. Bost minutu oinez.* — Òc, fòrça apròp. Cinc minuts a pè.
+> — *Bai, oso gertu. Bost minutu oinez.* — Òc, fòrça apròp. Cinc menutes a pè.
 
-> **Conselh:** fòrça indicacions seguissen un patron fixe: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufix (*ezkerrera*, *semaforora*) o, damb *zeharkatu*, er objècte sense sufix (*zebra-bidea*). Se memorizes eth patron, pòdes encadenar instruccions longues en tot combinar pèces.
+> **Conselh:** fòrça indicacions seguissen un patron fix: imperatiu (*jo*, *segi*, *zeharkatu*) + lòc damb sufixe (*ezkerrera*, *semaforora*) o, damb *zeharkatu*, er objècte sense sufixe (*zebra-bidea*). Se memorizes eth patron, pòs encadenar instruccions longues en tot combinar pèces.

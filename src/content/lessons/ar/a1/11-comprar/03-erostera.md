@@ -129,7 +129,7 @@ exercises:
 | **Jarriko al didazu kilo bat sagar?** | هل يمكن أن تضع لي كيلو تفاح؟ | مهذب (مستقبل + تأدب) |
 | **Hartuko dut kilo bat sagar.** | سآخذ كيلو تفاح. | تأكيد الاختيار |
 
-> *-Ko / -go* هي علامة المستقبل: *jarri → jarriko*, *hartu → hartuko*. تُستخدم كثيرًا لتلطيف الطلبات.
+> *-Ko / -go* هي علامة المستقبل: *jarri → jarriko*، *hartu → hartuko*. تُستخدم كثيرًا لتلطيف الطلبات.
 
 ## أسئلة البائع
 

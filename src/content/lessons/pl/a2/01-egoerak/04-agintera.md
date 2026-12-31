@@ -86,7 +86,7 @@ exercises:
     es: Powtórz, proszę
 ---
 
-**Tryb rozkazujący** (*agintera*) służy do wydawania poleceń, próśb i udzielania rad. W języku baskijskim jest **znacznie prostszy, niż się wydaje**: najczęściej używana forma jest prawie zawsze taka sama jak **imiesłów** (partizipioa) czasownika.
+**Tryb rozkazujący** (*agintera*) służy do wydawania poleceń, wyrażania próśb i udzielania rad. W języku baskijskim jest **znacznie prostszy, niż się wydaje**: najczęściej używana forma jest prawie zawsze taka sama jak **imiesłów** (partizipioa) czasownika.
 
 ## Podstawowa zasada: użyj imiesłowu (partizipioa)
 
@@ -105,7 +105,7 @@ W przypadku wielu codziennych poleceń czasownik występuje w formie imiesłowu 
 | Zamknij drzwi | *Itxi atea* |
 | Otwórz okno | *Ireki leihoa* |
 
-> To jest **najczęściej używana forma** w klasie, na ulicy i w pisemnych instrukcjach. Służy zarówno dla *zu* (ty), jak i *zuek* (wy).
+> To jest **najczęściej używana forma** w klasie, na ulicy i w pisemnych instrukcjach. Używa się jej zarówno wobec *zu* (ty), jak i wobec *zuek* (wy).
 
 ## Formy syntetyczne (trinkoak): *zatoz*, *zoaz*
 
@@ -164,4 +164,4 @@ Tryb rozkazujący to standardowa forma w:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz być bardziej uprzejmy, zapytaj w czasie przyszłym: *emango didazu...?* / *emango al didazu...?* (dajesz mi...?, dasz mi...?).
+> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz powiedzieć to uprzejmiej, zapytaj w czasie przyszłym: *emango didazu...?* / *emango al didazu...?* (dajesz mi...?, dasz mi...?).

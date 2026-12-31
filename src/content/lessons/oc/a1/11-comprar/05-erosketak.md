@@ -78,11 +78,11 @@ exercises:
     es: Quauquarren mès?
 ---
 
-Aguesta leccion intègre çò qu'auem aprés ena unitat. Anam a hèr ua **lista dera crompa**, distribuir es productes per botiga e simular un mini-dialòg.
+Aguesta leçon intègre çò qu'auem aprenut ena unitat. Vam a hèr ua **lista dera crompa**, distribuir es productes per botiga e simular un mini-dialòg.
 
 ## Era lista dera crompa (erosketa-zerrenda)
 
-Abantes de sortir, guardam eth frigorific (*hozkailua*) e er armari (*armairua*). Çò que manque, ac apuntam. Quauqui productes tipics:
+Abans de gésser, guardam era gelèra (*hozkailua*) e er armari (*armairua*). Çò que manque, ac apuntam. Quauqui productes tipics:
 
 | Categoria | Productes |
 |---|---|
@@ -90,12 +90,12 @@ Abantes de sortir, guardam eth frigorific (*hozkailua*) e er armari (*armairua*)
 | **Frutak** (frutes) | sagarra, banana, laranja, mahatsa, marrubia |
 | **Haragia** (carn) | oilaskoa, txuleta, urdaiazpikoa, txorizoa |
 | **Arraina** (peish) | legatza, antxoak, izokina, bakailaoa |
-| **Esnekiak** (lactics) | esnea, gazta, jogurta, gurina |
+| **Esnekiak** (lactis) | esnea, gazta, jogurta, gurina |
 | **Bestelakoak** (auti) | ogia, arrautzak, olioa, ozpina, gatza |
 
 ## Demanar se i a quauquarren (damb `-(r)ik`)
 
-Entà demanar se ua botiga a un producte, utilize eth **partitiu `-(r)ik`**:
+Entà demanar se ua botiga a un producte, utiliza eth **partitiu `-(r)ik`**:
 
 - *Ogi**rik** baduzu?* — As pan?
 - *Sagar**rik** ba al duzue?* — Auetz pomes?
@@ -104,7 +104,7 @@ Entà demanar se ua botiga a un producte, utilize eth **partitiu `-(r)ik`**:
 E entà díder que NON i a:
 
 - *Ez dago ogi**rik**.* — Non i a pan.
-- *Ez daukat sagar**rik**.* — Non èi pomes.
+- *Ez daukat sagar**rik**.* — Non è pomes.
 
 > Eth partitiu `-(r)ik` s'utilize damb causes indefinides en qüestions e en negacions; en afirmar se torne ar article (*Esnea behar dugu* — "auem besonh de lèit"). Era forma deth producte va sense article (*ogi**rik***, non *ogiarik*).
 
@@ -114,7 +114,7 @@ Ua conversacion tipica en tot planificar:
 
 > — *Non erosiko dugu ogia?* — On cromparam eth pan?
 >
-> — *Okindegian, jakina!* — En forn de pan, clar.
+> — *Okindegian, jakina!* — En horn de pan, clar.
 >
 > — *Eta arraina?* — E eth peish?
 >

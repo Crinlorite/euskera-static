@@ -84,12 +84,12 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 | Fecha | Fiesta | Aragonés breu |
 |---|---|---|
 | 23 de chunio | *San Joan sua* | Foguera de Sant Chuan |
-| 31 d'aviento | *Urtezahar* | Nit de Cabo d'anyo |
+| 31 d'aviento | *Urtezahar* | Nueit de Cabo d'anyo |
 | 24 d'aviento | *Olentzero* | Personache carbonero que porta regalos |
 | Febrero / marzo | *Inauteriak / Aratusteak* | Carnavals |
 | 4 de febrero (vispra) | *Santa Agata* (popular: *Santa Ageda*) | Cantos tradicionals por as casas |
 | Cada dos anyos | *Korrika* | Corredura popular a favor d'o basco |
-| Agosto | *Aste Nagusia* | Semana Gran de Bilbao |
+| Agosto | *Aste Nagusia* | Semana Gran de Bilbau |
 | Local (cada lugar) | *Herriko jaiak* | Fiestas d'o lugar |
 
 ## Vocabulario de fiestas
@@ -148,7 +148,7 @@ La comparanza cultural pasa por istas dos parolas:
 | Ni en X ni en Y | *Ez X (NON), ez Y (NON)* |
 | No solo X, tamién Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A foguera de Sant Chuan se celebra tanto en Donostia como en Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — A foguera de Sant Chuan se celebra tanto en Donostia como en Bilbau.
 >
 > *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika* se celebra tanto en Hegoalde como en Iparralde.
 
@@ -184,4 +184,4 @@ Estructura útil:
 | Ye pareixiu a | *X (NOREN) antzekoa da* |
 | Ye muito diferent | *Oso ezberdina da* |
 
-> **Nota cultural:** as fiestas bascas son un d'os temas A2 mas recurrents en examens oficials y conversacions reals. Compón una **descripción d'a tuya propia fiesta favorita** en cinco frases: cuan, an, qué se fa, qué te fa goyo y compara-la con una atra. Ye un exercicio integrador perfecto.
+> **Nota cultural:** as fiestas bascas son un d'os temas A2 más recurrents en examens oficials y conversacions reyals. Compón una **descripción d'a tuya propia fiesta favorita** en cinco frases: cuan, an, qué se fa, qué te fa goyo y compara-la con una atra. Ye un exercicio integrador perfecto.

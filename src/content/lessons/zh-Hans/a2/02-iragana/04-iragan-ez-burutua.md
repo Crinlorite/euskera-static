@@ -81,8 +81,8 @@ exercises:
 
 巴斯克语的**未完成过去时** (*iragan ez-burutua*) 大致对应于中文的“（以前）常吃 / 住 / 去 / 工作”。它用于描述：
 
-- **过去的习惯**（你通常做的事情）。
-- **描述**（它是什么样的，你住在哪里，你拥有什么）。
+- **过去的习惯**（你以前通常做的事情）。
+- **描述**（它当时是什么样的，你当时住在哪里，你当时拥有什么）。
 - **进行中的动作**，作为另一个特定动作的背景。
 
 ## 公式
@@ -111,7 +111,7 @@ exercises:
 | zuek | *joaten* **zineten** | 你们过去常去 |
 | haiek | *joaten* **ziren** | 他们过去常去 |
 
-> *Garai hartan Donostian **bizi nintzen**.* — 那个时候我住在圣塞瓦斯蒂安。
+> *Garai hartan Donostian **bizi nintzen**.* — 那个时候我住在多诺斯蒂亚。
 >
 > 注意：*bizi* 不用 *-tzen*（*bizi naiz* → *bizi nintzen*，那时住着），而“是”只是 *nintzen*（*irakasle nintzen*，那时是老师）。
 
@@ -126,7 +126,7 @@ exercises:
 | zuek | *egiten* **zenuten** | 你们过去常做（它） |
 | haiek | *egiten* **zuten** | 他们过去常做（它） |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — 父亲每个星期天都会准备一顿特别的晚餐。
+> *Aitak afari berezia **prestatzen zuen** igandero.* — 那时父亲每个星期天都会准备一顿特别的晚餐。
 
 ## Burutua vs ez-burutua：关键区别
 
@@ -177,7 +177,7 @@ exercises:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — 昨天我去了 Irati 家，喝了杯咖啡，十二点回来了。
 >
-> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前我每周都去 Irati 家。我们在那里喝咖啡，聊了很久。
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — 以前我每周都去 Irati 家。我们在那里喝咖啡，聊很久。
 >
 > **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — 昨天，我们正在喝咖啡的时候，电话响了。
 
@@ -187,4 +187,4 @@ exercises:
 2. **不要处处都加 *ari***：在巴斯克语中，未完成过去时已经涵盖了大部分描述性过去时的用法，无需添加 *ari*。
 3. **助动词**与分词形式 (*partizipio*) 使用的**相同** (*nintzen, nuen*)；唯一改变的是主动词的形式。
 
-> **实用总结**：如果句子回答的是“发生了什么？” → *partizipio + 助动词* (burutua)。如果回答的是“你通常做什么？”或“它是什么样的？” → *-tzen + 过去时助动词* (ez-burutua)。如果回答的是“那一刻你正在做什么？” → *-tzen ari + izan 过去时* (progresiboa)。
+> **实用总结**：如果句子回答的是“发生了什么？” → *partizipio + 助动词* (burutua)。如果回答的是“你以前通常做什么？”或“它以前是什么样的？” → *-tzen + 过去时助动词* (ez-burutua)。如果回答的是“那一刻你正在做什么？” → *-tzen ari + izan 过去时* (progresiboa)。

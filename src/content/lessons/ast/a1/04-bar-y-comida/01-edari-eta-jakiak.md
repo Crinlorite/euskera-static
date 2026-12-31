@@ -119,7 +119,7 @@ El café ye dablemente lo que más vas pidir. Tien delles formes:
 
 ## Comíes básiques nel chigre
 
-Pa acompañar lo que bebes:
+P'acompañar lo que bebes:
 
 | Eusquera | Asturianu |
 |---|---|

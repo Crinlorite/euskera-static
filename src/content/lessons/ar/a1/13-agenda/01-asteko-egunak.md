@@ -102,7 +102,7 @@ exercises:
 |---|---|---|
 | *astelehena* | الاثنين | aste + lehen = "أول يوم في الأسبوع" |
 | *asteartea* | الثلاثاء | aste + arte = "وسط الأسبوع" |
-| *asteazkena* | الأربعاء | aste + azken = "آخر يوم في أسبوع العمل" (تاريخياً) |
+| *asteazkena* | الأربعاء | aste + azken = "آخر يوم في أسبوع العمل" (تاريخيًا) |
 | *osteguna* | الخميس | egun = يوم |
 | *ostirala* | الجمعة | تشترك في الجذر *ortzi/osti-* (سماء) مع *osteguna* |
 | *larunbata* | السبت | larun + bata |
@@ -145,14 +145,14 @@ exercises:
 | *Asteartean euskara klasea dut.* | يوم الثلاثاء لدي درس لغة باسكية. |
 | *Ostiralean parranda egiten dugu.* | يوم الجمعة نخرج للسهر. |
 | *Larunbatean familiaren etxera joango naiz.* | يوم السبت سأذهب إلى منزل العائلة. |
-| *Igandean lasai gelditzen naiz etxean.* | يوم الأحد أبقى هادئاً في المنزل. |
+| *Igandean lasai gelditzen naiz etxean.* | يوم الأحد أبقى هادئًا في المنزل. |
 
 ## Asteburua — عطلة نهاية الأسبوع
 
-`Asteburua` (عطلة نهاية الأسبوع) هي كلمة مفيدة جداً:
+`Asteburua` (عطلة نهاية الأسبوع) هي كلمة مفيدة جدًا:
 
 - *Asteburuan zer egingo duzu?* — ماذا ستفعل في عطلة نهاية الأسبوع؟
 - *Asteburu honetan mendira joango naiz.* — في عطلة نهاية الأسبوع هذه سأذهب إلى الجبل.
 - *Asteburu pasa egitea gustatzen zait.* — أحب القيام برحلات قصيرة في عطلة نهاية الأسبوع.
 
-> **ملاحظة ثقافية:** بجانب *igandea*، سترى غالباً *jaieguna* (يوم عطلة): صيغة *igandeak eta jaiegunak* شائعة في جداول مواعيد الحافلات والمتاجر وإعلانات البلدية.
+> **ملاحظة ثقافية:** بجانب *igandea*، سترى غالبًا *jaieguna* (يوم عطلة): صيغة *igandeak eta jaiegunak* شائعة في جداول مواعيد الحافلات والمتاجر وإعلانات البلدية.

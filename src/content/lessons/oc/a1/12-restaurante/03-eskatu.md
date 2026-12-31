@@ -76,19 +76,19 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimi mès eth peish qu''era carn' }
 ---
 
-Aguesta leccion recuelh es formules entà demanar ena taula: estructurar lehen/bigarren/postrea, díder "entà jo" e mostrar preferéncies.
+Aguesta leçon recuelh es formules entà demanar ena taula: estructurar lehen/bigarren/postrea, díder "entà jo" e mostrar preferéncies.
 
-## Era qüestion deth cambrèr
+## Era qüestion deth crambèr
 
-Eth cambrèr daurirà damb bèra d'aguestes:
+Eth crambèr daurirà damb bèra d'aguestes:
 
 - **Zer nahi duzu(e)?** — Qué voletz?
-- **Zer hartuko duzu(e)?** — Qué anatz a préner?
+- **Zer hartuko duzu(e)?** — Qué vatz a préner?
 - **Pentsatu duzu(e)?** — Ac auetz ja pensat?
 
 ## Estructurar era comanda
 
-Entà organizar çò que demanatz, i a tres marcadors fòrça utils:
+Entà organizar çò que demanes, i a tres marcadors fòrça utils:
 
 | Basc | Aranés |
 |---|---|
@@ -97,27 +97,27 @@ Entà organizar çò que demanatz, i a tres marcadors fòrça utils:
 | *Postrerako...* | De pòstre... |
 | *Edateko...* | Entà béuer... |
 
-Exemple complet:
+Exemple complèt:
 
 > *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
 >
-> Entà començar, ensalada. De dusau, lui. De pòstre, gelat. E entà béuer, vin blanc.
+> Entà començar, enciam. De dusau, merluç. De pòstre, gelat. E entà béuer, vin blanc.
 
 ## Tres manères de demanar
 
 | Estructura | Exemple | Quan |
 |---|---|---|
 | **... hartuko dut** | *Legatza hartuko dut* | jo vau a préner... |
-| **... nahi dut** | *Legatza nahi dut* | jo vòi... |
+| **... nahi dut** | *Legatza nahi dut* | jo voi... |
 | **Niretzat...** | *Niretzat, legatza* | entà jo... |
 
-`Niretzat` ei fòrça util quan un comensau demane per toti: "*Niretzat legatza, eta zuretzat?*" (Entà jo, lui, e entà tu?).
+`Niretzat` ei fòrça util quan un comensau demane per toti: "*Niretzat legatza, eta zuretzat?*" (Entà jo, merluç, e entà tu?).
 
 ## Preferéncies
 
-- **Nahiago dut...** — Estimi mès...
-   - *Nahiago dut arraina haragia baino.* — Estimi mès eth peish qu'era carn.
-- **Ez dut ... nahi.** — Non vòi...
+- **Nahiago dut...** — M'estimi mès...
+   - *Nahiago dut arraina haragia baino.* — M'estimi mès eth peish qu'era carn.
+- **Ez dut ... nahi.** — Non voi...
 - **Ez zait gustatzen.** — Non me shaute.
 - **... gustatzen zait.** — Me shaute...
 
@@ -141,4 +141,4 @@ Exemple complet:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Nòta culturau:** en restaurants petits ei fòrça frequent qu'un comensau demane per tot eth grop (*Niretzat legatza eta beretzat haragia* — entà jo lui e entà eth/era carn). Per açò *niretzat / zuretzat / beretzat* son paraules fòrça utiles dès eth prumèr dia.
+> **Nòta culturau:** en restaurants petits ei fòrça freqüent qu'un comensau demane per tot eth grop (*Niretzat legatza eta beretzat haragia* — entà jo merluç e entà eth/era carn). Per açò *niretzat / zuretzat / beretzat* son paraules fòrça utiles des deth prumèr dia.

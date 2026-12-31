@@ -173,7 +173,7 @@ Pasos típicos e vocabulario:
 
 ## Oracións de relativo con -**(e)n**
 
-Para describir o teu traballo en termos máis complexos, convénche usar a **relativa**:
+Para describir o teu traballo en termos máis complexos, convenche usar a **relativa**:
 
 > **verbo conxugado + -(e)n + substantivo**
 

@@ -92,7 +92,7 @@ exercises:
   explanation: '„On” înseamnă „bun” și apare în multe saluturi: „egun on”, „eguerdi on”, „arratsalde on”.'
 ---
 
-În limba bască, saluturile se schimbă în funcție de momentul zilei. Formula universală și cea mai comună este **Kaixo**, care se folosește la orice oră cu aproape oricine — la fel ca „salut” în română. **Hepa** sau **Aupa** sunt alternative și mai informale, mai ales între tineri și prieteni.
+În limba bască, saluturile se schimbă în funcție de momentul zilei. Formula universală și cea mai comună este **Kaixo**, care se folosește la orice oră cu aproape oricine — cam ca „salut” în română. **Hepa** sau **Aupa** sunt alternative și mai informale, mai ales între tineri și prieteni.
 
 ## Saluturi în funcție de momentul zilei
 

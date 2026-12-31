@@ -97,19 +97,19 @@ Pa munches órdenes cotidianes, el verbu apaez na so forma de participiu ensin a
 | Toma | *Hartu* |
 | Siéntate | *Eseri* |
 | Llevántate | *Jaiki* |
-| Escribe | *Idatzi* |
-| Llee | *Irakurri* |
+| Escribi | *Idatzi* |
+| Llei | *Irakurri* |
 | Escucha | *Entzun* |
-| Repite | *Errepikatu* |
+| Repiti | *Errepikatu* |
 | Espera | *Itxoin* |
 | Zarra la puerta | *Itxi atea* |
-| Abre la ventana | *Ireki leihoa* |
+| Abri la ventana | *Ireki leihoa* |
 
 > Esta ye la **forma más usada** na clase, na cai y n'instrucciones escrites. Sirve tanto pa *zu* como pa *zuek*.
 
 ## Formes sintétiques (trinkoak): *zatoz*, *zoaz*
 
-Dellos verbos mui frecuentes tienen formes sintétiques específiques pal imperativu. Estes son les que convien memorizar:
+Dellos verbos mui frecuentes tienen formes sintétiques específiques pal imperativu. Estes son les que convién memorizar:
 
 | Verbu | Tu (zu) | Vós (zuek) |
 |---|---|---|
@@ -124,18 +124,18 @@ Dellos verbos mui frecuentes tienen formes sintétiques específiques pal impera
 
 ## Imperativu NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Cuando das una orde con doble oxetu ("dame esto", "diz-y aquello"), l'eusquera tien formes compactes mui útiles:
+Cuando das una orde con doble oxetu ("dame esto", "di-y aquello"), l'eusquera tien formes compactes mui útiles:
 
 | Asturianu | Eusquera |
 |---|---|
 | Dame | *Emadazu* / *Eman iezadazu* |
 | Dime | *Esadazu* / *Esan iezadazu* |
 | Da-y | *Emaiozu* / *Eman iezaiozu* |
-| Diz-y | *Esaiozu* / *Esan iezaiozu* |
+| Di-y | *Esaiozu* / *Esan iezaiozu* |
 | Danos | *Emaguzu* |
 | Daime | *Emadazue* |
 
-Estes formes son llargues d'aprender; n'A2 val con **emadazu / esadazu / emaiozu / esaiozu** y entender que vienen del verbu *eman* / *esan*.
+Estes formes son llargues de deprender; n'A2 val con **emadazu / esadazu / emaiozu / esaiozu** y entender que vienen del verbu *eman* / *esan*.
 
 ## "Por favor" y suavizadores
 

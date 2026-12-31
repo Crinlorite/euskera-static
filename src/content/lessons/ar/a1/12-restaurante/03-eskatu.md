@@ -88,7 +88,7 @@ exercises:
 
 ## تنظيم الطلب
 
-لتنظيم طلبك، هناك ثلاث عبارات مفيدة جداً:
+لتنظيم طلبك، هناك ثلاث عبارات مفيدة جدًا:
 
 | الباسكية | العربية |
 |---|---|
@@ -111,7 +111,7 @@ exercises:
 | **... nahi dut** | *Legatza nahi dut* | أريد... |
 | **Niretzat...** | *Niretzat, legatza* | لي... |
 
-كلمة `Niretzat` مفيدة جداً عندما يطلب أحد الجالسين للجميع: «*Niretzat legatza, eta zuretzat?*» (لي، سمك النازلي، ولك؟).
+كلمة `Niretzat` مفيدة جدًا عندما يطلب أحد الجالسين للجميع: «*Niretzat legatza, eta zuretzat?*» (لي، سمك النازلي، ولك؟).
 
 ## التفضيلات
 
@@ -141,4 +141,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **ملاحظة ثقافية:** في المطاعم الصغيرة من الشائع جداً أن يطلب أحد الجالسين لكامل المجموعة (*Niretzat legatza eta beretzat haragia* — لي سمك النازلي وله/لها لحم). لذلك فإنّ *niretzat / zuretzat / beretzat* كلمات مفيدة جداً منذ اليوم الأول.
+> **ملاحظة ثقافية:** في المطاعم الصغيرة من الشائع جدًا أن يطلب أحد الجالسين لكامل المجموعة (*Niretzat legatza eta beretzat haragia* — لي سمك النازلي وله/لها لحم). لذلك فإنّ *niretzat / zuretzat / beretzat* كلمات مفيدة جدًا منذ اليوم الأول.

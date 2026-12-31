@@ -99,7 +99,7 @@ Tancament de la unitat viatgera: la tornada. Perquè un viatge no s'acaba en ate
 >
 > ***Nora joan zineten**?* — On vau anar?
 >
-> ***Zenbat egun** egon zineten?* — Quants dies hi vau ser?
+> ***Zenbat egun** egon zineten?* — Quants dies hi vau estar?
 >
 > ***Zer ikusi zenuten**?* — Què vau veure?
 >

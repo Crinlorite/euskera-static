@@ -80,7 +80,7 @@ A2 ábrete'l mundu del **trabayu** más allá de "soi estudiante / soi profesor"
 
 - Tipos de trabayu y xornaes.
 - Entrevista llaboral.
-- Currículum y esperiencia.
+- Currículu y esperiencia.
 - Facer una **descripción del trabayu** que tienes o quies.
 
 ## Profesiones — repasu ampliáu
@@ -105,7 +105,7 @@ A1 cubría les clásiques (*medikua, ikaslea, irakaslea, sukaldaria*). N'A2 amie
 | Vendedor/a | *saltzailea* |
 | Albañil | *igeltseroa* |
 | Fontaneru/a | *iturgina* |
-| Eletricista | *elektrikaria* |
+| Lletricista | *elektrikaria* |
 
 > **Trucu:** munches profesiones acaben en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixos productivos.
 
@@ -151,7 +151,7 @@ Pasos típicos y vocabulariu:
 | Asturianu | Eusquera |
 |---|---|
 | Ufierta d'emplegu | *lan-eskaintza* |
-| Currículum / CV | *curriculuma* |
+| Currículu / CV | *curriculuma* |
 | Carta de presentación | *aurkezpen-gutuna* |
 | Entrevista de trabayu | *lan-elkarrizketa* |
 | Esperiencia | *esperientzia* |
@@ -164,16 +164,16 @@ Pasos típicos y vocabulariu:
 
 | Asturianu | Eusquera |
 |---|---|
-| Cuéntame daqué de ti | *Konta iezadazu zerbait zuri buruz* |
+| Cúntame daqué de ti | *Konta iezadazu zerbait zuri buruz* |
 | ¿Por qué quies esti puestu? | *Zergatik nahi duzu lanpostu hau?* |
 | ¿Qué esperiencia tienes? | *Zer esperientzia daukazu?* |
 | Falo eusquera, castellán ya inglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Toi disponible dende xunu | *Ekainetik aurrera lanean hasteko moduan nago* |
-| ¿Qué **soldata** quies? | *Zer **soldata** nahi duzu?* |
+| ¿Qué **sueldu** quies? | *Zer **soldata** nahi duzu?* |
 
 ## Oraciones de relativu con -**(e)n**
 
-Pa describir el to trabayu en términos más complexos, conviente usar la **relativa**:
+Pa describir el to trabayu en términos más complexos, conviénte usar la **relativa**:
 
 > **verbu conxugáu + -(e)n + sustantivu**
 
@@ -205,4 +205,4 @@ Pa describir el to trabayu en términos más complexos, conviente usar la **rela
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Nota cultural:** n'Euskal Herria munches ufiertes d'emplegu públicu (Osakidetza, Eusko Jaurlaritza, conceyos) puntúen la conocencia del eusquera con un sistema de **"perfiles"** (PL1, PL2, PL3, PL4). Aprender eusquera nun ye solo cultural: pa munchos puestos públicos ye competitivu.
+> **Nota cultural:** n'Euskal Herria munches ufiertes d'emplegu públicu (Osakidetza, Eusko Jaurlaritza, conceyos) puntúen la conocencia del eusquera con un sistema de **"perfiles"** (PL1, PL2, PL3, PL4). Deprender eusquera nun ye solo cultural: pa munchos puestos públicos ye competitivo.

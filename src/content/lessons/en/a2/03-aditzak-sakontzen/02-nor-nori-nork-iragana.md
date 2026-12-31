@@ -177,4 +177,4 @@ An A2 narrative mixes the three patterns:
 2. **Negation uses *ez* before the verb**: *Ez nion ezer esan* (I didn't tell him/her anything). To say "no" or "not any", *-rik* appears: *Ez nion liburu**rik** eman*.
 3. **To speak at an A2 level**, you just need **nion, zion, zidan, nizun**. The other forms can be recognized when reading.
 
-> **Pedagogical note:** the NOR-NORI-NORK past tense table is dense, but its payoff is huge: it opens up narration with three arguments, which is very common in any story. If you memorize just one model verb (for example *eman*), the other forms are copied from it.
+> **Teaching note:** the NOR-NORI-NORK past tense table is dense, but its payoff is huge: it opens up narration with three arguments, which is very common in any story. If you memorize just one model verb (for example *eman*), the other forms are copied from it.

@@ -126,7 +126,7 @@ Il suffisso **`-(e)an`** ("in") lo conosci già dall'unità sul quartiere e sull
 | taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (ufficio) | *bulego**an** lan egiten du* |
 | denda (negozio) | *denda**n** lan egiten du* |
-| euskaltegia (accademia di basco) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (scuola di basco) | *euskaltegi**an** lan egiten du* |
 | etxean (a casa) | *etxean lan egiten du* |
 
 > Ricorda: se la parola finisce in `-a` organica (tabern**a**), si mantiene → *tabernan*. Se finisce in consonante (hotel), si intercala `-e-` → *hotelean*.

@@ -105,19 +105,19 @@ exercises:
     es: Eth sopar lo convidi jo
 ---
 
-Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès concrèt: **convidar, prepausar plans, quedar e respóner** — que òc, que non, qu'un aute dia. Aguesta leccion ei pur muscle de conversacion.
+Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès concrèt: **convidar, prepausar plans, quedar e respóner** — que òc, que non, qu'un aute dia. Aguesta leçon ei pur muscle de conversacion.
 
 ## Convidar e prepausar
 
 | Aranés | Basc |
 |---|---|
 | Vòs sopar damb jo? | *Nirekin afaldu **nahi duzu**?* |
-| Perqué non anam ath cinèma? | ***Zergatik ez** goaz zinemara?* |
+| Perqué non vam ath cinèma? | ***Zergatik ez** goaz zinemara?* |
 | Te ven de gust un cafè? | *Kafe bat **hartuko dugu**?* |
 | Te convidi | ***Gonbidatzen zaitut*** |
-| Convidi jo (pague jo) | ***Nire kontu*** |
+| Convidi jo (pagui jo) | ***Nire kontu*** |
 
-> **Truc:** era prepausa mès naturau entre amics ei simplament eth futur en interrogacion: *Kafe bat hartuko dugu?* (mos prenem un cafè?), *Mendira joango gara larunbatean?* (anam ara montanha eth dissabte?).
+> **Truc:** era prepausa mès naturau entre amics ei simplament eth futur en interrogacion: *Kafe bat hartuko dugu?* (mos prenem un cafè?), *Mendira joango gara larunbatean?* (vam tara montanha eth dissabte?).
 
 ## Quedar: a on e quan
 
@@ -129,7 +129,7 @@ Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès 
 | As ueit ena plaça | *Zortzietan plazan* |
 | T'estarè esperant | *Zure **zain egongo naiz*** |
 
-*Geratu* e *gelditu* son intercambiables ací; sentiràs es dues segontes era zòna.
+*Geratu* e *gelditu* son intercambiables ací; senteràs es dues segontes era zòna.
 
 ## Acceptar
 
@@ -139,7 +139,7 @@ Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès 
 >
 > ***Ados.*** — D'acòrd.
 >
-> *Bai, noski. **Han egongo naiz**.* — Òc, segur. Alà serè.
+> *Bai, noski. **Han egongo naiz**.* — Òc, segur. Aquiu delà serè.
 
 ## Refusar (damb estil)
 
@@ -149,9 +149,9 @@ Saber eth futur ei fòrça ben, mès era vida sociau demane quauquarren de mès 
 >
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gràcies, mès è un aute plan.
 
-> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*poteoa*): anar de bar en bar en tot préner *potes* damb era còla. Se te diden *«Poteoa egingo dugu?»*, ja sabs acceptar: *Primeran!*
+> **Nòta culturau:** en Euskal Herria eth plan sociau per excelléncia ei eth ***poteo*** (*poteoa*): anar de bar en bar en tot préner *potes* damb era còlha. Se te diden *«Poteoa egingo dugu?»*, ja sabes acceptar: *Primeran!*
 
-## Dialòg complet
+## Dialòg complèt
 
 > *— Aizu, Maite! Larunbatean kontzertu bat dago Kafe Antzokian. **Etorri nahi duzu**?*
 >

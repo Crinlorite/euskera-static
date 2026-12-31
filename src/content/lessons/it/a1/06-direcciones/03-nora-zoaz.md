@@ -153,9 +153,9 @@ Per rispondere, aggiungiamo **`-ra`** al luogo di destinazione. Lo schema si ada
 
 > **Mini-trucco:** *non* → *nora* seguono lo stesso schema di *kale-an* → *kale-ra*. Se sai formare *Bilbon* (a Bilbao, stato in luogo), sai già formare *Bilbora* (a Bilbao, moto a luogo): cambia *-n* con *-ra*. Se sai formare *Madrilen*, sai formare *Madrilera*. Attenzione a *Iruñea*: la sua *-a* finale è l'articolo e cade davanti a *-ra*: *Iruñean*, ma *Iruñera*.
 
-## Zertara? — "A cosa?"
+## Zertara? — "A fare cosa?"
 
-Per chiedere **a cosa** vai (con quale obiettivo), si usa **Zertara zoaz?** e si risponde con un verbo + suffisso **`-tzera`**:
+Per chiedere **a fare cosa** vai (con quale obiettivo), si usa **Zertara zoaz?** e si risponde con un verbo + suffisso **`-tzera`**:
 
 | Domanda | Risposta |
 |---|---|

@@ -115,7 +115,7 @@ Njàng bu muj ci unite bi — tëj na benn wàll bu mag: futir bi nekk na ci sa 
 
 Ñaari kàddu:
 
-1. **Ci kàddu gu nangu, bérab bi sax na**: ci diggante partisip ak jëf ju taxaw. *Joan ohi naiz* ✓ — mukk *ohi joan naiz*. Ci kàddu gu weddi, dafay topp ci *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (faraluma dem).
+1. **Ci kàddu gu nangu, barab bi sax na**: ci diggante partisip ak jëf ju taxaw. *Joan ohi naiz* ✓ — mukk *ohi joan naiz*. Ci kàddu gu weddi, dafay topp ci *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (faraluma dem).
 2. Ak **jëf ju taxaw ci pase** nga am "faraloon": *joan ohi nintzen* (faraloon naa dem). Moroom la ak pase bu jeexul bi nga xam (*joaten nintzen*) — *ohi* dafay dëggal aada bi.
 
 > **Bu amul "ohi"?** Prezan bu faral (*joaten naiz*) wax na aada. *Ohi* yokk bu rafet la, bu téere ak bu egzame. Jëfandikoo ko bu nga bëgg wax bu yaru: *Igandeetan hondartzara joan ohi gara.*
@@ -138,7 +138,7 @@ Njàng bu muj ci unite bi — tëj na benn wàll bu mag: futir bi nekk na ci sa 
 |---|---|---|
 | Damay dem (aada) | *joaten naiz* / *joan ohi naiz* | prezan bu faral |
 | Maa ngi dem | *joaten ari naiz* | prezan bu dox |
-| Dem naa (téy) | *joan naiz* | pase bu jege |
+| Dem naa (tey) | *joan naiz* | pase bu jege |
 | Dem naa (benn bés) | *joan nintzen* | pase bu benn |
 | Daan naa dem / faraloon naa dem | *joaten nintzen* / *joan ohi nintzen* | pase bu faral |
 | Dinaa dem | ***joango naiz*** | **futir** |

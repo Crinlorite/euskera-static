@@ -141,7 +141,7 @@ For regular frequency:
 
 | Basque | English |
 |---|---|
-| *Astelehenean kiroldegira noa.* | On Monday I go to the sports centre. |
+| *Astelehenean kiroldegira noa.* | On Monday I go to the sports center. |
 | *Asteartean euskara klasea dut.* | On Tuesday I have Basque class. |
 | *Ostiralean parranda egiten dugu.* | On Friday we go out. |
 | *Larunbatean familiaren etxera joango naiz.* | On Saturday I will go to my family's house. |

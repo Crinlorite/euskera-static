@@ -88,7 +88,7 @@ W języku baskijskim istnieją trzy poziomy bliskości z trzema zaimkami wskazuj
 | Zaimek wskazujący | Odległość | Polski |
 |---|---|---|
 | **hau** | blisko mnie | ten, ta |
-| **hori** | blisko ciebie | tamten, tamta |
+| **hori** | blisko ciebie | ten, ta (blisko ciebie) |
 | **hura** | daleko od nas obojga | tamten, tamta (daleko) |
 
 A oto ich liczby mnogie:
@@ -96,10 +96,10 @@ A oto ich liczby mnogie:
 | Liczba mnoga | Polski |
 |---|---|
 | **hauek** | ci, te |
-| **horiek** | tamci, tamte |
+| **horiek** | ci, te (blisko ciebie) |
 | **haiek** | tamci, tamte (daleko) |
 
-## Przedstawianie kogoś za pomocą "Hau ... da"
+## Przedstawianie kogoś za pomocą „Hau ... da”
 
 Podstawowa formuła to:
 

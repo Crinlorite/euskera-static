@@ -110,9 +110,9 @@ Savoir demander des quantités précises, c'est ce qui fait la différence entre
 | *dozena bat arrautza* | une douzaine d'œufs |
 | *pakete bat makarroi* | un paquet de macaronis |
 | *botila bat ardo* | une bouteille de vin |
-| *lata bat tomate* | une conserve de tomates |
+| *lata bat tomate* | une boîte de tomates |
 
-> **Attention :** le produit s'emploie **sans article** (*sagar*, et non *sagarra*). C'est différent du français et cela s'apprend avec la pratique.
+> **Attention :** le produit s'emploie **sans article** (*sagar*, et non *sagarra*). À la différence du français, il n'y a pas non plus de « de » : cela s'apprend avec la pratique.
 
 ## Le nombre avant, le produit après
 
@@ -144,4 +144,4 @@ Exemples typiques chez le primeur :
 - *Litro bat esne hartuko dut.* — Je vais prendre un litre de lait.
 - *Bi botila ur, mesedez.* — Deux bouteilles d'eau, s'il vous plaît.
 
-> **Note culturelle :** sur les marchés (*azoka*) et les places traditionnelles, on pèse encore tout « à l'œil » : vous demandez *kilo bat sagar* et le vendeur ajuste jusqu'à atteindre le poids exact. Il est courant d'entendre *pixka bat gehiago, mesedez* pendant que la balance monte.
+> **Note culturelle :** sur les marchés (*azoka*) et les places traditionnelles, on pèse encore tout « à l'œil » : tu demandes *kilo bat sagar* et le vendeur ajuste jusqu'à atteindre le poids exact. Il est courant d'entendre *pixka bat gehiago, mesedez* pendant que la balance monte.

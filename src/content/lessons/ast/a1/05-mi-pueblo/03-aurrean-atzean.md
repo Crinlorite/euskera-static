@@ -114,7 +114,7 @@ Una vegada sabes dicir "ta en X", el siguiente pasu ye dicir **ónde exautamente
 | *azpian* | debaxo |
 | *artean* | ente |
 | *ezkerrean* | a la esquierda |
-| *eskuinean* | a la drecha |
+| *eskuinean* | a la derecha |
 | *barruan* | dientro |
 | *kanpoan* | fuera |
 | *erdian* | nel mediu, nel centru |
@@ -153,7 +153,7 @@ Pa señalar de forma rápida hai tres alverbios — son **tres distancies**, les
 | *hor* | ehí | cerca del oyente |
 | *han* | ellí | lloñe de los dos |
 
-> Estos tres alverbios correspuéndense colos demostrativos *hau / hori / hura* y coles sos formes llocatives llargues *honetan / horretan / hartan* ("nesti / nesi / n'aquel").
+> Estos tres alverbios correspuéndense colos demostrativos *hau / hori / hura* y coles sos formes llocatives llargues *honetan / horretan / hartan* ("nesti / nesi / naquel").
 
 Exemplos rápidos:
 

@@ -95,7 +95,7 @@ exercises:
 - *Iragan burutua* (الدرسان 1 و 2): حدث محدد.
 - *Iragan ez-burutua* (الدرس 4): عادة أو وصف.
 - الأفعال التركيبية في الماضي (الدرس 3): تصف مشاهد جارية.
-- علامات الزمن الماضي (*atzo*, *joan den astean*, *duela*...).
+- علامات الزمن الماضي (*atzo*، *joan den astean*، *duela*...).
 
 الآن ستتعلم كيفية **ربطها معًا**.
 
@@ -117,7 +117,7 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| أولاً / في البداية | *Lehenengo* / *Hasieran* |
+| أولًا / في البداية | *Lehenengo* / *Hasieran* |
 | بعد ذلك | *Ondoren* |
 | ثم | *Gero* |
 | بعدها | *Ondoren* |
@@ -142,7 +142,7 @@ exercises:
 | تزوجنا في عام 2015 | *2015ean **ezkondu ginen*** |
 | أنجبنا ابنة | *Alaba bat **izan genuen*** |
 | غيرت عملي | *Lana **aldatu nuen*** |
-| عدنا إلى *Bilbao* | *Bilbora **itzuli ginen*** |
+| عدنا إلى بلباو | *Bilbora **itzuli ginen*** |
 
 ## علامات السيرة الذاتية
 
@@ -175,7 +175,7 @@ exercises:
 1. **الإطار الزمني**: ابدأ بعلامة زمنية (*Duela X urte... / X-(e)an...*).
 2. **المشهد**: صف كل شيء في الماضي الناقص (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **الأحداث الرئيسية**: اربط نقاط القصة باستخدام *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **أدوات الربط**: استخدم كلمات مثل *lehenengo, gero, ondoren, bitartean, azkenean* لجعل السرد سلساً.
+4. **أدوات الربط**: استخدم كلمات مثل *lehenengo, gero, ondoren, bitartean, azkenean* لجعل السرد سلسًا.
 5. **الخاتمة**: اختم في الزمن الحاضر للربط بالوقت الحالي (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## أسئلة لمقابلة شخص ما
@@ -184,8 +184,8 @@ exercises:
 |---|---|
 | أين ولدت؟ | *Non jaio zinen?* |
 | متى بدأت العمل؟ | *Noiz hasi zinen lanean?* |
-| ماذا كنت تفعل عندما كنت صغيراً؟ | *Zer egiten zenuen txikitan?* |
-| من تعرفت عليه أولاً، *Lander* أم *Anboto*؟ | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
+| ماذا كنت تفعل عندما كنت صغيرًا؟ | *Zer egiten zenuen txikitan?* |
+| من تعرفت عليه أولًا، *Lander* أم *Anboto*؟ | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | كيف كانت بلدتك؟ | *Nolakoa zen zure herria?* |
 | لماذا انتقلت من منزلك؟ | *Zergatik aldatu zinen etxez?* |
 

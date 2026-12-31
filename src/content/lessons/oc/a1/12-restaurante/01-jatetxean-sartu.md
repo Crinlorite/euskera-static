@@ -91,22 +91,22 @@ exercises:
 
 Eth prumèr pas en anar a un restaurant: entrar, saludar, demanar taula o confirmar era resèrva. Ací as es formules basiques.
 
-## Tipes de lòc a on manjar
+## Tipes de lòc a on minjar
 
 | Basc | Aranés |
 |---|---|
 | *jatetxea* | restaurant |
-| *erretegia* | grasilha / rostidor |
-| *sagardotegia* | sidreria |
+| *erretegia* | gresilha / rostidor |
+| *sagardotegia* | cidreria |
 | *taberna* | bar |
 | *pizzeria* | pizzeria |
-| *hanburgeseria* | amburgueseria |
+| *hanburgeseria* | amborgeseria |
 | *elkartea* | societat gastronomica |
 
 ## Personatges dera scèna
 
 - **Bezeroa** — eth client
-- **Zerbitzaria** — eth/era cambrèr/a
+- **Zerbitzaria** — eth/era crambèr/a
 - **Mahaia** — era taula
 
 ## Arribar sense resèrva
@@ -119,17 +119,17 @@ Frases utiles:
 
 - **Mahai bat, mesedez.** — Ua taula, se vos platz.
 - **Bi lagunentzat / lau lagunentzat.** — Entà dues / quate persones.
-- **Eserlekurik baduzue?** — Avetz lòc?
+- **Eserlekurik baduzue?** — Auetz lòc?
 
 ## Hèr ua resèrva
 
-Per telefòn o presenciaument, i a un guion quasi fix:
+Per telefon o presenciaument, i a un guion quasi fix:
 
 > — *Egun on! "Kutixi" jatetxea al da?* — Ei eth restaurant "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Òc. Qué desiratz?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* — Vòi hèr ua resèrva, entara net de deman.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Voi hèr ua resèrva, entara net de deman.
 >
 > — *Zenbat lagunentzat?* — Entà quantes persones?
 >
@@ -143,11 +143,11 @@ Per telefòn o presenciaument, i a un guion quasi fix:
 >
 > — *Mikelen izenean.* — A nòm de Mikel.
 
-## Frases que sentiràs
+## Frases que senteràs
 
 - **Itxaron pixka bat, mesedez.** — Esperatz un shinhau, se vos platz.
 - **Jarraitu mesedez.** — Seguitz, se vos platz (en tot senhalar era taula).
-- **Hemen daukazue.** — Ací ac avetz.
+- **Hemen daukazue.** — Ací ac auetz.
 - **Karta nahi duzue?** — Voletz era carta?
 
-> **Nòta culturau:** es **elkarteak** o societats gastronomiques son espacis tipics d'Euskal Herria a on eth menjar lo prepare e netege eth madeish grop de sòcis. Non foncionen coma restaurants publics, mès que conven saber qu'existen pr'amor que sentiràs eth mot fòrça soent.
+> **Nòta culturau:** es **elkarteak** o societats gastronomiques son espacis tipics d'Euskal Herria a on eth minjar lo prepare e netege eth madeish grop de sòcis. Non foncionen coma restaurants publics, mès conven saber qu'existen pr'amor que senteràs eth mot fòrça soent.

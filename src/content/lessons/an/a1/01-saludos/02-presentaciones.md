@@ -54,7 +54,7 @@ exercises:
   - { eu: 'Ni ere ondo', es: 'Yo tamién bien' }
 ---
 
-Pa presentar-te en basco basta con una fórmula muito simple: **Ni** (yo) + o tuyo nombre + **naiz** (soi).
+Pa presentar-te en basco basta con una formula muito simple: **Ni** (yo) + o tuyo nombre + **naiz** (soi).
 
 ## O patrón
 
@@ -64,7 +64,7 @@ Pa presentar-te en basco basta con una fórmula muito simple: **Ni** (yo) + o tu
 | *Ni Maialen naiz.* | Soi Maialen. |
 | *Ni Hodei naiz.* | Soi Hodei. |
 
-O verbo **izan** ("ser/estar") cambia seguntes la persona. Por agora memoriza nomás tres formas:
+O verbo **izan** ("ser/estar") cambea seguntes a persona. Por agora memoriza nomás tres formas:
 
 - *Ni* + **naiz** → yo soi
 - *Zu* + **zara** → tu yes

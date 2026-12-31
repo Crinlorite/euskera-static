@@ -97,21 +97,21 @@ exercises:
     es: lèd
 ---
 
-Quan vòs descríuer coma ei ua persona o ua causa de manèra **establa** (fisicament, en generau), en basc utilizam era qüestion **Nolakoa da?** ("coma ei?") e responem damb eth vèrb **izan** + un adjectiu damb era marca `-a` finau.
+Quan vòs descríuer com ei ua persona o ua causa de manèra **establa** (fisicament, en generau), en basc utilizam era qüestion **Nolakoa da?** ("com ei?") e responem damb eth vèrb **izan** + un adjectiu damb era marca `-a` finau.
 
 ## Era qüestion
 
 | Basc | Aranés |
 |---|---|
-| *Nolakoa zara?* | Coma ès? (a "tu") |
-| *Nolakoa da?* | Coma ei? (a "eth/era") |
-| *Nolakoak dira?* | Coma son? (a "eri/eres") |
+| *Nolakoa zara?* | Com ès? (a "tu") |
+| *Nolakoa da?* | Com ei? (a "eth/era") |
+| *Nolakoak dira?* | Com son? (a "eri/eres") |
 
-> **Nolakoa** = coma? (en sentit de qualitat). Non confongues damb **nola** ("coma" en estat: *nola dago?* = coma està?). Era diferéncia damb *egon* l'as a veir ena leccion 4.
+> **Nolakoa** = com? (en sentit de qualitat). Non confones damb **nola** ("com" en estat: *nola dago?* = com està?). Era diferéncia damb *egon* l'as a veir ena leçon 4.
 
 ## Era estructura: subjècte + adjectiu + izan
 
-Er esquema ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
+Er esquèma ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
 
 - *Ni **altua** naiz.* — Jo sò naut/nauta.
 - *Zu **txikia** zara.* — Tu ès petit/petita.
@@ -129,20 +129,20 @@ Er esquema ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
 | *handia* | gran | *txikia* (petit/a) |
 | *lodia* | gras/sa | *argala* (prim/a) |
 | *gaztea* | joen/a | *zaharra* / *heldua* (gran) |
-| *polita* | polit/a | *itsusia* (lèd/a) |
+| *polita* | polit/polida | *itsusia* (lèg/lèja) |
 | *ederra* | beròi/a | — |
 | *dotorea* | elegant/a | — |
 
 ## Exemples en us
 
-- *Nire ama altua eta argala da.* — Ma maire ei nauta e prima.
+- *Nire ama altua eta argala da.* — Ma mair ei nauta e prima.
 - *Mikelen anaia gaztea da, baina ni heldua naiz.* — Eth frair de Mikel ei joen, mès jo sò gran.
-- *Etxe hau handia da; nire etxea txikia da.* — Aguesta casa ei grana; ma casa ei petita.
+- *Etxe hau handia da; nire etxea txikia da.* — Aguesta casa ei grana; era mia casa ei petita.
 
 ## Negacion e intensitat
 
 - **Ni ez naiz altua.** — Non sò nauta.
-- **Hura oso polita da.** — Eth/era ei fòrça polit/a. (*oso* = fòrça)
+- **Hura oso polita da.** — Eth/era ei fòrça polit/polida. (*oso* = fòrça)
 - **Ez naiz oso lodia.** — Non sò fòrça grassa.
 
-> Entà graduar era intensitat utilize **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("sò pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vedes damb *izan*.
+> Entà graduar era intensitat utiliza **oso** (fòrça) o **nahiko** (pro): *nahiko altua naiz* ("sò pro nauta"). Entà negar metes **ez** deuant deth vèrb, coma ja vederes damb *izan*.

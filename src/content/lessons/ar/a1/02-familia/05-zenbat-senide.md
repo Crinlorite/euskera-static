@@ -106,7 +106,7 @@ exercises:
 ## عبارات شائعة في التعريف بالنفس
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — لدي عائلة كبيرة: أخوان وأخت واحدة.
-- *Seme bakarra / alaba bakarra naiz.* — أنا الابن الوحيد.
+- *Seme bakarra / alaba bakarra naiz.* — أنا الابن الوحيد / الابنة الوحيدة.
 - *Zure familia handia da?* — هل عائلتك كبيرة؟
 
 ## العمر

@@ -97,7 +97,7 @@ Compara present vs imperfecto:
 | *Filmak ikusten ditut* (veigo) | *Filmak ikusten **nituen*** (veyeba) |
 | *Egunero joaten naiz* (voi) | *Egunero **joaten nintzen*** (diba) |
 
-> O verbo principal va en a suya forma **habitual** (-tzen / -ten — a mesma de l'A1) y l'auxiliar va en **pasau** (as formas d'a lección 1 y 2).
+> O verbo prencipal va en a suya forma **habitual** (-tzen / -ten — a mesma de l'A1) y l'auxiliar va en **pasau** (as formas d'a lección 1 y 2).
 
 ## Conchugación con auxiliar NOR (intransitivos)
 
@@ -106,13 +106,13 @@ Compara present vs imperfecto:
 | ni | *joaten* **nintzen** | yo diba |
 | zu | *joaten* **zinen** | tu dibas |
 | hura | *joaten* **zen** | diba |
-| gu | *joaten* **ginen** | dibanos |
+| gu | *joaten* **ginen** | díbanos |
 | zuek | *joaten* **zineten** | dibaz |
 | haiek | *joaten* **ziren** | diban |
 
-> *Garai hartan Donostian **bizi nintzen**.* — En ixos tiempos viviba en Sant Sabastián.
+> *Garai hartan Donostian **bizi nintzen**.* — En ixos tiempos viviba en Donostia.
 >
-> Cuenta: *bizi* se fa servir sin *-tzen* (*bizi naiz* → *bizi nintzen*, viviba), y "yera" ye simplament *nintzen* (*irakasle nintzen*, yera profesor).
+> Cuenta: *bizi* se fa servir sin *-tzen* (*bizi naiz* → *bizi nintzen*, viviba), y "yera" ye simplement *nintzen* (*irakasle nintzen*, yera profesor).
 
 ## Conchugación con auxiliar NOR-NORK (transitivos)
 
@@ -121,7 +121,7 @@ Compara present vs imperfecto:
 | nik | *egiten* **nuen** | yo lo feba |
 | zuk | *egiten* **zenuen** | tu lo febas |
 | hark | *egiten* **zuen** | él/ella lo feba |
-| guk | *egiten* **genuen** | lo febanos |
+| guk | *egiten* **genuen** | lo fébanos |
 | zuek | *egiten* **zenuten** | lo febaz |
 | haiek | *egiten* **zuten** | lo feban |
 
@@ -152,7 +152,7 @@ Pa decir "estaba fendo" usas a perifrasis con **ari**:
 | Aragonés | Basco |
 |---|---|
 | Estaba minchando | *Jaten **ari nintzen*** |
-| Estabanos treballando | *Lanean **ari ginen*** |
+| Estábanos treballando | *Lanean **ari ginen*** |
 | Estaba plevendo | *Euria **ari zuen*** |
 | Qué estabas fendo? | *Zer **ari zinen** egiten?* |
 
@@ -176,14 +176,14 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 
 > **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Ahiere fui ta casa d'Irati, prenié un café y torné a as doce.
 >
-> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes diba ta casa d'Irati cada semana. Astí prenebanos café y charrabamos largo.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Antes diba ta casa d'Irati cada semana. Astí prenébanos café y charrábanos largo.
 >
-> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ahiere, mientres estabanos prenendo café, sonó o telefono.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Ahiere, mientres estábanos prenendo café, sonó o telefono.
 
 ## Trampas frecuents
 
 1. **Verbo regular + -tzen** funciona cuasi siempre. Cudiau: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Istas se memorizan en l'A1.
-2. **No traduzcas literalment "estaba sendo"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'anyadir *ari*.
-3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambia ye a forma d'o verbo principal.
+2. **No traduzcas literalment "estaba sendo"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'adhibir *ari*.
+3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambea ye a forma d'o verbo prencipal.
 
 > **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué estabas fendo en ixe momento?" → *-tzen ari + izan pasau* (progresiboa).

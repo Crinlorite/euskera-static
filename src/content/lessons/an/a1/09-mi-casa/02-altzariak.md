@@ -106,7 +106,7 @@ exercises:
     es: banyera
 ---
 
-Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** (en plural *altzariak*). Anem a recorrer a casa cambra a cambra.
+Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** (en plural *altzariak*). Imos a recorrer a casa cambra a cambra.
 
 ## Egongelan — En a sala
 
@@ -156,7 +156,7 @@ Cada cambra tien o suyo moblache. A parola cheneral pa "mueble" ye **altzaria** 
 | *eskuoihala* | toballa |
 | *komuneko papera* | papel hichienico |
 
-## Como combinar-lo en una frase
+## Cómo combinar-lo en una frase
 
 Acuerda-te de lo que ya sabes de **ukan** (tener) y aplica-lo:
 
@@ -164,4 +164,4 @@ Acuerda-te de lo que ya sabes de **ukan** (tener) y aplica-lo:
 - *Egongelan bi besaulki ditugu.* — En a sala tenemos dos butacas.
 - *Logelan ez dut posterrik.* — En a cambra no tiengo pósters. *(negación con `-rik`)*
 
-> **Nota:** *garbigailua* (lavadora) y *ontzi-garbigailua* (rentaplatos) comparten a radiz *garbi-* (limpiar). Ye un buen eixemplo de cómo o basco construye parolas composadas muit transparents.
+> **Nota:** *garbigailua* (lavadora) y *ontzi-garbigailua* (rentaplatos) comparten a radiz *garbi-* (limpiar). Ye un buen eixemplo de cómo o basco construye parolas composadas muito transparents.

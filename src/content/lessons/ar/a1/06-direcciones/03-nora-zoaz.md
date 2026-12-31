@@ -134,8 +134,8 @@ exercises:
 | نهاية المكان | النمط | مثال |
 |---|---|---|
 | -a (أصلية، *eskola*) | + ra | eskola → **eskolara** |
-| حرف علة بدون -a في النهاية (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| حرف ساكن (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
+| حرف علة بدون -a في النهاية (*Bilbo*، *etxe*) | + ra | etxe → **etxera**، Bilbo → **Bilbora** |
+| حرف ساكن (*Madril*، *Gasteiz*) | + era | Madril → **Madrilera**، Gasteiz → **Gasteizera**، Eibar → **Eibarrera** |
 
 ## جدول الأمثلة
 
@@ -146,12 +146,12 @@ exercises:
 | euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — نحن ذاهبون إلى الـ euskaltegi. |
 | taberna | **tabernara** | *Tabernara zoaz?* — هل أنت ذاهب إلى الحانة؟ |
 | lan (عمل) | **lanera** | *Lanera nator.* — أنا قادم إلى العمل. (بنفس الطريقة -era بعد حرف ساكن) |
-| Bilbo | **Bilbora** | *Bilbora doa.* — هو ذاهب إلى Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — نحن ذاهبون إلى Donostia في عطلة نهاية الأسبوع. |
-| Madril | **Madrilera** | *Madrilera doaz.* — هم ذاهبون إلى Madrid. |
+| Bilbo | **Bilbora** | *Bilbora doa.* — هو ذاهب إلى بلباو. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — نحن ذاهبون إلى دونوستيا في عطلة نهاية الأسبوع. |
+| Madril | **Madrilera** | *Madrilera doaz.* — هم ذاهبون إلى مدريد. |
 | mendi (جبل) | **mendira** | *Mendira goaz larunbatean.* — نحن ذاهبون إلى الجبل يوم السبت. |
 
-> **نصيحة سريعة:** *non* → *nora* تتبعان نفس نمط *kale-an* → *kale-ra*. إذا كنت تعرف تكوين *Bilbon* (في Bilbao)، فأنت تعرف بالفعل تكوين *Bilbora* (إلى Bilbao): فقط غيّر *-n* إلى *-ra*. إذا كنت تعرف تكوين *Madrilen*، فأنت تعرف تكوين *Madrilera*. انتبه مع *Iruñea*: الـ *-a* الأخيرة أداة تعريف وتسقط قبل *-ra*: *Iruñean*، لكن *Iruñera*.
+> **نصيحة سريعة:** *non* → *nora* تتبعان نفس نمط *kale-an* → *kale-ra*. إذا كنت تعرف تكوين *Bilbon* (في بلباو)، فأنت تعرف بالفعل تكوين *Bilbora* (إلى بلباو): فقط غيّر *-n* إلى *-ra*. إذا كنت تعرف تكوين *Madrilen*، فأنت تعرف تكوين *Madrilera*. انتبه مع *Iruñea*: الـ *-a* الأخيرة أداة تعريف وتسقط قبل *-ra*: *Iruñean*، لكن *Iruñera*.
 
 ## Zertara؟ — "لأي غرض؟"
 

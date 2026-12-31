@@ -142,7 +142,7 @@ Una frase típica de viaxe suel tener tres pieces: **d'ónde + a ónde + cómo**
 
 ## Sobre "oinez"
 
-A primer vista *oinez* paez un casu aparte ("con pie"), pero en realidá ye exautamente'l mesmu patrón que'l restu: *oin* (pie) + *ez* (sufixu instrumental). L'eusquera trata "dir a pie" como cualesquier otru mou de tresporte: usando'l mediu que te lleva.
+A primer vista *oinez* paez un casu aparte ("con pie"), pero en realidá ye exautamente'l mesmu patrón que'l restu: *oin* (pie) + *ez* (sufixu instrumental). L'eusquera trata "dir a pie" como cualquier otru mou de tresporte: usando'l mediu que te lleva.
 
 ## Repasu final del bloque NORA / NONDIK / NOLA
 

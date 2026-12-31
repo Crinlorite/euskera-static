@@ -102,30 +102,30 @@ exercises:
     es: bukatuko (acabarà)
 ---
 
-Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era tresau pòrta: **eth futur** (*geroaldia*). Era bona notícia: se ja domines es participis (e es domines dempús der A1!), eth futur ei quasi un regau — se bastís **sus eth participi**, sense formes naues der auxiliar.
+Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era tresau pòrta: **eth futur** (*geroaldia*). Era bona notícia: se ja domines es participis (e les domines des der A1!), eth futur ei quasi un regal — se bastís **sus eth participi**, sense formes naues der auxiliar.
 
-## Era fòrmula
+## Era formula
 
 > **participi + -ko / -go + auxiliar en PRESENT**
 
 | Aranés | Basc | Com se monte |
 |---|---|---|
 | Anarè | *joango naiz* | joan + **-go** + naiz |
-| Mengerè | *jango dut* | jan + **-go** + dut |
+| Minjarè | *jango dut* | jan + **-go** + dut |
 | Cromparè | *erosiko dut* | erosi + **-ko** + dut |
 | Ac veiram | *ikusiko dugu* | ikusi + **-ko** + dugu |
 | Arribarà | *helduko da* | heldu + **-ko** + da |
 
-**Er auxiliar non cambie**: ei eth madeish *naiz/da/dut/dugu…* de tostemp. Era unica causa naua ei eth sufixe deth participi.
+**Er auxiliar non càmbie**: ei eth madeish *naiz/da/dut/dugu…* de tostemp. Era unica causa naua ei eth sufixe deth participi.
 
 ## -ko o -go? Era unica nòrma que cau memorizar
 
 | Eth participi acabe en… | Sufixe | Exemples |
 |---|---|---|
-| **-n** | **-go** (era n se conserve) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
+| **-n** | **-go** (era n se consèrve) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | vocau o consonanta (era rèsta) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nòta de dialècte:** en Navarra e Iparralde sentiràs *eginen, joanen* (-en en lòc de -go). Tanben ei batua corrècte (nòrma 85 d'Euskaltzaindia); en aguest cors utilizam **-go**, era forma mès estenuda.
+> **Nòta de dialècte:** en Navarra e Iparralde senteràs *eginen, joanen* (-en en lòc de -go). Tanben ei batua corrècte (nòrma 85 d'Euskaltzaindia); en aguest cors utilizam **-go**, era forma mès estenuda.
 
 ## Es tres grani: izan, ukan, egon
 
@@ -137,9 +137,9 @@ Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era 
 
 Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er auxiliar (*izango naiz* / *izango dut*).
 
-## Exemples en contèxt
+## Exemples en contèxte
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Deman ath maitin harè espòrt, e dempús mengerè damb es amics.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Deman ath maitin harè espòrt, e dempús minjarè damb es amics.
 >
 > *Datorren astean amona **ikusiko dugu**.* — Era setmana que ven veiram era mairia.
 >
@@ -159,4 +159,4 @@ Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er 
 
 ## Truc d'estudi
 
-Eth futur basc ei coma eth "anar a + vèrb" en un sentit: **non as de besonh d'apréner conjugacions naues**, sonque era pèça *-ko/-go*. Se dobtes, pense en participi (que ja ac sabs deth passat: *erosi dut* = l'è crompat) e pega-li eth sufixe: *erosiko dut*.
+Eth futur basc ei coma eth "anar a + vèrb" en un sentit: **non as de besonh d'apréner conjugasons naues**, sonque era pèça *-ko/-go*. Se dobtes, pensa en participi (que ja ac sabes deth passat: *erosi dut* = l'è crompat) e apega-li eth sufixe: *erosiko dut*.

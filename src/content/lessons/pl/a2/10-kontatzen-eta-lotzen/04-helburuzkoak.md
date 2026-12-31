@@ -99,7 +99,7 @@ exercises:
     es: Pożegnać się
 ---
 
-Przedostatnia lekcja na tym poziomie: wyrażanie **celu** — do czego coś służy i po co idziesz. Dwa siostrzane sufiksy, jedna bardzo jasna zasada podziału.
+Przedostatnia lekcja na tym poziomie: wyrażanie **celu** — do czego coś służy i po co idziesz. Dwa siostrzane przyrostki, jedna bardzo jasna zasada podziału.
 
 ## -TZEKO: „żeby” / „aby” (cel, zastosowanie)
 
@@ -129,7 +129,7 @@ Pytanie: ***Zertara** etorri zara?* (po co przyszedłeś/aś?) → *Laguntzera!*
 
 ## Zasada podziału (ściągawka)
 
-| Czy jest ruch? | Sufiks | Przykład |
+| Czy jest ruch? | Przyrostek | Przykład |
 |---|---|---|
 | Nie — to jest „żeby”/„w celu” | **-tzeko** | *Hau ikasteko da* |
 | Tak — idziesz/przychodzisz, żeby... | **-tzera** | *Ikastera noa* |

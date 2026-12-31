@@ -190,4 +190,4 @@ As três distâncias também têm sua forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Eu também vou ao supermercado! Vamos juntos.
 
-> **Erros típicos a evitar:** confundir *Bilbon* (em Bilbao) com *Bilbora* (a Bilbao) ou *Bilbotik* (de Bilbao). E, dentro de NONDIK, não se esqueça que depois de vogal vai `-tik` e depois de consoante se intercala um `-e-` (em nomes de lugar terminados em -n ou -l também se admite `-dik`: *Madrildik*). Pratique encadeando os três sufixos com a mesma palavra: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quando sair automático, você dominou.
+> **Erros típicos a evitar:** confundir *Bilbon* (em Bilbao) com *Bilbora* (a Bilbao) ou *Bilbotik* (de Bilbao). E, dentro de NONDIK, não se esqueça de que depois de vogal vai `-tik` e depois de consoante se intercala um `-e-` (em nomes de lugar terminados em -n ou -l também se admite `-dik`: *Madrildik*). Pratique encadeando os três sufixos com a mesma palavra: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quando sair automático, você dominou.

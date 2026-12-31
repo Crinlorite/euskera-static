@@ -98,8 +98,8 @@ exercises:
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | 我吃早餐 → 我吃过早餐了 |
 | *jaten dut* | **jan dut** | 我吃 → 我吃过了 |
-| *joaten naiz* | **joan naiz** | 我去 → 我去过了 |
-| *etortzen naiz* | **etorri naiz** | 我来 → 我来过了 |
+| *joaten naiz* | **joan naiz** | 我去 → 我去了 |
+| *etortzen naiz* | **etorri naiz** | 我来 → 我来了 |
 | *ikusten dut* | **ikusi dut** | 我看 → 我看过了 |
 
 > **比较**一般现在时和最近过去时：

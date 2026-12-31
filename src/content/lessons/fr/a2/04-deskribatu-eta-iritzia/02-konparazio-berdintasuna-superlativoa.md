@@ -114,7 +114,7 @@ Pour "autant que" avec un nom ou une quantité :
 | Autant d'argent que moi | *Nik **adina** diru* |
 | Autant d'années qu'Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — J'ai autant d'années que toi.
+> *Zuk adina urte ditut.* — J'ai le même âge que toi (littéralement, "autant d'années que toi").
 >
 > *Garazik nik beste irakurtzen du.* — Garazi lit autant que moi.
 
@@ -149,7 +149,7 @@ Pour "le plus...", tu ajoutes **-en** à l'adjectif ou à l'adverbe + l'article 
 | *zaharra* (vieux) | *zaharr**ena*** |
 | *azkarra* (rapide) | *azkarr**ena*** |
 | *garestia* (cher) | *garesti**ena*** |
-| *ona* (bon) | **onena** (irrégulier: **hoberena**) |
+| *ona* (bon) | **onena** (irrégulier : **hoberena**) |
 | *txarra* (mauvais) | **txarrena** / **okerrena** |
 
 > *Liburu hau **politena** da.* — Ce livre est le plus joli.
@@ -207,4 +207,4 @@ Phrases typiques :
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Note culturelle :** dans les débats typiques d' *Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* est un classique de la discussion amicale. La réalité : chaque région défend les siens, et ils sont tous excellents.
+> **Note culturelle :** dans les débats typiques d'*Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* est un classique de la discussion amicale. La réalité : chaque région défend les siens, et ils sont tous excellents.

@@ -74,7 +74,7 @@ exercises:
     - { eu: "tortilla", es: "tortilla" }
 ---
 
-La grande culture des bars basques tourne autour de trois formats principaux : le **pintxo** (petit, de comptoir), l'**ogitarteko** (sandwich) et le **plater konbinatua** (assiette composée). Savoir comment en commander des variantes vous permettra de manger n'importe où.
+La grande culture des bars basques tourne autour de trois formats principaux : le **pintxo** (petit, de comptoir), l'**ogitarteko** (sandwich) et le **plater konbinatua** (assiette composée). Savoir comment en commander des variantes te permettra de manger n'importe où.
 
 ## Les trois formats
 
@@ -89,11 +89,11 @@ La grande culture des bars basques tourne autour de trois formats principaux : l
 
 ## Garnitures typiques
 
-Voici les garnitures les plus courantes que vous verrez sur l'ardoise d'un bar :
+Voici les garnitures les plus courantes que tu verras sur l'ardoise d'un bar :
 
 | Basque | Français |
 |---|---|
-| *tortilla* | tortilla (omelette de pommes de terre) |
+| *tortilla* | tortilla (omelette aux pommes de terre) |
 | *txistorra* | txistorra |
 | *txorizoa* | chorizo |
 | *gazta* | fromage |
@@ -111,7 +111,7 @@ La formule est : **descripteur + format + bat (mesedez)**. Le descripteur (ce qu
 - *Txistor **errazio bat** hartuko dugu.* — Nous prendrons une portion de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un sandwich mixte (jambon-fromage), s'il vous plaît.
 
-> Quand vous commandez pour partager, vous utilisez **hartuko dugu** ("nous prendrons"). En groupe, il est très courant de commander plusieurs portions pour tout le monde.
+> Quand tu commandes pour partager, tu utilises **hartuko dugu** ("nous prendrons"). En groupe, il est très courant de commander plusieurs portions pour tout le monde.
 
 ## Variantes et nuances
 

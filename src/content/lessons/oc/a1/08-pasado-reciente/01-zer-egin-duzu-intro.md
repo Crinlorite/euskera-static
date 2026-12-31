@@ -86,21 +86,21 @@ exercises:
   - { eu: 'Ikusi dut', es: 'è vist' }
 ---
 
-En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfèt"), qu'equival ath *è minjat / è anat* der aranés. Ei çò que se coneish coma **passat recent**.
+En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfècte"), qu'equival ath *è minjat / è anat* der aranés. Ei çò que se coneish coma **passat recent**.
 
 ## Era formula ei plan simpla
 
 > **Partizipioa + auxiliar (izan o ukan)**
 
-Comparat damb er aspècte abituau que veeres ena unitat anteriora, er unic que cambie ei qu'eth vèrb va **sense -tzen / -ten**:
+Comparat damb er aspècte abituau que vederes ena unitat anteriora, çò unic que càmbie ei qu'eth vèrb va **sense -tzen / -ten**:
 
 | Abituau | Passat recent | Aranés |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | esdejoi → è esdejoat |
-| *jaten dut* | **jan dut** | minji → è minjat |
+| *jaten dut* | **jan dut** | mingi → è minjat |
 | *joaten naiz* | **joan naiz** | vau → è anat |
 | *etortzen naiz* | **etorri naiz** | vengui → è vengut |
-| *ikusten dut* | **ikusi dut** | vedi → è vist |
+| *ikusten dut* | **ikusi dut** | veigui → è vist |
 
 > **Ei era madeisha diferéncia qu'en aranés** entre present abituau e passat compausat:
 >
@@ -139,7 +139,7 @@ Fixa-te enes dues formes: **lan egin dut** (damb *dut* pr'amor que "trabalhar" p
 | zuek (vosati) | duzue | *jan **duzue*** (auetz minjat) |
 | haiek (eri/eres) | dute | *ikusi **dute*** (an vist) |
 
-## Mini-convèrsa
+## Mini-conversacion
 
 > *— Kaixo, Maialen! Zer moduz?*
 >
@@ -149,4 +149,4 @@ Fixa-te enes dues formes: **lan egin dut** (damb *dut* pr'amor que "trabalhar" p
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Resum de partida:** tot eth truc consistís en saber quin auxiliar emplegue cada vèrb (ac veiram enes dues pròplèu leccions) e mantier eth participi sense era marca abituau *-tzen/-ten*.
+> **Resum de partida:** tot eth truc consistís en saber quin auxiliar emplegue cada vèrb (ac veiram enes dues pròplèus leçons) e mantier eth participi sense era marca abituau *-tzen/-ten*.

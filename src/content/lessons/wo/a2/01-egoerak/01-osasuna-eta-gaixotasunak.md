@@ -97,7 +97,7 @@ exercises:
     es: farmasi
 ---
 
-A2 di la ubbi nga mën a wax naka sa yaram: kañ nga feebar, lan la metti, ak lan la doktoor bi sant. Modeelu kàddu bi nga xam ci A1 (*mina daukat*) di yaatu ak kos bu leeral, liggéeykat yu wér-gi-yaram, ak waxtaan ci seet.
+A2 di la ubbi nga mën a wax naka sa yaram: kañ nga feebar, lan moo la metti, ak lan la doktoor bi sant. Modeelu kàddu bi nga xam ci A1 (*mina daukat*) di yaatu ak kos bu leeral, liggéeykat yu wér-gi-yaram, ak waxtaan ci seet.
 
 ## Naka lañuy waxe "feebar naa"
 
@@ -108,7 +108,7 @@ Ci euskera am na ay yoon yu bare:
 - **Min hartu dut.** — Gaañu naa.
 - **Gaixotu egin naiz.** — Dal na ma feebar (jëf (verbe) ju amul obje (intransitif), *naiz*).
 
-> **Kàddu ci gramer:** *gaixorik* am na sufiks (suffixe) bi -**(r)ik** (taxawaay), ni *pozik* (kontaan). *Nekatuta* ak *triste* itam ak *egon* lañuy ànd, waaye amuñu sufiks boobu. Fattaliku: taxawaay = *egon*.
+> **Kàddu ci gramer:** *gaixorik* am na sufiks (suffixe) bi -**(r)ik** (taxawaay), ni *pozik* (kontaan). *Nekatuta* ak *triste* itam ak *egon* lañuy ànd, waaye amuñu sufiks boobu. Fàttaliku: taxawaay = *egon*.
 
 ## Firndeer — kàddu bu yaatu X **daukat**
 
@@ -146,16 +146,16 @@ Beneen anam bu bare, rawatina bu la dara di metti "léegi":
 
 | Wolof | Euskera |
 |---|---|
-| Lan la la dal? / Lan nga am? | *Zer duzu?* / *Zer gertatzen zaizu?* |
+| Lan moo la dal? / Lan nga am? | *Zer duzu?* / *Zer gertatzen zaizu?* |
 | Li ko dale kañ? | *Noiztik?* |
 | Dafa la metti? | *Min ematen dizu?* |
 | Jëlal benn piliir juróom-ñetti waxtu yu ne | *Hartu pilula bat zortzi orduan behin* |
 | Noppalikul | *Hartu atseden* |
 | Dellul ci benn ayubés | *Itzuli astebete barru* |
 
-## Liggéeykat ak bér
+## Liggéeykat ak barab
 
-| Bér / Nit | Euskera |
+| Barab / Nit | Euskera |
 |---|---|
 | Kër wér-gi-yaram | *anbulatorioa* |
 | Opitaal | *ospitalea* |
@@ -164,7 +164,7 @@ Beneen anam bu bare, rawatina bu la dara di metti "léegi":
 | Ënfirmiyee | *erizaina* |
 | Jaaykatu farmasi | *botikaria* |
 | Farmasi | *botika* / *farmazia* |
-| Rëndewu bu njëkk | *aurretiazko hitzordua* |
+| Randewu bu njëkk | *aurretiazko hitzordua* |
 
 ## Waxtaan bu gàtt
 

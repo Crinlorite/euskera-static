@@ -104,7 +104,7 @@ Pa falar de planes hai que dominar los marcadores temporales. Equí tienes los d
 | *gaur* | güei |
 | *bihar* | mañana |
 | *etzi* | pasao mañana |
-| *etzidamu* | "tres-pasao mañana" (pocu usáu) |
+| *etzidamu* | "tres-pasao mañana" (poco usáu) |
 
 Tres pallabres curties (*atzo, gaur, bihar*) y *etzi* — con eso resuelves cuasi cualquier conversación cotidiana sobre feches.
 
@@ -123,10 +123,10 @@ Pa falar de "la selmana que vien", "el mes que vien" úsase **datorren** + nome:
 
 ## "Esti/esta" — `hau` / `honetan`
 
-Pa "esta selmana", "esti fin de selmana":
+Pa "esta selmana", "esta fin de selmana":
 
 - *aste honetan* — esta selmana
-- *asteburu honetan* — esti fin de selmana
+- *asteburu honetan* — esta fin de selmana
 - *hilabete honetan* — esti mes
 
 ## Otros marcadores clave
@@ -152,8 +152,8 @@ Pa "esta selmana", "esti fin de selmana":
 ## Exemplos en contestu
 
 - *Bihar mendira joango naiz.* — Mañana voi dir al monte.
-- *Etzi euskara klasea dut.* — Pasao mañana tengo clas d'eusquera.
+- *Etzi euskara klasea dut.* — Pasao mañana tengo clase d'eusquera.
 - *Datorren astean lan asko izango dut.* — La selmana que vien voi tener munchu trabayu.
-- *Asteburu honetan ez dut planik.* — Esti fin de selmana nun tengo plan.
+- *Asteburu honetan ez dut planik.* — Esta fin de selmana nun tengo plan.
 
-> **Nota cultural:** n'eusquera "mañana" como momentu del día ye *goiza* y "mañana" como día siguiente ye *bihar*. La frase *bihar goizean* ("mañana pela mañana") xunta los dos. Nes primeres conversaciones ye mui frecuente fallar esti matiz, asina que convien afitalo dende'l principiu.
+> **Nota cultural:** n'eusquera "mañana" como momentu del día ye *goiza* y "mañana" como día siguiente ye *bihar*. La frase *bihar goizean* ("mañana pela mañana") xunta los dos. Nes primeres conversaciones ye mui frecuente fallar esti matiz, asina que convién afitalo dende'l principiu.

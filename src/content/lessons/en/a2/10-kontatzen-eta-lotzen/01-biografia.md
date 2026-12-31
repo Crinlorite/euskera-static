@@ -90,9 +90,9 @@ exercises:
     es: He/She retired in 2020
 ---
 
-Last unit of the level — the one for **tying up loose ends**. We'll start with the ultimate test of your past: **telling a whole life story**, yours or anyone else's. It's THE classic A2 exam exercise and, by the way, the best way to get to know someone.
+Last unit of the level — the one for **tying up loose ends**. We'll start with the ultimate test of your past tenses: **telling a whole life story**, yours or anyone else's. It's THE classic A2 exam exercise and, by the way, the best way to get to know someone.
 
-## Life's Milestones
+## Life's milestones
 
 | English | Basque |
 |---|---|
@@ -107,7 +107,7 @@ Last unit of the level — the one for **tying up loose ends**. We'll start with
 | To retire | *erretiroa hartu* |
 | To die | *hil* |
 
-## Dates and Eras
+## Dates and eras
 
 > *1990**ean** jaio nintzen.* — I was born in 1990. (year + *-ean* if the number ends in a consonant when you read it, as in 1990ean; *-an* if it ends in a vowel, as in 1982an; just *-n* if it already ends in *-a*, as in 2000n and 2011n)
 >
@@ -117,19 +117,19 @@ Last unit of the level — the one for **tying up loose ends**. We'll start with
 >
 > ***Urte askoan** irakasle ibili zen.* — For many years, she worked as a teacher.
 
-## A Well-Rounded Biography (Exam Model)
+## A well-rounded biography (exam model)
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
 Notice the complete team: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK and NORI), *zeuden / zegoen* (descriptions)… **The entire A2 past tense in one paragraph.**
 
-## Your Turn: The Skeleton
+## Your turn: the skeleton
 
 > *Ni **[urtean] jaio nintzen**, **[herrian]**. **[Herrian] hazi nintzen** eta **[ikasketak] egin nituen**. **[Urtean] [lanean] hasi nintzen**. Orain **[herrian] bizi naiz** eta **[zaletasuna] gustatzen zait**. Etorkizunean **[plana egingo dut]**.*
 
 Past → present → future. Three tenses, one life: the perfect answer to "tell me about yourself".
 
-## Asking About Someone Else's Life
+## Asking about someone else's life
 
 > ***Non jaio zinen**?* — Where were you born?
 >

@@ -103,7 +103,7 @@ En conversación cotidiana entemécense, pero en contestos formales (xuntes de c
 
 La **kuadrilla** ye una institución social mui d'Euskal Herria: un grupu zarráu d'amigos/es que se forma normalmente na adolescencia y se caltién décades.
 
-- **Nire kuadrillarekin afaltzera noa.** — Voi cenar cola mio cuadrila.
-- **Bera nire kuadrillakidea da.** — Ye de la mio cuadrila.
+- **Nire kuadrillarekin afaltzera noa.** — Voi cenar cola mio cuadriella.
+- **Bera nire kuadrillakidea da.** — Ye de la mio cuadriella.
 
-> **Nota cultural:** la diferencia ente "amigos" y "kuadrilla" ye que la cuadrila queda **regularmente** (selmana sí, selmana tamién), tien rituales propios (la comida del domingu, les fiestes del pueblu, la ronda en chigres concretos) y de cutiu herédase: fíos y fíes conócense y formen la so propia cuadrila siguiendo a la de los padres.
+> **Nota cultural:** la diferencia ente "amigos" y "kuadrilla" ye que la cuadriella queda **regularmente** (selmana sí, selmana tamién), tien rituales propios (la comida del domingu, les fiestes del pueblu, la ronda en chigres concretos) y de cutiu herédase: fíos y fíes conócense y formen la so propia cuadriella siguiendo a la de los padres.

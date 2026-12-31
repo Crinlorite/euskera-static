@@ -181,13 +181,13 @@ Equivalents superlatius de quantitat o freqüència:
 | El que menys faig | *Gutxien egiten dudana* |
 | Qui més estudia | *Gehien ikasten duena* |
 
-## Mini-comparació cultural
+## Minicomparació cultural
 
 Frases típiques:
 
 - *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (la Taula dels Tres Reis) és la muntanya més alta d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — La Korrika és l'acció més gran a favor del basc.
-- *Sanferminak festa famatuenak dira.* — San Fermín és la festa més famosa.
+- *Sanferminak festa famatuenak dira.* — Sant Fermí és la festa més famosa.
 
 ## Truc per memoritzar
 
@@ -199,7 +199,7 @@ Frases típiques:
 | Superlatiu (el més X) | *X-**ena*** |
 | Superlatiu en grup | *Z-ko / Z-etan + X-**ena*** |
 
-## Mini-diàleg
+## Minidiàleg
 
 > *— Anboto, hau bai pintxoa! Sekula jan dudan **goxoena**.*
 >

@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'láttam' }
 ---
 
-Baszkul ahhoz, hogy elmondd, mit csináltál nemrég — főleg ma —, az **orainaldi burutua** (szó szerint "befejezett jelen") alakot használjuk, amely a magyar múlt időnek felel meg (*ettem / elmentem*). Ezt nevezzük **közelmúltnak**.
+Baszkul ahhoz, hogy elmondd, mit csináltál nemrég — főleg ma —, az **orainaldi burutua** (szó szerint "befejezett jelen") alakot használjuk, amely a magyar múlt időnek felel meg (*ettem / elmentem*). Ezt nevezzük **közelmúltnak**. A magyar múlt idővel ellentétben a tegnapi dolgokra általában nem ezt használjuk: azokra külön alak van (A2).
 
 ## A formula nagyon egyszerű
 
@@ -98,7 +98,7 @@ Az előző egységben látott szokásos cselekvéshez képest csak annyi változ
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | reggelizem → reggeliztem |
 | *jaten dut* | **jan dut** | eszem → ettem |
-| *joaten naiz* | **joan naiz** | megyek → elmentem |
+| *joaten naiz* | **joan naiz** | járok → elmentem |
 | *etortzen naiz* | **etorri naiz** | jövök → eljöttem |
 | *ikusten dut* | **ikusi dut** | látok → láttam |
 
@@ -149,4 +149,4 @@ Figyeld meg a két alakot: **lan egin dut** (*dut*, mert a "dolgozni" baszkul t�
 >
 > *— Polita. Ni gaur ez naiz lanera joan, gaixo egon naiz.*
 
-> **Kiinduló összefoglaló:** az egész trükk abban áll, hogy tudd, melyik ige melyik segédigét használja (ezt a következő két leckében látjuk), és a particípiumot a *-tzen/-ten* szokásos jel nélkül hagyd.
+> **Kiinduló összefoglaló:** az egész trükk abban áll, hogy tudd, melyik ige melyik segédigét használja (ezt a következő két leckében látjuk), és a particípiumot a szokásos cselekvés *-tzen/-ten* jele nélkül hagyd.

@@ -103,7 +103,7 @@ O **futuro** en basco ye muito regular: adhibes una particla a o verbo en a suya
 
 ## A regla d'o `-ko` vs `-go`
 
-Ye una elección purament fonetica:
+Ye una eslección purament fonetica:
 
 - **-go** dimpués de **n** (os remataus en -n: *joan, jan, izan, egon, eraman*).
 - **-ko** dimpués de cualsiquier atra cosa.
@@ -121,7 +121,7 @@ Eixemplos:
 
 ## L'auxiliar va en **present**
 
-Anque a frase mire ta o futuro, l'auxiliar **no cambia**:
+Anque a frase mire ta o futuro, l'auxiliar **no cambea**:
 
 | Persona | Auxiliar (NOR) | Eixemplo |
 |---|---|---|
@@ -163,4 +163,4 @@ Y a pregunta:
 - ***Etorriko al zara**?* — Vendrás?
 - ***Joango al gara** mendira?* — Iremos ta o mont?
 
-> **Nota cultural:** en basco o futuro con *-ko/-go* se fa servir tamién pa muitas cosas que en aragonés son present simple: *Zer hartuko duzu?* — "Qué prens / vas a prener?". Ye una d'as "voces" mas caracteristicas de l'idioma; cuanto antes se la faiga l'orella, millor.
+> **Nota cultural:** en basco o futuro con *-ko/-go* se fa servir tamién pa muitas cosas que en aragonés son present simple: *Zer hartuko duzu?* — "Qué prens / vas a prener?". Ye una d'as "voces" más caracteristicas de l'idioma; cuanto antis se la faiga l'orella, millor.

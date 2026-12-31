@@ -110,7 +110,7 @@ exercises:
 | *eduki* (عندو) | daukat | **neukan** | **zeukan** |
 | *jakin* (عرف) | dakit | **nekien** | **zekien** |
 
-> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا ولا نتوما) وكيساليو بـ **-n**، علامة الماضي: غالبا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> ملي الجدر كيسالي بـ *-a* (*nindoan, neukan*). هادا هو النموذج العام ديال الماضي التركيبي.
+> شنو اللي مشترك بيناتهم: كيبداو بـ **n-** (أنا) ولا **z-** (الشخص الثالث، نتا ولا نتوما) وكيساليو بـ **-n**، علامة الماضي: غالبا **-en** (*nentorren, nengoen, nekien*) و<strong>-an</strong> ملي الجذر كيسالي بـ *-a* (*nindoan, neukan*). هادا هو النموذج العام ديال الماضي التركيبي.
 
 ## *Joan* (مشى)
 
@@ -123,7 +123,7 @@ exercises:
 | zuek | **zindoazten** | كنتو كتمشيو |
 | haiek | **zihoazen** | كانو كيمشيو |
 
-> *Egunero zortzietan lanera **nindoan**.* — كل نهار كنت كنمشي للخدمة مع الثمنية.
+> *Egunero zortzietan lanera **nindoan**.* — كل نهار كنت كنمشي للخدمة مع التمنية.
 
 ## *Etorri* (جا)
 
@@ -136,7 +136,7 @@ exercises:
 | zuek | **zentozten** | كنتو كتجيو |
 | haiek | **zetozen** | كانو كيجيو |
 
-> *Lagunak Donostiatik **zetozen**.* — الصحاب كانو جايين من سان سيباستيان.
+> *Lagunak Donostiatik **zetozen**.* — الصحاب كانو جايين من دونوستيا.
 
 ## *Ibili* (تسارا)
 
@@ -147,7 +147,7 @@ exercises:
 | gu | **genbiltzan** | كنا كنتساراو |
 | haiek | **zebiltzan** | كانو كيتساراو |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi كانت كاتسارا فالجبل مع صحابها.
+> *Garazi mendian **zebilen** lagunekin.* — Garazi كانت كتسارا فالجبل مع صحابها.
 
 ## فوقاش نستعمل *nindoan* وفوقاش *joan nintzen*؟
 
@@ -155,8 +155,8 @@ exercises:
 
 | الصيغة | نوع الماضي | مثال |
 |---|---|---|
-| **Joan nintzen** (تحليلية + partizipio) | حدث وقع مرة، سالا وكمل | *Atzo Bilbora **joan nintzen** zortzietan.* (= البارح مشيت لبيلباو) |
-| **Nindoan** (تركيبية) | حاجة كانت كاتوقع، عادة، وصف ديال الماضي | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= كنت غادي لبيلباو ملي شفت واحد كنعرفو) |
+| **Joan nintzen** (تحليلية + partizipio) | حدث وقع مرة، سالا وكمل | *Atzo Bilbora **joan nintzen** zortzietan.* (= البارح مشيت لبلباو) |
+| **Nindoan** (تركيبية) | حاجة كانت كتوقع، عادة، وصف ديال الماضي | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= كنت غادي لبلباو ملي شفت واحد كنعرفو) |
 
 > **قاعدة سريعة:** الصيغة التركيبية (*nindoan, nentorren, nenbilen*) كتوصف **المشهد** ديال الماضي. والصيغة مع partizipio (*joan nintzen, etorri nintzen*) كتحكي **الحدث** ديال الماضي. الفرق قريب بزاف من «كنت كنمشي» و«مشيت» فالدارجة.
 
@@ -166,12 +166,12 @@ exercises:
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz كان عندو بشكليط حمر.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — حتى واحد ماكان عارف علاش جا.
+> *Inork ez **zekien** zergatik etorri zen.* — حتى واحد ما كان عارف علاش جا.
 
-كاينين أفعال تركيبية NOR-NORK خرين (*ekarri/zekarren*، *eraman/zeraman*) كيبانو قليل فالمستوى A2 ديال كل نهار؛ يكفي تعرفهم ملي تشوفهم.
+كاينين أفعال تركيبية NOR-NORK أخرين (*ekarri/zekarren*، *eraman/zeraman*) كيبانو قليل فالمستوى A2 ديال كل نهار؛ يكفي تعرفهم ملي تشوفهم.
 
 ## نص صغير
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **ملاحظة تعليمية:** ماشي ضروري تتقن كاع الصيغ التركيبية فالمستوى A2. المهم هو **تعرفهم** ملي يبانو، وتستعمل على الأقل *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. الباقي غادي يثبت عندك بالقراية.
+> **ملاحظة بيداغوجية:** ماشي ضروري تتقن كاع الصيغ التركيبية فالمستوى A2. المهم هو **تعرفهم** ملي يبانو، وتستعمل على الأقل *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. الباقي غادي يثبت عندك بالقراية.

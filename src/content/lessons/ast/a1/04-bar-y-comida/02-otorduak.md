@@ -101,7 +101,7 @@ Cada comida del día tien el so nome n'eusquera, y conocelos va ayudate a falar 
 | *askaria* | merienda | tarde |
 | *afaria* | cena | nueche |
 
-> **Hamaiketakoa** lliteralmente ye "el de les once" (*hamaika* = once). Ye la posa típica vasca a media mañana: un *pintxo*, un café o un *zurito* con daqué. Nun ye un almuerzu fuerte nin una xinta; ye daqué intermedio que se fai na cai, nel chigre, con compañeros de trabayu o cuadrilla.
+> **Hamaiketakoa** lliteralmente ye "el de les once" (*hamaika* = once). Ye la posa típica vasca a media mañana: un *pintxo*, un café o un *zurito* con daqué. Nun ye un almuerzu fuerte nin una xinta; ye daqué intermedio que se fai na cai, nel chigre, con compañeros de trabayu o cuadriella.
 
 ## Verbos: jan, edan y los específicos
 
@@ -113,7 +113,7 @@ Cada comida del día tien el so nome n'eusquera, y conocelos va ayudate a falar 
 | *bazkaldu* | xintar |
 | *afaldu* | cenar |
 
-> Hai verbos específicos pa cada comida (igual que n'asturianu "almorzar / xintar / cenar"). En A1 vas reconocelos más que conxugalos — pel momentu abonda saber qu'esisten.
+> Hai verbos específicos pa cada comida (igual que n'asturianu "almorzar / xintar / cenar"). N'A1 vas reconocelos más que conxugalos — pel momentu abonda saber qu'esisten.
 
 ## Fame y sede
 

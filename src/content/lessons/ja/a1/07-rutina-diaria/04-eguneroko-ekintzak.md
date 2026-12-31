@@ -124,7 +124,7 @@ exercises:
 
 ### NOR (助動詞 **izan**: naiz, zara, da…)
 
-これらは自動詞なので **izan** と一緒に使います — 主語は目的語なしで行動を経験します:
+これらは自動詞なので **izan** と一緒に使います — 主語は目的語なしで行動を経験します：
 
 | Partizipioa | 習慣相 | 意味 |
 |---|---|---|
@@ -140,7 +140,7 @@ exercises:
 
 ### NOR-NORK (助動詞 **ukan**: dut, duzu, du…)
 
-これらは主語と目的語を持つので **ukan** と一緒に使います:
+これらは主語と目的語を持つので **ukan** と一緒に使います：
 
 | Partizipioa | 習慣相 | 意味 |
 |---|---|---|
@@ -155,7 +155,7 @@ exercises:
 | *irakurri* | *irakurtzen dut* | 私は読む |
 | *erosi* | *erosten dut* | 私は買う |
 
-> **なぜ一部は NAIZ を使い、他は DUT を使うのでしょうか？** これはバスク語の重要な区別です。*Esnatzen naiz* (私は目が覚める) は自分自身に起こることです。目的語はありません。*Jaten dut* (私は食べる) には目的語があります: *ogia jaten dut* (私はパンを食べる)。これについては次のユニットで詳しく学びます — 今のところは、動詞と助動詞のペアを覚えてください。
+> **なぜ一部は NAIZ を使い、他は DUT を使うのでしょうか？** これはバスク語の重要な区別です。*Esnatzen naiz* (私は目が覚める) は自分自身に起こることです。目的語はありません。*Jaten dut* (私は食べる) には目的語があります：*ogia jaten dut* (私はパンを食べる)。これについては次のユニットで詳しく学びます — 今のところは、動詞と助動詞のペアを覚えてください。
 
 ## 頻度を表す言葉
 
@@ -167,14 +167,14 @@ exercises:
 | *batzuetan* | ときどき |
 | *normalean* | 普通は |
 | *gehienetan* | ほとんどの場合 |
-| *gutxitan* | めったに～ない |
-| *inoiz ez* | 決して～ない |
+| *gutxitan* | めったに〜ない |
+| *inoiz ez* | 決して〜ない |
 | *astero* | 毎週 |
 | *hilero* | 毎月 |
 
 ## 例文
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — 毎日7時に起きてシャワーを浴びます。
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — 毎日7時に目が覚めて、シャワーを浴びます。
 >
 > *Goizean kafea hartzen dut.* — 朝はコーヒーを飲みます。
 >
@@ -182,4 +182,4 @@ exercises:
 >
 > *Batzuetan lo-kuluxka egiten dut bazkalostean.* — ときどき昼食後に昼寝をします。
 
-> **注:** *bazkalostean* = 「昼食後」(文字通り：「食事の後」)。バスク語の文化には、短い昼寝のような日常的な概念を表す簡潔な言葉があります — *lo-kuluxka* がまさにそれです。
+> **注：** *bazkalostean* = 「昼食後」(文字通り：「食事の後」)。バスク語の文化には、短い昼寝のような日常的な概念を表す簡潔な言葉があります — *lo-kuluxka* がまさにそれです。

@@ -136,7 +136,7 @@ exercises:
 | Я не могу прийти | *Ezin **naiz etorri*** |
 | Я не могу пойти | *Ezin naiz joan* |
 | Ты не можешь этого сделать | *Ezin duzu hori egin* |
-| Я не мог спать | *Ezin nuen lo egin* |
+| Я не мог(ла) спать | *Ezin nuen lo egin* |
 | Невозможно знать | *Ezin da jakin* |
 | Мы не можем ждать | *Ezin dugu itxaron* |
 
@@ -146,11 +146,11 @@ exercises:
 
 | Форма | Значение |
 |---|---|
-| **nezakeen** | я (это) мог (потенциальное прошедшее) |
+| **nezakeen** | я (это) мог(ла) (потенциальное прошедшее) |
 | **zezakeen** | он (это) мог |
-| **nintekeen** | я мог (NOR, прошедшее) |
-| **ezin nintzen** | я не мог (NOR) |
-| **ezin nuen** | я не мог (NOR-NORK) |
+| **nintekeen** | я мог(ла) (NOR, прошедшее) |
+| **ezin nintzen** | я не мог(ла) (NOR) |
+| **ezin nuen** | я не мог(ла) (NOR-NORK) |
 
 > *Atzo ezin nintzen joan, gaixorik nengoen.* — Вчера я не мог пойти, я был болен.
 
@@ -166,9 +166,9 @@ exercises:
 
 | Русский | Баскский |
 |---|---|
-| Я смог пойти | *Joan ahal izan naiz* |
+| Я смог(ла) пойти | *Joan ahal izan naiz* |
 | Я смогу пойти | *Joan ahal izango naiz* |
-| Я не смог | *Ezin izan dut* |
+| Я не смог(ла) | *Ezin izan dut* |
 
 ## Примеры из повседневной жизни
 

@@ -124,7 +124,7 @@ Ein typisches Gespräch bei der Planung:
 >
 > — *Plazan, beti bezala.* — Auf dem Marktplatz, wie immer.
 
-## Kurzer Dialog im Obstladen
+## Mini-Dialog im Obstladen
 
 > **Verkäufer/in:** *Egun on! Zer nahi duzu?*
 >
@@ -151,4 +151,4 @@ Ein typisches Gespräch bei der Planung:
 3. **Den Einkauf abschließen:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Verneinung mit einem Produkt:** *Ez dago ...rik* (mit Partitiv).
 
-> **Kultureller Hinweis:** Viele Familien erledigen die Einkäufe "für den Tag" in den Läden im Viertel (fruta-denda, harategia) und gehen nur für abgepackte Produkte in den Supermarkt. Es ist eine sehr verbreitete Mischung von Einkaufsmöglichkeiten, die man besonders samstagmorgens in jedem Dorf bemerkt.
+> **Kultureller Hinweis:** Viele Familien erledigen die Einkäufe „für den Tag“ in den Läden im Viertel (fruta-denda, harategia) und gehen nur für abgepackte Produkte in den Supermarkt. Es ist eine sehr verbreitete Mischung von Einkaufsmöglichkeiten, die man besonders samstagmorgens in jedem Dorf bemerkt.

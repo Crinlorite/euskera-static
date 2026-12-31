@@ -93,7 +93,7 @@ exercises:
 
 Ez a lecke az egység három témáját kapcsolja össze: **tanácsokat**, tiltásokat és ajánlásokat adunk az egészséges életmódhoz. Megtanulod a **tagadó felszólítást** és egy maréknyi nagyon termékeny A2-es formulát, amellyel véleményt mondhatsz arról, mit érdemes csinálni.
 
-## Tagadó felszólítás: *ez* + partizipió
+## Tagadó felszólítás: *ez* + particípium
 
 A legegyszerűbb és leggyakrabban használt alak:
 

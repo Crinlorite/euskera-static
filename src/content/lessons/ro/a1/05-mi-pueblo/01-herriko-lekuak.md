@@ -171,7 +171,7 @@ exercises:
 
 ## Sufixul -tegi și altele asemenea
 
-Fii atent la aceste sufixe productive: apar în mod repetat.
+Observă aceste sufixe productive: apar în mod repetat.
 
 - **-tegi** → loc unde se află ceva: *euskal·tegi* (locul limbii basce), *ile-apain·degi* (locul de aranjat părul), *liburu·tegi* (locul cărților).
 - **-degi / -tegi** → variantă cu aceeași idee: *gasolin·degi*, *okin·degi*.

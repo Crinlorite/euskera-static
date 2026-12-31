@@ -123,7 +123,7 @@ Veja como muda a palavra escolhida conforme você fale de qualidade ou de estado
 ## Casos típicos de A1
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — Sou trabalhadora, mas hoje estou cansada.
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz é muito gente boa, mas está bravo.
+- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz é muito gente boa, mas está zangado.
 - *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — A mãe de Maialen é jovem. Está contente porque hoje é o aniversário dela.
 
 ## Pergunte corretamente

@@ -79,7 +79,7 @@ exercises:
     es: die Zeitung von heute
 ---
 
-Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zum Repertoire von A1 hinzufügt (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Es sind diejenigen, die in jeder A2-Prüfung vorkommen und die "Rose" des Baskischen vervollständigen.
+Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zum Repertoire von A1 hinzufügt (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Es sind diejenigen, die in jeder A2-Prüfung vorkommen und die „Rose“ des Baskischen vervollständigen.
 
 ## NORENTZAT — für wen (Destinativ)
 
@@ -128,7 +128,7 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 | Deutsch | Baskisch |
 |---|---|
 | In Richtung Berg | *mendi**rantz*** |
-| In Richtung nach Hause | *etxe**rantz*** |
+| In Richtung Zuhause | *etxe**rantz*** |
 | In Richtung Süden | *hego**rantz*** |
 | In deine Richtung | *zu**ganantz*** (bei Personen steht *-ntz* hinter *-gana*, wie in *zugana*) |
 
@@ -136,7 +136,7 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 >
 > *Itsaso**rantz** dago etxea.* — Das Haus ist in Richtung Meer ausgerichtet.
 
-> **Unterschied zu NORA (-ra):** *NORA* bezeichnet ein konkretes Ziel ("ich fahre nach Bilbao"); *NORANTZ* bezeichnet eine ungefähre Richtung ("ich fahre in Richtung Bilbao", ohne Garantie anzukommen).
+> **Unterschied zu NORA (-ra):** *NORA* bezeichnet ein konkretes Ziel („ich fahre nach Bilbao“); *NORANTZ* bezeichnet eine ungefähre Richtung („ich fahre in Richtung Bilbao“, ohne Garantie anzukommen).
 
 ## ZERGATIK / NORENGATIK — wegen (Motivativ)
 
@@ -152,7 +152,7 @@ Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu 
 | die Liebe | *maitasunarengatik* | wegen der Liebe |
 | der Regen | *euriagatik* | wegen des Regens |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Danke, dass du gekommen bist, meinetwegen!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — Danke, dass du meinetwegen gekommen bist!
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — Ich kam wegen des Verkehrs zu spät.
 >
@@ -167,12 +167,12 @@ Du hast *NON* (-an: in) bereits in A1 gesehen. **NONGO** und **NOIZKO** wandeln 
 | Deutsch | Baskisch |
 |---|---|
 | Die Leute **aus** Bilbao | *Bilbo**ko** jendea* |
-| Das Museum **von** Donosti | *Donostia**ko** museoa* |
+| Das Museum **von** Donostia | *Donostia**ko** museoa* |
 | Die Zeitung **von** heute | *Gaur**ko** egunkaria* |
 | Die Prüfung **von** morgen | *Bihar**ko** azterketa* |
 | Das Fest **im** Juli | *Uztaileko jaia* |
 
-> Dies ist der Fall **NONGO/NOIZKO** (-ko nach Vokal: *Bilboko, etxeko*; -eko nach Konsonant: *uztaileko*; bei Adverbien -ko oder -go: *gaurko, oraingo*): "woher" / "von wann" im attributiven Sinne.
+> Dies ist der Fall **NONGO/NOIZKO** (-ko nach Vokal: *Bilboko, etxeko*; -eko nach Konsonant: *uztaileko*; bei Adverbien -ko oder -go: *gaurko, oraingo*): „woher“ / „von wann“ im attributiven Sinne.
 
 | Form | Wofür |
 |---|---|
@@ -224,4 +224,4 @@ Jetzt beherrschst du alle Grundfälle:
 
 > **A2-Herausforderung:** Schreibe einen Satz mit jedem Fall unter Verwendung des Substantivs *herri* (Dorf). Du wirst sehen, wie die ganze Maschinerie des Baskischen an einem einzigen Wort funktioniert.
 
-> **Pädagogischer Hinweis:** Diese Deklinationen sind das "Tor zu B1": Wenn du sie beherrschst, kannst du bereits informationsreiche Sätze bilden (Ziel, Grund, Attribut, Richtung). In B1 werden die abstrakten Verwendungen vertieft und einige weitere hinzugefügt (Instrumental mit kausaler Bedeutung, erweiterter Partitiv).
+> **Pädagogischer Hinweis:** Diese Deklinationen sind das „Tor zu B1“: Wenn du sie beherrschst, kannst du bereits informationsreiche Sätze bilden (Ziel, Grund, Attribut, Richtung). In B1 werden die abstrakten Verwendungen vertieft und einige weitere hinzugefügt (Instrumental mit kausaler Bedeutung, erweiterter Partitiv).

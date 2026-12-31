@@ -136,7 +136,7 @@ exercises:
 >
 > *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — 피레네 산맥에 다시 곰이 살고 있어요. 수는 적지만 있긴 합니다.
 
-## 당신의 동물에 대해 이야기하기
+## 여러분의 동물에 대해 이야기하기
 
 > ***Animaliarik baduzu**?* — 동물 키우세요?
 >

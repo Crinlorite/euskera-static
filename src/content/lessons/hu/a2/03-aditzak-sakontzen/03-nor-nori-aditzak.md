@@ -155,7 +155,7 @@ Ha múltbeli tetszésről beszélsz:
 >
 > *Ez zitzaion gustatu opari hori.* — Nem tetszett neki az az ajándék.
 
-> Vigyázat: *gustatu zitzaidan* (= tetszett, lezárt esemény) kontra *gustatzen zitzaidan* (= tetszeni szokott, szokás).
+> Vigyázat: *gustatu zitzaidan* (= tetszett, lezárt esemény) kontra *gustatzen zitzaidan* (= régen mindig tetszett, szokás).
 
 ## *Iruditu* (tűnni) — személyes vélemény
 
@@ -194,4 +194,4 @@ Az egyik leghasznosabb formula az A2 szinten:
 2. **NOR-egyeztetés.** Ha a dolog többes számú, a segédige is többes számú: *zaizkit, zaizkio, zaizkigu...*
 3. **Van ezenkívül egy bizalmas megszólítás, a *hitanoa* vagy *hika***, saját alakokkal (*zait* → *zaidak / zaidan*, aszerint, hogy férfinak vagy nőnek beszélsz). Ez is *batua*, de csak nagyon közel állók között használják; az A2 szinten elég tudni, hogy létezik, és a táblázat alakjait használni.
 
-> **Kulturális megjegyzés:** a baszkul beszélők (kedvesen) gyakran élnek az *iruditzen zait* fordulattal, hogy óvatosan mondjanak véleményt: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ez az árnyalt "nekem úgy tűnik, hogy..." baszk változata.
+> **Kulturális megjegyzés:** a baszkul beszélők gyakran túlzásba viszik (szeretettel mondjuk) az *iruditzen zait* fordulatot, hogy óvatosan mondjanak véleményt: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ez az árnyalt "nekem úgy tűnik, hogy..." baszk változata.

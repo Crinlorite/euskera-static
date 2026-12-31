@@ -63,20 +63,20 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "eth grop d'amics des joeni" }
 ---
 
-En aguesta unitat mos centram ena gent que t'entornege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classe. Eth basc a paraules precises entà distinguir aguesti tipes de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").
+En aguesta unitat mos centram ena gent que t'entornege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classa. Eth basc a paraules precises entà distinguir aguesti tipes de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").
 
 ## Es paraules clau
 
 | Basc | Aranés | De qué tipe de relacion |
 |---|---|---|
-| *laguna* | amic/amiga | confidança personau |
-| *lagun mina* | amic/amiga intime/a | confidança maxima |
+| *laguna* | amic/amiga | confiança personau |
+| *lagun mina* | amic/amiga intim/a | confiança maxima |
 | *bizilaguna* | vesin/vesia | compartís bastiment / portau |
 | *auzokidea* | vesin/vesia | deth barri |
-| *ikaskidea* | companh/companha de classe | euskaltegi, institut, universitat |
+| *ikaskidea* | companh/companha de classa | euskaltegi, institut, universitat |
 | *lankidea* | companh/companha de trabalh | dera oficina |
-| *ezaguna* | coneishut/coneishuda | te sòne mès pòca relacion |
-| *ezezaguna* | desconeishut/desconeishuda | non te sòne |
+| *ezaguna* | coneishut/coneishuda | te sone mès pòca relacion |
+| *ezezaguna* | desconeishut/desconeishuda | non te sone |
 
 ## Eth sufixe -kide
 
@@ -88,7 +88,7 @@ Fòrça productiu en basc. Signifique "membre / companh":
 - **bizikide** = *bizi* (víuer) + *kide* → convivent
 - **pisukidea** = *pisu* (pis) + *kide* → companh de pis
 
-> S'un còp non te brembes era paraula concreta, *X-kidea* foncione coma solucion d'emergéncia: "membre/companh deth grop X".
+> S'un còp non te brembes era paraula concrèta, *X-kidea* foncione coma solucion d'emergéncia: "membre/companh deth grop X".
 
 ## Bizilaguna vs auzokidea
 
@@ -97,11 +97,11 @@ Ambdús se tradusissen coma "vesin", mès i a un matís:
 - **bizilaguna** → qui viu en tòn madeish bastiment / portau. Lo ves en ascensor, ena escala.
 - **auzokidea** → vesin deth barri, en un sentit mès ample.
 
-Ena conversacion quotidiana se barregen, mès en contèxtes formaus (assemblades de comunitat, avisi en portau) sòl aparéisher **bizilaguna**.
+Ena conversacion quotidiana se barregen, mès en contèxtes formaus (amassades de comunitat, avisi en portau) sòl aparéisher **bizilaguna**.
 
 ## Kuadrilla — quauquarren mès qu'un grop d'amics
 
-Era **kuadrilla** ei ua institucion sociau fòrça pròpria d'Euskal Herria: un grop barrat d'amics/amigues que se forme normament ena adolescéncia e se manten pendent decades.
+Era **kuadrilla** ei ua institucion sociau fòrça pròpria d'Euskal Herria: un grop barrat d'amics/amigues que se forme normaument ena adolescéncia e se manten pendent decades.
 
 - **Nire kuadrillarekin afaltzera noa.** — Vau a sopar damb era mia kuadrila.
 - **Bera nire kuadrillakidea da.** — Ei dera mia kuadrila.

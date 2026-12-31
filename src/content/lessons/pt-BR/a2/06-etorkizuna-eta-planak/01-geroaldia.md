@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (terminará)
 ---
 
-Até agora você sabia falar do presente e do passado. Esta unidade abre a terceira porta: **o futuro** (*geroaldia*). A boa notícia: se você já domina os particípios (e você os domina desde o A1!), o futuro é quase um presente — ele é construído **sobre o particípio**, sem formas novas do auxiliar.
+Até agora você sabia falar do presente e do passado. Esta unidade abre a terceira porta: **o futuro** (*geroaldia*). A boa notícia: se você já domina os particípios (e você os domina desde o A1!), o futuro sai quase de graça — ele é construído **sobre o particípio**, sem formas novas do auxiliar.
 
 ## A fórmula
 

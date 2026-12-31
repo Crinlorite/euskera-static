@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Non nago?', es: 'Gdzie jestem?' }
 ---
 
-Znasz już sufiks **`-(e)n`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.
+Znasz już przyrostek **`-(e)n`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.
 
 ## Pytanie: Non dago…?
 
@@ -126,7 +126,7 @@ Czasownikiem jest **egon** („być”, „znajdować się”), który już znas
 
 ## Odpowiedź: miejsce + `-(e)an` + dago
 
-Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca:
+Aby powiedzieć, **gdzie coś jest**, dodaj przyrostek **`-(e)an`** do nazwy miejsca:
 
 | Zakończenie nazwy miejsca | Schemat | Przykład |
 |---|---|---|
@@ -134,7 +134,7 @@ Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca
 | Samogłoska bez końcowego -a (*mendi*, *kale-*, *Bilbo*) | + an (rzeczowniki pospolite) / + n (nazwy własne) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Spółgłoska (*Madril*, *lur*) | + en (nazwy własne) / + ean (rzeczowniki pospolite) | Madril → **Madrilen**; lur → **lurrean** |
 
-> Uwaga dotycząca słów takich jak *kale* (ulica): gdy mają rodzajnik *kalea* („ta ulica”), usuwa się `-a` z rodzajnika przed dodaniem sufiksu: *kalea* → *kale-an* = **kalean** („na ulicy”).
+> Uwaga dotycząca słów takich jak *kale* (ulica): gdy mają rodzajnik *kalea* („ta ulica”), usuwa się `-a` z rodzajnika przed dodaniem przyrostka: *kalea* → *kale-an* = **kalean** („na ulicy”).
 
 ## Pełne przykłady
 
@@ -145,7 +145,7 @@ Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca
 - **Ni euskaltegian nago.** — Jestem w euskaltegi.
 - **Bilbo Bizkaian dago.** — Bilbao jest w Bizkai.
 
-## Mini-dialog
+## Minidialog
 
 > — *Aupa! **Non dago** liburutegia?* — Cześć! Gdzie jest biblioteka?
 >
@@ -153,4 +153,4 @@ Aby powiedzieć, **gdzie coś jest**, dodaj sufiks **`-(e)an`** do nazwy miejsca
 >
 > — *Eskerrik asko!*
 
-> **Wskazówka:** *non* = „gdzie” po baskijsku. Każda odpowiedź na pytanie *non…?* zawiera rzeczownik z sufiksem `-(e)an` lub przysłówek miejsca (*hemen*, *hor*, *han* — poznasz je w następnej lekcji).
+> **Wskazówka:** *non* = „gdzie” po baskijsku. Każda odpowiedź na pytanie *non…?* zawiera rzeczownik z przyrostkiem `-(e)an` lub przysłówek miejsca (*hemen*, *hor*, *han* — poznasz je w następnej lekcji).

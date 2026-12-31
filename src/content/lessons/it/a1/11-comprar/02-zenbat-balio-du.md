@@ -112,7 +112,7 @@ Ci sono due strutture frequenti:
 - **Garestia da** — È caro.
 - **Merkea da** — È economico.
 - **Hau garestia da!** — Questo è caro!
-- **Merkeak ere ez!** — Neanche sono economici! (letteralmente: "nemmeno economici")
+- **Merkeak ere ez!** — Non sono neanche economici! (letteralmente: "nemmeno economici")
 
 ## Pagare e il resto
 

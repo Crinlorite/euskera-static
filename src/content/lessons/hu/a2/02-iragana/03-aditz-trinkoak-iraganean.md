@@ -95,7 +95,7 @@ exercises:
     es: voltam (valahol)
 ---
 
-A **szintetikus igék** (*aditz trinkoak*) azok a kevés baszk igék, amelyeket **segédige nélkül**, egyetlen szóban ragoznak. Jelen idejű alakjaikat már ismered: *noa, nator, nabil, daukat, dakit, nago*. Múlt időben párhuzamos alakjaik vannak, amelyeket érdemes felismerni, a leggyakoribbakat pedig használni is.
+A **szintetikus igék** (*aditz trinkoak*) a baszk igéknek az a kis csoportja, amelyet **segédige nélkül**, egyetlen szóban ragoznak. Jelen idejű alakjaikat már ismered: *noa, nator, nabil, daukat, dakit, nago*. Múlt időben párhuzamos alakjaik vannak, amelyeket érdemes felismerni, a leggyakoribbakat pedig használni is.
 
 ## Vizuális összefoglaló
 

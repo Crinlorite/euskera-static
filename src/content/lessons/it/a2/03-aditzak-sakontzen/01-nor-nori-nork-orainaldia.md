@@ -193,4 +193,4 @@ Confronta i tre tipi di "dare":
 2. **Il destinatario prende -(r)i/-ei**: *Anboto**ri** esan diot* (ad Anboto), non *Anbotok* (quello sarebbe il soggetto).
 3. **Il soggetto continua a prendere -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Nota pedagogica:** la tabella NOR-NORI-NORK è famosa per la sua densità. La strategia per l'A2 è **interiorizzare prima le quattro o cinque caselle più usate** e riconoscere le altre in lettura. Le integrerai parlando.
+> **Nota didattica:** la tabella NOR-NORI-NORK è famosa per la sua densità. La strategia per l'A2 è **interiorizzare prima le quattro o cinque caselle più usate** e riconoscere le altre in lettura. Le integrerai parlando.

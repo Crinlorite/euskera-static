@@ -138,7 +138,7 @@ Da meia em diante, falamos em função da hora seguinte com a palavra **gutxi** 
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> Se você vem do português, o mais estranho é que **gutxi** vá **depois** do número, e não antes. *Bederatziak laurden gutxi* literalmente é "as nove um quarto menos".
+> Se você vem do português, o mais estranho é a ordem: dizemos "quinze para as nove", mas em basco a hora vai primeiro e **gutxi** vai **depois** do número. *Bederatziak laurden gutxi* literalmente é "as nove um quarto menos".
 
 ## Tabela resumo
 

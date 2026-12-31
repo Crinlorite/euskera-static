@@ -135,7 +135,7 @@ Fins ara sabies parlar del present i del passat. Aquesta unitat obre la tercera 
 | dut (tinc/he) | **izango dut** | *Denbora izango dut.* — Tindré temps. |
 | nago (estic) | **egongo naiz** | *Etxean egongo naiz.* — Estaré a casa. |
 
-Fixa-t'hi: *izan* serveix per a **ser** i per a **tenir**: el distingeix l'auxiliar (*izango naiz* / *izango dut*).
+Fixa-t'hi: *izan* serveix per a **ser** i per a **tenir**: ho distingeix l'auxiliar (*izango naiz* / *izango dut*).
 
 ## Exemples en context
 
@@ -159,4 +159,4 @@ Fixa-t'hi: *izan* serveix per a **ser** i per a **tenir**: el distingeix l'auxil
 
 ## Truc d'estudi
 
-El futur en basc funciona com una perífrasi verbal en un sentit: **no necessites aprendre conjugacions noves**, només la peça *-ko/-go*. Si dubtes, pensa en el participi (que ja el saps del passat: *erosi dut* = ho he comprat) i enganxa-li el sufix: *erosiko dut*.
+El futur en basc funciona com una perífrasi verbal en un sentit: **no necessites aprendre conjugacions noves**, només la peça *-ko/-go*. Si dubtes, pensa en el participi (que ja saps del passat: *erosi dut* = ho he comprat) i enganxa-li el sufix: *erosiko dut*.

@@ -169,6 +169,6 @@ Nataal bu ñu miin dafay boole ay mbind:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >
-> Maialen tuuti la te sew la. Am na kawar gu xonq te karaw. Am na bët yu wert. Am na linet.
+> Maialen tuuti na te sew na. Am na kawar gu xonq te karaw. Am na bët yu wert. Am na linet.
 
 Xoolal ni ñu ko séddale: **izan** ci mel bu sax (*txikia da*), **ukan** ci kawar ak bët (*ile … du*, *begi … ditu*), te *-dun* ak **izan** ci yëf yu yokk.

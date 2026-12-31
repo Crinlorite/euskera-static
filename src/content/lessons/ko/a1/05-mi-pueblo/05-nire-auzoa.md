@@ -115,7 +115,7 @@ exercises:
 1. 장소가 **어떤지** (크기, 특징): *Nire auzoa txikia eta polita da.*
 2. **무엇이 있고** 없는지: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. 중요한 장소들이 **어디에 있는지**: *Liburutegia plazaren ondoan dago.*
-4. **당신이 어디에**, 누구 옆에 사는지: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **어디에**, 누구 옆에 사는지: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## 묘사 어휘
 

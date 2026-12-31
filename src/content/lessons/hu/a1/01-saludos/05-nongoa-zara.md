@@ -96,7 +96,7 @@ Az eredetre a **Nongoa zara?** kérdést használd, és a helynévvel + a **`-ko
 
 ## Lakóhely: Non bizi zara? → ...n bizi naiz
 
-Arra, hogy most hol élsz, a **Non bizi zara?** ("hol élsz?") kérdést használd + a helynév a **`-(e)n`** helyhatározó esettel:
+Arra, hogy most hol élsz, a **Non bizi zara?** ("hol élsz?") kérdést használd + a helynév az **`-(e)n`** helyhatározó esettel:
 
 | Hely | Lakóhely |
 |---|---|
@@ -105,7 +105,7 @@ Arra, hogy most hol élsz, a **Non bizi zara?** ("hol élsz?") kérdést haszná
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) és a toldalék közé `-e-` (*Madrilen*, *Eibarren*) hang kerül.
+> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) és a toldalék közé `-e-` hang kerül (*Madrilen*, *Eibarren*).
 
 ## A kettő egy beszélgetésben
 

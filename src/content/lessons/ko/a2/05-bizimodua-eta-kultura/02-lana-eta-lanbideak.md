@@ -125,9 +125,9 @@ A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유
 |---|---|
 | 무슨 일을 하세요? | *Zertan egiten duzu lan?* |
 | 사무실에서 일해요 | *Bulego batean lan egiten dut* |
-| 저는 프리랜서입니다 | *Autonomoa naiz* |
+| 저는 자영업자/프리랜서입니다 | *Autonomoa naiz* |
 | 실직 상태입니다 | *Langabezian nago* |
-| 병가/휴직 중입니다 | *Bajan nago* |
+| 병가 중입니다 | *Bajan nago* |
 | 정규직 계약입니다 | *Kontratu mugagabea daukat* |
 | 계약직입니다 | *Kontratu mugatua daukat* |
 | 교대 근무를 합니다 | *Txandaka egiten dut lan* |

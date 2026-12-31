@@ -83,19 +83,19 @@ exercises:
 对于A2水平来说，表达观点是**关键能力**之一。本课将为你提供：
 
 1. 开启一个观点的句式。
-2. 使用 **-ela** 的补语从句（表示“...”）。
-3. 使用 **-enik** 否定观点（我不认为...）。
-4. 使用 **-lako** 和 **zeren** 表达原因（因为...）。
+2. 使用 **-ela** 的补语从句（表示“……”）。
+3. 使用 **-enik** 否定观点（我不认为……）。
+4. 使用 **-lako** 和 **zeren** 表达原因（因为……）。
 
 ## 开启一个观点
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 我认为… | *Uste dut...* |
-| 在我看来… | *Iruditzen zait...* |
+| 我认为…… | *Uste dut...* |
+| 在我看来…… | *Iruditzen zait...* |
 | 依我之见 | *Nire ustez* |
 | 对我来说 | *Niretzat* |
-| 我知道… | *Badakit … -(e)la* |
+| 我知道…… | *Badakit … -(e)la* |
 | 我同意 | *Ados nago* |
 | 我不同意 | *Ez nago ados* |
 | 你说得对 | *Arrazoia duzu* |
@@ -103,19 +103,19 @@ exercises:
 
 ## 使用-**ela**的补语从句
 
-当观点引出另一个句子时，从句动词需要加上后缀 **-(e)la**（表示“...这回事”）。这个变化非常有规律：
+当观点引出另一个句子时，从句动词需要加上后缀 **-(e)la**（表示“……这回事”）。这个变化非常有规律：
 
 | 无后缀 | 带-ela | 中文 |
 |---|---|---|
-| *da* | *dela* | 是 / 在... |
-| *naiz* | *naizela* | （我）是... |
-| *zara* | *zarela* | 你是... |
-| *du* | *duela* | （他/她/它）有... |
-| *ditu* | *dituela* | （他/她/它）有（复数宾语）... |
-| *dut* | *dudala* | （我）有... |
-| *zen* | *zela* | 曾是... |
-| *nuen* | *nuela* | （我）曾有... |
-| *etorriko da* | *etorriko **dela*** | 将会来... |
+| *da* | *dela* | 是…… |
+| *naiz* | *naizela* | （我）是…… |
+| *zara* | *zarela* | 你是…… |
+| *du* | *duela* | （他/她/它）有…… |
+| *ditu* | *dituela* | （他/她/它）有（复数宾语）…… |
+| *dut* | *dudala* | （我）有…… |
+| *zen* | *zela* | 曾是…… |
+| *nuen* | *nuela* | （我）曾有…… |
+| *etorriko da* | *etorriko **dela*** | 将会来…… |
 
 > *Uste dut Anboto pozik **dagoela**.* — 我认为Anboto很高兴。
 >
@@ -141,12 +141,12 @@ exercises:
 
 | 中文 | 巴斯克语 |
 |---|---|
-| 很明显… | *Argi dago + -(e)la* |
-| 重要的是… | *Garrantzitsua da + -tzea* |
-| 确实… | *Egia da + -(e)la* |
-| 可能… | *Posible da + -tzea* |
-| 合乎逻辑的是… | *Logikoa da + -tzea* |
-| 有趣的是… | *Interesgarria da + -tzea* |
+| 很明显…… | *Argi dago + -(e)la* |
+| 重要的是…… | *Garrantzitsua da + -tzea* |
+| 确实…… | *Egia da + -(e)la* |
+| 可能…… | *Posible da + -tzea* |
+| 合乎逻辑的是…… | *Logikoa da + -tzea* |
+| 有趣的是…… | *Interesgarria da + -tzea* |
 
 > *Argi dago ikasten ari **zarela**.* — 很明显你正在学习。
 >
@@ -176,7 +176,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 因为这很重要 | *…, **zeren** garrantzitsua baita* |
-| …，因为他/她来了 | *…, **zeren** etorri baita* |
+| ……，因为他/她来了 | *…, **zeren** etorri baita* |
 
 > 这是一种“罗曼语式”的表原因方式，更正式或用于新闻报道。口语中更常用 *-lako*。
 

@@ -105,11 +105,11 @@ exercises:
     es: nie
 ---
 
-Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habitualen Aspekt**: Du nimmst das Verb (Partizip) und fügst **-tzen** oder **-ten** hinzu, dann kombinierst du es mit dem Hilfsverb **izan** (naiz, zara, da…) oder **ukan** (dut, duzu, du…).
+Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituellen Aspekt**: Du nimmst das Verb (Partizip) und fügst **-tzen** oder **-ten** hinzu, dann kombinierst du es mit dem Hilfsverb **izan** (naiz, zara, da…) oder **ukan** (dut, duzu, du…).
 
 ## Die Regel
 
-| Verbendung | Habituales Suffix | Beispiel |
+| Verbendung | Habituelles Suffix | Beispiel |
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
@@ -126,7 +126,7 @@ Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituale
 
 Diese werden **mit izan** verwendet, weil sie intransitiv sind — das Subjekt erfährt die Handlung ohne ein Objekt:
 
-| Partizip | Habitualer Aspekt | Bedeutung |
+| Partizip | Habitueller Aspekt | Bedeutung |
 |---|---|---|
 | *esnatu* | *esnatzen naiz* | ich wache auf |
 | *jaiki* | *jaikitzen naiz* | ich stehe auf |
@@ -142,7 +142,7 @@ Diese werden **mit izan** verwendet, weil sie intransitiv sind — das Subjekt e
 
 Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 
-| Partizip | Habitualer Aspekt | Bedeutung |
+| Partizip | Habitueller Aspekt | Bedeutung |
 |---|---|---|
 | *gosaldu* | *gosaltzen dut* | ich frühstücke |
 | *bazkaldu* | *bazkaltzen dut* | ich esse zu Mittag |

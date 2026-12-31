@@ -76,7 +76,7 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: '比起肉，我更喜欢鱼' }
 ---
 
-本课汇集了在餐桌上点餐的句式：如何组织*lehen*（前菜）、*bigarren*（主菜）、*postrea*（甜点）这几部分，如何说“我这边要……”，以及如何表达个人偏好。
+本课汇集了在餐桌上点餐的句式：如何组织*lehen*（头盘）、*bigarren*（主菜）、*postrea*（甜点）这几部分，如何说“我这边要……”，以及如何表达个人偏好。
 
 ## 服务员的提问
 
@@ -141,4 +141,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **文化提示：** 在小餐馆里，常常会有一位用餐者替整桌人点餐（*Niretzat legatza eta beretzat haragia* — 我点无须鳕，给他/她点肉）。因此 *niretzat / zuretzat / beretzat* 从第一天起就是非常实用的词。
+> **文化小贴士：** 在小餐馆里，常常会有一位用餐者替整桌人点餐（*Niretzat legatza eta beretzat haragia* — 我点无须鳕，给他/她点肉）。因此 *niretzat / zuretzat / beretzat* 从第一天起就是非常实用的词。

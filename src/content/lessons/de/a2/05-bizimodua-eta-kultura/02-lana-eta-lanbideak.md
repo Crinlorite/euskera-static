@@ -81,7 +81,7 @@ A2 eröffnet dir die Welt der **Arbeit** jenseits von „Ich bin Student / Ich b
 - Arten von Arbeit und Arbeitszeiten.
 - Vorstellungsgespräch.
 - Lebenslauf und Erfahrung.
-- Eine **Beschreibung der Arbeit** zu geben, die du hast oder möchtest.
+- Eine **Beschreibung der Arbeit**, die du hast oder möchtest.
 
 ## Berufe — erweiterte Wiederholung
 
@@ -107,7 +107,7 @@ In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*)
 | Klempner/in | *iturgina* |
 | Elektriker/in | *elektrikaria* |
 
-> **Tipp:** viele Berufe enden auf **-le**, **-tzaile** oder **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Das sind produktive Suffixe.
+> **Tipp:** Viele Berufe enden auf **-le**, **-tzaile** oder **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Das sind produktive Suffixe.
 
 ## Das Suffix -**dun** („der/die hat/trägt“)
 
@@ -185,7 +185,7 @@ Um deine Arbeit komplexer zu beschreiben, solltest du den **Relativsatz** verwen
 | Das Gehalt, das ich bekomme | *Jasotzen dudan soldata* |
 | Der Kurs, den ich gemacht habe | *Egin nuen ikastaroa* |
 
-> **Wie es gebildet wird:** konjugiertes Verb im Präsens oder Präteritum + Suffix **-(e)n** + Substantiv.
+> **Wie es gebildet wird:** konjugiertes Verb im Präsens oder in der Vergangenheit + Suffix **-(e)n** + Substantiv.
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (wenn es bereits auf -n endet, wird nichts extra hinzugefügt).
 

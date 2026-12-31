@@ -92,7 +92,7 @@ exercises:
   explanation: '„On” znaczy „dobry” i pojawia się w wielu powitaniach: „egun on”, „eguerdi on”, „arratsalde on”.'
 ---
 
-W języku baskijskim powitania zmieniają się w zależności od pory dnia. Uniwersalną i najczęstszą formułą jest **Kaixo**, używaną o każdej porze i w stosunku do niemal każdej osoby — tak jak „cześć” po polsku. **Hepa** lub **Aupa** to jeszcze bardziej nieformalne alternatywy, szczególnie wśród młodych ludzi i przyjaciół.
+W języku baskijskim powitania zmieniają się w zależności od pory dnia. Uniwersalną i najczęstszą formułą jest **Kaixo**, używaną o każdej porze i w stosunku do niemal każdej osoby — szerzej niż polskie „cześć”. **Hepa** lub **Aupa** to jeszcze bardziej nieformalne alternatywy, szczególnie wśród młodych ludzi i przyjaciół.
 
 ## Powitania w zależności od pory dnia
 

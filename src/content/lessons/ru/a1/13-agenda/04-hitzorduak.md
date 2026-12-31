@@ -127,8 +127,8 @@ exercises:
 
 | Схема | Пример | Русский |
 |---|---|---|
-| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Я договорился встретиться с Egoitz |
-| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Я встречусь с Egoitz |
+| *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Я договорился/договорилась встретиться с Эгойцем |
+| *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Я встречусь с Эгойцем |
 
 > Суффикс `-ekin` присоединяется к имени. Если имя заканчивается на согласную, добавляется *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Если на гласную, добавляется *-rekin*: *Garazirekin, Anerekin*.
 

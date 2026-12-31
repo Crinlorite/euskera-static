@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'vin (de ver)' }
 ---
 
-No éuscaro, para contar o que fixeches hai pouco —sobre todo hoxe— úsase o **orainaldi burutua** (literalmente "presente perfecto"), que equivale ao *comín / fun* do galego. É o que se coñece como **pasado recente**.
+No éuscaro, para contar o que fixeches hai pouco —sobre todo hoxe— úsase o **orainaldi burutua** (literalmente "presente perfecto"), que equivale ao *comín / fun* do galego. É o que se coñece como **pasado recente**. Pero, a diferenza do galego, normalmente non se usa para onte: para iso hai outro pasado (nivel A2).
 
 ## A fórmula é moi sinxela
 

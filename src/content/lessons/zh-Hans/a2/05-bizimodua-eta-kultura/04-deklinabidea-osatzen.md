@@ -152,13 +152,13 @@ exercises:
 | 爱 | *maitasunarengatik* | 因为爱 |
 | 雨 | *euriagatik* | 因为下雨 |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — 谢谢你为我而来！
+> *Eskerrik asko **etorri zarelako, niregatik**!* — 谢谢你因为我而来！
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — 我因为堵车迟到了。
 >
 > *Zergatik egin duzu hori? — **Zugatik**.* — 你为什么这么做？ — 因为你。
 
-> **注意：** 区分 *-gatik*（原因：“因为”、“由于……的缘故”）和 *-rentzat*（接收者：“为了”）。这和中文一致：*zuregatik egin dut* = 我是**因为**你做的；*zuretzat egin dut* = 我是**为了**你做的。
+> **注意：** 区分 *-gatik*（原因：“因为”、“由于……的缘故”）和 *-rentzat*（接收者：“为”、“给”）。这和中文一致：*zuregatik egin dut* = 我是**因为**你做的；*zuretzat egin dut* = 我是**给**你做的。
 
 ## NONGO / NOIZKO — 来自何处/何时
 
@@ -224,4 +224,4 @@ exercises:
 
 > **A2挑战：** 用名词 *herri*（村庄）对每个格各造一个句子。你会看到巴斯克语的整个机制如何在一个词上运作。
 
-> **教学提示：** 这些变格是“通往B1的大门”：如果你掌握了它们，你就能构建包含丰富信息（目的地、原因、定语、方向）的句子。在B1级别，你将深化学习它们的抽象用法，并会增加一些新的格（具有原因价值的工具格，扩展的部分格）。
+> **教学提示：** 这些变格是“通往B1的大门”：如果你掌握了它们，你就能构建包含丰富信息（目的地、原因、定语、方向）的句子。在B1级别，你将深化学习它们的抽象用法，并会增加一些新的格（表示原因的工具格，扩展的部分格）。

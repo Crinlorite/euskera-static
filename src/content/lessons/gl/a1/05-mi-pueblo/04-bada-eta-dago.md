@@ -142,7 +142,7 @@ Para dicir **"non hai"** usamos o partitivo **`-rik`** sobre o substantivo:
 
 ## Cando xa sabes que existe — pregunta pola localización
 
-Unha vez che confirman que existe, o natural é preguntar **onde está**, e aí cambias ao patrón da lección anterior:
+Unha vez que che confirman que existe, o natural é preguntar **onde está**, e aí cambias ao patrón da lección anterior:
 
 > — *Ba al dago kutxazain automatikorik herrian?* — Hai un caixeiro automático na vila?
 >

@@ -113,7 +113,7 @@ Az **életmódról** és a **környezetről** szóló beszélgetés az A2 klassz
 | Jól aludni | *ondo lo egin* |
 | Dohányozni | *erre* |
 | Alkoholt inni | *alkohola edan* |
-| Nem túlzásba vinni a sót | *gatzaz ez abusatu* |
+| Nem vinni túlzásba a sót | *gatzaz ez abusatu* |
 
 > Tipikus mondatok:
 >

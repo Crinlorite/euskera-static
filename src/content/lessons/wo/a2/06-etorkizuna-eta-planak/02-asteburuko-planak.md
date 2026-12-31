@@ -105,7 +105,7 @@ exercises:
     es: ayubés bi di ñëw
 ---
 
-Xam nga tabax futir. Léegi **jëfandikoo ko ci li ko gën a soxla bés bu ne: def ay plaa**. Njàng bii jox na la màndarga yu jamono bu futir ak anam ngir wax mébét ak dogal.
+Xam nga tabax futir. Léegi **jëfandikoo ko ci li ko gën a soxla bés bu ne: def ay plaan**. Njàng bii jox na la màndarga yu jamono bu futir ak anam ngir wax mébét ak dogal.
 
 ## Màndarga yu futir
 
@@ -131,18 +131,18 @@ Ak tontu yu yoon:
 
 > *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — Gaawu dinaa dem tund, dibéer dinaa toog ci kër, teey.
 >
-> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — Xamuma ko ba tay. Xëyna dinaa génn ak xarit.
+> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — Xamuma ko ba tey. Xëyna dinaa génn ak xarit.
 
 ## Mébét ak dogal
 
 | Wolof | Euskera | Maanaa bu xóot |
 |---|---|---|
-| Am naa mébét tukki | *Bidaiatzeko **asmoa dut*** | plaa ci bopp |
+| Am naa mébét tukki | *Bidaiatzeko **asmoa dut*** | plaan ci bopp |
 | Dogal naa soppi liggéey | *Lanez aldatzea **erabaki dut*** | dogal bu defu |
 | Bëgg naa dem | *Joateko **gogoa daukat*** | bëgg-bëgg |
 | Maa ngi ci mébétu dem | *Joateko **asmotan nabil*** | maa ngi ci xalaat bi |
 
-Anam bu benn: **jëf + -t(z)eko + tur (asmoa/gogoa)**. Li nga xam ci *-tzeko* (ngir lan), loolu moo ko yomb.
+Anam bu benn: **jëf + -t(z)eko + tur (asmoa/gogoa)**. Li nga xam ci *-tzeko* (ngir lan), loolu yomb na la.
 
 ## Misaal ci kàddu
 
@@ -162,6 +162,6 @@ Anam bu benn: **jëf + -t(z)eko + tur (asmoa/gogoa)**. Li nga xam ci *-tzeko* (n
 >
 > *— Ederra plana! Ni ere joango naiz. Gimnasioa **datorren astean** ere hor **egongo da**.* 😄
 
-## Mbind mu gàtt: sama plaa
+## Mbind mu gàtt: sama plaan
 
 > *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut — afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*

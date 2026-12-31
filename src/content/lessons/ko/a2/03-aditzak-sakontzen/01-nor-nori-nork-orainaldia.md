@@ -95,7 +95,7 @@ exercises:
 
 - 맨 앞의 **d-** (현재).
 - 중앙의 **-i-** (NOR-NORI-NORK의 "어근"입니다).
-- 내재 접사 **-NORI-** (누구에게).
+- 접요사 **-NORI-** (누구에게).
 - 맨 끝의 **-NORK** (누가 하는지).
 
 ## A2 레벨에 가장 유용한 형태들
@@ -175,7 +175,7 @@ NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 | NOR-NORK (단순 타동사) | *Opari bat eman dut.* | 선물을 하나 주었다. |
 | NOR-NORI-NORK (수신자 있음) | *Opari bat eman diot Ainarari.* | Ainara에게 선물을 하나 주었다. |
 
-> 수신자는 <strong>NORI 격</strong>(-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*)을 사용합니다. A1에서 배웠습니다. 여기서는 동사의 **내재 접사**입니다.
+> 수신자는 <strong>NORI 격</strong>(-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*)을 사용합니다. A1에서 배웠습니다. 여기서는 동사의 **접요사**입니다.
 
 ## 짧은 대화
 

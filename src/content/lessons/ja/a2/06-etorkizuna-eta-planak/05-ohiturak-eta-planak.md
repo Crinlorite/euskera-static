@@ -139,7 +139,7 @@ exercises:
 | 行く（習慣） | *joaten naiz* / *joan ohi naiz* | 習慣的現在 |
 | 行っているところだ | *joaten ari naiz* | 現在進行形 |
 | 行った（今日） | *joan naiz* | 最近の過去 |
-| 行った（ある日） | *joan nintzen* | 点過去 |
+| 行った（ある日） | *joan nintzen* | 完了過去 |
 | 行っていた / よく行っていた | *joaten nintzen* / *joan ohi nintzen* | 習慣的過去 |
 | 行くだろう | ***joango naiz*** | **未来** |
 

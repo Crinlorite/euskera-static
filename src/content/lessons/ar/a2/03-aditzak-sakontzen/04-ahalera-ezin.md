@@ -80,7 +80,7 @@ exercises:
 | هل يمكنك رؤيته؟ | *Ikusi **ahal duzu**?* |
 | هل يمكننا التحدث معك؟ | *Hitz egin **ahal dugu** zurekin?* |
 
-> *Ahal* لا تتغير صيغتها: وللماضي التام والمستقبل تُضاف إليها **izan / izango**: *jakin ahal izan dut* (استطعت أن أعرف)، *etorri ahal izango da* (سيستطيع المجيء). ستراها أدناه.
+> *Ahal* لا تتغير صيغتها: وللماضي القريب والمستقبل تُضاف إليها **izan / izango**: *jakin ahal izan dut* (استطعت أن أعرف)، *etorri ahal izango da* (سيستطيع المجيء). ستراها أدناه.
 
 ## الخيار الثاني: صيغة ahalera "الحقيقية" — *dezaket / naiteke*
 
@@ -92,7 +92,7 @@ exercises:
 |---|---|---|
 | nik | **dezaket** | أنا أستطيعه |
 | zuk | **dezakezu** | أنت تستطيعه |
-| hark | **dezake** | هو/هي يستطيعه |
+| hark | **dezake** | هو/هي يستطيعه/تستطيعه |
 | guk | **dezakegu** | نحن نستطيعه |
 | zuek | **dezakezue** | أنتم تستطيعونه |
 | haiek | **dezakete** | هم يستطيعونه |
@@ -105,7 +105,7 @@ exercises:
 |---|---|---|
 | ni | **naiteke** | أنا أستطيع |
 | zu | **zaitezke** | أنت تستطيع |
-| hura | **daiteke** | هو/هي يستطيع |
+| hura | **daiteke** | هو/هي يستطيع/تستطيع |
 | gu | **gaitezke** | نحن نستطيع |
 | zuek | **zaitezkete** | أنتم تستطيعون |
 | haiek | **daitezke** | هم يستطيعون |
@@ -120,7 +120,7 @@ exercises:
 
 | النوع | البنية | مثال |
 |---|---|---|
-| متعدٍ | partizipio (بدون النهاية النهائية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
+| متعدٍ | partizipioa (بدون النهاية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
 | لازم | partizipioa (بدون النهاية المعتادة) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
 
 > **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة. ويحتفظ *jaiki* بـ *-i*: *jaiki → jaiki* (*ireki → ireki*، *itxi → itxi*).
@@ -140,7 +140,7 @@ exercises:
 | لا يمكن المعرفة | *Ezin da jakin* |
 | لا يمكننا الانتظار | *Ezin dugu itxaron* |
 
-> تأتي *Ezin* قبل الفعل المساعد (مثل *ez*)، ويبقى الفعل بعده: *ezin naiz joan* (= *ezin joan naiz*). والفعل المساعد هو فعل الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. وهي صيغة شائعة الاستخدام جدًا.
+> تأتي *Ezin* قبل الفعل المساعد (مثل *ez*)، ويبقى الفعل بعده: *ezin naiz joan* (= *ezin joan naiz*). والفعل المساعد هو الذي يطلبه الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. وهي صيغة شائعة الاستخدام جدًا.
 
 ## في الماضي: *nezakeen / nintekeen / ezin nuen*
 

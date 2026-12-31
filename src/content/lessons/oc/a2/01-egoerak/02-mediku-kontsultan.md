@@ -70,21 +70,21 @@ exercises:
     es: Repausar
 ---
 
-Aguesta leccion ei un **simulacre complet de consulta medica**. Amàsse eth vocabulari dera leccion anteriora damb expressions de temps (cada quant, abans/dempús de) e formules frequentes. Era consulta ei un des contèxtes mès utils entà A2: apareish en quinsevolh examen oficiau.
+Aguesta leçon ei un **simulacre complèt de consulta medica**. Amasse eth vocabulari dera leçon anteriora damb expressions de temps (cada quant, abans/dempús de) e formules freqüentes. Era consulta ei un des contèxtes mès utils entà A2: apareish en quinsevolh examen oficiau.
 
 ## Demanar ora
 
 > *Egun on. **Hitzordua eskatu nahi dut** familia-medikuarekin.*
 
-Variants:
+Variantes:
 
 - *Hitzordua emango didazu?* — Me pòt dar ora?
-- *Larrialdietara joan behar dut.* — È de besonh anar a urgéncies.
+- *Larrialdietara joan behar dut.* — È de besonh anar tà urgéncies.
 - *Bihar goizerako badago tarterik?* — I a lòc entà deman peth maitin?
 
-## Frequéncia damb -**ero** / -**ro**
+## Freqüéncia damb -**ero** / -**ro**
 
-Entà indicar "cada + unitat de temps", eth basc ahige ath substantiu de temps eth sufix **-ero** (**-ro** se acabe en *-a*, *-e* o *-i*). Se i a un nombre dauant non s'emplegue eth sufix: se ditz *X orduan behin* ("un còp cada X ores"):
+Entà indicar "cada + unitat de temps", eth basc ahig ath substantiu de temps eth sufixe **-ero** (**-ro** se acabe en *-a*, *-e* o *-i*). Se i a un nombre deuant non s'emplegue eth sufixe: se ditz *X orduan behin* ("un còp cada X ores"):
 
 | Aranés | Basc |
 |---|---|
@@ -96,29 +96,29 @@ Entà indicar "cada + unitat de temps", eth basc ahige ath substantiu de temps e
 | Cada mes | *hilero* |
 | Cada an | *urtero* |
 
-> Ei eth madeish sufix que ja emplegues en *egunero* (cada dia) en A1. Ací l'amplies a d'autes unitats (*orduero*, *astero*, *hilero*, *urtero*); damb un nombre dauant, rebrembe-te: *bi orduan behin*, *zortzi orduan behin*.
+> Ei eth madeish sufixe que ja emplegues en *egunero* (cada dia) en A1. Ací l'amplies a d'autes unitats (*orduero*, *astero*, *hilero*, *urtero*); damb un nombre deuant, rebremba-te: *bi orduan behin*, *zortzi orduan behin*.
 
-## Abans / dempús de manjar
+## Abans / dempús de minjar
 
-Es indicacions deth metge sòlen portar aguestes formules:
+Es indicacions deth mètge sòlen portar aguestes formules:
 
-- *Jan **baino lehen*** — abans de manjar
-- *Jan **ondoren*** / *Jan **eta gero*** — dempús de manjar
+- *Jan **baino lehen*** — abans de minjar
+- *Jan **ondoren*** / *Jan **eta gero*** — dempús de minjar
 - *Goizean baraurik* — peth maitin en dejun
 - *Lo egin baino lehen* — abans de dormir
 
-## "Melhor" / "Pèger"
+## "Milhor" / "Pitjor"
 
-Entà respóner coma te tròbes:
+Entà respóner com te tròbes:
 
 | Aranés | Basc |
 |---|---|
-| Estau melhor | *Hobeto nago* |
-| Estau pèger | *Okerrago nago* |
-| Parier | *Berdin nago* |
-| Fòrça melhor | *Askoz hobeto* |
+| Sò milhor | *Hobeto nago* |
+| Sò pitjor | *Okerrago nago* |
+| Parièr | *Berdin nago* |
+| Fòrça milhor | *Askoz hobeto* |
 
-> **Nòta:** *hobe* (adjectiu) e *hobeto* (advèrbi) son irregulars. Non i a *\*onago* — eth comparatiu de *ona* ei *hobea*. Ac vederam en detalh ena unitat 4.
+> **Nòta:** *hobe* (adjectiu) e *hobeto* (advèrbi) son irregulars. Non i a *\*onago* — eth comparatiu de *ona* ei *hobea*. Ac veiram en detalh ena unitat 4.
 
 ## Dialòg modèl
 
@@ -136,11 +136,11 @@ Entà respóner coma te tròbes:
 
 ## Frases clau entà memorizar
 
-- *Hitzordua eskatu nahi dut.* — Vòi demanar ora.
+- *Hitzordua eskatu nahi dut.* — Voi demanar ora.
 - *Min handia daukat hemen.* — Me hè fòrça mau ací.
 - *Duela bi egun hasi zen.* — Comencèc hè dus dies.
-- *Errezeta emango dizut.* — Vos darè ua recepta.
-- *Errezetarik gabe saltzen al duzue?* — Ac venetz sense recepta?
-- *Bajan nago.* — Estau de baisha.
+- *Errezeta emango dizut.* — Vos darè ua recèpta.
+- *Errezetarik gabe saltzen al duzue?* — Ac venetz sense recèpta?
+- *Bajan nago.* — Sò de baisha.
 
-> **Nòta culturau:** Osakidetza (eth servici public de salut basc) a era sua pròpria terminologia bilingüa; fòrça formularis e cartèls apareishen en basc prumèr. Familiarizar-te damb paraules coma *anbulatorioa*, *larrialdiak* o *errezeta* t'oriente en quinsevolh centre.
+> **Nòta culturau:** Osakidetza (eth servici public de salut basc) a era sua pròpria terminologia bilingüa; fòrça formularis e cartèus apareishen en basc prumèr. Familiarizar-te damb paraules coma *anbulatorioa*, *larrialdiak* o *errezeta* t'oriente en quinsevolh centre.

@@ -135,7 +135,7 @@ Bardzo baskijska formuła: uczucie ci coś "daje":
 | Polski | Baskijski |
 |---|---|
 | Wstydzę się | *Lotsa ematen dit* |
-| Przykro mi | *Pena ematen dit* |
+| Sprawia mi to przykrość | *Pena ematen dit* |
 | Złości mnie to | *Amorrua ematen dit* |
 | Boję się | *Beldurra ematen dit* |
 
@@ -232,7 +232,7 @@ Są to konstrukcje, które pojawiają się na każdym egzaminie A2:
 >
 > *Bai goizean, bai arratsaldean, lan egin behar dut.* — Muszę pracować zarówno rano, jak i po południu.
 
-## Mini-tekst z opinią
+## Minitekst z opinią
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 

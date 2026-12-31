@@ -76,13 +76,13 @@ exercises:
     - { eu: "astean behin", es: "un còp per setmana" }
 ---
 
-En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`, `-o`…), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
+En aguesta leçon aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`, `-o`…), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…
 
 ## Vèrbs clau
 
 | Basc | Aranés |
 |---|---|
-| *garbitu* | netear |
+| *garbitu* | netejar |
 | *prestatu* | preparar |
 | *jaso* | amassar |
 | *jantzi* | vestir / méter |
@@ -96,12 +96,12 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 | Trabalh | Com se ditz |
 |---|---|
-| Hèr eth lheit | *ohea egin* / *ohea jantzi* |
+| Hèr eth lhet | *ohea egin* / *ohea jantzi* |
 | Lauar es plats | *ontziak garbitu* / *harrikoa egin* |
 | Passar er aspirador | *xurgagailua pasatu* |
 | Esténer era ròba | *arropa zabaldu* |
 | Lissar era ròba | *arropa lisatu* |
-| Netear eth banh | *komuna garbitu* |
+| Netejar eth banh | *komuna garbitu* |
 | Trèir es escobilhes | *zaborra atera* |
 | Preparar eth dinar | *bazkaria prestatu* |
 | Hèr es crompes | *erosketak egin* |
@@ -109,18 +109,18 @@ En aguesta leccion aprenes es vèrbs basics entà parlar des **etxeko lanak** (t
 
 ## Dera forma de diccionari ath present abituau
 
-Quan ua accion se repetís abituaument (cada dia, cada setmana…), eth vèrb cambie ara forma damb `-tzen` o `-ten` (era que vedes ena unitat 7) + er auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ja coneishes de *ukan*):
+Quan ua accion se repetís abituaument (cada dia, cada setmana…), eth vèrb càmbie ara forma damb `-tzen` o `-ten` (era que vederes ena unitat 7) + er auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que ja coneishes de *ukan*):
 
 | Persona | Exemple | Aranés |
 |---|---|---|
 | Nik | *Nik etxea **garbitzen dut**.* | Jo netegi era casa. |
 | Zuk | *Zuk arropa **lisatzen duzu**.* | Tu lisses era ròba. |
-| Berak | *Aitak bazkaria **prestatzen du**.* | Mèn pair prepare eth dinar. |
+| Berak | *Aitak bazkaria **prestatzen du**.* | Eth mèn pair prepare eth dinar. |
 | Guk | *Guk erosketak **egiten ditugu**.* | Nosati hèm es crompes. |
 
-> En aguesta leccion non cau dominar era conjugacion. Reten eth patron **`-t(z)en` + dut/du** entà parlar dera rotina.
+> En aguesta leçon non cau dominar era conjugason. Reten eth patron **`-t(z)en` + dut/du** entà parlar dera rotina.
 
-## Frequéncia
+## Freqüéncia
 
 Entà díder cada quan hès un trabalh:
 

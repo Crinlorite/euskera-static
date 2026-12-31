@@ -105,7 +105,7 @@ exercises:
 | Птица | *txoria* |
 | Рыба | *arraina* |
 
-> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — Нашей собаке три года, а кошке одиннадцать. Главный, конечно, кот.
+> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — Нашей собаке три года, а коту одиннадцать. Главный, конечно, кот.
 
 ## На хуторе (baserria)
 

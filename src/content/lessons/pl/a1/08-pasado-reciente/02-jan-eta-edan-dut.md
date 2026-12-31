@@ -115,7 +115,7 @@ exercises:
 | *entzun* | **entzun dut** | posłuchałem/-am |
 | *erosi* | **erosi dut** | kupiłem/-am |
 | *egin* | **egin dut** | zrobiłem/-am |
-| *hartu* | **hartu dut** | wziąłem/-am |
+| *hartu* | **hartu dut** | wziąłem/wzięłam |
 | *ekarri* | **ekarri dut** | przyniosłem/-am |
 | *eraman* | **eraman dut** | zaniosłem/-am |
 | *ikasi* | **ikasi dut** | nauczyłem/-am się / uczyłem/-am się |
@@ -150,7 +150,7 @@ Weźmy jako przykład *ikusi* (widzieć):
 - *Bazkaltzeko arraina jan dut.* — Na obiad zjadłem/-am rybę.
 - *Lagunekin kafea hartu dut.* — Wypiłem/-am kawę z przyjaciółmi.
 - *Mikelek ardoa erosi du.* — Mikel kupił wino.
-- *Guk pelikula bat ikusi dugu.* — Obejrzeliśmy/-łyśmy film.
+- *Guk pelikula bat ikusi dugu.* — Obejrzeliśmy/Obejrzałyśmy film.
 - *Haiek euskara ikasi dute gaur.* — Oni/one uczyli/uczyły się dziś baskijskiego.
 
 ## Przeczenie
@@ -163,7 +163,7 @@ Aby powiedzieć „nie zrobiłem/-am X”, **ez** stawia się przed czasownikiem
 >
 > *Ez dugu ardorik edan.* — Nie piliśmy wina. (Zwróć uwagę na *ardorik*: w przeczeniu dopełnienie często przyjmuje końcówkę partytywną **-rik**.)
 
-## Mini-dialog
+## Minidialog
 
 > *— Zer afaldu duzu gaur, Maialen?*
 >

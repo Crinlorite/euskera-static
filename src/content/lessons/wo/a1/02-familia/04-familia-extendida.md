@@ -61,7 +61,7 @@ exercises:
   explanation: '"Osaba" = nijaay; "izeba" mooy "bàjjen".'
 ---
 
-Lu weesu waajur, rakk ak doom, njaboot bi yaatu na ak nijaay, doomu nijaay / doomu bàjjen, doomu rakk, ak njabootu jëkkër walla jabar. Kos bi ñu gën a jëfandikoo, fii la.
+Lu weesu waajur, rakk ak doom, njaboot gi yaatu na ak nijaay, doomu nijaay / doomu bàjjen, doomu rakk, ak njabootu jëkkër walla jabar. Kos bi ñu gën a jëfandikoo, fii la.
 
 ## Nijaay, bàjjen ak doomu nijaay / doomu bàjjen
 

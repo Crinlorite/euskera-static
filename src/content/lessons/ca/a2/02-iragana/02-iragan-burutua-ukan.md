@@ -183,7 +183,7 @@ Dos verbs molt freqüents mantenen la forma **sintètica** en passat, igual que 
 
 > Quan l'objecte d'una frase negativa és indefinit, sol aparèixer en partitiu (**-ik** rere consonant, **-rik** rere vocal): *filmik*, *ogirik*. *Ezer* ("res") no porta sufix: és un pronom propi de negatives i preguntes. És el mateix partitiu que vas veure a l'A1.
 
-## Mini-narració
+## Mininarració
 
 > *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 

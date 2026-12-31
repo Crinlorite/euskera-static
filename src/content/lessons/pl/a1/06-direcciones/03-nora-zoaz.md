@@ -127,7 +127,7 @@ exercises:
 | ***Nora* goaz?** | Dokąd idziemy? |
 | ***Nora* doaz?** | Dokąd oni/one idą? |
 
-## Sufiks: -ra
+## Przyrostek: -ra
 
 Aby odpowiedzieć, dodajemy **`-ra`** do miejsca docelowego. Schemat zależy od końcówki słowa:
 
@@ -151,11 +151,11 @@ Aby odpowiedzieć, dodajemy **`-ra`** do miejsca docelowego. Schemat zależy od 
 | Madril | **Madrilera** | *Madrilera doaz.* — Jadą do Madrytu. |
 | mendi (góra) | **mendira** | *Mendira goaz larunbatean.* — Idziemy w góry w sobotę. |
 
-> **Mini-wskazówka:** *non* → *nora* podążają za tym samym wzorcem co *kale-an* → *kale-ra*. Jeśli umiesz utworzyć *Bilbon* (w Bilbao), umiesz już utworzyć *Bilbora* (do Bilbao): zamień *-n* na *-ra*. Jeśli umiesz utworzyć *Madrilen*, umiesz utworzyć *Madrilera*. Uwaga na *Iruñea*: końcowe *-a* to rodzajnik i odpada przed *-ra*: *Iruñean*, ale *Iruñera*.
+> **Miniwskazówka:** *non* → *nora* podążają za tym samym wzorcem co *kale-an* → *kale-ra*. Jeśli umiesz utworzyć *Bilbon* (w Bilbao), umiesz już utworzyć *Bilbora* (do Bilbao): zamień *-n* na *-ra*. Jeśli umiesz utworzyć *Madrilen*, umiesz utworzyć *Madrilera*. Uwaga na *Iruñea*: końcowe *-a* to rodzajnik i odpada przed *-ra*: *Iruñean*, ale *Iruñera*.
 
 ## Zertara? — "Po co?"
 
-Aby zapytać, **po co** gdzieś idziesz (w jakim celu), używa się **Zertara zoaz?**, a odpowiada się czasownikiem + sufiksem **`-tzera`**:
+Aby zapytać, **po co** gdzieś idziesz (w jakim celu), używa się **Zertara zoaz?**, a odpowiada się czasownikiem + przyrostkiem **`-tzera`**:
 
 | Pytanie | Odpowiedź |
 |---|---|
@@ -166,7 +166,7 @@ Aby zapytać, **po co** gdzieś idziesz (w jakim celu), używa się **Zertara zo
 
 > **Schemat:** *(rdzeń czasownika: imiesłów bez -i, -tu, -du lub -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. To w zasadzie odpowiednik polskiego bezokolicznika określającego cel, np. "idę *pływać*".
 
-## Mini-rozmowa
+## Minirozmowa
 
 > — *Nora zoaz, Maialen?* — Dokąd idziesz, Maialen?
 >

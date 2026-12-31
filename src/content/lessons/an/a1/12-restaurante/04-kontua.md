@@ -90,7 +90,7 @@ Tres maneras, todas correctas:
 | **Atera kontua, mesedez.** | Posa-me a cuenta, por favor. | neutro |
 | **Kobratuko al didazu?** | Me cobras? | cortés (futuro) |
 
-`Kobratuko al didazu?` s'ascuita muito en bars y restaurants informals. *Al* ye una particla de pregunta y *didazu* ye "(tu a) yo" (NOR-NORI-NORK).
+`Kobratuko al didazu?` s'escuita muito en bars y restaurants informals. *Al* ye una particla de pregunta y *didazu* ye "(tu a) yo" (NOR-NORI-NORK).
 
 ## O precio total
 
@@ -113,15 +113,15 @@ Tres maneras, todas correctas:
 
 En Euskal Herria **a propina no ye obligatoria**. Lo habitual:
 
-- En bars y chentas informals: deixar as monedas sueltas d'o cambio (50 centimos a 1 euro).
-- En restaurants con cuenta mas alta: 1-2 euros por persona si t'ha cuacau.
+- En bars y chentas informals: dixar as monedas sueltas d'o cambio (50 centimos a 1 euro).
+- En restaurants con cuenta más alta: 1-2 euros por persona si t'ha cuacau.
 - Nunca no fa falta o tipico 10% a l'estilo d'atros países.
 
 ## Despedir-se
 
 - **Eskerrik asko, oso goxo zegoen!** — Muitas gracias, yera muito bueno!
 - **Zuri! Agur!** — A tu! Adiós!
-- **Hurrengora arte!** — Dica la proxima!
+- **Hurrengora arte!** — Dica a proxima!
 
 ## Mini-secuencia completa
 
@@ -137,4 +137,4 @@ En Euskal Herria **a propina no ye obligatoria**. Lo habitual:
 >
 > — *Zuri! Agur!*
 
-> **Nota cultural:** deixar a moneda d'o café como chicota propina a o cambrero ye un chesto pro estendillau en bars bascos, sobre tot si te quedas una miqueta a charrar. No s'aspera, pero s'agradeixe.
+> **Nota cultural:** dixar a moneda d'o café como chicota propina a o cambrero ye un chesto prou estendillau en bars bascos, sobre tot si te quedas una miqueta a charrar. No s'aspera, pero s'agradeixe.

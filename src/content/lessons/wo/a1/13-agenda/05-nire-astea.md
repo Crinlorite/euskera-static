@@ -79,7 +79,7 @@ exercises:
     es: féex naa
 ---
 
-Njàng bu mujj ci unite bi: nuy def **ayubés bu mat** boole lépp li nga jàng. Bés yi, futir, randewu, kàddu yu kañ... làkk wi ngir plan.
+Njàng bu mujj ci unite bi: nuy def **ayubés bu mat** boole lépp li nga jàng. Bés yi, futir, randewu, kàddu yu kañ... làkk wi ngir plaan.
 
 ## Laaj bu ubbeeku
 
@@ -157,4 +157,4 @@ joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```
 
-> **Kàddu ci aada:** ci bérab yu bare dinga gis yëf yu mel ni *"Asteburu honetan jaiak"* walla *"Datorren ostiralean kontzertua"*. Kàddu yi ci waxtu ni *datorren* ak *asteburu honetan* feeñ nañu ci waxtaan ak ci bépp yëfu xibaar ci gox bi. Bu nopp bi leen xamee, jàng mbedd mi gën a yomb.
+> **Kàddu ci aada:** ci barab yu bare dinga gis yëf yu mel ni *"Asteburu honetan jaiak"* walla *"Datorren ostiralean kontzertua"*. Kàddu yi ci waxtu ni *datorren* ak *asteburu honetan* feeñ nañu ci waxtaan ak ci bépp yëfu xibaar ci gox gi. Bu nopp bi leen xamee, jàng mbedd mi gën a yomb.

@@ -70,17 +70,17 @@ exercises:
     es: Noppaliku
 ---
 
-Njàng bii mooy jëfandikoo bu mat ci seet bu doktoor. Mu boole kos bu njàng bu njëkk ak kàddu yu jamono (ñaata yoon, balaa / gannaaw) ak kàddu yu bare. Seet bi mooy benn ci bér yu gën a am njariñ ci A2: feeñ na ci bépp egzame bu ofisiyel.
+Njàng bii mooy jëfandikoo bu mat ci seet bu doktoor. Mu boole kos bu njàng bu njëkk ak kàddu yu jamono (ñaata yoon, balaa / gannaaw) ak kàddu yu bare. Seet bi mooy benn ci barab yu gën a am njariñ ci A2: feeñ na ci bépp egzame bu ofisel.
 
-## Laaj rëndewu
+## Laaj randewu
 
 > *Egun on. **Hitzordua eskatu nahi dut** familia-medikuarekin.*
 
 Yeneen:
 
-- *Hitzordua emango didazu?* — Mën nga ma jox rëndewu?
+- *Hitzordua emango didazu?* — Mën nga ma jox randewu?
 - *Larrialdietara joan behar dut.* — War naa dem irjaŋs.
-- *Bihar goizerako badago tarterik?* — Am na bér ëllëg suba?
+- *Bihar goizerako badago tarterik?* — Am na barab ëllëg suba?
 
 ## Ñaata yoon ak -**ero** / -**ro**
 
@@ -118,7 +118,7 @@ Ngir tontu naka nga yaram:
 | Noonu | *Berdin nago* |
 | Gën a baax lool | *Askoz hobeto* |
 
-> **Kàddu:** *hobe* (melokaan) ak *hobeto* (abverb (adverbe)) duñu topp sàrti bi. Amul *\*onago* — konparatif (comparatif) bu *ona* mooy *hobea*. Dinanu ko seet bu baax ci unite 4.
+> **Kàddu:** *hobe* (melokaan) ak *hobeto* (abverb (adverbe)) duñu topp sàrt bi. Amul *\*onago* — konparatif (comparatif) bu *ona* mooy *hobea*. Dinanu ko seet bu baax ci unite 4.
 
 ## Waxtaan bu roy
 
@@ -136,7 +136,7 @@ Ngir tontu naka nga yaram:
 
 ## Kàddu yu am solo ngir denc
 
-- *Hitzordua eskatu nahi dut.* — Bëgg naa laaj rëndewu.
+- *Hitzordua eskatu nahi dut.* — Bëgg naa laaj randewu.
 - *Min handia daukat hemen.* — Metti na ma lool fii.
 - *Duela bi egun hasi zen.* — Tàmbali na am na ñaari bés.
 - *Errezeta emango dizut.* — Dinaa la jox ordonaŋs.

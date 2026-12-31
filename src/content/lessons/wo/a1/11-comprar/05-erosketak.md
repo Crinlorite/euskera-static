@@ -151,4 +151,4 @@ Waxtaan bu bare bu ñuy xalaat:
 3. **Jeexal jënd:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
 4. **Negasooŋ ak njaay:** *Ez dago ...rik* (ak partitif).
 
-> **Kàddu ci aada:** njaboot yu bare dañuy jëndi "bu bés" ci bitik yu gox (fruta-denda, harategia) te ñu dem supermarse rekk ngir njaay yu nekk ci paket. Boole bu ni mel dafa bari, te dañu koy gis rawatina gaawu ci suba ci dëkk bu ne.
+> **Kàddu ci aada:** njaboot yu bare dañuy jëndi "bu bés" ci bitik yu gox (fruta-denda, harategia) te ñu dem supermarse rekk ngir njaay yu nekk ci paket. Boole bu ni mel dafa bare, te dañu koy gis rawatina gaawu ci suba ci dëkk bu ne.

@@ -92,13 +92,13 @@ exercises:
     es: Qué diguères?
 ---
 
-Aguesta leccion amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu l', eth/era l'). Ei era basa entà narrar totes es accions qu'an objècte: *mengèri, vedí, hèri, didí, crompèri, clamèri...*
+Aguesta leçon amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu l', eth/era l'). Ei era basa entà narrar totes es accions qu'an objècte: *mingè, vedí, hí, diguí, crompè, cridè...*
 
 ## Era formula
 
 > **partizipioa + nuen / zenuen / zuen / genuen / zenuten / zuten**
 
-| Pronom | Passat de *dut* | Aranés |
+| Pronòm | Passat de *dut* | Aranés |
 |---|---|---|
 | nik | **nuen** | jo l' |
 | zuk | **zenuen** | tu l' |
@@ -111,35 +111,35 @@ Aguesta leccion amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu 
 
 ## Objècte plurau — *nituen*
 
-S'er objècte ei **plurau** (es libres, es entrades, es bièrres), er auxiliar cambie ara sèrie en **-itu-**:
+S'er objècte ei **plurau** (es libres, es entrades, es cerveses), er auxiliar càmbie ara sèrie en **-itu-**:
 
-| Pronom | Auxiliar plurau | Aranés |
+| Pronòm | Auxiliar plurau | Aranés |
 |---|---|---|
-| nik | **nituen** | jo es |
-| zuk | **zenituen** | tu es |
-| hark | **zituen** | eth/era es |
-| guk | **genituen** | nosati es |
-| zuek | **zenituzten** | vosati es |
-| haiek | **zituzten** | eri/eres es |
+| nik | **nituen** | jo les |
+| zuk | **zenituen** | tu les |
+| hark | **zituen** | eth/era les |
+| guk | **genituen** | nosati les |
+| zuek | **zenituzten** | vosati les |
+| haiek | **zituzten** | eri/eres les |
 
 ## Exemples
 
 | Aranés | Basc |
 |---|---|
-| Mengèri pintxos | *Pintxoak jan **nituen*** |
-| Vedí un filme | *Film bat ikusi **nuen*** |
-| Hèren eth sopar | *Afaria egin **zuten*** |
+| Mingè pintxos | *Pintxoak jan **nituen*** |
+| Vedí un film | *Film bat ikusi **nuen*** |
+| Heren eth sopar | *Afaria egin **zuten*** |
 | Qué diguec? | *Zer esan **zuen**?* |
 | Crompèrem pan | *Ogia erosi **genuen*** |
-| Venèc es dues mòtos | *Bi motoak saldu **zituen*** |
+| Venec es dues mòtos | *Bi motoak saldu **zituen*** |
 
 ## Vèrbs sintetics: *eduki* e *jakin*
 
-Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en present (*daukat, dakit*):
+Dus vèrbs fòrça freqüents mantien era forma **sintetica** en passat, com en present (*daukat, dakit*):
 
 ### *Eduki* (auer, possession)
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
 | nik | **neukan** | jo auia |
 | zuk | **zeneukan** | tu auies |
@@ -150,7 +150,7 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 ### *Jakin* (saber)
 
-| Pronom | Forma | Aranés |
+| Pronòm | Forma | Aranés |
 |---|---|---|
 | nik | **nekien** | jo sabia |
 | zuk | **zenekien** | tu sabies |
@@ -159,7 +159,7 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 | zuek | **zenekiten** | sabíetz |
 | haiek | **zekiten** | sabien |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto auie ua bicicleta arroja de petit.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto auie ua bicicleta ròia de petit.
 >
 > *Ez **zekien** non bizi ginen.* — Non sabie a on viuíem.
 
@@ -167,26 +167,26 @@ Dus vèrbs fòrça frequents mantien era forma **sintetica** en passat, com en p
 
 **1. Era marca -k en subjècte.** Com en present, eth subjècte qu'agís pòrte eth cas ergatiu:
 
-> *Garazi**k** afaria egin **zuen**.* — Garazi hèc eth sopar.
+> *Garazi**k** afaria egin **zuen**.* — Garazi hec eth sopar.
 >
 > *Lander**rek** sarrerak erosi **zituen**.* — Lander crompèc es entrades.
 
-**2. Concordància damb er objècte.** S'er objècte ei singular → *nuen / zuen*; s'ei plurau → *nituen / zituen*. Ei era madeisha règla qu'en present.
+**2. Concordança damb er objècte.** S'er objècte ei singular → *nuen / zuen*; s'ei plurau → *nituen / zituen*. Ei era madeisha règla qu'en present.
 
 ## Negacion
 
-> *Atzo ez nuen filmik ikusi.* — Ager non vedí cap filme.
+> *Atzo ez nuen filmik ikusi.* — Ager non vedí cap film.
 >
 > *Ainarak ez zuen ezer esan.* — Ainara non diguec arren.
 >
 > *Ez genituen sarrerak erosi.* — Non crompèrem es entrades.
 
-> Quan er objècte d'ua frasa negativa ei indefinit, sòl aparéisher en partitiu (**-ik** darrèr consonanta, **-rik** darrèr vocau): *filmik*, *ogirik*. *Ezer* ("arren") non pòrte sufix: ei un pronom pròpri de negatives e qüestions. Ei eth madeish partitiu que vederes en A1.
+> Quan er objècte d'ua frasa negativa ei indefinit, sòl aparéisher en partitiu (**-ik** darrèr consonanta, **-rik** darrèr vocau): *filmik*, *ogirik*. *Ezer* ("arren") non pòrte sufixe: ei un pronòm pròpri de negatives e qüestions. Ei eth madeish partitiu que vederes en A1.
 
 ## Mini-narracion
 
 > *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 
-Fixa-te coma se barregen es formes NOR (*joan ziren, egon ziren*) e NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Es dues leccions se combinen entà narrar.
+Fixa-te com se barregen es formes NOR (*joan ziren, egon ziren*) e NOR-NORK (*eman zuten, irakurri zuten, prestatu zuten*). Es dues leçons se combinen entà narrar.
 
-> **Nòta:** ena pròplèu leccion veiràs es **vèrbs sintetics en passat** (*nindoan, nentorren, nenbilen*) que completen eth passat NOR.
+> **Nòta:** ena pròplèu leçon veiràs es **vèrbs sintetics en passat** (*nindoan, nentorren, nenbilen*) que complèten eth passat NOR.

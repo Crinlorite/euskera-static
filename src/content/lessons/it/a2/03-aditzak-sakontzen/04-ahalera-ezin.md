@@ -187,4 +187,4 @@ Le tre forme coesistono. Al livello A2, produci le prime due e riconosci tutte e
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Nota pedagogica:** al livello A2 la cosa più utile è padroneggiare bene *ezin dut* / *ezin naiz etorri* per "non posso" e *ahal duzu?* per chiedere. Le forme dell'*ahalera* (*dezaket, naiteke*) le integrerai con la lettura. L'unità B1 le approfondisce.
+> **Nota didattica:** al livello A2 la cosa più utile è padroneggiare bene *ezin dut* / *ezin naiz etorri* per "non posso" e *ahal duzu?* per chiedere. Le forme dell'*ahalera* (*dezaket, naiteke*) le integrerai con la lettura. L'unità B1 le approfondisce.

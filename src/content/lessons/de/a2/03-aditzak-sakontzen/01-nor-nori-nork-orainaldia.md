@@ -175,7 +175,7 @@ Vergleiche die drei Arten von „geben“:
 | NOR-NORK (einfach transitiv) | *Opari bat eman dut.* | Ich habe ein Geschenk gegeben. |
 | NOR-NORI-NORK (mit Empfänger) | *Opari bat eman diot Ainarari.* | Ich habe Ainara ein Geschenk gegeben. |
 
-> Der Empfänger steht im Kasus **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Das hast du in A1 gelernt; hier ist es das **Infix** des Verbs.
+> Der Empfänger steht im Fall **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Das hast du in A1 gelernt; hier ist es das **Infix** des Verbs.
 
 ## Mini-Dialog
 
@@ -193,4 +193,4 @@ Vergleiche die drei Arten von „geben“:
 2. **Der Empfänger hat die Endung -(r)i/-ei**: *Anboto**ri** esan diot* (Anboto, Dativ), nicht *Anbotok* (das wäre das Subjekt).
 3. **Das Subjekt hat weiterhin die Endung -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Didaktischer Hinweis:** Die NOR-NORI-NORK-Tabelle ist für ihre Dichte berüchtigt. Die A2-Strategie besteht darin, **zuerst die vier oder fünf gebräuchlichsten Felder zu verinnerlichen** und die anderen beim Lesen zu erkennen. Beim Sprechen wirst du sie nach und nach integrieren.
+> **Pädagogischer Hinweis:** Die NOR-NORI-NORK-Tabelle ist für ihre Dichte berüchtigt. Die A2-Strategie besteht darin, **zuerst die vier oder fünf gebräuchlichsten Felder zu verinnerlichen** und die anderen beim Lesen zu erkennen. Beim Sprechen wirst du sie nach und nach integrieren.

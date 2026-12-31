@@ -134,7 +134,7 @@ Eine typische Beschreibung eines Stadtviertels oder Dorfes folgt diesem Aufbau:
 | *erdigunean* | im Zentrum |
 | *kanpoaldean* | am Stadtrand |
 
-> Denk daran: Adjektive stehen im Baskischen **hinter dem Substantiv** und bekommen den Artikel `-a` angehängt. *Auzo + handi + a* → *auzo handia* ("das große Stadtviertel"); *auzo + txiki + a* → *auzo txikia*.
+> Denk daran: Adjektive stehen im Baskischen **hinter dem Substantiv** und bekommen den Artikel `-a` angehängt. *Auzo + handi + a* → *auzo handia* („das große Stadtviertel“); *auzo + txiki + a* → *auzo txikia*.
 
 ## Alles zusammenfügen: Musterbeispiel
 
@@ -142,7 +142,7 @@ Eine typische Beschreibung eines Stadtviertels oder Dorfes folgt diesem Aufbau:
 
 Freie Übersetzung:
 
-> Ich wohne in Pamplona, im Stadtviertel Txantrea. Das Viertel ist nicht sehr groß, aber es ist ruhig und schön. Im Viertel gibt es einen kleinen Supermarkt, zwei Bars und eine Bäckerei. Die Schule ist neben dem Platz und die Bibliothek ist hinter der Schule. Der Park ist groß und sehr gut für die Kinder. Im Viertel gibt es kein Kino, aber das ist kein Problem: Das Kino ist im Zentrum und es ist in der Nähe. Mein Haus ist im zweiten Stock, in einer ruhigen Straße.
+> Ich wohne in Pamplona, im Stadtviertel Txantrea. Das Viertel ist nicht sehr groß, aber es ist ruhig und schön. Im Viertel gibt es einen kleinen Supermarkt, zwei Bars und eine Bäckerei. Die Schule ist neben dem Platz und die Bibliothek ist hinter der Schule. Der Park ist groß und sehr gut für die Kinder. Im Viertel gibt es kein Kino, aber das ist kein Problem: Das Kino ist im Zentrum und es ist in der Nähe. Meine Wohnung ist im zweiten Stock, in einer ruhigen Straße.
 
 ## Fragen, die dir gestellt werden
 
@@ -156,7 +156,7 @@ Freie Übersetzung:
 
 ## Du bist dran
 
-Stell dir vor, dein Partner / deine Partnerin kennt dein Viertel nicht. Beschreibe:
+Stell dir vor, jemand aus deinem Kurs kennt dein Viertel nicht. Beschreibe:
 
 1. Wie es heißt und wo es liegt.
 2. Ob es groß oder klein, alt oder modern ist.

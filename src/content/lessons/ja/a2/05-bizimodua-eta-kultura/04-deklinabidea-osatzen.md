@@ -88,18 +88,18 @@ exercises:
 | 名詞 | 形 | 日本語 |
 |---|---|---|
 | ni | *niretzat* | 私のために |
-| zu | *zuretzat* | 君のために |
+| zu | *zuretzat* | あなたのために |
 | bera / hura | *beretzat* / *harentzat* | 彼/彼女のために |
 | gu | *guretzat* | 私たちのために |
-| zuek | *zuentzat* | 君たちのために |
+| zuek | *zuentzat* | あなたたちのために |
 | haiek | *haientzat* | 彼らのために |
-| Lander | *Landerrentzat* | Landerのために |
+| Lander | *Landerrentzat* | ランデルのために |
 | 母 | *amarentzat* | 母のために |
-| 友達 | *lagunentzat* | 友達のために |
+| 友達（複数） | *lagunentzat* | 友達（複数）のために |
 
-> *Hau **zuretzat** da.* — これは君のためです。
+> *Hau **zuretzat** da.* — これはあなたのためです。
 >
-> *Opari bat erosi dut **Garazirentzat**.* — Garaziのためにプレゼントを買いました。
+> *Opari bat erosi dut **Garazirentzat**.* — ガラシのためにプレゼントを買いました。
 >
 > *Liburu hau **ikasle gazteentzat** da.* — この本は若い学生たちのためのものです。
 
@@ -130,7 +130,7 @@ exercises:
 | 山の方へ | *mendi**rantz*** |
 | 家の方へ | *etxe**rantz*** |
 | 南の方へ | *hego**rantz*** |
-| 君の方へ | *zu**ganantz*** (人の場合、*-ntz* は *zugana* のように *-gana* の後に付きます) |
+| あなたの方へ | *zu**ganantz*** (人の場合、*-ntz* は *zugana* のように *-gana* の後に付きます) |
 
 > *Etxe**rantz** abiatu nintzen.* — 家の方へ向かいました。
 >
@@ -145,9 +145,9 @@ exercises:
 | 名詞 | 形 | 日本語 |
 |---|---|---|
 | ni | *nigatik* | 私のせいで（原因） |
-| zu | *zugatik* | 君のせいで |
+| zu | *zugatik* | あなたのせいで |
 | bera / hura | *beragatik* / *harengatik* | 彼/彼女のせいで |
-| Lander | *Landerrengatik* | Landerのせいで |
+| Lander | *Landerrengatik* | ランデルのせいで |
 | 母 | *amarengatik* | 母のせいで |
 | 愛 | *maitasunarengatik* | 愛のために |
 | 雨 | *euriagatik* | 雨のせいで |
@@ -156,9 +156,9 @@ exercises:
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — 交通渋滞のせいで遅れました。
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — なぜそれをしたの？ — 君のために。
+> *Zergatik egin duzu hori? — **Zugatik**.* — なぜそれをしたの？ — あなたのために。
 
-> **注意：** *-gatik*（原因：「〜のせいで」「〜のゆえに」）と *-rentzat*（受け手：「〜のために」）を区別してください。日本語ではどちらも「〜のために」と言えますが、バスク語では使い分けます：*zuregatik egin dut* = 君の**せいで**／君の**ために**（理由）やった。*zuretzat egin dut* = 君の**ために**（受け手）・君あてにやった。
+> **注意：** *-gatik*（原因：「〜のせいで」「〜のゆえに」）と *-rentzat*（受け手：「〜のために」）を区別してください。日本語ではどちらも「〜のために」と言えますが、バスク語では使い分けます：*zuregatik egin dut* = あなたの**せいで**／あなたの**ために**（理由）やった。*zuretzat egin dut* = あなたの**ために**（受け手）・あなたあてにやった。
 
 ## NONGO / NOIZKO — どの場所の / いつの
 

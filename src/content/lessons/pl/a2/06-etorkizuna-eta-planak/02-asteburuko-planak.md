@@ -138,7 +138,7 @@ A oto typowe odpowiedzi:
 | Polski | Baskijski | Niuans |
 |---|---|---|
 | Mam zamiar podróżować | *Bidaiatzeko **asmoa dut*** | plan w głowie |
-| Zdecydowałem/am zmienić pracę | *Lanez aldatzea **erabaki dut*** | podjęta decyzja |
+| Zdecydowałem/am się zmienić pracę | *Lanez aldatzea **erabaki dut*** | podjęta decyzja |
 | Mam ochotę iść | *Joateko **gogoa daukat*** | ochota, chęć |
 | Noszę się z zamiarem pójścia | *Joateko **asmotan nabil*** | noszę się z zamiarem |
 
@@ -148,7 +148,7 @@ Wspólna struktura: **czasownik + -t(z)eko + rzeczownik (asmoa/gogoa)**. Z tym, 
 
 > *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — W przyszłym roku mam zamiar podejść do egzaminu z języka baskijskiego.
 >
-> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — W tym roku nie bierzemy wakacji; zaoszczędzimy pieniądze i przyszłego lata zwiedzimy Grecję.
+> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — W tym roku nie weźmiemy urlopu; zaoszczędzimy pieniądze i przyszłego lata zwiedzimy Grecję.
 >
 > *Laster **jakingo dugu** emaitza.* — Wkrótce poznamy wynik.
 

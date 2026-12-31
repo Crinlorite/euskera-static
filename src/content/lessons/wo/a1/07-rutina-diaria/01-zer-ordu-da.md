@@ -131,4 +131,4 @@ Fan la **-ak** bu muj bi jóge? Plireer bu euskera la (gis nga ko ci *gurasoak*,
 
 ## Jàngal
 
-Xoolal montaru sa telefon léegi-léegi, te wax ko ci kaw. Bu fukk ak benn waxtu la: *hamaikak dira*. Bu benn waxtu la: *ordu bata da*. Def ko ayubés bépp, saa su xool montar — lii moo gën a baax ngir mu dëgër ci yow.
+Xoolal montaru sa telefon léegi-léegi, te wax ko ci kaw. Bu fukk ak benn waxtu la: *hamaikak dira*. Bu benn waxtu la: *ordu bata da*. Def ko ayubés bi yépp, saa soo xoolee montar — lii moo gën a baax ngir mu dëgër ci yow.

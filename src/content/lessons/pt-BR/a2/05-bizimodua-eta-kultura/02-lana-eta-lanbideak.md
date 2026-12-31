@@ -126,7 +126,7 @@ Lembre-se deste sufixo do A1 — produtivo em profissões:
 | Trabalho em um escritório | *Bulego batean lan egiten dut* |
 | Sou autônomo(a) | *Autonomoa naiz* |
 | Estou desempregado(a) | *Langabezian nago* |
-| Estou de licença | *Bajan nago* |
+| Estou de licença médica | *Bajan nago* |
 | Tenho um contrato por tempo indeterminado | *Kontratu mugagabea daukat* |
 | Tenho um contrato temporário | *Kontratu mugatua daukat* |
 | Trabalho por turnos | *Txandaka egiten dut lan* |
@@ -190,7 +190,7 @@ Para descrever seu trabalho em termos mais complexos, é bom usar a **relativa**
 
 > É um recurso-chave para o A2 que aparece na unidade 5 com vários usos: na entrevista (*duzun esperientzia*) e em apresentações (*ezagutzen dudan jendea*). No B1, isso é aprofundado.
 
-## Mini-diálogo: lan-elkarrizketa
+## Minidiálogo: lan-elkarrizketa
 
 > *— Egun on. Eseri, mesedez. **Konta iezadazu** zertan **lan egin duzun** orain arte.*
 >
@@ -200,7 +200,7 @@ Para descrever seu trabalho em termos mais complexos, é bom usar a **relativa**
 >
 > *— **Iruditzen zait** zuen enpresa **interesgarriagoa dela**, eta nire trebetasunak hobeto erabili **ahal izango ditudala**. **Gainera**, **lanaldi erdiko** modalitatea **eskaintzen duzue**, eta hori asko **interesatzen zait**.*
 
-## Mini-texto: descrição do trabalho
+## Minitexto: descrição do trabalho
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 

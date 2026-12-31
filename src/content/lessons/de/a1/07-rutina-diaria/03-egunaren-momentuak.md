@@ -120,7 +120,7 @@ Die Tageszeiten im Baskischen funktionieren mit zwei Schlüsselsuffixen: **`-(e)
 | *eguerdia* | der Mittag |
 | *arratsaldea* | der Nachmittag |
 | *iluntzea* | die Abenddämmerung |
-| *gaua* | die Nacht |
+| *gaua* | der Abend / die Nacht |
 
 ## „Am Morgen / am Nachmittag“ — Lokativ `-(e)an`
 
@@ -132,7 +132,7 @@ Um zu sagen, wann (zu welcher Tageszeit) etwas passiert, füge **-(e)an** an den
 | am Mittag | **eguerdian** |
 | am Nachmittag | **arratsaldean** |
 | in der Abenddämmerung | **iluntzean** |
-| in der Nacht | **gauean** |
+| am Abend / in der Nacht | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Am Morgen trinke ich Kaffee.
 >
@@ -179,4 +179,4 @@ Diese werden dir täglich begegnen:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Heute um zehn Uhr abends werde ich zu Abend essen.
 
-> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* — jene Zeit der Abenddämmerung, zu der die *cuadrillas* zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.
+> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* — jene Zeit der Abenddämmerung, zu der die *kuadrillas* zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.

@@ -108,7 +108,7 @@ exercises:
     es: mit Brille
 ---
 
-Um Haare und Augen auf Baskisch zu beschreiben, verwendet man nicht **izan** („sein“) wie im Deutschen („ich bin dunkelhaarig“), sondern **ukan** („haben“): *ich habe schwarzes Haar*, *ich habe blaue Augen*.
+Um Haare und Augen auf Baskisch zu beschreiben, verwendet man **ukan** („haben“), wie im Deutschen *ich habe schwarzes Haar*, *ich habe blaue Augen*, und nicht **izan** („sein“).
 
 ## Haare: ile
 
@@ -126,7 +126,7 @@ Das Wort für „Haar“ ist **ile** (mit Artikel: *ilea*). Die Adjektive stehen
 | *ile lisoa* | glattes Haar |
 | *ile kizkurra* | lockiges Haar |
 
-> Das Haar wird im Baskischen wie im Deutschen als **Singular** behandelt. Deshalb verwendet man *dut* / *du* (nicht *ditut* / *ditu*).
+> Das Haar steht im Baskischen im **Singular**, auch wenn man auf Deutsch oft „die Haare“ sagt. Deshalb verwendet man *dut* / *du* (nicht *ditut* / *ditu*).
 
 - *Ile beltza eta luzea **dut**.* — Ich habe schwarzes und langes Haar.
 - *Maialenek ile kizkurra **du**.* — Maialen hat lockiges Haar.

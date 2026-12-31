@@ -102,7 +102,7 @@ Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di 
 | Basco | Italiano |
 |---|---|
 | *kilo bat sagar* | un chilo di mele |
-| *bi kilo tomate* | due chili di pomodoro |
+| *bi kilo tomate* | due chili di pomodori |
 | *kilo erdi piper* | mezzo chilo di peperoni |
 | *200 g txorizo* | 200 grammi di chorizo |
 | *litro bat ur* | un litro d'acqua |
@@ -110,9 +110,9 @@ Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di 
 | *dozena bat arrautza* | una dozzina di uova |
 | *pakete bat makarroi* | un pacchetto di maccheroni |
 | *botila bat ardo* | una bottiglia di vino |
-| *lata bat tomate* | una scatola di pomodoro |
+| *lata bat tomate* | una lattina di pomodoro |
 
-> **Attenzione:** il prodotto va **senza articolo** (*sagar*, non *sagarra*). Questo è diverso dall'italiano e si impara con la pratica.
+> **Attenzione:** il prodotto va **senza articolo** (*sagar*, non *sagarra*). A differenza dell'italiano, non c'è nemmeno "di": si impara con la pratica.
 
 ## Il numero prima, il prodotto dopo
 

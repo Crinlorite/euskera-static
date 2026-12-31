@@ -71,7 +71,7 @@ Neben Eltern, Geschwistern und Kindern umfasst die erweiterte Familie auch Onkel
 | *izeba* | Tante |
 | *lehengusu* | Cousin |
 | *lehengusina* | Cousine |
-| *iloba* | Neffe/Nichte (in einigen Dialekten auch "Enkel/in" — der Kontext entscheidet) |
+| *iloba* | Neffe/Nichte (in einigen Dialekten auch „Enkel/in“ — der Kontext entscheidet) |
 
 ## Schwiegerfamilie
 

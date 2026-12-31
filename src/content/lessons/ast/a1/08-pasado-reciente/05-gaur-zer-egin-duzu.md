@@ -84,11 +84,11 @@ exercises:
   - { eu: 'Lo-kuluxka egin dut', es: 'Eché la siesta' }
 ---
 
-Esta lleición axunta tol material de la unidá: pasáu reciente colos dos auxiliares, marcadores temporales, partes del día y verbos cotidianos. L'oxetivu ye que puedas contar el to día completu.
+Esta lleición axunta tol material de la unidá: pasáu recién colos dos auxiliares, marcadores temporales, partes del día y verbos cotidianos. L'oxetivu ye que puedas cuntar el to día completu.
 
 ## L'esquema mental
 
-Pa contar el día, sigui esti recorríu:
+Pa cuntar el día, sigui esti recorríu:
 
 1. **Cuándo espertasti** → *Gaur ___ esnatu naiz.*
 2. **Qué fixisti pela mañana** → *Goizean ...*
@@ -110,18 +110,18 @@ Pa contar el día, sigui esti recorríu:
 Traducción averada:
 > *Güei espertéme a les siete de la mañana. Darréu llevantéme y duchéme. P'almorzar tomé café con lleche y comí tostaes. Llueu salí de casa y fui andando al euskaltegi. Pela mañana estudié eusquera y falé colos compañeros.*
 >
-> *A mediudía volví a casa. Pa comer comí ensalada y pexe. Llueu eché la siesta.*
+> *A mediudía volví a casa. Pa comer comí ensalada y pescáu. Llueu eché la siesta.*
 >
-> *Pela tarde fici la compra: merqué pan, fruta y lleche. Dempués tomé café con un amigu nel chigre.*
+> *Pela tarde fixi la compra: merqué pan, fruta y lleche. Dempués tomé café con un amigu nel chigre.*
 >
 > *Cené en casa, vi un poco la tele y acostéme a les once.*
 
 ## El to turnu
 
-Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses mientres escribes:
+Sigui la mesma plantía pero cola to información real. Revisa estes dos coses mientres escribes:
 
 1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…*. Güeyu: *gosaldu*, *bazkaldu*, *afaldu* y los de *egin* (*lan egin*, *hitz egin*) van con *dut* anque nun lleven oxetu.
-2. **¿L'aición ye habitual o pasáu reciente?** Habitual = *-tzen/-ten + auxiliar*. Pasáu reciente = participiu ensin sufixu + auxiliar.
+2. **¿L'aición ye habitual o pasáu recién?** Habitual = *-tzen/-ten + auxiliar*. Pasáu recién = participiu ensin sufixu + auxiliar.
 
 ## Errores típicos a evitar
 
@@ -129,10 +129,10 @@ Sigui la mesma plantilla pero cola to información real. Revisa estes dos coses 
 |---|---|---|
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ye intransitivu, va con *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ye transitivu: suxetu con -k, auxiliar *du*. |
-| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quies pasáu reciente, ensin *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasáu completu) | Con *atzo* y otros periodos yá zarraos úsase en Hegoalde'l pasáu completu; el pasáu reciente ye pa güei. |
+| *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Si quies pasáu recién, ensin *-tzen*. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (pasáu completu) | Con *atzo* y otros periodos yá zarraos úsase n'Hegoalde'l pasáu completu; el pasáu recién ye pa güei. |
 
-> **Nota:** pa aiciones d'ayeri úsase'l pasáu completu (*joan nintzen*, *jan nuen*), que ye propiu del nivel A2. N'A1 céntrate en contar lo de **güei** col pasáu reciente; si dalguna vez dices *atzo joan naiz* van entendete (n'Iparralde dizse asina), pero en Hegoalde lo normal ye *atzo joan nintzen*.
+> **Nota:** p'aiciones d'ayeri úsase'l pasáu completu (*joan nintzen*, *jan nuen*), que ye propiu del nivel A2. N'A1 céntrate en cuntar lo de **güei** col pasáu recién; si dalguna vez dices *atzo joan naiz* van entendete (n'Iparralde dizse asina), pero n'Hegoalde lo normal ye *atzo joan nintzen*.
 
 ## Combinándolo col habitual
 
@@ -144,4 +144,4 @@ Esto ye clave: los dos sistemes conviven y davezu mécense nuna mesma conversaci
 
 Saber alternar ye la base del nivel A1: si domines les dos formes y los dos auxiliares, yá tienes la columna vertebral del eusquera oral cotidianu.
 
-> **Pa rematar:** la meyor manera de fixar too esto ye *contar el to día en voz alta cada nueche enantes d'acostate*, mientres una selmana. Si te falta una pallabra, búscala — pero l'exerciciu mental de pasalo too a eusquera ye lo qu'automatiza'l sistema NOR/NOR-NORK. Aurrera!
+> **Pa rematar:** la meyor manera de fixar too esto ye *cuntar el to día en voz alta cada nueche enantes d'acostate*, mientres una selmana. Si te falta una pallabra, búscala — pero l'exerciciu mental de pasalo too a eusquera ye lo qu'automatiza'l sistema NOR/NOR-NORK. Aurrera!

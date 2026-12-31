@@ -112,7 +112,7 @@ exercises:
     es: De Bilbao a Donostia
 ---
 
-S'ena leccion anteriora aprenerem **NORA** (entà on vas), ara ven era sua parelha: **NONDIK** — *d'on* vies. Eth sufixe ei **`-tik`**. Peth sòn compde non ei dificil; çò d'important ei **non barrejar-lo** damb NORA.
+S'ena leçon anteriora aprenérem **NORA** (entà on vas), ara ven era sua parelha: **NONDIK** — *d'on* vies. Eth sufixe ei **`-tik`**. Peth sòn compde non ei dificil; çò d'important ei **non barrejar-lo** damb NORA.
 
 ## Era qüestion: Nondik?
 
@@ -120,7 +120,7 @@ S'ena leccion anteriora aprenerem **NORA** (entà on vas), ara ven era sua parel
 |---|---|
 | ***Nondik* zatoz?** | D'on vies? |
 | ***Nondik* dator?** | D'on ven (eth/era)? |
-| ***Nondik* gatoz?** | D'on venem? |
+| ***Nondik* gatoz?** | D'on viem? |
 | ***Nondik* datoz?** | D'on vien? |
 
 > Eth vèrb naturau damb NONDIK ei **etorri** (vier): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. Era qüestion basica que te daurirà conversacions tostemp ei **Nondik zatoz?**.
@@ -135,26 +135,26 @@ S'ahig ath lòc d'origina. Eth patron s'adapte segontes era terminacion:
 | Vocau sense -a finau (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Consonanta (*Madril*, *lan*) | + etik; enes nòms de lòc tanben + tik (+ dik darrèr de -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
-> Avís: enes nòms de lòc acabadi en consonanta existissen es dues variantes (*Madriletik* / *Madrildik*) e ambdues son corrèctes; era nòrma non ne preferís cap. Es nòms comuns sonque admeten `-etik` (*lanetik*), donques aguesta forma non falle jamès.
+> Avís: enes nòms de lòc acabadi en consonanta existissen es dues variantes (*Madriletik* / *Madrildik*) e ambdues son corrèctes; era nòrma non ne preferís cap. Es nòms comuns sonque admeten `-etik` (*lanetik*), donques aquera forma non falhe jamès.
 
 ## Exemples
 
 - **Etxetik nator.** — Vengui d'ostau.
 - **Lanetik dator.** — Ven deth trabalh.
-- **Eskolatik gatoz.** — Venim dera escòla.
-- **Tabernatik datoz.** — Venen deth bar.
+- **Eskolatik gatoz.** — Viem dera escòla.
+- **Tabernatik datoz.** — Vien deth bar.
 - **Bilbotik etorri da.** — A vengut de Bilbao.
-- **Iruñetik Donostiara doa.** — Va de Pamplona tà Donostia.
+- **Iruñetik Donostiara doa.** — Va de Pampalona tà Donostia.
 
 ## NORA e NONDIK amassa: nondik nora?
 
-Ei fòrça frequent combinar-les en ua soleta frasa: **"de on entà on"**.
+Ei fòrça freqüent combinar-les en ua soleta frasa: **"d'on entà on"**.
 
-- **Hegazkina Bilbotik Madrilera doa.** — Er avion va de Bilbao a Madrid.
-- **Autobusa Iruñetik Tuterara doa.** — Er autobús va de Pamplona a Tudela.
-- **Idoia bankutik supermerkatura doa.** — Idoia va deth banc ath supermercat.
+- **Hegazkina Bilbotik Madrilera doa.** — Er avion va de Bilbao tà Madrid.
+- **Autobusa Iruñetik Tuterara doa.** — Er autobús va de Pampalona tà Tudela.
+- **Idoia bankutik supermerkatura doa.** — Idoia va dera banca ath supermercat.
 
-Era qüestion generau ei **Nondik nora?**: "de on entà on?".
+Era qüestion generau ei **Nondik nora?**: "d'on entà on?".
 
 > **Mini-truc:** es tres qüestions basiques de lòc son: ***Non?*** (èster), ***Nora?*** (anar), ***Nondik?*** (vier). E es tres sufixes corresponents son: **-an / -ra / -tik**. Quasi tot çò que diràs sus lòcs cap en aguest trio.
 
@@ -163,8 +163,8 @@ Era qüestion generau ei **Nondik nora?**: "de on entà on?".
 | Qüestion | Sufixe | Vèrb tipic | Exemple |
 |---|---|---|---|
 | **Non?** (on?) | **-an** | egon (èster) | *Etxe**an** nago.* — Sò en ostau. |
-| **Nora?** (entà on?) | **-ra** | joan (anar) | *Etxe**ra** noa.* — Vau ath ostau. |
-| **Nondik?** (de on?) | **-tik** | etorri (vier) | *Etxe**tik** nator.* — Vengui d'ostau. |
+| **Nora?** (entà on?) | **-ra** | joan (anar) | *Etxe**ra** noa.* — Vau ar ostau. |
+| **Nondik?** (d'on?) | **-tik** | etorri (vier) | *Etxe**tik** nator.* — Vengui d'ostau. |
 
 ## Advèrbis e demostratius NONDIK
 
@@ -174,10 +174,10 @@ Es tres distàncies tanben an era sua forma NONDIK:
 |---|---|---|---|
 | hemen | hona | **hemendik** | d'aciu |
 | hor | horra | **hortik** | d'aquí |
-| han | hara | **handik** | d'aquerí |
+| han | hara | **handik** | d'aquiu delà |
 
 - **Hemendik gertu dago.** — Ei apròp d'aciu.
-- **Handik nator.** — Vengui d'aquerí.
+- **Handik nator.** — Vengui d'aquiu delà.
 - **Hortik aurrera, jo eskuinera.** — D'aquí enlà, vira ara dreta.
 
 ## Mini-conversacion
@@ -188,6 +188,6 @@ Es tres distàncies tanben an era sua forma NONDIK:
 >
 > — *Supermerkatura noa, afaria erostera.* — Vau ath supermercat, a crompar eth sopar.
 >
-> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Jo tanben vau ath supermercat! Anam amassa.
+> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Jo tanben vau ath supermercat! Vam amassa.
 
-> **Errors tipics a evitar:** confóner *Bilbon* (en Bilbao) damb *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). E, laguens de NONDIK, non te'n desbrembes que darrèr de vocau va `-tik` e darrèr de consonant s'intercale ua `-e-` (enes nòms de lòc acabadi en -n o -l tanben s'admet `-dik`: *Madrildik*). Practica encadenant es tres sufixes damb eth madeish mot: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan te sorte automatic, ja ac as.
+> **Errors tipics a evitar:** confóner *Bilbon* (en Bilbao) damb *Bilbora* (tà Bilbao) o *Bilbotik* (de Bilbao). E, laguens de NONDIK, non te'n desbrembes que darrèr de vocau va `-tik` e darrèr de consonanta s'intercale ua `-e-` (enes nòms de lòc acabadi en -n o -l tanben s'admet `-dik`: *Madrildik*). Practica encadenant es tres sufixes damb eth madeish mot: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Quan te gesque automatic, ja ac as.

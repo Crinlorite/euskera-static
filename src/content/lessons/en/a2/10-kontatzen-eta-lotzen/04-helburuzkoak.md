@@ -99,7 +99,7 @@ exercises:
     es: To say goodbye
 ---
 
-Second to last lesson of the level: expressing **purpose** — what something is for and what you're going to do. Two sibling suffixes, with a very clear rule to tell them apart.
+Second-to-last lesson of the level: expressing **purpose** — what something is for and what you're going somewhere to do. Two sibling suffixes, with a very clear rule to tell them apart.
 
 ## -TZEKO: "for" / "to" (purpose, use)
 

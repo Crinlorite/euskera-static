@@ -139,4 +139,4 @@ exercises:
 | 7시에 깨워주시겠어요? | *Zazpietan esnatuko nauzu, mesedez?* |
 | 모든 게 완벽해요, 감사합니다 | *Dena primeran, eskerrik asko* |
 
-> **참고:** *landetxeak*(농가 민박)은 바스크 관광의 보석입니다. 전통 가옥, 시골식 아침 식사, 그리고 고요함을 즐길 수 있죠. 하나 예약하시면, 도착해서는 *gela bikoitz bat nahi nuke*라고 말하고 떠날 때는 *datorren urtean itzuliko gara*라고 말하게 될 거예요. 😄
+> **참고:** *landetxeak*(농가 민박)은 바스크 관광의 보석입니다. 전통 가옥, 시골식 아침 식사, 그리고 고요함을 즐길 수 있죠. 하나 예약하시면, 도착해서는 *gela bikoitz bat nahi nuke*라고 말하고 떠날 때는 *datorren urtean itzuliko gara*라고 말하게 될 것입니다. 😄

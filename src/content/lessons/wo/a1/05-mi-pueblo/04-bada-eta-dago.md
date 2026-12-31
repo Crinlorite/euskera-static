@@ -138,9 +138,9 @@ Ngir wax **"amul"** danuy jëfandikoo partitif **`-rik`** ci tur bi:
 | *Ez dago **kafetegirik**.* | Amul kafeteri. |
 | *Ez dago **komun publikorik**.* | Amul néegu ndox bu mbooloo. |
 
-> Sufiks (suffixe) **`-rik`** (walla `-ik` gannaaw konsonan (consonne)) mooy partitif bi: dafay firndeel tur bu ñu xamul ñaata ci laaj ak negasooŋ. Dinañu ko gis itam ak yeneen jëf (verbe) (*Ez dut anaiarik* — "amuma ay rakk").
+> Sufiks (suffixe) **`-rik`** (walla `-ik` gannaaw konsonan (consonne)) mooy partitif bi: dafay firndeel tur bu ñu xamul ñaata ci laaj ak negasooŋ. Dinañu ko gis itam ak yeneen jëf (verbe) (*Ez dut anaiarik* — "amuma rakk bu góor").
 
-## Bu xamoo ne am na — laaj fan la nekk
+## Boo xamee ne am na — laaj fan la nekk
 
 Bu ñu waxee ne am na, liy doon mooy laaj **fan la nekk**, te fa ngay soppi jëm modeelu njàng bi jiitu:
 

@@ -180,4 +180,4 @@ Cando rexeitas algo, o natural é dar a razón co sufixo **-(e)lako** (porque), 
 - *Ezin dut, gaixorik nago**elako**.* — Non podo, **porque** estou enfermo.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Non podo, **porque** teño que estar coa miña nai.
 
-> **Nota cultural:** nos euskaltegis e contornos formais resérvase *hitzordua* para citas concretas (médico, perruquería). Entre amigos é máis natural usar *geratu* + *-ekin*, sen a palabra *hitzordua* salvo que queiras subliñar que é algo formal.
+> **Nota cultural:** nos euskaltegis e contornos formais resérvase *hitzordua* para citas concretas (médico, perrucaría). Entre amigos é máis natural usar *geratu* + *-ekin*, sen a palabra *hitzordua* salvo que queiras subliñar que é algo formal.

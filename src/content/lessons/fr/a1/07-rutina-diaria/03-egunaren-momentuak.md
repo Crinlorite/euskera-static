@@ -110,7 +110,7 @@ exercises:
     es: demain (jour suivant)
 ---
 
-Les parties de la journée en basque fonctionnent avec deux suffixes clés : **`-(e)an`** (« en/à ») et **`-(e)ko`** (« de ») selon la façon dont vous les utilisez. L'avantage, c'est qu'ils se combinent de manière régulière avec tous les mots.
+Les parties de la journée en basque fonctionnent avec deux suffixes clés : **`-(e)an`** (« en/à ») et **`-(e)ko`** (« de ») selon la façon dont tu les utilises. L'avantage, c'est qu'ils se combinent de manière régulière avec tous les mots.
 
 ## Les mots de base
 
@@ -120,11 +120,11 @@ Les parties de la journée en basque fonctionnent avec deux suffixes clés : **`
 | *eguerdia* | le midi |
 | *arratsaldea* | l'après-midi |
 | *iluntzea* | le crépuscule |
-| *gaua* | la nuit |
+| *gaua* | la nuit / le soir |
 
-## "Le matin / l'après-midi" — locatif `-(e)an`
+## « Le matin / l'après-midi » — locatif `-(e)an`
 
-Pour dire quand (à quel moment de la journée) quelque chose se passe, ajoutez **-(e)an** à la racine :
+Pour dire quand (à quel moment de la journée) quelque chose se passe, ajoute **-(e)an** à la racine :
 
 | Quand | Basque |
 |---|---|
@@ -132,7 +132,7 @@ Pour dire quand (à quel moment de la journée) quelque chose se passe, ajoutez 
 | à midi | **eguerdian** |
 | l'après-midi | **arratsaldean** |
 | au crépuscule | **iluntzean** |
-| la nuit | **gauean** |
+| la nuit / le soir | **gauean** |
 
 > *Goizean kafea hartzen dut.* — Le matin, je bois du café.
 >
@@ -140,9 +140,9 @@ Pour dire quand (à quel moment de la journée) quelque chose se passe, ajoutez 
 >
 > *Gauean lo egiten dut.* — La nuit, je dors.
 
-## "Du matin / de l'après-midi" — suffixe `-(e)ko`
+## « Du matin / de l'après-midi » — suffixe `-(e)ko`
 
-Pour préciser **à quelle heure de la journée**, placez le mot avec **-(e)ko** avant l'heure :
+Pour préciser **à quelle heure de la journée**, place le mot avec **-(e)ko** avant l'heure :
 
 | Heure exacte | Basque |
 |---|---|
@@ -157,7 +157,7 @@ Pour préciser **à quelle heure de la journée**, placez le mot avec **-(e)ko**
 
 ## Marqueurs temporels de base
 
-Ceux-ci vous serviront tous les jours :
+Ceux-ci te serviront tous les jours :
 
 | Basque | Français |
 |---|---|
@@ -169,7 +169,7 @@ Ceux-ci vous serviront tous les jours :
 | *gero* | plus tard, après |
 | *lehen* | avant |
 
-> Attention : ne confondez pas **bihar** (« demain », le jour suivant) et **goiza** (« le matin », jusqu'à midi). Ce sont deux mots différents, comme « demain » et « matin » en français.
+> Attention : ne confonds pas **bihar** (« demain », le jour suivant) et **goiza** (« le matin », jusqu'à midi). Ce sont deux mots différents, comme « demain » et « matin » en français.
 
 ## En combinant le tout
 
@@ -179,4 +179,4 @@ Ceux-ci vous serviront tous les jours :
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Ce soir, je dînerai à dix heures.
 
-> **Note culturelle :** Le Pays Basque (*Euskal Herria*) est célèbre pour son *iluntze* — ce moment du crépuscule où les *cuadrillas* (groupes d'amis) sortent faire le *poteo* (tournée des bars). Ce n'est ni l'après-midi ni la nuit : c'est un moment de la journée avec sa propre identité.
+> **Note culturelle :** Le Pays Basque (*Euskal Herria*) est célèbre pour son *iluntze* — ce moment du crépuscule où les *kuadrillas* (groupes d'amis) sortent faire le *poteo* (tournée des bars). Ce n'est ni l'après-midi ni la nuit : c'est un moment de la journée avec sa propre identité.

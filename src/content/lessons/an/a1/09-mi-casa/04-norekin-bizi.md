@@ -66,7 +66,7 @@ exercises:
     - { eu: "nire pisua da", es: "ye o mío piso (en propiedat)" }
 ---
 
-Una d'as preguntas basicas pa conoixer a belún ye **Norekin bizi zara?** — "¿Con quí vives?". A respuesta fa servir o sufixo **`-(r)ekin`**, clamau **sociativo**, que ye o "con" de compañía en basco.
+Una d'as preguntas basicas pa conoixer a belún ye **Norekin bizi zara?** — "¿Con quí vives?". A respuesta fa servir o sufixo **`-(r)ekin`**, clamau **sociativo**, que ye o "con" de companyía en basco.
 
 ## O sufixo `-rekin`
 
@@ -93,12 +93,12 @@ S'adhibe a o substantivo, ya con o suyo articlo:
 
 ## Vivir solo
 
-Si vives sin de compañía, no cal fer servir `-rekin`:
+Si vives sin de companyía, no cal fer servir `-rekin`:
 
 - **Bakarrik bizi naiz.** — Vivo solo/a.
 - **Bakarrik bizi naiz, baina katu batekin.** — Vivo solo, pero con un gato.
 
-## Tipos de convivencia mas comuns
+## Tipos de convivencia más comuns
 
 | Situación | Cómo se diz |
 |---|---|

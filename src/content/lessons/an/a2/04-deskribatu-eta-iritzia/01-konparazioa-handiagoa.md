@@ -81,35 +81,35 @@ exercises:
     es: mas rapido
 ---
 
-Comparar ye un d'os actos mas cutianos d'o lenguache: *iste ye mas gran que aquel*, *yo soi mas baixo que tu*, *a tortilla ye millor que ahiere*. En basco a formula ye bien regular y, una vegada la dominas, ubre un pilón de frases nuevas.
+Comparar ye un d'os actos más cutianos d'o lenguache: *iste ye más gran que aquel*, *yo soi más baixo que tu*, *a tortilla ye millor que ahiere*. En basco a formula ye bien regular y, una vegada la dominas, ubre un pilón de frases nuevas.
 
 ## A formula
 
 > **X baino Y-AGO(A)**
 
-- **baino** equivale a "que" y va chusto dezaga d'o segundo termin d'a comparanza (X): *Olatz **baino** altuagoa* = mas alto que Olatz.
+- **baino** equivale a "que" y va chusto dezaga d'o segundo termin d'a comparanza (X): *Olatz **baino** altuagoa* = más alto que Olatz.
 - **-ago** s'adhibe a l'adchectivo u adverbio (como o "-er" anglés).
 - Si va con substantivo determinau, l'adchectivo leva a suya **-a** habitual: *altuago**a***.
 
 | Aragonés | Basco |
 |---|---|
-| Mas gran | *handi**agoa*** |
-| Mas chicot | *txiki**agoa*** |
-| Mas caro | *garesti**agoa*** |
-| Mas poliu | *polit**agoa*** |
-| Mas rapido | *azkarr**agoa*** |
+| Más gran | *handi**agoa*** |
+| Más chicot | *txiki**agoa*** |
+| Más caro | *garesti**agoa*** |
+| Más poliu | *polit**agoa*** |
+| Más rapido | *azkarr**agoa*** |
 
 ## Frases tipo
 
 | Aragonés | Basco |
 |---|---|
-| Lander ye mas alto que Olatz | *Lander Olatz **baino** altu**agoa** da* |
-| Ista casa ye mas gran que aquella | *Etxe hau hura **baino** handi**agoa** da* |
-| Bilbau ye mas gran que Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
-| O café ye mas caro que o té | *Kafea tea **baino** garesti**ago** dago* |
-| Garazi corre mas rapido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
+| Lander ye más alto que Olatz | *Lander Olatz **baino** altu**agoa** da* |
+| Ista casa ye más gran que aquella | *Etxe hau hura **baino** handi**agoa** da* |
+| Bilbau ye más gran que Donostia | *Bilbo Donostia **baino** handi**agoa** da* |
+| O café ye más caro que o té | *Kafea tea **baino** garesti**ago** dago* |
+| Garazi corre más rapido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y devant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-mas".
+> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y devant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-más".
 
 ## Adchectivos irregulars
 
@@ -119,11 +119,11 @@ Bels adchectivos no siguen a regla regular y conviene memorizar-los:
 |---|---|
 | Bueno → millor | *ona → **hobea*** |
 | Malo → pior | *txarra → **okerragoa** / **txarragoa*** |
-| Muito → mas | *asko → **gehiago*** |
+| Muito → más | *asko → **gehiago*** |
 
 > *Liburu hau hura **baino hobea** da.* — Iste libro ye millor que aquel.
 >
-> *Garazik nik **baino gehiago** ikasten du.* — Garazi estudia mas que yo.
+> *Garazik nik **baino gehiago** ikasten du.* — Garazi estudia más que yo.
 
 ## Comparativo con verbos
 
@@ -131,9 +131,9 @@ Cuan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 
 | Aragonés | Basco |
 |---|---|
-| Treballo mas que tu | *Zuk **baino gehiago** lan egiten dut* |
+| Treballo más que tu | *Zuk **baino gehiago** lan egiten dut* |
 | Estudia menos que antes | *Lehen **baino gutxiago** ikasten du* |
-| Mincho mas fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
+| Mincho más fruita que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
 > *Gehiago* y *gutxiago* van **dezaga** d'o substantivo (*fruta gehiago*) y, si no bi ha substantivo, devant d'o verbo (*gehiago ikasten du*); *baino* sigue en o suyo puesto, dezaga d'o segundo termin (*barazkiak baino*).
 
@@ -142,15 +142,15 @@ Cuan comparas **accions** u **cantidaz**, *gehiago / gutxiago* funciona como adv
 | Adverbio | Comparativo |
 |---|---|
 | *azkar* (rapido) | *azkarrago* |
-| *poliki* (a monico) | *polikiago* |
+| *poliki* (amonico) | *polikiago* |
 | *ondo* (bien) | *hobeto* (irregular) |
 | *gaizki* (mal) | *okerrago* |
 | *berandu* (tardi) | *beranduago* |
-| *goiz* (temprano) | *goizago* |
+| *goiz* (luego) | *goizago* |
 
 > *Hobeto egiten duzu lan.* — Treballas millor.
 >
-> *Goizago etorriko naiz bihar.* — Vendré antes manyana.
+> *Goizago etorriko naiz bihar.* — Vendré antis manyana.
 
 ## Negación: "menos que"
 
@@ -160,7 +160,7 @@ Pa "menos que", a formula natural ye **baino + gutxiago**:
 
 U bien con o comparativo invertiu:
 
-> *Olatz Lander baino **txikiagoa** da.* (= Lander ye mas alto que Olatz, formulau a la inversa.)
+> *Olatz Lander baino **txikiagoa** da.* (= Lander ye más alto que Olatz, formulau a la inversa.)
 
 ## Negacions con *hain* — "no tan"
 
@@ -192,4 +192,4 @@ Memoriza a formula como un bloque:
 
 Y pa os irregulars: **hobea, okerragoa, gehiago**. Con ixo cubres o 95% d'as comparacions de superioridat d'A2.
 
-> **Nota cultural:** en a fabla cutiana tamién sentirás expresions reforzadas: *askoz handiagoa* (muito mas gran), *pixka bat handiagoa* (un poco mas gran), *dezente handiagoa* (prou mas gran). Son matices que, sin estar estrictament A2, esquitayan toda conversación.
+> **Nota cultural:** en a fabla cutiana tamién sentirás expresions reforzadas: *askoz handiagoa* (muito más gran), *pixka bat handiagoa* (un poco más gran), *dezente handiagoa* (prou más gran). Son matices que, sin estar estrictament A2, esquitayan toda conversación.

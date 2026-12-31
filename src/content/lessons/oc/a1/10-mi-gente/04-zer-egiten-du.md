@@ -90,7 +90,7 @@ exercises:
   - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
-Un còp sabes presentar a quauquarrés (*Hau X da*), eth pas següent naturau ei **condar qué hè aguesta persona**: on viu, on trabalhe, quanti ans a, com ei eth sòn dia a dia. Tota era conjugacion va ena **tresau persona**, atau qu'ací practicam aquerò.
+Un còp sabes presentar a quauquarrés (*Hau X da*), eth pas següent naturau ei **condar qué hè aquera persona**: on viu, on trabalhe, quanti ans a, com ei eth sòn dia a dia. Tota era conjugason va ena **tresau persona**, atau qu'ací practicam aquerò.
 
 ## Es qüestions
 
@@ -105,11 +105,11 @@ Un còp sabes presentar a quauquarrés (*Hau X da*), eth pas següent naturau ei
 
 ## Patrons de responsa
 
-Combina çò aprés. Era estructura ei: **subjècte + complements + vèrb**.
+Combina çò qu'as aprenut. Era estructura ei: **subjècte + complements + vèrb**.
 
 | Tèma | Frasa tipe |
 |---|---|
-| Residéncia | *Bera **Iruñean bizi da**.* — Viu en Pamplona. |
+| Residéncia | *Bera **Iruñean bizi da**.* — Viu en Pampalona. |
 | Companhia | *Bera **bikotekidearekin bizi da**.* — Viu damb era sua parelha. |
 | Edat | *Bera**k hogeita hamar urte ditu**.* — A 30 ans. |
 | Profession | *Bera **medikua da**.* — Ei mètge/metgessa. |
@@ -117,21 +117,21 @@ Combina çò aprés. Era estructura ei: **subjècte + complements + vèrb**.
 
 ## Locatiu `-(e)an` tath lòc de trabalh
 
-Eth sufix **`-(e)an`** ("en") ja lo coneishes dera unitat de barri e de residéncia. Ací lo emplegues entà díder on trabalhe quauquarrés.
+Eth sufixe **`-(e)an`** ("en") ja lo coneishes dera unitat de barri e de residéncia. Ací lo emplegues entà díder on trabalhe quauquarrés.
 
 | Lòc | Frasa |
 |---|---|
 | ospitalea (espitau) | *ospitale**an** lan egiten du* |
 | eskola (escòla) | *eskola**n** lan egiten du* |
-| taberna (tauèrna) | *taberna**n** lan egiten du* |
+| taberna (bar) | *taberna**n** lan egiten du* |
 | bulegoa (burèu) | *bulego**an** lan egiten du* |
 | denda (botiga) | *denda**n** lan egiten du* |
 | euskaltegia (acadèmia de basc) | *euskaltegi**an** lan egiten du* |
 | etxean (en casa) | *etxean lan egiten du* |
 
-> Brembe-te: se era paraula acabe en `-a` organica (tabern**a**), se manten → *tabernan*. Se acabe en consonanta (hotel), s'i intercale `-e-` → *hotelean*.
+> Bremba-te: se era paraula acabe en `-a` organica (tabern**a**), se manten → *tabernan*. Se acabe en consonanta (hotel), s'i intercale `-e-` → *hotelean*.
 
-## Profession + lòc = retrait complet
+## Profession + lòc = retrat complèt
 
 Combinar era profession damb eth lòc ei çò que da consisténcia ara presentacion d'un vesin:
 
@@ -151,10 +151,10 @@ Combinar era profession damb eth lòc ei çò que da consisténcia ara presentac
 
 ## Ua rotina simpla
 
-Entà descríuer çò que hè quauquarrés abitualment, repassa eth patron **`-ten` / `-tzen` + du** que ja vedes tàs prètzhèts domestics:
+Entà descríuer çò que hè quauquarrés abituaument, repassa eth patron **`-ten` / `-tzen` + du** que ja vederes tàs prètzhèts domestics:
 
 - *Goizean **lana hasten du** zortzietan.* — Comence eth trabalh as ueit.
 - *Eguerdian **etxean bazkaltzen du**.* — Ath meddia minge en casa.
 - *Arratsaldean **kirola egiten du**.* — Peth vrèspe hè espòrt.
 
-> Tath A1 te baste damb frases soltes; non cau encadenar era jornada completa. Se pòs díder tres causes clares d'un vesin, ja l'estàs presentant plan.
+> Tath A1 te baste damb frases destacades; non cau encadenar era jornada complèta. Se pòs díder tres causes clares d'un vesin, ja l'ès en tot presentar plan.

@@ -112,7 +112,7 @@ Saber pedir quantidades concretas é a diferença entre "uma maçã" e "um quilo
 | *botila bat ardo* | uma garrafa de vinho |
 | *lata bat tomate* | uma lata de tomate |
 
-> **Atenção:** o produto vai **sem artigo** (*sagar*, não *sagarra*). Isso é diferente do português e se aprende com a prática.
+> **Atenção:** o produto vai **sem artigo** (*sagar*, não *sagarra*). Diferentemente do português, também não se usa "de" nem plural: isso se aprende com a prática.
 
 ## O número antes, o produto depois
 

@@ -105,7 +105,7 @@ exercises:
     es: nunca
 ---
 
-Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas o verbo (participio) y li adhibes **-tzen** u **-ten**, dimpués combinas con o verbo auxiliar **izan** (naiz, zara, da…) u **ukan** (dut, duzu, du…).
+Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas o verbo (participio) y le adhibes **-tzen** u **-ten**, dimpués combinas con o verbo auxiliar **izan** (naiz, zara, da…) u **ukan** (dut, duzu, du…).
 
 ## A regla
 
@@ -116,7 +116,7 @@ Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas 
 | `-i` dimpués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en os atros casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
-> Dos avisos: dimpués de *s, z, x, ts, tz, tx* tamién os verbos en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); y os que no rematan en *-tu/-du*, *-n* ni *-i* adhiben **-tzen** sin mas (*atera* → *ateratzen*).
+> Dos avisos: dimpués de *s, z, x, ts, tz, tx* tamién os verbos en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); y os que no rematan en *-tu/-du*, *-n* ni *-i* adhiben **-tzen** sin más (*atera* → *ateratzen*).
 
 > O verbo *jan* (minchar) **no** se torna *janten* sino *jaten* — a "n" final desapareixe. Lo mesmo con *edan* → *edaten*, *egon* → *egoten*.
 
@@ -150,7 +150,7 @@ Istos van **con ukan** porque tienen subchecto y obchecto:
 | *jan* | *jaten dut* | mincho |
 | *edan* | *edaten dut* | bebo |
 | *lan egin* | *lan egiten dut* | treballo |
-| *lo egin* | *lo egiten dut* | dormo |
+| *lo egin* | *lo egiten dut* | duermo |
 | *ikusi* | *ikusten dut* | veigo |
 | *irakurri* | *irakurtzen dut* | leyo |
 | *erosi* | *erosten dut* | merco |
@@ -182,4 +182,4 @@ Istos van **con ukan** porque tienen subchecto y obchecto:
 >
 > *Batzuetan lo-kuluxka egiten dut bazkalostean.* — A vegadas faigo a siesta dimpués de minchar.
 
-> **Nota:** *bazkalostean* = "dimpués de minchar" (literal: "aprés d'a comida"). A cultura d'o basco tiene parolas compactas pa conceptos cutianos como ixa siesta curta — *lo-kuluxka* ye chusto ixo.
+> **Nota:** *bazkalostean* = "dimpués de minchar" (literal: "dimpués d'a comida"). A cultura d'o basco tiene parolas compactas pa conceptos cutianos como ixa siesta curta — *lo-kuluxka* ye chusto ixo.

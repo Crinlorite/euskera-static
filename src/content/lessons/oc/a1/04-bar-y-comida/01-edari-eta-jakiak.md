@@ -81,41 +81,41 @@ exercises:
     - { eu: "tea", es: "tè" }
 ---
 
-Ua bona part dera vida sociau en Euskal Herria passe pera **tavèrna** (eth bar). Conéisher es bevudes e es minjars basics en basc te daurirà pòrtes immediates: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
+Ua bona part dera vida sociau en Euskal Herria passe pera **tavèrna** (eth bar). Conéisher es begudes e es minjars basics en basc te daurirà pòrtes immediates: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
 
 ## Eth cafè e es sues variantes
 
-Eth cafè ei probablament çò que mès demandaràs. A diuèrses formes:
+Eth cafè ei probablament çò que mès demanaràs. A diuèrses formes:
 
 | Basc | Aranés |
 |---|---|
 | *kafea* | eth cafè (generic) |
-| *kafe hutsa* | cafè sol (literaument: "cafè pur/void") |
-| *kafesnea* | cafè damb lèt (de *kafe* + *esne*) |
+| *kafe hutsa* | cafè solet (literaument: "cafè pur/uet") |
+| *kafesnea* | cafè damb lèit (de *kafe* + *esne*) |
 | *kafe ebakia* | cafè talhat (*ebaki* = "talhat") |
 | *kafe deskafeinatua* | cafè descafeïnat |
 | *infusioa* | infusion |
 | *tea* | tè |
 
-> *Kafesne* literaument vò díder "cafè-lèt". Eth basc forme fòrça mots compausadi atau, sense guionet e damb eth mot principau ath finau.
+> *Kafesne* literaument vò díder "cafè-lèit". Eth basc forme fòrça mots compausadi atau, sense guionet e damb eth mot principau ath finau.
 
-## Autes bevudes
+## Autes begudes
 
 | Basc | Aranés |
 |---|---|
 | *ura* | era aigua |
 | *zukua* | suc |
-| *esnea* | era lèt |
+| *esnea* | era lèit |
 | *ardoa* | vin |
 | *ardo beltza* | vin nere |
 | *ardo zuria* | vin blanc |
-| *garagardoa* | bièrra |
-| *zuritoa* | zurito (mieja canha: era bièrra petita tipica) |
-| *sagardoa* | sidra |
+| *garagardoa* | cervesa |
+| *zuritoa* | zurito (mieja canha: era cervesa petita tipica) |
+| *sagardoa* | cidra |
 | *txakolina* | txakoli (vin blanc basc) |
 | *patxarana* | patxaran |
 
-> Tres mots curiosi: **sagardo** (sidra) = *sagar* (poma) + *ardo* (vin); **garagardo** (bièrra) = *garagar* (òrdi) + *ardo*; **txakolina** ei un vin blanc joen e leugièr, marca dera casa en Euskadi.
+> Tres mots curiosi: **sagardo** (cidra) = *sagar* (poma) + *ardo* (vin); **garagardo** (cervesa) = *garagar* (uerdi) + *ardo*; **txakolina** ei un vin blanc joen e leugèr, marca dera casa en Euskadi.
 
 ## Minjars basics en bar
 
@@ -136,11 +136,11 @@ Tà acompanhar çò que beues:
 Quasi toti aguesti mots pòrten **`-a`** ath finau quan apareishen "neutres" en ua frasa: ei er article "eth / era".
 
 - *Ardoa gustatzen zait.* — M'agrade eth vin.
-- *Ura nahi dut.* — Vòi aigua.
+- *Ura nahi dut.* — Voi aigua.
 
-Quan demandes "un", desapareish era `-a` e entre **bat** ("un/ua"):
+Quan demanes "un", desapareish era `-a` e entre **bat** ("un/ua"):
 
 - *Kafe **bat**, mesedez.* — Un cafè, se vos platz.
-- *Garagardo **bat**.* — Ua bièrra.
+- *Garagardo **bat**.* — Ua cervesa.
 
-> Ena leccion 3 veiràs açò damb detalh. Ara per ara, memoriza es formes damb `-a` tà reconéisher-les ena carta deth bar.
+> Ena leçon 3 veiràs açò damb detalh. Ara per ara, memoriza es formes damb `-a` tà reconéisher-les ena carta deth bar.

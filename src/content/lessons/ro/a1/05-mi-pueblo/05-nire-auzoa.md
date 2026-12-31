@@ -156,7 +156,7 @@ Traducere liberă:
 
 ## Rândul tău
 
-Imaginează-ți că colegul/colega ta nu îți cunoaște cartierul. Descrie:
+Imaginează-ți că cineva de la curs nu îți cunoaște cartierul. Descrie:
 
 1. Cum se numește și unde se află.
 2. Dacă este mare sau mic, vechi sau modern.

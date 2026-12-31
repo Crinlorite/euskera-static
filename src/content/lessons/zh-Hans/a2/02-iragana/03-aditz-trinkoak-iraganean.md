@@ -116,27 +116,27 @@ exercises:
 
 | 代词 | 形式 | 中文 |
 |---|---|---|
-| ni | **nindoan** | （我）当时在去 |
-| zu | **zindoazen** | （你）当时在去 |
-| hura | **zihoan** | （他/她）当时在去 |
-| gu | **gindoazen** | （我们）当时在去 |
-| zuek | **zindoazten** | （你们）当时在去 |
-| haiek | **zihoazen** | （他们）当时在去 |
+| ni | **nindoan** | （我）当时正在去的路上 |
+| zu | **zindoazen** | （你）当时正在去的路上 |
+| hura | **zihoan** | （他/她）当时正在去的路上 |
+| gu | **gindoazen** | （我们）当时正在去的路上 |
+| zuek | **zindoazten** | （你们）当时正在去的路上 |
+| haiek | **zihoazen** | （他们）当时正在去的路上 |
 
-> *Egunero zortzietan lanera **nindoan**.* — 每天我八点去上班。
+> *Egunero zortzietan lanera **nindoan**.* — 那时我每天八点去上班。
 
 ## *Etorri* (来)
 
 | 代词 | 形式 | 中文 |
 |---|---|---|
-| ni | **nentorren** | （我）当时在来 |
-| zu | **zentozen** | （你）当时在来 |
-| hura | **zetorren** | （他/她）当时在来 |
-| gu | **gentozen** | （我们）当时在来 |
-| zuek | **zentozten** | （你们）当时在来 |
-| haiek | **zetozen** | （他们）当时在来 |
+| ni | **nentorren** | （我）当时正在来的路上 |
+| zu | **zentozen** | （你）当时正在来的路上 |
+| hura | **zetorren** | （他/她）当时正在来的路上 |
+| gu | **gentozen** | （我们）当时正在来的路上 |
+| zuek | **zentozten** | （你们）当时正在来的路上 |
+| haiek | **zetozen** | （他们）当时正在来的路上 |
 
-> *Lagunak Donostiatik **zetozen**.* — 朋友们从圣塞瓦斯蒂安来。
+> *Lagunak Donostiatik **zetozen**.* — 朋友们当时正从多诺斯蒂亚来。
 
 ## *Ibili* (走动)
 
@@ -156,17 +156,17 @@ exercises:
 | 形式 | 过去时类型 | 例子 |
 |---|---|---|
 | **Joan nintzen** (分析式 + 分词) | 表示已完成的、一次性的动作 | *Atzo Bilbora **joan nintzen** zortzietan.* (= 昨天我八点去了毕尔巴鄂) |
-| **Nindoan** (综合式) | 表示过去正在进行的、习惯性的动作或背景描述 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= 当时我正要去毕尔巴鄂，这时看到了一个熟人) |
+| **Nindoan** (综合式) | 表示过去正在进行的、习惯性的动作或背景描述 | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= 当时我正在去毕尔巴鄂的路上，这时看到了一个熟人) |
 
-> **快速规则**：综合式 (*nindoan, nentorren, nenbilen*) 用于描述过去的**场景**。分词形式 (*joan nintzen, etorri nintzen*) 用于叙述过去的**事件**。这就像中文里“我当时正在去”（场景）和“我去了”（事件）的区别。
+> **快速规则**：综合式 (*nindoan, nentorren, nenbilen*) 用于描述过去的**场景**。分词形式 (*joan nintzen, etorri nintzen*) 用于叙述过去的**事件**。这就像中文里“我当时正在去的路上”（场景）和“我去了”（事件）的区别。
 
 ## NOR-NORK 综合动词：*neukan*, *nekien*
 
 我们在上一课学过这两个词，它们也属于 *trinkoak* 家族：
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz 有一辆红色的自行车。
+> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz 以前有一辆红色的自行车。
 >
-> *Inork ez **zekien** zergatik etorri zen.* — 没人知道他为什么来。
+> *Inork ez **zekien** zergatik etorri zen.* — 当时没人知道他为什么来。
 
 其他 NOR-NORK 综合动词 (*ekarri/zekarren*, *eraman/zeraman*) 在日常 A2 水平中较少出现，能够认出它们即可。
 

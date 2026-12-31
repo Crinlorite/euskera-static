@@ -147,6 +147,6 @@ E para terminar:
 - **Zenbat da dena?** — Quanto é tudo?
 - **Tori!** — Toma! (ao entregar o dinheiro)
 - **Eskerrik asko! Agur!** — Obrigado! Adeus!
-- **Zuri! Agur!** — A você! Adeus! (resposta do vendedor)
+- **Zuri! Agur!** — Eu que agradeço! Adeus! (resposta do vendedor)
 
 > **Nota cultural:** *Tori* é uma palavra curta muito usada ao passar algo de mão em mão: dinheiro, uma sacola, uma chave. É muito útil aprendê-la logo.

@@ -99,7 +99,7 @@ exercises:
     es: A díder adiu
 ---
 
-Penultima leccion deth nivèu: exprimir **eth propòsit** — entà qué servís quauquarren e a qué vas. Dus sufixes frairs, ua règla de repartiment plan clara.
+Penultima leçon deth nivèu: exprimir **eth propòsit** — entà qué servís quauquarren e a qué vas. Dus sufixes frairs, ua règla de repartiment plan clara.
 
 ## -TZEKO: "entà" (finalitat, us)
 
@@ -109,9 +109,9 @@ Penultima leccion deth nivèu: exprimir **eth propòsit** — entà qué servís
 >
 > *Denbora **aurrezteko**, trenez joango gara.* — Entà estauviar temps, anaram en tren.
 >
-> *Ez daukat dirurik **sarrera ordaintzeko**.* — Non èi sòs entà pagar era entrada.
+> *Ez daukat dirurik **sarrera ordaintzeko**.* — Non è sòs entà pagar era entrada.
 
-Era qüestion: ***Zertarako**?* (entà qué?) → *Horretarako* (entad açò).
+Era qüestion: ***Zertarako**?* (entà qué?) → *Horretarako* (entad aquerò).
 
 ## -TZERA: "a" (damb vèrbs de movement)
 
@@ -119,22 +119,22 @@ Quan i a desplaçament — *joan, etorri, atera, igo…* — eth basc utilize **
 
 > *Ogia **erostera** noa.* — Vau a crompar pan.
 >
-> *Euskara **ikastera** etorri naiz.* — Èi viengut a apréner basc.
+> *Euskara **ikastera** etorri naiz.* — È vengut a apréner basc.
 >
 > *Lagunak **bisitatzera** joango gara.* — Anaram a visitar es amics.
 >
-> *Atera zaitez **arnasa hartzera**!* — Gés a préner er aire!
+> *Atera zaitez **arnasa hartzera**!* — Ges a préner er aire!
 
-Era qüestion: ***Zertara** etorri zara?* (a qué as viengut?) → *Laguntzera!* (a ajudar!)
+Era qüestion: ***Zertara** etorri zara?* (a qué as vengut?) → *Laguntzera!* (a ajudar!)
 
 ## Era règla de repartiment (resumit)
 
-| I a movement? | Sufix | Exemple |
+| I a movement? | Sufixe | Exemple |
 |---|---|---|
 | Non — ei un "entà" | **-tzeko** | *Hau ikasteko da* |
-| Òc — vas/venes A | **-tzera** | *Ikastera noa* |
+| Òc — vas/vies A | **-tzera** | *Ikastera noa* |
 
-> Parany classic: "vau a crompar" NON ei futur en basc — ei movement: *erostera noa*. Eth futur de veritat ja l'as: *erosiko dut*.
+> Trapa classica: "vau a crompar" NON ei futur en basc — ei movement: *erostera noa*. Eth futur de vertat ja l'as: *erosiko dut*.
 
 ## Tot ath còp (e damb es temporaus d'ager)
 

@@ -142,7 +142,7 @@ Példának vesszük az *ikusi* (látni) igét:
 | Zuek | **ikusi duzue** | Láttatok |
 | Haiek | **ikusi dute** | Láttak |
 
-> A tárgyas igék alanya a **NORK** jelet (-k) kapja: *nik, zuk, hark, guk, zuek, haiek*. Gyakran látod majd, főleg ha az alany egy név: *Mikelek* (Mikel …-t), *Maialenek* (Maialen …-t). Ha összezavar, az A1 szinten a névmást elhagyhatod, és csak az igét mondod: a szövegkörnyezet elég.
+> A tárgyas igék alanya a **NORK** jelet (-k) kapja: *nik, zuk, hark, guk, zuek, haiek*. Gyakran látod majd, főleg ha az alany egy név: *Mikelek* (Mikel mint cselekvő), *Maialenek* (Maialen mint cselekvő). Ha összezavar, az A1 szinten a névmást elhagyhatod, és csak az igét mondod: a szövegkörnyezet elég.
 
 ## Tipikus mondatok
 

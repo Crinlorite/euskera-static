@@ -151,7 +151,7 @@ exercises:
 | 午後の5時 | **arratsaldeko bostak** |
 | 夜の9時 | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — 私は朝の7時に起きます。
+> *Goizeko zazpietan esnatzen naiz.* — 私は朝の7時に目が覚めます。
 >
 > *Arratsaldeko hirurak dira.* — 午後3時です。
 

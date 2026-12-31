@@ -106,7 +106,7 @@ exercises:
     es: duże miasto
 ---
 
-Ta lekcja podsumowuje wszystko z tego rozdziału: słownictwo dotyczące miejsc, przypadek miejscownik `-(e)an`, określenia położenia (*aurrean*, *ondoan*…), oraz rozróżnienie między **istnieniem a lokalizacją** (*badago* / *dago*). Gdy ją ukończysz, będziesz w stanie opisać swoją dzielnicę lub miejscowość za pomocą prawdziwych zdań.
+Ta lekcja podsumowuje wszystko z tego rozdziału: słownictwo dotyczące miejsc, przypadek miejscownik `-(e)an`, określenia położenia (*aurrean*, *ondoan*…) oraz rozróżnienie między **istnieniem a lokalizacją** (*badago* / *dago*). Gdy ją ukończysz, będziesz w stanie opisać swoją dzielnicę lub miejscowość za pomocą prawdziwych zdań.
 
 ## Schemat opisu
 
@@ -159,7 +159,7 @@ Swobodne tłumaczenie:
 Wyobraź sobie, że twój kolega/twoja koleżanka nie zna twojej dzielnicy. Opisz:
 
 1. Jak się nazywa i gdzie się znajduje.
-2. Czy jest duża czy mała, stara czy nowoczesna.
+2. Czy jest duża, czy mała, stara czy nowoczesna.
 3. Jakie trzy miejsca się tam **znajdują** (używając *badago / badaude*).
 4. Jakich trzech rzeczy tam **nie ma** (używając *ez dago … rik*).
 5. Gdzie dokładnie jest twój dom (ulica, piętro, obok czego).

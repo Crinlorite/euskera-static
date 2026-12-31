@@ -143,7 +143,7 @@ Tol NOR-NORI que yá sabes (*zait, zaio, zaigu…*) sigue mandando; solo camuda'
 | **-tzen dakit** | *Margotzen dakit* | sé facelo (habilidá) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | toi faciéndolo (agora) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Nun sé texer, pero prestaríame aprender. (Esi *gustatuko litzaidake* elegante vas dominalu en B1 — dexámostelu equí d'aperitivu.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Nun sé texer, pero prestaríame deprender. (Esi *gustatuko litzaidake* elegante vas dominalu en B1 — dexámostelu equí d'aperitivu.)
 
 ## Diálogu
 

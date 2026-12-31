@@ -95,7 +95,7 @@ exercises:
     es: estaba yo
 ---
 
-Os **verbos sinteticos** (*aditz trinkoak*) son os pocos verbos bascos que se conchugan **sin auxiliar**, en una sola parola. Ya conoixes as suyas formas en present: *noa, nator, nabil, daukat, dakit, nago*. En pasau tienen formas paralelas que cal reconoixer y, as mas frecuents, fer servir.
+Os **verbos sinteticos** (*aditz trinkoak*) son os pocos verbos bascos que se conchugan **sin auxiliar**, en una sola parola. Ya conoixes as suyas formas en present: *noa, nator, nabil, daukat, dakit, nago*. En pasau tienen formas paralelas que cal reconoixer y, as más frecuents, fer servir.
 
 ## Resumen visual
 
@@ -110,7 +110,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que tienen en común: empecipian por **n-** (yo) u **z-** (3ª persona, tu u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
+> O que tienen en común: prencipian por **n-** (yo) u **z-** (3ª persona, tu u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
 
 ## *Joan* (ir)
 
@@ -119,24 +119,24 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | ni | **nindoan** | iba |
 | zu | **zindoazen** | ibas |
 | hura | **zihoan** | iba |
-| gu | **gindoazen** | ibanos |
+| gu | **gindoazen** | íbanos |
 | zuek | **zindoazten** | ibaz |
 | haiek | **zihoazen** | iban |
 
 > *Egunero zortzietan lanera **nindoan**.* — Cada día iba a o treballo a as ueito.
 
-## *Etorri* (vinir)
+## *Etorri* (venir)
 
 | Pronombre | Forma | Aragonés |
 |---|---|---|
 | ni | **nentorren** | veniba |
 | zu | **zentozen** | venibas |
 | hura | **zetorren** | veniba |
-| gu | **gentozen** | venibanos |
+| gu | **gentozen** | veníbanos |
 | zuek | **zentozten** | venibaz |
 | haiek | **zetozen** | veniban |
 
-> *Lagunak Donostiatik **zetozen**.* — Os amigos veniban de Sant Sabastián.
+> *Lagunak Donostiatik **zetozen**.* — Os amigos veniban de Donostia.
 
 ## *Ibili* (andar)
 
@@ -144,7 +144,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 |---|---|---|
 | ni | **nenbilen** | andaba |
 | hura | **zebilen** | andaba |
-| gu | **genbiltzan** | andabanos |
+| gu | **genbiltzan** | andábanos |
 | haiek | **zebiltzan** | andaban |
 
 > *Garazi mendian **zebilen** lagunekin.* — Garazi andaba por o mont con os suyos amigos.
@@ -158,7 +158,7 @@ Ye a pregunta clau. Aproximadament:
 | **Joan nintzen** (analitica + participio) | Feito puntual, zarrau, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= ahiere fui ta Bilbau) |
 | **Nindoan** (sintetica) | Acción en curso, habito, descripción d'o pasau | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= iba enta Bilbau cuan vi a un conoixiu) |
 
-> **Regla rapida:** a forma sintetica (*nindoan, nentorren, nenbilen*) describe a **escena** d'o pasau. A forma con participio (*joan nintzen, etorri nintzen*) conta o **feito** d'o pasau. A diferencia ye muit pareixida a "diba" / "fui" en aragonés.
+> **Regla rapida:** a forma sintetica (*nindoan, nentorren, nenbilen*) describe a **escena** d'o pasau. A forma con participio (*joan nintzen, etorri nintzen*) conta o **feito** d'o pasau. A diferencia ye muito pareixida a "diba" / "fui" en aragonés.
 
 ## Verbos sinteticos NOR-NORK: *neukan*, *nekien*
 
@@ -166,7 +166,7 @@ Istos dos los recordamos d'a lección anterior porque tamién perteneixen a la f
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz teneba una bici roya.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Dengún no sabeba por qué venió.
+> *Inork ez **zekien** zergatik etorri zen.* — Denguno no sapeba por qué venió.
 
 Atros verbos sinteticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) amaneixen menos en o A2 cutiano; basta con reconoixer-los.
 

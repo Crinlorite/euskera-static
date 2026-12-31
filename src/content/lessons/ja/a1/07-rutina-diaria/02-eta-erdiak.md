@@ -94,7 +94,7 @@ exercises:
   - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
-バスク語で時刻の「分」を表すには、ほぼ全てをカバーする3つの言い方があります：**eta erdiak**（〜時半）、**eta laurden**（〜時15分）、**gutxi**（〜分前）。コツは、それぞれをどこに置くかを知ることです。
+バスク語で時刻の「分」を表すには、ほぼすべてをカバーする3つの言い方があります：**eta erdiak**（〜時半）、**eta laurden**（〜時15分）、**gutxi**（〜分前）。コツは、それぞれをどこに置くかを知ることです。
 
 ## 「〜時半」 — 特別なケース
 
@@ -138,7 +138,7 @@ exercises:
 | 9:50 | **Hamarrak hamar gutxi dira** |
 | 10:55 | **Hamaikak bost gutxi dira** |
 
-> バスク語では **gutxi**（足りない）が数字の**後ろ**に来るのが珍しい点です。*Bederatziak laurden gutxi* は直訳すると「9時、15分、足りない」となります。
+> 日本語の「15分前」と同じように、バスク語でも **gutxi**（足りない）は数字の**後ろ**に来ます。*Bederatziak laurden gutxi* は直訳すると「9時、15分、足りない」となります。
 
 ## まとめ表
 

@@ -95,11 +95,11 @@ exercises:
     es: byłem/byłam (gdzieś)
 ---
 
-**Czasowniki syntetyczne** (*aditz trinkoak*) to te nieliczne baskijskie czasowniki, które odmieniają się **bez czasownika posiłkowego**, w jednym słowie. Znasz już ich formy w czasie teraźniejszym: *noa, nator, nabil, daukat, dakit, nago*. W czasie przeszłym mają analogiczne formy, które warto rozpoznawać, a te najczęstsze – aktywnie używać.
+**Czasowniki syntetyczne** (*aditz trinkoak*) to te nieliczne baskijskie czasowniki, które odmieniają się **bez czasownika posiłkowego**, w jednym słowie. Znasz już ich formy w czasie teraźniejszym: *noa, nator, nabil, daukat, dakit, nago*. W czasie przeszłym mają analogiczne formy, które warto rozpoznawać, a tych najczęstszych — aktywnie używać.
 
 ## Podsumowanie wizualne
 
-Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. osobie wygląda następująco:
+Dla sześciu kluczowych czasowników syntetycznych czas przeszły w 1. i 3. osobie wygląda następująco:
 
 | Czasownik | Teraźniejszy (ja) | Przeszły (ja) | Przeszły (on/ona) |
 |---|---|---|---|
@@ -123,7 +123,7 @@ Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. oso
 | zuek | **zindoazten** | szliście |
 | haiek | **zihoazen** | szli |
 
-> *Egunero zortzietan lanera **nindoan**.* — Codziennie szedłem/szłam do pracy o ósmej.
+> *Egunero zortzietan lanera **nindoan**.* — Codziennie chodziłem/chodziłam do pracy o ósmej.
 
 ## *Etorri* (przychodzić)
 
@@ -136,7 +136,7 @@ Dla sześciu kluczowych czasowników syntetycznych, czas przeszły w 1. i 3. oso
 | zuek | **zentozten** | przychodziliście |
 | haiek | **zetozen** | przychodzili |
 
-> *Lagunak Donostiatik **zetozen**.* — Przyjaciele przyjeżdżali z San Sebastián.
+> *Lagunak Donostiatik **zetozen**.* — Przyjaciele przyjeżdżali z Donostii.
 
 ## *Ibili* (chodzić)
 

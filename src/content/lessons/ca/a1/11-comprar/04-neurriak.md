@@ -112,7 +112,7 @@ Saber demanar quantitats concretes és la diferència entre "una poma" i "un qui
 | *botila bat ardo* | una ampolla de vi |
 | *lata bat tomate* | una llauna de tomàquet |
 
-> **Atenció:** el producte va **sense article** (*sagar*, no *sagarra*). Això és diferent del català i s'aprèn amb la pràctica.
+> **Atenció:** el producte va **sense article** (*sagar*, no *sagarra*). A diferència del català, tampoc no hi ha "de": s'aprèn amb la pràctica.
 
 ## El número abans, el producte després
 
@@ -135,7 +135,7 @@ Saber demanar quantitats concretes és la diferència entre "una poma" i "un qui
 Exemples típics a la fruiteria:
 
 - *Pixka bat gehiago, mesedez.* — Una mica més, si us plau.
-- *Hori da, nahikoa da.* — Això és, ja n'hi ha prou.
+- *Hori da, nahikoa da.* — Això mateix, ja n'hi ha prou.
 - *Gutxiago, mesedez.* — Menys, si us plau.
 
 ## Frases tipus

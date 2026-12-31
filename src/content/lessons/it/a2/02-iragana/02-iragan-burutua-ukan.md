@@ -165,7 +165,7 @@ Due verbi molto frequenti mantengono la forma **sintetica** al passato, come al 
 
 ## Due dettagli chiave del NOR-NORK al passato
 
-**1. Il marcatore -k nel soggetto.** Come al presente, il soggetto che compie l'azione regge il caso ergativo:
+**1. Il marcatore -k nel soggetto.** Come al presente, il soggetto che compie l'azione prende il caso ergativo:
 
 > *Garazi**k** afaria egin **zuen**.* — Garazi ha preparato la cena.
 >

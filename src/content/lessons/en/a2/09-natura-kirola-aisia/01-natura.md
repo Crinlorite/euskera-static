@@ -92,7 +92,7 @@ exercises:
     es: to take the photo
 ---
 
-New unit: **the outdoors**. We'll start with the scenery—mountains, forest, river, and sea—which in the Basque Country isn't just decoration: it's a Sunday plan, a secular religion, and an endless topic of conversation.
+New unit: **the outdoors**. We'll start with the scenery — mountains, forest, river, and sea — which in the Basque Country isn't just decoration: it's a Sunday plan, a secular religion, and an endless topic of conversation.
 
 ## The mountains
 
@@ -143,4 +143,4 @@ New unit: **the outdoors**. We'll start with the scenery—mountains, forest, ri
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Note:** *mendizaletasuna* (love for the mountains) is pure identity: each town has its 'own' mountain and its summit with a mailbox. The word *hamaiketakoa*—the eleven o'clock meal—is the real reason many people climb. Don't say it too loud.
+> **Note:** *mendizaletasuna* (love for the mountains) is pure identity: each town has its 'own' mountain and its summit with a mailbox. The word *hamaiketakoa* — the eleven o'clock meal — is the real reason many people climb. Don't say it too loud.

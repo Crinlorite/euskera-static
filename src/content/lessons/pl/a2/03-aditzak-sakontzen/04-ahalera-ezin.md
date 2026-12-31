@@ -179,7 +179,7 @@ Wszystkie trzy współistnieją. Na poziomie A2 używaj dwóch pierwszych i rozp
 - *Goazen lasai, denbora dugu eta.* — Chodźmy spokojnie, mamy czas.
 - *Etxea bihar eros daiteke.* — Dom można kupić jutro.
 
-## Mini-dialog
+## Minidialog
 
 > *— Anboto, **etor zaitezke** bihar afaltzera?*
 >

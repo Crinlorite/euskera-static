@@ -112,7 +112,7 @@ exercises:
     es: '¡el nivel B1!'
 ---
 
-Última lleición del A2. **Nun hai gramática nueva** — hai daqué meyor: la prueba de que too lo aprendío funciona XUNTO. Formatu d'exame: llee, escucha la to voz interior n'eusquera y respuende. *Ea zer moduz!*
+Última lleición del A2. **Nun hai gramática nueva** — hai daqué meyor: la prueba de que tolo deprendío funciona XUNTO. Formatu d'esame: llei, escucha la to voz interior n'eusquera y respuendi. *Ea zer moduz!*
 
 ## El mapa de lo que yá ye tuyo
 

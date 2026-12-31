@@ -134,7 +134,7 @@ exercises:
 | التأمين (تأمين السفر) | *(bidaia-)asegurua* |
 | المظلة | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — سأضع ملابس السباحة والواقي الشمسي... والمظلة أيضاً. أنا من بلاد الباسك: **للاحتياط**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — سأضع ملابس السباحة وواقي الشمس... والمظلة أيضًا. أنا من بلاد الباسك: **للاحتياط**.
 
 *Badaezpada* = للاحتياط. كلمة للبقاء على قيد الحياة على المستوى الوطني.
 
@@ -142,7 +142,7 @@ exercises:
 
 > *Dena **prestatuko dut** asteazkenean.* — سأجهز كل شيء يوم الأربعاء.
 >
-> *Ez dut ezer **ahaztuko**… espero dut!* — لن أنسى شيئاً... أتمنى!
+> *Ez dut ezer **ahaztuko**… espero dut!* — لن أنسى شيئًا... أتمنى!
 >
 > *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — هل ستأخذ الشاحن؟ لقد نسيته العام الماضي. (مفاجأة: ماضٍ + مستقبل في نفس الجملة، تم فتح المستوى A2.)
 

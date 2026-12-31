@@ -68,6 +68,6 @@ exercises:
 
 ## 便利なフレーズ
 
-- *Nire aitona Ekaitz da.* — 私の祖父はEkaitzです。
+- *Nire aitona Ekaitz da.* — 私の祖父はエカイツです。
 - *Amona oso atsegina da.* — おばあさんはとても親切です。
 - *Bi biloba ditu.* — 彼/彼女には孫が2人います。

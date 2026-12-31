@@ -129,7 +129,7 @@ La telefon sau la fața locului, scenariul este aproape fix:
 >
 > — *Bai, hala da. Zer nahi duzu?* — Da. Ce doriți?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* — Vreau să fac o rezervare, pentru mâine seară.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* — Vreau să fac o rezervare, pentru mâine-seară.
 >
 > — *Zenbat lagunentzat?* — Pentru câte persoane?
 >

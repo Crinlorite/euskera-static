@@ -112,7 +112,7 @@ Prima di parlare di piani e agenda, ripassiamo i giorni della settimana e impari
 
 ## Dire "il lunedì" — suffisso `-(e)an`
 
-Per datare un evento si aggiunge `-(e)an` al giorno:
+Per datare un evento si aggiunge `-(e)an` al giorno (in italiano, "lunedì" o "il lunedì"):
 
 | Giorno | "Il + giorno" |
 |---|---|

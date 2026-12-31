@@ -119,7 +119,7 @@ exercises:
     es: gasolinèra
 ---
 
-Abantes de saber dar indicacions, as de besonh eth vocabulari basic entà parlar deth barri (**auzoa**) e deth pòble (**herria**). En aguesta leccion amassam es lòcs e servicis mès tipics.
+Abans de saber dar indicacions, as de besonh eth vocabulari basic entà parlar deth barri (**auzoa**) e deth pòble (**herria**). En aguesta leçon amassam es lòcs e servicis mès tipics.
 
 ## Botigues e comèrç
 
@@ -128,24 +128,24 @@ Abantes de saber dar indicacions, as de besonh eth vocabulari basic entà parlar
 | *taberna* | bar |
 | *kafetegia* | cafeteria |
 | *jatetxea* | restaurant |
-| *okindegia* | forn de pan |
+| *okindegia* | horn de pan |
 | *harategia* | carnisseria |
-| *arrandegia* | peisheria |
+| *arrandegia* | peishateria |
 | *fruta-denda* | fruteria |
-| *gozoki-denda* | botiga de golosines |
+| *gozoki-denda* | botiga de lecaries |
 | *merkatua* / *supermerkatua* | mercat / supermercat |
 | *jantzi-denda* | botiga de ròba |
 | *liburu-denda* | libreria |
 | *loradenda* | floristeria |
 
-> Fòrça paraules seguissen eth patron **producte + denda** ("botiga de…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Se coneishes eth producte, sabs eth lòc.
+> Fòrça paraules seguissen eth patron **producte + denda** ("botiga de…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Se coneishes eth producte, sabes eth lòc.
 
 ## Servicis
 
 | Basc | Aranés |
 |---|---|
-| *banketxea* / *aurrezki-kutxa* | banc / caisha d'estalvis |
-| *kutxazain automatikoa* | caishièr automatic |
+| *banketxea* / *aurrezki-kutxa* | banca / caisha d'estauvis |
+| *kutxazain automatikoa* | caishèr automatic |
 | *postetxea* | burèu de corrèus |
 | *udaletxea* | ajuntament |
 | *osasun-etxea* | centre de salut |
@@ -169,12 +169,12 @@ Abantes de saber dar indicacions, as de besonh eth vocabulari basic entà parlar
 | *gasolindegia* | gasolinèra |
 | *aparkalekua* | aparcament |
 
-## Eth sufix -tegi e companhia
+## Eth sufixe -tegi e companhia
 
 Fixa-te en aguesti sufixes productius: apareishen un còp e un aute.
 
 - **-tegi** → lòc a on i a quauquarren: *euskal·tegi* (lòc deth basc), *ile-apain·degi* (lòc d'adobar eth peu), *liburu·tegi* (lòc des libres).
-- **-degi / -tegi** → variant damb era madeisha idèa: *gasolin·degi*, *okin·degi*.
-- **-etxe** ("casa") → *udal·etxe* (casa der ajuntament), *osasun·etxe* (casa dera salut), *jatetxe* (lòc de manjar).
+- **-degi / -tegi** → varianta damb era madeisha idèa: *gasolin·degi*, *okin·degi*.
+- **-etxe** ("casa") → *udal·etxe* (casa der ajuntament), *osasun·etxe* (casa dera salut), *jatetxe* (lòc de minjar).
 
 > **Nòta culturau:** en fòrça barris e pòbles bascs era **taberna** e era **plaça** son es punts d'amassada per excelléncia, e eth **frontoia** (fronton) sòl èster ath costat dera glèisa. Un *euskaltegi* ei justament era escòla a on aprenes aguesta lengua.

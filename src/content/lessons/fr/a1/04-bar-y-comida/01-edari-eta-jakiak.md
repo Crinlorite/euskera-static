@@ -115,7 +115,7 @@ Le café est probablement ce que tu commanderas le plus. Il en existe plusieurs 
 | *txakolina* | txakoli (vin blanc basque) |
 | *patxarana* | patxaran (liqueur de prunelle) |
 
-> Trois mots curieux : **sagardo** (cidre) = *sagar* (pomme) + *ardo* (vin) ; **garagardo** (bière) = *garagar* (orge) + *ardo* ; **txakolina** est un vin blanc jeune et léger, la spécialité du Pays basque.
+> Trois mots curieux : **sagardo** (cidre) = *sagar* (pomme) + *ardo* (vin) ; **garagardo** (bière) = *garagar* (orge) + *ardo* ; **txakolina** est un vin blanc jeune et léger, la spécialité du Pays Basque.
 
 ## Plats de base au bar
 
@@ -140,7 +140,7 @@ La plupart de ces mots prennent un **`-a`** final lorsqu'ils sont employés dans
 
 Quand tu en demandes « un » ou « une », le `-a` disparaît et on utilise **bat** (« un/une ») :
 
-- *Kafe **bat**, mesedez.* — Un café, s'il te plaît.
+- *Kafe **bat**, mesedez.* — Un café, s'il vous plaît.
 - *Garagardo **bat**.* — Une bière.
 
 > Dans la leçon 3, tu verras cela en détail. Pour l'instant, mémorise les formes avec `-a` pour les reconnaître sur la carte du bar.

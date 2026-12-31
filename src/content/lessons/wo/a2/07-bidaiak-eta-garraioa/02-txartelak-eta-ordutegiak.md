@@ -123,7 +123,7 @@ Are bu ñaareel: **jënd tike te bu la tren bi raw**. Fii nga jëfandikoo ñaari
 
 ## Laaj yi ci waxtu
 
-> ***Zer ordutan ateratzen da** hurrengo trena?* — Ca ban waxtu tren bi ci topp génn?
+> ***Zer ordutan ateratzen da** hurrengo trena?* — Ca ban waxtu la tren bi ci topp di génn?
 >
 > ***Noiz iritsiko gara** Gasteizera?* — Kañ lanuy àgg Vitoria?
 >
@@ -142,7 +142,7 @@ Are bu ñaareel: **jënd tike te bu la tren bi raw**. Fii nga jëfandikoo ñaari
 
 > *Trena **hamar minutu berandu** dabil.* — Tren bi yeex na fukki minit.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Téy girew am na; bus yi dañoo gën a néew.
+> *Gaur **greba dago**; autobus gutxiago daude.* — Tey girew am na; bus yi dañoo gën a néew.
 
 ## Waxtaan: ñu gaaw ci gaar gi
 

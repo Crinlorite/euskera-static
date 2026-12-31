@@ -120,7 +120,7 @@ A baszkban a napszakok két kulcstoldalékkal működnek: **`-(e)an`** ("-ban/-b
 | *eguerdia* | a dél |
 | *arratsaldea* | a délután |
 | *iluntzea* | az alkonyat |
-| *gaua* | az éjszaka |
+| *gaua* | az este / az éjszaka |
 
 ## "Reggel / délután" — az `-(e)an` helyhatározó
 

@@ -77,7 +77,7 @@ exercises:
   explanation: '*Ez bakarrik X, baita Y ere* = "non solo X, tamién Y": *baita* va delantre de lo que s''amiesta y *ere*, detrás.'
 ---
 
-Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **comparar dómines y llugares** ("antes... agora", "tantu en X como n'Y"). Ye'l vocabulariu imprescindible pa cualquier conversación cultural n'A2.
+Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **comparar dómines y llugares** ("antes... agora", "tanto n'X como n'Y"). Ye'l vocabulariu imprescindible pa cualquier conversación cultural n'A2.
 
 ## Fiestes vasques: vocabulariu nuclear
 
@@ -143,14 +143,14 @@ La comparanza cultural pasa por estes dos pallabres:
 
 | Asturianu | Eusquera |
 |---|---|
-| Tantu n'X como n'Y | *Bai X (NON), bai Y (NON)* |
+| Tanto n'X como n'Y | *Bai X (NON), bai Y (NON)* |
 | Tamién n'X | *X (NON) ere bai* |
 | Nin n'X nin n'Y | *Ez X (NON), ez Y (NON)* |
 | Non solo X, tamién Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de San Xuan celébrase tantu en Donostia como en Bilbao.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — La foguera de San Xuan celébrase tanto en Donostia como en Bilbao.
 >
-> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — La *Korrika* celébrase tantu n'Hegoalde como n'Iparralde.
+> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — La *Korrika* celébrase tanto n'Hegoalde como n'Iparralde.
 
 ## Cómo describir una fiesta
 
@@ -184,4 +184,4 @@ Estructura útil:
 | Ye asemeyáu a | *X (NOREN) antzekoa da* |
 | Ye mui distintu | *Oso ezberdina da* |
 
-> **Nota cultural:** les fiestes vasques son ún de los temes A2 más recurrentes n'exámenes oficiales y conversaciones reales. Compón una **descripción de la to propia fiesta favorita** en cinco frases: cuándo, ónde, qué se fai, qué te gusta y compárala con otra. Ye un exerciciu integrador perfeutu.
+> **Nota cultural:** les fiestes vasques son ún de los temes A2 más recurrentes n'esámenes oficiales y conversaciones reales. Compón una **descripción de la to propia fiesta favorita** en cinco frases: cuándo, ónde, qué se fai, qué te presta y compárala con otra. Ye un exerciciu integrador perfeutu.

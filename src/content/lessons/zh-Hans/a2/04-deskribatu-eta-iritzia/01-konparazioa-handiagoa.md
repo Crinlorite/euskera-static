@@ -152,9 +152,9 @@ exercises:
 >
 > *Goizago etorriko naiz bihar.* — 我明天会早点来。
 
-## 否定形式：“比...少”
+## 否定形式：“比……少”
 
-要表达“比...少”，自然的句式是 **baino + gutxiago**：
+要表达“比……少”，自然的句式是 **baino + gutxiago**：
 
 > *Landerrek nik baino **gutxiago** lan egiten du.* — Lander 比我工作得少。
 
@@ -162,7 +162,7 @@ exercises:
 
 > *Olatz Lander baino **txikiagoa** da.* (= Lander 比 Olatz 高，反过来说。)
 
-## 使用 *hain* 的否定形式——“不像...那么”
+## 使用 *hain* 的否定形式——“不像……那么”
 
 一个非常有用的句式：
 

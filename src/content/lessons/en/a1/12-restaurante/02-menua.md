@@ -124,7 +124,7 @@ The waiter usually asks:
 | *postrea* | dessert |
 | *edaria* | drink |
 
-> *Lehen* = first. *Bigarren* = second. *Postrea* is a clear loanword and is used the same way.
+> *Lehen* = first. *Bigarren* = second. *Postrea* is a clear loanword from Spanish (*postre*) and is used the same way.
 
 ## Lehen platera (typical first courses)
 
@@ -162,7 +162,7 @@ Classic desserts in Basque jatetxeak:
 ## Edariak (drinks)
 
 - *ardo beltza* — red wine
-- *ardo gorria* — rosé or claret
+- *ardo gorria* — rosé or light red wine
 - *ardo zuria* — white wine
 - *garagardoa* — beer
 - *sagardoa* — cider

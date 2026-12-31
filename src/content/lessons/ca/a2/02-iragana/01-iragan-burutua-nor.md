@@ -128,8 +128,8 @@ Aquesta primera lliçó se centra en els verbs NOR: **izan** i **egon** en passa
 
 Igual que en present, en passat mantens la distinció entre:
 
-- **Qualitat / identitat** → *izan*: *Egoitz medikua zen* (Egoitz era metge).
-- **Estat passatger / ubicació** → *egon*: *Egoitz pozik zegoen* (Egoitz estava content) / *Egoitz Bilbon zegoen* (Egoitz estava a Bilbao).
+- **Qualitat / identitat** → *izan*: *Egoitz medikua zen* (l'Egoitz era metge).
+- **Estat passatger / ubicació** → *egon*: *Egoitz pozik zegoen* (l'Egoitz estava content) / *Egoitz Bilbon zegoen* (l'Egoitz estava a Bilbao).
 
 ## Marcadors de passat complet
 
@@ -150,7 +150,7 @@ Perquè la frase soni a passat tancat, el basc fa servir marcadors temporals:
 
 ## Patrons típics
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ahir vaig ser a casa tot el matí.
+> *Atzo ni etxean **nintzen** goiz osoan.* — Ahir vaig estar a casa tot el matí.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'any passat la Garazi estava a França.
 >

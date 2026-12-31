@@ -116,7 +116,7 @@ Letzte Lektion des A2-Niveaus. **Keine neue Grammatik** — es gibt etwas Besser
 
 ## Die Landkarte dessen, was du schon kannst
 
-**Vom A1 hast du mitgebracht**: Präsens, NOR-NORK, Fälle, Uhrzeiten, Einkäufe, Vorlieben.
+**Aus A1 hast du mitgebracht**: Präsens, NOR-NORK, Fälle, Uhrzeiten, Einkäufe, Vorlieben.
 
 **Das A2-Niveau hat dir gegeben:**
 
@@ -145,8 +145,8 @@ Du kannst sagen, dass du A2 beherrschst, wenn du das hier ohne Nachschauen kanns
 
 1. ✅ Erzählen, **was du** letztes Wochenende **gemacht hast** (3 Sätze in der Vergangenheit).
 2. ✅ Erzählen, **was du** nächstes Wochenende **machen wirst** (3 Sätze in der Zukunft).
-3. ✅ In einem Geschäft etwas bestellen **und es** am nächsten Tag **zurückgeben**.
-4. ✅ Eine **telefonische Nachricht** hinterlassen: wer du bist, was du willst, dass sie dich anrufen.
+3. ✅ In einem Geschäft etwas verlangen **und es** am nächsten Tag **zurückgeben**.
+4. ✅ Eine **telefonische Nachricht** hinterlassen: wer du bist, was du willst, dass sie dich anrufen sollen.
 5. ✅ **Dein Leben** in sechs Sätzen erzählen (Vergangenheit → Gegenwart → Pläne).
 6. ✅ Dich fundiert über das **Wetter** beschweren. ☔
 

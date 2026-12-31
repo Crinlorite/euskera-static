@@ -92,7 +92,7 @@ Im Vergleich zum Präsens ändert sich Folgendes:
 
 ## Die nützlichsten Formen für A2
 
-Tabelle Vergangenheit, NOR Singular ("es"):
+Tabelle Vergangenheit, NOR Singular („es“):
 
 | NORI ↓ / NORK → | nik | zuk | hark | guk | zuek | haiek |
 |---|---|---|---|---|---|---|

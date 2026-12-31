@@ -94,7 +94,7 @@ exercises:
     es: Sò en tot codinar
 ---
 
-Qué hès quan non hès arren? Aguesta leccion tracte sus es **aficions** — e der element de gramatica que les govèrne: eth vèrb convertit en substantiu damb **-tzea** (*irakurtzea* = "eth liéger").
+Qué hès quan non hès arren? Aguesta leçon tracte sus es **aficions** — e der element de gramatica que les govèrne: eth vèrb convertit en substantiu damb **-tzea** (*irakurtzea* = "eth liéger").
 
 ## Er element: -t(z)ea
 
@@ -108,9 +108,9 @@ Der A1 coneishes *gustatzen zait* damb causes (*kafea gustatzen zait*). Entà qu
 | M'encante codinar | *Asko gustatzen zait kozinatzea* |
 | Li agrade cantar | *Abestea gustatzen zaio* |
 | Mos agrade viatjar | *Bidaiatzea gustatzen zaigu* |
-| Non m'agrade bric lheuar-me lèu | *Ez zait batere gustatzen goiz jaikitzea* |
+| Non m'agrade bric lheuar-me d'ora | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque cambie eth "qué".
+Tot eth NOR-NORI que ja sabes (*zait, zaio, zaigu…*) contunhe de manar; sonque càmbie eth "qué".
 
 ## Eth catalòg d'aficions
 
@@ -125,7 +125,7 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 | Viatjar | *bidaiatzea* |
 | Ocupar-se der òrt | *baratzea zaintzea* |
 | Es videojòcs | *bideojokoak* |
-| Cóser / teishir | *jostea / puntua egitea* |
+| Cóser / téisher | *jostea / puntua egitea* |
 
 ## Demanar e presumir
 
@@ -133,17 +133,17 @@ Tot eth NOR-NORI que ja sabs (*zait, zaio, zaigu…*) contunhe de manar; sonque 
 >
 > ***Zein da zure zaletasunik gogokoena**?* — Quina ei era tua aficion preferida?
 >
-> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Era mia aficion preferida ei codinar: cada dimenjada pròvi ua recèpta naua.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Era mia aficion preferida ei codinar: cada cap de setmana pròvi ua recèpta naua.
 
-## Tres estructures, tres matisi (revisada fina)
+## Tres estructures, tres matisi (repàs fin)
 
 | Estructura | Exemple | Signifique |
 |---|---|---|
 | **-tzea gustatzen zait** | *Margotzea gustatzen zait* | m'agrade (aficion) |
 | **-tzen dakit** | *Margotzen dakit* | ac sabi hèr (abilitat) |
-| **-tzen ari naiz** | *Margotzen ari naiz* | ac estau en tot hèr (ara) |
+| **-tzen ari naiz** | *Margotzen ari naiz* | ac sò en tot hèr (ara) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Non sabi teishir, mès m'agradarie apréner. (Aguest *gustatuko litzaidake* elegant eth dominaràs en B1 — te'l deisham ací coma aperitiu.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Non sabi téisher, mès m'agradarie apréner. (Aqueth *gustatuko litzaidake* elegant eth dominaràs en B1 — te'l deisham ací coma aperitiu.)
 
 ## Dialòg
 

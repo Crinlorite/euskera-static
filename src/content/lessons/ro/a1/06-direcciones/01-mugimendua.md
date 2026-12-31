@@ -113,7 +113,7 @@ exercises:
     es: a coborî
 ---
 
-Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni) și **ibili** (a umbla, "a se mișca dintr-o parte în alta"). Toate trei au forme **sintetice** (fără auxiliar) care se folosesc foarte mult la prezent — și este convenabil să le învățați ca un bloc.
+Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni) și **ibili** (a umbla, "a se mișca dintr-o parte în alta"). Toate trei au forme **sintetice** (fără auxiliar) care se folosesc foarte mult la prezent — și este bine să le înveți ca un bloc.
 
 ## Joan — a merge
 
@@ -166,7 +166,7 @@ Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni
 
 ## De ce sunt importante formele sintetice
 
-În bască, majoritatea verbelor se conjugă cu un **auxiliar**: *jan dut* (am mâncat), *ikusi dut* (am văzut). Dar câteva verbe foarte frecvente — printre care **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — au o conjugare proprie "compactă" (*sintetică*) care se folosește la prezent. Deoarece apar foarte des, este mai ușor să memorați cele șase forme decât să faceți ocoluri.
+În bască, majoritatea verbelor se conjugă cu un **auxiliar**: *jan dut* (am mâncat), *ikusi dut* (am văzut). Dar câteva verbe foarte frecvente — printre care **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — au o conjugare proprie "compactă" (*sintetică*) care se folosește la prezent. Deoarece apar foarte des, este mai ușor să memorezi cele șase forme decât să faci ocoluri.
 
 ## Mini-conversație
 
@@ -180,4 +180,4 @@ Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni
 >
 > — *Enkargutan **dabil**, batetik bestera.* — E plecată cu treburi, dintr-o parte în alta.
 
-> **Notă:** formele sintetice sunt o cărămidă centrală a nivelului A1. Memorați-le în blocuri de 2 (ni/zu) sau de 3 (gu/zuek/haiek) cântând, scriind, repetând. Vor deveni un automatism cu practica.
+> **Notă:** formele sintetice sunt o cărămidă centrală a nivelului A1. Memorează-le în blocuri de 2 (ni/zu) sau de 3 (gu/zuek/haiek) cântând, scriind, repetând. Vor deveni un automatism cu practica.

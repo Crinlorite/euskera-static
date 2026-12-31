@@ -98,7 +98,7 @@ L'auxiliaire a trois marques internes :
 - **-NORI-** en infixe (à qui).
 - **-NORK** à la fin (qui fait).
 
-## Les formes les plus utiles pour le A2
+## Les formes les plus utiles pour le niveau A2
 
 Tableau avec NOR singulier ("le"). Lignes = à qui (NORI), colonnes = qui fait (NORK) :
 
@@ -111,7 +111,7 @@ Tableau avec NOR singulier ("le"). Lignes = à qui (NORI), colonnes = qui fait (
 | zuei (à vous) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
 | haiei (à eux/elles) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
-> **Ne mémorise pas tout le tableau** d'un coup. Pour le A2, concentre-toi d'abord sur quatre cases : **dizut, diot, dit, dio**. Avec ces quatre-là et leurs dérivés (digu, dizu, didate, diote), tu parleras 80 % du temps.
+> **Ne mémorise pas tout le tableau** d'un coup. Pour le niveau A2, concentre-toi d'abord sur quatre cases : **dizut, diot, dit, dio**. Avec ces quatre-là et leurs dérivés (digu, dizu, didate, diote), tu t'en sortiras 80 % du temps.
 
 ## Schéma mnémonique : les trois lettres
 
@@ -131,7 +131,7 @@ Lis les formes en suivant cet ordre interne :
 
 ## Accord avec l'OBJET (NOR)
 
-Si l'objet est **pluriel** ("les"), la forme change. Pour le A2, il est bon de reconnaître la paire :
+Si l'objet est **pluriel** ("les"), la forme change. Pour le niveau A2, il est bon de reconnaître la paire :
 
 | Objet singulier | Objet pluriel | Français |
 |---|---|---|
@@ -175,7 +175,7 @@ Compare les trois types de "donner" :
 | NOR-NORK (transitif simple) | *Opari bat eman dut.* | J'ai donné un cadeau. |
 | NOR-NORI-NORK (avec destinataire) | *Opari bat eman diot Ainarari.* | J'ai donné un cadeau à Ainara. |
 
-> Le destinataire prend le cas **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Tu l'as vu en A1 ; ici, c'est l'**infixe** du verbe.
+> Le destinataire prend le cas **NORI** (-(r)i/-ei : *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Tu l'as vu en A1 ; ici, c'est l'**infixe** du verbe.
 
 ## Mini-dialogue
 

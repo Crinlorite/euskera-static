@@ -91,7 +91,7 @@ exercises:
     es: Damb qui viues?
 ---
 
-Aguesta leccion intègre tot çò deth tèma 9: es abitacions, es mòbles, es prètzhèts e damb qui viues. Er objectiu ei que pogues **descríuer era tua casa** en frases simples, coma se te demanèssen en classe o en ua conversacion informau.
+Aguesta leçon intègre tot çò deth tèma 9: es abitacions, es mòbles, es prètzhèts e damb qui viues. Er objectiu ei que pogues **descríuer era tua casa** en frases simples, coma se te demanèssen en classa o en ua conversacion informau.
 
 ## Es qüestions basiques
 
@@ -114,8 +114,8 @@ Aguesta leccion intègre tot çò deth tèma 9: es abitacions, es mòbles, es pr
 | *iluna* | escura |
 | *berria* | naua |
 | *zaharra* | vielha |
-| *lasaia* | tranquila |
-| *zaratatsua* | bruienta |
+| *lasaia* | tranquilla |
+| *zaratatsua* | brusenta |
 | *erosoa* | comòda |
 | *garestia* | cara |
 | *merkea* | barata |
@@ -124,7 +124,7 @@ Aguesta leccion intègre tot çò deth tèma 9: es abitacions, es mòbles, es pr
 
 ## Un paragraf modèl
 
-Ací as un tèxte simple que descriu ua casa. Lig-lo en votz nauta e fixe-te enes patrons.
+Ací as un tèxte simple que descriu ua casa. Lieg-lo en votz nauta e fixa-te enes patrons.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >
@@ -146,11 +146,11 @@ Bastís eth tòn pròpri paragraf en tot respóner en aguest orde:
 | Basc | Aranés |
 |---|---|
 | *etxebizitza* | abitatge |
-| *etxejabea* | proprietàri |
+| *etxejabea* | proprietari |
 | *alokairua* | loguèr |
 | *errenta* | renda / loguèr mensuau |
-| *auzoa* | quartier |
+| *auzoa* | barri |
 | *erdigunea* | centre (dera ciutat) |
 | *aldiriak* | periferia / dehòres |
 
-> **Conselh:** quan parles dera tua casa en classe, non ensages de tradusir cada detalh. Queda-te damb frases cuertes e ben hèites. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ei ua melhor descripcion qu'ua frasa longa plea d'errors.
+> **Conselh:** quan parles dera tua casa en classa, non ensages de tradusir cada detalh. Queda-te damb frases cuertes e ben hètes. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* ei ua milhor descripcion qu'ua frasa longa plea d'errors.

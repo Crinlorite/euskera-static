@@ -86,7 +86,7 @@ exercises:
 | txakurra (собака) | **txakurrarekin** | с собакой |
 | bikotekidea (партнёр) | **bikotekidearekin** | с партнёром |
 
-> С именами собственными и со словом *bat* суффикс **-(r)ekin** добавляется напрямую, без артикля (*-ekin* после согласной, *-rekin* после гласной): *Miren + ekin → Mirenekin* (с Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (с Ane), *lagun batekin* (с (одним) другом).
+> С именами собственными и со словом *bat* суффикс **-(r)ekin** добавляется напрямую, без артикля (*-ekin* после согласной, *-rekin* после гласной): *Miren + ekin → Mirenekin* (с Мирен), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (с Ане), *lagun batekin* (с (одним) другом).
 
 ## Множественное число
 
@@ -99,7 +99,7 @@ exercises:
 
 ## Жить одному
 
-Если вы живёте один/одна, использовать `-rekin` не нужно:
+Если вы ни с кем не живёте вместе, использовать `-rekin` не нужно:
 
 - **Bakarrik bizi naiz.** — Я живу один/одна.
 - **Bakarrik bizi naiz, baina katu batekin.** — Я живу один/одна, но с котом.

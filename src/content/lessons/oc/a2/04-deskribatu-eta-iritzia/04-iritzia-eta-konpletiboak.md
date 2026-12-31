@@ -80,22 +80,22 @@ exercises:
     es: Ei clar qu'ei dificil
 ---
 
-Tà A2 exprimir era opinion ei ua des **competéncies clau**. Aguesta leccion te da:
+Tà A2 exprimir era opinion ei ua des **competéncies clau**. Aguesta leçon te da:
 
 1. Es formules tà començar ua opinion.
 2. Era completiva damb **-ela** (que…).
-3. Era negacion dera opinion damb **-enik** (non credi que…).
+3. Era negacion dera opinion damb **-enik** (non creigui que…).
 4. Era causa damb **-lako** e **zeren** (perque…).
 
 ## Començar ua opinion
 
 | Aranés | Basc |
 |---|---|
-| Credi que… | *Uste dut...* |
+| Creigui que… | *Uste dut...* |
 | Me semble que… | *Iruditzen zait...* |
 | Segontes era mia opinion | *Nire ustez* |
 | Tà jo | *Niretzat* |
-| Sèi que… | *Badakit … -(e)la* |
+| Sabi que… | *Badakit … -(e)la* |
 | Sò d'acòrd | *Ados nago* |
 | Non sò d'acòrd | *Ez nago ados* |
 | As rason | *Arrazoia duzu* |
@@ -103,9 +103,9 @@ Tà A2 exprimir era opinion ei ua des **competéncies clau**. Aguesta leccion te
 
 ## Era completiva damb -**ela**
 
-Quan era opinion introdusís ua auta frasa, eth vèrb subordinat pòrte eth sufix **-(e)la** ("que…"). Eth cambi ei fòrça regular:
+Quan era opinion introdusís ua auta frasa, eth vèrb subordinat pòrte eth sufixe **-(e)la** ("que…"). Eth cambi ei fòrça regular:
 
-| Sense sufix | Damb -ela | Aranés |
+| Sense sufixe | Damb -ela | Aranés |
 |---|---|---|
 | *da* | *dela* | qu'ei |
 | *naiz* | *naizela* | que (jo) sò |
@@ -117,20 +117,20 @@ Quan era opinion introdusís ua auta frasa, eth vèrb subordinat pòrte eth sufi
 | *nuen* | *nuela* | que (jo) l'auia |
 | *etorriko da* | *etorriko **dela*** | que vierà |
 
-> *Uste dut Anboto pozik **dagoela**.* — Credi qu'Anboto ei content.
+> *Uste dut Anboto pozik **dagoela**.* — Creigui qu'Anboto ei content.
 >
-> *Badakit gauza zailak gertatu **direla**.* — Sèi qu'an passat causes dificiles.
+> *Badakit gauza zailak gertatu **direla**.* — Sabi qu'an passat causes dificiles.
 >
-> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Ei clar que parle melhor en basc.
+> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Ei clar que parle milhor en basc.
 
 ## Negacion dera opinion: -**enik**
 
-Quan dides "**non credi que** + vèrb", eth sufix deth subordinat cambie a **-enik**:
+Quan dides "**non creigui que** + vèrb", eth sufixe deth subordinat càmbie a **-enik**:
 
 | Aranés | Basc |
 |---|---|
-| Non credi que sigue bon | *Ez dut uste ona **denik*** |
-| Non credi que vengan | *Ez dut uste etorriko **direnik*** |
+| Non creigui que sigue bon | *Ez dut uste ona **denik*** |
+| Non creigui que venguen | *Ez dut uste etorriko **direnik*** |
 | Non me semble que sigue vertat | *Ez zait iruditzen egia **denik*** |
 
 > Ei era forma especifica dera negacion damb vèrbs d'opinion. En afirmatiu: *uste dut ona **dela***. En negatiu: *ez dut uste ona **denik***.
@@ -156,27 +156,27 @@ Aguestes estructures combinen *argi dago / egia da / garrantzitsua da…* + fras
 
 Tà exprimir era **causa** ("perque"), as dues vies:
 
-### Sufix -**lako** (subordinat, eth mès comun)
+### Sufixe -**lako** (subordinat, eth mès comun)
 
 > **vèrb + -lako**
 
 | Aranés | Basc |
 |---|---|
 | Perque a vengut | *Etorri **delako*** |
-| Perque è hami | *Goseak nagoelako* (o *gose naizelako*) |
+| Perque è hame | *Goseak nagoelako* (o *gose naizelako*) |
 | Perque ei important | *Garrantzitsua **delako*** |
 | Perque non m'agrade | *Ez zaidalako gustatzen* |
 
 > *Etxean nago **gaixorik nagoelako**.* — Sò en casa perque sò malaut.
 >
-> *Bilbora joaten naiz lana **bertan dudalako**.* — Vau entà Bilbao perque è eth trabalh ailà.
+> *Bilbora joaten naiz lana **bertan dudalako**.* — Vau entà Bilbao perque è eth trabalh aquiu delà.
 
 ### Conjuncion *zeren* (ath començament dera frasa)
 
 | Aranés | Basc |
 |---|---|
 | Perque ei important | *…, **zeren** garrantzitsua baita* |
-| …, pr'amor que a vengut | *…, **zeren** etorri baita* |
+| …, pr'amor qu'a vengut | *…, **zeren** etorri baita* |
 
 > Ei era forma "romana" de causa, mès formau o jornalistica. Ena parla se preferís *-lako*.
 
@@ -195,19 +195,19 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 | Aranés | Basc |
 |---|---|
 | Pensi qu'ei important | *Garrantzitsua **dela** uste dut* |
-| Sèi qu'a rason | *Arrazoia **duela** badakit* |
-| Non credi que vengan | *Ez dut uste etorriko **direnik*** |
-| Ei clar qu'a problèmas | *Argi dago arazoak **dituela*** |
+| Sabi qu'a rason | *Arrazoia **duela** badakit* |
+| Non creigui que venguen | *Ez dut uste etorriko **direnik*** |
+| Ei clar qu'a problèmes | *Argi dago arazoak **dituela*** |
 | Perque ei malaut | *Gaixorik **dagoelako*** |
 | Perque hè heired | *Hotz **egiten duelako*** |
 
-## Trampes frecuentes
+## Trampes freqüentes
 
 1. **Non te'n desbrembes dera doble cara: -ela en afirmatiu, -enik en negatiu d'opinion.**
-2. **Eth sufix -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
-3. *Uste dut ondo dagoela* (credi qu'ei ben) e *ez dut uste ondo dagoenik* (non credi que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
+2. **Eth sufixe -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
+3. *Uste dut ondo dagoela* (creigui qu'ei ben) e *ez dut uste ondo dagoenik* (non creigui que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
 
-> **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament era esturmenta de A2 mès rendabla tà opinar e argumentar. Exemple modèl:
+> **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament er esturment d'A2 mès rentable tà opinar e argumentar. Exemple modèl:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Segontes era mia opinion, apréner basc ei important perque ei era lengua deth nòste pòble".)

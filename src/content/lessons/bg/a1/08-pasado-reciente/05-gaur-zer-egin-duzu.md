@@ -90,12 +90,12 @@ exercises:
 
 За да разкажеш деня си, следвай този път:
 
-1. **Кога си се събудил** → *Gaur ___ esnatu naiz.*
-2. **Какво си правил сутринта** → *Goizean ...*
-3. **Как си отишъл някъде** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
-4. **Какво си ял / пил** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
-5. **Какво си правил следобед** → *Arratsaldean ...*
-6. **Кога и как си си легнал** → *Gauean ___ oheratu naiz.*
+1. **Кога се събуди** → *Gaur ___ esnatu naiz.*
+2. **Какво прави сутринта** → *Goizean ...*
+3. **Как отиде някъде** → *Lanera / euskaltegira oinez / autoz / autobusez joan naiz.*
+4. **Какво яде / пи** → *Bazkaltzeko ___ jan dut / ditut. ___ edan dut.*
+5. **Какво прави следобед** → *Arratsaldean ...*
+6. **Кога и как си легна** → *Gauean ___ oheratu naiz.*
 
 ## Модел: денят на Маялен
 
@@ -130,9 +130,9 @@ exercises:
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* е непреходен, използва се с *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* е преходен: подлогът е с -k, спомагателният глагол е *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Ако искаш близко минало, без *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (завършено минало) | С *atzo* и други вече приключили периоди в Хегоалде се използва завършеното минало; близкото минало е за днес. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (минало свършено) | С *atzo* и други вече приключили периоди в Хегоалде се използва миналото свършено; близкото минало е за днес. |
 
-> **Бележка:** за вчерашни действия се използва завършеното минало (*joan nintzen*, *jan nuen*), което е материал за ниво A2. На ниво A1 се съсредоточи върху това да разказваш за **днес** с близкото минало; ако някога кажеш *atzo joan naiz*, ще те разберат (в Ипаралде се казва така), но в Хегоалде обичайното е *atzo joan nintzen*.
+> **Бележка:** за вчерашни действия се използва миналото свършено (*joan nintzen*, *jan nuen*), което е материал за ниво A2. На ниво A1 се съсредоточи върху това да разказваш за **днес** с близкото минало; ако някога кажеш *atzo joan naiz*, ще те разберат (в Ипаралде се казва така), но в Хегоалде обичайното е *atzo joan nintzen*.
 
 ## Съчетание с обичайното действие
 

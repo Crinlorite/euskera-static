@@ -127,7 +127,7 @@ Read the forms following this internal order:
 | **d-i-o** | "present + [i] + to him + (he)" | he ... it to him/her |
 | **d-i-gu-te** | "present + [i] + to us + they" | they ... it to us |
 
-> The NORI markers are **-t/-da- (to me), -zu- (to you), -o- (to him), -gu- (to us), -zue- (to you all), -e- (to them)**.
+> The NORI markers are **-t/-da- (to me), -zu- (to you), -o- (to him), -gu- (to us), -zue- (to you, pl.), -e- (to them)**.
 
 ## Agreement with the OBJECT (NOR)
 
@@ -193,4 +193,4 @@ Compare the three types of "to give":
 2. **The recipient takes -(r)i/-ei**: *Anboto**ri** esan diot* (to Anboto), not *Anbotok* (that would be the subject).
 3. **The subject still takes -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Pedagogical note:** the NOR-NORI-NORK table is famous for its density. The A2 strategy is to **first internalize the four or five most used cells** and recognize the others when reading. You will integrate them into your speech over time.
+> **Teaching note:** the NOR-NORI-NORK table is famous for its density. The A2 strategy is to **first internalize the four or five most used cells** and recognize the others when reading. You will integrate them into your speech over time.

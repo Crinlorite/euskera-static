@@ -142,17 +142,17 @@ exercises:
 
 訳：
 
-> 私はパンプローナのTxantrea地区に住んでいます。この地区はあまり大きくありませんが、静かで素敵な場所です。地区には小さなスーパーが1軒、バルが2軒、パン屋が1軒あります。学校は広場の隣にあり、図書館は学校の後ろにあります。公園は広く、子供たちにとってとても良い場所です。地区に映画館はありませんが、問題ありません。映画館は中心部にあり、近いです。私の家は静かな通りの2階にあります。
+> 私はパンプローナのチャントレア地区に住んでいます。この地区はあまり大きくありませんが、静かで素敵な場所です。地区には小さなスーパーが1軒、バルが2軒、パン屋が1軒あります。学校は広場の隣にあり、図書館は学校の後ろにあります。公園は広く、子供たちにとってとても良い場所です。地区に映画館はありませんが、問題ありません。映画館は中心部にあり、近いです。私の家は静かな通りの2階にあります。
 
 ## よくされる質問
 
 | 質問 | 回答のタイプ |
 |---|---|
 | ***Non bizi zara?*** | 場所 + 場所格：地名は *X-(e)n bizi naiz*（*Bilbon*）、普通名詞は *X-(e)an bizi naiz*（*auzo batean*）。 |
-| ***Nolakoa da zure auzoa?*** | 形容詞: *Polita da, txikia da…* |
-| ***Zer dago zure auzoan?*** | 存在: *Badago…, badaude…* |
-| ***Ba al dago tabernarik?*** | はい/いいえ: *Bai, badago / Ez, ez dago tabernarik.* |
-| ***Non dago liburutegia?*** | 位置: *Plazaren ondoan dago.* |
+| ***Nolakoa da zure auzoa?*** | 形容詞：*Polita da, txikia da…* |
+| ***Zer dago zure auzoan?*** | 存在：*Badago…, badaude…* |
+| ***Ba al dago tabernarik?*** | はい/いいえ：*Bai, badago / Ez, ez dago tabernarik.* |
+| ***Non dago liburutegia?*** | 位置：*Plazaren ondoan dago.* |
 
 ## あなたの番です
 

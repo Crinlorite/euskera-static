@@ -97,7 +97,7 @@ exercises:
     es: la pharmacie
 ---
 
-Le niveau A2 te permet de dire comment tu te sens physiquement : quand tu es malade, ce qui te fait mal et ce que le médecin t'a prescrit. La structure de base que tu connais déjà du A1 (*mina daukat*) s'élargit avec du vocabulaire spécifique, les professionnels de la santé et des dialogues de consultation.
+Le niveau A2 te permet de dire comment tu te sens physiquement : quand tu es malade, ce qui te fait mal et ce que le médecin t'a prescrit. La structure de base que tu connais déjà du niveau A1 (*mina daukat*) s'élargit avec du vocabulaire spécifique, les professionnels de la santé et des dialogues de consultation.
 
 ## Comment dire "je suis malade"
 

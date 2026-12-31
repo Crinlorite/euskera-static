@@ -142,7 +142,7 @@ exercises:
 
 > *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — كان الحفل الموسيقي رائعًا: ساعتان ونصف، والناس يرقصون منذ البداية. جو جميل.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — كانت المسرحية جميلة، لكنها طويلة جدًا: ثلاث ساعات! (اللاحقة *-egi*، دائمًا حاضرة.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — كانت المسرحية جميلة، لكنها طويلة أكثر من اللازم: ثلاث ساعات! (اللاحقة *-egi*، دائمًا حاضرة.)
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — في المعرض اشترينا جبنًا وخبزًا وعصير التفاح المخمّر (السيدر). كان الأمر يستحق العناء.
 

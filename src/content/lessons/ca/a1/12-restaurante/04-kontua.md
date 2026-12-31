@@ -123,7 +123,7 @@ A Euskal Herria **la propina no és obligatòria**. El més habitual:
 - **Zuri! Agur!** — A tu! Adeu!
 - **Hurrengora arte!** — Fins a la pròxima!
 
-## Mini-seqüència completa
+## Miniseqüència completa
 
 > — *Aizu, kobratuko al didazu, mesedez?*
 >

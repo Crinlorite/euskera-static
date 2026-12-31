@@ -143,9 +143,9 @@ Duas observações:
 | Ia / costumava ir | *joaten nintzen* / *joan ohi nintzen* | passado habitual |
 | Irei | ***joango naiz*** | **futuro** |
 
-Seis casas. Um só verbo. **Todas suas.**
+Seis formas. Um só verbo. **Todas suas.**
 
-## Mini-texto: antes, agora e amanhã
+## Minitexto: antes, agora e amanhã
 
 > *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 

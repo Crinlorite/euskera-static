@@ -140,7 +140,7 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 | Mëneesul ko xam | *Ezin da jakin* |
 | Mënunu xaar | *Ezin dugu itxaron* |
 
-> *Ezin* jiitu na jëf ju taxaw (ni *ez*), te jëf bi nekk ci ginnaaw: *ezin naiz joan* (= *ezin joan naiz*). Jëf ju taxaw ji mooy bu jëf bu mag bi: *naiz* ak *joan, etorri*; *dut* ak *egin, ikusi*. Bari na lu mu mën.
+> *Ezin* jiitu na jëf ju taxaw (ni *ez*), te jëf bi nekk ci ginnaaw: *ezin naiz joan* (= *ezin joan naiz*). Jëf ju taxaw ji mooy bu jëf bu mag bi: *naiz* ak *joan, etorri*; *dut* ak *egin, ikusi*. Bare na lu mu mën.
 
 ## Ci pase: *nezakeen / nintekeen / ezin nuen*
 
@@ -176,7 +176,7 @@ Negasooŋ (négation) bu ahalera am na baat bu bopp: **ezin**.
 - *Bihar ezin naiz etorri.* — Ëllëg mënuma ñëw.
 - *Hau uler dezaket.* — Mën naa dégg lii.
 - *Ezin duzu hori egin.* — Mënoo def loolu.
-- *Goazen lasai, denbora dugu eta.* — Ayca ñu dem ci dal, ndax am nanu waxtu.
+- *Goazen lasai, denbora dugu eta.* — Ayca nu dem ci dal, ndax am nanu waxtu.
 - *Etxea bihar eros daiteke.* — Kër gi, mën nañu ko jënd ëllëg.
 
 ## Waxtaan bu gàtt

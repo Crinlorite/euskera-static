@@ -149,14 +149,14 @@ Pentru a întreba motivul: **zergatik?** (de ce?). Pentru a răspunde cu un subs
 | bera / hura | *beragatik* / *harengatik* | din cauza lui/ei |
 | Lander | *Landerrengatik* | din cauza lui Lander |
 | mama | *amarengatik* | din cauza mamei |
-| iubirea | *maitasunarengatik* | de dragul iubirii / pentru iubire |
+| iubirea | *maitasunarengatik* | de dragul iubirii |
 | ploaia | *euriagatik* | din cauza ploii |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Mulțumesc că ai venit, pentru mine!
+> *Eskerrik asko **etorri zarelako, niregatik**!* — Mulțumesc că ai venit, de dragul meu!
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — Am ajuns târziu din cauza traficului.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — De ce ai făcut asta? — Pentru tine.
+> *Zergatik egin duzu hori? — **Zugatik**.* — De ce ai făcut asta? — De dragul tău.
 
 > **Notă:** fă distincția între *-gatik* (cauză: „din cauza / datorită / de dragul”) și *-rentzat* (destinatar: „pentru”). *zuregatik egin dut* = am făcut-o **din cauza ta** (sau **de dragul tău** / **datorită ție**); *zuretzat egin dut* = am făcut-o **pentru** tine.
 

@@ -108,7 +108,7 @@ exercises:
     es: damb ulhères
 ---
 
-Tà descríuer eth peu e es uelhs en basc non s'utilize **izan** ("èster") coma en espanhòu ("sò moreno"), senon **ukan** ("auer"): *è eth peu nere*, *è es uelhs blus*.
+Tà descríuer eth peu e es uelhs en basc non s'utilize **izan** ("èster") coma en castelhan ("sò moreno"), senon **ukan** ("auer"): *è eth peu nere*, *è es uelhs blus*.
 
 ## Peu: ile
 
@@ -119,17 +119,17 @@ Eth mot tà "peu" ei **ile** (damb article: *ilea*). Es adjectius van darrèr, e
 | *ile beltza* | peu nere |
 | *ile horia* | peu ros |
 | *ile zuria* | peu blanc / canós |
-| *ile gorria* | peu arrogent |
+| *ile gorria* | peu ròi |
 | *ile urdina* | peu gris |
 | *ile motza* | peu cuert |
 | *ile luzea* | peu long |
 | *ile lisoa* | peu lis |
-| *ile kizkurra* | peu risat |
+| *ile kizkurra* | peu frisat |
 
-> Eth peu en basc se tracte coma **singular**, ath parièr qu'en espanhòu. Per açò s'utilize *dut* / *du* (non *ditut* / *ditu*).
+> Eth peu en basc se tracte coma **singular**, ath parièr qu'en castelhan. Per açò s'utilize *dut* / *du* (non *ditut* / *ditu*).
 
 - *Ile beltza eta luzea **dut**.* — È eth peu nere e long.
-- *Maialenek ile kizkurra **du**.* — Maialen a eth peu risat.
+- *Maialenek ile kizkurra **du**.* — Maialen a eth peu frisat.
 
 ## Uelhs: begiak
 
@@ -147,21 +147,21 @@ A diferéncia deth peu, "es uelhs" ei **plurau** (*begiak*). Per tant, es adject
 - *Begi urdinak **ditut**.* — È es uelhs blus.
 - *Mikelek begi marroiak **ditu**.* — Mikel a es uelhs marrons.
 
-## Auti trèts: eth sufix -dun
+## Auti trèts: eth sufixe -dun
 
-Tà díder "que pòrte X" o "damb X", eth basc a un sufix fòrça productiu: **-duna** (singular) / **-dunak** (plurau). S'ahig ath substantiu e era persona passe a èster "eth des ulhères", "eth dera barba"...
+Tà díder "que pòrte X" o "damb X", eth basc a un sufixe fòrça productiu: **-duna** (singular) / **-dunak** (plurau). S'ahig ath substantiu e era persona passe a èster "eth des ulhères", "eth dera barba"...
 
 | Basc | Aranés |
 |---|---|
 | *betaurrekoduna* | damb ulhères / eth des ulhères |
 | *bizarduna* | damb barba |
-| *biboteduna* | damb mostaisha |
-| *burusoila* | cauv (literaument "cap pelat") |
+| *biboteduna* | damb mostacha |
+| *burusoila* | calvet (literaument "cap pelat") |
 
 Aguesti òc que van damb **izan**, perque descriuen ua qualitat coma un adjectiu:
 
-- *Hura biboteduna da.* — Eth pòrte mostaisha.
-- *Nire aitona burusoila da.* — Mèn pairin ei cauv.
+- *Hura biboteduna da.* — Eth pòrte mostacha.
+- *Nire aitona burusoila da.* — Eth mèn pairin ei calvet.
 
 ## En tot combinar tot
 
@@ -169,6 +169,6 @@ Un retrat tipic mescle diuèrses estructures:
 
 > *Maialen txikia eta argala da. Ile gorria eta kizkurra du. Begi berdeak ditu. Betaurrekoduna da.*
 >
-> Maialen ei petita e prima. A eth peu arrogent e risat. A es uelhs verds. Pòrte ulhères.
+> Maialen ei petita e prima. A eth peu ròi e frisat. A es uelhs verds. Pòrte ulhères.
 
-Fixa-te coma se repartís: **izan** tàs qualitats generaus (*txikia da*), **ukan** tath peu/uelhs (*ile … du*, *begi … ditu*), e *-dun*-a un aute còp damb **izan** tàs accessòris.
+Fixa-te com se repartís: **izan** tàs qualitats generaus (*txikia da*), **ukan** tath peu/uelhs (*ile … du*, *begi … ditu*), e *-dun*-a un aute còp damb **izan** tàs accessòris.

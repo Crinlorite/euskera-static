@@ -99,11 +99,11 @@ exercises:
 >
 > ***Nora joan zineten**?* — إلى أين ذهبتم؟
 >
-> ***Zenbat egun** egon zineten?* — كم يوماً بقيتم؟
+> ***Zenbat egun** egon zineten?* — كم يومًا بقيتم؟
 >
 > ***Zer ikusi zenuten**?* — ماذا رأيتم؟
 >
-> ***Eguraldi ona** egin zuen?* — هل كان الطقس جميلاً؟
+> ***Eguraldi ona** egin zuen?* — هل كان الطقس جميلًا؟
 
 ## الحكاية: البنية الناجحة
 
@@ -117,14 +117,14 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| قضينا وقتاً رائعاً | *Primeran pasatu genuen* |
+| قضينا وقتًا رائعًا | *Primeran pasatu genuen* |
 | كان الأمر يستحق العناء | *Merezi izan zuen* |
 | سنعود بالتأكيد | *Itzuliko gara, seguru* |
 | لم يعجبني على الإطلاق | *Ez zitzaidan batere gustatu* |
 | أناس أكثر من اللازم | *Jende gehiegi* |
 | في المرة القادمة، معك | *Hurrengoan, zurekin* |
 
-## حكاية الكارثة (دائماً ما تنجح)
+## حكاية الكارثة (دائمًا ما تنجح)
 
 > *Itzuleran, **trena galdu genuen**. Hurrengoa bi ordu geroago **ateratzen zen**, eta geltokian afaldu **behar izan genuen**: makinako sandwich bat. Orain barre egiten dugu, baina momentuan… ez zen batere barregarria!* 😄
 

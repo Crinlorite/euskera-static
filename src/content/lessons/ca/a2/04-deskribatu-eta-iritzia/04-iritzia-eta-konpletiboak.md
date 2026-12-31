@@ -180,7 +180,7 @@ Per expressar la **causa** ("perquè"), tens dues vies:
 
 > És la forma "romana" de causa, més formal o periodística. En la parla es prefereix *-lako*.
 
-## Mini-debat
+## Minidebat
 
 > *— Olatz, **uste dut** Bilbo Donostia baino interesgarriagoa **dela**.*
 >

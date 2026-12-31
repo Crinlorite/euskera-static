@@ -109,7 +109,7 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 
 ## A dátumok és a korszakok
 
-> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + *-ean*, ha a szám kiolvasva mássalhangzóra végződik, mint a 1990ean; *-an*, ha magánhangzóra, mint az 1982an; csak *-n*, ha már *-a*-ra végződik, mint a 2000n és a 2011n)
+> *1990**ean** jaio nintzen.* — 1990-ben születtem. (évszám + *-ean*, ha a szám kiolvasva mássalhangzóra végződik, mint az 1990ean; *-an*, ha magánhangzóra, mint az 1982an; csak *-n*, ha már *-a*-ra végződik, mint a 2000n és a 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Fiatalkorában Pamplonában élt.
 >

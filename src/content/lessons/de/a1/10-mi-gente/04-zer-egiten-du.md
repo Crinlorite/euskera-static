@@ -126,7 +126,7 @@ Das Suffix **`-(e)an`** („in“) kennst du bereits aus der Einheit zum Stadtvi
 | taberna (Bar) | *taberna**n** lan egiten du* |
 | bulegoa (Büro) | *bulego**an** lan egiten du* |
 | denda (Geschäft) | *denda**n** lan egiten du* |
-| euskaltegia (Euskara-Sprachschule) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (Baskisch-Sprachschule) | *euskaltegi**an** lan egiten du* |
 | etxean (zu Hause) | *etxean lan egiten du* |
 
 > Denk daran: Wenn das Wort auf ein organisches `-a` endet (tabern**a**), bleibt es erhalten → *tabernan*. Wenn es auf einen Konsonanten endet (hotel), wird ein `-e-` eingefügt → *hotelean*.

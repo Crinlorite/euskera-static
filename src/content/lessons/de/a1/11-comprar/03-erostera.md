@@ -117,7 +117,7 @@ In kleinen Läden stellt man sich an. Die grundlegende Formulierung beim Eintret
 Wenn du an der Reihe bist, wird man dich fragen:
 
 - **Zer nahi duzu?** — Was möchtest du?
-- **Esan!** — Sag schon!
+- **Esan!** — Ja, bitte? (wörtlich „Sag!“)
 
 ## Sagen, was du möchtest
 
@@ -147,6 +147,6 @@ Und zum Abschluss:
 - **Zenbat da dena?** — Wie viel macht das zusammen?
 - **Tori!** — Hier, bitte! (beim Übergeben des Geldes)
 - **Eskerrik asko! Agur!** — Danke! Tschüss!
-- **Zuri! Agur!** — Danke ebenfalls! Tschüss! (Antwort des Verkäufers)
+- **Zuri! Agur!** — Ich habe zu danken! Tschüss! (Antwort des Verkäufers)
 
 > **Kultureller Hinweis:** *Tori* ist ein kurzes Wort, das sehr häufig verwendet wird, wenn man etwas von Hand zu Hand weitergibt: Geld, eine Tasche, einen Schlüssel. Es ist sehr nützlich, es früh zu lernen.

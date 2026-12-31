@@ -93,7 +93,7 @@ exercises:
   - { eu: 'lata bat tomate', es: 'una llata de tomate' }
 ---
 
-Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu de mazanes". El patrón n'eusquera ye perregular y siempre'l mesmu.
+Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilo de mazanes". El patrón n'eusquera ye perregular y siempre'l mesmu.
 
 ## El patrón básicu
 
@@ -101,9 +101,9 @@ Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu d
 
 | Eusquera | Asturianu |
 |---|---|
-| *kilo bat sagar* | un quilu de mazanes |
+| *kilo bat sagar* | un quilo de mazanes |
 | *bi kilo tomate* | dos quilos de tomate |
-| *kilo erdi piper* | mediu quilu de pimientos |
+| *kilo erdi piper* | mediu quilo de pimientos |
 | *200 g txorizo* | 200 gramos de chorizu |
 | *litro bat ur* | un litru d'agua |
 | *litro erdi esne* | mediu litru de lleche |
@@ -112,7 +112,7 @@ Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu d
 | *botila bat ardo* | una botella de vinu |
 | *lata bat tomate* | una llata de tomate |
 
-> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). Esto ye distinto del asturianu y depréndese cola práutica.
+> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). A diferencia del asturianu, tampoco nun hai "de": depréndese cola práutica.
 
 ## El númberu enantes, el productu dempués
 
@@ -140,7 +140,7 @@ Exemplos típicos na frutería:
 
 ## Frases comunes
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Dame un quilu de mazanes y una docena de güevos, por favor.
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Dame un quilo de mazanes y una docena de güevos, por favor.
 - *Litro bat esne hartuko dut.* — Voi llevame un litru de lleche.
 - *Bi botila ur, mesedez.* — Dos botelles d'agua, por favor.
 

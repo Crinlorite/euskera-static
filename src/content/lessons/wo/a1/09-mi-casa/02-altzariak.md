@@ -154,7 +154,7 @@ Néeg bu ne am na ay mebelam. Baat bu yaatu ngir "mebel" mooy **altzaria** (ci p
 | *konketa* | lawabo |
 | *ispilua* | seetu |
 | *eskuoihala* | serwiet |
-| *komuneko papera* | këyitu néegu ndox |
+| *komuneko papera* | kayitu néegu ndox |
 
 ## Naka nga koy boole ci kàddu
 

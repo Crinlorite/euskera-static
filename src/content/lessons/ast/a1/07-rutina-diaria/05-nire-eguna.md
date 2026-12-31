@@ -92,19 +92,19 @@ exercises:
   - { eu: 'Zer ordutan afaltzen duzu?', es: '¿A qué hora cenes?' }
 ---
 
-Esta lleición xunta too lo de la unidá: hora, momentos del día, verbos de rutina y frecuencia. L'oxetivu ye que puedas contar el to día completu n'eusquera de principiu a fin.
+Esta lleición xunta tolo de la unidá: hora, momentos del día, verbos de rutina y frecuencia. L'oxetivu ye que puedas cuntar el to día completu n'eusquera de principiu a fin.
 
 ## La entruga clave: "Zer ordutan…?"
 
 | Entruga | Asturianu |
 |---|---|
-| *Zer ordutan esnatzen zara?* | ¿A qué hora te despiertes? |
+| *Zer ordutan esnatzen zara?* | ¿A qué hora t'espiertes? |
 | *Zer ordutan jaikitzen zara?* | ¿A qué hora te llevantes? |
 | *Zer ordutan gosaltzen duzu?* | ¿A qué hora almuerces? |
 | *Zer ordutan bazkaltzen duzu?* | ¿A qué hora comes? |
 | *Zer ordutan ateratzen zara etxetik?* | ¿A qué hora sales de casa? |
 | *Zer ordutan afaltzen duzu?* | ¿A qué hora cenes? |
-| *Zer ordutan oheratzen zara?* | ¿A qué hora te acuestes? |
+| *Zer ordutan oheratzen zara?* | ¿A qué hora t'acuestes? |
 
 > Güeyu al cambiu d'auxiliar: *esnatzen **zara*** (NOR), pero *gosaltzen **duzu*** (NOR-NORK). Toca que te vayas fixando na pareya verbu + auxiliar.
 
@@ -133,17 +133,17 @@ Llei esti testu d'exemplu y fíxate en cómo s'enllacen toles pieces:
 > *Ni goizeko zazpietan esnatzen naiz. Poliki-poliki altxatzen naiz eta komunera joaten naiz. Dutxa bat hartzen dut, arropa janzten dut eta sukaldera joaten naiz. Sukaldean gosaria prestatzen dut eta lasai-lasai gosaltzen dut. Ondoren, etxetik ateratzen naiz eta lanera joaten naiz. Eguerdiko ordu bietan bazkaltzen dut. Arratsaldean batzuetan zinemara joaten naiz, beste batzuetan lagunekin egoten naiz. Gauean, etxean afaltzen dut, telebista ikusten dut eta hamaiketan oheratzen naiz.*
 
 Traducción averada:
-> *Despiértome a les siete de la mañana. Llevántome adulces y voi al bañu. Dúchome, vístome y voi a la cocina. Na cocina preparo l'almuerzu y almuerzo con calma. Dempués salgo de casa y voi al trabayu. A les dos del mediudía como. Pela tarde a vegaes voi al cine, otres vegaes toi colos amigos. Pela nueche, ceno en casa, veo la tele y acuéstome a les once.*
+> *Espiértome a les siete de la mañana. Llevántome adulces y voi al bañu. Dúchome, vístome y voi a la cocina. Na cocina preparo l'almuerzu y almuerzo con calma. Dempués salgo de casa y voi al trabayu. A les dos del mediudía como. Pela tarde a vegaes voi al cine, otres vegaes toi colos amigos. Pela nueche, ceno en casa, veo la tele y acuéstome a les once.*
 
-## Construye'l tuyu
+## Construyi'l tuyu
 
 Sigui esta plantía cola to información real. Ye la meyor manera de fixar lo deprendío:
 
-1. **A qué hora te despiertes:** *Goizeko ___ esnatzen naiz.*
+1. **A qué hora t'espiertes:** *Goizeko ___ esnatzen naiz.*
 2. **Qué faes al llevantate:** *... dutxatzen naiz / gosaltzen dut / ...*
 3. **Cómo vas al trabayu o estudiu:** *... oinez / autoz / autobusez joaten naiz.*
 4. **Qué faes pela tarde:** *Arratsaldean ...*
-5. **A qué hora cenes y te acuestes:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
+5. **A qué hora cenes y t'acuestes:** *Gaueko ___ afaltzen dut eta ___ oheratzen naiz.*
 
 ## Frases útiles pa enllazar
 
@@ -156,4 +156,4 @@ Sigui esta plantía cola to información real. Ye la meyor manera de fixar lo de
 - *Beti* — siempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — la comida de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadrilla y a les 11h daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.
+> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — la comida de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadriella y a les 11h daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.

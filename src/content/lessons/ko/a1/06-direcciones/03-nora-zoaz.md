@@ -168,7 +168,7 @@ exercises:
 
 ## 짧은 대화
 
-> — *Nora zoaz, Maialen?* — 마이알렌, 어디 가니?
+> — *Nora zoaz, Maialen?* — Maialen, 어디 가니?
 >
 > — *Euskaltegira noa.* — euskaltegi에 가.
 >

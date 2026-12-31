@@ -63,9 +63,9 @@ exercises:
     - { eu: "Ezin daiteke jakin", es: "ما يمكنش يتعرف" }
 ---
 
-باش تقول "نقدر / يقدر / نقدرو" بالباسكية عندك جوج ديال الطرق، وحدة **رسمية** (ahalera بفعل مساعد خاص) ووحدة **عامية** (*ahal* بالفعل المساعد العادي). ف A2 مزيان تعرف تفهم بجوج.
+باش تقول "نقدر / يقدر / نقدرو" بالباسكية عندك جوج ديال الطرق، وحدة **رسمية** (ahalera بفعل مساعد خاص) ووحدة **عامية** (*ahal* بالفعل المساعد العادي). فـ A2 مزيان تعرف تفهم بجوج.
 
-و لـ"ما نقدرش" كاينة كلمة خاصة: **ezin**.
+ولـ"ما نقدرش" كاينة كلمة خاصة: **ezin**.
 
 ## الطريقة 1: الشكل العامي — *ahal*
 
@@ -123,7 +123,7 @@ exercises:
 | متعدي | partizipio (بلا النهاية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (تقدر تقرا الكتاب) |
 | لازم | partizipio (بلا النهاية المعروفة) + *naiteke* إلخ. | *Etor **zaitezke**?* (واش تقدر تجي؟) |
 
-> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة. و *jaiki* كتحافظ على *-i*: *jaiki → jaiki* (*ireki → ireki*، *itxi → itxi*).
+> **جذر الفعل:** فـ ahalera، الـ partizipio كيبان "مقطوع" (هو الجذر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة. و *jaiki* كتحافظ على *-i*: *jaiki → jaiki* (*ireki → ireki*، *itxi → itxi*).
 
 ## *Ezin* — ما نقدرش
 
@@ -142,11 +142,11 @@ exercises:
 
 > *Ezin* كتجي قبل المساعد (بحال *ez*)، والفعل كيبقى موراها: *ezin naiz joan* (= *ezin joan naiz*). والمساعد هو ديال الفعل الرئيسي: *naiz* مع *joan, etorri*؛ و*dut* مع *egin, ikusi*. كتستعمل بزاف.
 
-## ف الماضي: *nezakeen / nintekeen / ezin nuen*
+## فالماضي: *nezakeen / nintekeen / ezin nuen*
 
 | الشكل | المعنى |
 |---|---|
-| **nezakeen** | أنا كنت نقدر عليه (إمكان ف الماضي) |
+| **nezakeen** | أنا كنت نقدر عليه (إمكان فالماضي) |
 | **zezakeen** | هو كان يقدر عليه |
 | **nintekeen** | أنا كنت نقدر (NOR ماضي) |
 | **ezin nintzen** | ما كنتش نقدر (NOR) |
@@ -156,13 +156,13 @@ exercises:
 
 ## *ahal* ولا المساعد الخاص: تلاتة ديال الطرق باش تقول "تقدر تديرها"
 
-1. **عامية:** *Egin ahal duzu.* — هي الطبيعية ف الهضرة.
-2. **بمساعد الإمكان:** *Egin dezakezu.* — رسمية كتر ولا مكتوبة.
-3. **منفية بـezin:** *Ezin duzu egin.* — لـ"ما تقدرش تديرها".
+1. **عامية:** *Egin ahal duzu.* — هي الطبيعية فالهضرة.
+2. **بمساعد الإمكان:** *Egin dezakezu.* — رسمية كثر ولا مكتوبة.
+3. **منفية بـ ezin:** *Ezin duzu egin.* — لـ"ما تقدرش تديرها".
 
-التلاتة كيتستعملو. ف A2 استعمل الجوج اللولين وفهم كلشي.
+التلاتة كيتستعملو. فـ A2 استعمل الجوج اللولين وفهم كلشي.
 
-## *Ahal izan* ف أزمنة أخرى
+## *Ahal izan* فأزمنة أخرى
 
 | الدارجة | الباسكية |
 |---|---|
@@ -187,4 +187,4 @@ exercises:
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **ملاحظة بيداغوجية:** ف A2 أهم حاجة تتحكم مزيان ف *ezin dut* / *ezin naiz etorri* لـ"ما نقدرش" و *ahal duzu?* باش تسول. أشكال ahalera (*dezaket, naiteke*) غادي تدخلها شوية بشوية مع القراية. وحدة B1 كتعمق فيها.
+> **ملاحظة بيداغوجية:** فـ A2 أهم حاجة تتحكم مزيان فـ *ezin dut* / *ezin naiz etorri* لـ"ما نقدرش" و *ahal duzu?* باش تسول. أشكال ahalera (*dezaket, naiteke*) غادي تدخلها شوية بشوية مع القراية. وحدة B1 كتعمق فيها.

@@ -127,7 +127,7 @@ exercises:
 
 A2レベルでは、ブロックとして覚えると便利な2つの表現があります：
 
-### *Hobe duzu + -tzea* — 「（君が）～する方が良い」
+### *Hobe duzu + -tzea* — 「（あなたが）〜する方が良い」
 
 | 日本語 | バスク語 |
 |---|---|
@@ -135,9 +135,9 @@ A2レベルでは、ブロックとして覚えると便利な2つの表現が�
 | 早く行った方が良いです | *Hobe duzu goiz **joatea*** |
 | そんなに食べない方が良いです | *Hobe duzu hainbeste **ez jatea*** |
 
-より丁寧な言い方：**hobe litzateke** + *-tzea* — 「～する方が良いでしょう」。
+より丁寧な言い方：**hobe litzateke** + *-tzea* — 「〜する方が良いでしょう」。
 
-### *Komeni zaizu / komeni da* — 「君のためになる／～すると良い」
+### *Komeni zaizu / komeni da* — 「あなたのためになる／〜すると良い」
 
 | 日本語 | バスク語 |
 |---|---|
@@ -147,10 +147,10 @@ A2レベルでは、ブロックとして覚えると便利な2つの表現が�
 
 ### その他の便利な表現
 
-- *Garrantzitsua da + -tzea* — ～することは重要です…
-- *Beharrezkoa da + -tzea* — ～することは必要です…
-- *Saiatu + -tzen* — ～しようと試みる…
-- *Onena da + -tzea* — 最も良いのは～することです…
+- *Garrantzitsua da + -tzea* — 〜することは重要です…
+- *Beharrezkoa da + -tzea* — 〜することは必要です…
+- *Saiatu + -tzen* — 〜しようと試みる…
+- *Onena da + -tzea* — 最も良いのは〜することです…
 
 > *Onena da goizean goiz altxatzea.* — 最も良いのは朝早く起きることです。
 

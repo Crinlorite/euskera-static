@@ -118,7 +118,7 @@ Como advérbios independentes:
 | Demais | *gehiegi* |
 | Pouco demais / insuficiente | *gutxiegi* |
 | Gente demais | *jende **gehiegi*** |
-| Pouca água demais | *ur **gutxiegi*** |
+| Água de menos | *ur **gutxiegi*** |
 
 > *Gehiegi jan dut.* — Eu comi demais.
 >
@@ -186,11 +186,11 @@ Além do A2 estrito, convém reconhecer:
 - *Hain* + adjetivo + *non/ezen* — tão... que: *Hain pozik zegoen, non kantatzen hasi zen* (estava tão contente que começou a cantar).
 - *Hainbeste* — tanto/a (quantidade enfática): *Hainbeste lan dago!*
 
-## Mini-texto
+## Minitexto
 
 > *Garazi sukaldari ona da, baina kafea **beroegi** ipintzen du beti. Lehengo egunean **hain bero** zegoen, ezen ezin nuen edan! Eta hori ez da dena: pintxo bakoitzean olio **gehiegi** botatzen du. **Pixka bat gutxiago** beharko luke. Hala ere, hura **gero eta hobea** da: orain dela urtebete askoz **okerragoa** zen.*
 
-## Mini-diálogo
+## Minidiálogo
 
 > *— Olatz, etxe berri hori zer moduz?*
 >

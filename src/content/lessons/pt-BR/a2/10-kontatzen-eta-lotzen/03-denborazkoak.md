@@ -100,7 +100,7 @@ exercises:
     es: sem tomar café da manhã
 ---
 
-Suas frases já sabem O QUE aconteceu; esta lição ensina a dizer **QUANDO** com precisão de relojoeiro: *quando cheguei*, *antes de sair*, *depois de almoçar*, *enquanto dormia*. Três peças e as combinações saem sozinhas.
+Suas frases já sabem O QUE aconteceu; esta lição ensina a dizer **QUANDO** com precisão de relojoeiro: *quando cheguei*, *antes de sair*, *depois de almoçar*, *enquanto você dormia*. Três peças e as combinações saem sozinhas.
 
 ## Peça 1: -NEAN (quando)
 

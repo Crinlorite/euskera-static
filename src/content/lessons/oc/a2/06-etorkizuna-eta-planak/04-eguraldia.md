@@ -107,7 +107,7 @@ exercises:
     es: Ei anivolat
 ---
 
-En un país a on pòt hèr solei, plòir e tornar a gessir eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terrenh perfecte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.
+En un país a on pòt hèr solei, plòir e tornar a gésser eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terren perfècte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.
 
 ## Eth vocabulari basic
 
@@ -119,43 +119,43 @@ En un país a on pòt hèr solei, plòir e tornar a gessir eth solei ena madeish
 | Era nhèu | *elurra* |
 | Eth vent | *haizea* |
 | Era broma | *lainoa* |
-| Es nivols | *hodeiak* |
-| Eth raivat | *zaparrada* |
+| Es bromes | *hodeiak* |
+| Eth plojat | *zaparrada* |
 | Era temperatura | *tenperatura* |
-| Es gradus | *graduak* |
+| Es grads | *graduak* |
 | Era prevision | *iragarpena* |
 
-## Es tres construccions que ac mòven tot
+## Es tres construccions que ac botgen tot
 
 | Moment | Construccion | Exemple |
 |---|---|---|
-| **Ara madeish** | fenomèn + ***ari du*** | *Euria **ari du**.* — Plòu. |
+| **Ara madeish** | fenomèn + ***ari du*** | *Euria **ari du**.* — Plò. |
 | **En generau / aué** | fenomèn + ***egiten du*** | *Hotz handia **egiten du**.* — Hè fòrça heired. |
 | **Prevision (futur)** | fenomèn + ***egingo du*** | *Bihar euria **egingo du**.* — Deman plourà. |
 
 Autes pèces damb eth sòn pròpri vèrb:
 
-> *Eguzkia **atera da** / **aterako da**.* — A gessit / gesserà eth solei.
+> *Eguzkia **atera da** / **aterako da**.* — A gessut / gesserà eth solei.
 >
 > *Haizea **dabil**.* — Hè vent (eth vent "camine").
 >
-> ***Hodeitsu / eguzkitsu dago**.* — Ei anivolat / assolelhat.
+> ***Hodeitsu / eguzkitsu dago**.* — Ei embromat / assolelhat.
 
-> **Fixa-t'i:** eth temps en basc "**hè**" causes damb *egin* e auxiliar **du** (sense subjècte visible): *euria egingo du*, *bero handia egiten du*. Ei coma er aranés «hè calor» — sonque qu'era ploja tanben se «hè».
+> **Fixa-t'i:** eth temps en basc "**hè**" causes damb *egin* e auxiliar **du** (sense subjècte visible): *euria egingo du*, *bero handia egiten du*. Ei coma er aranés "hè calor" — sonque qu'era ploja tanben se "hè".
 
-## Com se demande
+## Com se demane
 
 > ***Zer eguraldi egiten du** zure herrian?* — Quin temps hè en tòn pòble?
 >
 > ***Zer dio iragarpenak** biharko?* — Qué ditz era prevision entà deman?
 >
-> ***Zenbat gradu daude** kanpoan?* — Quanti gradus i a dehòra?
+> ***Zenbat gradu daude** kanpoan?* — Quanti grads i a dehòra?
 
 ## Ua prevision de vertat (coma ena tele)
 
 > *«Gaur, goizean **lainoa** izango dugu kostaldean, baina eguerdirako **eguzkia aterako da**. Arratsaldean **hodeiak** iritsiko dira mendebaldetik eta gauean **euria egingo du**, batez ere Bizkaian. Tenperaturak **behera egingo du**: 22 gradutik 16ra. Bihar, **haizea ibiliko da** eta **zaparradak** izango ditugu han-hemenka.»*
 
-(Broma pera maitiada ena còsta, solei ath meddia, nivols per oèst, ploja de net, baishada de temperatura, deman vent e raivats isoladi — eth classic menú atlantic. 😄)
+(Broma pera maitiada ena còsta, solei ath meddia, bromes per oèst, ploja de net, baishada de temperatura, deman vent e plojats isoladi — eth classic menú atlantic. 😄)
 
 ## Dialòg: eth plan depen deth cèu
 

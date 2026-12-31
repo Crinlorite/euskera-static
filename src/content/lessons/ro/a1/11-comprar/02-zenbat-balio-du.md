@@ -84,7 +84,7 @@ exercises:
   - { eu: 'Hemen daukazu kanbioa', es: 'Aici aveți restul' }
 ---
 
-Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să înțelegi răspunsul. În bască există două întrebări de bază, în funcție de faptul dacă te uiți la un produs pe tejghea sau vrei deja să plătești.
+Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să înțelegi răspunsul. În bască există două întrebări de bază, după cum te uiți la un produs pe tejghea sau vrei deja să plătești.
 
 ## Cele două întrebări cheie
 
@@ -116,7 +116,7 @@ Există două structuri frecvente:
 
 ## Plata și restul
 
-- **Zenbat da dena?** — Cât este totul?
+- **Zenbat da dena?** — Cât costă totul?
 - **Tori!** — Poftim! (când dai banii, foarte comun)
 - **Txartelaz ordain dezaket?** — Pot plăti cu cardul?
 - **Hemen daukazu kanbioa.** — Aici aveți restul.

@@ -87,7 +87,7 @@ exercises:
 | 31 ديسمبر | *Urtezahar* | ليلة رأس السنة |
 | 24 ديسمبر | *Olentzero* | شخصية بائع الفحم الذي يجلب الهدايا |
 | فبراير / مارس | *Inauteriak / Aratusteak* | الكرنفالات |
-| 4 فبراير (العشية) | *Santa Agata* (شعبيًا: *Santa Ageda*) | أغاني تقليدية تُغنى عند البيوت |
+| 4 فبراير (العشية) | *Santa Agata* (شعبيًا: *Santa Ageda*) | أغانٍ تقليدية تُغنى عند البيوت |
 | كل عامين | *Korrika* | سباق شعبي لدعم اللغة الباسكية |
 | أغسطس | *Aste Nagusia* | الأسبوع الكبير في بلباو |
 | محلي (كل قرية) | *Herriko jaiak* | احتفالات القرية |
@@ -102,7 +102,7 @@ exercises:
 | عادة | *ohitura* |
 | نار / شعلة | *sua* |
 | ألعاب نارية | *su artifizialak* |
-| مهرجان ليلي | *dantzaldia* |
+| حفل راقص في الهواء الطلق | *dantzaldia* |
 | موكب | *prozesioa* |
 | مسابقة | *lehiaketa* |
 | رايات صغيرة | *banderatxoak* |
@@ -128,29 +128,29 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| قبل / سابقاً | *lehen* |
+| قبل / سابقًا | *lehen* |
 | الآن | *orain* |
-| قديماً | *garai batean* / *antzina* |
+| قديمًا | *garai batean* / *antzina* |
 | في يومنا هذا | *gaur egun* |
 | قبل... الآن... | *Lehen... orain...* |
 | قبل سنوات | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — سابقاً كنا نعيش في المزرعة، والآن نعيش في المدينة.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — سابقًا كنا نعيش في المزرعة، والآن نعيش في المدينة.
 >
-> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — في الماضي كان كل شيء يتم باللغة الباسكية؛ أما اليوم، فيتم الكثير أيضاً باللغة الإسبانية.
+> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — في الماضي كان كل شيء يتم باللغة الباسكية؛ أما اليوم، فيتم الكثير أيضًا باللغة الإسبانية.
 
-## مقارنة الأماكن: *bai... bai...*, *baita... ere*
+## مقارنة الأماكن: *bai... bai...*، *baita... ere*
 
 | العربية | الباسكية |
 |---|---|
 | سواء في س أو في ص | *Bai X (NON), bai Y (NON)* |
-| في س أيضاً | *X (NON) ere bai* |
+| في س أيضًا | *X (NON) ere bai* |
 | لا في س ولا في ص | *Ez X (NON), ez Y (NON)* |
-| ليس فقط س، بل ص أيضاً | *Ez **bakarrik** X, **baita** Y **ere*** |
+| ليس فقط س، بل ص أيضًا | *Ez **bakarrik** X, **baita** Y **ere*** |
 
 > *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — يُحتفل بنار سان خوان في كل من دونوستيا وبلباو.
 >
-> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — يقام سباق *Korrika* في كل من هيغوالدي وإيبارالدي.
+> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — يقام سباق *Korrika* في كل من Hegoalde وIparralde.
 
 ## كيفية وصف احتفال
 
@@ -182,6 +182,6 @@ exercises:
 | كما في س | *X (NON) bezala* |
 | على عكس س | *X ez bezala* |
 | إنه مشابه لـ | *X (NOREN) antzekoa da* |
-| إنه مختلف جداً | *Oso ezberdina da* |
+| إنه مختلف جدًا | *Oso ezberdina da* |
 
-> **ملاحظة ثقافية:** الاحتفالات الباسكية هي أحد أكثر المواضيع تكراراً في المستوى A2 في الامتحانات الرسمية والمحادثات الحقيقية. اكتب **وصفاً لاحتفالك المفضل** في خمس جمل: متى، أين، ماذا يُفعل، ماذا يعجبك فيه، وقارنه باحتفال آخر. إنه تمرين تكاملي ممتاز.
+> **ملاحظة ثقافية:** الاحتفالات الباسكية هي أحد أكثر المواضيع تكرارًا في المستوى A2 في الامتحانات الرسمية والمحادثات الحقيقية. اكتب **وصفًا لاحتفالك المفضل** في خمس جمل: متى، أين، ماذا يُفعل، ماذا يعجبك فيه، وقارنه باحتفال آخر. إنه تمرين تكاملي ممتاز.

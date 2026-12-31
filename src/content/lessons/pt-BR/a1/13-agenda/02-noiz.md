@@ -134,7 +134,7 @@ Para "esta semana", "este fim de semana":
 | Basco | Português |
 |---|---|
 | *orain* | agora |
-| *gero* | logo, depois |
+| *gero* | depois, mais tarde |
 | *lehen* | antes |
 | *gaur goizean* | hoje de manhã |
 | *gaur arratsaldean* | hoje à tarde |

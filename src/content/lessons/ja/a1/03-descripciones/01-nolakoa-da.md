@@ -103,7 +103,7 @@ exercises:
 
 | バスク語 | 日本語 |
 |---|---|
-| *Nolakoa zara?* | 君はどんな人？（単数の相手に対して） |
+| *Nolakoa zara?* | あなたはどんな人？（単数の相手に対して） |
 | *Nolakoa da?* | 彼/彼女はどんな人？（三人称単数に対して） |
 | *Nolakoak dira?* | 彼らはどんな人？（三人称複数に対して） |
 
@@ -114,7 +114,7 @@ exercises:
 型は非常に規則的です。形容詞には常に冠詞の`-a`が付きます。
 
 - *Ni **altua** naiz.* — 私は背が高いです。
-- *Zu **txikia** zara.* — 君は小さいです。
+- *Zu **txikia** zara.* — あなたは小さいです。
 - *Hura **polita** da.* — 彼/彼女はきれいです。
 - *Gu **gazteak** gara.* — 私たちは若いです。（複数形：`-ak`）
 - *Haiek **lodiak** dira.* — 彼らは太っています。

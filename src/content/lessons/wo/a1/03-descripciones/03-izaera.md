@@ -147,14 +147,14 @@ Melokaan yi lu bare ñaar ñaar lañu, ku nekk ak lu ko wuute:
 ## Mbind mi: ni yu yaram yi
 
 - *Maialen oso **alaia** da.* — Maialen bég na lool.
-- *Egoitz **isila eta serioa** da.* — Egoitz noppi la te diis la.
+- *Egoitz **isila eta serioa** da.* — Egoitz ku noppi la te ku diis la.
 - *Gu **langileak** gara.* — Ñu bëgg liggéey lanu.
 - *Haiek **bihurriak** dira.* — Ñoom ñu yëngu lañu.
 - *Ni ez naiz oso **lotsatia**.* — Rusuma lool.
 
 ## Boole ay melokaan
 
-Yoon bu ñu miin ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjonction) **eta** ("ak") rekk ci kanam bu muj:
+Yoon bu ñu miin ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjonction) **eta** ("ak") rekk ci kanamu bu muj:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
@@ -164,7 +164,7 @@ Yoon bu ñu miin ngir wone kenn mooy génn 3-4 mel, ak konjónksiooŋ (conjoncti
 
 - **oso** alaia → bég lool
 - **nahiko** isila → noppi bu doy
-- **ez** oso urduria → jaaxleul lool
+- **ez** oso urduria → jaaxlewul lool
 - **ez** zara batere alferra → tayaloo dara (*batere* mooy yokk negasooŋ (négation) bi)
 
 ## Misaal bu mat

@@ -92,7 +92,7 @@ Questa lezione è **integrativa**: combina passato completo, imperfetto e aspett
 
 Cosa sai già:
 
-- *Iragan burutua* (lezione 1 e 2): fatto puntuale.
+- *Iragan burutua* (lezioni 1 e 2): fatto puntuale.
 - *Iragan ez-burutua* (lezione 4): abitudine o descrizione.
 - Verbi sintetici al passato (lezione 3): descrivono scene in corso.
 - Indicatori temporali del passato (atzo, joan den astean, duela...).
@@ -111,7 +111,7 @@ Una narrazione tipica al passato mescola i tempi verbali a seconda della funzion
 | Azione in corso | ari nintzen / sintetico | *Afaria **prestatzen ari nintzen*** |
 | Risultato | burutua | *Eta gauza guztiak **gertatu ziren*** |
 
-## Connettivi temporali
+## Connettori temporali
 
 Per concatenare ciò che è successo:
 
@@ -175,7 +175,7 @@ Una ricetta pratica per il livello A2:
 1. **Contesto temporale**: inizia con un indicatore (*Duela X urte... / X-(e)an...*).
 2. **Scena**: descrivi all'imperfetto com'era la situazione (*bizi nintzen, lan egiten nuen, urruti nengoen...*).
 3. **Fatti chiave**: concatena i punti della storia con il *burutua* (*ezagutu nuen, joan ginen, hasi nintzen...*).
-4. **Connettivi**: inserisci *lehenengo, gero, ondoren, bitartean, azkenean* per rendere il racconto più fluido.
+4. **Connettori**: inserisci *lehenengo, gero, ondoren, bitartean, azkenean* per rendere il racconto più fluido.
 5. **Chiusura**: concludi al presente per collegarti al momento attuale (*eta orain... bizi naiz / ari naiz / nago*).
 
 ## Domande per intervistare qualcuno

@@ -153,7 +153,7 @@ Lo stesso con l'ausiliare transitivo (*ukan*) quando c'è un oggetto:
 
 ## La negazione
 
-Per formare la negazione, aggiungi *ez* davanti all'ausiliare:
+Per formare la negazione, aggiungi *ez* davanti all'ausiliare (che passa davanti al verbo):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Domani non andrò a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Non vedrò il film.

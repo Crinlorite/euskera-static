@@ -194,4 +194,4 @@ One of the most useful formulas for A2:
 2. **NOR agreement.** If the thing is plural, the auxiliary is plural: *zaizkit, zaizkio, zaizkigu...*
 3. **There is also an informal form of address, *hitanoa* or *hika***, with its own forms (*zait* → *zaidak / zaidan*, depending on whether you are speaking to a man or a woman). It is *batua* too, but it is only used between people who are very close; at A2 it is enough to know it exists and to use the forms in the table.
 
-> **Cultural note:** Basque speakers often overuse (affectionately) *iruditzen zait* to express opinions with a certain caution: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. It's the Basque version of a nuanced "it seems to me that...".
+> **Cultural note:** Basque speakers often overuse (we say this fondly) *iruditzen zait* to express opinions with a certain caution: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. It's the Basque version of a nuanced "it seems to me that...".

@@ -199,7 +199,7 @@ exercises:
 | 最高级（最 X 的） | *X-**ena*** |
 | 范围内的最高级 | *Z-ko / Z-etan + X-**ena*** |
 
-## 小对话
+## 迷你对话
 
 > *— Anboto, hau bai pintxoa! Sekula jan dudan **goxoena**.*
 >

@@ -144,7 +144,7 @@ exercises:
 
 ## Полный диалог
 
-> *— Egun on! Pakete bat **jasotzeko** etorri naiz. Hau da abisua.* — Добрый день! Я пришёл(-ла) забрать посылку. Вот извещение.
+> *— Egun on! Pakete bat **jasotzeko** etorri naiz. Hau da abisua.* — Добрый день! Я пришёл/пришла забрать посылку. Вот извещение.
 >
 > *— Egun on. **NANa**, mesedez… Bai, hemen dago. **Hemen sinatu**.* — Добрый день. Ваше удостоверение личности, пожалуйста... Да, вот она. Распишитесь здесь.
 >

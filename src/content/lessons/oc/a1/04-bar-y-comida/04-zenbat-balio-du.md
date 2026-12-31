@@ -106,7 +106,7 @@ exercises:
     es: euro
 ---
 
-Tà demandar prètzi en basc e enténer çò que te diden en cobrar, as de besonh dues causes: era formula **Zenbat balio du?** e es numèros enquià 100. Eth sistèma de numèros deth basc ei **vigesimau** (se base en grops de 20), donc a de besonh un shinhau de costum.
+Tà demanar prètzi en basc e enténer çò que te diden en cobrar, as de besonh dues causes: era formula **Zenbat balio du?** e es numèros enquia 100. Eth sistèma de numèros deth basc ei **vigesimau** (se base en grops de 20), donc a de besonh un shinhau de costum.
 
 ## Era qüestion clau
 
@@ -117,11 +117,11 @@ Tà demandar prètzi en basc e enténer çò que te diden en cobrar, as de beson
 | *Zenbat dira denera?* | Quant ei en totau? |
 | *Pagatu daiteke?* | Se pòt pagar? |
 
-> **Zenbat** ei "quant / quants" — ja ac vedes en *Zenbat urte dituzu?* ("Quants ans as?"). **Balio du** = "vau / còste".
+> **Zenbat** ei "quant / quanti" — ja ac vederes en *Zenbat urte dituzu?* ("Quanti ans as?"). **Balio du** = "vau / còste".
 
-## Numèros enquià 20 (brembador)
+## Numèros enquia 20 (brembador)
 
-Ja vedes es numèros der 1 ath 10 ena unitat dera familha. Ací es der 11 ath 20:
+Ja vederes es numèros der 1 ath 10 ena unitat dera familha. Ací es der 11 ath 20:
 
 | Numèro | Basc |
 |---|---|
@@ -136,7 +136,7 @@ Ja vedes es numèros der 1 ath 10 ena unitat dera familha. Ací es der 11 ath 20
 | 19 | *hemeretzi* |
 | 20 | *hogei* |
 
-> Deth 12 ath 17, fixa-te coma ei *hamar* ("dètz") + eth chifre: *hamabi* = "dètz-dus" = dotze. *Hamaika* (11) e *hemezortzi*/*hemeretzi* (18, 19) son irregulars.
+> Deth 12 ath 17, fixa-te com ei *hamar* ("dètz") + era chifra: *hamabi* = "dètz-dus" = dotze. *Hamaika* (11) e *hemezortzi*/*hemeretzi* (18, 19) son irregulars.
 
 ## Es detzenes: eth sistèma vigesimau
 
@@ -154,7 +154,7 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 | 90 | *laurogeita hamar* | "quate 20 e 10" |
 | 100 | *ehun* | basa |
 
-> Tàs numèros intermedis, seguisses era madeisha logica: 25 = *hogeita bost* ("20 e 5"), 67 = *hirurogeita zazpi* ("tres 20 e 7"). Còste ath començament; damb era practica deth bar e es prètzi ges solet.
+> Tàs numèros intermèdis, seguisses era madeisha logica: 25 = *hogeita bost* ("20 e 5"), 67 = *hirurogeita zazpi* ("tres 20 e 7"). Còste ath començament; damb era practica deth bar e es prètzi ges solet.
 
 ## Díder un prètzi
 
@@ -166,14 +166,14 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Fixa-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parier qu'en *bi lagun*, "dus amics"). Es quantitats exactes en centims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Fixa-te qu'**euro** non pòrte era `-a` quan va precedit d'un numèro (parièr qu'en *bi lagun*, "dus amics"). Es quantitats exactes en cèntims se diden atau: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Crompar diuèrsi elements
 
-Quan demandes mès d'un, bremba-te d'usar **ditut** o **ditugu** en lòc de *dut*/*dugu*:
+Quan demanes mès d'un, bremba-te d'usar **ditut** o **ditugu** en lòc de *dut*/*dugu*:
 
 - *Bi kafe hartuko ditut.* — Prenerè dus cafès.
-- *Hiru ogitarteko hartuko ditugu.* — Prenerem tres entrepans.
+- *Hiru ogitarteko hartuko ditugu.* — Preneram tres entrepans.
 
 ## Adjectius tà parlar de prètzi
 
@@ -200,4 +200,4 @@ Quan demandes mès d'un, bremba-te d'usar **ditut** o **ditugu** en lòc de *dut
 >
 > — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
-> Gràcies, e ací as eth retorn.
+> Gràcies, e ací as eth cambi.

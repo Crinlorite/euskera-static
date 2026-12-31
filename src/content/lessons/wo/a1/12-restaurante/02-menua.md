@@ -169,4 +169,4 @@ Deseer yu cosaan ci jatetxeak yu Bask:
 - *ura* — ndox
 - *kafea* — kafe
 
-> **Kàddu ci aada:** **arroz-esnea, mamia ak gazta-intxaurrak** ñetti deseer yi gën a "bu réew mi" lañu. Bu nga leen gis ci kartu ñam bi, firnde bu baax la ne yaa ngi ci bérab bu togg bu cosaan.
+> **Kàddu ci aada:** **arroz-esnea, mamia ak gazta-intxaurrak** ñetti deseer yi gën a "bu réew mi" lañu. Bu nga leen gis ci kartu ñam bi, firnde bu baax la ne yaa ngi ci barab bu togg bu cosaan.

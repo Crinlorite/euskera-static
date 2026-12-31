@@ -172,7 +172,7 @@ All three coexist. At A2, you should be able to produce the first two and recogn
 
 ## Everyday examples
 
-- *Lagunduko didazu, mesedez?* — Will you help me, please? (to ask a favour, use the future, not *ahal*)
+- *Lagunduko didazu, mesedez?* — Will you help me, please? (to ask a favor, use the future, not *ahal*)
 - *Bihar ezin naiz etorri.* — I can't come tomorrow.
 - *Hau uler dezaket.* — I can understand this.
 - *Ezin duzu hori egin.* — You can't do that.
@@ -187,4 +187,4 @@ All three coexist. At A2, you should be able to produce the first two and recogn
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut* / *ezin naiz etorri* for "I can't" and *ahal duzu?* for asking questions well. You will integrate the *ahalera* forms (*dezaket, naiteke*) through reading. The B1 unit goes into them in more depth.
+> **Teaching note:** at A2 level, the most useful thing is to handle *ezin dut* / *ezin naiz etorri* well for "I can't" and *ahal duzu?* for asking questions. You will integrate the *ahalera* forms (*dezaket, naiteke*) through reading. The B1 unit goes into them in more depth.

@@ -135,7 +135,7 @@ exercises:
 | *ona* | مزيان | *txarra* (خايب) |
 | *isila* | ساكت | *berritsua* (هضّار) |
 | *lasaia* | مهدّن | *urduria* (متوتر) |
-| *langilea* | خدّام | *alferra* (كسول، معڭاز) |
+| *langilea* | خدّام | *alferra* (كسول، معگاز) |
 | *ausarta* | شجاع | *beldurtia* (خوّاف) |
 | *zintzoa* | معقول، نية | *bihurria* (شيطان، مقلّق) |
 | *serioa* | جدّي | — |

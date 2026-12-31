@@ -118,7 +118,7 @@ Parler au téléphone dans une autre langue est intimidant — on ne voit pas le
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Remarquez : *esan behar diot* (je dois lui dire), *esango diot* (je lui dirai), *deitzeko* (qu'il/elle m'appelle : les messages qui sont une demande se construisent avec *-t(z)eko* ; ceux qui sont une information, avec *-la*, comme *bilera bihar dela*) — le NOR-NORI-NORK de l'unité 03 qui régit la conversation téléphonique. Appeler se dit *deitu* + NORI : *deitu diot* (je l'ai appelé·e), *deituko dizut* (je t'appellerai).
+Remarque : *esan behar diot* (je dois lui dire), *esango diot* (je lui dirai), *deitzeko* (qu'il/elle m'appelle : les messages qui sont une demande se construisent avec *-t(z)eko* ; ceux qui sont une information, avec *-la*, comme *bilera bihar dela*) — le NOR-NORI-NORK de l'unité 03 qui régit la conversation téléphonique. Appeler se dit *deitu* + NORI : *deitu diot* (je l'ai appelé(e)), *deituko dizut* (je t'appellerai).
 
 ## Problèmes techniques (les classiques)
 
@@ -145,4 +145,4 @@ Remarquez : *esan behar diot* (je dois lui dire), *esango diot* (je lui dirai), 
 
 > *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Salut ! Je ne peux pas prendre le téléphone pour le moment. Laisse un message après le signal et je te rappellerai dès que possible. Merci !
 
-*Lehenbailehen* = dès que possible. Un mot élégant qui fait monter votre niveau perçu de deux points. 😄
+*Lehenbailehen* = dès que possible. Un mot élégant qui fait monter ton niveau perçu de deux points. 😄

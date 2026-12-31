@@ -126,7 +126,7 @@ exercises:
 | الماضي (3 صيغ) | *joan nintzen · joaten nintzen · joan ohi nintzen* |
 | NOR-NORI-NORK | *eman dizkiot* |
 | المقارنات | *handiagoa, handiena, handiegia* |
-| الرأي والجمل الثانوية | *uste dut … -la* |
+| الرأي والجمل التابعة | *uste dut … -la* |
 | **المستقبل والخطط** | *joango naiz · asmoa dut* |
 | **السفر** | *joan-etorria, erreserba* |
 | **الإجراءات الإدارية** | *hitzordua, transferentzia* |

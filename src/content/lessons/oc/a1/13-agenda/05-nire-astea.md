@@ -79,7 +79,7 @@ exercises:
     es: sò liure
 ---
 
-Leccion finau dera unitat: anam a organizar **ua setmana entièra** en tot amassar tot çò qu'auem aprés. Dies, futurs, rendètz-vos, marcadors temporaus... eth lengatge dera planificacion.
+Leçon finau dera unitat: vam a organizar **ua setmana entèra** en tot amassar tot çò qu'auem aprenut. Dies, futurs, rendètz-vos, marcadors temporaus... eth lenguatge dera planificacion.
 
 ## Qüestion dubèrta
 
@@ -89,7 +89,7 @@ Ua responsa naturau emplegarie eth dia + futur:
 
 > *Astelehenean kiroldegira joango naiz. Asteartean euskara klasea dut. Asteazkenean bilera bat izango dut. Ostegunean lasai egongo naiz. Ostiralean lagunekin afaltzera joango gara. Asteburuan mendira joango gara.*
 >
-> Eth deluns anarè ath poliesportiu. Eth dimars è classa de basc. Eth dimèrcles aurè ua amassada. Eth dijaus serè tranquil. Eth diuendres anaram a sopar damb es amics. Era fin de setmana aniram ara montanha.
+> Eth deluns anarè ath poliesportiu. Eth dimars è classa de basc. Eth dimèrcles aurè ua amassada. Eth dijaus serè tranquil. Eth diuendres anaram a sopar damb es amics. Eth cap de setmana anaram tara montanha.
 
 ## Plantilha basica
 
@@ -105,29 +105,29 @@ Ua responsa naturau emplegarie eth dia + futur:
 | *Larunbatean...* | *...mendira joango gara* |
 | *Igandean...* | *...etxean lasai egongo naiz* |
 
-## Vèrbs utils entà l'agenda
+## Vèrbs utils entara agenda
 
 | Vèrb | Forma futura | Aranés |
 |---|---|---|
 | joan | joango naiz/da | anarè, anarà |
-| etorri | etorriko naiz/da | vieré, vierà |
-| egon | egongo naiz | seré |
+| etorri | etorriko naiz/da | vierè, vierà |
+| egon | egongo naiz | serè |
 | izan | izango da | serà / i aurà |
-| ikusi | ikusiko dut | (ac) veiré |
-| egin | egingo dut | (ac) haré |
-| jan | jango dut | (ac) minjaré |
-| lan egin | lan egingo dut | trabalharé |
-| atera | aterako naiz | gessiré |
-| eraman | eramango dut | (ac) portaré |
-| erosi | erosiko dut | (ac) cromparé |
+| ikusi | ikusiko dut | (ac) veirè |
+| egin | egingo dut | (ac) harè |
+| jan | jango dut | (ac) minjarè |
+| lan egin | lan egingo dut | trabalharè |
+| atera | aterako naiz | gesserè |
+| eraman | eramango dut | (ac) portarè |
+| erosi | erosiko dut | (ac) cromparè |
 
 ## Mini-istòria: era setmana d'Iratxe
 
-Ligeish aguesta agenda inventada e para mènt enes marcadors temporaus:
+Lieg aguesta agenda inventada e fixa-te enes marcadors temporaus:
 
 > *Astelehenean lana dut goizean, eta arratsaldean kiroldegira joango naiz. Asteartean medikuarekin daukat hitzordua, hamabietan. Asteazkenean ez dut ezer berezirik, etxean afalduko dut lasai. Ostegunean Maialenekin geratuko naiz kafe bat hartzeko, sei eta erdietan. Ostiralean afari bat dugu lankideekin. Larunbatean asteburu pasa: Bilbora joango gara nire bikotekidearekin. Igandean buelta etxera, eta arratsaldean lasai-lasai film bat ikusiko dut.*
 
-## Eth tòn torn: tres responsas modèl
+## Eth tòn torn: tres responses modèl
 
 **Pregunta:** *Bihar zer egingo duzu?*
 
@@ -145,8 +145,8 @@ Ligeish aguesta agenda inventada e para mènt enes marcadors temporaus:
 
 - **Libre zaude X-(e)an?** — Ès liure eth X?
 - **Hamarretan ondo?** — As dètz, ben?
-- **Beste egun batean izan beharko du.** — Aurà de ser un aute dia.
-- **Konforme, X-(e)an geratuko gara.** — D'acòrd, mos vederam eth X.
+- **Beste egun batean izan beharko du.** — Aurà d'èster un aute dia.
+- **Konforme, X-(e)an geratuko gara.** — D'acòrd, mos veiram eth X.
 
 ## Repàs visuau
 

@@ -105,7 +105,7 @@ Comparar ye ún de los actos más cotidianos del llinguaxe: *esti ye más grande
 |---|---|
 | Lander ye más altu qu'Olatz | *Lander Olatz **baino** altu**agoa** da* |
 | Esta casa ye más grande qu'aquella | *Etxe hau hura **baino** handi**agoa** da* |
-| Bilbao ye más grande que Donosti | *Bilbo Donostia **baino** handi**agoa** da* |
+| Bilbao ye más grande que Donostia | *Bilbo Donostia **baino** handi**agoa** da* |
 | El café ta más caru que'l té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi cuerre más rápido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
@@ -141,12 +141,12 @@ Cuando compares **aiciones** o **cantidaes**, *gehiago / gutxiago* funciona como
 
 | Alverbiu | Comparativu |
 |---|---|
-| *azkar* (rápidu) | *azkarrago* |
+| *azkar* (rápido) | *azkarrago* |
 | *poliki* (despacio) | *polikiago* |
 | *ondo* (bien) | *hobeto* (irregular) |
 | *gaizki* (mal) | *okerrago* |
 | *berandu* (tarde) | *beranduago* |
-| *goiz* (tempranu) | *goizago* |
+| *goiz* (temprano) | *goizago* |
 
 > *Hobeto egiten duzu lan.* — Trabayes meyor.
 >

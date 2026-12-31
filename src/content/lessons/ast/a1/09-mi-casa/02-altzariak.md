@@ -106,7 +106,7 @@ exercises:
     es: bañera
 ---
 
-Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria** (en plural *altzariak*). Vamos a percorrer la casa cuartu a cuartu.
+Cada cuartu tien el so mobiliariu. La pallabra xeneral pa "mueble" ye **altzaria** (en plural *altzariak*). Vamos percorrer la casa cuartu a cuartu.
 
 ## Egongelan — Na sala
 
@@ -164,4 +164,4 @@ Recuerda lo que yá sabes de **ukan** (tener) y aplícalo:
 - *Egongelan bi besaulki ditugu.* — Na sala tenemos dos sillones.
 - *Logelan ez dut posterrik.* — Nel cuartu nun tengo pósters. *(negación con `-rik`)*
 
-> **Nota:** *garbigailua* (llavadora) y *ontzi-garbigailua* (llavavaxelles) comparten el raigañu *garbi-* (llimpiar). Ye un bon exemplu de cómo l'eusquera constrúi pallabres compuestes mui tresparentes.
+> **Nota:** *garbigailua* (llavadora) y *ontzi-garbigailua* (llavavaxelles) comparten la raíz *garbi-* (llimpiar). Ye un bon exemplu de cómo l'eusquera constrúi pallabres compuestes mui tresparentes.

@@ -86,7 +86,7 @@ exercises:
   - { eu: 'Ikusi dut', es: 'j''ai vu' }
 ---
 
-En basque, pour raconter ce que tu as fait récemment — surtout aujourd'hui — on utilise l'**orainaldi burutua** (littéralement « présent parfait »), qui équivaut au *j'ai mangé / je suis allé* du français. C'est ce qu'on appelle le **passé récent**.
+En basque, pour raconter ce que tu as fait récemment — surtout aujourd'hui — on utilise l'**orainaldi burutua** (littéralement « présent parfait »), qui équivaut au *j'ai mangé / je suis allé* du français. C'est ce qu'on appelle le **passé récent**. Contrairement au passé composé, il ne s'emploie normalement pas pour hier : le basque a pour cela un autre passé (niveau A2).
 
 ## La formule est très simple
 

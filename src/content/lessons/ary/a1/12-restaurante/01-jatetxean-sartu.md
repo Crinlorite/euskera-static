@@ -89,7 +89,7 @@ exercises:
   - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
-أول خطوة ملي تمشي لريسطوران: تدخل، تسلم، تطلب طابلة ولا تأكد الحجز. هادي هي العبارات الأساسية.
+أول خطوة ملي تمشي لريسطوران: تدخل، تسلم، تطلب طبلة ولا تأكد الحجز. هادي هي العبارات الأساسية.
 
 ## أنواع البلايص فين تاكل
 
@@ -97,7 +97,7 @@ exercises:
 |---|---|
 | *jatetxea* | ريسطوران |
 | *erretegia* | شواية |
-| *sagardotegia* | محل ديال السيدرا |
+| *sagardotegia* | محل ديال السيدر |
 | *taberna* | بار |
 | *pizzeria* | بيتزيريا |
 | *hanburgeseria* | محل ديال الهمبرگر |
@@ -107,7 +107,7 @@ exercises:
 
 - **Bezeroa** — الكليان
 - **Zerbitzaria** — السرباي / السربايا
-- **Mahaia** — الطابلة
+- **Mahaia** — الطبلة
 
 ## توصل بلا حجز
 
@@ -117,7 +117,7 @@ exercises:
 
 جمل مفيدة:
 
-- **Mahai bat, mesedez.** — طابلة، عافاك.
+- **Mahai bat, mesedez.** — طبلة، عافاك.
 - **Bi lagunentzat / lau lagunentzat.** — لجوج / لربعة ديال الناس.
 - **Eserlekurik baduzue?** — واش عندكم بلاصة؟
 
@@ -145,8 +145,8 @@ exercises:
 
 ## جمل غادي تسمع
 
-- **Itxaron pixka bat, mesedez.** — تسنا شوية، عافاك.
-- **Jarraitu mesedez.** — تبعوني، عافاكم (وهو كيوري الطابلة).
+- **Itxaron pixka bat, mesedez.** — تسنى شوية، عافاك.
+- **Jarraitu mesedez.** — تبعوني، عافاكم (وهو كيوري الطبلة).
 - **Hemen daukazue.** — ها هو عندكم.
 - **Karta nahi duzue?** — واش بغيتو الكارط؟
 

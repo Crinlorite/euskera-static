@@ -73,7 +73,7 @@ Esta lleición completa les comparances con dos pieces más:
 1. **Escesu y defeutu** (-egi, gehiegi, gutxiegi).
 2. **Comparativu progresivu** (cada vez más / menos: *gero eta...*).
 
-Más dellos modificadores preseos pa matizar (*pixka bat, askoz, dezente*).
+Más dellos modificadores útiles pa matizar (*pixka bat, askoz, dezente*).
 
 ## El sufixu -**egi** — "demasiao"
 
@@ -126,7 +126,7 @@ Pa "**cada vez más X**" o "**cada vez menos X**", l'eusquera usa una fórmula m
 | Cada vez peor | *Gero eta **okerragoa*** |
 | Cada vez más | *Gero eta **gehiago*** |
 | Cada vez menos | *Gero eta **gutxiago*** |
-| Cada vez más rápidu | *Gero eta **azkarrago*** |
+| Cada vez más rápido | *Gero eta **azkarrago*** |
 | Cada vez más despacio | *Gero eta **polikiago*** |
 
 > *Bilbo gero eta handiagoa da.* — Bilbao ye cada vez más grande.
@@ -186,4 +186,4 @@ Más allá del A2 estrictu, convién reconocer:
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Nota cultural:** la escasez de vivienda algamadiza (*etxebizitza*) ye una tema recurrente en cualquier conversación A2 sobre l'actualidá: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Esta lleición date'l vocabulariu pa participar.
+> **Nota cultural:** la escasez de vivienda algamadiza (*etxebizitza*) ye un tema recurrente en cualquier conversación A2 sobre l'actualidá: *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Esta lleición date'l vocabulariu pa participar.

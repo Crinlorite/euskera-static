@@ -84,14 +84,14 @@ exercises:
     es: libreria
 ---
 
-Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua botiga especializada, sustot enes pòbles e barris. Aprener es nòms t'ajude a mòver-te e tanben a enténer es cartèls.
+Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua botiga especializada, sustot enes pòbles e barris. Apréner es nòms t'ajude a botjar-te e tanben a enténer es cartèus.
 
-## Botigues de menjar
+## Botigues de minjar
 
 | Basc | Aranés | Çò que se ven |
 |---|---|---|
 | *harategia* | carnisseria | haragia (carn) |
-| *okindegia* | forn de pan | ogia (pan) |
+| *okindegia* | horn de pan | ogia (pan) |
 | *arrandegia* | peishateria | arraina (peish) |
 | *fruta-denda* | fruteria | frutak, barazkiak |
 | *supermerkatua* | supermercat | de tot |
@@ -102,12 +102,12 @@ Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua bot
 
 Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma en *okindegi* e *arrandegi*), un sufixe ancian que vò díder "lòc a on i a…":
 
-- *okin* (hornèr) → **okindegia** (forn de pan)
+- *okin* (hornèr) → **okindegia** (horn de pan)
 - *haragi* (carn) → **harategia** (carnisseria)
 - *arrain* (peish) → **arrandegia** (peishateria)
 - *gozo* (doç) → **gozotegia** (pastisseria)
 
-> Quan descurbesques eth patron *-tegi* / *-degi*, poderàs reconéisher autes botigues encara que non es ages vistes abans.
+> Quan descurbisques eth patron *-tegi* / *-degi*, poderàs reconéisher autes botigues encara que non es ages vistes abans.
 
 ## Auti lòcs utils
 
@@ -118,11 +118,11 @@ Fòrça nòms de botiga acaben en **-tegi** (o **-degi** darrèr *n* o *l*, coma
 | *postetxea* | burèu de corrèus |
 | *tabako-denda* | estanc |
 
-## Díder a on vas
+## Díder entà on vas
 
-Entà anar a ua botiga, utilize eth cas **NORA** damb eth sufixe `-ra` (destinacion):
+Entà anar a ua botiga, utiliza eth cas **NORA** damb eth sufixe `-ra` (destinacion):
 
-- *Okindegi**ra** noa.* — Vau ath forn de pan.
+- *Okindegi**ra** noa.* — Vau ath horn de pan.
 - *Harategi**ra** joango naiz.* — Anarè ara carnisseria.
 - *Fruta-denda**ra** joaten naiz astero.* — Vau ara fruteria totes es setmanes.
 

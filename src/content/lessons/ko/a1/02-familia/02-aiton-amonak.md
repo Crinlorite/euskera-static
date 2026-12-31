@@ -64,7 +64,7 @@ exercises:
 - **aitona-amonak** — 조부모
 - **seme-alabak** — 아들딸
 
-> "우리 조부모님께서 집에 오셨어"라고 말하고 싶을 때, **Nire aitona-amonak etxera etorri ziren**이라고만 하면 됩니다 — "할아버지와 할머니"라고 말할 필요 없이요.
+> "우리 조부모님께서 집에 오셨어"라고 말하고 싶을 때, **Nire aitona-amonak etxera etorri ziren**이라고만 하면 됩니다 — "할아버지와 할머니"라고 말할 필요가 없습니다.
 
 ## 유용한 문장
 

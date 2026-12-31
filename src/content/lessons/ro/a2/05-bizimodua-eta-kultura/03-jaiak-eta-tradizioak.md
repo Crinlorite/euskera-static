@@ -89,7 +89,7 @@ Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători 
 | Februarie / martie | *Inauteriak / Aratusteak* | Carnavaluri |
 | 4 februarie (ajun) | *Santa Agata* (popular: *Santa Ageda*) | Cântece tradiționale pe la case |
 | La fiecare doi ani | *Korrika* | Cursă populară în favoarea limbii basce |
-| August | *Aste Nagusia* | Săptămâna Mare din Bilbao |
+| August | *Aste Nagusia* | Marea săptămână festivă din Bilbao |
 | Local (fiecare sat) | *Herriko jaiak* | Sărbătorile satului |
 
 ## Vocabular despre sărbători
@@ -102,7 +102,7 @@ Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători 
 | Obicei | *ohitura* |
 | Foc de tabără | *sua* |
 | Artificii | *su artifizialak* |
-| Petrecere populară | *dantzaldia* |
+| Petrecere populară cu dans | *dantzaldia* |
 | Procesiune | *prozesioa* |
 | Concurs | *lehiaketa* |
 | Stegulețe | *banderatxoak* |
@@ -135,7 +135,7 @@ Comparația culturală se bazează pe aceste două cuvinte:
 | Înainte... acum... | *Lehen... orain...* |
 | Acum câțiva ani | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Înainte locuiam la fermă (caserío), acum locuim în oraș.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Înainte locuiam la fermă, acum locuim în oraș.
 >
 > *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Pe vremuri totul se făcea în bască; în ziua de azi, se fac multe și în spaniolă.
 
@@ -184,4 +184,4 @@ Structură utilă:
 | Este similar cu | *X (NOREN) antzekoa da* |
 | Este foarte diferit | *Oso ezberdina da* |
 
-> **Notă culturală:** sărbătorile basce sunt una dintre cele mai recurente teme de nivel A2 la examenele oficiale și în conversațiile reale. Compune o **descriere a propriei tale sărbători preferate** în cinci fraze: când, unde, ce se face, ce îți place și compar-o cu alta. Este un exercițiu integrativ perfect.
+> **Notă culturală:** sărbătorile basce sunt una dintre cele mai recurente teme de nivel A2 la examenele oficiale și în conversațiile reale. Compune o **descriere a propriei tale sărbători preferate** în cinci propoziții: când, unde, ce se face, ce îți place și compar-o cu alta. Este un exercițiu integrativ perfect.

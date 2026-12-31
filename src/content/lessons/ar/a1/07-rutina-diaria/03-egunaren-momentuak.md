@@ -149,7 +149,7 @@ exercises:
 | الساعة 8 صباحًا | **goizeko zortziak** |
 | الساعة 12 ظهرًا | **eguerdiko hamabiak** |
 | الساعة 5 بعد الظهر | **arratsaldeko bostak** |
-| الساعة 9 ليلاً | **gaueko bederatziak** |
+| الساعة 9 ليلًا | **gaueko bederatziak** |
 
 > *Goizeko zazpietan esnatzen naiz.* — أستيقظ في السابعة صباحًا.
 >
@@ -167,7 +167,7 @@ exercises:
 | *etzi* | بعد غد |
 | *orain* | الآن |
 | *gero* | لاحقًا، بعد ذلك |
-| *lehen* | قبل |
+| *lehen* | من قبل |
 
 > انتبه: كن حذرًا مع **bihar** (اليوم التالي، "غدًا") و **goiza** (الصباح، حتى الظهيرة). هما كلمتان مختلفتان، كما في العربية «غدًا» و«الصباح».
 
@@ -177,6 +177,6 @@ exercises:
 >
 > *Atzo arratsaldean zinemara joan ginen.* — أمس بعد الظهر ذهبنا إلى السينما.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — اليوم في العاشرة ليلاً سأتناول العشاء.
+> *Gaur gaueko hamarretan afalduko dut.* — اليوم في العاشرة ليلًا سأتناول العشاء.
 
 > **ملاحظة ثقافية:** تشتهر Euskal Herria بـ *iluntze* الخاص بها — وهو وقت الغروب الذي تخرج فيه مجموعات الأصدقاء للقيام بـ *poteo* (جولة من المشروبات الصغيرة). إنه ليس بعد الظهر ولا الليل: إنه وقت من اليوم له هويته الخاصة.

@@ -187,4 +187,4 @@ exercises:
 
 > *Lander auzo-elkarteko kidea da. Astean bi aldiz **bilerak** antolatzen ditu. Auzoko **jaiak** prestatzen dituzte, baita **boluntariotza-egitasmoak** ere: zaborrak biltzeko ekintzak, **birziklatzeari** buruzko hitzaldiak, eta abar. Berarentzat **garrantzitsua da auzoaren bizitza zaintzea**.*
 
-> **문화 노트:** *auzo-elkarteak*(주민 협회)는 바스크 지방(Euskal Herria)의 많은 마을에서 사회 생활의 핵심적인 부분입니다. 축제, 바스크어 워크숍, 등산, 환경 캠페인 등을 조직합니다. 참여하는 것은 실제 상황에서 언어를 연습할 수 있는 가장 좋은 방법 중 하나입니다.
+> **문화 노트:** *auzo-elkarteak*(주민 협회)는 바스크 지방(Euskal Herria)의 많은 마을에서 사회생활의 핵심적인 부분입니다. 축제, 바스크어 워크숍, 등산, 환경 캠페인 등을 조직합니다. 참여하는 것은 실제 상황에서 언어를 연습할 수 있는 가장 좋은 방법 중 하나입니다.

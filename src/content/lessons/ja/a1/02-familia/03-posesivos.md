@@ -79,7 +79,7 @@ exercises:
 
 学んだことを組み合わせて、あなたの家族について説明してみましょう：
 
-- *Nire aita Mattin da.* — 私の父はMattinです。
+- *Nire aita Mattin da.* — 私の父はマッティンです。
 - *Zure ama nongoa da?* — あなたのお母さんはどこの出身ですか？
 - *Bere arreba Donostiakoa da.* — 彼の姉妹はドノスティア出身です。
 - *Gure aitona-amonak Bilbon bizi dira.* — 私たちの祖父母はビルバオに住んでいます。

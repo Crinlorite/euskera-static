@@ -116,7 +116,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 河流 | *ibaia* |
-| 水库 / 水坝 | *urtegia* |
+| 水库 / 人工湖 | *urtegia* |
 | 瀑布 | *ur-jauzia* |
 | 大海 | *itsasoa* |
 | 海滩 | *hondartza* |
@@ -143,4 +143,4 @@ exercises:
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **注意：** *mendizaletasuna*（对登山的热爱）是纯粹的身份认同：每个村庄都有自己“专属”的山，山顶上还有一个信箱。*hamaiketakoa* 这个词——十一点的午餐——是许多人登山的真正原因。别太大声说出来。
+> **注意：** *mendizaletasuna*（对登山的热爱）是纯粹的身份认同：每个村庄都有自己“专属”的山，山顶上还有一个信箱。*hamaiketakoa* 这个词——十一点的茶点——是许多人登山的真正原因。别太大声说出来。

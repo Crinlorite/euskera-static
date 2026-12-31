@@ -134,7 +134,7 @@ La pregunta: ***Zertara** etorri zara?* (a què has vingut?) → *Laguntzera!* (
 | No — és un "per" | **-tzeko** | *Hau ikasteko da* |
 | Sí — vas/vens A | **-tzera** | *Ikastera noa* |
 
-> Compte: «vaig a comprar» (anar a comprar) NO és futur en basc — és moviment: *erostera noa*. El futur de veritat ja el tens: *erosiko dut*.
+> Compte: "vaig a comprar" (anar a comprar) NO és futur en basc — és moviment: *erostera noa*. El futur de veritat ja el tens: *erosiko dut*.
 
 ## Tot junt (i amb les temporals d'ahir)
 

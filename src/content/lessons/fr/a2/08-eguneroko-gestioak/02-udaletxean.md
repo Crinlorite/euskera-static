@@ -107,7 +107,7 @@ exercises:
     es: C'est gratuit
 ---
 
-Le boss final de la vie d'adulte : **la paperasse**. Respirez : avec dix mots bien choisis (*agiria, hitzordua, bete, epea…*) vous survivrez à n'importe quel guichet — en basque, en plus, avec le sourire du fonctionnaire en prime.
+Le boss final de la vie d'adulte : **la paperasse**. Respire : avec dix mots bien choisis (*agiria, hitzordua, bete, epea…*) tu survivras à n'importe quel guichet — en basque, en plus, avec le sourire du fonctionnaire en prime.
 
 ## Le vocabulaire de la paperasse
 
@@ -153,4 +153,4 @@ Le boss final de la vie d'adulte : **la paperasse**. Respirez : avec dix mots bi
 >
 > ***Nork sinatu behar du**?* — Qui doit signer ?
 
-> **Note :** *hitzordua* signifie littéralement « heure de la parole » (*hitza* + *ordua*) — le rendez-vous chez le médecin, à la mairie ou un rendez-vous galant : c'est le même mot. Le contexte (et votre expression) fait le reste. 😄
+> **Note :** *hitzordua* signifie littéralement « heure de la parole » (*hitza* + *ordua*) — le rendez-vous chez le médecin, à la mairie ou un rendez-vous galant : c'est le même mot. Le contexte (et ton expression) fait le reste. 😄

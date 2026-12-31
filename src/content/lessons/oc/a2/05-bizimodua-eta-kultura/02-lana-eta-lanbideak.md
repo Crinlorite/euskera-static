@@ -91,32 +91,32 @@ A1 cobrie es classiques (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 ahige
 |---|---|
 | Jornalista | *kazetaria* |
 | Programador/a | *programatzailea* |
-| Dessenhador/a | *diseinatzailea* |
-| Enginher/a | *ingeniaria* |
+| Dessenhaire/ira | *diseinatzailea* |
+| Engenhaire/ira | *ingeniaria* |
 | Arquitècte/a | *arkitektoa* |
 | Avocat/a | *abokatua* |
 | Notari/ària | *notarioa* |
 | Empresari/ària | *enpresaria* |
 | Comerciant | *merkataria* |
 | Conductor/a | *gidaria* |
-| Pompèr/a | *suhiltzailea* |
+| Pompièr/a | *suhiltzailea* |
 | Foncionari/ària | *funtzionarioa* |
 | Auxiliar | *laguntzailea* |
 | Venedor/a | *saltzailea* |
-| Palèta | *igeltseroa* |
+| Paleta | *igeltseroa* |
 | Hontanèr/a | *iturgina* |
 | Electricista | *elektrikaria* |
 
 > **Conselh:** fòrça professions acaben en **-le**, **-tzaile** o **-ari**: *saltzaile, irakasle, gidari, sukaldari, kazetari*. Son sufixes productius.
 
-## Eth sufix -**dun** ("que a/pòrte")
+## Eth sufixe -**dun** ("qu'a/pòrte")
 
-Recòrda aguest sufix d'A1 — productiu en mestièrs:
+Recòrda aguest sufixe d'A1 — productiu en mestièrs:
 
 | Aranés | Basc |
 |---|---|
 | Parlant de basc | *euskalduna* |
-| Campion (que a era txapela) | *txapelduna* |
+| Campion (qu'a era txapela) | *txapelduna* |
 | Camionèr | *kamioiduna* |
 
 ## Parlar deth trabalh
@@ -128,15 +128,15 @@ Recòrda aguest sufix d'A1 — productiu en mestièrs:
 | Sò autonòm/a | *Autonomoa naiz* |
 | Sò ath caumatge | *Langabezian nago* |
 | Sò de baisha | *Bajan nago* |
-| Èi un contracte indefinit | *Kontratu mugagabea daukat* |
-| Èi un contracte temporau | *Kontratu mugatua daukat* |
+| È un contracte indefinit | *Kontratu mugagabea daukat* |
+| È un contracte temporau | *Kontratu mugatua daukat* |
 | Trabalhi a torns | *Txandaka egiten dut lan* |
 
 ## Jornada e orari
 
 | Aranés | Basc |
 |---|---|
-| Jornada completa | *Lanaldi osoa* |
+| Jornada complèta | *Lanaldi osoa* |
 | Mieja jornada | *Lanaldi erdia* |
 | Ora extra | *Aparteko ordua* |
 | Trabalhar de 9 a 5 | *Bederatzietatik bostetara lan egin* |
@@ -150,7 +150,7 @@ Passi tipics e vocabulari:
 
 | Aranés | Basc |
 |---|---|
-| Aufèrta de trabalh | *lan-eskaintza* |
+| Ofèrta de trabalh | *lan-eskaintza* |
 | Curriculum / CV | *curriculuma* |
 | Letra de presentacion | *aurkezpen-gutuna* |
 | Entrevista de trabalh | *lan-elkarrizketa* |
@@ -169,7 +169,7 @@ Passi tipics e vocabulari:
 | Quina experiéncia as? | *Zer esperientzia daukazu?* |
 | Parli basc, castelhan e anglés | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
 | Sò disponible a compdar de junh | *Ekainetik aurrera lanean hasteko moduan nago* |
-| Quin **sòlde** vòs? | *Zer **soldata** nahi duzu?* |
+| Quin **sòu** vòs? | *Zer **soldata** nahi duzu?* |
 
 ## Oracions de relatiu damb -**(e)n**
 
@@ -179,17 +179,17 @@ Entà descríuer eth tòn trabalh en tèrmes mès complèxes, te conven usar era
 
 | Aranés | Basc |
 |---|---|
-| Eth trabalh qu'èi | *Daukadan lana* |
+| Eth trabalh qu'è | *Daukadan lana* |
 | Era empresa a on trabalhi | *Lan egiten dudan enpresa* |
 | Es companhs que coneishi | *Ezagutzen ditudan lankideak* |
-| Eth sòlde que guenhi | *Jasotzen dudan soldata* |
-| Eth cors que hèi | *Egin nuen ikastaroa* |
+| Eth sòu que guanhi | *Jasotzen dudan soldata* |
+| Eth cors que hí | *Egin nuen ikastaroa* |
 
-> **Com se forme:** vèrb en present o passat + sufix **-(e)n** + substantiu.
+> **Com se forme:** vèrb en present o passat + sufixe **-(e)n** + substantiu.
 >
 > *dut → dudan*, *du → duen*, *zen → zen*, *zuen → zuen* (quan ja acabe en -n, non s'ahig cap causa extra).
 
-> Ei un recors clau entà A2 qu'apareish ena unitat 5 damb diuèrsi usatges: ena entrevista (*duzun esperientzia*) e en presentacions (*ezagutzen dudan jendea*). En B1 s'aprofondís.
+> Ei un recors clau entà A2 qu'apareish ena unitat 5 damb diuèrsi usatges: ena entrevista (*duzun esperientzia*) e en presentacions (*ezagutzen dudan jendea*). En B1 s'aprigondís.
 
 ## Mini-dialòg: lan-elkarrizketa
 
@@ -205,4 +205,4 @@ Entà descríuer eth tòn trabalh en tèrmes mès complèxes, te conven usar era
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Nòta culturau:** en Euskal Herria fòrça aufèrtes de trabalh public (Osakidetza, Eusko Jaurlaritza, ajuntaments) puntúen era coneishença deth basc damb un sistèma de **"perfius"** (PL1, PL2, PL3, PL4). Apréner basc non ei sonque culturau: entà fòrça lòcs de trabalh publics ei competitiu.
+> **Nòta culturau:** en Euskal Herria fòrça ofèrtes de trabalh public (Osakidetza, Eusko Jaurlaritza, ajuntaments) puntúen era coneishença deth basc damb un sistèma de **"perfius"** (PL1, PL2, PL3, PL4). Apréner basc non ei sonque culturau: entà fòrça lòcs de trabalh publics ei competitiu.

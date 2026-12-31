@@ -83,7 +83,7 @@ exercises:
     es: enseñómo
 ---
 
-El **NOR-NORI-NORK** ye'l verbu de **tres argumentos**: daquién (NORK) fai daqué (NOR) **a daquién** (NORI). N'asturianu correspuende a les construcciones con pronome doble — *dóitelo*, *díxi-ylo*, *enseñómo*.
+El **NOR-NORI-NORK** ye'l verbu de **tres argumentos**: daquién (NORK) fai daqué (NOR) **a daquién** (NORI). N'asturianu correspuende a les construcciones con pronome doble — *dóitelo*, *díxi-ylo*, *enseñómelo*.
 
 Ye'l verbu más complexu del eusquera, pero n'A2 abasta con que domines los **patrones más usaos**.
 
@@ -94,7 +94,7 @@ Ye'l verbu más complexu del eusquera, pero n'A2 abasta con que domines los **pa
 L'auxiliar tien tres marques internes:
 
 - **d-** al principiu (presente).
-- **-i-** central (ye'l "raigañu" del NOR-NORI-NORK).
+- **-i-** central (ye la "raíz" del NOR-NORI-NORK).
 - **-NORI-** como infixu (a quién).
 - **-NORK** a la fin (quién fai).
 
@@ -113,7 +113,7 @@ Tabla con NOR singular ("lo"). Files = a quién (NORI), columnes = quién fai (N
 
 > **Nun memorices tola tabla** de güelpe. P'A2 céntrate primero en cuatro caxelles: **dizut, diot, dit, dio**. Con eses cuatro y les sos derivaes (digu, dizu, didate, diote) fales el 80% del tiempu.
 
-## Patrón mnemónicu: les tres lletres
+## Patrón mnemotéunicu: les tres lletres
 
 Llei les formes siguiendo esti orde internu:
 
@@ -144,11 +144,11 @@ Si l'oxetu ye **plural** ("los"), la forma camuda. P'A2 convién reconocer la pa
 
 ## Y, claro, la **NORK** lleva -k
 
-El suxetu de NOR-NORI-NORK ye ergativu (igual que en NOR-NORK):
+El suxetu de NOR-NORI-NORK ye ergativu (igual qu'en NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander dio-y un regalu a Ainara.
 >
-> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — El güelu cuntó-y una hestoria al fíu.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — El güelu cuntó-y una historia al fíu.
 
 ## Verbos típicos NOR-NORI-NORK
 

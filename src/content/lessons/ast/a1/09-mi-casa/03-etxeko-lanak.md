@@ -102,14 +102,14 @@ Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (
 | Tender la ropa | *arropa zabaldu* |
 | Planchar la ropa | *arropa lisatu* |
 | Llimpiar el bañu | *komuna garbitu* |
-| Sacar la basoria | *zaborra atera* |
+| Sacar la basura | *zaborra atera* |
 | Preparar la comida | *bazkaria prestatu* |
 | Facer la compra | *erosketak egin* |
 | Pasiar al perru | *txakurra paseatu* |
 
 ## De la forma de diccionariu al presente habitual
 
-Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` o `-ten` (la que viste na unidá 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que yá conoces de *ukan*):
+Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cambia a la forma con `-tzen` o `-ten` (la que visti na unidá 7) + l'auxiliar **dut/ditut, duzu/dituzu, du/ditu…** (que yá conoces de *ukan*):
 
 | Persona | Exemplu | Asturianu |
 |---|---|---|
@@ -122,7 +122,7 @@ Cuando una aición se repite davezu (tolos díes, cada selmana…), el verbu cam
 
 ## Frecuencia
 
-Pa dicir cada cuántu faes una xera:
+Pa dicir cada cuánto faes una xera:
 
 - **egunero** — tolos díes
 - **astean behin** — una vez per selmana

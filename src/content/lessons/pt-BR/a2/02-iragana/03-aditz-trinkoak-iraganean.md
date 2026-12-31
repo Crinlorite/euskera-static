@@ -162,7 +162,7 @@ Para os seis verbos sintéticos principais, o passado na 1ª e 3ª pessoa fica a
 
 ## Verbos sintéticos NOR-NORK: *neukan*, *nekien*
 
-Lembramos destes dois da lição anterior porque também pertencem à família *trinkoak*:
+Lembramos estes dois da lição anterior porque também pertencem à família *trinkoak*:
 
 > *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz tinha uma bicicleta vermelha.
 >
@@ -170,7 +170,7 @@ Lembramos destes dois da lição anterior porque também pertencem à família *
 
 Outros verbos sintéticos NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) aparecem com menos frequência no dia a dia do nível A2; basta reconhecê-los.
 
-## Mini-texto
+## Minitexto
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 

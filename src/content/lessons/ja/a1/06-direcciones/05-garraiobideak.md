@@ -132,7 +132,7 @@ exercises:
 
 ## ミニ会話
 
-> — *Aupa! Bihar Bilbora **noa**.* — やあ！明日ビルバオへ行きます。
+> — *Aupa! Bihar Bilbora **noa**.* — やあ！明日ビルバオへ行くよ。
 >
 > — *Eta **nola** zoaz?* — それで、どうやって行くの？
 >
@@ -152,4 +152,4 @@ exercises:
 | **Nondik?** | -tik | どこから？ | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | どうやって？ / 何で？ | *Tren**ez** noa.* |
 
-> **ヒント：** この3つの接尾辞を組み合わせると、ほとんどの移動に関する文を作ることができます。例えば、*Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — 「私たちはビルバオからドノスティアへ、友人を訪ねるためにバスで行きます。」この3つの接尾辞と、*joan* と *etorri* の総合形をマスターすれば、日々のあらゆる移動について話すことができるようになります。
+> **ヒント：** この3つの接尾辞を組み合わせると、ほとんどの移動に関する文を作ることができます。例えば、*Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — 「私たちはビルバオからドノスティアへ、友人を訪ねるためにバスで行きます。」この3つの接尾辞と、*joan* と *etorri* の統合形をマスターすれば、日々のあらゆる移動について話すことができるようになります。

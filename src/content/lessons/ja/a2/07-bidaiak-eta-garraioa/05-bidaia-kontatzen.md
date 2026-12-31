@@ -111,7 +111,7 @@ exercises:
 
 > *Iaz, uztailean, **Siziliara joan ginen** lagun batzuekin. Hamar egun **egon ginen**. Herri txiki batean **lo egin genuen**, itsaso ondoan. Egunero hondartzara **jaisten ginen** eta arratsaldeetan herriak **bisitatzen genituen**. Egun batean **galdu egin ginen** mendian — bi ordu bide okerretik! — baina paisaia **ikusgarria zen**. Bertako janaria **probatu genuen**: goxo-goxoa. **Oso ondo pasatu genuen**; benetan **merezi izan zuen**.*
 
-もう使いこなせているはずの、時制の組み合わせに注目してください：*joan ginen* (一点の過去) + *jaisten ginen* (旅行中の習慣) + *zen* (描写)。
+もう使いこなせているはずの、時制の組み合わせに注目してください：*joan ginen* (完了過去) + *jaisten ginen* (旅行中の習慣) + *zen* (描写)。
 
 ## 結論で使えるフレーズ
 

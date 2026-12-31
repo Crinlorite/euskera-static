@@ -121,7 +121,7 @@ Você já sabia comprar desde o A1. Esta lição é o **nível 2 de loja**: expe
 | Vocês me devolvem o dinheiro? | *Dirua itzuliko didazue?* |
 | O cupom fiscal | *tiketa* |
 | Tem um defeito | *Akats bat dauka* |
-| Está sem usar | *Erabili gabe dago* |
+| Está sem uso | *Erabili gabe dago* |
 | O prazo de devolução | *Itzultzeko epea* |
 
 > *— Egun on. Jertse hau **itzuli nahi nuke**. **Akats bat dauka** hemen, ikusten?*
@@ -138,7 +138,7 @@ Repare no NOR-NORI-NORK encadeado: *itzuliko didazue* (vocês me devolverão), *
 
 ## Liquidações e preços (revisão com um toque especial)
 
-> ***Merkealdia** dago: dena **% 50ean**!* — Tem liquidação: tudo com 50%!
+> ***Merkealdia** dago: dena **% 50ean**!* — Tem liquidação: tudo com 50% de desconto!
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Com o desconto, só 19,95 €.
 >

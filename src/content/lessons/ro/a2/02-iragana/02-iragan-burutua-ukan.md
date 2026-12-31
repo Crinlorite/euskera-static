@@ -181,7 +181,7 @@ Două verbe foarte frecvente păstrează forma **sintetică** la trecut, la fel 
 >
 > *Ez genituen sarrerak erosi.* — Nu am cumpărat biletele.
 
-> Când obiectul unei fraze negative este nedefinit, de obicei apare la partitiv (**-ik** după consoană, **-rik** după vocală): *filmik*, *ogirik*. *Ezer* („nimic”) nu primește sufix: este un pronume propriu negațiilor și întrebărilor. Este același partitiv pe care l-ai văzut la A1.
+> Când complementul unei propoziții negative este nedefinit, de obicei apare la partitiv (**-ik** după consoană, **-rik** după vocală): *filmik*, *ogirik*. *Ezer* („nimic”) nu primește sufix: este un pronume propriu negațiilor și întrebărilor. Este același partitiv pe care l-ai văzut la A1.
 
 ## Mini-narațiune
 

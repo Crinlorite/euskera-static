@@ -92,19 +92,19 @@ exercises:
     es: partejar
 ---
 
-Deth papèr ath pixèl: era leccion de **tecnologia quotidiana**. Vocabulari que hès servir cent còps ath dia — ara en basc, que, ath delà, a paraules transparentes e ben bastides (*pasahitza* = paraula de pas; *sakelakoa* = "eth de boishaca").
+Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que hès servir cent còps ath dia — ara en basc, que, ath delà, a paraules transparentes e ben bastides (*pasahitza* = paraula de pas; *sakelakoa* = "eth de pòcha").
 
 ## Es aparelhs
 
 | Aranés | Basc |
 |---|---|
-| Er ordinator | *ordenagailua* |
-| Er (ordinator) portatiu | *eramangarria* |
+| Er ordenador | *ordenagailua* |
+| Er (ordenador) portatiu | *eramangarria* |
 | Eth mobil | *mugikorra / sakelakoa* |
 | Era tauleta | *tableta* |
-| Er ecran | *pantaila* |
-| Eth clavièr | *teklatua* |
-| Era arrat | *sagua* (òc, er animau!) |
+| Era pantalha | *pantaila* |
+| Eth teclat | *teklatua* |
+| Er arrat | *sagua* (òc, er animau!) |
 | Es auriculars | *entzungailuak* |
 
 ## Eth hilat e es compdes
@@ -129,20 +129,20 @@ Deth papèr ath pixèl: era leccion de **tecnologia quotidiana**. Vocabulari que
 
 | Aranés | Basc |
 |---|---|
-| Alugar / atudar | *piztu / itzali* |
-| Telecargar / baishar | *deskargatu / jaitsi* |
+| Alugar / amortar | *piztu / itzali* |
+| Descargar / baishar | *deskargatu / jaitsi* |
 | Installar | *instalatu* |
 | Sauvar | *gorde* |
 | Esfaçar | *ezabatu* |
-| Trameter / compartir | *bidali / partekatu* |
+| Enviar / compartir | *bidali / partekatu* |
 | Cercar (en hilat) | *bilatu* |
 | Foncionar / anar | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Er ordinator non va ben; atuda-lo e aluga-lo — era solucion de tostemp.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Er ordenador non va ben; amorta-lo e aluga-lo — era solucion de tostemp.
 >
 > *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — As sauvat es fòtos? Non esfaces arren!
 >
-> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Telecargues era aplicacion, crees eth compde e prèst.
+> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Descargues era aplicacion, crees eth compde e prèst.
 
 ## Dialòg: supòrt tecnic familhar
 

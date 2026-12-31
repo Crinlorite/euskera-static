@@ -86,30 +86,30 @@ exercises:
     es: Repetís, per favor
 ---
 
-Er **imperatiu** (*agintera*) servís entà dar instruccions, hèr demanes e dar conselhs. En basc ei **plan mès simple que non sembla**: era forma mès utilizada coincidís quasi tostemp damb eth **participi** deth vèrb.
+Er **imperatiu** (*agintera*) servís entà dar instruccions, hèr demanes e dar conselhs. En basc ei **plan mès simple que non semble**: era forma mès utilizada coincidís quasi tostemp damb eth **participi** deth vèrb.
 
-## Era règla basica: utilize eth participi
+## Era règla basica: utiliza eth participi
 
-Entà fòrça òrdes quotidianes, eth vèrb apareish ena sua forma de participi sense auxiliar:
+Entà fòrça ordes quotidians, eth vèrb apareish ena sua forma de participi sense auxiliar:
 
 | Aranés | Basc |
 |---|---|
 | Pren | *Hartu* |
 | Sei-te | *Eseri* |
-| Lèva-te | *Jaiki* |
+| Lhèua-te | *Jaiki* |
 | Escriu | *Idatzi* |
-| Lig | *Irakurri* |
+| Lieg | *Irakurri* |
 | Escota | *Entzun* |
 | Repetís | *Errepikatu* |
 | Espèra | *Itxoin* |
 | Barra era pòrta | *Itxi atea* |
-| Deurís era fenèstra | *Ireki leihoa* |
+| Daurís era hièstra | *Ireki leihoa* |
 
 > Aguesta ei era **forma mès utilizada** en aula, ena carrèra e en instruccions escrites. Servís tant entà *zu* coma entà *zuek*.
 
 ## Formes sintetiques (trinkoak): *zatoz*, *zoaz*
 
-Quauqui vèrbs plan frequents an formes sintetiques especifiques entar imperatiu. Aguestes son es que conven memorizar:
+Quauqui vèrbs plan freqüents an formes sintetiques especifiques entar imperatiu. Aguestes son es que conven memorizar:
 
 | Vèrb | Tu (zu) | Vosati (zuek) |
 |---|---|---|
@@ -124,37 +124,37 @@ Quauqui vèrbs plan frequents an formes sintetiques especifiques entar imperatiu
 
 ## Imperatiu NOR-NORI-NORK: *emadazu*, *esadazu*
 
-Quan das un òrde damb doble objècte ("dona-me açò", "ditz-li aquerò"), eth basc a formes compactes plan utiles:
+Quan das un orde damb doble objècte ("da-me açò", "ditz-li aquerò"), eth basc a formes compactes plan utiles:
 
 | Aranés | Basc |
 |---|---|
-| Dona-me | *Emadazu* / *Eman iezadazu* |
+| Da-me | *Emadazu* / *Eman iezadazu* |
 | Ditz-me | *Esadazu* / *Esan iezadazu* |
-| Dona-li | *Emaiozu* / *Eman iezaiozu* |
+| Da-li | *Emaiozu* / *Eman iezaiozu* |
 | Ditz-li | *Esaiozu* / *Esan iezaiozu* |
-| Dona-mos | *Emaguzu* |
-| Donatz-me | *Emadazue* |
+| Da-mos | *Emaguzu* |
+| Datz-me | *Emadazue* |
 
-Aguestes formes son longues d'apréner; en A2 ne i a pro damb **emadazu / esadazu / emaiozu / esaiozu** e enténer que vien deth vèrb *eman* / *esan*.
+Aguestes formes son longues d'apréner; en A2 n'i a pro damb **emadazu / esadazu / emaiozu / esaiozu** e enténer que vien deth vèrb *eman* / *esan*.
 
-## "Per favor" e suavizadors
+## "Se vos platz" e suavizadors
 
-Er imperatiu en basc **non sone brusc** s'ahig bèra paraula de cortesia:
+Er imperatiu en basc **non sone brusc** s'ahiges bèra paraula de cortesia:
 
-- *Mesedez* — per favor
-- *Ahal baduzu* — se pòdes
+- *Mesedez* — se vos platz
+- *Ahal baduzu* — se pòs
 - *Faborez* (varianta colloquiau)
 - *Eskerrik asko aldez aurretik* — gràcies per auançat
 
 > *Emadazu ogia, **mesedez**.*
 > *Itxoin pixka bat, **ahal baduzu**.*
 
-## Instruccions (recèptes, anóncis, aula)
+## Instruccions (recèptes, anóncies, aula)
 
 Er imperatiu ei era forma estandard en:
 
 - **Recèptes:** *Moztu tipula. Bota olioa zartaginera. Frijitu bost minutuz.*
-- **Cartèls:** *Itxi atea. Ez ukitu. Erabili maskara.*
+- **Cartèus:** *Itxi atea. Ez ukitu. Erabili maskara.*
 - **Aula:** *Ireki liburua. Idatzi koadernoan. Errepikatu nirekin.*
 - **Mètge:** *Hartu pilula bat. Edan ur asko. Hartu atseden.*
 
@@ -164,4 +164,4 @@ Er imperatiu ei era forma estandard en:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tantes viatges damb perifrasis ("poderies..."). Acompanhar er òrde damb *mesedez* o damb un sorríder sòl èster pro. Se vòs quauquarren de mès cortés, demande en futur: *emango didazu...?* / *emango al didazu...?* (me das...?, me daràs...?).
+> **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tanti viatges damb perifrasis ("poderies..."). Acompanhar er orde damb *mesedez* o damb un arridolet sòl èster pro. Se vòs quauquarren de mès cortés, demana en futur: *emango didazu...?* / *emango al didazu...?* (me das...?, me daràs...?).

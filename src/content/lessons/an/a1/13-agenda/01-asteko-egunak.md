@@ -94,7 +94,7 @@ exercises:
     es: domingo
 ---
 
-Antes de charrar de plans y achenda, repasamos os días d'a semana y aprendemos a asociar-los con as actividatz cutianas.
+Antis de charrar de plans y achenda, repasamos os días d'a semana y aprendemos a asociar-los con as actividaz cutianas.
 
 ## Os siet días
 
@@ -108,7 +108,7 @@ Antes de charrar de plans y achenda, repasamos os días d'a semana y aprendemos 
 | *larunbata* | sabado | larun + bata |
 | *igandea* | domingo | día festivo historico |
 
-> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o principio d'os días laborals. *Astelehen-, astearte-, asteazken-* cuasi contan en voz alta o principio, metat y final d'a semana.
+> **Pista pa memorizar:** a parola **aste** (semana) amaneixe a o prencipio d'os días laborals. *Astelehen-, astearte-, asteazken-* cuasi contan en voz alta o prencipio, metat y final d'a semana.
 
 ## Decir "o luns" — sufixo `-(e)an`
 
@@ -149,7 +149,7 @@ Pa frecuencia regular:
 
 ## Asteburua — a fin de semana
 
-`Asteburua` (fin de semana) ye una parola muit útil:
+`Asteburua` (fin de semana) ye una parola muito útil:
 
 - *Asteburuan zer egingo duzu?* — Qué vas a fer a fin de semana?
 - *Asteburu honetan mendira joango naiz.* — Ista fin de semana iré a o mont.

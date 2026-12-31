@@ -84,7 +84,7 @@ Warianty:
 
 ## Częstotliwość z -**ero** / -**ro**
 
-Aby wskazać „co + jednostka czasu”, język baskijski dodaje do rzeczownika czasu przyrostek **-ero** (**-ro**, jeśli kończy się na *-a*, *-e* lub *-i*). Gdy stoi przed nim liczba, przyrostka się nie używa: mówi się *X orduan behin* ("raz na X godzin"):
+Aby wskazać „co + jednostka czasu”, język baskijski dodaje do rzeczownika czasu przyrostek **-ero** (**-ro**, jeśli kończy się na *-a*, *-e* lub *-i*). Gdy stoi przed nim liczba, przyrostka się nie używa: mówi się *X orduan behin* („raz na X godzin”):
 
 | Polski | Baskijski |
 |---|---|

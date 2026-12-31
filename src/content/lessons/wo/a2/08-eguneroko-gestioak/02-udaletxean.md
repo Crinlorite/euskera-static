@@ -129,7 +129,7 @@ Kilifa bu mujj bu dund bu mag: **kayit yi**. Noppilu: ak fukki baat yu tànn bu 
 
 > ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — War nañu laaj randewu bu njëkk, ci web bi walla ci telefon.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Am naa randewu ngir téy, ci fukk ak benn waxtu, ngir lisiitu dëkk.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Am naa randewu ngir tey, ci fukk ak benn waxtu, ngir lisiitu dëkk.
 
 ## Ci gise bi
 

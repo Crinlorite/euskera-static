@@ -60,26 +60,26 @@ exercises:
   - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Es nòsti pairins viuen en Bilbao' }
 ---
 
-Es possessius en basc se plaçen **dauant deth substantiu**, com en aranés. Non cambien de forma segon eth genre der objecte possedit (non i a "mèn/mia", sonque *nire*).
+Es possessius en basc se placen **deuant deth substantiu**, coma en aranés. Non càmbien de forma segontes eth genre der objècte possedit (non i a "mèn/mia", sonque *nire*).
 
-## Taula completa
+## Taula complèta
 
 | Persona | Possessiu | Exemple | Aranés |
 |---|---|---|---|
-| ni | **nire** | nire ama | era mia maire |
+| ni | **nire** | nire ama | era mia mair |
 | zu | **zure** | zure aita | eth tòn pair |
-| hura | **bere** | bere arreba | era sua sòr (d'eth) |
+| hura | **bere** | bere arreba | era sua fraia (d'eth) |
 | gu | **gure** | gure etxea | era nòsta casa |
 | zuek | **zuen** | zuen lagunak | es vòsti amics |
-| haiek | **beren** | beren autoa | era sua veitura (d'eri) |
+| haiek | **beren** | beren autoa | eth sòn coche (d'eri) |
 
-> Coma en aranés («era mia casa»), eth substantiu **conserve er article `-a`** encara que pòrte un possessiu: *gure etxea* (era nòsta casa), *zuen lagunak* (es vòsti amics), *beren autoa* (era sua veitura). En paraules que ja acaben en `-a` (coma *ama* o *arreba*) er article non se ved: *nire ama*.
+> Coma en aranés ("era mia casa"), eth substantiu **consèrve er article `-a`** encara que pòrte un possessiu: *gure etxea* (era nòsta casa), *zuen lagunak* (es vòsti amics), *beren autoa* (eth sòn coche). En paraules que ja acaben en `-a` (coma *ama* o *arreba*) er article non se ve: *nire ama*.
 
 ## Familha + possessius
 
-Combina çò qu'as aprés entà descríuer era tua familha:
+Combina çò qu'as aprenut entà descríuer era tua familha:
 
 - *Nire aita Mattin da.* — Eth mèn pair ei Mattin.
-- *Zure ama nongoa da?* — D'on ei era tua maire?
-- *Bere arreba Donostiakoa da.* — Era sua sòr ei de Donostia.
+- *Zure ama nongoa da?* — D'on ei era tua mair?
+- *Bere arreba Donostiakoa da.* — Era sua fraia ei de Donostia.
 - *Gure aitona-amonak Bilbon bizi dira.* — Es nòsti pairins viuen en Bilbao.

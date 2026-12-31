@@ -105,7 +105,7 @@ exercises:
     es: A la cena convido yo
 ---
 
-Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **convidar, proponer planes, quedar y responder** — que sí, que non, que otru día. Esta lleición ye puru músculu conversacional.
+Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **convidar, proponer planes, quedar y responder** — que sí, que non, qu'otru día. Esta lleición ye puru músculu conversacional.
 
 ## Convidar y proponer
 
@@ -133,7 +133,7 @@ Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **co
 
 ## Aceptar
 
-> ***Ondo iruditzen zait!*** — ¡Paréceme bien!
+> ***Ondo iruditzen zait!*** — ¡Paezme bien!
 >
 > ***Primeran!*** — ¡Xenial!
 >
@@ -149,7 +149,7 @@ Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **co
 
 > *Eskerrik asko, baina **beste plan bat daukat**.* — Gracies, pero tengo otru plan.
 
-> **Nota cultural:** n'Euskal Herria'l plan social por escelencia ye'l ***poteo*** (*poteoa*): dir de chigre en chigre tomando *potes* cola cuadrilla. Si te dicen *«Poteoa egingo dugu?»*, yá sabes aceptar: *Primeran!*
+> **Nota cultural:** n'Euskal Herria'l plan social por escelencia ye'l ***poteo*** (*poteoa*): dir de chigre en chigre tomando *potes* cola cuadriella. Si te dicen *«Poteoa egingo dugu?»*, yá sabes aceptar: *Primeran!*
 
 ## Diálogu completu
 

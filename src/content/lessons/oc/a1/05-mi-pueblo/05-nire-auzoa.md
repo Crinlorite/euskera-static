@@ -106,9 +106,9 @@ exercises:
     es: ua ciutat grana
 ---
 
-Aguesta leccion amasse tot çò dera unitat: vocabulari de lòcs, locatiu `-(e)an`, posicions espaciaus (*aurrean*, *ondoan*…), e era distincion **existir / èster plaçat** (*badago* / *dago*). Quan acabes, poderàs descríuer eth tòn quartièr o pòble damb frases reaus.
+Aguesta leçon amasse tot çò dera unitat: vocabulari de lòcs, locatiu `-(e)an`, posicions espaciaus (*aurrean*, *ondoan*…), e era distincion **existir / èster plaçat** (*badago* / *dago*). Quan acabes, poderàs descríuer eth tòn quartièr o pòble damb frases reaus.
 
-## Er esquema d'ua descripcion
+## Er esquèma d'ua descripcion
 
 Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 
@@ -125,16 +125,16 @@ Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 | *txiki* | petit |
 | *ertain* | mejan |
 | *polit* | polit |
-| *itsusi* | lèd |
+| *itsusi* | lèg |
 | *zahar* | vielh |
-| *berri* | nòu |
+| *berri* | nau |
 | *lasai* | tranquil |
 | *jendetsu* | damb fòrça gent |
-| *moderno* | modèrne |
+| *moderno* | modèrn |
 | *erdigunean* | en centre |
 | *kanpoaldean* | as dehòres |
 
-> Recòrda: es adjectius en basc van **darrèr deth substantiu** e se les hig er article `-a`. *Auzo + handi + a* → *auzo handia* ("eth quartièr gran"); *auzo + txiki + a* → *auzo txikia*.
+> Recòrda: es adjectius en basc van **darrèr deth substantiu** e se les ahig er article `-a`. *Auzo + handi + a* → *auzo handia* ("eth quartièr gran"); *auzo + txiki + a* → *auzo txikia*.
 
 ## Combinar-ac tot: exemple modèl
 
@@ -142,7 +142,7 @@ Ua descripcion tipica de quartièr o pòble seguís aguest orde:
 
 Traduccion liura:
 
-> Vivi en Pamplona, en quartièr de Txantrea. Eth quartièr non ei fòrça gran, mès ei tranquil e polit. En quartièr i a un petit supermercat, dues tavèrnes e un forn de pan. Era escòla ei ath costat dera plaça, e era bibliotèca darrèr dera escòla. Eth parc ei gran, e fòrça bon entàs mainatges. En quartièr non i a cap de cinèma, mès açò non ei un problèma: eth cinèma ei en centre, e ei apròp. Mèn ostau ei en dusau solèr, en ua carrèra tranquilla.
+> Viui en Pampalona, en quartièr de Txantrea. Eth quartièr non ei fòrça gran, mès ei tranquil e polit. En quartièr i a un petit supermercat, dus bars e un horn de pan. Era escòla ei ath costat dera plaça, e era bibliotèca darrèr dera escòla. Eth parc ei gran, e fòrça bon entàs mainatges. En quartièr non i a cap de cinèma, mès aquerò non ei un problèma: eth cinèma ei en centre, e ei apròp. Eth mèn ostau ei en dusau solèr, en ua carrèra tranquilla.
 
 ## Qüestions que te haràn
 
@@ -158,10 +158,10 @@ Traduccion liura:
 
 Imagina qu'eth tòn companh/a non coneish eth tòn quartièr. Descriu:
 
-1. Com se nòme e a on ei.
-2. S'ei gran o petit, antic o modèrne.
+1. Com se ditz e a on ei.
+2. S'ei gran o petit, antic o modèrn.
 3. Quini tres lòcs **i a** (damb *badago / badaude*).
 4. Quines tres causes **non i a** (damb *ez dago … rik*).
 5. A on ei eth tòn ostau concretament (carrèra, solèr, ath costat de qué).
 
-> **Nòta culturau:** fòrça quartièrs e pòbles bascs an coma referéncia eth **frontoia** (fronton) e era **eliza** (glèisa), normaument un ath costat der aute e apròp dera plaça principau. S'eth tòn quartièr a plaça, fronton o glèisa, ei era melhor referéncia entà orientar a bèth un.
+> **Nòta culturau:** fòrça quartièrs e pòbles bascs an coma referéncia eth **frontoia** (fronton) e era **eliza** (glèisa), normaument un ath costat der aute e apròp dera plaça principau. S'eth tòn quartièr a plaça, fronton o glèisa, ei era milhor referéncia entà orientar a bèth un.

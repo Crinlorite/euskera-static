@@ -91,7 +91,7 @@ exercises:
 
 Cette leçon intègre deux blocs A2 très productifs :
 
-1. **Sentiments** et états d'âme (tu connais les bases du niveau A1 ; ici, tu approfondis).
+1. **Sentiments** et états d'âme (tu connais les bases depuis le niveau A1 ; ici, tu approfondis).
 2. **Connecteurs discursifs** pour argumenter et nuancer : *gainera, hala ere, beraz, alde batetik...*
 
 Avec cela, tu termines l'unité et obtiens des outils pour formuler des opinions plus élaborées.
@@ -112,7 +112,7 @@ La plupart des sentiments passagers se construisent avec *egon* + adjectif ou ad
 | Honteux | *Lotsatuta nago* |
 | Amoureux | *Maitemindurik nago* |
 
-> C'est le même modèle que pour le A1 (*pozik, triste, lasai*) élargi avec *aspertuta, nekatuta, lotsatuta, maitemindurik*.
+> C'est le même modèle que pour le niveau A1 (*pozik, triste, lasai*) élargi avec *aspertuta, nekatuta, lotsatuta, maitemindurik*.
 
 ## Sentiments avec *izan* : *beldur naiz*
 
@@ -236,7 +236,7 @@ Ce sont des constructions qui apparaissent dans n'importe quel examen A2 :
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 
-## Astuce pour le A2 : le "squelette d'opinion"
+## Astuce pour le niveau A2 : le "squelette d'opinion"
 
 Quand on te demande de donner ton opinion au niveau A2, suis ce modèle :
 
@@ -252,4 +252,4 @@ Quand on te demande de donner ton opinion au niveau A2, suis ce modèle :
 
 Avec ça, tu construis un paragraphe complet de niveau A2.
 
-> **Note culturelle :** de nombreux textes officiels de niveau A2 (lettre à l'éditeur, forum, rédaction d'examen) demandent cette structure argumentative. Entraîne-toi avec des sujets quotidiens : le sport, la nourriture, les réseaux sociaux, le travail, les fêtes de village.
+> **Note culturelle :** de nombreux textes officiels de niveau A2 (courrier des lecteurs, forum, rédaction d'examen) demandent cette structure argumentative. Entraîne-toi avec des sujets quotidiens : le sport, la nourriture, les réseaux sociaux, le travail, les fêtes de village.

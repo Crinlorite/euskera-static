@@ -97,7 +97,7 @@ exercises:
     es: どうぞ召し上がれ！
 ---
 
-これで全てのピースが揃いました。レストランの種類、メニュー、注文、支払い。これらを友達との夕食で統合してみましょう。約束を決め、注文し、夜を締めくくります。
+これですべてのピースが揃いました。レストランの種類、メニュー、注文、支払い。これらを友達との夕食で統合してみましょう。約束を決め、注文し、夜を締めくくります。
 
 ## 1. 夕食の約束をする
 
@@ -185,11 +185,11 @@ exercises:
 ## ビジュアルサマリー
 
 ```
-1. 約束する:      Etorri nahi duzu afaltzera?  →  Bai, ados!
-2. 予約:     Erreserba egin nahi dut...   →  Noren izenean?
-3. 注文:       Hasteko... Bigarrenerako...  →  Postrerako...
-4. 楽しむ:   On egin! / Topa! / Goxoa zegoen!
-5. 支払い:       Kontua, mesedez. / Txartelaz ordain dezaket?
+1. 約束する：      Etorri nahi duzu afaltzera?  →  Bai, ados!
+2. 予約：     Erreserba egin nahi dut...   →  Noren izenean?
+3. 注文：       Hasteko... Bigarrenerako...  →  Postrerako...
+4. 楽しむ：   On egin! / Topa! / Goxoa zegoen!
+5. 支払い：       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
 > **文化メモ：** *On egin!* という表現は、公共の場所（テラス、果物屋など、どこでも）で食事をしている人々のそばを通りかかるときにも使われます。これは非常に典型的な丁寧なジェスチャーで、耳にして返事をすると良いでしょう。自然な返答は *Eskerrik asko!* です。

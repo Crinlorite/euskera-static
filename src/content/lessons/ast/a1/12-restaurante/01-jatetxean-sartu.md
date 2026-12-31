@@ -150,4 +150,4 @@ Per teléfonu o presencial, hai un guión cuasi fixu:
 - **Hemen daukazue.** — Equí lo tienen.
 - **Karta nahi duzue?** — ¿Quieren la carta?
 
-> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde la comida la prepara y la llimpia'l mesmu grupu de socios. Nun funcionen como restoranes públicos, pero convien saber qu'esisten porque vas sentir la pallabra bien de veces.
+> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde la comida la prepara y la llimpia'l mesmu grupu de socios. Nun funcionen como restoranes públicos, pero convién saber qu'esisten porque vas sentir la pallabra bien de veces.

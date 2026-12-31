@@ -154,7 +154,7 @@ exercises:
 | *hiru aldiz* | 三回 |
 | *askotan* | しばしば、何度も |
 | *batzuetan* | 時々 |
-| *inoiz ez* | 決して～ない、一度も～ない |
+| *inoiz ez* | 決して〜ない、一度も〜ない |
 | *gaur goizetik* | 今朝から |
 | *aste honetan* | 今週 |
 | *hilabete honetan* | 今月 |
@@ -165,7 +165,7 @@ exercises:
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — 今日の午後、ミケルと一緒にいました。
 >
-> *Gaur oso berandu esnatu naiz.* — 今日、とても遅く起きました。
+> *Gaur oso berandu esnatu naiz.* — 今日、とても遅く目が覚めました。
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — 今日の正午、家で昼食を食べました。
 >
@@ -177,7 +177,7 @@ exercises:
 
 > **いつ + どこで + 何を + 動詞**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — 今朝、*euskaltegi*でバスク語を勉強しました。
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — 今朝、バスク語学校でバスク語を勉強しました。
 
 これが唯一の可能性というわけではありません。バスク語では強調するために要素を移動させることができますが、この語順に従えば間違うことはありません。
 

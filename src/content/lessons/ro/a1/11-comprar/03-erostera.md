@@ -147,6 +147,6 @@ Trei moduri frecvente, de la cel mai colocvial la cel mai politicos:
 - **Zenbat da dena?** — Cât costă totul?
 - **Tori!** — Poftim! (când înmânezi banii)
 - **Eskerrik asko! Agur!** — Mulțumesc! La revedere!
-- **Zuri! Agur!** — Ție! La revedere! (răspunsul vânzătorului)
+- **Zuri! Agur!** — Eu îți mulțumesc! La revedere! (răspunsul vânzătorului)
 
 > **Notă culturală:** *Tori* este un cuvânt scurt care se folosește foarte mult atunci când se înmânează ceva: bani, o pungă, o cheie. Este foarte util să-l înveți repede.

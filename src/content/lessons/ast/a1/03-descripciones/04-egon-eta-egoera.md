@@ -136,7 +136,7 @@ La gran trampa: les pallabres d'estáu que van con **egon** (*pozik*, *lasai*…
 | *ondo* | bien |
 | *gaizki* | mal |
 
-> Dalgunos d'estos lleven formes terminaes en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son alverbios (*ondo*, *gaizki*); otros son axetivos usaos ensin artículu, como alverbios (*haserre*, *triste*, *lasai*, *urduri*). Nengún lleva la `-a` típica de los axetivos con *izan*. Nun ye una regla xeneral d'*egon*: con otros axetivos sí vas oyer la `-a`, sobre too en Hegoalde (*Gazia dago zopa* — "la sopa ta salada"; *Oso ona dago* — "ta mui bonu").
+> Dalgunos d'estos lleven formes terminaes en `-ik` (*pozik*, *gaixorik*) o `-ta` (*nekatuta*, *ezkonduta*); otros son alverbios (*ondo*, *gaizki*); otros son axetivos usaos ensin artículu, como alverbios (*haserre*, *triste*, *lasai*, *urduri*). Nengún lleva la `-a` típica de los axetivos con *izan*. Nun ye una regla xeneral d'*egon*: con otros axetivos sí vas oyer la `-a`, sobre too n'Hegoalde (*Gazia dago zopa* — "la sopa ta salada"; *Oso ona dago* — "ta mui bonu").
 
 ## Frases típiques
 

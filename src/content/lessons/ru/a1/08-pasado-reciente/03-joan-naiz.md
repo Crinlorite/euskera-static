@@ -112,36 +112,36 @@ exercises:
 
 | Тип | Имеет объект | Вспом. глагол | Пример |
 |---|---|---|---|
-| Непереходный (NOR) | НЕТ | *izan* (naiz/zara/da…) | *joan naiz* (я пошёл / сходил) |
-| Переходный (NOR-NORK) | ДА | *ukan* (dut/duzu/du…) | *jan dut* (я съел что-то) |
+| Непереходный (NOR) | НЕТ | *izan* (naiz/zara/da…) | *joan naiz* (я пошёл/пошла, сходил(а)) |
+| Переходный (NOR-NORK) | ДА | *ukan* (dut/duzu/du…) | *jan dut* (я съел(а) что-то) |
 
 > **Практический совет:** если в русском языке вы можете задать вопрос «что?» после глагола (что я съел? что я увидел?), то он переходный и используется с *dut*. Если так сделать нельзя («что я пошёл?» не работает), то он непереходный и используется с *naiz*. Осторожно: глаголы, образованные с *egin* (*lan egin*, *lo egin*, *hitz egin*), идут с *dut*, даже если по-русски к ним нельзя задать вопрос «что?»: *lan egin dut*, *lo egin dut*.
 
 ## Основные непереходные глаголы
 
-| Причастие | Я (сделал...) | Русский |
+| Причастие | Я (сделал(а)...) | Русский |
 |---|---|---|
-| *joan* | **joan naiz** | я пошёл / сходил |
-| *etorri* | **etorri naiz** | я пришёл |
-| *ibili* | **ibili naiz** | я ходил / гулял |
-| *sartu* | **sartu naiz** | я вошёл |
-| *atera* | **atera naiz** | я вышел |
-| *igo* | **igo naiz** | я поднялся |
-| *jaitsi* | **jaitsi naiz** | я спустился |
-| *itzuli* | **itzuli naiz** | я вернулся |
-| *bueltatu* | **bueltatu naiz** | я вернулся (вариант) |
-| *iritsi* | **iritsi naiz** | я прибыл / приехал |
-| *esnatu* | **esnatu naiz** | я проснулся |
-| *jaiki* | **jaiki naiz** | я встал / поднялся |
-| *altxatu* | **altxatu naiz** | я встал / поднялся |
-| *dutxatu* | **dutxatu naiz** | я принял душ |
-| *jantzi* | **jantzi naiz** | я оделся |
-| *oheratu* | **oheratu naiz** | я лёг спать |
-| *lokartu* | **lokartu naiz** | я заснул |
-| *erori* | **erori naiz** | я упал |
-| *eseri* | **eseri naiz** | я сел |
-| *gaixotu* | **gaixotu naiz** | я заболел |
-| *egon* | **egon naiz** | я был / находился |
+| *joan* | **joan naiz** | я пошёл/пошла, сходил(а) |
+| *etorri* | **etorri naiz** | я пришёл/пришла |
+| *ibili* | **ibili naiz** | я ходил(а) / гулял(а) |
+| *sartu* | **sartu naiz** | я вошёл/вошла |
+| *atera* | **atera naiz** | я вышел/вышла |
+| *igo* | **igo naiz** | я поднялся/поднялась |
+| *jaitsi* | **jaitsi naiz** | я спустился/спустилась |
+| *itzuli* | **itzuli naiz** | я вернулся/вернулась |
+| *bueltatu* | **bueltatu naiz** | я вернулся/вернулась (вариант) |
+| *iritsi* | **iritsi naiz** | я прибыл(а) / приехал(а) |
+| *esnatu* | **esnatu naiz** | я проснулся/проснулась |
+| *jaiki* | **jaiki naiz** | я встал(а), поднялся/поднялась |
+| *altxatu* | **altxatu naiz** | я встал(а), поднялся/поднялась |
+| *dutxatu* | **dutxatu naiz** | я принял(а) душ |
+| *jantzi* | **jantzi naiz** | я оделся/оделась |
+| *oheratu* | **oheratu naiz** | я лёг/легла спать |
+| *lokartu* | **lokartu naiz** | я заснул(а) |
+| *erori* | **erori naiz** | я упал(а) |
+| *eseri* | **eseri naiz** | я сел(а) |
+| *gaixotu* | **gaixotu naiz** | я заболел(а) |
+| *egon* | **egon naiz** | я был(а), находился/находилась |
 
 ## Полное спряжение
 
@@ -149,32 +149,32 @@ exercises:
 
 | Местоимение | Форма | Русский |
 |---|---|---|
-| Ni | **joan naiz** | Я пошёл / сходил |
-| Zu | **joan zara** | Ты пошёл / сходил |
+| Ni | **joan naiz** | Я пошёл/пошла, сходил(а) |
+| Zu | **joan zara** | Ты пошёл/пошла, сходил(а) |
 | Hura | **joan da** | Он/она пошёл/пошла |
 | Gu | **joan gara** | Мы пошли / сходили |
 | Zuek | **joan zarete** | Вы пошли / сходили |
 | Haiek | **joan dira** | Они пошли / сходили |
 
-> Здесь местоимения употребляются **без -k** (идут с NOR, а не с NORK): *ni*, а не *nik*; *Maialen*, а не *Maialenek*. В этой конструкции имена собственные используются как есть: *Egoitz etorri da* (Egoitz пришёл), *Maialen joan da* (Maialen ушла).
+> Здесь местоимения употребляются **без -k** (идут с NOR, а не с NORK): *ni*, а не *nik*; *Maialen*, а не *Maialenek*. В этой конструкции имена собственные используются как есть: *Egoitz etorri da* (Эгойц пришёл), *Maialen joan da* (Майален ушла).
 
 ## Сравнение
 
 | Непереходный (NAIZ) | Переходный (DUT) |
 |---|---|
-| *joan naiz* (я пошёл / сходил) | *eraman dut* (я отнёс) |
-| *etorri naiz* (я пришёл) | *ekarri dut* (я принёс) |
-| *esnatu naiz* (я проснулся) | *esnatu dut umea* (я разбудил ребёнка) |
-| *jaiki naiz* (я встал) | *jaso dut* (я поднял / забрал) |
+| *joan naiz* (я пошёл/пошла, сходил(а)) | *eraman dut* (я отнёс(ла)) |
+| *etorri naiz* (я пришёл/пришла) | *ekarri dut* (я принёс(ла)) |
+| *esnatu naiz* (я проснулся/проснулась) | *esnatu dut umea* (я разбудил(а) ребёнка) |
+| *jaiki naiz* (я встал(а)) | *jaso dut* (я поднял(а) / забрал(а)) |
 
-> Некоторые глаголы могут быть непереходными **или** переходными в зависимости от контекста: *esnatzen naiz* = я просыпаюсь; *umea esnatu dut* = я разбудил ребёнка. На уровне А1 сосредоточьтесь на самых распространённых парах.
+> Некоторые глаголы могут быть непереходными **или** переходными в зависимости от контекста: *esnatzen naiz* = я просыпаюсь; *umea esnatu dut* = я разбудил(а) ребёнка. На уровне А1 сосредоточьтесь на самых распространённых парах.
 
 ## Типичные фразы
 
 - *Goizeko zazpietan esnatu naiz.* — Я проснулся в семь утра.
 - *Lanera autobusez joan naiz.* — Я поехал на работу на автобусе.
 - *Etxera oinez etorri naiz.* — Я пришёл домой пешком.
-- *Egoitz berandu jaiki da gaur.* — Egoitz сегодня встал поздно.
+- *Egoitz berandu jaiki da gaur.* — Эгойц сегодня встал поздно.
 - *Gu zinera joan gara.* — Мы сходили в кино.
 - *Haiek tabernan egon dira.* — Они были в баре.
 

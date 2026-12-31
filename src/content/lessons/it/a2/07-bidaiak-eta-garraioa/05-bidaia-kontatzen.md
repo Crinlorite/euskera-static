@@ -99,7 +99,7 @@ Chiusura dell'unità di viaggio: il ritorno. Perché un viaggio non finisce quan
 >
 > ***Nora joan zineten**?* — Dove siete andati?
 >
-> ***Zenbat egun** egon zineten?* — Quanti giorni siete stati?
+> ***Zenbat egun** egon zineten?* — Quanti giorni ci siete stati?
 >
 > ***Zer ikusi zenuten**?* — Cosa avete visto?
 >

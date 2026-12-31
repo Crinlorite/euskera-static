@@ -133,7 +133,7 @@ Ezek az **izan** igével állnak, mert tárgyatlanok — az alany tárgy nélkü
 | *altxatu* | *altxatzen naiz* | felkelek (a *jaiki* változata) |
 | *dutxatu* | *dutxatzen naiz* | zuhanyozom |
 | *jantzi* | *janzten naiz* | felöltözöm |
-| *joan* | *joaten naiz* | megyek |
+| *joan* | *joaten naiz* | járok |
 | *etorri* | *etortzen naiz* | jövök |
 | *oheratu* | *oheratzen naiz* | lefekszem |
 | *lokartu* | *lokartzen naiz* | elalszom |

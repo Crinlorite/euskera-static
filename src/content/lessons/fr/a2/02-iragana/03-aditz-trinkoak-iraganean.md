@@ -99,7 +99,7 @@ Les **verbes synthétiques** (*aditz trinkoak*) sont les quelques verbes basques
 
 ## Résumé visuel
 
-Pour les six verbes synthétiques clés, voici comment se présente le passé à la 1ère et 3ème personne :
+Pour les six verbes synthétiques clés, voici comment se présente le passé à la 1re et à la 3e personne :
 
 | Verbe | Présent (je) | Passé (je) | Passé (il/elle) |
 |---|---|---|---|
@@ -110,7 +110,7 @@ Pour les six verbes synthétiques clés, voici comment se présente le passé à
 | *eduki* (avoir) | daukat | **neukan** | **zeukan** |
 | *jakin* (savoir) | dakit | **nekien** | **zekien** |
 
-> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3ème personne, tu ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
+> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3e personne, tu ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
 
 ## *Joan* (aller)
 

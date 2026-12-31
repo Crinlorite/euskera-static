@@ -91,7 +91,7 @@ exercises:
     es: ei ben (estat)
 ---
 
-Aguesta ei probablament era distincion mès delicada der A1 en basc. Eth basc a dus vèrbs diferents, damb dues particularitats importantes: **(1) es adjectius cambien de forma** e **(2) quauques paraules sonque s'utilizen damb un des dus vèrbs**.
+Aguesta ei probablament era distincion mès delicada der A1 en basc. Eth basc a dus vèrbs diferents, damb dues particularitats importantes: **(1) es adjectius càmbien de forma** e **(2) quauques paraules sonque s'utilizen damb un des dus vèrbs**.
 
 ## Era nòrma en ua linha
 
@@ -102,33 +102,33 @@ Aguesta ei probablament era distincion mès delicada der A1 en basc. Eth basc a 
 
 ## Exemples en parelhes
 
-Guarda com cambie era paraula trigada segons se parles de qualitat o d'estat:
+Guarda com càmbie era paraula trigada segontes se parles de qualitat o d'estat:
 
 | Qualitat (izan) | Estat (egon) |
 |---|---|
 | *Alaia da.* (Ei alègre, ei atau) | *Pozik dago.* (Ei contenta) |
 | *Urduria naiz.* (Sò nerviosa de caractèr) | *Urduri nago.* (Sò nerviosa aué) |
-| *Lasaia da.* (Ei tranquille) | *Lasai dago.* (Ei tranquille ara) |
+| *Lasaia da.* (Ei tranquil) | *Lasai dago.* (Ei tranquil ara) |
 | *Ona da.* (Ei bona persona) | *Ondo dago.* (Ei ben) |
 | *Gaixotia da.* (Ei malautís) | *Gaixorik dago.* (Ei malaut) |
 
 > Atencion: **alaia** e **pozik** se tradusissen toti dus per "alègre/content", mès non son intercambiables. *Alaia* descriu eth caractèr; *pozik* er estat d'ànim d'un moment.
 
-## Trucs entà encertar
+## Trucs entà endonviar
 
-1. **Li passe aué o ei atau tostemp?** S'ei d'un moment pontuau → *egon*. S'ei era sua manèra d'èster → *izan*.
+1. **Li passe aué o ei atau tostemp?** S'ei d'un moment puntuau → *egon*. S'ei era sua manèra d'èster → *izan*.
 2. **Era paraula acabe en `-ik`, `-tuta`, `-duta`, o ei un advèrbi (`ondo`, `gaizki`)?** Gaireben tostemp va damb *egon*.
-3. **Descrigui un tret fisic permanent (naut, gras, joen)?** Va damb *izan* + `-a`.
+3. **Descrigui un trèt fisic permanent (naut, gras, joen)?** Va damb *izan* + `-a`.
 
-## Casos tipics d'A1
+## Cassi tipics d'A1
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — Sò trabalhadora, mès aué sò cansada.
 - *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ei fòrça simpatic, mès ei enrabiat.
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Era mair de Maialen ei joena. Ei contenta perque aué ei eth sòn aniversari.
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Era mair de Maialen ei joena. Ei contenta perque aué ei eth sòn anniversari.
 
-## Demanda correctament
+## Demana correctament
 
 - **Nolakoa zara?** → descriu eth tòn caractèr / fisic (utilizi *izan*).
 - **Nola zaude?** o **Zer moduz?** → explica com te tròbes aué (utilizi *egon*).
 
-> **Nòta:** en aranés era paraula "nerviós" non cambie. En basc era paraula cambie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalièra ges solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua d'aguestes formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.
+> **Nòta:** en aranés era paraula "nerviós" non càmbie. En basc era paraula càmbie (*urduria* vs *urduri*). Ath començament còste; damb era practica jornalèra ges solet. Se dobtes en ua conversacion reau, ua gessuda segura ei utilizar *egon* damb ua d'aqueres formes sense article: *haserre nago*, *triste nago*, *nekatuta nago* — tostemp foncionen.

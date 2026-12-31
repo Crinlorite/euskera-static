@@ -115,7 +115,7 @@ Tukki, ñaari yoon nga ko bég: bu nga ko dundee ak **bu nga ko plaanee**. Njàn
 >
 > ***Non lo egingo dugu**?* — Fan lanuy nelaw?
 >
-> ***Zenbat gastatuko dugu**? Aurrekontua!* — Ñaata lanuy fay? Kontu xaalis!
+> ***Zenbat gastatuko dugu**? Aurrekontua!* — Ñaata lanuy fey? Kontu xaalis!
 
 ## Toftale bi ci plaan bi (jokkoo + futir)
 

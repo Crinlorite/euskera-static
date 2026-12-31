@@ -95,7 +95,7 @@ exercises:
 
 Peche da unidade: **o lecer urbano** — concertos, teatro, museos e feiras. Aquí conflúe todo: os plans (unidade 06), o quedar (unidade 06), os gustos (lección anterior) e os cartos das entradas (A1). O A2 empeza a soar a vida real.
 
-## O menú da finde
+## O menú da fin de semana
 
 | Galego | Éuscaro |
 |---|---|

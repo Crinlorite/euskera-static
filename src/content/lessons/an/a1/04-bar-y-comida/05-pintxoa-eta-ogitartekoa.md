@@ -74,22 +74,22 @@ exercises:
     - { eu: "tortilla", es: "tortilla" }
 ---
 
-A gran cultura d'o bar vasco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), l'**ogitarteko** (bocadillo) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en cualsiquier puesto.
+A gran cultura d'o bar basco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), l'**ogitarteko** (entropán) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en cualsiquier puesto.
 
 ## Os tres formatos
 
 | Basco | Aragonés | Grandaria |
 |---|---|---|
 | *pintxoa* | pincho / tapa | chicot, de barra |
-| *ogitartekoa* | bocadillo | mediano, en pan |
+| *ogitartekoa* | entropán | mediano, en pan |
 | *plater konbinatua* | plato combinau | minchada completa |
 | *errazioa* | ración | pa compartir |
 
-> **Ogitarteko** literalment significa "lo d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ye o bocadillo de tota la vida, pero feito con buen pan vasco y replenos chenerosos.
+> **Ogitarteko** literalment significa "lo d'entre pans": *ogi* (pan) + *arte* (entre) + *-ko*. Ye o entropán de toda a vida, pero feito con buen pan basco y replenos chenerosos.
 
 ## Replenos tipicos
 
-Istos son os replenos mas habituals que vierás en una pizarra de bar:
+Istos son os replenos más habituals que veyerás en una pizarra de bar:
 
 | Basco | Aragonés |
 |---|---|
@@ -107,19 +107,19 @@ Istos son os replenos mas habituals que vierás en una pizarra de bar:
 A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que leva) va devant.
 
 - *Tortilla **pintxo bat**, mesedez.* — Un pincho de tortilla, por favor.
-- *Gazta **ogitartekoa**, mesedez.* — Un bocadillo de queso, por favor.
-- *Txistor **errazio bat** hartuko dugu.* — Prenderemos una ración de txistorra.
-- *Ogitarteko **mistoa**, mesedez.* — Un bocadillo misto, por favor.
+- *Gazta **ogitartekoa**, mesedez.* — Un entropán de queso, por favor.
+- *Txistor **errazio bat** hartuko dugu.* — Preneremos una ración de txistorra.
+- *Ogitarteko **mistoa**, mesedez.* — Un entropán misto, por favor.
 
-> Cuan demandas pa compartir, fas servir **hartuko dugu** ("prenderemos"). En grupo ye muito común demandar bellas racions pa toz.
+> Cuan demandas pa compartir, fas servir **hartuko dugu** ("preneremos"). En grupo ye muito común demandar bellas racions pa toz.
 
 ## Variants y matices
 
 - **handia** — gran / **txikia** — chicot:
-  - *Garagardo handia* — cervesa grande
+  - *Garagardo handia* — cervesa gran
   - *Kafe txikia* — café chicot (poca taza)
 - **hotza** — fredo / **beroa** — calient:
-  - *Ogitarteko beroa* — bocadillo calient (con plancha)
+  - *Ogitarteko beroa* — entropán calient (con plancha)
 - **eta...** — y... (pa adhibir):
   - *Tortilla pintxoa **eta** ardo beltz bat* — un pincho de tortilla y un vin tinto
 
@@ -131,7 +131,7 @@ A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que lev
 >
 > — *Eta zuretzat?* — ¿Y pa tu?
 >
-> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo prenderé una ración de queso y un vin tinto.
+> — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — Yo preneré una ración de queso y un vin tinto.
 >
 > — *Nik plater konbinatu bat: arrautzak, txorizoa eta patata frijituak.* — Yo, un plato combinau: uegos, chorizo y trunfas fritas.
 >
@@ -144,4 +144,4 @@ A formula ye: **descriptor + formato + bat (mesedez)**. O descriptor (lo que lev
 - **Nik gonbidatzen zaitut.** — Te convido.
 - **Erdi bana.** — A meyas, metat cadagún. (compartir)
 
-> **Nota cultural:** os pintxos son una tradición especialment fuerte en Donostia, Bilbao y Iruñea. Cada bar gosa tener una especialidat d'a casa. A costumbre d'o **poteo** consiste en ir de bar en bar prenendo un pincho y una bebida en cadagún — tradición muito social y muito euskaldun.
+> **Nota cultural:** os pintxos son una tradición especialment fuerte en Donostia, Bilbau y Pamplona. Cada bar gosa tener una especialidat d'a casa. A costumbre d'o **poteo** consiste en ir de bar en bar prenendo un pincho y una bebida en cadagún — tradición muito social y muito euskaldun.

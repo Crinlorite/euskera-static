@@ -112,13 +112,13 @@ exercises:
     es: 'le niveau B1 !'
 ---
 
-Dernière leçon du A2. **Pas de nouvelle grammaire** — il y a quelque chose de mieux : la preuve que tout ce que tu as appris fonctionne ENSEMBLE. Format examen : lis, écoute ta voix intérieure en basque et réponds. *Ea zer moduz!*
+Dernière leçon du niveau A2. **Pas de nouvelle grammaire** — il y a quelque chose de mieux : la preuve que tout ce que tu as appris fonctionne ENSEMBLE. Format examen : lis, écoute ta voix intérieure en basque et réponds. *Ea zer moduz!*
 
 ## La carte de ce qui est déjà à toi
 
-**Du A1, tu as apporté** : présent, NOR-NORK, cas, heures, achats, goûts.
+**Du niveau A1, tu as apporté** : présent, NOR-NORK, cas, heures, achats, goûts.
 
-**Le A2 t'a donné :**
+**Le niveau A2 t'a donné :**
 
 | Bloc | La star |
 |---|---|

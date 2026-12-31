@@ -99,7 +99,7 @@ exercises:
     es: A decir adiós
 ---
 
-Penultima lección d'o livel: expresar **o proposito** — pa qué sirve bella cosa y a qué vas. Dos sufixos chirmans, una regla de reparto clarisima.
+Penultima lección d'o ran: expresar **o proposito** — pa qué sirve bella cosa y a qué vas. Dos sufixos chirmans, una regla de reparto clarisima.
 
 ## -TZEKO: "pa" (finalidat, uso)
 

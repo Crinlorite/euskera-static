@@ -103,16 +103,16 @@ Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". M
 |---|---|
 | *kilo bat sagar* | benn kilo pom |
 | *bi kilo tomate* | ñaari kilo tamaate |
-| *kilo erdi piper* | genn-wàll kilo pimaa |
+| *kilo erdi piper* | genn-wàllu kilo pimaa |
 | *200 g txorizo* | 200 gram txorizo |
 | *litro bat ur* | benn litir ndox |
-| *litro erdi esne* | genn-wàll litir meew |
+| *litro erdi esne* | genn-wàllu litir meew |
 | *dozena bat arrautza* | fukk ak ñaari nen |
 | *pakete bat makarroi* | benn paake makaroni |
-| *botila bat ardo* | benn butéel biiñ |
-| *lata bat tomate* | benn bwat tamaate |
+| *botila bat ardo* | benn butéelu biiñ |
+| *lata bat tomate* | benn bwatu tamaate |
 
-> **Moytu:** njaay mi **amul artikul** (*sagar*, du *sagarra*). Lii dañu koo jàng ci jëfandikoo.
+> **Moytu:** njaay mi **amul artikul** (*sagar*, du *sagarra*). Lii dañu koy jàng ci jëfandikoo.
 
 ## Lim bi ci kanam, njaay mi ci gannaaw
 
@@ -142,6 +142,6 @@ Misaal yu bare ci bitiku meeñ:
 
 - *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Jox ma benn kilo pom ak fukk ak ñaari nen, ngir Yàlla.
 - *Litro bat esne hartuko dut.* — Dinaa jël benn litir meew.
-- *Bi botila ur, mesedez.* — Ñaari butéel ndox, ngir Yàlla.
+- *Bi botila ur, mesedez.* — Ñaari butéelu ndox, ngir Yàlla.
 
 > **Kàddu ci aada:** ci marsé (azoka) ak pénc yu cosaan, dees na natt lépp "ci bët": nga laaj *kilo bat sagar* te jaaykat bi dafay dëppal ba mu doy. Dees na faral a dégg *pixka bat gehiago, mesedez* bu pees bi di yéeg.

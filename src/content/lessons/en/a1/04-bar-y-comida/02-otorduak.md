@@ -113,7 +113,7 @@ Each meal of the day has its name in Basque, and knowing them will help you talk
 | *bazkaldu* | to have lunch |
 | *afaldu* | to have dinner |
 
-> There are specific verbs for each meal (just like English has "to have breakfast / to have lunch / to have dinner"). At the A1 level, you will recognize them more than you will conjugate them — for now, it's enough to know they exist.
+> There is a specific verb for each meal (where English says "to have breakfast / to have lunch / to have dinner"). At the A1 level, you will recognize them more than you will conjugate them — for now, it's enough to know they exist.
 
 ## Hunger and thirst
 
@@ -124,7 +124,7 @@ To say "I'm hungry" / "I'm thirsty", the simplest option in Basque is the verb *
 - **Maialen gose da.** — Maialen is hungry.
 - **Gu egarri gara.** — We are thirsty.
 
-> This construction might surprise you. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *gose / egarri* + *izan*, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — you say *hotzak nago*, with *egon*.
+> This construction works like the English one. In Basque, physical sensations like hunger, thirst, and sleepiness are often expressed with *gose / egarri* + *izan*, as if they were a state of being. You'll also see it with *logura naiz* (I'm sleepy). Be careful: "I'm cold" doesn't follow this pattern — you say *hotzak nago*, with *egon*.
 
 ## Typical phrases
 

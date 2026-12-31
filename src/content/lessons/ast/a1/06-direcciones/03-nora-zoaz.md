@@ -164,7 +164,7 @@ Pa entrugar a **qué** vas (con qué oxetivu), úsase **Zertara zoaz?** y respu�
 | *Zertara goaz mendira?* | *Ibiltzera.* — A andar. |
 | *Zertara doaz hondartzara?* | *Igeri egitera.* — A nadar. |
 
-> **Patrón:** *(raigañu del verbu: el participiu ensin -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye básicamente'l «a + infinitivu» del asturianu.
+> **Patrón:** *(raíz del verbu: el participiu ensin -i, -tu, -du o -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Ye básicamente'l «a + infinitivu» del asturianu.
 
 ## Mini-conversación
 
@@ -187,7 +187,7 @@ Los demostrativos tamién tienen la so forma NORA:
 | NON (llocativu) | NORA (direición) | Significáu |
 |---|---|---|
 | hemen | **hona** | p'acá |
-| hor | **horra** | p'ehí |
+| hor | **horra** | pa ehí |
 | han | **hara** | p'allá |
 
 - **Hona zatoz?** — ¿Vienes equí?

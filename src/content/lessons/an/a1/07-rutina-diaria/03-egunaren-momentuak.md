@@ -157,7 +157,7 @@ Pa precisar **a qué hora d'o día**, metes devant a parola con **-(e)ko** d'a h
 
 ## Marcadors temporals basicos
 
-Estos t'amaneixerán toz os días:
+Istos t'amaneixerán toz os días:
 
 | Basco | Aragonés |
 |---|---|

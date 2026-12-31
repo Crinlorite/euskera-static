@@ -139,4 +139,4 @@ exercises:
 | هل يمكنك إيقاظي في الساعة 7؟ | *Zazpietan esnatuko nauzu, mesedez?* |
 | كل شيء ممتاز، شكرًا | *Dena primeran, eskerrik asko* |
 
-> **ملاحظة:** *landetxeak* (السياحة الزراعية) هي جوهرة السياحة الباسكية: منزل ريفي، إفطار قروي وهدوء. إذا حجزت واحدًا، ستصل قائلاً *gela bikoitz bat nahi nuke* وستغادر قائلاً *datorren urtean itzuliko gara*. 😄
+> **ملاحظة:** *landetxeak* (السياحة الزراعية) هي جوهرة السياحة الباسكية: منزل ريفي، إفطار قروي وهدوء. إذا حجزت واحدًا، فستصل قائلًا *gela bikoitz bat nahi nuke* وستغادر قائلًا *datorren urtean itzuliko gara*. 😄

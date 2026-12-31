@@ -123,7 +123,7 @@ Inizia l'unità di viaggio. Prima fermata: **i mezzi di trasporto** e i verbi pe
 >
 > *Donostian **jaitsiko gara**.* — Scenderemo a Donostia.
 
-*Igo* (salire) e *jaitsi* (scendere) sono la coppia chiave: *trenera igo* (salire sul treno), *trenetik jaitsi* (scendere dal treno). Fai attenzione ai casi: **-ra** per salire A, **-tik** per scendere DA.
+*Igo* (salire) e *jaitsi* (scendere) sono la coppia chiave: *trenera igo* (salire sul treno), *trenetik jaitsi* (scendere dal treno). Fai attenzione ai casi: **-ra** per salire SU, **-tik** per scendere DA.
 
 ## Come vai?
 

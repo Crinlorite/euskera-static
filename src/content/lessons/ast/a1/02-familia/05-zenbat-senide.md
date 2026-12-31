@@ -74,7 +74,7 @@ exercises:
 
 Pa falar de cuántos miembros tien una familia, usamos:
 
-- **Zenbat senide zarete?** → "Cuántos hermanos sois?" (entrúgase en plural: el total d'hermanos, cuntándote a ti)
+- **Zenbat senide zarete?** → "¿Cuántos hermanos sois?" (entrúgase en plural: el total d'hermanos, cuntándote a ti)
 - **Familia handi/txiki bat dut.** → "Tengo una familia grande/pequeña."
 
 ## Númberos del 1 al 10
@@ -106,11 +106,11 @@ Equí entra una primer forma del verbu **ukan** (tener), que veremos a fondu en 
 ## Frases típiques nes presentaciones
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tengo una familia grande: dos hermanos y una hermana.
-- *Seme bakarra / alaba bakarra naiz.* — Soi fíu únicu.
-- *Zure familia handia da?* — La to familia ye grande?
+- *Seme bakarra / alaba bakarra naiz.* — Soi fíu únicu / fía única.
+- *Zure familia handia da?* — ¿La to familia ye grande?
 
 ## Edá
 
-- **Zenbat urte dituzu?** — Cuántos años tienes?
+- **Zenbat urte dituzu?** — ¿Cuántos años tienes?
 - **Hogeita hamar urte ditut.** — Tengo trenta años.
 - **Hirurogeita hamabost urte ditu.** — Tien setenta y cinco años.

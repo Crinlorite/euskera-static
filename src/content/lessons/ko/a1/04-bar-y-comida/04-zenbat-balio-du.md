@@ -166,7 +166,7 @@ exercises:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> 숫자 뒤에 올 때 **euro**에는 `-a`가 붙지 않는다는 점에 유의하세요(*bi lagun*, '두 친구'에서처럼요). 센트 단위의 정확한 금액은 이렇게 말합니다: *hiru euro eta berrogeita hamar zentimo*(3.50유로).
+> 숫자 뒤에 올 때 **euro**에는 `-a`가 붙지 않는다는 점에 유의하세요(*bi lagun*, '두 친구'에서처럼). 센트 단위의 정확한 금액은 이렇게 말합니다: *hiru euro eta berrogeita hamar zentimo*(3.50유로).
 
 ## 여러 개 구매하기
 
@@ -188,7 +188,7 @@ exercises:
 
 > — *Kafe hutsa eta ogitarteko bat. Zenbat balio du denera?*
 >
-> 블랙커피 한 잔이랑 샌드위치 하나요. 전부 얼마예요?
+> 블랙 커피 한 잔이랑 샌드위치 하나요. 전부 얼마예요?
 >
 > — *Lau euro eta berrogeita hamar.*
 >

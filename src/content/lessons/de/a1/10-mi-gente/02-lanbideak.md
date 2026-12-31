@@ -138,14 +138,14 @@ Diese Lektion **erweitert** die Berufe, die du bereits in der Einheit zur Person
 
 Wenn du genau hinsiehst, haben viele Berufe typische Suffixe:
 
-- **`-ari` / `-lari`** → "der/diejenige, der/die sich ... widmet": *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
-- **`-le`** → "der/diejenige, der/die ... macht": *irakasle*, *idazle*, *ikasle*.
-- **`-zain`** → "Wächter/in von...": *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
+- **`-ari` / `-lari`** → „der-/diejenige, der/die sich ... widmet“: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
+- **`-le`** → „der-/diejenige, der/die ... macht“: *irakasle*, *idazle*, *ikasle*.
+- **`-zain`** → „Wächter/in von...“: *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
 - **`-tzaile`** → produktive Form: *saltzailea* (Verkäufer/in), *suhiltzailea* (Feuerwehrmann/-frau).
 
 Diese Suffixe erkennen zu können, hilft dir, neue Berufe ohne Wörterbuch zu **erraten**.
 
-## "Von Beruf X sein"
+## „Von Beruf X sein“
 
 Das Muster kennst du bereits aus den ersten Einheiten:
 
@@ -169,4 +169,4 @@ Und um über sich selbst oder eine andere Person zu antworten:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Ich bin Student/in, aber ich arbeite auch als Verkäufer/in.
 - *Bera erizaina da, ospitalean lan egiten du.* — Er/Sie ist Krankenpfleger/in, er/sie arbeitet im Krankenhaus.
 
-> **Hinweis:** Auf Baskisch sagt man für "ich bin Krankenpfleger" oder "ich bin Krankenschwester" dasselbe: **erizaina naiz**. Es gibt keine Genusmarkierungen bei Substantiven. Das wird durch den Kontext oder den Namen der Person geklärt.
+> **Hinweis:** Auf Baskisch sagt man für „ich bin Krankenpfleger“ oder „ich bin Krankenschwester“ dasselbe: **erizaina naiz**. Es gibt keine Genusmarkierungen bei Substantiven. Das wird durch den Kontext oder den Namen der Person geklärt.

@@ -117,11 +117,11 @@ Pa encadenar lo que succedió:
 
 | Aragonés | Basco |
 |---|---|
-| Primero / a lo principio | *Lehenengo* / *Hasieran* |
+| Primero / a lo prencipio | *Lehenengo* / *Hasieran* |
 | A continuación | *Ondoren* |
 | Dimpués | *Gero* |
-| Mas tardi | *Ondoren* |
-| Mas tardi | *Beranduago* |
+| Dimpués | *Ondoren* |
+| Más tardi | *Beranduago* |
 | Entremistanto | *Bitartean* |
 | De sopetón | *Bat-batean* |
 | Alavez | *Orduan* |
@@ -133,14 +133,14 @@ Istas estructuras amaneixen en cualsiquier biografía u relato personal:
 
 | Aragonés | Basco |
 |---|---|
-| Naixí en 1990 | *1990ean **jaio nintzen*** |
+| Naixié en 1990 | *1990ean **jaio nintzen*** |
 | Me crié en Tolosa | *Tolosan **hazi nintzen*** |
 | Estudié basco | *Euskara **ikasi nuen*** |
 | Prencipié a treballar con 22 anyos | *22 urterekin lanean **hasi nintzen*** |
-| Conoixí a Anboto | *Anboto **ezagutu nuen*** |
+| Conoixié a Anboto | *Anboto **ezagutu nuen*** |
 | Me enamoré | *Maitemindu **nintzen*** |
 | Nos casemos en 2015 | *2015ean **ezkondu ginen*** |
-| Tenimos una filla | *Alaba bat **izan genuen*** |
+| Teniemos una filla | *Alaba bat **izan genuen*** |
 | Cambié de treballo | *Lana **aldatu nuen*** |
 | Tornemos ta Bilbau | *Bilbora **itzuli ginen*** |
 
@@ -185,10 +185,10 @@ Una receta practica pa A2:
 | An naixiés? | *Non jaio zinen?* |
 | Cuan prencipiés a treballar? | *Noiz hasi zinen lanean?* |
 | Qué febas de chicot? | *Zer egiten zenuen txikitan?* |
-| A qui conoixiés primero, a Lander u a Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
+| A quí conoixiés primero, a Lander u a Anboto? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | Cómo yera o tuyo lugar? | *Nolakoa zen zure herria?* |
 | Por qué te cambiés de casa? | *Zergatik aldatu zinen etxez?* |
 
 > **Reto A2:** escribe a tuya propia mini-biografía en cinco frases mezclando burutua y ez-burutua. Prencipia por *jaio nintzen*, sigue con a escena d'a tuya infancia (*bizi ginen, etxean...*), encadena tres feitos clau y remata en present.
 
-> **Nota cultural:** as biografías y *bizipen-kontaketak* son un chenero muit frecuent en l'aprendizache d'o basco adulto. Cuasi toz os manuals A2 incluyen entrevistas a personas mayors, escritors, esportistas. Ye a millor traza d'afianzar o pasau y, de paso, descubrir referents culturals como Bernardo Atxaga, Itziar Ituño u Mikel Erentxun.
+> **Nota cultural:** as biografías y *bizipen-kontaketak* son un chenero muito frecuent en l'aprendizache d'o basco adulto. Cuasi toz os manuals A2 incluyen entrevistas a personas mayors, escritors, esportistas. Ye a millor traza d'afianzar o pasau y, de paso, descubrir referents culturals como Bernardo Atxaga, Itziar Ituño u Mikel Erentxun.

@@ -108,7 +108,7 @@ exercises:
 
 Bisher hast du direkt gefragt: *Etorriko da?* Jetzt lernst du, **indirekt** zu fragen: *ich weiß nicht, **ob er/sie kommt***, *frag ihn/sie, **ob er/sie Zeit hat***. Das sind die *zehar-galderak* (indirekte Fragen), und ihr Trick ist ein einziger Buchstabe: **-n**.
 
-## Die Regel: Das Hilfsverb nimmt -n
+## Die Regel: Das Hilfsverb nimmt -n an
 
 | Direkt | Indirekt |
 |---|---|

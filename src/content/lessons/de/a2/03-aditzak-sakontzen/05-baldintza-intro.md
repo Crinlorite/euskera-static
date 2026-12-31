@@ -182,7 +182,7 @@ Das deutsche „kaufen **würde** / gehen würde / wäre“ wird mit **-ko/-go**
 
 ## Vergleich der beiden Typen
 
-| Typ | "wenn" | "dann" |
+| Typ | „wenn“ | „dann“ |
 |---|---|---|
 | Real (wahrscheinliche Zukunft) | *ba-* + Präsens: *baduzu, bada* | Futur: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
 | Irreal (Hypothese) | *ba-* + Konditional: *banu, balitz* | Konditional: *-ko/-go + nuke/nintzateke* |
@@ -210,4 +210,4 @@ Das deutsche „kaufen **würde** / gehen würde / wäre“ wird mit **-ko/-go**
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Pädagogischer Hinweis:** die *baldintza* ist einer der Punkte, an denen A2 die Tür zu B1 öffnet. Auf dem offiziellen A2-Niveau genügt es, sie zu **erkennen** und einfache Sätze wie *banintz... -ko nuke* zu bilden. Die vollständige Konjugation des Konditionals wird in B1 behandelt.
+> **Pädagogischer Hinweis:** Die *baldintza* ist einer der Punkte, an denen A2 die Tür zu B1 öffnet. Auf dem offiziellen A2-Niveau genügt es, sie zu **erkennen** und einfache Sätze wie *banintz... -ko nuke* zu bilden. Die vollständige Konjugation des Konditionals wird in B1 behandelt.

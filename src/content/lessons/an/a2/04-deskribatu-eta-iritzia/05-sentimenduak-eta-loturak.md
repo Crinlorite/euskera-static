@@ -91,10 +91,10 @@ exercises:
 
 Ista lección integra dos bloques A2 muito productivos:
 
-1. **Sentimientos** y estaus d'animo (os basicos os conoixes d'A1; aquí amplías).
+1. **Sentimientos** y estaus d'animo (os basicos los conoixes d'A1; aquí amplías).
 2. **Conectors discursivos** pa argumentar y matizar: *gainera, hala ere, beraz, alde batetik...*
 
-Con isto zarras a unidat y obtienes ferramientas pa opinions mas elaboradas.
+Con isto zarras a unidat y obtienes ferramientas pa opinions más elaboradas.
 
 ## Sentimientos: a formula con *egon* + estau
 
@@ -109,7 +109,7 @@ A mayoría de sentimientos pasachers van con *egon* + adchectivo u adverbio en e
 | Tranquilo | *Lasai nago* |
 | Aburriu | *Aspertuta nago* |
 | Cansau | *Nekatuta nago* |
-| Avergoñau | *Lotsatuta nago* |
+| Avergonyau | *Lotsatuta nago* |
 | Enamorau | *Maitemindurik nago* |
 
 > Ye o mesmo patrón d'A1 (*pozik, triste, lasai*) ampliau con *aspertuta, nekatuta, lotsatuta, maitemindurik*.
@@ -158,7 +158,7 @@ Pa expresar o **cambio d'estau** ("meter-se nervioso, contento, triste"):
 
 | Verbo | Significau |
 |---|---|
-| *gustatu* | gustar |
+| *gustatu* | fer goyo |
 | *maite izan* | querer / amar |
 | *gorrotatu* / *higuindu* | odiar |
 | *beldurtu* | espantar-se |
@@ -252,4 +252,4 @@ Cuan te demanden opinar en A2, sigue ista plantilla:
 
 Con ixo construyes un paragrafo completo d'A2.
 
-> **Nota cultural:** muitos textos A2 oficials (carta a l'editor, foro, redacción d'examen) demandan ista estructura argumentativa. Practica-la con temas cutianos: o esporte, a comida, as rez socials, o treballo, as fiestas d'o lugar.
+> **Nota cultural:** muitos textos A2 oficials (carta a l'editor, foro, redacción d'examen) demandan ista estructura argumentativa. Practica-la con temas cutianos: o esporte, a comida, os rez socials, o treballo, as fiestas d'o lugar.

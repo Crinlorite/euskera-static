@@ -92,7 +92,7 @@ exercises:
     es: Il y a un an
 ---
 
-Tu connais déjà le **passé récent** (*joan naiz*, *jan dut*) du niveau A1. En A2, tu franchis une étape décisive : le **passé complet** (*iragan burutua*). C'est l'équivalent du « j'ai été / je fus / j'ai fait / je fis » que tu utilises pour raconter des faits terminés, lointains ou déjà distants dans le temps.
+Tu connais déjà le **passé récent** (*joan naiz*, *jan dut*) du niveau A1. En A2, tu franchis une étape décisive : le **passé accompli** (*iragan burutua*). C'est l'équivalent du « j'ai été / je fus / j'ai fait / je fis » que tu utilises pour raconter des faits terminés, lointains ou déjà distants dans le temps.
 
 Cette première leçon se concentre sur les verbes NOR : **izan** et **egon** au passé. Attention : *nintzen, zinen, zen…* est en plus l'auxiliaire avec lequel se forme le passé accompli des verbes NOR : **participe + nintzen** (*joan nintzen* = je suis allé, *etorri zen* = il/elle est venu, *egon ginen* = nous sommes restés).
 
@@ -131,7 +131,7 @@ Comme au présent, au passé, tu maintiens la distinction entre :
 - **Qualité / identité** → *izan* : *Egoitz medikua zen* (Egoitz était médecin).
 - **État passager / localisation** → *egon* : *Egoitz pozik zegoen* (Egoitz était content) / *Egoitz Bilbon zegoen* (Egoitz était à Bilbao).
 
-## Marqueurs du passé complet
+## Marqueurs du passé accompli
 
 Pour que la phrase exprime un passé révolu, le basque utilise des marqueurs temporels :
 

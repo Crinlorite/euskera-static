@@ -120,12 +120,12 @@ exercises:
 |---|---|---|
 | nik | *egiten* **nuen** | كنت أفعله |
 | zuk | *egiten* **zenuen** | كنت تفعله |
-| hark | *egiten* **zuen** | كان/كانت تفعله |
+| hark | *egiten* **zuen** | كان يفعله / كانت تفعله |
 | guk | *egiten* **genuen** | كنا نفعله |
 | zuek | *egiten* **zenuten** | كنتم تفعلونه |
 | haiek | *egiten* **zuten** | كانوا يفعلونه |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — كان الأب يحضّر عشاءً خاصاً كل يوم أحد.
+> *Aitak afari berezia **prestatzen zuen** igandero.* — كان الأب يحضّر عشاءً خاصًا كل يوم أحد.
 
 ## Burutua مقابل ez-burutua: التقابل الرئيسي
 
@@ -139,8 +139,8 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | أمس ذهبت إلى العمل | *Atzo lanera **joan nintzen*** |
-| سابقاً كنت أذهب إلى العمل بالدراجة | *Lehen lanera bizikletaz **joaten nintzen*** |
-| شاهدت فيلماً يوم السبت | *Larunbatean film bat **ikusi nuen*** |
+| سابقًا كنت أذهب إلى العمل بالدراجة | *Lehen lanera bizikletaz **joaten nintzen*** |
+| شاهدت فيلمًا يوم السبت | *Larunbatean film bat **ikusi nuen*** |
 | كنت أشاهد الأفلام كل يوم سبت | *Larunbatero filmak **ikusten nituen*** |
 
 ## صيغة الاستمرارية: *ari nintzen*
@@ -156,7 +156,7 @@ exercises:
 | كانت تمطر | *Euria **ari zuen*** |
 | ماذا كنت تفعل؟ | *Zer **ari zinen** egiten?* |
 
-> تماماً مثل *ari naiz* في الحاضر، نستخدم *ari nintzen* في الماضي. تُستخدم للإشارة إلى أن الفعل كان **قيد التنفيذ** في لحظة معينة. (*Euria ari du* → *euria ari zuen*.)
+> تمامًا مثل *ari naiz* في الحاضر، نستخدم *ari nintzen* في الماضي. تُستخدم للإشارة إلى أن الفعل كان **قيد التنفيذ** في لحظة معينة. (*Euria ari du* → *euria ari zuen*.)
 
 ## علامات زمنية تتطلب الماضي الناقص
 
@@ -164,26 +164,26 @@ exercises:
 
 | العربية | الباسكية |
 |---|---|
-| عندما كنت صغيراً | *Txikitan* |
-| عندما كنت شاباً | *Gaztea nintzenean* |
+| عندما كنت صغيرًا | *Txikitan* |
+| عندما كنت شابًا | *Gaztea nintzenean* |
 | في تلك الفترة | *Garai hartan* |
-| سابقاً / قديماً | *Lehen* / *Lehenago* |
-| دائماً | *Beti* |
+| سابقًا / قديمًا | *Lehen* / *Lehenago* |
+| دائمًا | *Beti* |
 | كل يوم | *Egunero* |
-| غالباً / كثيراً | *Sarri* / *Askotan* |
+| غالبًا / كثيرًا | *Sarri* / *Askotan* |
 
 ## نص مقارن قصير
 
-> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — أمس ذهبت إلى منزل إراتي، شربت قهوة وعدت في الساعة الثانية عشرة.
+> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — أمس ذهبت إلى منزل Irati، شربت قهوة وعدت في الساعة الثانية عشرة.
 >
-> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — سابقاً كنت أذهب إلى منزل إراتي كل أسبوع. هناك كنا نشرب القهوة ونتحدث طويلاً.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — سابقًا كنت أذهب إلى منزل Irati كل أسبوع. هناك كنا نشرب القهوة ونتحدث طويلًا.
 >
 > **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — أمس، بينما كنا نشرب القهوة، رن الهاتف.
 
 ## أخطاء شائعة
 
-1. **فعل عادي + -tzen** تعمل تقريباً دائماً. انتبه: *jan → jaten* (ليس *jantzen*)، *edan → edaten*، *egin → egiten*، *ikusi → ikusten*، *erosi → erosten*. يتم حفظ هذه الأفعال في المستوى A1.
-2. **لا تترجم حرفياً "كنت أكون"**: في اللغة الباسكية، يغطي الماضي الناقص جزءاً كبيراً من استخدامات الماضي الوصفي، دون الحاجة لإضافة *ari*.
-3. **الفعل المساعد هو نفسه** المستخدم مع صيغة الفعل (partizipio) (*nintzen, nuen*)؛ الشيء الوحيد الذي يتغير هو صيغة الفعل الرئيسي.
+1. **فعل عادي + -tzen** تعمل تقريبًا دائمًا. انتبه: *jan → jaten* (ليس *jantzen*)، *edan → edaten*، *egin → egiten*، *ikusi → ikusten*، *erosi → erosten*. يتم حفظ هذه الأفعال في المستوى A1.
+2. **لا تترجم حرفيًا "كنت أكون"**: في اللغة الباسكية، يغطي الماضي الناقص جزءًا كبيرًا من استخدامات الماضي الوصفي، دون الحاجة لإضافة *ari*.
+3. **الفعل المساعد هو نفسه** المستخدم مع صيغة الفعل (partizipioa) (*nintzen, nuen*)؛ الشيء الوحيد الذي يتغير هو صيغة الفعل الرئيسي.
 
-> **ملخص عملي:** إذا كانت الجملة تجيب على "ماذا حدث؟" → *partizipio + الفعل المساعد* (burutua). إذا كانت تجيب على "ماذا كنت تفعل عادةً؟" أو "كيف كان؟" → *-tzen + الفعل المساعد في الماضي* (ez-burutua). إذا كانت تجيب على "ماذا كنت تفعل في تلك اللحظة؟" → *-tzen ari + izan في الماضي* (progresiboa).
+> **ملخص عملي:** إذا كانت الجملة تجيب على "ماذا حدث؟" → *partizipioa + الفعل المساعد* (burutua). إذا كانت تجيب على "ماذا كنت تفعل عادةً؟" أو "كيف كان؟" → *-tzen + الفعل المساعد في الماضي* (ez-burutua). إذا كانت تجيب على "ماذا كنت تفعل في تلك اللحظة؟" → *-tzen ari + izan في الماضي* (progresiboa).

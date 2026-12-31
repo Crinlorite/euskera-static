@@ -92,7 +92,7 @@ exercises:
     es: A on ei eth bar?
 ---
 
-En aranés utilizam dus vèrbs diferents, "aver" e "èster", entà dues idèes: **existir** ("i a ua farmàcia en quartièr?") e **trobar-se** ("era farmàcia ei ena carrèra Major"). Eth basc emplegue eth madeish vèrb, *egon*, entà ambdues, mès les distinguís fòrça clarament pera forma dera frasa, e ei quauquarren que conven fixar lèu.
+En aranés utilizam dus vèrbs diferents, "auer" e "èster", entà dues idèes: **existir** ("i a ua farmàcia en quartièr?") e **trobar-se** ("era farmàcia ei ena carrèra Major"). Eth basc emplegue eth madeish vèrb, *egon*, entà ambdues, mès les distinguís fòrça clarament pera forma dera frasa, e ei quauquarren que conven fixar lèu.
 
 ## Existir vs èster
 
@@ -101,11 +101,11 @@ En aranés utilizam dus vèrbs diferents, "aver" e "èster", entà dues idèes: 
 | **Existir** ("i a") | **bada(go)** + substantiu (en partitiu en demanar; damb *bat* o un nombre en afirmar) | *Auzoan **badago** tabernarik?* — I a bèth bar en quartièr? |
 | **Èster** (trobar-se) | substantiu concrèt + lòc + **dago** | *Taberna kalean **dago***. — Eth bar ei ena carrèra. |
 
-Quan demandes se quauquarren **existís** (non pas a on ei, senon se n'i a), utilize eth modèl damb **bada(go)**.
+Quan demanes se quauquarren **existís** (non pas a on ei, senon se n'i a), utiliza eth modèl damb **bada(go)**.
 
 ## Era qüestion: Ba al dago…?
 
-Es dues formes son frecuentes:
+Es dues formes son freqüentes:
 
 - **Ba al dago + X-rik?** — forma estandard (damb era particula interrogatiua *al*).
 - **Bada(go) + X-rik?** — forma quotidiana, sense *al*.
@@ -135,24 +135,24 @@ Entà díder **"non i a"** utilizam eth partitiu **`-rik`** sus eth substantiu:
 |---|---|
 | *Ez dago **tabernarik**.* | Non i a bar(s). |
 | *Ez dago **supermerkaturik**.* | Non i a supermercat. |
-| *Ez dago **kafetegirik**.* | Non i a cafetaria. |
+| *Ez dago **kafetegirik**.* | Non i a cafeteria. |
 | *Ez dago **komun publikorik**.* | Non i a banhs publics. |
 
-> Eth sufix **`-rik`** (o `-ik` darrèr de consonanta) ei eth "partitiu": marque un substantiu indefinit en qüestions e negacions. Lo veiram tanben damb d'auti vèrbs (*Ez dut anaiarik* — "non è frairs").
+> Eth sufixe **`-rik`** (o `-ik` darrèr de consonanta) ei eth "partitiu": marque un substantiu indefinit en qüestions e negacions. Lo veiram tanben damb d'auti vèrbs (*Ez dut anaiarik* — "non è frairs").
 
-## Quan ja sabes qu'existís — demanda pera localizacion
+## Quan ja sabes qu'existís — demana pera localizacion
 
-Un còp que te confirmen qu'existís, çò naturau ei demandar **a on ei**, e alavetz cambies ath modèl dera leccion anteriora:
+Un còp que te confirmen qu'existís, çò naturau ei demanar **a on ei**, e alavetz càmbies ath modèl dera leçon anteriora:
 
-> — *Ba al dago kutxazain automatikorik herrian?* — I a un caishièr automatic en pòble?
+> — *Ba al dago kutxazain automatikorik herrian?* — I a un caishèr automatic en pòble?
 >
 > — *Bai, badago.* — Òc, i a.
 >
 > — ***Non dago?*** — A on ei?
 >
-> — *Banketxearen ondoan dago.* — Ei ath costat deth banc.
+> — *Banketxearen ondoan dago.* — Ei ath costat dera banca.
 
-## Mini-dialòg complet
+## Mini-dialòg complèt
 
 > — *Egun on, barkatu! Auzoan **ba al dago** liburutegirik?*
 >

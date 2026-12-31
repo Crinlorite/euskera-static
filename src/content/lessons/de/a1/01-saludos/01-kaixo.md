@@ -92,7 +92,7 @@ exercises:
   explanation: '"On" bedeutet „gut“ und kommt in vielen Grüßen vor: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
-Im Baskischen ändern sich die Grüße je nach Tageszeit. Die universelle und gebräuchlichste Formel ist **Kaixo**, das zu jeder Zeit und mit fast jedem verwendet wird – genau wie "Hallo" auf Deutsch. **Hepa** oder **Aupa** sind noch informellere Alternativen, besonders unter jungen Leuten und Freunden.
+Im Baskischen ändern sich die Grüße je nach Tageszeit. Die universelle und gebräuchlichste Formel ist **Kaixo**, das zu jeder Zeit und mit fast allen verwendet wird – genau wie „Hallo“ auf Deutsch. **Hepa** oder **Aupa** sind noch informellere Alternativen, besonders unter jungen Leuten und Freunden.
 
 ## Grüße je nach Tageszeit
 
@@ -101,25 +101,25 @@ Im Baskischen ändern sich die Grüße je nach Tageszeit. Die universelle und ge
 | Morgens, bis mittags | *Egun on* | Guten Morgen |
 | Mittags / Essenszeit | *Eguerdi on* | Guten Mittag |
 | Nachmittags, nach dem Essen | *Arratsalde on* | Guten Nachmittag |
-| Nachts und zum Abschied | *Gabon* | Gute Nacht |
+| Abends und nachts, auch zum Abschied | *Gabon* | Guten Abend / Gute Nacht |
 | Jederzeit | *Kaixo* / *Hepa* / *Aupa* | Hallo |
 
-`On` bedeutet "gut" und kommt in vielen Grüßen vor: *egun on* bedeutet wörtlich "guter Tag".
+`On` bedeutet „gut“ und kommt in vielen Grüßen vor: *egun on* bedeutet wörtlich „guter Tag“.
 
 ## Wiedersehen
 
-Wenn du jemanden triffst, den du lange nicht gesehen hast, ist die natürliche Begrüßung **Aspaldiko!** ("lange nicht gesehen!").
+Wenn du jemanden triffst, den du lange nicht gesehen hast, ist die natürliche Begrüßung **Aspaldiko!** („lange nicht gesehen!“).
 
 ## Verabschiedungen
 
-Die universellste Verabschiedung ist **Agur**, was "Tschüss" entspricht. Ebenfalls gebräuchlich sind:
+Die universellste Verabschiedung ist **Agur**, was „Tschüss“ entspricht. Ebenfalls gebräuchlich sind:
 
 - **Gero arte** — bis später
 - **Bihar arte** — bis morgen
 - **Hurrengora arte** — bis zum nächsten Mal
-- **Ondo ibili** / **Ondo segi** — mach's gut (wörtlich: "geh gut")
+- **Ondo ibili** / **Ondo segi** — mach's gut (wörtlich: „geh gut“)
 
-## "Danke" und "gern geschehen"
+## „Danke“ und „gern geschehen“
 
 Zwei Sätze, die du ständig verwenden wirst:
 

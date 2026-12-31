@@ -91,7 +91,7 @@ exercises:
     es: El wifi és gratuït
 ---
 
-Ja saps com arribar-hi; ara toca **dormir**. De l'hotel a la casa rural (*landetxea* —molt típic d'Euskal Herria), aquesta lliçó cobreix la reserva, el check-in i les preguntes de l'estada.
+Ja saps com arribar-hi; ara toca **dormir**. De l'hotel a la casa rural (*landetxea* — molt típic d'Euskal Herria), aquesta lliçó cobreix la reserva, el check-in i les preguntes de l'estada.
 
 ## On dormir
 

@@ -135,10 +135,10 @@ Luăm *ikusi* (a vedea) ca exemplu:
 
 | Pronume + subiect | Forma | Română |
 |---|---|---|
-| Nik | **ikusi dut** | Am văzut |
+| Nik | **ikusi dut** | Eu am văzut |
 | Zuk | **ikusi duzu** | Ai văzut |
 | Hark | **ikusi du** | A văzut (el/ea) |
-| Guk | **ikusi dugu** | Am văzut |
+| Guk | **ikusi dugu** | Noi am văzut |
 | Zuek | **ikusi duzue** | Ați văzut |
 | Haiek | **ikusi dute** | Au văzut |
 
@@ -146,7 +146,7 @@ Luăm *ikusi* (a vedea) ca exemplu:
 
 ## Propoziții tipice
 
-- *Gaur goizean egunkaria irakurri dut.* — Azi dimineață am citit ziarul.
+- *Gaur goizean egunkaria irakurri dut.* — Azi-dimineață am citit ziarul.
 - *Bazkaltzeko arraina jan dut.* — La prânz am mâncat pește.
 - *Lagunekin kafea hartu dut.* — Am băut o cafea cu prietenii.
 - *Mikelek ardoa erosi du.* — Mikel a cumpărat vin.
@@ -161,7 +161,7 @@ Pentru a spune „nu am făcut X”, **ez** se pune înaintea auxiliarului:
 >
 > *Ez du egunkaria irakurri.* — Nu a citit ziarul.
 >
-> *Ez dugu ardorik edan.* — Nu am băut vin. (Observă *ardorik*: la negație, complementul poartă de obicei particula partitivă **-rik**.)
+> *Ez dugu ardorik edan.* — Nu am băut vin. (Observă *ardorik*: la negație, complementul poartă de obicei sufixul partitiv **-rik**.)
 
 ## Mini-dialog
 

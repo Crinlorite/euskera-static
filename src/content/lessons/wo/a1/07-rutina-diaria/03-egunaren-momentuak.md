@@ -142,7 +142,7 @@ Ngir wax kañ (ci ban jamono ci bés bi) mbir di am, yokk **-(e)an** ci reen (ra
 
 ## "Bu suba / bu ngoon" — sufiks `-(e)ko`
 
-Ngir wone **ban waxtu ci bés bi**, nga teg baat bi ak **-(e)ko** ci kanam waxtu bi:
+Ngir wone **ban waxtu ci bés bi**, nga teg baat bi ak **-(e)ko** ci kanamu waxtu bi:
 
 | Waxtu bu mat | Euskera |
 |---|---|
@@ -161,7 +161,7 @@ Yii di ñëw bés bu ne:
 
 | Euskera | Wolof |
 |---|---|
-| *gaur* | téy |
+| *gaur* | tey |
 | *atzo* | démb |
 | *bihar* | ëllëg |
 | *etzi* | gannaaw ëllëg |
@@ -177,6 +177,6 @@ Yii di ñëw bés bu ne:
 >
 > *Atzo arratsaldean zinemara joan ginen.* — Démb ci ngoon dem nanu sinemaa.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — Téy ci fukki waxtu ci guddi dinaa reer.
+> *Gaur gaueko hamarretan afalduko dut.* — Tey ci fukki waxtu ci guddi dinaa reer.
 
 > **Kàddu ci aada:** Euskal Herria dañu ko xam ci *iluntze* — waxtu timis wi, mbooloom xarit yi di génn *poteo* (wër wu naan yu ndaw, zurito). Du ngoon, du guddi: jamonoy bés bi la, am na boppam.

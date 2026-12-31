@@ -107,7 +107,7 @@ exercises:
 
 | Фраза | Русский |
 |---|---|
-| *Hau Maialen da.* | Это Maialen. |
+| *Hau Maialen da.* | Это Майален. |
 | *Hau nire laguna da.* | Это моя подруга. |
 | *Hau nire bizilaguna da.* | Это мой сосед. |
 | *Hauek nire lankideak dira.* | Это мои коллеги. |
@@ -120,7 +120,7 @@ exercises:
 
 | Фраза | Русский |
 |---|---|
-| *Bera Maialen da.* | Она — Maialen. |
+| *Bera Maialen da.* | Она — Майален. |
 | *Bera nire bizilaguna da.* | Он/она — мой сосед/моя соседка. |
 | *Bera medikua da.* | Он/она — врач. |
 
@@ -140,7 +140,7 @@ exercises:
 
 Как вы уже знаете на примере *izan*, отрицательная частица ставится перед глаголом:
 
-- *Hau **ez da** Egoitz.* — Это не Egoitz.
-- *Bera **ez da** mediku, irakaslea da.* — Он/она не врач, он(а) учитель.
+- *Hau **ez da** Egoitz.* — Это не Эгойц.
+- *Bera **ez da** mediku, irakaslea da.* — Он/она не врач, он/она учитель.
 
 > **Лайфхак:** чтобы не путаться с порядком слов, помните, что в отрицании **ez всегда ставится прямо перед спрягаемым глаголом**: *ez da*, *ez naiz*, *ez gara*.

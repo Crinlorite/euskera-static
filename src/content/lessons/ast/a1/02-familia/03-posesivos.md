@@ -77,7 +77,7 @@ Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'as
 
 ## Familia + posesivos
 
-Combina lo aprendío pa describir a la to familia:
+Combina lo deprendío pa describir a la to familia:
 
 - *Nire aita Mattin da.* — El mio padre ye Mattin.
 - *Zure ama nongoa da?* — ¿D'ónde ye la to madre?

@@ -100,7 +100,7 @@ exercises:
     es: 'MAINTENANT : je suis en route'
 ---
 
-Dernière leçon de l'unité — et la fin d'un grand cycle : avec le futur déjà en poche, **tu maîtrises les trois temps**. Cette leçon ajoute la touche finale (*ohi*, l'équivalent basque de "avoir l'habitude de") et te fait jongler avec une même idée au passé, au présent d'habitude et au futur. C'est exactement ce qu'un jury de A2 veut entendre.
+Dernière leçon de l'unité — et la fin d'un grand cycle : avec le futur déjà en poche, **tu maîtrises les trois temps**. Cette leçon ajoute la touche finale (*ohi*, l'équivalent basque de "avoir l'habitude de") et te fait jongler avec une même idée au passé, au présent d'habitude et au futur. C'est exactement ce qu'un jury de niveau A2 veut entendre.
 
 ## "Ohi" — l'habitude en basque
 

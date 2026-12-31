@@ -76,7 +76,7 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: 'Jobban szeretem a halat, mint a húst' }
 ---
 
-Ez a lecke az asztalnál rendelés formuláit gyűjti össze: hogyan építsd fel a lehen/bigarren/postrea sorrendet, hogyan mondd, hogy "nekem", és hogyan fejezd ki, mit szeretsz jobban.
+Ez a lecke az asztalnál való rendelés formuláit gyűjti össze: hogyan építsd fel a lehen/bigarren/postrea sorrendet, hogyan mondd, hogy "nekem", és hogyan fejezd ki, mit szeretsz jobban.
 
 ## A pincér kérdése
 

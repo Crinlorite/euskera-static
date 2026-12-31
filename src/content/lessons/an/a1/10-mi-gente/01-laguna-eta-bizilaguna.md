@@ -95,11 +95,11 @@ Muito productivo en basco. Significa "miembro / companyero":
 As dos se traducen como "vecín", pero bi ha un matiz:
 
 - **bizilaguna** → qui vive en o tuyo mesmo edificio / portal. Lo veyes en l'ascensor, en a escalera.
-- **auzokidea** → vecín d'o barrio, en un sentiu mas amplo.
+- **auzokidea** → vecín d'o barrio, en un sentiu más amplo.
 
-En a conversa cotidiana se mezclan, pero en contextos formals (chuntas de comunidat, avisos en o portal) gosa amaneixer **bizilaguna**.
+En a conversa cutiana se mezclan, pero en contextos formals (chuntas de comunidat, avisos en o portal) gosa amaneixer **bizilaguna**.
 
-## Kuadrilla — bella cosa mas que un grupo d'amigos
+## Kuadrilla — bella cosa más que un grupo d'amigos
 
 A **kuadrilla** ye una institución social muito d'Euskal Herria: un grupo zarrau d'amigos/as que se forma normalment en l'adolescencia y se mantiene mientres decadas.
 

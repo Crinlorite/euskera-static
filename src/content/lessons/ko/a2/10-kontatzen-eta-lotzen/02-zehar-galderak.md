@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-**-n**을 붙이는 방법: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (한 줄로 끝나는 규칙은 없습니다. *da, gara, zara, dira*는 *-a*를 *-en*으로 바꿉니다. *du, dago*와 자음으로 끝나는 것은 *-en*을 붙입니다. 인칭 표시로 끝나는 것——*duzu, dugu, dute*——과 *dauka*는 *-n*만 붙입니다. 끝의 *-t*는 <em>-da-</em>가 됩니다. 며칠만 지나면 귀에 익어서 저절로 될 거예요.)
+**-n**을 붙이는 방법: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (한 줄로 끝나는 규칙은 없습니다. *da, gara, zara, dira*는 *-a*를 *-en*으로 바꿉니다. *du, dago*와 자음으로 끝나는 것은 *-en*을 붙입니다. 인칭 표시로 끝나는 것—*duzu, dugu, dute*—과 *dauka*는 *-n*만 붙입니다. 끝의 *-t*는 <em>-da-</em>가 됩니다. 며칠만 지나면 귀에 익어서 저절로 될 것입니다.)
 
 ## "Ea" — 만능 단어
 

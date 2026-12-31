@@ -123,8 +123,8 @@ exercises:
 ## A1レベルの典型的なケース
 
 - *Ni langilea naiz, baina gaur nekatuta nago.* — 私は働き者ですが、今日は疲れています。
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitzはとても感じの良い人ですが、怒っています。
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Maialenのお母さんは若いです。今日は彼女の誕生日なので、喜んでいます。
+- *Egoitz oso jatorra da, baina haserre dago.* — エゴイツはとても感じの良い人ですが、怒っています。
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — マイアレンのお母さんは若いです。今日は彼女の誕生日なので、喜んでいます。
 
 ## 正しい質問の仕方
 

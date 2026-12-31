@@ -96,7 +96,7 @@ Jënd, xam nga ko ba A1. Njàng bii mooy **niwoo 2 bu bitik**: natt yére, xeex 
 | Mën naa ko natt? | *Probatu dezaket?* |
 | Néegu natt | *probagela* |
 | Dayo bi | *neurria* |
-| Ban dayo nga jëfandikoo? | *Zein neurri erabiltzen duzu?* |
+| Ban dayo ngay jëfandikoo? | *Zein neurri erabiltzen duzu?* |
 | Jekk na ma / jekkul ma | *Ondo / gaizki geratzen zait* |
 | Mag na torop / tuuti na torop | *Handiegia / txikiegia* |
 | Am ngeen ko ci beneen melo? | *Beste kolore batean baduzue?* |
@@ -142,7 +142,7 @@ Xoolal NOR-NORI-NORK yu lëkkaloo: *itzuliko didazue* (dingeen ma ko delloo), *i
 >
 > *Deskontuarekin, **19,95 euro** bakarrik.* — Ak wàññi bi, 19,95 euro rekk.
 >
-> *Bi erosita, **hirugarrena doan**.* — Bu jëndee ñaar, bu ñetteel bi amul njëg.
+> *Bi erosita, **hirugarrena doan**.* — Boo jëndee ñaar, bu ñetteel bi amul njëg.
 
 ## Dajale bu saaku
 

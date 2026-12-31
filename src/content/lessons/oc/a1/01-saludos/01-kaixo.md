@@ -92,38 +92,38 @@ exercises:
   explanation: '"On" signifique "bon" e apareish en fòrça salutacions: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
-En basc, es salutacions cambien segontes eth moment deth dia. Era formula universau e era mès comuna ei **Kaixo**, que s'emplegue a quinsevolh ora damb gaireben quinsevolh persona — parièr coma "adiu" en aranés. **Hepa** o **Aupa** son alternatives encara mès informaus, sustot entre joeni e amics.
+En basc, es salutacions càmbien segontes eth moment deth dia. Era formula universau e era mès comuna ei **Kaixo**, que s'emplegue a quinsevolha ora damb gaireben quinsevolha persona — parièr coma "adiu" en aranés. **Hepa** o **Aupa** son alternatives encara mès informaus, sustot entre joeni e amics.
 
 ## Salutacions per moment deth dia
 
 | Quan | Basc | Aranés |
 |---|---|---|
-| Matin, enquiath meddia | *Egun on* | Bon dia |
-| Mieidia / ora de dinar | *Eguerdi on* | Bon meddia |
-| Vrèspe, dempús de dinar | *Arratsalde on* | Bon vrèspe |
+| Maitin, enquiath meddia | *Egun on* | Bon dia |
+| Meddia / ora de dinar | *Eguerdi on* | Bon meddia |
+| Vrèspe, dempús de dinar | *Arratsalde on* | Bona tarde |
 | Net e comiat de net | *Gabon* | Bona net |
-| Quinsevolh moment | *Kaixo* / *Hepa* / *Aupa* | Adiu / Hola |
+| Quinsevolh moment | *Kaixo* / *Hepa* / *Aupa* | Adiu / Òla |
 
 `On` vò díder "bon", e apareish en fòrça salutacions: *egun on* literaument ei "dia bon".
 
 ## Retrobades
 
-Quan vedes a bèth un que hè temps que non vedies, era salutacion naturau ei **Aspaldiko!** ("quant de temps!").
+Quan ves a bèth un que hè temps que non vedies, era salutacion naturau ei **Aspaldiko!** ("quant de temps!").
 
 ## Comiats
 
-Eth comiat mès universau ei **Agur**, equivalent a "adiu". Tanben son frequenti:
+Eth comiat mès universau ei **Agur**, equivalent a "adiu". Tanben son freqüenti:
 
 - **Gero arte** — a lèu
 - **Bihar arte** — a deman
-- **Hurrengora arte** — enquia era pròplèu
+- **Hurrengora arte** — enquiara pròplèu
 - **Ondo ibili** / **Ondo segi** — que vage ben (literaument: "camina ben")
 
 ## "Gràcies" e "d'arren"
 
-Dues frases que emplegaràs constantament:
+Dues frases qu'emplegaràs constantament:
 
 - **Eskerrik asko** (o **Mila esker**) — fòrça gràcies
 - **Ez horregatik** — d'arren
 
-> **Nòta culturau:** en Euskal Herria fòrça gent altèrne castelhan e basc damb naturalitat. Començar era conversacion damb *Kaixo* o *Egun on* ei ua manèra aimabla de mostrar que coneishes era lengua.
+> **Nòta culturau:** en Euskal Herria fòrça gent altèrne castelhan e basc damb naturalitat. Començar era conversacion damb *Kaixo* o *Egun on* ei ua manèra amabla de mostrar que coneishes era lengua.

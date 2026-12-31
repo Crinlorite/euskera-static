@@ -92,7 +92,7 @@ exercises:
     es: fer a foto
 ---
 
-Nueva unidat: **aire libre**. Empecipiamos por o escenario — mont, selva, río y mar — que en Euskal Herria no ye un decorau: ye plan de domingo, relichión laica y tema de conversación infinito.
+Nueva unidat: **aire libre**. Prencipiamos por o escenario — mont, selva, río y mar — que en Euskal Herria no ye un decorau: ye plan de domingo, relichión laica y tema de conversación infinito.
 
 ## O mont
 
@@ -109,7 +109,7 @@ Nueva unidat: **aire libre**. Empecipiamos por o escenario — mont, selva, río
 
 > *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Sendero entalto, en dos horas plegaremos ta la tuca.
 >
-> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Caminemos por a selva y no viemos a dengún. Paz.
+> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Caminemos por a selva y no viemos a denguno. Paz.
 
 ## L'augua
 
@@ -131,7 +131,7 @@ Nueva unidat: **aire libre**. Empecipiamos por o escenario — mont, selva, río
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agüerro a selva tiene colors preciosas.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ixe árbol ye muito viello: mas de cient anyos. (Comparativos d'a unidat 04.)
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ixe árbol ye muito viello: más de cient anyos. (Comparativos d'a unidat 04.)
 
 ## Dialogo: o plan de domingo
 

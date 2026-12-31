@@ -124,7 +124,7 @@ Para responder "às (horas)", pegue a hora no plural e troque *-ak* por **-etan*
 | bost eta erdiak | **bost eta erdietan** (às cinco e meia) |
 | zazpiak eta laurden | **zazpiak eta laurdenetan** (às sete e quinze) |
 | zazpiak eta bost | **zazpiak eta bostean** (às sete e cinco: com minutos, o caso vai no singular) |
-| zortziak laurden gutxi | **zortziak laurden gutxitan** (quinze para as oito) |
+| zortziak laurden gutxi | **zortziak laurden gutxitan** (às quinze para as oito) |
 
 ## Um dia completo — modelo
 
@@ -148,7 +148,7 @@ Siga este modelo com suas informações reais. É a melhor maneira de fixar o qu
 ## Frases úteis para conectar
 
 - *Lehenengo* — primeiro
-- *Gero / Ondoren* — logo, depois
+- *Gero / Ondoren* — depois, mais tarde
 - *Eta gero* — e depois
 - *Azkenik* — finalmente
 - *Egunero* — todos os dias
@@ -156,4 +156,4 @@ Siga este modelo com suas informações reais. É a melhor maneira de fixar o qu
 - *Beti* — sempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** em Euskal Herria muita gente almoça (*bazkaldu*) entre 14h e 15h e janta (*afaldu*) bem tarde, por volta das 21h-22h. O *hamaiketakoa* — o lanche das onze da manhã, geralmente um *pintxo* ou sanduíche — é uma instituição. Se você estiver com uma *cuadrilla* (turma de amigos) e às 11h alguém disser *hamaiketakoa egitera goaz*, já sabe o que vem por aí.
+> **Nota cultural:** em Euskal Herria muita gente almoça (*bazkaldu*) entre 14h e 15h e janta (*afaldu*) bem tarde, por volta das 21h-22h. O *hamaiketakoa* — o lanche das onze da manhã, geralmente um *pintxo* ou sanduíche — é uma instituição. Se você estiver com uma *kuadrilla* (turma de amigos) e às 11h alguém disser *hamaiketakoa egitera goaz*, já sabe o que vem por aí.

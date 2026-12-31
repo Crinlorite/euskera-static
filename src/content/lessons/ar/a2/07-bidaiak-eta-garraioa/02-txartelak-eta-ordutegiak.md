@@ -115,11 +115,11 @@ exercises:
 | الجدول الزمني | *ordutegia* |
 | الرصيف | *nasa* |
 
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — مرحباً، تذكرة ذهاب وعودة إلى بلباو، من فضلك.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — مرحبًا، تذكرة ذهاب وعودة إلى بلباو، من فضلك.
 >
 > *— **Zenbat balio du**?* — كم سعرها؟
 >
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8.50 يورو. سيغادر القطار من الرصيف رقم 2 في الساعة العاشرة والربع.
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 يورو. سيغادر القطار من الرصيف رقم 2 في الساعة العاشرة والربع.
 
 ## أسئلة حول الجدول الزمني
 
@@ -127,9 +127,9 @@ exercises:
 >
 > ***Noiz iritsiko gara** Gasteizera?* — متى سنصل إلى فيتوريا؟
 >
-> ***Zenbat denbora** behar da Iruñera?* — كم يستغرق الوصول إلى بامبلونا؟
+> ***Zenbat denbora** behar da Iruñera?* — كم يستغرق الوصول إلى بنبلونة؟
 >
-> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — آخر حافلة تغادر في الساعة الحادية عشرة ليلاً.
+> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — آخر حافلة تغادر في الساعة الحادية عشرة ليلًا.
 
 ## التأخير والالتزام بالمواعيد
 

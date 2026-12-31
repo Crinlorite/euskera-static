@@ -79,7 +79,7 @@ exercises:
     es: jurnal bu téy
 ---
 
-Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu bees** yi A2 yokk ci kos bu A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ñoom lañuy feeñ ci bépp egzame A2, te motali nañu "róos" bu euskera.
+Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu bees** yi A2 yokk ci kos bu A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ñoom lañuy feeñ ci bépp egzame A2, te mottali nañu "róos" bu euskera.
 
 ## NORENTZAT — ngir kan (ku ko jot)
 
@@ -99,7 +99,7 @@ Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu b
 
 > *Hau **zuretzat** da.* — Lii ngir yow la.
 >
-> *Opari bat erosi dut **Garazirentzat**.* — Jënd naa kadóo ngir Garazi.
+> *Opari bat erosi dut **Garazirentzat**.* — Jënd naa kado ngir Garazi.
 >
 > *Liburu hau **ikasle gazteentzat** da.* — Téere bii ngir ndongo yu ndaw la.
 
@@ -136,7 +136,7 @@ Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu b
 >
 > *Itsaso**rantz** dago etxea.* — Kër gi jëm na géej.
 
-> **Wuuteek NORA (-ra):** *NORA* wone na bérab bu dëgg ("maa ngi dem Bilbao"); *NORANTZ* dafay wone fi nga jublu rekk ("maa ngi jëm Bilbao", te wóorul ne dinga àgg).
+> **Wuuteek NORA (-ra):** *NORA* wone na barab bu dëgg ("maa ngi dem Bilbao"); *NORANTZ* dafay wone fi nga jublu rekk ("maa ngi jëm Bilbao", te wóorul ne dinga àgg).
 
 ## ZERGATIK / NORENGATIK — ndax (sabab)
 
@@ -162,13 +162,13 @@ Ngir laaj sabab: **zergatik?** (lutax?). Ngir tontu ak tur: **-a(ren)gatik** (*l
 
 ## NONGO / NOIZKO — bu fan / bu kañ
 
-Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu bérab walla jamono mu nekk **melokaan** (attribut):
+Gis nga *NON* (-an: ci) ci A1. **NONGO** ak **NOIZKO** soppi nañu barab walla jamono mu nekk **melokaan** (attribut):
 
 | Wolof | Euskera |
 |---|---|
 | Nit ñi **bu** Bilbao | *Bilbo**ko** jendea* |
 | Misee **bu** Donosti | *Donostia**ko** museoa* |
-| Jurnal **bu** téy | *Gaur**ko** egunkaria* |
+| Jurnaal **bu** tey | *Gaur**ko** egunkaria* |
 | Egzame **bu** ëllëg | *Bihar**ko** azterketa* |
 | Xew **bu** sulet | *Uztaileko jaia* |
 
@@ -224,4 +224,4 @@ Léegi mën nga jëfandikoo kas yu ñu miin yépp:
 
 > **Def A2:** bindal benn kàddu ci kas bu ne, ak tur *herri* (dëkk). Dinga gis naka màndarga bu euskera yépp di dox ci benn baat.
 
-> **Kàddu ci njàng:** deklinasooŋ yii "bunt lañu jëm B1": bu nga leen moom, mën nga tabax kàddu yu bare xibaar (bérab, sabab, melokaan, jëme). Ci B1 dees na xóot jëfandikoo yu xóot, te yokk yeneen (ënsitirumaantal ak maanaa bu sabab, partitif bu yaatu).
+> **Kàddu ci njàng:** deklinasooŋ yii "bunt lañu jëm B1": bu nga leen moom, mën nga tabax kàddu yu bare xibaar (barab, sabab, melokaan, jëme). Ci B1 dees na xóot jëfandikoo yu xóot, te yokk yeneen (ënsitirumaantal ak maanaa bu sabab, partitif bu yaatu).

@@ -106,16 +106,16 @@ exercises:
     es: una ciudat gran
 ---
 
-Ista lección aplega tot o d'a unidat: vocabulario de puestos, locativo `-(e)an`, posicions espacials (*aurrean*, *ondoan*…), y a distinción **existir / ubicar-se** (*badago* / *dago*). Cuan remates, podrás describir o tuyo barrio u lugar con frases reals.
+Ista lección aplega tot o d'a unidat: vocabulario de puestos, locativo `-(e)an`, posicions espacials (*aurrean*, *ondoan*…), y a distinción **existir / ubicar-se** (*badago* / *dago*). Cuan remates, podrás describir o tuyo barrio u lugar con frases reyals.
 
 ## O esquema d'una descripción
 
 Una descripción tipica de barrio u lugar sigue ista orden:
 
-1. **Cómo ye** o puesto (mida, caracter): *Nire auzoa txikia eta polita da.*
+1. **Cómo ye** o puesto (mida, carácter): *Nire auzoa txikia eta polita da.*
 2. **Qué bi ha** y qué no bi ha: *Auzoan badago liburutegia, baina ez dago zinemarik.*
 3. **An ye** cada cosa important: *Liburutegia plazaren ondoan dago.*
-4. **An vives tu** y a o costau de qui: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
+4. **An vives tu** y a o costau de quí: *Ni Maialenen ondoan bizi naiz, etxe txiki batean.*
 
 ## Vocabulario de descripción
 
@@ -134,7 +134,7 @@ Una descripción tipica de barrio u lugar sigue ista orden:
 | *erdigunean* | en o centro |
 | *kanpoaldean* | en as afueras |
 
-> Recuerda: os adchectivos en basco van **dezaga d'o substantivo** y se les anyade l'articlo `-a`. *Auzo + handi + a* → *auzo handia* ("o barrio gran"); *auzo + txiki + a* → *auzo txikia*.
+> Recuerda: os adchectivos en basco van **dezaga d'o substantivo** y se les adhibe l'articlo `-a`. *Auzo + handi + a* → *auzo handia* ("o barrio gran"); *auzo + txiki + a* → *auzo txikia*.
 
 ## Combinar-lo tot: eixemplo modelo
 
@@ -142,7 +142,7 @@ Una descripción tipica de barrio u lugar sigue ista orden:
 
 Traducción libre:
 
-> Vivo en Pamplona, en o barrio Txantrea. O barrio no ye guaire gran, pero ye tranquilo y poliu. En o barrio bi ha un supermercau chico, dos tabiernas y una panadería. A escuela ye a o costau d'a plaza, y a biblioteca dezaga d'a escuela. O parque ye gran, y muit bueno pa os ninos. En o barrio no bi ha cine, pero ixo no ye un problema: o cine ye en o centro, y ye amán. A mía casa ye en o segundo piso, en una carrera tranquila.
+> Vivo en Pamplona, en o barrio Txantrea. O barrio no ye guaire gran, pero ye tranquilo y poliu. En o barrio bi ha un supermercau chico, dos tabiernas y una fornería. A escuela ye a o costau d'a plaza, y a biblioteca dezaga d'a escuela. O parque ye gran, y muito bueno pa os ninos. En o barrio no bi ha cine, pero ixo no ye un problema: o cine ye en o centro, y ye amán. A mía casa ye en o segundo piso, en una carrera tranquila.
 
 ## Preguntas que te ferán
 
@@ -164,4 +164,4 @@ Imachina que o tuyo companyero/a no conoixe o tuyo barrio. Describe:
 4. Qué tres cosas **no bi ha** (con *ez dago … rik*).
 5. An ye a tuya casa concretament (carrera, planta, a o costau de qué).
 
-> **Nota cultural:** muitos barrios y lugars bascos tienen como referencia o **frontoia** (frontón) y a **eliza** (ilesia), normalment un a o costau de l'atro y amán d'a plaza principal. Si o tuyo barrio tiene plaza, frontón u ilesia, ye a millor referencia pa orientar a belún.
+> **Nota cultural:** muitos barrios y lugars bascos tienen como referencia o **frontoia** (frontón) y a **eliza** (ilesia), normalment un a o costau de l'atro y amán d'a plaza prencipal. Si o tuyo barrio tiene plaza, frontón u ilesia, ye a millor referencia pa orientar a belún.

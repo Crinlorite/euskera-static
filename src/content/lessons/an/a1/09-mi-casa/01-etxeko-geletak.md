@@ -89,7 +89,7 @@ exercises:
     es: An ye a cocina?
 ---
 
-Empecipiamos por o mas basico de cualsiquier vivienda: as **estancias**. A parola cheneral pa "sala / habitación" ye **gela**, y a mayor parte d'os nombres d'as estancias se construyen combinando una radiz con `-gela`.
+Prencipiamos por o más basico de cualsiquier vivienda: as **estancias**. A parola cheneral pa "sala / habitación" ye **gela**, y a mayor parte d'os nombres d'as estancias se construyen combinando una radiz con `-gela`.
 
 ## Vocabulario base
 
@@ -115,7 +115,7 @@ O basco ye muito transparent con istas parolas. Si miras cómo son composadas, l
 - **egongela** → *egon* (estar) + *gela* = "sala d'estar" → salón
 - **sukaldea** → *su* (fuego) + *aldea* (zona) = "zona d'o fuego" → cocina
 
-> **Komuna** y **bainugela** son sinonimos: *komuna* ye a parola cotidiana, mientres que *bainugela* (literalment "sala de banyo") ye bella cosa mas formal.
+> **Komuna** y **bainugela** son sinonimos: *komuna* ye a parola cutiana, mientres que *bainugela* (literalment "sala de banyo") ye bella cosa más formal.
 
 ## Edificio: planta y ascensor
 

@@ -79,15 +79,15 @@ exercises:
     es: li dèri (es)
 ---
 
-Eth passat NOR-NORI-NORK seguís era madeisha logica qu'eth present, mès damb marques de **passat** (es terminacions en -**n** e era iniciala que cambie).
+Eth passat NOR-NORI-NORK seguís era madeisha logica qu'eth present, mès damb marques de **passat** (es terminacions en -**n** e era iniciala que càmbie).
 
 ## Era formula
 
-> **partizipioa + NORK + i + NORI + n** (finau) — en passat qui hè va dauant: *n-i-zu-n* (jo t'ac), *zen-i-da-n* (tu m'ac), *z-i-da-n* (eth m'ac), *gen-i-o-n* (nosati li ac), *z-i-o-te-n* (eri li ac)
+> **partizipioa + NORK + i + NORI + n** (finau) — en passat qui hè va deuant: *n-i-zu-n* (jo t'ac), *zen-i-da-n* (tu m'ac), *z-i-da-n* (eth m'ac), *gen-i-o-n* (nosati li ac), *z-i-o-te-n* (eri li ac)
 
-En comparança damb eth present, çò que cambie ei:
+En comparança damb eth present, çò que càmbie ei:
 
-- Era marca de qui hè (NORK) passe deth finau ath principi: **n-** (nik), **zen-** (zuk), **gen-** (guk); damb *hark / haiek* apareish **z-** (parier que *dut → nuen*, *du → zuen*).
+- Era marca de qui hè (NORK) passe deth finau ath principi: **n-** (nik), **zen-** (zuk), **gen-** (guk); damb *hark / haiek* apareish **z-** (parièr que *dut → nuen*, *du → zuen*).
 - Apareish ua **-n** finau (era marca classica deth passat).
 
 ## Es formes mès utiles entà A2
@@ -103,7 +103,7 @@ Taula passat, NOR singular ("ac"):
 | zuei | **nizuen** | — | **zizuen** | **genizuen** | — | **zizueten** |
 | haiei | **nien** | **zenien** | **zien** | **genien** | **zenieten** | **zieten** |
 
-> Es quate caishes que mès utilizaràs en A2: **nion (jo li ac), zion (eth/era li ac), nizun (jo t'ac), zidan (eth/era m'ac)**. A compdar d'ací se bastissen es autes.
+> Es quate caishetes que mès utilizaràs en A2: **nion (jo li ac), zion (eth/era li ac), nizun (jo t'ac), zidan (eth/era m'ac)**. A compdar d'ací se bastissen es autes.
 
 ## Pista mnemotecnica
 
@@ -115,43 +115,43 @@ Compara present e passat:
 | *diot* | **nion** | jo li ac |
 | *dit* | **zidan** | eth/era m'ac |
 | *dio* | **zion** | eth/era li ac |
-| *digu* | **zigun** | eth/era nos ac |
-| *digute* | **ziguten** | eri/eres nos ac |
+| *digu* | **zigun** | eth/era mos ac |
+| *digute* | **ziguten** | eri/eres mos ac |
 
 > **Patron:** era marca de qui hè passe deth finau ath principi (*dizu**t** → **n**izun*); damb eth/era apareish *z-* (*dio → zion*); er infix NORI se manten semblant (*-t* → *-da-*: *dit → zidan*), e ahiges **-n** ath finau.
 
-## Concordància damb NOR plurau
+## Concordança damb NOR plurau
 
 | Objècte singular | Objècte plurau | Aranés |
 |---|---|---|
-| nion | **nizkion** | jo li ac / jo li es |
-| zion | **zizkion** | eth/era li ac / eth/era li es |
-| zidan | **zizkidan** | eth/era m'ac / eth/era m'es |
-| genion | **genizkion** | nosati li ac / nosati li es |
+| nion | **nizkion** | jo li ac / jo li les |
+| zion | **zizkion** | eth/era li ac / eth/era li les |
+| zidan | **zizkidan** | eth/era m'ac / eth/era me les |
+| genion | **genizkion** | nosati li ac / nosati li les |
 
-> *Aitak liburu bi **eman zizkidan** atzo.* — Mèn pair me dèc dus libres ager.
+> *Aitak liburu bi **eman zizkidan** atzo.* — Eth mèn pair me dèc dus libres ager.
 
-## Exemples en contèxt
+## Exemples en contèxte
 
 | Aranés | Basc |
 |---|---|
 | T'ac diguí era setmana passada | *Esan **nizun** joan den astean* |
-| Li dèri es claus | *Giltzak eman **nizkion*** |
-| M'ac regalèc era mia ajòa | *Amonak oparitu **zidan*** |
-| Nos ac ensenhèc eth professor | *Irakasleak erakutsi **zigun*** |
-| Les-i escriví ua letra | *Eskutitz bat idatzi **nien*** |
+| Li dè es claus | *Giltzak eman **nizkion*** |
+| M'ac regalèc era mia mairia | *Amonak oparitu **zidan*** |
+| Mos ac ensenhèc eth professor | *Irakasleak erakutsi **zigun*** |
+| Les escriuí ua letra | *Eskutitz bat idatzi **nien*** |
 | Per qué non m'ac diguères? | *Zergatik ez **zenidan** esan?* |
 
 ## Vèrbs especiaus damb NOR-NORI-NORK passat
 
 Quauqui vèrbs quotidians van quasi tostemp en NOR-NORI-NORK:
 
-- *Esan zion* — li diguèc
+- *Esan zion* — li diguec
 - *Eman zidan* — me dèc
-- *Galdetu zion* — li demandèc
+- *Galdetu zion* — li demanèc
 - *Erantzun nion* — li responí
-- *Ekarri ziguten* — nos portèren
-- *Erosi nion* — li crompèri (a eth/era)
+- *Ekarri ziguten* — mos portèren
+- *Erosi nion* — li crompè (a eth/era)
 
 ## Mini-narracion
 
@@ -171,10 +171,10 @@ Ua narracion A2 mescle es tres patrons:
 
 > **Truc:** se era frasa ditz quina causa crompèc, vedec o hec quauquarrés → NOR-NORK (*dut/nuen*). Se ditz ath delà a qui → NOR-NORI-NORK (*diot/nion*). Se sonque ditz que quauquarrés venguec, se n'anèc o queiguec → NOR (*naiz/nintzen*).
 
-## Trampes frecuentes
+## Trampes freqüentes
 
-1. **Destria *zion* (auxiliar "li ac", passat: *eman zion* = li dèc) de *zen* (èra/ère, passat).** Sonen semblant; eth contèxt e era preséncia d'objècte + destinatari t'ajude.
-2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Entà díder «cap» apareish *-rik*: *Ez nion liburu**rik** eman*.
-3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishes se reconeishen en léger.
+1. **Destria *zion* (auxiliar "li ac", passat: *eman zion* = li dèc) de *zen* (ère, passat).** Sonen semblant; eth contèxte e era preséncia d'objècte + destinatari t'ajude.
+2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Entà díder "cap" apareish *-rik*: *Ez nion liburu**rik** eman*.
+3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishetes se reconeishen en liéger.
 
-> **Nòta pedagogica:** era taula NOR-NORI-NORK passat ei densa, mès eth sòn rendiment ei enorme: te daurís era narracion damb tres arguments, causa que ei fòrça frequenta en quinsevolh istòria. Se memorizes un solet vèrb modèl (per exemple *eman*), es autes formes se calquen.
+> **Nòta pedagogica:** era taula NOR-NORI-NORK passat ei densa, mès eth sòn rendiment ei enorme: te daurís era narracion damb tres arguments, causa qu'ei fòrça freqüenta en quinsevolha istòria. Se memorizes un solet vèrb modèl (per exemple *eman*), es autes formes se calquen.

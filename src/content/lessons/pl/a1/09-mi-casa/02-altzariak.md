@@ -158,7 +158,7 @@ Każdy pokój ma swoje meble. Ogólne słowo na "mebel" to **altzaria** (w liczb
 
 ## Jak łączyć to w zdaniu
 
-Przypomnij sobie, co już wiesz o **ukan** (mieć) i zastosuj to:
+Przypomnij sobie, co już wiesz o **ukan** (mieć), i zastosuj to:
 
 - *Sukaldean hozkailu bat dut.* — W kuchni mam lodówkę.
 - *Egongelan bi besaulki ditugu.* — W salonie mamy dwa fotele.

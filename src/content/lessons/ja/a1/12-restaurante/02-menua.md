@@ -145,7 +145,7 @@ exercises:
 |---|---|
 | *legatza* (メルルーサ) | *oilaskoa* (鶏肉) |
 | *bakailaoa* (タラ) | *txuleta* (骨付きステーキ) |
-| *antxoak* (アンチョビ) | *xerra* (フィレステーキ) |
+| *antxoak* (アンチョビ) | *xerra* (薄切りステーキ) |
 | *itsas zapoa* (アンコウ) | *arkume txuletak* (ラムチョップ) |
 
 ## *Postrea*
@@ -162,7 +162,7 @@ exercises:
 ## *Edariak*（飲み物）
 
 - *ardo beltza* — 赤ワイン
-- *ardo gorria* — ロゼ、またはクレレテ
+- *ardo gorria* — ロゼ、またはクラレテ
 - *ardo zuria* — 白ワイン
 - *garagardoa* — ビール
 - *sagardoa* — シードル

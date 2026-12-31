@@ -124,8 +124,8 @@ exercises:
 |---|---|
 | ***Nora* zoaz?** | Fan ngay dem? |
 | ***Nora* doa?** | Fan lay dem? |
-| ***Nora* goaz?** | Fan lanu dem? |
-| ***Nora* doaz?** | Fan lañu dem? |
+| ***Nora* goaz?** | Fan lanuy dem? |
+| ***Nora* doaz?** | Fan lañuy dem? |
 
 ## Sufiks (suffixe) bi: -ra
 
@@ -151,7 +151,7 @@ Ngir tontu, danuy yokk **`-ra`** ci barab bi ñuy jëm. Modeel bi soppeeku na ci
 | Madril | **Madrilera** | *Madrilera doaz.* — Ñu ngi dem Madrid. |
 | mendi (tund) | **mendira** | *Mendira goaz larunbatean.* — Nu ngi dem tund bi ci gaawu. |
 
-> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn modeel ni *kale-an* → *kale-ra*. Bu xamoo def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Bu xamoo def *Madrilen*, xam nga def *Madrilera*. Moytul *Iruñea*: *-a* bu muj gi artikul la, te daanu na ci kanam *-ra*: *Iruñean*, waaye *Iruñera*.
+> **Ndimbal bu ndaw:** *non* → *nora* topp nañu benn modeel ni *kale-an* → *kale-ra*. Boo xamee def *Bilbon* (ci Bilbao), xam nga def *Bilbora* (jëm Bilbao): soppi *-n* ci *-ra*. Boo xamee def *Madrilen*, xam nga def *Madrilera*. Moytul *Iruñea*: *-a* bu muj gi artikul la, te daanu na ci kanamu *-ra*: *Iruñean*, waaye *Iruñera*.
 
 ## Zertara? — "Ngir lan?"
 
@@ -193,4 +193,4 @@ Wonekat yi itam am nañu seen anam NORA:
 - **Hona zatoz?** — Ndax ngay ñëw fii?
 - **Hara doaz.** — Ñu ngi jëm fa.
 
-> **Fàttali bu am solo:** nit ñu bare dañuy jaxasoo ci ndoorte li: *etxean* (ci kër) ≠ *etxera* (jëm kër) ≠ *etxetik* (jóge kër, njàng 04). Ñett ñi niroo nañu ndax ñoom ñépp wax nañu "kër", waaye xibaar yi wuute nañu lool. Tegal ci sa xel: **NON = -an (nekk)**, **NORA = -ra (dem)**, **NONDIK = -tik (ñëw, njàng 4)**.
+> **Fàttali bu am solo:** nit ñu bare dañuy jaxasoo ci ndoorte li: *etxean* (ci kër) ≠ *etxera* (jëm kër) ≠ *etxetik* (jóge kër, njàng 04). Ñett yi niroo nañu ndax ñoom ñépp wax nañu "kër", waaye xibaar yi wuute nañu lool. Tegal ci sa xel: **NON = -an (nekk)**, **NORA = -ra (dem)**, **NONDIK = -tik (ñëw, njàng 4)**.

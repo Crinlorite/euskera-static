@@ -114,7 +114,7 @@ exercises:
 
 ある出来事の日付を言うには、曜日に `-(e)an` を付けます：
 
-| 曜日 | 「～曜日に」 |
+| 曜日 | 「〜曜日に」 |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |
@@ -127,7 +127,7 @@ exercises:
 - *Astelehenean lan egiten dut.* — 月曜日に働きます。
 - *Larunbatean afaltzera joango gara.* — 土曜日に夕食を食べに行きます。
 
-## 「毎週～曜日に」と言うには — 接尾辞 `-ero`
+## 「毎週〜曜日に」と言うには — 接尾辞 `-ero`
 
 定期的な頻度を表すには：
 

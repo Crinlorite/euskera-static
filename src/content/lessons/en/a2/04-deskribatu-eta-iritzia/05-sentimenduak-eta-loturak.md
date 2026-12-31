@@ -228,15 +228,15 @@ These are constructions that appear in any A2 exam:
 | Not only... but also... | *Ez bakarrik..., baita ... ere* |
 | ...as well (included) | *...ere bai* |
 
-> *Ez Anboto, ez Olatz ez dira etorri.* — Neither Anboto nor Olatz have come.
+> *Ez Anboto, ez Olatz ez dira etorri.* — Neither Anboto nor Olatz has come.
 >
 > *Bai goizean, bai arratsaldean, lan egin behar dut.* — I have to work both in the morning and in the afternoon.
 
-## Mini-text opinion
+## Mini-text: opinion
 
 > *Niretzat **garrantzitsua** da gauean ondo lo egitea. **Alde batetik**, lasaitu egiten gara. **Bestetik**, hurrengo egunean indartsuago **gaude**. **Gainera**, osasunarentzat ezinbestekoa da: zazpi-zortzi ordu lo egiten ez **baditugu**, gaixotzeko probabilitate **handiagoa** dugu. **Hala ere**, ez da beti erraza izaten: askotan ezin dut lo hartu **kezkatuta nagoelako**. **Beraz**, lo egiten lagunduko didan errutina bat behar dut.*
 
-## A2 Tip: the "opinion skeleton"
+## A2 tip: the "opinion skeleton"
 
 When you're asked to give an opinion in A2, follow this template:
 

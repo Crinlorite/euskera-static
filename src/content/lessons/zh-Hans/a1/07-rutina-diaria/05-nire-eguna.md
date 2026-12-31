@@ -112,7 +112,7 @@ exercises:
 
 要回答“在（几点）”，取时间的复数形式，然后将 *-ak* 变为 **-etan** （*hiru* 和 *lau* 保留它们的 -r-：*hiruretan*、*lauretan*）：
 
-| 时间 | “在…点” |
+| 时间 | “在……点” |
 |---|---|
 | zazpiak (七点) | **zazpietan** |
 | zortziak | **zortzietan** |

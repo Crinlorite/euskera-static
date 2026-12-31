@@ -81,7 +81,7 @@ exercises:
     - { eu: "tea", es: "tè" }
 ---
 
-Una buona parte della vita sociale in Euskal Herria passa per la **taberna** (il bar). Conoscere le bevande e i cibi di base in basco ti aprirà porte immediate: una compagnia di amici, una visita a un paese nuovo, un *poteo*. Iniziamo dal vocabolario.
+Una buona parte della vita sociale in Euskal Herria passa per la **taberna** (il bar). Conoscere le bevande e i cibi di base in basco ti aprirà subito molte porte: una compagnia di amici, una visita a un paese nuovo, un *poteo*. Iniziamo dal vocabolario.
 
 ## Il caffè e le sue varianti
 

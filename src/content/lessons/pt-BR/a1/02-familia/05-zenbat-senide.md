@@ -106,7 +106,7 @@ Aqui entra uma primeira forma do verbo **ukan** (ter), que veremos a fundo nas p
 ## Frases típicas em apresentações
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tenho uma família grande: dois irmãos e uma irmã.
-- *Seme bakarra / alaba bakarra naiz.* — Sou filho único.
+- *Seme bakarra / alaba bakarra naiz.* — Sou filho único / filha única.
 - *Zure familia handia da?* — Sua família é grande?
 
 ## Idade

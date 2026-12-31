@@ -80,7 +80,7 @@ Variante:
 
 - *Hitzordua emango didazu?* — Îmi puteți face o programare?
 - *Larrialdietara joan behar dut.* — Trebuie să merg la urgențe.
-- *Bihar goizerako badago tarterik?* — Aveți liber pentru mâine dimineață?
+- *Bihar goizerako badago tarterik?* — Aveți liber pentru mâine-dimineață?
 
 ## Frecvența cu -**ero** / -**ro**
 

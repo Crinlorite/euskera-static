@@ -116,7 +116,7 @@ Kàddu bu ñu miin mooy:
 
 ## Hura ak bera
 
-Bu nga wonee nit, walla bu nga waxe nit ku nekkul fi, dees na jëfandikoo **hura** (melo bu téere) walla **bera** (melo bu bés, gën a bari).
+Bu nga wonee nit, walla bu nga waxe nit ku nekkul fi, dees na jëfandikoo **hura** (melo bu téere) walla **bera** (melo bu bés, gën a bare).
 
 | Kàddu | Wolof |
 |---|---|
@@ -143,4 +143,4 @@ Ni nga ko xam ci *izan*, negasooŋ bi dafay jiitu jëf (verbe) bi:
 - *Hau **ez da** Egoitz.* — Kii du Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Moom du doktoor, jàngalekat la.
 
-> **Xelal:** ngir nga bañ a réer ci tëral, fàttaliku ne ci negasooŋ **ez dafay nekk ci kanam jëf bu konjuge bi**: *ez da*, *ez naiz*, *ez gara*.
+> **Xelal:** ngir nga bañ a réer ci tëral, fàttaliku ne ci negasooŋ **ez dafay nekk ci kanamu jëf bu konjuge bi**: *ez da*, *ez naiz*, *ez gara*.

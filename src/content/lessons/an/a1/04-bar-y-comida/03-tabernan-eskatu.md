@@ -97,7 +97,7 @@ exercises:
     es: bueno
 ---
 
-Demandar en a tabierna ye una d'as cosas mas útils que sabrás decir en basco. A formula basica ye bien directa: nombre d'ixo que quiers + **bat** (un) + **mesedez** (por favor). Y ya ye.
+Demandar en a tabierna ye una d'as cosas más útils que sabrás decir en basco. A formula basica ye bien directa: nombre d'ixo que quiers + **bat** (un) + **mesedez** (por favor). Y ya ye.
 
 ## A formula minima
 
@@ -118,14 +118,14 @@ Ixo te resuelve o 80% d'as situacions. Para cuenta en dos cosas:
 
 ## Variants con verbos
 
-Pa sonar un poquet mas natural y menos "robot", bi ha atras trazas igualment correctas:
+Pa sonar un poquet más natural y menos "robot", bi ha atras trazas igualment correctas:
 
-- **Hartuko dut...** — *Preneré...* (literal: "preneré"). Mui usau.
+- **Hartuko dut...** — *Preneré...* (literal: "preneré"). Muito usau.
   - *Ebakia hartuko dut.* — Preneré un tallau.
   - *Garagardo bat hartuko dut.* — Preneré una cervesa.
 - **Niretzat...** — *Pa yo...* (cuan estaz demandando cuantas personas).
   - *Niretzat kafe hutsa, mesedez.* — Pa yo un café solo, por favor.
-- **Nahi dut...** — *Quiero...* (mas directo, en bels contextos puede sonar brusco; millor *hartuko dut*).
+- **Nahi dut...** — *Quiero...* (más directo, en bels contextos puede sonar brusco; millor *hartuko dut*).
 
 ## Ufrir y acceptar
 
@@ -139,13 +139,13 @@ Cuan belún t'ufre bella cosa:
 
 ## Clamar a o cambrero
 
-En basco o "oye / oiga" tipico pa clamar l'atención ye **Aizu!** (informal y mui usau) u **Mesedez!** (un poquet mas formal):
+En basco o "oye / oiga" tipico pa clamar l'atención ye **Aizu!** (informal y muito usau) u **Mesedez!** (un poquet más formal):
 
 > *Aizu, ebakia mesedez!* — Oye, un tallau por favor!
 
 ## Comentar y agradeixer
 
-- *Oso ona dago.* — Ye mui bueno.
+- *Oso ona dago.* — Ye muito bueno.
 - *Goxoa da.* — Ye rico / sabroso.
 - *Eskerrik asko!* — Muitas gracias!
 - *Ez horregatik.* — De nada.

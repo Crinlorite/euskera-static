@@ -76,7 +76,7 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: 'كانفضل الحوت على اللحم' }
 ---
 
-هاد الدرس كايجمع الجمل باش تطلب فالطبلة: ترتب lehen/bigarren/postrea، تقول "بالنسبة ليا" وتبين شنو كاتفضل.
+هاد الدرس كيجمع الجمل باش تطلب فالطبلة: ترتب lehen/bigarren/postrea، تقول "بالنسبة ليا" وتبين شنو كتفضل.
 
 ## سؤال السرباي
 
@@ -88,9 +88,9 @@ exercises:
 
 ## ترتيب الطلب
 
-باش تنظم داكشي اللي كاتطلب، كاينين ثلاثة ديال الكلمات نافعين بزاف:
+باش تنظم داكشي اللي كتطلب، كاينين تلاتة ديال الكلمات نافعين بزاف:
 
-| Euskera | الدارجة |
+| الباسكية | الدارجة |
 |---|---|
 | *Hasteko...* | باش نبداو... |
 | *Bigarrenerako...* | فالثاني... |
@@ -101,9 +101,9 @@ exercises:
 
 > *Hasteko, entsalada nahi dut. Bigarrenerako, legatza. Postrerako, izozkia. Eta edateko, ardo zuria.*
 >
-> باش نبداو، شلادة. فالثاني، الميرلا. فالديسير، لاكلاص. وللشرب، شراب بيض.
+> باش نبداو، شلاضة. فالثاني، الميرلا. فالديسير، گلاص. وللشرب، شراب بيض.
 
-## ثلاثة ديال الطرق باش تطلب
+## تلاتة ديال الطرق باش تطلب
 
 | التركيبة | مثال | فوقاش |
 |---|---|---|
@@ -111,15 +111,15 @@ exercises:
 | **... nahi dut** | *Legatza nahi dut* | أنا بغيت... |
 | **Niretzat...** | *Niretzat, legatza* | بالنسبة ليا... |
 
-`Niretzat` نافعة بزاف ملي واحد كايطلب على الجميع: "*Niretzat legatza, eta zuretzat?*" (ليا الميرلا، ونتا؟).
+`Niretzat` نافعة بزاف ملي واحد كيطلب على الجميع: "*Niretzat legatza, eta zuretzat?*" (ليا الميرلا، وليك نتا؟).
 
 ## التفضيلات
 
-- **Nahiago dut...** — كانفضل...
-   - *Nahiago dut arraina haragia baino.* — كانفضل الحوت على اللحم.
+- **Nahiago dut...** — كنفضل...
+   - *Nahiago dut arraina haragia baino.* — كنفضل الحوت على اللحم.
 - **Ez dut ... nahi.** — ما بغيتش...
-- **Ez zait gustatzen.** — ما كايعجبنيش.
-- **... gustatzen zait.** — كايعجبني...
+- **Ez zait gustatzen.** — ما كيعجبنيش.
+- **... gustatzen zait.** — كيعجبني...
 
 ## حوار صغير فالطبلة
 
@@ -141,4 +141,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **ملاحظة ثقافية:** فالريسطورانات الصغار كايوقع بزاف أن واحد يطلب على المجموعة كاملة (*Niretzat legatza eta beretzat haragia* — ليا الميرلا وليه/ليها اللحم). داكشي علاش *niretzat / zuretzat / beretzat* كلمات نافعين بزاف من النهار الأول.
+> **ملاحظة ثقافية:** فالريسطورانات الصغار كيوقع بزاف أن واحد يطلب على المجموعة كاملة (*Niretzat legatza eta beretzat haragia* — ليا الميرلا وليه/ليها اللحم). داكشي علاش *niretzat / zuretzat / beretzat* كلمات نافعين بزاف من النهار الأول.

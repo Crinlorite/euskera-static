@@ -92,7 +92,7 @@ exercises:
     es: Unde este barul?
 ---
 
-În română, „a fi” acoperă două idei: **a exista** („există o farmacie în cartier?”) și **a se afla** („farmacia este pe strada Mayor”). Limba bască folosește același verb, *egon*, pentru amândouă, dar le distinge foarte clar prin forma frazei, și este ceva ce ar trebui reținut de la început.
+În română, „a fi” acoperă două idei: **a exista** („este vreo farmacie în cartier?”) și **a se afla** („farmacia este pe strada Mayor”). Limba bască folosește același verb, *egon*, pentru amândouă, dar le distinge foarte clar prin forma propoziției, și este ceva ce ar trebui reținut de la început.
 
 ## A exista vs. a fi / a se afla
 

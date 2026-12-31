@@ -84,7 +84,7 @@ exercises:
 
 Czasowniki **NOR-NORI** to takie, w których coś (NOR) „przydarza się komuś” (NORI). Podmiotem gramatycznym jest **rzecz**, a nie osoba — dokładnie tak jak w polskim „kino mi się podoba” — podmiotem jest kino.
 
-Na poziomie A1 poznaliście już *gustatzen zait*. Na A2 rozszerzycie ten schemat o inne, bardzo przydatne czasowniki.
+Z poziomu A1 znasz już *gustatzen zait*. Na A2 rozszerzysz ten schemat o inne, bardzo przydatne czasowniki.
 
 ## Formy czasownika posiłkowego NOR-NORI w czasie teraźniejszym
 
@@ -151,11 +151,11 @@ Dla NOR w **liczbie mnogiej**:
 
 Aby mówić o upodobaniach w przeszłości:
 
-> *Filma asko **gustatu zitzaidan**.* — Film bardzo mi się podobał.
+> *Filma asko **gustatu zitzaidan**.* — Film bardzo mi się spodobał.
 >
 > *Ez zitzaion gustatu opari hori.* — Nie spodobał mu/jej się ten prezent.
 
-> Uwaga: *gustatu zitzaidan* (= podobał mi się, czynność zakończona) vs *gustatzen zitzaidan* (= podobał mi się, zwyczaj/czynność powtarzalna).
+> Uwaga: *gustatu zitzaidan* (= spodobał mi się, czynność zakończona) vs *gustatzen zitzaidan* (= podobał mi się, zwyczaj/czynność powtarzalna).
 
 ## *Iruditu* (wydawać się) — opinia osobista
 
@@ -194,4 +194,4 @@ Jedna z najbardziej użytecznych formuł na poziomie A2:
 2. **Zgodność z NOR.** Jeśli rzecz jest w liczbie mnogiej, czasownik posiłkowy również jest w liczbie mnogiej: *zaizkit, zaizkio, zaizkigu...*
 3. **Jest jeszcze poufała forma zwracania się, *hitanoa* albo *hika***, z własnymi formami (*zait* → *zaidak / zaidan*, zależnie od tego, czy mówi się do mężczyzny, czy do kobiety). To też *batua*, ale używa się jej tylko między bardzo bliskimi osobami; na A2 wystarczy wiedzieć, że istnieje, i używać form z tabeli.
 
-> **Wskazówka kulturowa:** użytkownicy języka baskijskiego często (życzliwie) nadużywają *iruditzen zait*, aby wyrazić opinię z pewną ostrożnością: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. To baskijska wersja stonowanego „wydaje mi się, że...”.
+> **Wskazówka kulturowa:** użytkownicy języka baskijskiego często nadużywają (mówimy to z sympatią) *iruditzen zait*, aby wyrazić opinię z pewną ostrożnością: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. To baskijska wersja stonowanego „wydaje mi się, że...”.

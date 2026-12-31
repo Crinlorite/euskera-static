@@ -104,7 +104,7 @@ As tuyas frases ya saben QUÉ pasó; ista lección les amuestra a decir **CUAN**
 
 ## Pieza 1: -NEAN (cuan)
 
-Se monta sobre o **-n** que aprendiés ahiere en as zehar-galderak (vies cómo encaixa tot?):
+Se monta sobre o **-n** que aprendiés ahiere en as zehar-galderak (veyes cómo encaixa tot?):
 
 | Directa | Con "cuan" |
 |---|---|
@@ -115,7 +115,7 @@ Se monta sobre o **-n** que aprendiés ahiere en as zehar-galderak (vies cómo e
 
 > *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Cuan plego ta casa, me prengo un café.
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — Cuan yera chicot, vivibamos en o lugar.
+> ***Txikia nintzenean**, herrian bizi ginen.* — Cuan yera chicot, vivíbanos en o lugar.
 >
 > *Deitu **duzunean**, bileran nengoen.* — Cuan has clamau, yera en una reunión.
 

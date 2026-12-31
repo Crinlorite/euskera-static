@@ -115,7 +115,7 @@ exercises:
 | الأوقات | *ordutegia* |
 | الرصيف | *nasa* |
 
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — السلام، بيّي ذهاب وإياب لبيلباو، عافاك.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — السلام، بيّي ذهاب وإياب لبلباو، عافاك.
 >
 > *— **Zenbat balio du**?* — بشحال؟
 >

@@ -156,7 +156,7 @@ exercises:
 | *eskola* / *ikastola* | 학교 / 바스크어로 가르치는 학교 |
 | *euskaltegia* | 바스크어 학원 |
 | *eliza* | 교회 |
-| *kiroldegia* | 종합 체육관 |
+| *kiroldegia* | 종합체육관 |
 | *parkea* | 공원 |
 
 ## 교통 및 통신

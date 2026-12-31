@@ -91,7 +91,7 @@ exercises:
     es: Con qui vives?
 ---
 
-Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y con qui vives. L'obchectivo ye que puedas **describir a tuya casa** en frases sencillas, como si te fuesen preguntando en clase u en una conversa informal.
+Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y con quí vives. L'obchectivo ye que puedas **describir a tuya casa** en frases sencillas, como si te fuesen preguntando en clase u en una conversa informal.
 
 ## As preguntas basicas
 
@@ -99,8 +99,8 @@ Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y 
 |---|---|
 | *Non dago zure etxea?* | An ye a tuya casa? |
 | *Nolakoa da?* | Cómo ye? |
-| *Zenbat gela ditu?* | Cuantas habitacions tiene? |
-| *Norekin bizi zara?* | Con qui vives? |
+| *Zenbat gela ditu?* | Cuántas habitacions tiene? |
+| *Norekin bizi zara?* | Con quí vives? |
 | *Zenbatgarren solairuan bizi zara?* | En qué planta vives? |
 | *Etxeak badu igogailurik / balkoirik / terrazarik?* | A casa tiene ascensor / balcón / terraza? |
 
@@ -136,7 +136,7 @@ Construye o tuyo propio paragrafo respondendo en ista orden:
 
 1. **Non bizi zara?** (An vives?) → *X-(e)n bizi naiz* con nombres de puesto (*Bilbon*, *Gasteizen*) u *X-(e)an bizi naiz* con nombres comuns (*auzo lasai batean*).
 2. **Nolakoa da etxea?** (Cómo ye?) → *Nire etxea handia / argitsua / lasaia da.*
-3. **Zenbat gela ditu?** (Cuantas habitacions?) → *Bi / Hiru / Lau gela ditu.*
+3. **Zenbat gela ditu?** (Cuántas habitacions?) → *Bi / Hiru / Lau gela ditu.*
 4. **Zer dago etxean?** (Qué bi ha?) → *Sukaldea, egongela, bi logela eta komun bat daude.*
 5. **Norekin bizi zara?** → *Bakarrik / Gurasoekin / Lagunekin bizi naiz.*
 6. **Etxeko lanak nork egiten ditu?** → *Nik egiten ditut egunero* / *Pisukideen artean banatzen ditugu.*
@@ -148,7 +148,7 @@ Construye o tuyo propio paragrafo respondendo en ista orden:
 | *etxebizitza* | vivienda |
 | *etxejabea* | propietario |
 | *alokairua* | loguero |
-| *errenta* | renta / loguero mensual |
+| *errenta* | renda / loguero mensual |
 | *auzoa* | barrio |
 | *erdigunea* | centro (d'a ciudat) |
 | *aldiriak* | extrarradio / afueras |

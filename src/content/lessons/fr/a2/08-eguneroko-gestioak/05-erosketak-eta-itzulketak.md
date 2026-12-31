@@ -87,7 +87,7 @@ exercises:
     es: Il a un défaut
 ---
 
-Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 2 du shopping** : essayer des vêtements, se battre avec les tailles et — le boss final — **échanger ou retourner** un article sans transpirer. Avec deux vieux amis au travail : le *-egi* (trop) et le NOR-NORI (*geratzen zait*).
+Tu savais déjà faire des achats depuis le niveau A1. Cette leçon, c'est le **niveau 2 du shopping** : essayer des vêtements, se battre avec les tailles et — le boss final — **échanger ou retourner** un article sans transpirer. Avec deux vieux amis au travail : le *-egi* (trop) et le NOR-NORI (*geratzen zait*).
 
 ## Dans la cabine d'essayage
 
@@ -134,7 +134,7 @@ Tu savais déjà faire des achats depuis le A1. Cette leçon, c'est le **niveau 
 >
 > *— Primeran, eskerrik asko.*
 
-Remarquez le NOR-NORI-NORK enchaîné : *itzuliko didazue* (vous me le rembourserez), *itzuliko dizugu* (nous te le rembourserons). L'unité 03 au travail dans la vie réelle.
+Remarque le NOR-NORI-NORK enchaîné : *itzuliko didazue* (vous me le rembourserez), *itzuliko dizugu* (nous te le rembourserons). L'unité 03 au travail dans la vie réelle.
 
 ## Soldes et prix (révision avec du peps)
 

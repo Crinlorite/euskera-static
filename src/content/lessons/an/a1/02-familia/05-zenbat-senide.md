@@ -74,12 +74,12 @@ exercises:
 
 Pa charrar de cuántos miembros tien una familia, emplegamos:
 
-- **Zenbat senide zarete?** → "¿Cuántos chirmans soz?" (se pregunta en plural: o total de chirmans, contigo incluyiu)
+- **Zenbat senide zarete?** → "¿Cuántos chirmans soz?" (se pregunta en plural: o total de chirmans, con tu incluyiu)
 - **Familia handi/txiki bat dut.** → "Tiengo una familia gran/chicota."
 
-## Números d'o 1 a o 10
+## Numeros d'o 1 a o 10
 
-| Número | Basco |
+| Numero | Basco |
 |---|---|
 | 1 | *bat* |
 | 2 | *bi* |
@@ -92,7 +92,7 @@ Pa charrar de cuántos miembros tien una familia, emplegamos:
 | 9 | *bederatzi* |
 | 10 | *hamar* |
 
-## Decir quántos tiens
+## Decir cuántos tiens
 
 Aquí dentra una primera forma d'o verbo **ukan** (tener), que veyeremos a fundo en proximas leccions:
 
@@ -101,13 +101,13 @@ Aquí dentra una primera forma d'o verbo **ukan** (tener), que veyeremos a fundo
 - **Hiru seme ditut.** — Tiengo tres fillos.
 - **Ez dut anaiarik.** — No tiengo chirmans. (forma negativa)
 
-> **dut** s'emplega cuan lo que tiens ye **una sola cosa** u un sustantivo en singular. **ditut** s'emplega cuan son **varias cosas**. Ye como la diferencia entre "tiengo un libro" (singular) y "tiengo libros" (plural).
+> **dut** s'emplega cuan lo que tiens ye **una sola cosa** u un substantivo en singular. **ditut** s'emplega cuan son **varias cosas**. Ye como a diferencia entre "tiengo un libro" (singular) y "tiengo libros" (plural).
 
 ## Frases tipicas en presentacions
 
 - *Familia handi bat dut: bi anaia eta arreba bat.* — Tiengo una familia gran: dos chirmans y una chirmana.
-- *Seme bakarra / alaba bakarra naiz.* — Soi fillo unico.
-- *Zure familia handia da?* — ¿La tuya familia ye gran?
+- *Seme bakarra / alaba bakarra naiz.* — Soi fillo unico / filla unica.
+- *Zure familia handia da?* — ¿A tuya familia ye gran?
 
 ## Edat
 

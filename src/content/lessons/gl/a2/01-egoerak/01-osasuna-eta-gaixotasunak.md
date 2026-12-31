@@ -146,7 +146,7 @@ Outra forma moi frecuente, sobre todo cando algo che doe "agora mesmo":
 | Galego | Éuscaro |
 |---|---|
 | Que che pasa? / Que tes? | *Zer duzu?* / *Zer gertatzen zaizu?* |
-| Dende cando? | *Noiztik?* |
+| Desde cando? | *Noiztik?* |
 | Dóeche? | *Min ematen dizu?* |
 | Toma unha pastilla cada oito horas | *Hartu pilula bat zortzi orduan behin* |
 | Descansa | *Hartu atseden* |

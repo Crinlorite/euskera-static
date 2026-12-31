@@ -116,14 +116,14 @@ exercises:
 | العربية | الباسكية |
 |---|---|
 | النهر | *ibaia* |
-| الخزان / السد | *urtegia* |
+| خزان المياه / بحيرة السد | *urtegia* |
 | الشلال | *ur-jauzia* |
 | البحر | *itsasoa* |
 | الشاطئ | *hondartza* |
 | الأمواج | *olatuak* |
 | الجرف الساحلي | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — هذا الصيف سنسبح في النهر، لأن الشاطئ مزدحم جدًا بالناس. (اللاحقة *-egi* و *eta* السببية، تعملان هنا.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — هذا الصيف سنسبح في النهر، لأن الشاطئ مزدحم بالناس أكثر من اللازم. (اللاحقة *-egi* و *eta* السببية، تعملان هنا.)
 
 ## وصف المناظر الطبيعية
 

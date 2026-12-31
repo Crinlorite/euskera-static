@@ -93,9 +93,9 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Tancament dera unitat: **eth léser urban** — concèrts, teatre, musèus e hèires. Ací confluisc tot: es plans (unitat 06), eth trobar-se (unitat 06), es gostos (leccion anteriora) e es sòs des entrades (A1). Er A2 comence a semblar ara vida reau.
+Tancament dera unitat: **eth léser urban** — concèrts, teatre, musèus e hèires. Ací confluís tot: es plans (unitat 06), eth trobar-se (unitat 06), es gusti (leçon anteriora) e es sòs des entrades (A1). Er A2 comence a semblar ara vida reau.
 
-## Eth menú dera fin de setmana
+## Eth menú deth cap de setmana
 
 | Aranés | Basc |
 |---|---|
@@ -114,19 +114,19 @@ Tancament dera unitat: **eth léser urban** — concèrts, teatre, musèus e hè
 | Aranés | Basc |
 |---|---|
 | Era entrada | *sarrera* |
-| Comprar entrades | *sarrerak erosi* |
+| Crompar entrades | *sarrerak erosi* |
 | De franc | *doan* |
 | Agotat | *agortuta* |
 | Era foncion / era session | *emanaldia* |
 | Era coa | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — È comprat es entrades entath concèrt — es darrères! Quasi èren agotades.
+> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — È crompat es entrades entath concèrt — es darrères! Quasi èren agotades.
 >
 > *Museoa **doan da** asteazken arratsaldeetan.* — Eth musèu ei de franc es dimèrcles peth vrèspe.
 >
 > ***Zer ordutan hasten da** emanaldia?* — A quina ora comence era foncion?
 
-## Propausar eth plan (tot ath còp)
+## Prepausar eth plan (tot ath còp)
 
 > *— Aizu, **zer egingo dugu** larunbatean?*
 >
@@ -138,12 +138,12 @@ Tancament dera unitat: **eth léser urban** — concèrts, teatre, musèus e hè
 >
 > *— Zortzietan. **Zazpietan geratuko gara**, zerbait afaltzeko.*
 
-## Explicar coma anèc (passat + opinion)
+## Explicar com anèc (passat + opinion)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Eth concèrt siguec espectaculós: dues ores e mieja, era gent dançant des deth començament. Un ambient fòrça beròi.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Eth concèrt siguec espectacular: dues ores e mieja, era gent dançant des deth començament. Un ambient fòrça beròi.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Era òbra ère beròia, mès massa longa: tres ores! (Eth *-egi*, tostemp fidèu.)
+> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Era òbra ère beròia, mès massa longa: tres ores! (Er *-egi*, tostemp fidèu.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Ena hèira comprèrem hormatge, pan e sidra. Valec era pena.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Ena hèira crompèrem hormatge, pan e cidra. Valec era pena.
 
 > **Nòta:** era agenda culturau basca a paraules pròpries: *gaztetxea* (eth "txoko" autogestionat de concèrts barats), *bertso-saioa* (session de bertsolaris), *herriko jaiak*… E er *Azoka* mès gran de toti: **Durangoko Azoka**, era hèira deth libre e disc basc de deseme — pelegrinatge anuau der euskaldun lector.

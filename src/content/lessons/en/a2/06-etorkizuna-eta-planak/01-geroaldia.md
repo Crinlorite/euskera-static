@@ -139,7 +139,7 @@ Notice: *izan* is used for both **to be** and **to have** — the auxiliary dist
 
 ## Examples in context
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Tomorrow morning I will do sport, and then I will have lunch with friends.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Tomorrow morning I will do sports, and then I will have lunch with friends.
 >
 > *Datorren astean amona **ikusiko dugu**.* — Next week we will see grandma.
 >

@@ -70,7 +70,7 @@ exercises:
 
 Im Standardbaskischen (*euskara batua*) gibt es sieben Personalpronomen:
 
-| Pronomen | Wer | Verb "izan" (NOR) |
+| Pronomen | Wer | Verb „izan“ (NOR) |
 |---|---|---|
 | **ni** | ich | naiz |
 | **hi** | du (informell/vertraut) | haiz |

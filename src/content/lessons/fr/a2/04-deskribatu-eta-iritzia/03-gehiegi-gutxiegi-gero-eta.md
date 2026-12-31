@@ -200,4 +200,4 @@ Au-delà du niveau A2 strict, il est utile de reconnaître :
 >
 > *— **Gero eta zailagoa** da etxebizitza on bat aurkitzea. Prezioak **gero eta altuagoak** dira eta etxebizitza on guztiek dute lehia **gehiegi**.*
 
-> **Note culturelle :** la pénurie de logements abordables (*etxebizitza*) est un sujet récurrent dans toute conversation de niveau A2 sur l'actualité : *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Cette leçon vous donne le vocabulaire pour y participer.
+> **Note culturelle :** la pénurie de logements abordables (*etxebizitza*) est un sujet récurrent dans toute conversation de niveau A2 sur l'actualité : *gero eta garestiago, pisu eskuragarri gutxiegi, askoz okerrago lehen baino*. Cette leçon te donne le vocabulaire pour y participer.

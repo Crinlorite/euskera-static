@@ -108,7 +108,7 @@ Enantes de falar de planes y axenda, repasamos los díes de la selmana y deprend
 | *larunbata* | sábadu | larun + bata |
 | *igandea* | domingu | día festivu históricu |
 
-> **Pista de memoria:** la pallabra **aste** (selmana) apaez al principiu de los díes llaborales. *Astelehen-, astearte-, asteazken-* casi cunten en voz alta el principiu, la metá y el final de la selmana.
+> **Pista de memoria:** la pallabra **aste** (selmana) apaez al principiu de los díes llaborales. *Astelehen-, astearte-, asteazken-* cuasi cunten en voz alta el principiu, la metá y el final de la selmana.
 
 ## Dicir "el llunes" — sufixu `-(e)an`
 

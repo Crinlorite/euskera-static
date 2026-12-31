@@ -134,7 +134,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 1990년에 태어났습니다 | *1990ean **jaio nintzen*** |
-| Tolosa에서 자랐습니다 | *Tolosan **hazi nintzen*** |
+| 톨로사에서 자랐습니다 | *Tolosan **hazi nintzen*** |
 | 바스크어를 공부했습니다 | *Euskara **ikasi nuen*** |
 | 22살에 일을 시작했습니다 | *22 urterekin lanean **hasi nintzen*** |
 | Anboto를 만났습니다 | *Anboto **ezagutu nuen*** |
@@ -142,7 +142,7 @@ exercises:
 | 2015년에 결혼했습니다 | *2015ean **ezkondu ginen*** |
 | 딸을 한 명 얻었습니다 | *Alaba bat **izan genuen*** |
 | 직업을 바꿨습니다 | *Lana **aldatu nuen*** |
-| Bilbao로 돌아왔습니다 | *Bilbora **itzuli ginen*** |
+| 빌바오로 돌아왔습니다 | *Bilbora **itzuli ginen*** |
 
 ## 전기(생애) 관련 시간 표현
 
@@ -152,7 +152,7 @@ exercises:
 | 1985년에 | *1985ean* |
 | X살에 | *X urterekin* |
 | X살이었을 때 | *X urte nituenean* |
-| 그 해에 | *Urte hartan* |
+| 그해에 | *Urte hartan* |
 | 그 시절에 | *Garai hartan* |
 
 ## 예문: 짧은 전기
@@ -183,7 +183,7 @@ A2 레벨을 위한 실용적인 방법:
 | 한국어 | 바스크어 |
 |---|---|
 | 어디서 태어났나요? | *Non jaio zinen?* |
-| 언제부터 일을 시작했나요? | *Noiz hasi zinen lanean?* |
+| 언제 일을 시작했나요? | *Noiz hasi zinen lanean?* |
 | 어렸을 때 무엇을 했나요? | *Zer egiten zenuen txikitan?* |
 | Lander와 Anboto 중 누구를 먼저 만났나요? | *Lehenengo nor ezagutu zenuen, Lander ala Anboto?* |
 | 당신의 고향은 어땠나요? | *Nolakoa zen zure herria?* |

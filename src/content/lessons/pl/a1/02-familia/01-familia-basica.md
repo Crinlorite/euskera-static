@@ -58,7 +58,7 @@ exercises:
   explanation: 'Siostra mężczyzny to "arreba", a siostra kobiety to "ahizpa".'
 ---
 
-Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające "siostrę" zależy od tego, czy jest siostrą mężczyzny, czy kobiety**.
+Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające „siostrę” zależy od tego, czy jest to siostra mężczyzny, czy kobiety**.
 
 ## Podstawowe słownictwo
 
@@ -79,13 +79,13 @@ Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodz
 
 Zatem:
 
-> **Egoitz** mówi: *"Nire arreba Maialen da."* (Moją siostrą jest Maialen.)
+> **Egoitz** mówi: *„Nire arreba Maialen da.”* (Moją siostrą jest Maialen.)
 >
-> **Maialen** mówi: *"Nire ahizpa Naia da."* (Moją siostrą jest Naia.)
+> **Maialen** mówi: *„Nire ahizpa Naia da.”* (Moją siostrą jest Naia.)
 >
-> Zarówno Egoitz, jak i Maialen powiedzą: *"Nire anaia Hodei da."* (Moim bratem jest Hodei.)
+> Zarówno Egoitz, jak i Maialen powiedzą: *„Nire anaia Hodei da.”* (Moim bratem jest Hodei.)
 >
-> Liczy się to, czyją jest siostrą, a nie kto mówi: o siostrze Egoitza wszyscy mówią *arreba*; o siostrze Maialen, *ahizpa*.
+> Liczy się to, czyją jest siostrą, a nie kto mówi: o siostrze Egoitza wszyscy mówią *arreba*; o siostrze Maialen — *ahizpa*.
 
 Odzwierciedla to bardzo stare rozróżnienie w języku baskijskim. Nie ma ono bezpośredniego odpowiednika w języku polskim i uczy się go poprzez praktykę. Jeśli na początku się pomylisz, nic się nie stanie — wszyscy cię zrozumieją.
 

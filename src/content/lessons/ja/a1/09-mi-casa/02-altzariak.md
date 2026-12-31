@@ -158,7 +158,7 @@ exercises:
 
 ## 文の中での使い方
 
-**ukan**（持つ）について学んだことを思い出して、応用してみましょう:
+**ukan**（持つ）について学んだことを思い出して、応用してみましょう：
 
 - *Sukaldean hozkailu bat dut.* — 台所に冷蔵庫が1台あります。
 - *Egongelan bi besaulki ditugu.* — リビングに肘掛け椅子が2つあります。

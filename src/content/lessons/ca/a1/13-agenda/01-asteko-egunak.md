@@ -110,9 +110,9 @@ Abans de parlar de plans i agenda, repassem els dies de la setmana i aprenem a a
 
 > **Pista de memòria:** la paraula **aste** (setmana) apareix al principi dels dies feiners. *Astelehen-, astearte-, asteazken-* gairebé compten en veu alta el principi, la meitat i el final de la setmana.
 
-## Dir "el dilluns" — sufix `-(e)an`
+## Dir "dilluns" — sufix `-(e)an`
 
-Per datar un esdeveniment s'afegeix `-(e)an` al dia:
+Per datar un esdeveniment s'afegeix `-(e)an` al dia ("dilluns", sense article; "el dilluns" vol dir més aviat "cada dilluns"):
 
 | Dia | "El + dia" |
 |---|---|
@@ -124,8 +124,8 @@ Per datar un esdeveniment s'afegeix `-(e)an` al dia:
 | larunbata | larunbat**ean** |
 | igandea | igande**an** |
 
-- *Astelehenean lan egiten dut.* — Treballo el dilluns.
-- *Larunbatean afaltzera joango gara.* — El dissabte anirem a sopar.
+- *Astelehenean lan egiten dut.* — Dilluns treballo.
+- *Larunbatean afaltzera joango gara.* — Dissabte anirem a sopar.
 
 ## Dir "tots els X" — sufix `-ero`
 
@@ -141,11 +141,11 @@ Per a freqüència regular:
 
 | Basc | Català |
 |---|---|
-| *Astelehenean kiroldegira noa.* | El dilluns vaig al poliesportiu. |
-| *Asteartean euskara klasea dut.* | El dimarts tinc classe de basc. |
-| *Ostiralean parranda egiten dugu.* | El divendres sortim de festa. |
-| *Larunbatean familiaren etxera joango naiz.* | El dissabte aniré a casa de la família. |
-| *Igandean lasai gelditzen naiz etxean.* | El diumenge em quedo tranquil a casa. |
+| *Astelehenean kiroldegira noa.* | Dilluns vaig al poliesportiu. |
+| *Asteartean euskara klasea dut.* | Dimarts tinc classe de basc. |
+| *Ostiralean parranda egiten dugu.* | Divendres sortim de festa. |
+| *Larunbatean familiaren etxera joango naiz.* | Dissabte aniré a casa de la família. |
+| *Igandean lasai gelditzen naiz etxean.* | Diumenge em quedo tranquil a casa. |
 
 ## Asteburua — el cap de setmana
 

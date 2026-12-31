@@ -105,11 +105,11 @@ exercises:
     es: 'De guaire ei eth presupòst?'
 ---
 
-Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. Aguesta leccion ei futur aplicat pur: eth plan, era lista e era maleta — damb tot çò qu'aprengueres ena unitat 06 foncionant de veritat.
+Un viatge se gaudís dus còps: en tot víuer-lo e **en tot planificar-lo**. Aguesta leçon ei futur aplicat pur: eth plan, era lista e era maleta — damb tot çò qu'apreneres ena unitat 06 foncionant de vertat.
 
 ## Es decisions deth plan
 
-> ***Nora joango gara**?* — A on anaram?
+> ***Nora joango gara**?* — Entà on anaram?
 >
 > ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Quan gesseram e quan tornaram?
 >
@@ -136,7 +136,7 @@ Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. A
 
 > *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Meterè eth banhador e era crèma… e eth paraigües tanben. Vengui d'Euskal Herria: **se de cas**.
 
-*Badaezpada* = se de cas. Paraula de supervivéncia nacionau.
+*Badaezpada* = se de cas. Paraula de superviuença nacionau.
 
 ## Vèrbs deth preparatiu
 
@@ -144,7 +144,7 @@ Un viatge se gaudís dues viatges: en tot viuer-lo e **en tot planificar-lo**. A
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — Non desbrembarè arren… espèri!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Agarraràs eth cargador? Er an passat ac desbrembères. (Zas: passat + futur ena madeisha frasa, nivèu A2 desbloquejat.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Gaharàs eth cargador? Er an passat ac desbrembères. (Zas: passat + futur ena madeisha frasa, nivèu A2 desbloquejat.)
 
 ## Dialòg: eth plan deth pònt
 

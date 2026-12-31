@@ -177,7 +177,7 @@ Compara els tres tipus de "donar":
 
 > El destinatari porta el cas **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). El vas veure a l'A1; aquí és l'**infix** del verb.
 
-## Mini-diàleg
+## Minidiàleg
 
 > *— Eskerrik asko, Olatz. Ohar polita **idatzi didazu**.*
 >

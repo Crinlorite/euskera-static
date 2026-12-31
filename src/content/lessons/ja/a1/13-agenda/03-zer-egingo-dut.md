@@ -105,7 +105,7 @@ exercises:
 
 これは純粋に発音上のルールです：
 
-- **n** の後では **-go** (語末が-nの動詞: *joan, jan, izan, egon, eraman*)
+- **n** の後では **-go** (語末が-nの動詞： *joan, jan, izan, egon, eraman*)
 - **それ以外**の後では **-ko**
 
 例：

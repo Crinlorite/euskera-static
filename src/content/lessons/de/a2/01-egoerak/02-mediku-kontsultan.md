@@ -84,7 +84,7 @@ Varianten:
 
 ## Häufigkeit mit -**ero** / -**ro**
 
-Um „jede + Zeiteinheit“ auszudrücken, hängt das Baskische an das Zeitnomen das Suffix **-ero** (**-ro**, wenn es auf *-a*, *-e* oder *-i* endet). Steht eine Zahl davor, verwendet man das Suffix nicht: man sagt *X orduan behin* („einmal alle X Stunden“):
+Um „jede + Zeiteinheit“ auszudrücken, hängt das Baskische an das Zeitnomen das Suffix **-ero** (**-ro**, wenn es auf *-a*, *-e* oder *-i* endet). Steht eine Zahl davor, verwendet man das Suffix nicht: Man sagt *X orduan behin* („einmal alle X Stunden“):
 
 | Deutsch | Baskisch |
 |---|---|

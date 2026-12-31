@@ -142,7 +142,7 @@ Para dizer **"não há"** usamos o partitivo **`-rik`** no substantivo:
 
 ## Quando você já sabe que existe — pergunte pela localização
 
-Uma vez que confirmam que existe, o natural é perguntar **onde está**, e aí você muda para o padrão da lição anterior:
+Depois que confirmam que existe, o natural é perguntar **onde está**, e aí você muda para o padrão da lição anterior:
 
 > — *Ba al dago kutxazain automatikorik herrian?* — Há um caixa eletrônico na cidade?
 >

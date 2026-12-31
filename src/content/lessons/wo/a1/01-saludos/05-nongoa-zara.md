@@ -105,7 +105,7 @@ Fan nga dëkk léegi, jëfandikool **Non bizi zara?** ("fan nga dëkk?") + barab
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Yu jeexee ci `-a` bu bokk ci baat bi (Donostia), `a` bi des na. Yu jeexee ci konson (Madril), ñu dugal `-e-` (*Madrilen*, *Eibarren*) ci diggante.
+> Yu jeexee ci `-a` bu bokk ci baat bi (Donostia), `a` bi des na. Yu jeexee ci konsonan (Madril), ñu dugal `-e-` (*Madrilen*, *Eibarren*) ci diggante.
 
 ## Ñaar yépp ci benn waxtaan
 

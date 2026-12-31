@@ -123,7 +123,7 @@ En basque, l'impératif affirmatif des verbes de mouvement est très direct :
 | **Zeharkatu** | zeharkatu | traverse |
 | **Iritsi** / **heldu** | iritsi / heldu | arrive (…-raino = « jusqu'à… ») |
 
-> *Jo* signifie littéralement "frapper", mais s'utilise métaphoriquement comme "se diriger vers" : **jo ezkerrera** = "va vers la gauche".
+> *Jo* signifie littéralement « frapper », mais s'utilise métaphoriquement comme « se diriger vers » : **jo ezkerrera** = « va vers la gauche ».
 
 ## Adverbes et références directionnelles
 

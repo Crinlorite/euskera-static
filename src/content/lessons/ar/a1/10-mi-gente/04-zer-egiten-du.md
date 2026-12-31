@@ -90,7 +90,7 @@ exercises:
   - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
-بمجرد أن تعرف كيف تُقدّم شخصاً ما (*Hau X da*)، تكون الخطوة الطبيعية التالية هي **الحديث عمّا يفعله ذلك الشخص**: أين يعيش، أين يعمل، كم عمره، كيف يبدو يومه. كل التصريفات تأتي في **صيغة الغائب**، لذا نتدرّب هنا على ذلك.
+بمجرد أن تعرف كيف تُقدّم شخصًا ما (*Hau X da*)، تكون الخطوة الطبيعية التالية هي **الحديث عمّا يفعله ذلك الشخص**: أين يعيش، أين يعمل، كم عمره، كيف يبدو يومه. كل التصريفات تأتي في **صيغة الغائب**، لذا نتدرّب هنا على ذلك.
 
 ## الأسئلة
 
@@ -101,7 +101,7 @@ exercises:
 | *Zenbat urte ditu?* | كم عمره؟ |
 | *Zer da bera?* / *Zer egiten du?* | ما مهنته؟ / ماذا يفعل؟ |
 | *Non egiten du lan?* | أين يعمل؟ |
-| *Ezkonduta dago?* | هل هو متزوج/ة؟ |
+| *Ezkonduta dago?* | هل هو متزوج / هل هي متزوجة؟ |
 
 ## أنماط الإجابة
 
@@ -109,10 +109,10 @@ exercises:
 
 | الموضوع | جملة نموذجية |
 |---|---|
-| السكن | *Bera **Iruñean bizi da**.* — يعيش في Pamplona. |
+| السكن | *Bera **Iruñean bizi da**.* — يعيش في بنبلونة. |
 | المعيّة | *Bera **bikotekidearekin bizi da**.* — يعيش مع شريكه. |
-| العمر | *Bera**k hogeita hamar urte ditu**.* — عمره 30 عاماً. |
-| المهنة | *Bera **medikua da**.* — هو طبيب/ة. |
+| العمر | *Bera**k hogeita hamar urte ditu**.* — عمره 30 عامًا. |
+| المهنة | *Bera **medikua da**.* — هو طبيب / هي طبيبة. |
 | العمل | *Bera**k ospitalean lan egiten du**.* — يعمل في المستشفى. |
 
 ## حالة المكان `-(e)an` للدلالة على مكان العمل
@@ -126,7 +126,7 @@ exercises:
 | taberna (حانة) | *taberna**n** lan egiten du* |
 | bulegoa (مكتب) | *bulego**an** lan egiten du* |
 | denda (متجر) | *denda**n** lan egiten du* |
-| euskaltegia (أكاديمية لغة الباسك) | *euskaltegi**an** lan egiten du* |
+| euskaltegia (أكاديمية اللغة الباسكية) | *euskaltegi**an** lan egiten du* |
 | etxean (في البيت) | *etxean lan egiten du* |
 
 > تذكّر: إذا انتهت الكلمة بـ `-a` أصلية (tabern**a**)، فإنها تبقى → *tabernan*. وإذا انتهت بحرف ساكن (hotel)، تُدرَج `-e-` → *hotelean*.
@@ -157,4 +157,4 @@ exercises:
 - *Eguerdian **etxean bazkaltzen du**.* — في منتصف النهار يتغدّى في البيت.
 - *Arratsaldean **kirola egiten du**.* — بعد الظهر يمارس الرياضة.
 
-> في المستوى A1 تكفيك الجمل المنفصلة؛ لا حاجة لربط اليوم بأكمله. إذا استطعت قول ثلاثة أشياء واضحة عن أحد الجيران، فأنت تقدّمه جيداً بالفعل.
+> في المستوى A1 تكفيك الجمل المنفصلة؛ لا حاجة لربط اليوم بأكمله. إذا استطعت قول ثلاثة أشياء واضحة عن أحد الجيران، فأنت تقدّمه جيدًا بالفعل.

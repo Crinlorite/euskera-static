@@ -131,7 +131,7 @@ exercises:
 >
 > *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 秋には森が美しい色になります。
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — あの木はとても古いです。樹齢100年以上です。（ユニット04の比較級）
+> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — その木はとても古いです。樹齢100年以上です。（ユニット04の比較級）
 
 ## 会話：日曜日の計画
 

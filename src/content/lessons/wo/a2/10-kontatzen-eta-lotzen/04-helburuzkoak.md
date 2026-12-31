@@ -99,13 +99,13 @@ exercises:
     es: Jëm wax ba beneen
 ---
 
-Njàng bu mujj-si bu niwoo: wax **yéene bi** — ngir lan mbir di dox te jëm lan nga dem. Ñaari sufiks (suffixe) yu bokk nday, benn yoon bu séddoo bu leer lool.
+Njàng bu mujj-si bu niwoo: wax **yéene bi** — ngir lan mbir di dox ak ngir lan ngay dem. Ñaari sufiks (suffixe) yu bokk nday, benn yoon bu séddoo bu leer lool.
 
 ## -TZEKO: «ngir» (yéene, jëfandikoo)
 
-> *Betaurrekoak **irakurtzeko** dira.* — Linët yi ngir jàng lañu.
+> *Betaurrekoak **irakurtzeko** dira.* — Linet yi ngir jàng lañu.
 >
-> *Euskara **ikasteko** aplikazioa.* — Aplikasooŋ ngir jàng euskera. (Nanga def. 👋)
+> *Euskara **ikasteko** aplikazioa.* — Aplikasiyoŋ ngir jàng euskera. (Nanga def. 👋)
 >
 > *Denbora **aurrezteko**, trenez joango gara.* — Ngir denc waxtu, ci tren lanuy dem.
 >
@@ -117,7 +117,7 @@ Laaj bi: ***Zertarako**?* (ngir lan?) → *Horretarako* (ngir loolu).
 
 Bu am dox — *joan, etorri, atera, igo…* — euskera dafay jëfandikoo **-tzera**:
 
-> *Ogia **erostera** noa.* — Damaa dem jënd mburu.
+> *Ogia **erostera** noa.* — Damay dem jënd mburu.
 >
 > *Euskara **ikastera** etorri naiz.* — Ñëw naa ngir jàng euskera.
 >
@@ -134,7 +134,7 @@ Laaj bi: ***Zertara** etorri zara?* (ngir lan nga ñëw?) → *Laguntzera!* (ngi
 | Déedéet — «ngir» la | **-tzeko** | *Hau ikasteko da* |
 | Waaw — dangay dem/ñëw JËM | **-tzera** | *Ikastera noa* |
 
-> Lii dafa nax: «damaa dem jënd» du futir ci euskera — dox la: *erostera noa*. Futir bu dëgg, am nga ko: *erosiko dut*.
+> Lii dafa nax: «damay dem jënd» du futir ci euskera — dox la: *erostera noa*. Futir bu dëgg, am nga ko: *erosiko dut*.
 
 ## Lépp boole (ak waxtu yu démb)
 

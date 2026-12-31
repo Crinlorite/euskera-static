@@ -121,7 +121,7 @@ Una vegada sabes decir "ye en X", o siguient paso ye decir **an exactament**: en
 
 ## Cómo construir-las: -(r)en + posición
 
-A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o chenitivo `-(r)en` (o que val "d'o/de la" en aragonés):
+A formula basica ye **(referencia)-(r)en + posición**. A referencia prene o chenitivo `-(r)en` (o que val "d'o/d'a" en aragonés):
 
 | Basco | Aragonés (literal) |
 |---|---|
@@ -171,4 +171,4 @@ Eixemplos rapidos:
 >
 > — *Bai, hor dago!* — Sí, astí ye!
 
-> **Truco:** todas as posicions levan ya o sufixo `-an` incorporau (*aurre-an*, *atze-an*, *azpi-an*…). No has d'anyadir cosa mas.
+> **Truco:** todas as posicions levan ya o sufixo `-an` incorporau (*aurre-an*, *atze-an*, *azpi-an*…). No has d'adhibir cosa más.

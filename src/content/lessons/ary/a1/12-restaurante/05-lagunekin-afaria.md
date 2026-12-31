@@ -97,7 +97,7 @@ exercises:
     es: بالصحة والراحة!
 ---
 
-دابا عندك كاع الطرف: أنواع الريسطورانات، المينو، الطلب، الخلاص. يالاه نجمعوهم فعشا مع الصحاب: نظمو الموعد، طلبو، وساليو الليلة.
+دابا عندك كاع الطرف: أنواع الريسطورانات، المنيو، الطلب، الخلاص. يالاه نجمعوهم فعشا مع الصحاب: ننظمو الموعد، نطلبو، ونساليو الليلة.
 
 ## 1. نتلاقاو باش نتعشاو
 
@@ -165,7 +165,7 @@ exercises:
 | *Oso goxoa zegoen!* | كان بنين بزاف! |
 | *Hau betekada!* | شبعت بزاف! |
 | *Beste botila bat ardo, mesedez.* | قرعة شراب أخرى، عافاك. |
-| *Postrerako, izozkia hartuko dut.* | فالديسير، غادي ناخد لاگلاس. |
+| *Postrerako, izozkia hartuko dut.* | فالديسير، غادي ناخد گلاص. |
 | *Nik ez dut postrerik nahi.* | أنا ما بغيتش ديسير. |
 
 ## 5. سالي الليلة
@@ -185,11 +185,11 @@ exercises:
 ## ملخص بالصورة
 
 ```
-1. Quedar:      Etorri nahi duzu afaltzera?  →  Bai, ados!
-2. Reserva:     Erreserba egin nahi dut...   →  Noren izenean?
-3. Pedir:       Hasteko... Bigarrenerako...  →  Postrerako...
-4. Disfrutar:   On egin! / Topa! / Goxoa zegoen!
-5. Pagar:       Kontua, mesedez. / Txartelaz ordain dezaket?
+1. الموعد:      Etorri nahi duzu afaltzera?  →  Bai, ados!
+2. الحجز:     Erreserba egin nahi dut...   →  Noren izenean?
+3. الطلب:       Hasteko... Bigarrenerako...  →  Postrerako...
+4. التمتع:   On egin! / Topa! / Goxoa zegoen!
+5. الخلاص:       Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
 > **ملاحظة ثقافية:** العبارة *On egin!* كتستعمل حتى ملي كدوز حدا ناس كياكلو فبلاصة عمومية (تيراس، محل الفواكه، أي بلاصة)، بحال "بالصحة" عندنا. هادي حركة ديال الأدب معروفة بزاف، مزيان تسمعها وتردها: الجواب الطبيعي هو *Eskerrik asko!*.

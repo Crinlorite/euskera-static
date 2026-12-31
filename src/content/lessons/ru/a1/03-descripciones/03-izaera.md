@@ -146,8 +146,8 @@ exercises:
 
 ## Структура: как и с внешностью
 
-- *Maialen oso **alaia** da.* — Maialen очень весёлая.
-- *Egoitz **isila eta serioa** da.* — Egoitz молчаливый и серьёзный.
+- *Maialen oso **alaia** da.* — Майален очень весёлая.
+- *Egoitz **isila eta serioa** da.* — Эгойц молчаливый и серьёзный.
 - *Gu **langileak** gara.* — Мы трудолюбивые.
 - *Haiek **bihurriak** dira.* — Они непослушные.
 - *Ni ez naiz oso **lotsatia**.* — Я не очень застенчивая.

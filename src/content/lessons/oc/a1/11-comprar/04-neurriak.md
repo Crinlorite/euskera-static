@@ -103,16 +103,16 @@ Saber demanar quantitats concrètes ei era diferéncia entre "ua poma" e "un qui
 |---|---|
 | *kilo bat sagar* | un quilò de pomes |
 | *bi kilo tomate* | dus quilòs de tomata |
-| *kilo erdi piper* | miei quilò de pebres |
-| *200 g txorizo* | 200 grams de chorizo |
+| *kilo erdi piper* | miei quilò de peberòts |
+| *200 g txorizo* | 200 grams de choriço |
 | *litro bat ur* | un litre d'aigua |
-| *litro erdi esne* | miei litre de lèt |
+| *litro erdi esne* | miei litre de lèit |
 | *dozena bat arrautza* | ua dotzena d'ueus |
 | *pakete bat makarroi* | un paquet de macarrons |
 | *botila bat ardo* | ua botelha de vin |
 | *lata bat tomate* | ua lata de tomata |
 
-> **Atencion:** eth producte va **sense article** (*sagar*, non *sagarra*). Aquò s'apren damb era practica.
+> **Atencion:** eth producte va **sense article** (*sagar*, non *sagarra*). Açò s'apren damb era practica.
 
 ## Eth numèro abans, eth producte darrèr
 
@@ -135,13 +135,13 @@ Ei important er orde:
 Exemples tipics ena fruteria:
 
 - *Pixka bat gehiago, mesedez.* — Un shinhau mès, se vos platz.
-- *Hori da, nahikoa da.* — Aquò ei, ja n'i a pro.
+- *Hori da, nahikoa da.* — Aquerò ei, ja n'i a pro.
 - *Gutxiago, mesedez.* — Mens, se vos platz.
 
 ## Frases tipiques
 
 - *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Balha-me un quilò de pomes e ua dotzena d'ueus, se vos platz.
-- *Litro bat esne hartuko dut.* — M'emportarè un litre de lèt.
+- *Litro bat esne hartuko dut.* — M'emportarè un litre de lèit.
 - *Bi botila ur, mesedez.* — Dues botelhes d'aigua, se vos platz.
 
-> **Nòta culturau:** enes mercats (azoka) e es places tradicionaus se contunha de pesar tot "a uelh": demanes *kilo bat sagar* e eth venedor l'ajusta enquia balhar eth pes just. Ei abituau d'enténer *pixka bat gehiago, mesedez* mentre era balança puje.
+> **Nòta culturau:** enes mercats (azoka) e es places tradicionaus se contunhe de pesar tot "a uelh": demanes *kilo bat sagar* e eth venedor l'ajuste enquia balhar eth pes just. Ei abituau d'enténer *pixka bat gehiago, mesedez* mentre era balança puge.

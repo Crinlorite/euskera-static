@@ -90,7 +90,7 @@ exercises:
     es: 2020年に定年退職した
 ---
 
-このレベル最後の、**まとめ**のユニットです。あなたの過去に関する最重要課題、**人生全体を語る**ことから始めましょう。自分のでも、他の誰かのでも構いません。これはA2試験の典型的な課題であり、誰かを知るための最良の方法でもあります。
+このレベル最後の、**まとめ**のユニットです。過去形に関する最重要課題、**人生全体を語る**ことから始めましょう。自分のでも、他の誰かのでも構いません。これはA2試験の典型的な課題であり、誰かを知るための最良の方法でもあります。
 
 ## 人生の節目
 
@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-全ての要素に注目してください：*jaio zen / hazi zen* (NOR)、*egin zituen / irakasten zien* (NORK と NORI)、*zeuden / zegoen* (描写)… **A2レベルの過去形がすべてこの一段落に詰まっています。**
+すべての要素に注目してください：*jaio zen / hazi zen* (NOR)、*egin zituen / irakasten zien* (NORK と NORI)、*zeuden / zegoen* (描写)… **A2レベルの過去形がすべてこの一段落に詰まっています。**
 
 ## あなたの番：骨組み
 

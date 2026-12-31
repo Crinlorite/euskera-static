@@ -93,10 +93,10 @@ NORが単数形の場合：
 | NORI | 形 | 日本語 |
 |---|---|---|
 | niri | **zait** | 私に |
-| zuri | **zaizu** | 君に |
+| zuri | **zaizu** | あなたに |
 | hari | **zaio** | 彼/彼女に |
 | guri | **zaigu** | 私たちに |
-| zuei | **zaizue** | 君たちに |
+| zuei | **zaizue** | あなたたちに |
 | haiei | **zaie** | 彼ら/彼女らに |
 
 NORが**複数形**の場合：
@@ -104,10 +104,10 @@ NORが**複数形**の場合：
 | NORI | 複数形 | 日本語 |
 |---|---|---|
 | niri | **zaizkit** | 私に（複数の物） |
-| zuri | **zaizkizu** | 君に |
+| zuri | **zaizkizu** | あなたに |
 | hari | **zaizkio** | 彼/彼女に |
 | guri | **zaizkigu** | 私たちに |
-| zuei | **zaizkizue** | 君たちに |
+| zuei | **zaizkizue** | あなたたちに |
 | haiei | **zaizkie** | 彼ら/彼女らに |
 
 ## 過去形：*zitzaidan, zitzaion*
@@ -128,8 +128,8 @@ NORが**複数形**の場合：
 | *gustatu* | 〜が好きである | *Filmak gustatzen zaizkit*（私は映画が好きです） |
 | *iruditu* | 〜と思われる | *Ondo iruditzen zait*（私は良いと思います） |
 | *ahaztu* | 〜を忘れる | *Ahaztu zait izena*（名前を忘れてしまいました） |
-| *erori* | 落ちる | *Erori zaizu boligrafoa*（君はボールペンを落としました） |
-| *gertatu* | （誰かに）起こる | *Zer gertatu zaizu?*（君に何があったの？） |
+| *erori* | 落ちる | *Erori zaizu boligrafoa*（あなたはボールペンを落としました） |
+| *gertatu* | （誰かに）起こる | *Zer gertatu zaizu?*（あなたに何があったの？） |
 | *interesatu* | 〜に興味がある | *Politika interesatzen zait*（私は政治に興味があります） |
 | *axola izan* | 重要である | *Ez zait axola*（私は気にしません） |
 
@@ -141,7 +141,7 @@ NORが**複数形**の場合：
 |---|---|---|
 | 私は映画が好きです | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | 私は映画（複数）が好きです | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
-| 君は良いと思う | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
+| あなたは良いと思う | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
 | 彼/彼女は本を落としました | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | 私は鍵を忘れました | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
@@ -175,7 +175,7 @@ A2で最も役立つ表現の一つです：
 |---|---|
 | 忘れてしまいました | *Ahaztu zait* |
 | 鍵を忘れてしまいました | *Giltzak ahaztu zaizkit* |
-| 彼/彼女は全てを忘れます | *Dena ahazten zaio* |
+| 彼/彼女はすべてを忘れます | *Dena ahazten zaio* |
 | 忘れないで！ | *Ez ahaztu!* |
 
 ## ミニ会話

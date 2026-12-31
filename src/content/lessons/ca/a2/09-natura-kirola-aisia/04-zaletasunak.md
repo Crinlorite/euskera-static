@@ -143,7 +143,7 @@ Tot el NOR-NORI que ja saps (*zait, zaio, zaigu…*) continua manant; només can
 | **-tzen dakit** | *Margotzen dakit* | sé fer-ho (habilitat) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | ho estic fent (ara) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punt, però m'agradaria aprendre'n. (Aquest *gustatuko litzaidake* elegant el dominaràs a B1 — t'ho deixem aquí de tastet.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punt, però m'agradaria aprendre'n. (Aquest *gustatuko litzaidake* elegant el dominaràs a B1 — te'l deixem aquí de tastet.)
 
 ## Diàleg
 

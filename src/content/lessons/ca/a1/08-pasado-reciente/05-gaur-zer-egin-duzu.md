@@ -97,7 +97,7 @@ Per contar el dia, segueix aquest recorregut:
 5. **Què has fet a la tarda** → *Arratsaldean ...*
 6. **Quan i com has anat al llit** → *Gauean ___ oheratu naiz.*
 
-## Model: el dia de Maialen
+## Model: el dia de la Maialen
 
 > *Gaur goizeko zazpietan esnatu naiz. Berehala jaiki naiz eta dutxatu naiz. Gosaltzeko, kafesnea hartu dut eta tostadak jan ditut. Ondoren, etxetik atera naiz eta euskaltegira oinez joan naiz. Goizean euskara ikasi dut eta lagunekin hitz egin dut.*
 >

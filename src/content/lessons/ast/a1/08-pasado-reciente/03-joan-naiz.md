@@ -173,7 +173,7 @@ Con *joan* (dir):
 
 - *Goizeko zazpietan esnatu naiz.* — Espertéme a les siete de la mañana.
 - *Lanera autobusez joan naiz.* — Fui al trabayu n'autobús.
-- *Etxera oinez etorri naiz.* — Vini a casa a cuerpu.
+- *Etxera oinez etorri naiz.* — Vini a casa a pie.
 - *Egoitz berandu jaiki da gaur.* — Egoitz llevantóse tarde güei.
 - *Gu zinera joan gara.* — Nós fuimos al cine.
 - *Haiek tabernan egon dira.* — Ellos tuvieron nel chigre.

@@ -165,7 +165,7 @@ exercises:
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Сегодня днём я был(а) с Микелем.
 >
-> *Gaur oso berandu esnatu naiz.* — Сегодня я проснулся(ась) очень поздно.
+> *Gaur oso berandu esnatu naiz.* — Сегодня я проснулся/проснулась очень поздно.
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — Сегодня в полдень я обедал(а) дома.
 >

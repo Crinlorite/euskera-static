@@ -135,7 +135,7 @@ Ha kettős tárgyú utasítást adsz ("add ide ezt", "mondd meg neki azt"), a ba
 | Add ide nekünk | *Emaguzu* |
 | Adjátok ide nekem | *Emadazue* |
 
-Ezeket hosszú megtanulni; az A2 szinten elég az **emadazu / esadazu / emaiozu / esaiozu** alakokat tudni, és érteni, hogy az *eman* / *esan* igéből jönnek.
+Ezeket sokáig tart megtanulni; az A2 szinten elég az **emadazu / esadazu / emaiozu / esaiozu** alakokat tudni, és érteni, hogy az *eman* / *esan* igéből jönnek.
 
 ## "Kérlek" és tompítók
 
@@ -164,4 +164,4 @@ A felszólító mód a sztenderd forma ezekben:
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Kulturális megjegyzés:** baszkul a felszólító mód **parancsoló** hangnemét a hanglejtés és a helyzet tompítja, nem annyira körülírások ("lennél szíves..."). Általában elég, ha az utasítás mellé egy *mesedez*-t vagy egy mosolyt teszel. Ha udvariasabb akarsz lenni, jövő időben kérdezz: *emango didazu...?* / *emango al didazu...?* (odaadod...?, oda fogod adni...?).
+> **Kulturális megjegyzés:** baszkul a felszólító mód **parancsoló** hangnemét a hanglejtés és a helyzet tompítja, nem annyira körülírások ("lennél szíves..."). Általában elég, ha az utasítás mellé egy *mesedez*-t vagy egy mosolyt teszel. Ha udvariasabb akarsz lenni, jövő időben kérdezz: *emango didazu...?* / *emango al didazu...?* (ideadod...?, ide fogod adni...?).

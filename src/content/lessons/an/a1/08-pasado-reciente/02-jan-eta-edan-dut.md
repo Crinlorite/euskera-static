@@ -100,7 +100,7 @@ exercises:
     es: he dormiu
 ---
 
-Os **verbos transitivos** son os que levan obchecto: belún mincha *bella cosa*, vei *bella cosa*, leye *bella cosa*. En basco istos verbos fan servir l'auxiliar **ukan** (dut, duzu, du…). En o pasau recient, a formula ye:
+Os **verbos transitivos** son os que levan obchecto: belún mincha *bella cosa*, veye *bella cosa*, leye *bella cosa*. En basco istos verbos fan servir l'auxiliar **ukan** (dut, duzu, du…). En o pasau recient, a formula ye:
 
 > **partizipioa + dut/duzu/du/dugu/duzue/dute**
 
@@ -119,7 +119,7 @@ Os **verbos transitivos** son os que levan obchecto: belún mincha *bella cosa*,
 | *ekarri* | **ekarri dut** | he trayiu |
 | *eraman* | **eraman dut** | he levau |
 | *ikasi* | **ikasi dut** | he aprendiu / he estudiau |
-| *eskatu* | **eskatu dut** | he pediu |
+| *eskatu* | **eskatu dut** | he demandau |
 | *ordaindu* | **ordaindu dut** | he pagau |
 | *idatzi* | **idatzi dut** | he escrito |
 | *prestatu* | **prestatu dut** | he preparau |
@@ -142,7 +142,7 @@ Pillamos *ikusi* (veyer) como eixemplo:
 | Zuek | **ikusi duzue** | Hez visto |
 | Haiek | **ikusi dute** | Han visto |
 
-> O subchecto d'os verbos transitivos leva a marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veyerás a sobén, sobre tot cuan o subchecto ye un nombre: *Mikelek* (Mikel ha…), *Maialenek* (Maialen ha…). Si te confunde, en A1 pues omitir o pronombre y dixar solo o verbo: con o contexto en ye prou.
+> O subchecto d'os verbos transitivos leva a marca **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. La veyerás a sobén, sobre tot cuan o subchecto ye un nombre: *Mikelek* (Mikel ha…), *Maialenek* (Maialen ha…). Si te confunde, en A1 puez omitir o pronombre y dixar solo o verbo: con o contexto en ye prou.
 
 ## Frases tipicas
 
@@ -150,7 +150,7 @@ Pillamos *ikusi* (veyer) como eixemplo:
 - *Bazkaltzeko arraina jan dut.* — Pa minchar he minchau peix.
 - *Lagunekin kafea hartu dut.* — He preso café con os amigos.
 - *Mikelek ardoa erosi du.* — Mikel ha mercau vin.
-- *Guk pelikula bat ikusi dugu.* — Hemos visto una pelicula.
+- *Guk pelikula bat ikusi dugu.* — Hemos visto una cinta.
 - *Haiek euskara ikasi dute gaur.* — Han estudiau basco hue.
 
 ## Negación

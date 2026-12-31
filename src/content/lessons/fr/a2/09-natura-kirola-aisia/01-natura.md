@@ -116,7 +116,7 @@ Nouvelle unité : **le grand air**. Commençons par le décor — montagne, for�
 | Français | Basque |
 |---|---|
 | La rivière | *ibaia* |
-| Le barrage / réservoir | *urtegia* |
+| Le lac de barrage / réservoir | *urtegia* |
 | La cascade | *ur-jauzia* |
 | La mer | *itsasoa* |
 | La plage | *hondartza* |
@@ -143,4 +143,4 @@ Nouvelle unité : **le grand air**. Commençons par le décor — montagne, for�
 >
 > *— Hamaiketakoarekin **konbentzitu nauzu**.* 😄
 
-> **Note :** le *mendizaletasuna* (la passion pour la montagne) est une pure question d'identité : chaque village a sa "propre" montagne et son sommet avec une boîte aux lettres. Le mot *hamaiketakoa* — le casse-croûte de onze heures — est la vraie raison pour laquelle beaucoup grimpent. Ne le dites pas trop fort.
+> **Note :** le *mendizaletasuna* (la passion pour la montagne) est une pure question d'identité : chaque village a sa "propre" montagne et son sommet avec une boîte aux lettres. Le mot *hamaiketakoa* — le casse-croûte de onze heures — est la vraie raison pour laquelle beaucoup grimpent. Ne le dis pas trop fort.

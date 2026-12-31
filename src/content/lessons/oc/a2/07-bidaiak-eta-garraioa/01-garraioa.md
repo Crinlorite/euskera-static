@@ -85,7 +85,7 @@ exercises:
     - { eu: "bizikletaz", es: "en bici" }
 ---
 
-Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es vèrbs entà emplegar-les. Damb er instrumentau *-z* que ja coneishes der A1, díder "en tren" o "en bici" ei un sufix.
+Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es vèrbs entà emplegar-les. Damb er instrumentau *-z* que ja coneishes der A1, díder "en tren" o "en bici" ei un sufixe.
 
 ## Es mejans
 
@@ -95,7 +95,7 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 | Er autobús | *autobusa* | *autobusez* |
 | Er avion | *hegazkina* | *hegazkinez* |
 | Eth vaishèth | *itsasontzia* | *itsasontziz* |
-| Era veitura / er auto | *autoa* (coloquial: *kotxea*) | *autoz* |
+| Eth coche / er auto | *autoa* (colloquiau: *kotxea*) | *autoz* |
 | Era bicicleta | *bizikleta* | *bizikletaz* |
 | A pè | — | *oinez* |
 
@@ -111,7 +111,7 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 
 ## Es vèrbs deth viatge
 
-> *Trena **hartu** dut.* — Èi pres eth tren.
+> *Trena **hartu** dut.* — È pres eth tren.
 >
 > *Autobusa **galdu** dugu!* — Auem perdut er autobús!
 >
@@ -121,9 +121,9 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 >
 > *Bidaiariak trenera **igo dira**.* — Es passatgèrs an pujat ath tren.
 >
-> *Donostian **jaitsiko gara**.* — Baisharam en Sant Sebastian.
+> *Donostian **jaitsiko gara**.* — Baisharam en Donostia.
 
-*Igo* (pujar) e *jaitsi* (baishar) son era parelha clau: *trenera igo* (pujar ath tren), *trenetik jaitsi* (baishar deth tren). Fixa-te enes casi: **-ra** entà pujar A, **-tik** entà baishar DE.
+*Igo* (pujar) e *jaitsi* (baishar) son era parelha clau: *trenera igo* (pujar ath tren), *trenetik jaitsi* (baishar deth tren). Fixa-te enes cassi: **-ra** entà pujar A, **-tik** entà baishar DE.
 
 ## Com i vas?
 
@@ -133,4 +133,4 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nòta:** en Euskal Herria eth tren de proximitat de tota era vida ei eth *topoa* (era "taupa", entre Sant Sebastian e Hendaia, perque passe jos tèrra) e *Euskotren* connecte era còsta. S'escotes *«topoa hartuko dugu»*, ja ac sabs: eth trenulet verd.
+> **Nòta:** en Euskal Herria eth tren de proximitat de tota era vida ei eth *topoa* (era "bohèra", entre Donostia e Hendaia, perque passe jos tèrra) e *Euskotren* connecte era còsta. S'escotes *«topoa hartuko dugu»*, ja ac sabes: eth trenet verd.

@@ -107,7 +107,7 @@ exercises:
     es: Niir na
 ---
 
-Ci réew bu mën am jant, taw, te jant dellu ci benn suba, **wax jawwu mooy po bu réew**. Njariñ ñaar: kos bu *eguraldia* mooy bérab bu gën a baax ngir jëfandikoo sa futir bu bees, ndax xibaar bi dees na ko wax saa su ne ci *geroaldia*.
+Ci réew bu mën a am jant, taw, te jant dellu ci benn suba, **wax jawwu mooy po bu réew**. Njariñ ñaar: kos bu *eguraldia* mooy barab bu gën a baax ngir jëfandikoo sa futir bu bees, ndax xibaar bi dees na ko wax saa su ne ci *geroaldia*.
 
 ## Kos bu ñu miin
 
@@ -130,7 +130,7 @@ Ci réew bu mën am jant, taw, te jant dellu ci benn suba, **wax jawwu mooy po b
 | Jamono | Anam | Misaal |
 |---|---|---|
 | **Léegi** | mbir + ***ari du*** | *Euria **ari du**.* — Mu ngiy taw. |
-| **Ci yoon / téy** | mbir + ***egiten du*** | *Hotz handia **egiten du**.* — Sedd na lool. |
+| **Ci yoon / tey** | mbir + ***egiten du*** | *Hotz handia **egiten du**.* — Sedd na lool. |
 | **Xibaar (futir)** | mbir + ***egingo du*** | *Bihar euria **egingo du**.* — Ëllëg dina taw. |
 
 Yeneen pàcc, ak seen jëf:
@@ -157,7 +157,7 @@ Yeneen pàcc, ak seen jëf:
 
 (Lay ci suba ci wetu géej, jant ci njolloor, niir jóge sowwu, taw ci guddi, tàmperatiir wàcc, ëllëg ngelaw ak taw bu gaaw fu ne — menu bu atlàntik bu xam. 😄)
 
-## Waxtaan: plaa bi, asamaan a koy dogal
+## Waxtaan: plaan bi, asamaan a koy dogal
 
 > *— Bihar mendira **joango gara**?*
 >

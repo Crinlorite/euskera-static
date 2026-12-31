@@ -121,7 +121,7 @@ exercises:
 
 | 巴斯克语 | 中文 |
 |---|---|
-| *solairua* | 楼层（第一层，第二层…） |
+| *solairua* | 楼层（第一层，第二层……） |
 | *igogailua* | 电梯 |
 | *eskailera* | 楼梯 |
 | *ataria* | 大门 / 门厅 |

@@ -99,7 +99,7 @@ In italiano usiamo due verbi diversi, "esserci" e "essere", per due idee: **esis
 | Idea | Schema in basco | Esempio |
 |---|---|---|
 | **Esistere** ("c'è") | **bada(go)** + sostantivo (al partitivo nelle domande; con *bat* o un numero per affermare) | *Auzoan **badago** tabernarik?* — C'è qualche bar nel quartiere? |
-| **Trovarsi** (essere situato) | sostantivo concreto + luogo + **dago** | *Taberna kalean **dago***. — Il bar è per strada. |
+| **Trovarsi** (essere situato) | sostantivo concreto + luogo + **dago** | *Taberna kalean **dago***. — Il bar è in strada. |
 
 Quando chiedi se qualcosa **esiste** (non dove si trova, ma se c'è), usa lo schema con **bada(go)**.
 

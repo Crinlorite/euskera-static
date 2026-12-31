@@ -88,7 +88,7 @@ Confrontare è uno degli atti più quotidiani del linguaggio: *questo è più gr
 > **X baino Y-AGO(A)**
 
 - **baino** equivale a "di" (o "che") e va proprio dopo il secondo termine del confronto (X): *Olatz **baino** altuagoa* = più alto di Olatz.
-- **-ago** si aggiunge all'aggettivo o all'avverbio (come il "-er" inglese o il marcatore del comparativo in italiano).
+- **-ago** si aggiunge all'aggettivo o all'avverbio (come il "-er" inglese; in italiano, invece, si mette "più" davanti).
 - Se accompagna un sostantivo determinato, l'aggettivo prende la sua **-a** abituale: *altuago**a***.
 
 | Italiano | Basco |

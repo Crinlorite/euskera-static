@@ -105,33 +105,33 @@ exercises:
     es: era setmana que ven
 ---
 
-Ja sabs bastir eth futur. Ara tòque **emplega'c entad aquerò que servís de vertat en dia a dia: hèr plans**. Aguesta leccion te da es marcaires de temps futur e es estructures entà exprimir intencions e decisions.
+Ja sabes bastir eth futur. Ara tòque **emplegà'c entad aquerò que servís de vertat en dia a dia: hèr plans**. Aguesta leçon te da es marcaires de temps futur e es estructures entà exprimir intencions e decisions.
 
 ## Es marcaires de futur
 
 | Aranés | Basc |
 |---|---|
 | Deman | *bihar* |
-| Passat deman | *etzi* |
+| Deman passat | *etzi* |
 | Aguest vrèspe / aguesta net | *gaur arratsaldean / gaur gauean* |
-| Era fin de setmana | *asteburuan* |
+| Eth cap de setmana | *asteburuan* |
 | Era setmana que ven | *datorren astean* |
 | Eth mes que ven | *datorren hilean* |
 | Er an que ven | *datorren urtean* |
 | Lèu | *laster* |
 | De vacances | *oporretan* |
 
-> **Simetria utila:** *atzo ↔ bihar* (ager ↔ deman) e *herenegun ↔ etzi* (abans-d'ager ↔ passat deman). *Joan den astean* (era setmana passada, era que se n'anèc) ↔ *datorren astean* (era que ven). Eth basc ac ditz literaument: **joan** = anar-se'n, **etorri (dator)** = vier.
+> **Simetria utila:** *atzo ↔ bihar* (ager ↔ deman) e *herenegun ↔ etzi* (delàger ↔ deman passat). *Joan den astean* (era setmana passada, era que se n'anèc) ↔ *datorren astean* (era que ven). Eth basc ac ditz literaument: **joan** = anar-se'n, **etorri (dator)** = vier.
 
 ## Era qüestion estela
 
-> ***Zer egingo duzu** asteburuan?* — Qué haràs era fin de setmana?
+> ***Zer egingo duzu** asteburuan?* — Qué haràs eth cap de setmana?
 
-E es sues responsates tipiques:
+E es sues responses tipiques:
 
-> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — Eth dissabte anarè ara montanha e eth dimenge demorarè en casa, tranquille.
+> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — Eth dissabte anarè tara montanha e eth dimenge demorarè en casa, tranquil.
 >
-> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — Enca non ac sè. Dilhèu gesserè damb amics.
+> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — Encara non ac sabi. Dilhèu gesserè damb amics.
 
 ## Intencions e decisions
 
@@ -142,9 +142,9 @@ E es sues responsates tipiques:
 | È ganes d'anar | *Joateko **gogoa daukat*** | apeténcia |
 | Pensi anar | *Joateko **asmotan nabil*** | i vau pensant |
 
-Era estructura comuna: **vèrb + -t(z)eko + substantiu (asmoa/gogoa)**. Damb çò que ja sabs de *-tzeko* (finalitat), açò te gessís solet.
+Era estructura comuna: **vèrb + -t(z)eko + substantiu (asmoa/gogoa)**. Damb çò que ja sabes de *-tzeko* (finalitat), açò te ges solet.
 
-## Exemples en contèxt
+## Exemples en contèxte
 
 > *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — Er an que ven è intencion de presentar-me a un examen de basc.
 >

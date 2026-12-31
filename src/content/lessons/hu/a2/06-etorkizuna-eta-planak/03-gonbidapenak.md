@@ -105,7 +105,7 @@ exercises:
     es: A vacsorát én fizetem
 ---
 
-A jövő idő tudása nagyszerű, de a társasági élet ennél konkrétabbat kíván: **meghívni, programot javasolni, találkozót megbeszélni és válaszolni** — hogy igen, hogy nem, hogy majd máskor. Ez a lecke tiszta beszélgetési izomzat.
+A jövő idő tudása nagyszerű, de a társasági élet ennél konkrétabbat kíván: **meghívni, programot javasolni, találkozót megbeszélni és válaszolni** — hogy igen, hogy nem, hogy majd máskor. Ez a lecke színtiszta beszélgetési edzés.
 
 ## Meghívás és javaslat
 

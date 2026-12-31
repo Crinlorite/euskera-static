@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (il/elle terminera)
 ---
 
-Jusqu'à présent, tu savais parler du présent et du passé. Cette unité ouvre la troisième porte : **le futur** (*geroaldia*). La bonne nouvelle : si tu maîtrises déjà les participes (et tu les maîtrises depuis le A1 !), le futur est presque un cadeau — il se construit **sur le participe**, sans nouvelles formes de l'auxiliaire.
+Jusqu'à présent, tu savais parler du présent et du passé. Cette unité ouvre la troisième porte : **le futur** (*geroaldia*). La bonne nouvelle : si tu maîtrises déjà les participes (et tu les maîtrises depuis le niveau A1 !), le futur est presque un cadeau — il se construit **sur le participe**, sans nouvelles formes de l'auxiliaire.
 
 ## La formule
 

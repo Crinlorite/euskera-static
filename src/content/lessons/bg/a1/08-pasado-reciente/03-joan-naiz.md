@@ -150,7 +150,7 @@ exercises:
 | Местоимение | Форма | Български |
 |---|---|---|
 | Ni | **joan naiz** | Отидох |
-| Zu | **joan zara** | Отиде |
+| Zu | **joan zara** | Отиде (ти) |
 | Hura | **joan da** | Отиде (той/тя) |
 | Gu | **joan gara** | Отидохме |
 | Zuek | **joan zarete** | Отидохте |

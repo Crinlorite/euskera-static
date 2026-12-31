@@ -164,7 +164,7 @@ Un'altra forma molto comune, soprattutto quando qualcosa ti fa male "proprio ade
 | L'infermiera | *erizaina* |
 | Il farmacista | *botikaria* |
 | La farmacia | *botika* / *farmazia* |
-| Appuntamento anticipato / prenotazione | *aurretiazko hitzordua* |
+| Appuntamento su prenotazione | *aurretiazko hitzordua* |
 
 ## Mini-dialogo
 

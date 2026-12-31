@@ -91,7 +91,7 @@ exercises:
 |---|---|
 | Журналист(ка) | *kazetaria* |
 | Программист(ка) | *programatzailea* |
-| Дизайнер(ка) | *diseinatzailea* |
+| Дизайнер | *diseinatzailea* |
 | Инженер | *ingeniaria* |
 | Архитектор | *arkitektoa* |
 | Адвокат | *abokatua* |
@@ -100,7 +100,7 @@ exercises:
 | Торговец / Коммерсант | *merkataria* |
 | Водитель | *gidaria* |
 | Пожарный | *suhiltzailea* |
-| Госслужащий(ая) | *funtzionarioa* |
+| Госслужащий/ая | *funtzionarioa* |
 | Помощник / Ассистент | *laguntzailea* |
 | Продавец / Продавщица | *saltzailea* |
 | Каменщик | *igeltseroa* |
@@ -125,8 +125,8 @@ exercises:
 |---|---|
 | Кем ты работаешь? | *Zertan egiten duzu lan?* |
 | Я работаю в офисе | *Bulego batean lan egiten dut* |
-| Я самозанятый(ая) / фрилансер | *Autonomoa naiz* |
-| Я безработный(ая) | *Langabezian nago* |
+| Я самозанятый/ая / фрилансер | *Autonomoa naiz* |
+| Я безработный/ая | *Langabezian nago* |
 | Я на больничном | *Bajan nago* |
 | У меня бессрочный контракт | *Kontratu mugagabea daukat* |
 | У меня временный контракт | *Kontratu mugatua daukat* |
@@ -168,7 +168,7 @@ exercises:
 | Почему вы хотите эту должность? | *Zergatik nahi duzu lanpostu hau?* |
 | Какой у вас опыт? | *Zer esperientzia daukazu?* |
 | Я говорю на баскском, испанском и английском | *Euskaraz, gaztelaniaz eta ingelesez hitz egiten dut* |
-| Я свободен(на) с июня | *Ekainetik aurrera lanean hasteko moduan nago* |
+| Я свободен/свободна с июня | *Ekainetik aurrera lanean hasteko moduan nago* |
 | Какую зарплату вы хотите? | *Zer **soldata** nahi duzu?* |
 
 ## Относительные придаточные предложения с -**(e)n**
@@ -183,7 +183,7 @@ exercises:
 | Компания, в которой я работаю | *Lan egiten dudan enpresa* |
 | Коллеги, которых я знаю | *Ezagutzen ditudan lankideak* |
 | Зарплата, которую я получаю | *Jasotzen dudan soldata* |
-| Курс, который я прошёл(ла) | *Egin nuen ikastaroa* |
+| Курс, который я прошёл/прошла | *Egin nuen ikastaroa* |
 
 > **Как образуется:** глагол в настоящем или прошедшем времени + суффикс **-(e)n** + существительное.
 >
@@ -205,4 +205,4 @@ exercises:
 
 > *Lander **kazetari** lanetan dabil hamar urtetik hona. Bilboko egunkari batean **lan egiten du**, **lanaldi osoan**. Goizeko zortzietan hasten da eta bostetan amaitzen du. Berarentzat **garrantzitsuena** albisteak ondo **kontatzea** da. **Soldata** ez da oso handia, baina **gustatzen zaion lana** dauka, eta **lankide jatorrak** ditu.*
 
-> **Культурная справка:** в Стране Басков во многих предложениях о работе в госсекторе (Osakidetza, Eusko Jaurlaritza, муниципалитеты) знание баскского языка оценивается по системе **«профилей»** (PL1, PL2, PL3, PL4). Изучение баскского языка — это не только культурный аспект: для многих государственных должностей это конкурентное преимущество.
+> **Культурная заметка:** в Стране Басков во многих предложениях о работе в госсекторе (Osakidetza, Eusko Jaurlaritza, муниципалитеты) знание баскского языка оценивается по системе **«профилей»** (PL1, PL2, PL3, PL4). Изучение баскского языка — это не только культурный аспект: для многих государственных должностей это конкурентное преимущество.

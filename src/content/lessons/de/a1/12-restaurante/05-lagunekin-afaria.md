@@ -192,4 +192,4 @@ Bestellen, jetzt mit allen Teilen:
 5. Bezahlen:     Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Kultureller Hinweis:** Die Formel *On egin!* wird auch verwendet, wenn man an Leuten vorbeigeht, die an einem öffentlichen Ort essen (Terrasse, Obstladen, egal wo). Es ist eine sehr typische höfliche Geste, die man hören und erwidern sollte: die natürliche Antwort ist *Eskerrik asko!*.
+> **Kultureller Hinweis:** Die Formel *On egin!* wird auch verwendet, wenn man an Leuten vorbeigeht, die an einem öffentlichen Ort essen (Terrasse, Obstladen, egal wo). Es ist eine sehr typische höfliche Geste, die man hören und erwidern sollte: Die natürliche Antwort ist *Eskerrik asko!*.

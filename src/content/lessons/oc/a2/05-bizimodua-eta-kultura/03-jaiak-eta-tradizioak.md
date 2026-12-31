@@ -77,17 +77,17 @@ exercises:
   explanation: '*Ez bakarrik X, baita Y ere* = "non sonque X, tanben Y": *baita* va deuant de çò que s''ahig e *ere*, darrèr.'
 ---
 
-Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e entà **comparar epòques e lòcs** ("abans... ara", "tant en X coma en Y"). Ei eth vocabulari imprescindible entà quinsevolha conversacion culturau en A2.
+Aguesta leçon te da es esturments entà parlar de **hèstes e costums** e entà **comparar epòques e lòcs** ("abans... ara", "tant en X coma en Y"). Ei eth vocabulari imprescindible entà quinsevolha conversacion culturau en A2.
 
 ## Hèstes basques: vocabulari nuclear
 
 | Data | Hèsta | Aranés brèu |
 |---|---|---|
-| 23 de junh | *San Joan sua* | Huecada de Sant Joan |
+| 23 de junh | *San Joan sua* | Hoguèra de Sant Joan |
 | 31 de deseme | *Urtezahar* | Net de Cap d'An |
 | 24 de deseme | *Olentzero* | Personatge carbonèr que pòrte presents |
-| Herèr / març | *Inauteriak / Aratusteak* | Carnavaus |
-| 4 de herèr (vespra) | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionaus pes cases |
+| Hereuèr / març | *Inauteriak / Aratusteak* | Carnavaus |
+| 4 de hereuèr (velha) | *Santa Agata* (popular: *Santa Ageda*) | Cants tradicionaus pes cases |
 | Cada dus ans | *Korrika* | Corsa populara en favor deth basc |
 | Agost | *Aste Nagusia* | Setmana Grana de Bilbao |
 | Locau (cada pòble) | *Herriko jaiak* | Hèstes deth pòble |
@@ -100,10 +100,10 @@ Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e ent�
 | Celebracion | *ospakizuna* |
 | Tradicion | *tradizioa* |
 | Costum | *ohitura* |
-| Huecada | *sua* |
+| Hoguèra | *sua* |
 | Huecs artificiaus | *su artifizialak* |
 | Bal popular (verbena) | *dantzaldia* |
-| Processon | *prozesioa* |
+| Procession | *prozesioa* |
 | Concors | *lehiaketa* |
 | Banderetes | *banderatxoak* |
 | Musica en dirècte | *zuzeneko musika* |
@@ -135,9 +135,9 @@ Era comparason culturau passe per aguestes dues paraules:
 | Abans... ara... | *Lehen... orain...* |
 | Hè ans | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Abans viuíem ena bòrda, ara viuim ena ciutat.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Abans viuíem ena bòrda, ara viuem ena ciutat.
 >
-> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — En sòn temps tot se hèia en basc; aué, tanben se hè fòrça en castelhan.
+> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — En sòn temps tot se hège en basc; aué, tanben se hè fòrça en castelhan.
 
 ## Comparar lòcs: *bai... bai...*, *baita... ere*
 
@@ -184,4 +184,4 @@ Estructura utila:
 | Ei similar a | *X (NOREN) antzekoa da* |
 | Ei fòrça diferent | *Oso ezberdina da* |
 
-> **Nòta culturau:** es hèstes basques son un des tèmes A2 mès recurrents en examens oficiaus e conversacions reaus. Compause ua **descripcion dera tua pròpria hèsta preferida** en cinc frases: quan, a on, qué se hè, qué t'agrade e compàra-la damb ua auta. Ei un exercici integrador perfècte.
+> **Nòta culturau:** es hèstes basques son un des tèmes A2 mès recurrents en examens oficiaus e conversacions reaus. Compausa ua **descripcion dera tua pròpria hèsta preferida** en cinc frases: quan, a on, qué se hè, qué t'agrade e compara-la damb ua auta. Ei un exercici integrador perfècte.

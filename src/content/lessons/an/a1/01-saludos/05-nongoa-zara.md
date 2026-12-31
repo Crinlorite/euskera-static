@@ -123,4 +123,4 @@ Pa an vives agora emplega **Non bizi zara?** ("an vives?") + puesto con locativo
 - **hiri** — ciudat
 - **herrialde** — territorio / provincia
 - **estatu** — estau / país
-- **norekin bizi zara?** — con qui vives? → *Bakarrik bizi naiz* (vivo solo) / *Gurasoekin bizi naiz* (vivo con mis pais)
+- **norekin bizi zara?** — con quí vives? → *Bakarrik bizi naiz* (vivo solo) / *Gurasoekin bizi naiz* (vivo con mis pais)

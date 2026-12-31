@@ -118,7 +118,7 @@ exercises:
 
 Le **cas NORA** (aussi appelé *adlatif*) marque **la destination** d'un mouvement : où l'on va. En français, il se traduit normalement par la préposition **« à »** (« je vais *à* la maison », « *à* Bilbao », « *au* parc »).
 
-## La question : Nora ?
+## La question : Nora?
 
 | Question | Français |
 |---|---|
@@ -193,4 +193,4 @@ Les démonstratifs ont aussi leur forme NORA :
 - **Hona zatoz?** — Tu viens ici ?
 - **Hara doaz.** — Ils/Elles vont là-bas.
 
-> **Rappel important :** beaucoup de gens les confondent au début : *etxean* (à la maison) ≠ *etxera* (vers la maison) ≠ *etxetik* (de la maison, leçon 04). Les trois se ressemblent car ils parlent tous de la « maison », mais l'information est totalement différente. Retenez mentalement : **NON = -an (être sur place)**, **NORA = -ra (aller vers)**, **NONDIK = -tik (venir de, leçon 4)**.
+> **Rappel important :** beaucoup de gens les confondent au début : *etxean* (à la maison) ≠ *etxera* (vers la maison) ≠ *etxetik* (de la maison, leçon 04). Les trois se ressemblent car ils parlent tous de la « maison », mais l'information est totalement différente. Retiens mentalement : **NON = -an (être sur place)**, **NORA = -ra (aller vers)**, **NONDIK = -tik (venir de, leçon 4)**.

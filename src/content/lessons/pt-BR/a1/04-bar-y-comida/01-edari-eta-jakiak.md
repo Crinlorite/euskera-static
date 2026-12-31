@@ -126,7 +126,7 @@ Para acompanhar o que você bebe:
 | *ogia* | o pão |
 | *gazta* | queijo |
 | *urdaiazpikoa* | presunto |
-| *tortilla* | tortilla (de batata) |
+| *tortilla* | omelete (de batata) |
 | *patata frijituak* | batatas fritas |
 | *gozokia* | doce (genérico) |
 | *txokolatea* | chocolate |

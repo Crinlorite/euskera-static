@@ -134,7 +134,7 @@ exercises:
 >
 > *— Primeran, eskerrik asko.*
 
-Fii atent la înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți returna), *itzuliko dizugu* (ți-l vom returna). Unitatea 03 la treabă în viața reală.
+Observă înlănțuirea NOR-NORI-NORK: *itzuliko didazue* (mi-l veți returna), *itzuliko dizugu* (ți-l vom returna). Unitatea 03 la treabă în viața reală.
 
 ## Reduceri și prețuri (recapitulare cu haz)
 

@@ -63,7 +63,7 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "die Clique der Jugendlichen" }
 ---
 
-In dieser Einheit konzentrieren wir uns auf die Menschen um dich herum: die **bizilagunak** (Nachbarn), die **lagunak** (Freunde), die von der Arbeit und die aus dem Unterricht. Das Baskische hat präzise Wörter, um diese Arten von Beziehungen zu unterscheiden, und viele teilen das Suffix **`-kide`** ("Kollege/Mitglied").
+In dieser Einheit konzentrieren wir uns auf die Menschen um dich herum: die **bizilagunak** (Nachbarn), die **lagunak** (Freunde), die von der Arbeit und die aus dem Unterricht. Das Baskische hat präzise Wörter, um diese Arten von Beziehungen zu unterscheiden, und viele teilen das Suffix **`-kide`** („Kollege/Mitglied“).
 
 ## Die Schlüsselwörter
 
@@ -80,7 +80,7 @@ In dieser Einheit konzentrieren wir uns auf die Menschen um dich herum: die **bi
 
 ## Das Suffix -kide
 
-Sehr produktiv im Baskischen. Es bedeutet "Mitglied / Kollege":
+Sehr produktiv im Baskischen. Es bedeutet „Mitglied / Kollege“:
 
 - **ikaskidea** = *ikas-* (lernen) + *kide* → Studienkollege/Mitschüler
 - **lankidea** = *lan* (Arbeit) + *kide* → Arbeitskollege
@@ -88,11 +88,11 @@ Sehr produktiv im Baskischen. Es bedeutet "Mitglied / Kollege":
 - **bizikide** = *bizi* (leben) + *kide* → Mitbewohner/in, zusammenlebende Person
 - **pisukidea** = *pisu* (Wohnung) + *kide* → Mitbewohner/in (in einer Wohnung)
 
-> Wenn du dich einmal nicht an das genaue Wort erinnerst, funktioniert *X-kidea* als Notlösung: "Mitglied/Kollege der Gruppe X".
+> Wenn du dich einmal nicht an das genaue Wort erinnerst, funktioniert *X-kidea* als Notlösung: „Mitglied/Kollege der Gruppe X“.
 
 ## Bizilaguna vs. auzokidea
 
-Beide werden als "Nachbar" übersetzt, aber es gibt eine Nuance:
+Beide werden als „Nachbar“ übersetzt, aber es gibt eine Nuance:
 
 - **bizilaguna** → jemand, der im selben Gebäude / Hauseingang wohnt. Du siehst ihn/sie im Aufzug, im Treppenhaus.
 - **auzokidea** → Nachbar aus dem Viertel, im weiteren Sinne.
@@ -106,4 +106,4 @@ Die **kuadrilla** ist eine soziale Institution, die sehr typisch für das Basken
 - **Nire kuadrillarekin afaltzera noa.** — Ich gehe mit meiner Clique zum Abendessen.
 - **Bera nire kuadrillakidea da.** — Er/Sie ist aus meiner Clique.
 
-> **Kultureller Hinweis:** Der Unterschied zwischen "Freunden" und "kuadrilla" besteht darin, dass sich die Clique **regelmäßig** trifft (jede Woche), eigene Rituale hat (das Sonntagsessen, die Dorffeste, die Runde durch bestimmte Bars) und oft vererbt wird: Söhne und Töchter lernen sich kennen und bilden ihre eigene Clique in Anlehnung an die ihrer Eltern.
+> **Kultureller Hinweis:** Der Unterschied zwischen „Freunden“ und „kuadrilla“ besteht darin, dass sich die Clique **regelmäßig** trifft (jede Woche), eigene Rituale hat (das Sonntagsessen, die Dorffeste, die Runde durch bestimmte Bars) und oft vererbt wird: Söhne und Töchter lernen sich kennen und bilden ihre eigene Clique in Anlehnung an die ihrer Eltern.

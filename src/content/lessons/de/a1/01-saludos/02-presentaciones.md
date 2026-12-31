@@ -64,15 +64,15 @@ Um dich auf Baskisch vorzustellen, genügt eine sehr einfache Formel: **Ni** (ic
 | *Ni Maialen naiz.* | Ich bin Maialen. |
 | *Ni Hodei naiz.* | Ich bin Hodei. |
 
-Das Verb **izan** ("sein") ändert sich je nach Person. Merke dir vorerst nur drei Formen:
+Das Verb **izan** („sein“) ändert sich je nach Person. Merke dir vorerst nur drei Formen:
 
 - *Ni* + **naiz** → ich bin
 - *Zu* + **zara** → du bist
 - *Hura* + **da** → er/sie ist
 
-> Im Baskischen gibt es im Verb kein grammatisches Geschlecht: *Hura da* gilt gleichermaßen für "er ist" oder "sie ist". Das klärt der Kontext oder der Name.
+> Im Baskischen gibt es im Verb kein grammatisches Geschlecht: *Hura da* gilt gleichermaßen für „er ist“ oder „sie ist“. Das klärt der Kontext oder der Name.
 
-## "Wie geht es?"
+## „Wie geht es?“
 
 Sobald du dich vorgestellt hast, ist es natürlich, zu fragen, wie es der anderen Person geht:
 

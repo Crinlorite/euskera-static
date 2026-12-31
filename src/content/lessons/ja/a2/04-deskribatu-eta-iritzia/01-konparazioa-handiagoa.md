@@ -81,13 +81,13 @@ exercises:
     es: より速く
 ---
 
-何かを比べることは、言葉を使う上で最も日常的な行為の一つです。『*これはあれより大きい*』、『*私はあなたより背が低い*』、『*トルティーヤは昨日よりおいしい*』など。バスク語では、この形式は非常に規則的で、一度マスターすれば、たくさんの新しい文が作れるようになります。
+何かを比べることは、言葉を使う上で最も日常的な行為の一つです。「これはあれより大きい」、「私はあなたより背が低い」、「トルティージャは昨日よりおいしい」など。バスク語では、この形式は非常に規則的で、一度マスターすれば、たくさんの新しい文が作れるようになります。
 
 ## 基本の形
 
 > **X baino Y-AGO(A)**
 
-- **baino** は「〜より」にあたり、比較の第二項（X）のすぐ後に来ます：*Olatz **baino** altuagoa* = Olatz より背が高い。
+- **baino** は「〜より」にあたり、比較の第二項（X）のすぐ後に来ます：*Olatz **baino** altuagoa* = オラツより背が高い。
 - **-ago** は形容詞や副詞に付きます（英語の "-er" のようなものです）。
 - 定冠詞の付いた名詞と使われる場合、形容詞には通常の **-a** が付きます。例：*altuago**a***。
 
@@ -103,11 +103,11 @@ exercises:
 
 | 日本語 | バスク語 |
 |---|---|
-| LanderはOlatzより背が高い | *Lander Olatz **baino** altu**agoa** da* |
+| ランデルはオラツより背が高い | *Lander Olatz **baino** altu**agoa** da* |
 | この家はあの家より大きい | *Etxe hau hura **baino** handi**agoa** da* |
 | ビルバオはドノスティアより大きい | *Bilbo Donostia **baino** handi**agoa** da* |
 | コーヒーは紅茶より高い | *Kafea tea **baino** garesti**ago** dago* |
-| Garaziは私より速く走る | *Garazik nik **baino** azkarrago **egiten du korrika*** |
+| ガラシは私より速く走る | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
 > **語順：** バスク語では、「〜より」にあたる *baino* は、比較の相手の後、形容詞の前に来ます。形容詞の後ではありません。**X baino Y-agoa** は文字通りには「X より Y-もっと」となります。
 
@@ -123,7 +123,7 @@ exercises:
 
 > *Liburu hau hura **baino hobea** da.* — この本はあの本より良いです。
 >
-> *Garazik nik **baino gehiago** ikasten du.* — Garaziは私よりもっと勉強します。
+> *Garazik nik **baino gehiago** ikasten du.* — ガラシは私よりもっと勉強します。
 
 ## 動詞との比較
 
@@ -156,11 +156,11 @@ exercises:
 
 「〜より少なく」を表すには、**baino + gutxiago** という形が自然です。
 
-> *Landerrek nik baino **gutxiago** lan egiten du.* — Landerは私ほど働きません。
+> *Landerrek nik baino **gutxiago** lan egiten du.* — ランデルは私ほど働きません。
 
 または、比較を逆にして表現することもできます。
 
-> *Olatz Lander baino **txikiagoa** da.* （= LanderはOlatzより背が高い、を逆の形で表現したもの。）
+> *Olatz Lander baino **txikiagoa** da.* （= ランデルはオラツより背が高い、を逆の形で表現したもの。）
 
 ## *hain* を使った否定 — 「〜ほど〜ない」
 

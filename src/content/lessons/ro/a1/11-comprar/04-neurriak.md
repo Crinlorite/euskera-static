@@ -112,7 +112,7 @@ A ști să ceri cantități concrete este diferența dintre "un măr" și "un ki
 | *botila bat ardo* | o sticlă de vin |
 | *lata bat tomate* | o conservă de roșii |
 
-> **Atenție:** produsul este **fără articol** (*sagar*, nu *sagarra*). Acest lucru este diferit față de limba română și se învață prin practică.
+> **Atenție:** produsul este **fără articol** (*sagar*, nu *sagarra*). Spre deosebire de limba română, nu apare nici "de": se învață prin practică.
 
 ## Numărul înainte, produsul după
 

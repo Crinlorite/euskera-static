@@ -91,7 +91,7 @@ exercises:
     es: Le wifi est gratuit
 ---
 
-Vous savez déjà comment arriver ; maintenant, il est temps de **dormir**. De l'hôtel au gîte rural (*landetxea* — très typique d'Euskal Herria), cette leçon couvre la réservation, le check-in et les questions du séjour.
+Tu sais déjà comment arriver ; maintenant, il est temps de **dormir**. De l'hôtel au gîte rural (*landetxea* — très typique d'Euskal Herria), cette leçon couvre la réservation, le check-in et les questions du séjour.
 
 ## Où dormir
 
@@ -113,7 +113,7 @@ Vous savez déjà comment arriver ; maintenant, il est temps de **dormir**. De l
 >
 > ***Zenbat da gaua**?* — Combien coûte la nuit ?
 
-Le point de grammaire de la leçon est le **destinatif -rako / -(e)tarako** (pour) : *gau baterako* (pour une nuit), *astebururako* (pour le week-end). Vous l'avez vu en A1 avec *norentzat* (pour qui) ; celui-ci est son cousin pour les temps et les choses.
+Le point de grammaire de la leçon est le **destinatif -rako / -(e)tarako** (pour) : *gau baterako* (pour une nuit), *astebururako* (pour le week-end). Tu l'as vu en A1 avec *norentzat* (pour qui) ; celui-ci est son cousin pour les temps et les choses.
 
 ## À la réception
 
@@ -139,4 +139,4 @@ Le point de grammaire de la leçon est le **destinatif -rako / -(e)tarako** (pou
 | Pouvez-vous me réveiller à 7h ? | *Zazpietan esnatuko nauzu, mesedez?* |
 | Tout est parfait, merci | *Dena primeran, eskerrik asko* |
 
-> **Note :** les *landetxeak* (gîtes ruraux) sont le joyau du tourisme basque : ferme traditionnelle, petit-déjeuner du terroir et silence. Si vous en réservez un, vous arriverez en disant *gela bikoitz bat nahi nuke* et repartirez en disant *datorren urtean itzuliko gara*. 😄
+> **Note :** les *landetxeak* (gîtes ruraux) sont le joyau du tourisme basque : ferme traditionnelle, petit-déjeuner du terroir et silence. Si tu en réserves un, tu arriveras en disant *gela bikoitz bat nahi nuke* et repartiras en disant *datorren urtean itzuliko gara*. 😄

@@ -82,7 +82,7 @@ exercises:
     es: ça m'est arrivé
 ---
 
-Les verbes **NOR-NORI** sont ceux où quelque chose (NOR) "arrive à quelqu'un" (NORI). Le sujet grammatical est **la chose**, pas la personne — exactement comme en français : *le cinéma me plaît* — c'est le cinéma qui est le sujet.
+Les verbes **NOR-NORI** sont ceux où quelque chose (NOR) « arrive à quelqu'un » (NORI). Le sujet grammatical est **la chose**, pas la personne — exactement comme en français : *le cinéma me plaît* — c'est le cinéma qui est le sujet.
 
 Au niveau A1, tu as déjà vu *gustatzen zait*. Au niveau A2, tu étends ce modèle à d'autres verbes très utiles.
 
@@ -145,7 +145,7 @@ Pour NOR **pluriel** :
 | Un livre lui est tombé des mains | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | J'ai oublié les clés | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Astuce :** la personne concernée est au cas NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) et apparaît généralement au début. La chose est le sujet grammatical, et le verbe s'accorde avec elle.
+> **Astuce :** la personne concernée est au cas NORI (-(r)i/-ei : *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) et apparaît généralement au début. La chose est le sujet grammatical, et le verbe s'accorde avec elle.
 
 ## *Gustatzen zait* au passé — *gustatu zitzaidan*
 
@@ -192,6 +192,6 @@ Une des formules les plus utiles pour le niveau A2 :
 
 1. **Le sujet à l'ergatif N'existe PAS ici.** Ne dis pas *\*Nik gustatzen dut* (c'est une erreur très courante) : c'est *Niri gustatzen zait*. La personne n'est pas celle qui agit.
 2. **Accord NOR.** Si la chose est au pluriel, l'auxiliaire est au pluriel : *zaizkit, zaizkio, zaizkigu...*
-3. **Il existe en plus un traitement de confiance, le *hitanoa* ou *hika***, avec des formes propres (*zait* → *zaidak / zaidan*, selon qu'on parle à un homme ou à une femme). C'est aussi du *batua*, mais on ne l'utilise qu'entre personnes très proches ; en A2, il suffit de savoir qu'il existe et d'utiliser les formes du tableau.
+3. **Il existe en plus une forme d'adresse familière, le *hitanoa* ou *hika***, avec des formes propres (*zait* → *zaidak / zaidan*, selon qu'on parle à un homme ou à une femme). C'est aussi du *batua*, mais on ne l'utilise qu'entre personnes très proches ; en A2, il suffit de savoir qu'il existe et d'utiliser les formes du tableau.
 
-> **Note culturelle :** les locuteurs basques ont tendance à abuser (affectueusement) de *iruditzen zait* pour donner leur avis avec une certaine prudence : *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. C'est la version basque du « il me semble que... » nuancé.
+> **Note culturelle :** les locuteurs basques ont tendance à abuser (soit dit avec affection) de *iruditzen zait* pour donner leur avis avec une certaine prudence : *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. C'est la version basque du « il me semble que... » nuancé.

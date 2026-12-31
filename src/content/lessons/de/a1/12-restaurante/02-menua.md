@@ -101,7 +101,7 @@ exercises:
     es: Speisekarte
 ---
 
-Die Speisekarte lesen zu können, öffnet dir Türen. In den meisten jatetxeak findest du die klassische Struktur aus drei Teilen: erster Gang, zweiter Gang und Nachtisch.
+Die Speisekarte lesen zu können, öffnet dir Türen. In den meisten Restaurants findest du die klassische Struktur aus drei Teilen: erster Gang, zweiter Gang und Nachtisch.
 
 ## Die zwei Optionen zum Essen
 
@@ -124,7 +124,7 @@ Der Kellner fragt meistens:
 | *postrea* | Nachtisch |
 | *edaria* | Getränk |
 
-> *Lehen* = erste/r. *Bigarren* = zweite/r. *Postrea* ist ein klares Lehnwort und wird genauso verwendet.
+> *Lehen* = erste/r. *Bigarren* = zweite/r. *Postrea* ist ein klares Lehnwort aus dem Spanischen (*postre*) und wird genauso verwendet.
 
 ## Lehen platera (typische Gerichte)
 
@@ -150,7 +150,7 @@ Hier wird unterschieden zwischen **arrainak** (Fisch) und **haragiak** (Fleisch)
 
 ## Postrea
 
-Klassische Nachtische in baskischen jatetxeak:
+Klassische Nachtische in baskischen Restaurants:
 
 - *flana* — Flan
 - *izozkia* — Eis

@@ -79,7 +79,7 @@ exercises:
     - { eu: "Bilbora joan nintzen atzo", es: "Ich bin gestern nach Bilbao gefahren" }
 ---
 
-Das **Imperfekt** im Baskischen (*iragan ez-burutua*) entspricht im Großen und Ganzen dem deutschen "ich aß / ich lebte / ich ging / ich arbeitete". Man verwendet es für:
+Das **Imperfekt** im Baskischen (*iragan ez-burutua*) entspricht im Großen und Ganzen dem deutschen „ich aß / ich lebte / ich ging / ich arbeitete“. Das Deutsche hat dafür dieselbe Form wie für die abgeschlossene Vergangenheit („ich ging“); beim Imperfekt kannst du dir „früher immer“ oder „gerade“ dazudenken. Man verwendet es für:
 
 - **Gewohnheiten in der Vergangenheit** (was du normalerweise getan hast).
 - **Beschreibungen** (wie es war, wo du gelebt hast, was du hattest).
@@ -111,7 +111,7 @@ Vergleich Präsens vs. Imperfekt:
 | zuek | *joaten* **zineten** | ihr gingt |
 | haiek | *joaten* **ziren** | sie gingen |
 
-> *Garai hartan Donostian **bizi nintzen**.* — Damals lebte ich in San Sebastián.
+> *Garai hartan Donostian **bizi nintzen**.* — Damals lebte ich in Donostia.
 >
 > Achtung: *bizi* wird ohne *-tzen* verwendet (*bizi naiz* → *bizi nintzen*, ich wohnte), und „war“ ist einfach *nintzen* (*irakasle nintzen*, ich war Lehrer).
 
@@ -146,7 +146,7 @@ Vergleiche:
 
 ## Verlaufsform: *ari nintzen*
 
-Um "ich tat gerade" auszudrücken, verwendest du die Umschreibung mit **ari**:
+Um „ich tat gerade“ auszudrücken, verwendest du die Umschreibung mit **ari**:
 
 > **-tzen + ari + izan in der Vergangenheit** (NOR)
 
@@ -157,7 +157,7 @@ Um "ich tat gerade" auszudrücken, verwendest du die Umschreibung mit **ari**:
 | Es regnete gerade | *Euria **ari zuen*** |
 | Was hast du gerade gemacht? | *Zer **ari zinen** egiten?* |
 
-> Genauso wie im Präsens *ari naiz*, im Präteritum *ari nintzen*. Es wird verwendet, um anzuzeigen, dass die Handlung zu einem bestimmten Zeitpunkt **im Gange** war. (*Euria ari du* → *euria ari zuen*.)
+> Genauso wie im Präsens *ari naiz*, in der Vergangenheit *ari nintzen*. Es wird verwendet, um anzuzeigen, dass die Handlung zu einem bestimmten Zeitpunkt **im Gange** war. (*Euria ari du* → *euria ari zuen*.)
 
 ## Signalwörter für das Imperfekt
 
@@ -184,7 +184,7 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 ## Häufige Fehlerquellen
 
 1. **Regelmäßiges Verb + -tzen** funktioniert fast immer. Achtung: *jan → jaten* (nicht *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Diese lernt man in A1 auswendig.
-2. **Übersetze nicht wörtlich "ich war dabei zu sein"**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
+2. **Übersetze nicht wörtlich „ich war dabei zu sein“**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
 3. **Das Hilfsverb ist dasselbe** wie beim Partizip (*nintzen, nuen*); das Einzige, was sich ändert, ist die Form des Hauptverbs.
 
-> **Praktische Zusammenfassung:** Wenn der Satz die Frage "Was ist passiert?" beantwortet → *Partizip + Hilfsverb in der Vergangenheit* (burutua). Wenn er "Was hast du normalerweise getan?" oder "Wie war es?" beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er "Was hast du in diesem Moment gerade getan?" beantwortet → *-tzen ari + izan in der Vergangenheit* (progresiboa).
+> **Praktische Zusammenfassung:** Wenn der Satz die Frage „Was ist passiert?“ beantwortet → *Partizip + Hilfsverb in der Vergangenheit* (burutua). Wenn er „Was hast du normalerweise getan?“ oder „Wie war es?“ beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er „Was hast du in diesem Moment gerade getan?“ beantwortet → *-tzen ari + izan in der Vergangenheit* (progresiboa).

@@ -113,13 +113,13 @@ Unha resposta natural usaría o día + futuro:
 | etorri | etorriko naiz/da | virei, virá |
 | egon | egongo naiz | estarei |
 | izan | izango da | será / haberá |
-| ikusi | ikusiko dut | (o) verei |
-| egin | egingo dut | (o) farei |
-| jan | jango dut | (o) comerei |
+| ikusi | ikusiko dut | verei(no) |
+| egin | egingo dut | farei(no) |
+| jan | jango dut | comerei(no) |
 | lan egin | lan egingo dut | traballarei |
 | atera | aterako naiz | sairei |
-| eraman | eramango dut | (o) levarei |
-| erosi | erosiko dut | (o) comprarei |
+| eraman | eramango dut | levarei(no) |
+| erosi | erosiko dut | comprarei(no) |
 
 ## Minihistoria: a semana de Iratxe
 

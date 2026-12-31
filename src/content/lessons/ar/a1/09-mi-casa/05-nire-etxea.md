@@ -124,7 +124,7 @@ exercises:
 
 ## فقرة نموذجية
 
-إليك نص بسيط يصف منزلاً. اقرأه بصوت عالٍ وانتبه للأنماط.
+إليك نص بسيط يصف منزلًا. اقرأه بصوت عالٍ وانتبه للأنماط.
 
 > *Ni Iruñean bizi naiz, auzo lasai batean. Nire etxea ez da oso handia: hiru gela ditu (bi logela eta egongela bat), sukaldea eta komuna. Egongela argitsua da, eta balkoi bat dauka. Hirugarren solairuan dago, eta etxeak igogailua du.*
 >

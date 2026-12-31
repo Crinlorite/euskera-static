@@ -126,7 +126,7 @@ Esta primer lleición céntrase nos verbos NOR: **izan** y **egon** en pasáu. G
 
 ## Distinción: *izan* en pasáu vs *egon* en pasáu
 
-Igual que en presente, en pasáu caltienes la distinción ente:
+Igual qu'en presente, en pasáu caltienes la distinción ente:
 
 - **Cualidá / identidá** → *izan*: *Egoitz medikua zen* (Egoitz yera médicu).
 - **Estáu pasaxeru / ubicación** → *egon*: *Egoitz pozik zegoen* (Egoitz taba contentu) / *Egoitz Bilbon zegoen* (Egoitz taba en Bilbao).
@@ -138,7 +138,7 @@ Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 | Asturianu | Eusquera |
 |---|---|
 | Ayeri | *Atzo* |
-| Anuechi | *Bart* |
+| Anueche | *Bart* |
 | Antayeri | *Herenegun* |
 | La selmana pasada | *Joan den astean* |
 | El mes pasáu | *Joan den hilean* |
@@ -154,15 +154,15 @@ Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'añu pasáu Garazi taba en Francia.
 >
-> *Duela hamar urte ikaskideak **ginen**.* — Fai diez años yéramos compañeros de clas.
+> *Duela hamar urte ikaskideak **ginen**.* — Fai diez años yéramos compañeros de clase.
 >
-> *Bart kalean jende asko **zegoen**.* — Anuechi había muncha xente na cai.
+> *Bart kalean jende asko **zegoen**.* — Anueche había muncha xente na cai.
 >
 > *Haurrak gu **ginen**, eta orain helduak gara.* — Los neños yéramos nós, y agora somos adultos.
 
 ## La negación
 
-Igual que en presente: **ez** delantre del verbu.
+Igual qu'en presente: **ez** delantre del verbu.
 
 > *Atzo ez nintzen lanean egon.* — Ayeri nun tuvi nel trabayu.
 >

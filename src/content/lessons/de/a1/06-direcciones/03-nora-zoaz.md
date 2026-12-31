@@ -151,7 +151,7 @@ Um zu antworten, fügen wir dem Zielort **`-ra`** hinzu. Das Muster passt sich a
 | Madril | **Madrilera** | *Madrilera doaz.* — Sie fahren nach Madrid. |
 | mendi (Berg) | **mendira** | *Mendira goaz larunbatean.* — Wir gehen am Samstag auf den Berg. |
 
-> **Mini-Tipp:** *non* → *nora* folgen demselben Muster wie *kale-an* → *kale-ra*. Wenn du *Bilbon* (in Bilbao) bilden kannst, kannst du auch *Bilbora* (nach Bilbao) bilden: ersetze *-n* durch *-ra*. Wenn du *Madrilen* bilden kannst, kannst du auch *Madrilera* bilden. Achtung bei *Iruñea*: das auslautende *-a* ist der Artikel und fällt vor *-ra* weg: *Iruñean*, aber *Iruñera*.
+> **Mini-Tipp:** *non* → *nora* folgen demselben Muster wie *kale-an* → *kale-ra*. Wenn du *Bilbon* (in Bilbao) bilden kannst, kannst du auch *Bilbora* (nach Bilbao) bilden: Ersetze *-n* durch *-ra*. Wenn du *Madrilen* bilden kannst, kannst du auch *Madrilera* bilden. Achtung bei *Iruñea*: Das auslautende *-a* ist der Artikel und fällt vor *-ra* weg: *Iruñean*, aber *Iruñera*.
 
 ## Zertara? — „Wozu?“
 
@@ -166,7 +166,7 @@ Um zu fragen, **wozu** du gehst (mit welchem Ziel), verwendet man **Zertara zoaz
 
 > **Muster:** *(Verbstamm: das Partizip ohne -i, -tu, -du oder -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
 
-## Mini-Konversation
+## Mini-Dialog
 
 > — *Nora zoaz, Maialen?* — Wohin gehst du, Maialen?
 >

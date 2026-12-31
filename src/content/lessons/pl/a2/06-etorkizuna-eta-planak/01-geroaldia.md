@@ -102,7 +102,7 @@ exercises:
     es: bukatuko (skończy)
 ---
 
-Do tej pory umieliście mówić o teraźniejszości i przeszłości. Ta lekcja otwiera trzecie drzwi: **przyszłość** (*geroaldia*). Dobra wiadomość: jeśli dobrze znacie imiesłowy (a znacie je od poziomu A1!), czas przyszły jest prawie jak prezent — tworzy się go **na bazie imiesłowu**, bez nowych form czasownika posiłkowego.
+Umiesz już mówić o teraźniejszości i przeszłości. Ta lekcja otwiera trzecie drzwi: **przyszłość** (*geroaldia*). Dobra wiadomość: jeśli dobrze znasz imiesłowy (a znasz je od poziomu A1!), czas przyszły jest prawie jak prezent — tworzy się go **na bazie imiesłowu**, bez nowych form czasownika posiłkowego.
 
 ## Formuła
 
@@ -125,7 +125,7 @@ Do tej pory umieliście mówić o teraźniejszości i przeszłości. Ta lekcja o
 | **-n** | **-go** (n zostaje zachowane) | joan → joa**ngo** · egin → egi**ngo** · esan → esa**ngo** · eman → ema**ngo** · edan → eda**ngo** · jan → ja**ngo** |
 | samogłoskę lub spółgłoskę (pozostałe) | **-ko** | erosi → erosi**ko** · hartu → hartu**ko** · ikusi → ikusi**ko** · bukatu → bukatu**ko** · heldu → heldu**ko** |
 
-> **Nota dialektalna:** w Nawarze i Iparralde usłyszycie *eginen, joanen* (-en zamiast -go). To także poprawne batua (norma 85 Euskaltzaindia); na tym kursie używamy **-go**, formy najbardziej rozpowszechnionej.
+> **Nota dialektalna:** w Nawarze i Iparralde usłyszysz *eginen, joanen* (-en zamiast -go). To także poprawne batua (norma 85 Euskaltzaindia); na tym kursie używamy **-go**, formy najbardziej rozpowszechnionej.
 
 ## Wielka trójka: izan, ukan, egon
 
@@ -135,7 +135,7 @@ Do tej pory umieliście mówić o teraźniejszości i przeszłości. Ta lekcja o
 | dut (mam) | **izango dut** | *Denbora izango dut.* — Będę miał czas. |
 | nago (jestem) | **egongo naiz** | *Etxean egongo naiz.* — Będę w domu. |
 
-Zwróćcie uwagę: *izan* służy do wyrażania **być** i **mieć** — rozróżnia je czasownik posiłkowy (*izango naiz* / *izango dut*).
+Zwróć uwagę: *izan* służy do wyrażania **być** i **mieć** — rozróżnia je czasownik posiłkowy (*izango naiz* / *izango dut*).
 
 ## Przykłady w kontekście
 
@@ -159,4 +159,4 @@ Zwróćcie uwagę: *izan* służy do wyrażania **być** i **mieć** — rozró�
 
 ## Wskazówka do nauki
 
-Baskijski czas przyszły jest w pewnym sensie jak konstrukcja "zamierzam + czasownik" w języku polskim: **nie musicie uczyć się nowych koniugacji**, a jedynie cząstki *-ko/-go*. Jeśli macie wątpliwości, pomyślcie o imiesłowie (który już znacie z czasu przeszłego: *erosi dut* = kupiłem/am to) i doklejcie do niego przyrostek: *erosiko dut*.
+Baskijski czas przyszły jest w pewnym sensie jak konstrukcja "będę + czasownik" w języku polskim: **nie musisz uczyć się nowych koniugacji**, a jedynie cząstki *-ko/-go*. Jeśli masz wątpliwości, pomyśl o imiesłowie (który już znasz z czasu przeszłego: *erosi dut* = kupiłem/am to) i doklej do niego przyrostek: *erosiko dut*.

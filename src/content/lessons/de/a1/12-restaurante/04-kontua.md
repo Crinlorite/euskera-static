@@ -114,13 +114,13 @@ Drei Möglichkeiten, alle sind korrekt:
 Im Baskenland ist **Trinkgeld nicht obligatorisch**. Üblich ist:
 
 - In Bars und bei informellen Mahlzeiten: das lose Wechselgeld dalassen (50 Cent bis 1 Euro).
-- In Restaurants mit einer höheren Rechnung: 1-2 Euro pro Person, wenn es einem geschmeckt hat.
+- In Restaurants mit einer höheren Rechnung: 1–2 Euro pro Person, wenn es einem geschmeckt hat.
 - Die typischen 10 % wie in anderen Ländern sind nie erforderlich.
 
 ## Sich verabschieden
 
 - **Eskerrik asko, oso goxo zegoen!** — Vielen Dank, es war sehr lecker!
-- **Zuri! Agur!** — Danke ebenfalls! Tschüss!
+- **Zuri! Agur!** — Ich habe zu danken! Tschüss!
 - **Hurrengora arte!** — Bis zum nächsten Mal!
 
 ## Komplette Mini-Sequenz

@@ -135,7 +135,7 @@ exercises:
 果物屋でよくある例：
 
 - *Pixka bat gehiago, mesedez.* — もう少し、お願いします。
-- *Hori da, nahikoa da.* — それです、もう十分です。
+- *Hori da, nahikoa da.* — そうです、もう十分です。
 - *Gutxiago, mesedez.* — もう少し少なく、お願いします。
 
 ## 定番フレーズ

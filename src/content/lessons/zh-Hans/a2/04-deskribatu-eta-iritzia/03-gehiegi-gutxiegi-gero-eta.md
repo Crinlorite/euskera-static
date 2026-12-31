@@ -91,11 +91,11 @@ exercises:
 本课将通过另外两个部分来完善比较级：
 
 1. **过多和过少** (-egi, gehiegi, gutxiegi)。
-2. **渐进比较级** (越来越... / 越来越不...: *gero eta...*)。
+2. **渐进比较级** (越来越…… / 越来越不……: *gero eta...*)。
 
 再加上一些有用的修饰词来微调语气 (*pixka bat, askoz, dezente*)。
 
-## 后缀 -**egi** — “太...”
+## 后缀 -**egi** — “太……”
 
 要表示某物**过多**，可以在形容词后加上 **-egi** (*handiegi da* = *handiegia da*; *beroegi dago*)：
 
@@ -113,7 +113,7 @@ exercises:
 >
 > *Kafea **beroegi** dago.* — 咖啡太烫了。
 >
-> *Ikastaroa **zailegia** zen guretzat.* — 这门课程对我们来说太难了。
+> *Ikastaroa **zailegia** zen guretzat.* — 这门课程当时对我们来说太难了。
 
 ## *Gehiegi* 和 *gutxiegi*
 
@@ -155,7 +155,7 @@ exercises:
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — 年轻人越来越少说巴斯克语了。
 
-> **助记技巧：** *gero eta* 字面意思是“然后和”——其概念是“然后，再然后，再然后更多...”。这是巴斯克语表达渐进的方式。
+> **助记技巧：** *gero eta* 字面意思是“然后和”——其概念是“然后，再然后，再然后更多……”。这是巴斯克语表达渐进的方式。
 
 ## *Hain* — “如此” (肯定或否定句均可使用)
 
@@ -165,7 +165,7 @@ exercises:
 | 它没那么贵 | *Ez da **hain** garestia* |
 | 它太美了！ | *Hain polita da!* |
 
-> 要表达“不像...那么...”，使用 *bezain* (上一课内容)：
+> 要表达“不像……那么……”，使用 *bezain* (上一课内容)：
 >
 > *Ez da zuk uste duzun bezain ona.* — 它不像你想的那么好。
 
@@ -189,14 +189,14 @@ exercises:
 
 超出严格的A2水平，但最好能认得：
 
-- *Hain* + 形容词 + *non/ezen* — 如此...以至于：*Hain pozik zegoen, non kantatzen hasi zen* (他太高兴了，以至于开始唱歌)。
+- *Hain* + 形容词 + *non/ezen* — 如此……以至于：*Hain pozik zegoen, non kantatzen hasi zen* (他太高兴了，以至于开始唱歌)。
 - *Hainbeste* — 如此多的 (强调数量)：*Hainbeste lan dago!*
 
 ## 小短文
 
 > *Garazi sukaldari ona da, baina kafea **beroegi** ipintzen du beti. Lehengo egunean **hain bero** zegoen, ezen ezin nuen edan! Eta hori ez da dena: pintxo bakoitzean olio **gehiegi** botatzen du. **Pixka bat gutxiago** beharko luke. Hala ere, hura **gero eta hobea** da: orain dela urtebete askoz **okerragoa** zen.*
 
-## 小对话
+## 迷你对话
 
 > *— Olatz, etxe berri hori zer moduz?*
 >

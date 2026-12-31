@@ -110,7 +110,7 @@ exercises:
     es: mañana (día siguiente)
 ---
 
-Les partes del día n'eusquera funcionen con dos sufixos clave: **`-(e)an`** ("en/pela") y **`-(e)ko`** ("de") según pa qué los uses. Lo bono ye que combínense de manera regular con toles pallabres.
+Les partes del día n'eusquera funcionen con dos sufixos clave: **`-(e)an`** ("en/pela") y **`-(e)ko`** ("de") según pa qué los uses. Lo bono ye que se combinen de manera regular con toles pallabres.
 
 ## Les pallabres base
 
@@ -124,7 +124,7 @@ Les partes del día n'eusquera funcionen con dos sufixos clave: **`-(e)an`** ("e
 
 ## "Pela mañana / pela tarde" — llocativu `-(e)an`
 
-Pa dicir cuándo (en qué momentu del día) asocede daqué, añade **-(e)an** a la raíz:
+Pa dicir cuándo (en qué momentu del día) asocede daqué, añadi **-(e)an** a la raíz:
 
 | Cuándo | Eusquera |
 |---|---|
@@ -169,7 +169,7 @@ Estos van salite tolos díes:
 | *gero* | llueu, dempués |
 | *lehen* | enantes |
 
-> Atención: ten curiáu con **bihar** (el día siguiente, "mañana") y **goiza** (la mañana, hasta'l mediudía). N'asturianu usamos la mesma pallabra («mañana»), n'eusquera non.
+> Atención: ten cuidáu con **bihar** (el día siguiente, "mañana") y **goiza** (la mañana, hasta'l mediudía). N'asturianu usamos la mesma pallabra («mañana»), n'eusquera non.
 
 ## Combinando too
 
@@ -179,4 +179,4 @@ Estos van salite tolos díes:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Güei a les diez de la nueche cenaré.
 
-> **Nota cultural:** Euskal Herria ye famosa pol so *iluntze* — esa hora del tapecer na que les cuadrilles salen de *poteo* (ronda de potes/zuritos). Nun ye la tarde nin la nueche: ye un momentu del día con identidá propia.
+> **Nota cultural:** Euskal Herria ye famosa pol so *iluntze* — esa hora del tapecer na que les cuadrielles salen de *poteo* (ronda de potes/zuritos). Nun ye la tarde nin la nueche: ye un momentu del día con identidá propia.

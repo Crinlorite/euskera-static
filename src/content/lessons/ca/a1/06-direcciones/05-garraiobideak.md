@@ -130,7 +130,7 @@ Una frase típica de viatge sol tenir tres peces: **d'on + cap a on + com**.
 - **Bilbotik Madrilera trenez gatoz.** — Venim de Bilbao a Madrid en tren.
 - **Etxetik euskaltegira oinez noa.** — Vaig de casa a l'euskaltegi a peu.
 
-## Mini-conversa
+## Miniconversa
 
 > — *Aupa! Bihar Bilbora **noa**.* — Hola! Demà vaig a Bilbao.
 >

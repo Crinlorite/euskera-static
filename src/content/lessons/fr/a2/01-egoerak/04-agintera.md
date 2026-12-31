@@ -124,7 +124,7 @@ Certains verbes très fréquents ont des formes synthétiques spécifiques pour 
 
 ## Impératif NOR-NORI-NORK : *emadazu*, *esadazu*
 
-Quand tu donnes un ordre avec un double objet ("donne-moi ceci", "dis-lui cela"), le basque a des formes compactes très utiles :
+Quand tu donnes un ordre avec un double objet (« donne-moi ceci », « dis-lui cela »), le basque a des formes compactes très utiles :
 
 | Français | Basque |
 |---|---|
@@ -137,7 +137,7 @@ Quand tu donnes un ordre avec un double objet ("donne-moi ceci", "dis-lui cela")
 
 Ces formes sont longues à apprendre ; au niveau A2, il suffit de connaître **emadazu / esadazu / emaiozu / esaiozu** et de comprendre qu'elles viennent des verbes *eman* / *esan*.
 
-## "S'il te plaît" et formules d'atténuation
+## « S'il te plaît » et formules d'atténuation
 
 L'impératif en basque **ne sonne pas brusque** si tu ajoutes un mot de politesse :
 
@@ -164,4 +164,4 @@ L'impératif est la forme standard dans :
 >
 > *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
 
-> **Note culturelle :** en basque, le ton **autoritaire** de l'impératif est atténué par l'intonation et le contexte, pas si souvent par des périphrases (« pourrais-tu... »). Accompagner l'ordre de *mesedez* ou d'un sourire est généralement suffisant. Si tu veux être plus poli, pose la question au futur : *emango didazu...?* / *emango al didazu...?* (tu me donnes... ?, tu me donneras... ?).
+> **Note culturelle :** en basque, le ton **autoritaire** de l'impératif est atténué par l'intonation et le contexte, pas si souvent par des périphrases (« pourrais-tu... »). Accompagner l'ordre de *mesedez* ou d'un sourire est généralement suffisant. Si tu veux quelque chose de plus poli, pose la question au futur : *emango didazu...?* / *emango al didazu...?* (tu me donnes... ?, tu me donneras... ?).

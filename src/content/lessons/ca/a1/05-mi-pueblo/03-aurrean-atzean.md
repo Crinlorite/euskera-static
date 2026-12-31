@@ -141,7 +141,7 @@ Patró: la referència va primer, **després** la posició. És exactament a l'i
 - **Katua aulkiaren azpian dago.** — El gat és sota la cadira.
 - **Eliza plazaren erdian dago.** — L'església és al centre de la plaça.
 - **Botika eskolaren ondoan dago.** — La farmàcia és al costat de l'escola.
-- **Ni Maiteren eta Anaren artean nago.** — Jo estic entre la Maite i l'Ana.
+- **Ni Maiteren eta Anaren artean nago.** — Jo soc entre la Maite i l'Ana.
 
 ## Adverbis de lloc: hemen / hor / han
 

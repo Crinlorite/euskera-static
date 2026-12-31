@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria açò includís espòrts que non veiràs en cap aute lòc deth mon.
+Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria aquerò includís espòrts que non veiràs en cap aute lòc deth mon.
 
 ## Espòrts de tostemp
 
@@ -107,11 +107,11 @@ Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eus
 
 | Espòrt | Qué ei |
 |---|---|
-| *pilota* | era pelòta basca, en *frontoia* |
-| *arrauna* | eth rèm — es *traineras* e era bandèra dera Concha |
+| *pilota* | era pilòta basca, en *frontoia* |
+| *arrauna* | eth rem — es *traineras* e era bandèra dera Concha |
 | *herri kirolak* | espòrt rurau: *aizkora* (destrau), *harri-jasotzea* (pèira), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Eth dissabte i a un partit de pelòta en fronton deth pòble.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — Eth dissabte i a un partit de pilòta en fronton deth pòble.
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — En seteme vedem es regates: a animar era trainera deth pòble!
 
@@ -119,9 +119,9 @@ Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Eus
 
 > *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Hèi espòrt: m'entreni dus còps per setmana e es dimenges corri.
 >
-> ***Igeri badakizu**?* — Sabs nadar? (abilitats damb *jakin*: *igeri dakit*, *dantzan dakit*…)
+> ***Igeri badakizu**?* — Sabes nadar? (abilitats damb *jakin*: *igeri dakit*, *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — De joen jogaui ath fotbòl; ara sonque veir-lo.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — De joen jogaua ath fotbòl; ara sonque veir-lo.
 
 ## Eth partit
 

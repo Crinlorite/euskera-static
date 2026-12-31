@@ -94,7 +94,7 @@ In Basque, to talk about what you've done recently — especially today — the 
 
 Compared to the habitual aspect you saw in the previous unit, the only thing that changes is that the verb is used **without -tzen / -ten**:
 
-| Habitual | Recent Past | English |
+| Habitual | Recent past | English |
 |---|---|---|
 | *gosaltzen dut* | **gosaldu dut** | I have breakfast → I have had breakfast |
 | *jaten dut* | **jan dut** | I eat → I have eaten |
@@ -105,7 +105,7 @@ Compared to the habitual aspect you saw in the previous unit, the only thing tha
 > **It's a similar contrast to the one in English** between the simple present and the present perfect (though for completed actions earlier today, English usually uses the simple past):
 >
 > - *Egunero euskaltegira **joaten naiz**.* — Every day I go to the euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — This morning I have gone to the euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* — This morning I went to the euskaltegi.
 
 ## The most natural question
 

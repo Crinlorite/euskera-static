@@ -90,7 +90,7 @@ exercises:
     es: Xubilóse en 2020
 ---
 
-Última unidá del nivel — la de **arreyar cabos**. Empezamos cola prueba reina del to pasáu: **cuntar una vida entera**, la tuya o la de cualquiera. Ye L'exerciciu clásicu d'exame A2 y, de pasu, la meyor manera de conocer a daquién.
+Última unidá del nivel — la de **arreyar cabos**. Empezamos cola prueba reina del to pasáu: **cuntar una vida entera**, la tuya o la de cualquiera. Ye L'exerciciu clásicu d'esame A2 y, de pasu, la meyor manera de conocer a daquién.
 
 ## Los finxos d'una vida
 
@@ -117,7 +117,7 @@ exercises:
 >
 > ***Urte askoan** irakasle ibili zen.* — Mientres munchos años trabayó de profesora.
 
-## Una biografía redonda (modelu d'exame)
+## Una biografía redonda (modelu d'esame)
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 

@@ -115,7 +115,7 @@ Am nga lépp léegi: xeeti restoraŋ, menu, laaj, fey. Léegi dinanu leen boole 
 
 Kàddu ngir jéggalu bu mënuloo:
 
-- **Ezin dut, beste plan bat dut.** — Mënuma, am naa beneen plan.
+- **Ezin dut, beste plan bat dut.** — Mënuma, am naa beneen plaan.
 - **Ezin dut, bihar lan egin behar dut.** — Mënuma, ëllëg war naa liggéey.
 - **Beste egun batean izan beharko du.** — War na doon beneen bés.
 
@@ -192,4 +192,4 @@ Laaj, ak lépp léegi:
 5. Fey:         Kontua, mesedez. / Txartelaz ordain dezaket?
 ```
 
-> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci bérab bu ubbeeku (teraas, bitiku meeñ, bérab bu ne). Jëf bu yaru la bu bare, te baax na nga ko dégg te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.
+> **Kàddu ci aada:** kàddu gi *On egin!* dees na ko jëfandikoo itam bu nga jaare ci wetu nit ñuy lekk ci barab bu ubbeeku (teraas, bitiku meeñ, barab bu ne). Jëf bu yaru la bu bare, te baax na nga ko dégg te delloo ko: tontu bu yomb mooy *Eskerrik asko!*.

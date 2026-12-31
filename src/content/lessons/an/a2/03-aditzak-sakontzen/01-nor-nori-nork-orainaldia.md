@@ -85,7 +85,7 @@ exercises:
 
 O **NOR-NORI-NORK** ye o verbo de **tres argumentos**: belún (NORK) fa bella cosa (NOR) **a belún** (NORI). En aragonés corresponde a las construccions con pronombre doble — *te lo doi*, *le lo dicié*, *me l'amostró*.
 
-Ye o verbo mas complexo d'o basco, pero en A2 en tiens pro con dominar os **patrons mas emplegaus**.
+Ye o verbo más complexo d'o basco, pero en A2 en tiens prou con dominar os **patrons más emplegaus**.
 
 ## A formula
 
@@ -93,16 +93,16 @@ Ye o verbo mas complexo d'o basco, pero en A2 en tiens pro con dominar os **patr
 
 L'auxiliar tiene tres marcas internas:
 
-- **d-** a o principio (present).
+- **d-** a o prencipio (present).
 - **-i-** central (ye a "radiz" d'o NOR-NORI-NORK).
-- **-NORI-** como infixo (a qui).
-- **-NORK** a la fin (qui fa).
+- **-NORI-** como infixo (a quí).
+- **-NORK** a la fin (quí fa).
 
-## As formas mas útils pa A2
+## As formas más útils pa A2
 
-Tabla con NOR singular ("lo"). Filas = a qui (NORI), columnas = qui fa (NORK):
+Tabla con NOR singular ("lo"). Filas = a quí (NORI), columnas = quí fa (NORK):
 
-| NORI ↓ / NORK → | nik (yo) | zuk (tú) | hark (él) | guk (nus.) | zuek (vus.) | haiek (éls) |
+| NORI ↓ / NORK → | nik (yo) | zuk (tu) | hark (él) | guk (nus.) | zuek (vus.) | haiek (éls) |
 |---|---|---|---|---|---|---|
 | niri (a yo) | — | **didazu** | **dit** | — | **didazue** | **didate** |
 | zuri (a tu) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
@@ -131,7 +131,7 @@ Leye as formas seguindo ista orden interna:
 
 ## Concordancia con l'OBCHECTO (NOR)
 
-Si l'obchecto ye **plural** ("los"), a forma cambia. Pa A2 conviene reconoixer a parella:
+Si l'obchecto ye **plural** ("los"), a forma cambea. Pa A2 conviene reconoixer a parella:
 
 | Obchecto singular | Obchecto plural | Aragonés |
 |---|---|---|
@@ -148,7 +148,7 @@ O subchecto de NOR-NORI-NORK ye ergativo (igual que en NOR-NORK):
 
 > *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander le ha dau un regalo a Ainara.
 >
-> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — O lolo le ha contau una historia a o fillo.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — O güelo le ha contau una historia a o fillo.
 
 ## Verbos tipicos NOR-NORI-NORK
 
@@ -193,4 +193,4 @@ Compara os tres tipos de "dar":
 2. **O destinatario leva -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), no pas *Anbotok* (ixo sería o subchecto).
 3. **O subchecto sigue levando -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
-> **Nota pedagochica:** a tabla NOR-NORI-NORK ye famosa por a suya densidat. A estratechia A2 ye **interiorizar primero as cuatre u cinco caixetas mas emplegadas** y reconoixer as atras en a lectura. As irás integrando en charrar.
+> **Nota pedagochica:** a tabla NOR-NORI-NORK ye famosa por a suya densidat. A estratechia A2 ye **interiorizar primero as cuatre u cinco caixetas más emplegadas** y reconoixer as atras en a lectura. Las irás integrando en charrar.

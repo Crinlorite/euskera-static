@@ -151,13 +151,13 @@ exercises:
 | 오후 5시 | **arratsaldeko bostak** |
 | 밤 9시 | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — 저는 아침 7시에 일어나요.
+> *Goizeko zazpietan esnatzen naiz.* — 저는 아침 7시에 잠에서 깨요.
 >
 > *Arratsaldeko hirurak dira.* — 오후 3시입니다.
 
 ## 기본적인 시간 표현
 
-이 표현들은 매일 사용하게 될 거예요:
+이 표현들은 매일 사용하게 됩니다:
 
 | 바스크어 | 한국어 |
 |---|---|
@@ -179,4 +179,4 @@ exercises:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — 오늘 밤 10시에 저녁을 먹을 거예요.
 
-> **문화 노트:** 바스크 지방은 *iluntze*로 유명합니다. — 친구들이 *poteo*(가벼운 술자리를 돌며 마시는 것)를 하러 나가는 해 질 녘 시간입니다. 오후도 아니고 밤도 아닌, 그 자체로 고유한 정체성을 가진 시간대입니다.
+> **문화 노트:** 바스크 지방은 *iluntze*로 유명합니다 — 친구들이 *poteo*(가벼운 술자리를 돌며 마시는 것)를 하러 나가는 해 질 녘 시간입니다. 오후도 아니고 밤도 아닌, 그 자체로 고유한 정체성을 가진 시간대입니다.

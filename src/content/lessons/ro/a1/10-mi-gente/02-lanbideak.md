@@ -136,7 +136,7 @@ Această lecție **extinde** profesiile pe care le-ai văzut deja în unitatea d
 
 ## Sufixe care trădează profesia
 
-Dacă ești atent/ă, multe profesii au sufixe tipice:
+Dacă te uiți bine, multe profesii au sufixe tipice:
 
 - **`-ari` / `-lari`** → „cel/cea care se dedică...”: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „cel/cea care face...”: *irakasle*, *idazle*, *ikasle*.
@@ -169,4 +169,4 @@ Modelul îl cunoști deja din primele unități:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sunt student/ă, dar lucrez și ca vânzător/oare.
 - *Bera erizaina da, ospitalean lan egiten du.* — Este asistent/ă medical/ă, lucrează la spital.
 
-> **Notă:** în bască, a spune „sunt asistent medical” sau „sunt asistentă medicală” se spune la fel: **erizaina naiz**. Nu există mărci de gen la substantive. Clarifici acest lucru prin context sau prin numele persoanei.
+> **Notă:** în bască, „sunt asistent medical” și „sunt asistentă medicală” se spun la fel: **erizaina naiz**. Nu există mărci de gen la substantive. Clarifici acest lucru prin context sau prin numele persoanei.

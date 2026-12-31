@@ -121,7 +121,7 @@ Einige tiefgreifende Gefühle werden mit *izan* gebildet:
 | Deutsch | Baskisch |
 |---|---|
 | Ich habe Angst | *Beldur naiz* |
-| Du hast Recht | *Arrazoia duzu* |
+| Du hast recht | *Arrazoia duzu* |
 | Ich bin neugierig | *Jakin-mina dut* |
 | Ich habe Lust | *Gogoa dut* / *Gogoz nago* |
 | Ich habe keine Lust | *Gogorik ez dut* |
@@ -130,12 +130,12 @@ Einige tiefgreifende Gefühle werden mit *izan* gebildet:
 
 ## Gefühle mit *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
-Eine sehr baskische Formel: Das Gefühl „gibt dir“:
+Eine sehr baskische Formel: Etwas „gibt“ dir ein Gefühl:
 
 | Deutsch | Baskisch |
 |---|---|
 | Es ist mir peinlich | *Lotsa ematen dit* |
-| Es tut mir leid | *Pena ematen dit* |
+| Es macht mich traurig | *Pena ematen dit* |
 | Es macht mich wütend | *Amorrua ematen dit* |
 | Es macht mir Angst | *Beldurra ematen dit* |
 

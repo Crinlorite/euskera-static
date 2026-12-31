@@ -87,7 +87,7 @@ Poro:
 >
 > Lo que cuenta ye de quién ye hermana, non quién fala: de la hermana d'Egoitz toos dicen *arreba*; de la de Maialen, *ahizpa*.
 
-Esto reflexa una distinción mui antigua del eusquera. Nun tien equivalente direutu n'asturianu y apréndese pol usu. Si t'enquivoques al principiu, nun pasa nada — tol mundu va entendete.
+Esto reflexa una distinción mui antigua del eusquera. Nun tien equivalente direutu n'asturianu y depréndese pol usu. Si t'equivoques al principiu, nun pasa nada — tol mundu va entendete.
 
 ## Plurales útiles
 

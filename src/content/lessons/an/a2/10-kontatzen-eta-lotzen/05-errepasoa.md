@@ -112,7 +112,7 @@ exercises:
     es: 'o nivel B1!'
 ---
 
-Zaguera lición de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millor: a preba de que tot lo que has aprendiu funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*
+Zaguera lección de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millor: a preba de que tot lo que has aprendiu funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*
 
 ## O mapa d'o que ya ye tuyo
 
@@ -122,7 +122,7 @@ Zaguera lición de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millo
 
 | Bloque | A estrela |
 |---|---|
-| Salú y imperativo | *Hartu pilula hau!* |
+| Salut y imperativo | *Hartu pilula hau!* |
 | Pasau (x3) | *joan nintzen · joaten nintzen · joan ohi nintzen* |
 | NOR-NORI-NORK | *eman dizkiot* |
 | Comparanzas | *handiagoa, handiena, handiegia* |
@@ -133,7 +133,7 @@ Zaguera lición de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millo
 | **Ocio y gustos** | *irakurtzea gustatzen zait* |
 | **Enlazar** | *-nean · aurretik/ondoren · -tzeko/-tzera · ea -n* |
 
-## O texto final (tot o livel en un paragrafo)
+## O texto final (tot o ran en un paragrafo)
 
 > *Iaz euskara **ikasten hasi nintzen**. Hasieran dena **zaila iruditzen zitzaidan**: aditzak, kasuak, hitz luzeak… Egunero apur bat **ikasi ohi nuen**, autobusean **nindoanean** edo afaldu **ondoren**. Orain, urtebete **geroago**, gauza asko **esan ditzaket**: nire bizitza **konta dezaket**, planak **egin ditzaket** eta lagunei mezuak euskaraz **bidaltzen dizkiet**. Ez dakit **noraino iritsiko naizen**, baina gauza bat **ziur dakit**: datorren urtean **B1 maila egingo dut**. Eta zuk? **Ea elkarrekin ikasten dugun**!*
 
@@ -146,7 +146,7 @@ Puez decir que dominas l'A2 si sabes fer isto sin mirar:
 1. ✅ Contar **qué faciés** a fin de semana pasada (3 frases en pasau).
 2. ✅ Contar **qué ferás** a proxima (3 frases en futuro).
 3. ✅ Demandar bella cosa en una botiga **y tornar-la** a l'atro día.
-4. ✅ Deixar un **recau telefonico**: qui yes, qué quiers, que te clamen.
+4. ✅ Dixar un **recau telefonico**: quí yes, qué quiers, que te clamen.
 5. ✅ Contar **a tuya vida** en seis frases (pasau → present → plans).
 6. ✅ Queixar-te de l'**orache** con conoiximiento de causa. ☔
 

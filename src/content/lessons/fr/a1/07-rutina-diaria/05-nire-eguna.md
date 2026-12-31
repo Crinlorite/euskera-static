@@ -156,4 +156,4 @@ Suis ce modèle avec tes propres informations. C'est la meilleure façon de cons
 - *Beti* — toujours
 - *Inoiz ez* — jamais
 
-> **Note culturelle :** au Pays Basque (*Euskal Herria*), beaucoup de gens déjeunent (*bazkaldu*) entre 14h00 et 15h00 et dînent (*afaldu*) assez tard, vers 21h00-22h00. Le *hamaiketakoa* — la collation de onze heures du matin, généralement un *pintxo* ou un sandwich — est une institution. Si tu es avec une *cuadrilla* (un groupe d'amis) et qu'à 11h quelqu'un dit *hamaiketakoa egitera goaz*, tu sais ce qui t'attend.
+> **Note culturelle :** au Pays Basque (*Euskal Herria*), beaucoup de gens déjeunent (*bazkaldu*) entre 14h00 et 15h00 et dînent (*afaldu*) assez tard, vers 21h00-22h00. Le *hamaiketakoa* — la collation de onze heures du matin, généralement un *pintxo* ou un sandwich — est une institution. Si tu es avec une *kuadrilla* (un groupe d'amis) et qu'à 11h quelqu'un dit *hamaiketakoa egitera goaz*, tu sais ce qui t'attend.

@@ -94,7 +94,7 @@ exercises:
     es: راني كنطيب
 ---
 
-شنو كدير ملي ما كديرش والو؟ هاد الدرس على **الهوايات** — وعلى القاعدة اللي كتحكمهم: الفعل اللي كيولّي اسم ب **-tzea** (*irakurtzea* = "القراية").
+شنو كدير ملي ما كديرش والو؟ هاد الدرس على **الهوايات** — وعلى القاعدة اللي كتحكمهم: الفعل اللي كيولّي اسم بـ **-tzea** (*irakurtzea* = "القراية").
 
 ## القطعة: -t(z)ea
 
@@ -108,7 +108,7 @@ exercises:
 | كتعجبني الطيابة بزاف | *Asko gustatzen zait kozinatzea* |
 | كيعجبو الغنا | *Abestea gustatzen zaio* |
 | كيعجبنا السفر | *Bidaiatzea gustatzen zaigu* |
-| ما كيعجبني تا شوية نفيق بكري | *Ez zait batere gustatzen goiz jaikitzea* |
+| ما كيعجبني حتى شوية نفيق بكري | *Ez zait batere gustatzen goiz jaikitzea* |
 
 كاع NOR-NORI اللي كتعرف (*zait, zaio, zaigu…*) باقي خدام؛ غير "شنو" اللي كيتبدل.
 
@@ -143,7 +143,7 @@ exercises:
 | **-tzen dakit** | *Margotzen dakit* | كنعرف ندير (مهارة) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | راني كندير (دابا) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — ما كنعرفش التريكو، ولكن كنتمنى نتعلمو. (هاد *gustatuko litzaidake* الزوين غادي تتقنو ف B1 — خليناه ليك هنا غير باش تذوقو.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — ما كنعرفش التريكو، ولكن كنتمنى نتعلمو. (هاد *gustatuko litzaidake* الزوين غادي تتقنو فـ B1 — خليناه ليك هنا غير باش تذوقو.)
 
 ## حوار
 

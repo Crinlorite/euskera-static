@@ -89,7 +89,7 @@ exercises:
     es: A on ei era codina?
 ---
 
-Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth mot generau entà "sala / abitacion" ei **gela**, e era major part des nòms des pèces se bastissen en tot combinar ua arraïtz damb `-gela`.
+Començam per çò de mès basic de quinsevolh abitatge: es **abitacions**. Eth mot generau entà "sala / abitacion" ei **gela**, e era major part des nòms des pèces se bastissen en tot combinar ua arraïtz damb `-gela`.
 
 ## Vocabulari de basa
 
@@ -109,9 +109,9 @@ Començam per çò de mès basic de quinsevolhe abitatge: es **abitacions**. Eth
 
 ## Com se formen bèri nòms
 
-Eth basc ei fòrça transparent damb aguesti mots. Se guardes coma son compausadi, te'n brembes melhor d'eri:
+Eth basc ei fòrça transparent damb aguesti mots. Se guardes com son compausadi, te'n brembes milhor d'eri:
 
-- **logela** → *lo* (sòm) + *gela* (sala) = "sala deth sòm" → cramba
+- **logela** → *lo* (sòn) + *gela* (sala) = "sala dera sòn" → cramba
 - **egongela** → *egon* (èster) + *gela* = "sala d'èster" → salon
 - **sukaldea** → *su* (huec) + *aldea* (zòna) = "zòna deth huec" → codina
 
@@ -123,12 +123,12 @@ Eth basc ei fòrça transparent damb aguesti mots. Se guardes coma son compausad
 |---|---|
 | *solairua* | solèr (1r, 2au…) |
 | *igogailua* | ascensor |
-| *eskailera* | escalèra |
+| *eskailera* | escala |
 | *ataria* | portau |
 
-Entà díder en quin solèr demòres:
+Entà díder en quin solèr demores:
 
-- *Hirugarren solairuan bizi naiz.* — Demòri en tresau solèr.
+- *Hirugarren solairuan bizi naiz.* — Demori en tresau solèr.
 - *Etxeak igogailua du.* — Er ostau a un ascensor.
 
 ## Qüestions utiles

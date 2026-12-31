@@ -100,7 +100,7 @@ exercises:
     es: 'AGORA: toi diendo'
 ---
 
-Última lleición de la unidá — y zarru d'un ciclu enorme: col futuru yá nel bolsu, **domines los tres tiempos**. Esta lleición pon la guinda (*ohi*, el "soler" eusquera) y te fai mover una mesma idea per pasáu, presente-vezu y futuru. Esto ye, exautamente, lo qu'un tribunal d'A2 quier oyer.
+Última lleición de la unidá — y zarru d'un ciclu enorme: col futuru yá nel bolsu, **domines los tres tiempos**. Esta lleición pon la guinda (*ohi*, el "soler" eusquera) y faite mover una mesma idea per pasáu, presente-vezu y futuru. Esto ye, exautamente, lo qu'un tribunal d'A2 quier oyer.
 
 ## "Ohi" — el soler eusquera
 
@@ -126,9 +126,9 @@ Dos apuntes:
 |---|---|
 | Normalmente | *normalean* |
 | Les más de les vegaes | *gehienetan* |
-| Casi siempre | *ia beti* |
+| Cuasi siempre | *ia beti* |
 | A vegaes | *batzuetan* |
-| Casi nunca | *ia inoiz ez* |
+| Cuasi nunca | *ia inoiz ez* |
 | Cada mañana / cada añu | *goizero / urtero* |
 | Los domingos | *igandeetan* |
 
@@ -137,7 +137,7 @@ Dos apuntes:
 | Idea | Eusquera | Tiempu |
 |---|---|---|
 | Voi (vezu) | *joaten naiz* / *joan ohi naiz* | presente habitual |
-| Toi diendo | *joaten ari naiz* | presente en curso |
+| Toi diendo | *joaten ari naiz* | presente en cursu |
 | Fui (güei) | *joan naiz* | pasáu recién |
 | Fui (un día) | *joan nintzen* | pasáu puntual |
 | Diba / solía dir | *joaten nintzen* / *joan ohi nintzen* | pasáu habitual |

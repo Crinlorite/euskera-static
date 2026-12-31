@@ -121,7 +121,7 @@ Um über „nächste Woche“, „nächsten Monat“ zu sprechen, verwendet man 
 
 `Datorren` bedeutet „kommend“ (es ist die Relativform des Verbs *etorri*, kommen). Wichtig ist, es als festen Ausdruck zu lernen.
 
-## "Diese/r/s" — `hau` / `honetan`
+## „Diese/r/s“ — `hau` / `honetan`
 
 Für „diese Woche“, „dieses Wochenende“:
 
@@ -156,4 +156,4 @@ Für „diese Woche“, „dieses Wochenende“:
 - *Datorren astean lan asko izango dut.* — Nächste Woche werde ich viel Arbeit haben.
 - *Asteburu honetan ez dut planik.* — Dieses Wochenende habe ich nichts vor.
 
-> **Kultureller Hinweis:** Im Baskischen ist „Morgen“ als Tageszeit *goiza* und „morgen“ als nächster Tag ist *bihar*. Der Ausdruck *bihar goizean* („morgen früh“) verbindet beides. In den ersten Gesprächen macht man bei dieser Nuance leicht Fehler, daher sollte man sie sich von Anfang an gut einprägen.
+> **Kultureller Hinweis:** Im Baskischen ist „Morgen“ als Tageszeit *goiza* und „morgen“ als nächster Tag *bihar*. Der Ausdruck *bihar goizean* („morgen früh“) verbindet beides. In den ersten Gesprächen macht man bei dieser Nuance leicht Fehler, daher sollte man sie sich von Anfang an gut einprägen.

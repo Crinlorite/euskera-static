@@ -44,7 +44,7 @@ exercises:
   - { eu: 'Bi biloba ditu', es: 'Tien dos nietos' }
 ---
 
-Os güelos en basco son **aitona** (güelo) y **amona** (güela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "güelos" (os dos chuntos). Tamién veyerás *aiton-amonak*, a forma tradicional; o diccionario d'Euskaltzaindia da *aitona-amonak*.
+Os güelos en basco son **aitona** (güelo) y **amona** (güela). En plural, se prefiere a forma combinada **aitona-amonak**, que significa "güelos" (os dos chuntos). Tamién veyerás *aiton-amonak*, a forma tradicional; o diccionario d'Euskaltzaindia da *aitona-amonak*.
 
 ## Vocabulario
 

@@ -90,7 +90,7 @@ Tres maneres, toes correutes:
 | **Atera kontua, mesedez.** | Ponme la cuenta, por favor. | neutru |
 | **Kobratuko al didazu?** | ¿Cóbresme? | cortés (futuru) |
 
-`Kobratuko al didazu?` óyese permuncho en chigres y restoranes informales. *Al* ye partícula de pregunta y *didazu* ye "(tú a) min" (NOR-NORI-NORK).
+`Kobratuko al didazu?` óyese permuncho en chigres y restoranes informales. *Al* ye partícula de pregunta y *didazu* ye "(tu a) min" (NOR-NORI-NORK).
 
 ## El preciu total
 
@@ -115,7 +115,7 @@ N'Euskal Herria **la propina nun ye obligatoria**. Lo avezao:
 
 - En chigres y comíes informales: dexar les monedes sueltes del cambiu (50 céntimos a 1 euro).
 - En restoranes con cuenta más alta: 1-2 euros per persona si te prestó.
-- Enxamás fai falta el típicu 10% al estilu d'otros países.
+- Enxamás fai falta'l típicu 10% al estilu d'otros países.
 
 ## Despidise
 

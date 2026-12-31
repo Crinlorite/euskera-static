@@ -92,7 +92,7 @@ exercises:
     es: 一年前
 ---
 
-你已经在A1级别学过**最近过去时** (*joan naiz*, *jan dut*)。在A2级别，你将迈出决定性的一步：学习**完成过去时** (*iragan burutua*)。它相当于中文里的“曾是/曾在/做过/说过”等，用于叙述已经结束、遥远或久远的事情。
+你已经在A1级别学过**最近过去时** (*joan naiz*, *jan dut*)。在A2级别，你将迈出决定性的一步：学习**完成过去时** (*iragan burutua*)。它相当于中文里的“曾是/曾在/做了/说了”等，用于叙述已经结束、遥远或久远的事情。
 
 这第一课的重点是 NOR 类动词：**izan** 和 **egon** 的过去时形式。注意：*nintzen, zinen, zen…* 同时也是构成 NOR 动词完成过去时的助动词：**分词 + nintzen**（*joan nintzen* = 我去了，*etorri zen* = 他/她来了，*egon ginen* = 我们待过）。
 
@@ -158,7 +158,7 @@ exercises:
 >
 > *Bart kalean jende asko **zegoen**.* — 昨晚街上有很多人。
 >
-> *Haurrak gu **ginen**, eta orain helduak gara.* — 我们曾经是孩子，现在是成年人了。
+> *Haurrak gu **ginen**, eta orain helduak gara.* — 那时的孩子是我们，现在我们是成年人了。
 
 ## 否定形式
 
@@ -168,7 +168,7 @@ exercises:
 >
 > *Ainara ez zegoen pozik orduan.* — 那时 Ainara 不高兴。
 >
-> *Gu ez ginen ikaskideak.* — 我们不是同学。
+> *Gu ez ginen ikaskideak.* — 我们以前不是同学。
 
 ## 小短文
 

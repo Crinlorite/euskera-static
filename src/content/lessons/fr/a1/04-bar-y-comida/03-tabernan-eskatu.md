@@ -152,7 +152,7 @@ En basque, le "eh !" ou "s'il vous plaît !" typique pour attirer l'attention es
 
 ## Mini-dialogue de bar
 
-> — *Kaixo! Zer nahi duzu?* — Bonjour, que veux-tu ?
+> — *Kaixo! Zer nahi duzu?* — Bonjour, que voulez-vous ?
 >
 > — *Kafesnea hartuko dut, mesedez.* — Je prendrai un café au lait, s'il vous plaît.
 >

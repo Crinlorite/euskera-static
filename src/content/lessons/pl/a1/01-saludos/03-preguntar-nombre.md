@@ -71,4 +71,4 @@ Masz dwie równie poprawne opcje:
 1. **Nire izena Egoitz da.** — "Moje imię to Egoitz."
 2. **Egoitz naiz.** — "Jestem Egoitz." (schemat z poprzedniej lekcji)
 
-> Podstawowe zaimki dzierżawcze to *nire* (mój), *zure* (twój), *bere* (jego/jej). Zobaczysz je jeszcze wiele razy – zacznij się z nimi oswajać już teraz.
+> Podstawowe zaimki dzierżawcze to *nire* (mój), *zure* (twój), *bere* (jego/jej). Zobaczysz je jeszcze wiele razy — zacznij się z nimi oswajać już teraz.

@@ -123,7 +123,7 @@ exercises:
 >
 > *Donostian **jaitsiko gara**.* — Vom coborî în Donostia.
 
-*Igo* (a urca) și *jaitsi* (a coborî) sunt perechea cheie: *trenera igo* (a urca în tren), *trenetik jaitsi* (a coborî din tren). Fii atent la cazuri: **-ra** pentru a urca ÎN, **-tik** pentru a coborî DIN.
+*Igo* (a urca) și *jaitsi* (a coborî) sunt perechea cheie: *trenera igo* (a urca în tren), *trenetik jaitsi* (a coborî din tren). Observă cazurile: **-ra** pentru a urca ÎN, **-tik** pentru a coborî DIN.
 
 ## Cum mergi?
 
@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Notă:** în Țara Bascilor, trenul suburban de zi cu zi este *topoa* („cârtița”, între Donostia și Hendaia, pentru că merge pe sub pământ), iar *Euskotren* conectează coasta. Dacă auzi *«topoa hartuko dugu»*, știi deja: trenulețul verde.
+> **Notă:** în Țara Bascilor, trenul suburban dintotdeauna este *topoa* („cârtița”, între Donostia și Hendaia, pentru că merge pe sub pământ), iar *Euskotren* conectează coasta. Dacă auzi *«topoa hartuko dugu»*, știi deja: trenulețul verde.

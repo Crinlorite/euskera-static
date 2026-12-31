@@ -76,7 +76,7 @@ exercises:
   - { eu: 'Nahiago dut arraina haragia baino', es: '肉より魚のほうが好きです' }
 ---
 
-このレッスンでは、テーブルで注文するための表現をまとめます。lehen/bigarren/postrea（前菜・メイン・デザート）の組み立て方、「私には」の言い方、そして好みの伝え方です。
+このレッスンでは、テーブルで注文するための表現をまとめます。lehen/bigarren/postrea（一皿目・二皿目・デザート）の組み立て方、「私には」の言い方、そして好みの伝え方です。
 
 ## ウェイターの質問
 
@@ -141,4 +141,4 @@ exercises:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **文化メモ：** 小さなレストランでは、ひとりがグループ全員分を注文するのがとても一般的です（*Niretzat legatza eta beretzat haragia* — 私にはメルルーサ、彼／彼女には肉を）。だからこそ *niretzat / zuretzat / beretzat* は、初日からとても役立つ言葉なのです。
+> **文化メモ：** 小さなレストランでは、ひとりがグループ全員分を注文するのがとても一般的です（*Niretzat legatza eta beretzat haragia* — 私にはメルルーサ、彼/彼女には肉を）。だからこそ *niretzat / zuretzat / beretzat* は、初日からとても役立つ言葉なのです。

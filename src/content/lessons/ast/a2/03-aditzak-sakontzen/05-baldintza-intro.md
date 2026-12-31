@@ -174,7 +174,7 @@ El "mercar**ía** / diría / sería" fórmase con **-ko/-go** (la mesma marca qu
 
 > *Diru asko **banu**, etxe bat **erosiko nuke**.* — Si tuviera munches perres, mercaría una casa.
 >
-> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Si viviera nun país nuevu, aprendería otra llingua.
+> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Si viviera nun país nuevu, deprendería otra llingua.
 >
 > *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Si Anboto tuviera equí, taríemos más tranquilos.
 >
@@ -210,4 +210,4 @@ El "mercar**ía** / diría / sería" fórmase con **-ko/-go** (la mesma marca qu
 >
 > *— Lasai. Bihar **etortzen bazara**, sarrera bat **erosiko dizut**.*
 
-> **Nota pedagóxica:** la *baldintza* ye uno de los puntos onde A2 te abre la puerta a B1. N'A2 oficial abasta con **reconocela** y producir frases cencielles del tipu *banintz... -ko nuke*. La conxugación completa del condicional trabáyase en B1.
+> **Nota pedagóxica:** la *baldintza* ye ún de los puntos onde A2 t'abre la puerta a B1. N'A2 oficial abasta con **reconocela** y producir frases cencielles del tipu *banintz... -ko nuke*. La conxugación completa del condicional trabáyase en B1.

@@ -77,7 +77,7 @@ exercises:
   explanation: '*Ez bakarrik X, baita Y ere* = „nicht nur X, sondern auch Y“: *baita* steht vor dem, was hinzukommt, und *ere* dahinter.'
 ---
 
-Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu sprechen und um **Zeiten und Orte zu vergleichen** ("früher... heute", "sowohl in X als auch in Y"). Das ist der unentbehrliche Wortschatz für jedes kulturelle Gespräch auf A2-Niveau.
+Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu sprechen und um **Zeiten und Orte zu vergleichen** („früher... heute“, „sowohl in X als auch in Y“). Das ist der unentbehrliche Wortschatz für jedes kulturelle Gespräch auf A2-Niveau.
 
 ## Baskische Feste: Grundwortschatz
 
@@ -102,7 +102,7 @@ Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu spreche
 | Brauch | *ohitura* |
 | Feuer | *sua* |
 | Feuerwerk | *su artifizialak* |
-| Kirmes / Volksfest | *dantzaldia* |
+| Tanzfest im Freien | *dantzaldia* |
 | Prozession | *prozesioa* |
 | Wettbewerb | *lehiaketa* |
 | Wimpel / Fähnchen | *banderatxoak* |
@@ -130,7 +130,7 @@ Der kulturelle Vergleich dreht sich um diese beiden Wörter:
 |---|---|
 | Früher | *lehen* |
 | Jetzt | *orain* |
-| Damals | *garai batean* / *antzina* |
+| In früheren Zeiten | *garai batean* / *antzina* |
 | Heutzutage | *gaur egun* |
 | Früher... heute... | *Lehen... orain...* |
 | Vor einigen Jahren | *Duela urte batzuk* |
@@ -184,4 +184,4 @@ Nützliche Struktur:
 | Es ist ähnlich wie | *X (NOREN) antzekoa da* |
 | Es ist ganz anders | *Oso ezberdina da* |
 
-> **Kultureller Hinweis:** Baskische Feste sind eines der häufigsten A2-Themen in offiziellen Prüfungen und echten Gesprächen. Verfasse eine **Beschreibung deines eigenen Lieblingsfestes** in fünf Sätzen: wann, wo, was man macht, was dir gefällt und vergleiche es mit einem anderen. Das ist eine perfekte integrative Übung.
+> **Kultureller Hinweis:** Baskische Feste sind eines der häufigsten A2-Themen in offiziellen Prüfungen und echten Gesprächen. Verfasse eine **Beschreibung deines eigenen Lieblingsfestes** in fünf Sätzen: wann, wo, was man macht, was dir gefällt, und vergleiche es mit einem anderen. Das ist eine perfekte integrative Übung.

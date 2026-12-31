@@ -146,4 +146,4 @@ Abschluss der Einheit: **städtische Freizeit** — Konzerte, Theater, Museen un
 >
 > *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Auf dem Markt haben wir Käse, Brot und Apfelwein gekauft. Es hat sich gelohnt.
 
-> **Hinweis:** die baskische Kulturszene hat ihre eigenen Wörter: *gaztetxea* (das selbstverwaltete Jugendzentrum für günstige Konzerte), *bertso-saioa* (eine Session von *bertsolaris*), *herriko jaiak*… Und der größte *Azoka* von allen: **Durangoko Azoka**, die baskische Buch- und Plattenmesse im Dezember — die jährliche Pilgerreise für lesebegeisterte Basken.
+> **Hinweis:** Die baskische Kulturszene hat ihre eigenen Wörter: *gaztetxea* (das selbstverwaltete Jugendzentrum für günstige Konzerte), *bertso-saioa* (eine Session von *bertsolaris*), *herriko jaiak*… Und der größte *Azoka* von allen: **Durangoko Azoka**, die baskische Buch- und Plattenmesse im Dezember — die jährliche Pilgerreise für lesebegeisterte Basken.

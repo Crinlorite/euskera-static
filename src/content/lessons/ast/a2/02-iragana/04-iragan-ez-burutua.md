@@ -107,10 +107,10 @@ Compara presente vs imperfeutu:
 | zu | *joaten* **zinen** | tu dibes |
 | hura | *joaten* **zen** | diba |
 | gu | *joaten* **ginen** | díbamos |
-| zuek | *joaten* **zineten** | díbeis |
+| zuek | *joaten* **zineten** | dibeis |
 | haiek | *joaten* **ziren** | diben |
 
-> *Garai hartan Donostian **bizi nintzen**.* — P'aquella dómina vivía en San Sebastián.
+> *Garai hartan Donostian **bizi nintzen**.* — P'aquella dómina vivía en Donostia.
 >
 > Güeyu: *bizi* úsase ensin *-tzen* (*bizi naiz* → *bizi nintzen*, vivía), y "yera" ye cenciellamente *nintzen* (*irakasle nintzen*, yera profesor).
 
@@ -156,7 +156,7 @@ Pa dicir "taba faciendo" uses la perífrasis con **ari**:
 | Taba lloviendo | *Euria **ari zuen*** |
 | ¿Qué tabes faciendo? | *Zer **ari zinen** egiten?* |
 
-> Igual que en presente *ari naiz*, en pasáu *ari nintzen*. Sirve pa señalar que l'aición taba **en procesu** nun momentu concretu. (*Euria ari du* → *euria ari zuen*.)
+> Igual qu'en presente *ari naiz*, en pasáu *ari nintzen*. Sirve pa señalar que l'aición taba **en procesu** nun momentu concretu. (*Euria ari du* → *euria ari zuen*.)
 
 ## Marcadores que piden imperfeutu
 
@@ -166,7 +166,7 @@ Estos marcadores emburrien la frase escontra l'imperfeutu/vezu:
 |---|---|
 | De pequeñu | *Txikitan* |
 | Cuando yera mozu | *Gaztea nintzenean* |
-| N'aquella dómina | *Garai hartan* |
+| Naquella dómina | *Garai hartan* |
 | Enantes / antiguamente | *Lehen* / *Lehenago* |
 | Siempre | *Beti* |
 | Acaldía | *Egunero* |
@@ -182,7 +182,7 @@ Estos marcadores emburrien la frase escontra l'imperfeutu/vezu:
 
 ## Trampes frecuentes
 
-1. **Verbu regular + -tzen** funciona casi siempre. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Estes memorícense n'A1.
+1. **Verbu regular + -tzen** funciona cuasi siempre. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Estes memorícense n'A1.
 2. **Nun traduzas lliteralmente "taba siendo"**: n'eusquera l'imperfeutu cubre bona parte de los usos del pasáu descriptivu, ensin necesidá d'añader *ari*.
 3. **L'auxiliar ye'l mesmu** que col participiu (*nintzen, nuen*); lo único que camuda ye la forma del verbu principal.
 

@@ -112,7 +112,7 @@ Ngir tëj unite bi, des na benn dog: **naka ngay dox**. Ci wolof, "ci + jumtukaa
 | furgoneta | **furgonetaz** | ci furgon |
 | zaldi (fas) | **zaldiz** | ci fas |
 
-> Sufiks bi mooy **`-z`** gannaaw vokàl (voyelle) te **`-ez`** gannaaw konsonan (consonne) (*autobus → autobusez*). Ci jëf ji, tur yu tukki yu bare dañuy jeex ci vokàl, ba modeel bu ñu miin mooy: **jumtukaay + z**. Ci mbedd dinga dégg itam *kotxez*; Euskaltzaindia dafa digle *auto* (*autoz*).
+> Sufiks bi mooy **`-z`** gannaaw vokàl (voyelle) te **`-ez`** gannaaw konsonan (consonne) (*autobus → autobusez*). Ci jëf bi, tur yu tukki yu bare dañuy jeex ci vokàl, ba modeel bu ñu miin mooy: **jumtukaay + z**. Ci mbedd dinga dégg itam *kotxez*; Euskaltzaindia dafa digle *auto* (*autoz*).
 
 ## Misaal yu mat
 
@@ -152,4 +152,4 @@ Ci njëkk *oinez* mel na ni lu wuute ("ak tànk"), waaye mooy benn modeel bi: *o
 | **Nondik?** | -tik | Fan nga jóge? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Naka? / Ak lan? | *Tren**ez** noa.* |
 
-> **Ndimbal:** ñetti sufiks yi ñu bokk mën nañu def kàddu bu tukki bu nekk. Misaal: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Nu ngi dem jóge Bilbao ba Donostia ci bus, ngir seeti benn xarit." Boo xam ñetti sufiks yii ak anam yu sintetik (synthétique) yu *joan* ak *etorri*, mën nga wax ci bépp dem bu sa bés.
+> **Ndimbal:** ñetti sufiks yi ñu bokk mën nañu def kàddu bu tukki bu nekk. Misaal: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — "Nu ngi dem jóge Bilbao ba Donostia ci bus, ngir seeti benn xarit." Boo xamee ñetti sufiks yii ak anam yu sintetik (synthétique) yu *joan* ak *etorri*, mën nga wax ci bépp dem bu sa bés.

@@ -94,7 +94,7 @@ exercises:
     es: 요리하는 중이에요
 ---
 
-아무것도 안 할 때 무엇을 하나요? 이번 과에서는 **취미**에 대해 배웁니다 — 그리고 취미를 표현하는 데 사용되는 문법 요소인, 동사를 **-tzea**를 붙여 명사로 만드는 것에 대해서도요 (*irakurtzea* = "읽는 것").
+아무것도 안 할 때 무엇을 하나요? 이번 과에서는 **취미**에 대해 배웁니다 — 그리고 취미를 표현하는 데 사용되는 문법 요소인, 동사에 **-tzea**를 붙여 명사로 만드는 것에 대해서도요 (*irakurtzea* = "읽는 것").
 
 ## 문법 요소: -t(z)ea
 
@@ -143,7 +143,7 @@ A1 과정에서 사물과 함께 *gustatzen zait*를 사용하는 법을 배웠�
 | **-tzen dakit** | *Margotzen dakit* | 할 줄 안다 (능력) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | 하고 있다 (지금) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — 저는 뜨개질은 할 줄 모르지만, 배우고 싶어요. (이 멋진 표현 *gustatuko litzaidake*는 B1 과정에서 마스터하게 될 거예요. 맛보기로 살짝 보여드립니다.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — 저는 뜨개질은 할 줄 모르지만, 배우고 싶어요. (이 멋진 표현 *gustatuko litzaidake*는 B1 과정에서 마스터하게 될 것입니다. 맛보기로 살짝 보여드립니다.)
 
 ## 대화
 

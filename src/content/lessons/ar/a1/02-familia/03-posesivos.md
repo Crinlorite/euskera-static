@@ -60,7 +60,7 @@ exercises:
   - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'أجدادنا يعيشون في Bilbao' }
 ---
 
-تأتي صفات الملكية في اللغة الباسكية **قبل الاسم**، على عكس العربية التي تُلحق الضمير بآخر الاسم («بيتي»). لا يتغير شكلها حسب جنس الشيء المملوك (لا يوجد فرق بين "ملكي/ملكتي"، فقط *nire*).
+تأتي صفات الملكية في اللغة الباسكية **قبل الاسم**، على عكس العربية التي تُلحق الضمير بآخر الاسم («بيتي»). لا يتغير شكلها حسب جنس الشيء المملوك (تقول *nire* دائمًا).
 
 ## الجدول الكامل
 
@@ -81,5 +81,5 @@ exercises:
 
 - *Nire aita Mattin da.* — أبي هو Mattin.
 - *Zure ama nongoa da?* — من أين والدتك؟
-- *Bere arreba Donostiakoa da.* — أخته من Donostia.
-- *Gure aitona-amonak Bilbon bizi dira.* — أجدادنا يعيشون في Bilbao.
+- *Bere arreba Donostiakoa da.* — أخته من دونوستيا.
+- *Gure aitona-amonak Bilbon bizi dira.* — أجدادنا يعيشون في بلباو.

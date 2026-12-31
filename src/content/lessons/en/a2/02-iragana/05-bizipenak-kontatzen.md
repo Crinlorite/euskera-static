@@ -99,7 +99,7 @@ What you already have:
 
 Now you'll learn to **link them together**.
 
-## The Narrative Choreography
+## The narrative choreography
 
 A typical past narrative mixes tenses depending on their function:
 
@@ -111,7 +111,7 @@ A typical past narrative mixes tenses depending on their function:
 | Ongoing action | ari nintzen / synthetic | *Afaria **prestatzen ari nintzen*** |
 | Result | burutua | *Eta gauza guztiak **gertatu ziren*** |
 
-## Temporal Connectors
+## Temporal connectors
 
 To link what happened:
 
@@ -127,7 +127,7 @@ To link what happened:
 | Then | *Orduan* |
 | Finally / in the end | *Azkenean* |
 
-## Key Biographical Phrases
+## Key biographical phrases
 
 These structures appear in any biography or personal story:
 
@@ -144,7 +144,7 @@ These structures appear in any biography or personal story:
 | I changed jobs | *Lana **aldatu nuen*** |
 | We returned to Bilbao | *Bilbora **itzuli ginen*** |
 
-## Biographical Markers
+## Biographical markers
 
 | English | Basque |
 |---|---|
@@ -155,7 +155,7 @@ These structures appear in any biography or personal story:
 | That year | *Urte hartan* |
 | At that time | *Garai hartan* |
 
-## Model Text: A Short Biography
+## Model text: a short biography
 
 > *Garazi 1992an Iruñean **jaio zen**. Txikitan auzo lasai batean **bizi zen**, eta bere familia oso handia **zen**: lau anai-arreba **zituen** eta amona ondoan **zegoen**. Eskolan euskaraz **ikasten zuen**, eta hamabost urterekin musika-tresna bat jotzen **ikasten hasi zen**.*
 >
@@ -168,7 +168,7 @@ Notice the choreography:
 - *jaio zen, joan zen, ezagutu zuen, maitemindu ziren, hasi ziren, erabaki zuten, erosi zuten* → **burutua** (specific actions).
 - *bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen* → **ez-burutua** (scene, background, habit).
 
-## How to Build Your Own Story
+## How to build your own story
 
 A practical recipe for A2:
 
@@ -178,7 +178,7 @@ A practical recipe for A2:
 4. **Connectors**: sprinkle in *lehenengo, gero, ondoren, bitartean, azkenean* to make it flow.
 5. **Closing**: end in the present tense to connect to the now (*eta orain... bizi naiz / ari naiz / nago*).
 
-## Questions to Interview Someone
+## Questions to interview someone
 
 | English | Basque |
 |---|---|
@@ -191,4 +191,4 @@ A practical recipe for A2:
 
 > **A2 Challenge:** write your own mini-biography in five sentences mixing *burutua* and *ez-burutua*. Start with *jaio nintzen*, continue with the scene of your childhood (*bizi ginen, etxean...*), link three key events, and close in the present tense.
 
-> **Cultural Note:** biographies and *bizipen-kontaketak* are a very common genre in adult Basque learning. Almost all A2 textbooks include interviews with elderly people, writers, and athletes. It's the best way to consolidate the past tense and, in the process, discover cultural figures like Bernardo Atxaga, Itziar Ituño, or Mikel Erentxun.
+> **Cultural note:** biographies and *bizipen-kontaketak* are a very common genre in adult Basque learning. Almost all A2 textbooks include interviews with elderly people, writers, and athletes. It's the best way to consolidate the past tense and, in the process, discover cultural figures like Bernardo Atxaga, Itziar Ituño, or Mikel Erentxun.

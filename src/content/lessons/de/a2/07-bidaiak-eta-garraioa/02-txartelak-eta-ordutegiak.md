@@ -101,7 +101,7 @@ exercises:
     es: Wir sind pünktlich angekommen
 ---
 
-Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwendest du zwei Werkzeuge aus dem A1 wieder — *zenbat balio du?* (Preise) und die Uhrzeiten — und setzt sie am Schalter ein.
+Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwendest du zwei Werkzeuge aus A1 wieder — *zenbat balio du?* (Preise) und die Uhrzeiten — und setzt sie am Schalter ein.
 
 ## Am Schalter
 
@@ -125,7 +125,7 @@ Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwend
 
 > ***Zer ordutan ateratzen da** hurrengo trena?* — Um wie viel Uhr fährt der nächste Zug ab?
 >
-> ***Noiz iritsiko gara** Gasteizera?* — Wann kommen wir in Vitoria an?
+> ***Noiz iritsiko gara** Gasteizera?* — Wann kommen wir in Gasteiz an?
 >
 > ***Zenbat denbora** behar da Iruñera?* — Wie lange dauert es nach Pamplona?
 >

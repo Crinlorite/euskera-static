@@ -81,14 +81,14 @@ exercises:
     es: plus rapide
 ---
 
-Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus grand que celui-là*, *je suis plus petit que toi*, *l'omelette est meilleure qu'hier*. En basque, la formule est très régulière et, une fois que vous la maîtrisez, elle ouvre la porte à une multitude de nouvelles phrases.
+Comparer est l'un des actes les plus quotidiens du langage : *celui-ci est plus grand que celui-là*, *je suis plus petit que toi*, *l'omelette est meilleure qu'hier*. En basque, la formule est très régulière et, une fois que tu la maîtrises, elle ouvre la porte à une multitude de nouvelles phrases.
 
 ## La formule
 
 > **X baino Y-AGO(A)**
 
 - **baino** équivaut à « que » et se place juste après le second terme de la comparaison (X) : *Olatz **baino** altuagoa* = plus grand qu'Olatz.
-- **-ago** s'ajoute à l'adjectif ou à l'adverbe (comme le « -er » anglais ou la marque du comparatif en français).
+- **-ago** s'ajoute à l'adjectif ou à l'adverbe (comme le « -er » anglais).
 - S'il accompagne un nom déterminé, l'adjectif prend son **-a** habituel : *altuago**a***.
 
 | Français | Basque |
@@ -127,7 +127,7 @@ Certains adjectifs ne suivent pas la règle générale et il convient de les mé
 
 ## Comparatif avec les verbes
 
-Quand vous comparez des **actions** ou des **quantités**, *gehiago / gutxiago* fonctionnent comme des adverbes :
+Quand tu compares des **actions** ou des **quantités**, *gehiago / gutxiago* fonctionnent comme des adverbes :
 
 | Français | Basque |
 |---|---|
@@ -186,10 +186,10 @@ Une formule très productive :
 
 ## Astuce mnémonique
 
-Mémorisez la formule comme un bloc :
+Mémorise la formule comme un bloc :
 
 > **X baino Y-agoa da.**
 
-Et pour les irréguliers : **hobea, okerragoa, gehiago**. Avec ça, vous couvrez 95% des comparaisons de supériorité du niveau A2.
+Et pour les irréguliers : **hobea, okerragoa, gehiago**. Avec ça, tu couvres 95 % des comparaisons de supériorité du niveau A2.
 
-> **Note culturelle :** dans la langue de tous les jours, vous entendrez aussi des expressions renforcées : *askoz handiagoa* (beaucoup plus grand), *pixka bat handiagoa* (un peu plus grand), *dezente handiagoa* (bien plus grand). Ce sont des nuances qui, sans être strictement du niveau A2, ponctuent toutes les conversations.
+> **Note culturelle :** dans la langue de tous les jours, tu entendras aussi des expressions renforcées : *askoz handiagoa* (beaucoup plus grand), *pixka bat handiagoa* (un peu plus grand), *dezente handiagoa* (bien plus grand). Ce sont des nuances qui, sans être strictement du niveau A2, ponctuent toutes les conversations.

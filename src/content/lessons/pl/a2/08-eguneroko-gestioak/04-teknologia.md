@@ -158,4 +158,4 @@ Od papieru do piksela: lekcja o **codziennej technologii**. Słownictwo, któreg
 >
 > *— **Hurrengoan kobratu egingo dizut**.* 😄
 
-> **Uwaga:** cyfrowy język baskijski jest bardzo żywy: wolne oprogramowanie i Wikipedia w języku baskijskim są bardzo rozwinięte, a cały Twój telefon może być po baskijsku (*Ezarpenak → Hizkuntza*). Ustawienie go to w rzeczywistości genialny trik do nauki: codzienna, darmowa immersja.
+> **Uwaga:** cyfrowy język baskijski jest bardzo żywy: wolne oprogramowanie i Wikipedia w języku baskijskim są bardzo rozwinięte, a cały twój telefon może być po baskijsku (*Ezarpenak → Hizkuntza*). Ustawienie go to w rzeczywistości genialny trik do nauki: codzienna, darmowa immersja.

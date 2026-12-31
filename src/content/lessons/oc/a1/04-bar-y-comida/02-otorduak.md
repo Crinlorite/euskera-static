@@ -96,12 +96,12 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 | Basc | Aranés | Quan |
 |---|---|---|
 | *gosaria* | esdejoar | maitin |
-| *hamaiketakoa* | esmorzar de mieg maitin | cap as 11h |
+| *hamaiketakoa* | esmorzar de miei maitin | cap as 11h |
 | *bazkaria* | dinar (eth principau) | 13h-15h |
-| *askaria* | berenar | vrèspe |
+| *askaria* | vrespalh | vrèspe |
 | *afaria* | sopar | net |
 
-> **Hamaiketakoa** literaument ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a mieg maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un esdejoar fòrt ne un dinar; ei quauquarren intermedi que se hè ena carrèra, ena tavèrna, damb companhs de trabalh o de còlha.
+> **Hamaiketakoa** literaument ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a miei maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un esdejoar fòrt ne un dinar; ei quauquarren intermèdi que se hè ena carrèra, ena tavèrna, damb companhs de trabalh o de còlha.
 
 ## Vèrbs: jan, edan e es especifics
 
@@ -113,18 +113,18 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 | *bazkaldu* | dinar |
 | *afaldu* | sopar |
 
-> I a vèrbs especifics entà cada repaish (com en aranés "dinar" o "sopar"). En A1 es reconeisheràs mès que non pas es conjugaràs — ara per ara, ne i a pro damb saber qu'existissen.
+> I a vèrbs especifics entà cada repaish (coma en aranés "dinar" o "sopar"). En A1 les reconeisheràs mès que non pas les conjugaràs — ara per ara, n'i a pro damb saber qu'existissen.
 
-## Hami e set
+## Hame e set
 
-Entà díder qu'as hami o set en basc, çò de mès simple ei d'emplegar eth vèrb **izan** ("èster"), non pas "auer" (tanben enteneràs *gosea dut*, "è hami"):
+Entà díder qu'as hame o set en basc, çò de mès simple ei d'emplegar eth vèrb **izan** ("èster"), non pas "auer" (tanben enteneràs *gosea dut*, "è hame"):
 
-- **Gose naiz.** — Èi hami. (literaument: "sò famelic/a")
-- **Egarri naiz.** — Èi set. (literaument: "sò assedat/ada")
-- **Maialen gose da.** — Maialen a hami.
+- **Gose naiz.** — È hame. (literaument: "sò famelic/a")
+- **Egarri naiz.** — È set. (literaument: "sò assedat/ada")
+- **Maialen gose da.** — Maialen a hame.
 - **Gu egarri gara.** — Nosati auem set.
 
-> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hami, era set, eth sòm s'exprimissen soent damb *gose / egarri* + *izan*, coma se fossen un estat der èster. Ac veiràs tanben damb *logura naiz* (èi sòm). Atencion: "èi heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
+> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hame, era set, era sòn s'exprimissen soent damb *gose / egarri* + *izan*, coma se siguessen un estat der èster. Ac veiràs tanben damb *logura naiz* (è sòn). Atencion: "è heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
 
 ## Frases tipiques
 
@@ -132,6 +132,6 @@ Entà díder qu'as hami o set en basc, çò de mès simple ei d'emplegar eth vè
 - *Hamaiketakoa egiten dugu lankideekin.* — Hèm eth *hamaiketako* damb es companhs.
 - *Etxean bazkaltzen dut.* — Dini en casa.
 - *Afari ona prestatu dugu.* — Auem preparat un bon sopar.
-- *Gose naiz, zer dago jateko?* — Èi hami, qué i a entà minjar?
+- *Gose naiz, zer dago jateko?* — È hame, qué i a entà minjar?
 
-> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: esdejoar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 13h-15h, berenar cap as 18h, sopar as 21h o mès tard.
+> **Nòta culturau:** es ores des repaishi en Euskal Herria sòlen èster semblantes ara rèsta dera peninsula: esdejoar lèu, *hamaiketako* cap as onze, *bazkaria* cap as 13h-15h, vrespalh cap as 18h, sopar as 21h o mès tard.

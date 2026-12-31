@@ -64,7 +64,7 @@ exercises:
 | *Ni Maialen naiz.* | 我是 Maialen。 |
 | *Ni Hodei naiz.* | 我是 Hodei。 |
 
-动词 **izan**（“是/在”）会随人称变化。现在只需记住这三种形式：
+动词 **izan**（“是”）会随人称变化。现在只需记住这三种形式：
 
 - *Ni* + **naiz** → 我是
 - *Zu* + **zara** → 你是

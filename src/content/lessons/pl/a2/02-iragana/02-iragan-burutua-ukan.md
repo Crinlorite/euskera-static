@@ -92,7 +92,7 @@ exercises:
     es: Co powiedziałeś/aś?
 ---
 
-Ta lekcja rozszerza czas przeszły o czasowniki **NOR-NORK** (przechodnie: ja go, ty go, on/ona go). Jest to podstawa do opowiadania o wszystkich czynnościach, które mają dopełnienie: *jadłem/am, widziałem/am, zrobiłem/am, powiedziałem/am, kupiłem/am, zadzwoniłem/am...*
+Ta lekcja rozszerza czas przeszły o czasowniki **NOR-NORK** (przechodnie: ja go, ty go, on/ona go). Jest to podstawa do opowiadania o wszystkich czynnościach, które mają dopełnienie: *zjadłem/am, zobaczyłem/am, zrobiłem/am, powiedziałem/am, kupiłem/am, zadzwoniłem/am...*
 
 ## Formuła
 
@@ -183,7 +183,7 @@ Dwa bardzo częste czasowniki zachowują formę **syntetyczną** w czasie przesz
 
 > Gdy dopełnienie zdania przeczącego jest nieokreślone, często występuje w partytywie (**-ik** po spółgłosce, **-rik** po samogłosce): *filmik*, *ogirik*. *Ezer* („nic”) nie dostaje przyrostka: to osobny zaimek przeczeń i pytań. To ten sam partytyw, który poznałeś/aś na poziomie A1.
 
-## Mini-opowiadanie
+## Miniopowiadanie
 
 > *Joan den larunbatean Olatz eta Lander itsasora **joan ziren** (NOR). Hondartzan egun osoa **eman zuten**: igeri **egin zuten**, eguzkitan etzanda **egon ziren** eta liburu bat **irakurri zuten**. Iluntzean afari bat **prestatu zuten** eta lagunekin **afaldu zuten**.*
 

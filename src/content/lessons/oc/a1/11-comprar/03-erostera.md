@@ -106,7 +106,7 @@ exercises:
   - { eu: 'Zenbat da dena?', es: 'Quant ei tot?' }
 ---
 
-Aguesta leccion ensenhe es frases que se repetissen un còp e un aute ena botiga. Damb quate o cinc formules pòs resòlver quasi quina situacion que sia.
+Aguesta leçon ensenhe es frases que se repetissen un còp e un aute ena botiga. Damb quate o cinc formules pòs resòlver quasi quina situacion que sigue.
 
 ## Eth rituau deth torn
 
@@ -114,22 +114,22 @@ Enes botigues petites i a torn. Era formula basica en entrar ei:
 
 - **Azkena, mesedez?** — Eth darrèr, se vos platz?
 
-Quan arribe eth ton torn te diràn:
+Quan arribe eth tòn torn te diràn:
 
 - **Zer nahi duzu?** — Qué vòs?
 - **Esan!** — Di'm!
 
 ## Demanar çò que vòs
 
-Tres manères frequentes, dera mès colloquiau ara mès cortesa:
+Tres manères freqüentes, dera mès colloquiau ara mès cortesa:
 
 | Basc | Aranés | Ton |
 |---|---|---|
-| **Eman kilo bat sagar, mesedez.** | Da'm un quilò de pomes, se vos platz. | dirècte, neutre |
+| **Eman kilo bat sagar, mesedez.** | Da'm un quilò de pomes, se te platz. | dirècte, neutre |
 | **Jarriko al didazu kilo bat sagar?** | Me'n botatz un quilò de pomes? | cortés (futur + cortesia) |
 | **Hartuko dut kilo bat sagar.** | M'emportarè un quilò de pomes. | confirmant era causida |
 
-> *-Ko / -go* ei era marca deth futur: *jarri → jarriko*, *hartu → hartuko*. S'emplega fòrça entà suavizar es demanes.
+> *-Ko / -go* ei era marca deth futur: *jarri → jarriko*, *hartu → hartuko*. S'emplegue fòrça entà suavizar es demanes.
 
 ## Es qüestions deth venedor
 
@@ -149,4 +149,4 @@ E entà acabar:
 - **Eskerrik asko! Agur!** — Mercés! Adiu!
 - **Zuri! Agur!** — A tu! Adiu! (responsa deth venedor)
 
-> **Nòta culturau:** *Tori* ei un mot corteret que s'emplega fòrça en passar quauquarren de man en man: sòs, ua bossa, ua clau. Ei plan util d'apréner-lo lèu.
+> **Nòta culturau:** *Tori* ei un mot cuertet que s'emplegue fòrça en passar quauquarren de man en man: sòs, ua bossa, ua clau. Ei plan util d'apréner-lo lèu.

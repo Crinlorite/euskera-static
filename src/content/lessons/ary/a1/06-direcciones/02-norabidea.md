@@ -146,7 +146,7 @@ exercises:
 | *semaforoa* | الضو الأحمر |
 | *bidegurutzea* | الكروازما، ملتقى الطرق |
 | *zebra-bidea* | ممر الراجلين |
-| *biribilgunea* | rotonda (الرومبوان) |
+| *biribilgunea* | الرومبوان |
 | *aldapa* | العقبة |
 | *eskailerak* | الدروج |
 | *zubia* | القنطرة |

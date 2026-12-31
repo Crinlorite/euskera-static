@@ -110,7 +110,7 @@ De l'A1 conoixes *gustatzen zait* con cosas (*kafea gustatzen zait*). Pa que te 
 | Nos cuaca viachar | *Bidaiatzea gustatzen zaigu* |
 | No me cuaca brenca matinar | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambia o "qué".
+Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambea o "qué".
 
 ## O catalogo d'aficions
 
@@ -143,7 +143,7 @@ Tot o NOR-NORI que ya sabes (*zait, zaio, zaigu…*) sigue manando; nomás cambi
 | **-tzen dakit** | *Margotzen dakit* | en sé (habilidat) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | lo soi fendo (agora) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punto, pero me cuacaría aprender. (Ixe *gustatuko litzaidake* elegant lo dominarás en B1 — te lo deixamos aquí d'aperitivo.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — No sé fer punto, pero me cuacaría aprender. (Ixe *gustatuko litzaidake* elegant lo dominarás en B1 — te lo dixamos aquí d'aperitivo.)
 
 ## Dialogo
 

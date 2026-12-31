@@ -131,9 +131,9 @@ Podobnie jak w czasie teraźniejszym, w przeszłym zachowujesz rozróżnienie mi
 - **Cecha / tożsamość** → *izan*: *Egoitz medikua zen* (Egoitz był lekarzem).
 - **Stan przejściowy / lokalizacja** → *egon*: *Egoitz pozik zegoen* (Egoitz był zadowolony) / *Egoitz Bilbon zegoen* (Egoitz był w Bilbao).
 
-## Określniki czasu przeszłego dokonanego
+## Określenia czasu przeszłego dokonanego
 
-Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używa się określników czasu:
+Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używa się określeń czasu:
 
 | Polski | Baskijski |
 |---|---|

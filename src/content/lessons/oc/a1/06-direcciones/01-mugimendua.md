@@ -113,7 +113,7 @@ exercises:
     es: baishar
 ---
 
-Tres vèrbs basics apareisheràn tostemp: **joan** (anar), **etorri** (vier) e **ibili** (caminar, "mòuer-se d'un costat a un aute"). Es tres an formes **sintetiques** (sense auxiliar) que s'utilizen fòrça en present — e conven apréner-les coma un blòc.
+Tres vèrbs basics apareisheràn tostemp: **joan** (anar), **etorri** (vier) e **ibili** (caminar, "botjar-se d'un costat a un aute"). Es tres an formes **sintetiques** (sense auxiliar) que s'utilizen fòrça en present — e conven apréner-les coma un blòc.
 
 ## Joan — anar
 
@@ -122,11 +122,11 @@ Tres vèrbs basics apareisheràn tostemp: **joan** (anar), **etorri** (vier) e *
 | ni | **noa** | vau |
 | zu | **zoaz** | vas |
 | hura | **doa** | va |
-| gu | **goaz** | anam |
-| zuek | **zoazte** | anatz |
+| gu | **goaz** | vam |
+| zuek | **zoazte** | vatz |
 | haiek | **doaz** | van |
 
-> Era qüestion clau: ***Nora zoaz?*** — On vas? La trabalharam ena leccion 03.
+> Era qüestion clau: ***Nora zoaz?*** — On vas? La trabalharam ena leçon 03.
 
 ## Etorri — vier
 
@@ -135,38 +135,38 @@ Tres vèrbs basics apareisheràn tostemp: **joan** (anar), **etorri** (vier) e *
 | ni | **nator** | vengui |
 | zu | **zatoz** | vies |
 | hura | **dator** | ven |
-| gu | **gatoz** | venim |
-| zuek | **zatozte** | venitz |
+| gu | **gatoz** | viem |
+| zuek | **zatozte** | vietz |
 | haiek | **datoz** | vien |
 
-> Era qüestion clau: ***Nondik zatoz?*** — D'on vies? La trabalharam ena leccion 04.
+> Era qüestion clau: ***Nondik zatoz?*** — D'on vies? La trabalharam ena leçon 04.
 
-## Ibili — caminar, mòuer-se
+## Ibili — caminar, botjar-se
 
 | Persona | Forma | Aranés |
 |---|---|---|
-| ni | **nabil** | camini, vau en tot mòuer-me |
+| ni | **nabil** | camini, vau en tot botjar-me |
 | zu | **zabiltza** | camines |
-| hura | **dabil** | camina |
+| hura | **dabil** | camine |
 | gu | **gabiltza** | caminam |
 | zuek | **zabiltzate** | caminatz |
 | haiek | **dabiltza** | caminen |
 
-> *Ibili* servís tanben entà demandar "qué hès": **Zer zabiltza?** — Com vas? / Qué hès? Ei fòrça frequent coma salutacion entre persones que se coneishen.
+> *Ibili* servís tanben entà demanar "qué hès": **Zer zabiltza?** — Com vas? / Qué hès? Ei fòrça freqüent coma salutacion entre persones que se coneishen.
 
 ## Auti vèrbs de movement utils
 
 | Basc | Aranés | Exemple |
 |---|---|---|
-| *sartu* | entrar | *Tabernan sartu naiz.* — È entrat ena tavèrna. |
-| *irten* | sortir | *Etxetik irten naiz.* — È sortit de casa. |
+| *sartu* | entrar | *Tabernan sartu naiz.* — È entrat en bar. |
+| *irten* | gésser | *Etxetik irten naiz.* — È gessut de casa. |
 | *igo* | pujar | *Eskailerak igo ditut.* — È pujat es escalèrs. |
 | *jaitsi* | baishar | *Aldapa jaitsi dut.* — È baishat era còsta. |
-| *iritsi / heldu* | arribar | *Iruñera iritsi naiz.* — È arribat a Pamplona. |
+| *iritsi / heldu* | arribar | *Iruñera iritsi naiz.* — È arribat a Pampalona. |
 
 ## Perqué son importantes es formes sintetiques
 
-En basc, era majoria des vèrbs se conjuguen damb un **auxiliar**: *jan dut* (è manjat), *ikusi dut* (è vist). Mès uns pòqui vèrbs fòrça frequenti — entre eri **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — an ua conjugacion pròpria "compacta" (*sintetica*) que s'utilize en present. Coma apareishen tant, ei mès facil memorizar es sies formes que non pas hèr mil viatges.
+En basc, era majoria des vèrbs se conjuguen damb un **auxiliar**: *jan dut* (è minjat), *ikusi dut* (è vist). Mès uns pòqui vèrbs fòrça freqüenti — entre eri **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — an ua conjugason pròpria "compacta" (*sintetica*) que s'utilize en present. Coma apareishen tant, ei mès facil memorizar es sies formes que non pas hèr mil viatges.
 
 ## Mini-conversacion
 
@@ -178,6 +178,6 @@ En basc, era majoria des vèrbs se conjuguen damb un **auxiliar**: *jan dut* (è
 >
 > — *Eta Lide? Zer **dabil**?* — E Lide? Qué hè?
 >
-> — *Enkargutan **dabil**, batetik bestera.* — Va a hèr encàrrecs, d'un costat a un aute.
+> — *Enkargutan **dabil**, batetik bestera.* — Va a hèr encomanes, d'un costat a un aute.
 
-> **Nòta:** es formes sintetiques son ua pèça centrau de A1. Memoriza-les en blòcs de 2 (ni/zu) o de 3 (gu/zuek/haiek) en tot cantar, escríuer, repetir. Era inversion vierà sola damb era practica.
+> **Nòta:** es formes sintetiques son ua pèça centrau d'A1. Memoriza-les en blòcs de 2 (ni/zu) o de 3 (gu/zuek/haiek) en tot cantar, escríuer, repetir. Era inversion vierà sola damb era practica.

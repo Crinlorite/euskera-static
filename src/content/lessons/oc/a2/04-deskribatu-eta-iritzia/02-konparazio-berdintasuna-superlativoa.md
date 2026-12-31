@@ -84,7 +84,7 @@ exercises:
     es: çò que mès me shauta
 ---
 
-En aguesta leccion complètes era familha des comparasons damb dues pèces:
+En aguesta leçon complètes era familha des comparasons damb dues pèces:
 
 1. **Egalitat** ("tan... coma", "tant coma"): *bezain*, *adina*, *beste*.
 2. **Superlatiu** ("eth mès..."): *-en + a*.
@@ -102,7 +102,7 @@ Entà "tan... coma" damb adjectiu o advèrbi:
 | Tan bon coma sòn pair | *Aita **bezain** ona* |
 | Non tan rapid coma credia | *Uste nuen **bezain** azkarra ez da* |
 
-> Frasa completa: *Lander **zu bezain altua** da.* — Lander ei tan naut coma tu.
+> Frasa complèta: *Lander **zu bezain altua** da.* — Lander ei tan naut coma tu.
 
 ## Egalitat de quantitat: *adina / beste*
 
@@ -114,7 +114,7 @@ Entà "tant coma" damb substantiu o quantitat:
 | Tant de sòs coma jo | *Nik **adina** diru* |
 | Tanti ans coma Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Èi tanti ans coma tu.
+> *Zuk adina urte ditut.* — È tanti ans coma tu.
 >
 > *Garazik nik beste irakurtzen du.* — Garazi lieg tant coma jo.
 
@@ -129,7 +129,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 | Coma tu | *Zu **bezala*** / *Zure **moduan*** |
 | Hèi coma tu | *Zuk egin duzun **moduan** egiten dut* |
 | Ua casa coma era tua | *Zurea **bezalako** etxea* |
-| Parle coma sa maire | *Amaren **moduan** hitz egiten du* |
+| Parle coma sa mair | *Amaren **moduan** hitz egiten du* |
 
 > Compara:
 >
@@ -164,20 +164,20 @@ Quan indiques **en quin grop**, utilizes eth cas locatiu o eth genitiu:
 |---|---|
 | Eth mès naut dera classa | *Klaseko **altuena*** |
 | Era mès rapida deth mon | *Munduko **azkarrena*** |
-| Eth melhor de toti | *Denetan **onena*** / *Guztietan **onena*** |
-| Eth pièger des dies | *Egunetan **txarrena*** |
+| Eth milhor de toti | *Denetan **onena*** / *Guztietan **onena*** |
+| Eth pitjor des dies | *Egunetan **txarrena*** |
 
 > *Klaseko ikasle **azkarrena** da.* — Ei er alumne mès rapid dera classa.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Era montanha mès nauta d'Euskal Herria ei Hiru Erregeen Mahaia (era Taula des Tres Rèis).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Era montanha mès nauta d'Euskal Herria ei Hiru Erregeen Mahaia (era Taula des Tres Reis).
 
 ## *Gehien / gutxien* — eth que mès / eth que mens
 
-Equivalents superlatius de quantitat o frequéncia:
+Equivalents superlatius de quantitat o freqüéncia:
 
 | Aranés | Basc |
 |---|---|
-| Çò que mès me shauta | *Gehien gustatzen zaidana* |
+| Çò que mès me shaute | *Gehien gustatzen zaidana* |
 | Çò que mens hèi | *Gutxien egiten dudana* |
 | Qui mès estudie | *Gehien ikasten duena* |
 
@@ -185,7 +185,7 @@ Equivalents superlatius de quantitat o frequéncia:
 
 Frases tipiques:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (era Taula des Tres Rèis) ei era montanha mès nauta d'Euskal Herria.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (era Taula des Tres Reis) ei era montanha mès nauta d'Euskal Herria.
 - *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ei era accion mès grana en favor deth basc.
 - *Sanferminak festa famatuenak dira.* — San Fermin ei era hèsta mès famosa.
 
@@ -207,4 +207,4 @@ Frases tipiques:
 >
 > *— Plaza Berrian. Han pintxoak **garestienak** dira, baina **goxoenak** ere bai. Donostiakoak ere ez dira **gutxiago**: ia **maila berekoak** dira.*
 
-> **Nòta culturau:** en debats tipics d'*Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ei un classic de discussion amable. Era realitat: cada zòna defend es sòns, e toti son bonissimi.
+> **Nòta culturau:** en debats tipics d'*Euskal Herria*, *Donostiako pintxoak Bilbokoak baino hobeak dira* ei un classic de discussion amabla. Era realitat: cada zòna defend es sòns, e toti son bonissimi.

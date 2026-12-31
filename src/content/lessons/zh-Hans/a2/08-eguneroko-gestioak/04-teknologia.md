@@ -104,7 +104,7 @@ exercises:
 | 平板电脑 | *tableta* |
 | 屏幕 | *pantaila* |
 | 键盘 | *teklatua* |
-| 鼠标 | *sagua* (对，就是那种动物！) |
+| 鼠标 | *sagua* (对，就是“老鼠”！) |
 | 耳机 | *entzungailuak* |
 
 ## 网络和账户

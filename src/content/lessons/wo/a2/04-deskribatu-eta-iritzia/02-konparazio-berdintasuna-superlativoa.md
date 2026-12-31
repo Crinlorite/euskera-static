@@ -84,7 +84,7 @@ exercises:
     es: li ma gën a neex
 ---
 
-Ci njàng bii, nga mottali njabootu méngale yi ak ñaari cér:
+Ci njàng bii, nga mottali njabootu méngale yi ak ñaari cër:
 
 1. **Yam** ("ni…", "lu tollu ni"): *bezain*, *adina*, *beste*.
 2. **Superlatif** (superlatif) ("bi gën a…"): *-en + a*.

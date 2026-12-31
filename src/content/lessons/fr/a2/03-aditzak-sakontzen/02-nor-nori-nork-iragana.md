@@ -92,7 +92,7 @@ Par rapport au présent, ce qui change c'est :
 
 ## Les formes les plus utiles pour le niveau A2
 
-Tableau du passé, NOR singulier ("le/la") :
+Tableau du passé, NOR singulier (« le/la ») :
 
 | NORI ↓ / NORK → | nik | zuk | hark | guk | zuek | haiek |
 |---|---|---|---|---|---|---|

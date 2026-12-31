@@ -127,8 +127,8 @@ Tà NOR **plurau**:
 |---|---|---|
 | *gustatu* | agradar | *Filmak gustatzen zaizkit* (m'agraden es pellicules) |
 | *iruditu* | semblar | *Ondo iruditzen zait* (me semble ben) |
-| *ahaztu* | desbrembar-se | *Ahaztu zait izena* (m'èi desbrembat eth nòm) |
-| *erori* | càder | *Erori zaizu boligrafoa* (t'a cadut eth boligraf) |
+| *ahaztu* | desbrembar-se | *Ahaztu zait izena* (m'è desbrembat eth nòm) |
+| *erori* | quèir | *Erori zaizu boligrafoa* (t'a queigut eth boligraf) |
 | *gertatu* | succedir-li | *Zer gertatu zaizu?* (qué t'a passat?) |
 | *interesatu* | interessar | *Politika interesatzen zait* (m'interèsse era politica) |
 | *axola izan* | importar | *Ez zait axola* (non m'impòrte) |
@@ -142,18 +142,18 @@ Tà NOR **plurau**:
 | M'agrade eth cinèma | *Niri zinea **gustatzen zait*** | NORI + NOR sing + zait |
 | M'agraden es pellicules | *Niri filmak **gustatzen zaizkit*** | NORI + NOR pl + zaizkit |
 | Te semble ben | *Zuri ondo **iruditzen zaizu*** | NORI + *ondo* + zaizu |
-| Li a cadut un libre | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
-| M'èi desbrembat es claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
+| Li a queigut un libre | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
+| M'è desbrembat es claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Truc:** era persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) e sòle aparéisher ath començament. Era causa ei eth subjècte gramaticau, e eth vèrb concòrde damb eth.
+> **Truc:** era persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) e sòl aparéisher ath començament. Era causa ei eth subjècte gramaticau, e eth vèrb concòrde damb eth.
 
 ## *Gustatzen zait* en passat — *gustatu zitzaidan*
 
-Tà parlar de gosts en passat:
+Tà parlar de gusti en passat:
 
-> *Filma asko **gustatu zitzaidan**.* — Era pellicula me gradèc fòrça.
+> *Filma asko **gustatu zitzaidan**.* — Era pellicula m'agradèc fòrça.
 >
-> *Ez zitzaion gustatu opari hori.* — Non li gradèc aguest present.
+> *Ez zitzaion gustatu opari hori.* — Non li agradèc aqueth present.
 
 > Atencion: *gustatu zitzaidan* (= m'agradèc, accion acabada) vs *gustatzen zitzaidan* (= m'agradaue, abitud).
 
@@ -169,12 +169,12 @@ Ua des formules mès utiles tà A2:
 | Me semble estranh | *Bitxia iruditzen zait* |
 | Me semble que òc | *Baietz iruditzen zait* |
 
-## *Ahaztu zait* — m'èi desbrembat
+## *Ahaztu zait* — m'è desbrembat
 
 | Aranés | Basc |
 |---|---|
-| M'èi desbrembat | *Ahaztu zait* |
-| M'èi desbrembat es claus | *Giltzak ahaztu zaizkit* |
+| M'è desbrembat | *Ahaztu zait* |
+| M'è desbrembat es claus | *Giltzak ahaztu zaizkit* |
 | S'ac desbrembe tot | *Dena ahazten zaio* |
 | Non ac desbrembes! | *Ez ahaztu!* |
 
@@ -188,10 +188,10 @@ Ua des formules mès utiles tà A2:
 >
 > *— Bai, izenak ez **zaizkit gogoratzen**, baina arraina zen, ziur.*
 
-## Trampes frecuentes
+## Trampes freqüentes
 
 1. **Eth subjècte ergatiu NON existís ací.** Non digues *\*Nik gustatzen dut* (ei un error fòrça comun): ei *Niri gustatzen zait*. Era persona non ei era que hè era accion.
-2. **Concordància NOR.** Se era causa ei plurau, er auxiliar ei plurau: *zaizkit, zaizkio, zaizkigu...*
-3. **Existís ath delà un tractament de confiança, eth *hitanoa* o *hika***, damb formes pròpries (*zait* → *zaidak / zaidan*, segontes se parle a un òme o a ua hemna). Tanben ei *batua*, mès sonque s'emplegue entre gent fòrça pròcha; en A2 baste saber qu'existís e emplegar es formes dera taula.
+2. **Concordança NOR.** Se era causa ei plurau, er auxiliar ei plurau: *zaizkit, zaizkio, zaizkigu...*
+3. **Existís ath delà un tractament de confiança, eth *hitanoa* o *hika***, damb formes pròpries (*zait* → *zaidak / zaidan*, segontes se parle a un òme o a ua hemna). Tanben ei *batua*, mès sonque s'emplegue entre gent fòrça propdana; en A2 baste saber qu'existís e emplegar es formes dera taula.
 
 > **Nòta culturau:** es parlants de basc sòlen abusar (damb afècte) de *iruditzen zait* tà opinar damb ua cèrta prudéncia: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ei era version basca deth "me semble que..." matisat.

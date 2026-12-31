@@ -68,6 +68,6 @@ exercises:
 
 ## Полезные фразы
 
-- *Nire aitona Ekaitz da.* — Мой дедушка — Ekaitz.
+- *Nire aitona Ekaitz da.* — Мой дедушка — Экайц.
 - *Amona oso atsegina da.* — Бабушка очень добрая.
 - *Bi biloba ditu.* — У него/неё двое внуков.

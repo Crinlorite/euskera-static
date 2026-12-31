@@ -143,7 +143,7 @@ exercises:
 
 ## Ключови изрази за координиране на седмицата
 
-- **Libre zaude X-(e)an?** — Свободен ли си в X?
+- **Libre zaude X-(e)an?** — Свободен/свободна ли си в X?
 - **Hamarretan ondo?** — В десет добре ли е?
 - **Beste egun batean izan beharko du.** — Ще трябва да е друг ден.
 - **Konforme, X-(e)an geratuko gara.** — Добре, ще се видим в X.

@@ -70,7 +70,7 @@ exercises:
 
 En basque standard (*euskara batua*), il y a sept pronoms personnels :
 
-| Pronom | Qui | Verbe "izan" (NOR) |
+| Pronom | Qui | Verbe « izan » (NOR) |
 |---|---|---|
 | **ni** | je | naiz |
 | **hi** | tu (informel/proche) | haiz |
@@ -84,7 +84,7 @@ En basque standard (*euskara batua*), il y a sept pronoms personnels :
 
 ## Hi vs zu (important)
 
-En basque, il y a deux formes pour "tu" :
+En basque, il y a deux formes pour « tu » :
 
 - **zu** → tu standard. C'est ce qu'on utilise en classe, avec des inconnus, des collègues, avec tout le monde dans un registre neutre. **En A1, utilise toujours `zu`.**
 - **hi** → tu intime (*hitano*). Uniquement entre amis proches, en famille, ou dans certains villages comme registre habituel. Il a sa propre conjugaison (`haiz`, `duk`/`dun` avec une marque de genre pour l'interlocuteur). Nous ne l'étudions pas en A1.

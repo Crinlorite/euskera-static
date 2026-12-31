@@ -171,4 +171,4 @@ Un modo molto naturale per presentare qualcuno è elencare 3-4 tratti di seguito
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Mia madre è molto carina e amabile. È tranquilla, ma mio padre è nervoso. Mio fratello è un po' birichino, ma io sono una persona seria!
+> Mia madre è molto carina e amabile. È tranquilla, ma mio padre è nervoso. Mio fratello è un po' birichino, ma io sono una persona perbene!

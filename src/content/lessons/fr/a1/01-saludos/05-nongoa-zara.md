@@ -81,7 +81,7 @@ Cette leçon aborde deux questions que l'on confond souvent : **d'où viens-tu**
 
 ## Origine : Nongoa zara? → ...koa naiz
 
-Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suffixe **`-ko`** (avec l'article : `-koa`):
+Pour l'origine, on utilise **Nongoa zara?** et on répond avec le lieu + le suffixe **`-ko`** (avec l'article : `-koa`) :
 
 | Lieu | Provenance |
 |---|---|

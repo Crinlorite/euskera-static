@@ -116,9 +116,9 @@ exercises:
 两点说明：
 
 1. **在肯定句中，位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。在否定句中，它紧跟在 *ez* 之后：*ez ohi naiz joan* = *ez naiz joan ohi*（我通常不去）。
-2. 当**助动词为过去时**时，就得到“过去常常”的意思：*joan ohi nintzen* (过去常常去)。它和你已经学过的未完成时（*joaten nintzen*）非常相似 — *ohi* 更加强调习惯性。
+2. 当**助动词为过去时**时，就得到“过去常常”的意思：*joan ohi nintzen* (过去常常去)。它和你已经学过的未完成过去时（*joaten nintzen*）非常相似 — *ohi* 更加强调习惯性。
 
-> **不用 "ohi" 可以吗？** 现在习惯时（*joaten naiz*）本身就表达习惯。*Ohi* 是一种更优雅的强调方式，常见于书面语和考试中。当你想让表达听起来更地道时，可以使用它：*Igandeetan hondartzara joan ohi gara.*
+> **不用 "ohi" 可以吗？** 现在习惯时（*joaten naiz*）本身就表达习惯。*Ohi* 是一种更优雅的强调方式，常见于书面语和考试中。当你想让表达听起来更文雅时，可以使用它：*Igandeetan hondartzara joan ohi gara.*
 
 ## 与习惯搭配的副词
 
@@ -137,8 +137,8 @@ exercises:
 | 概念 | 巴斯克语 | 时态 |
 |---|---|---|
 | 我去（习惯） | *joaten naiz* / *joan ohi naiz* | 现在习惯时 |
-| 我正在去 | *joaten ari naiz* | 现在进行时 |
-| 我（今天）去过了 | *joan naiz* | 最近过去时 |
+| 我正在去的路上 | *joaten ari naiz* | 现在进行时 |
+| 我（今天）去了 | *joan naiz* | 最近过去时 |
 | 我（某天）去了 | *joan nintzen* | 简单过去时 |
 | 我过去常去 / 过去常常去 | *joaten nintzen* / *joan ohi nintzen* | 过去习惯时 |
 | 我将要去 | ***joango naiz*** | **将来时** |
