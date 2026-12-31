@@ -183,7 +183,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     'ach.volume-50.d': 'Completa 50 lecciones. Vaya ritmo.',
     'ach.volume-a1-complete.t': 'A1 completo',
     'ach.volume-a1-complete.d': 'Completa todas las lecciones del nivel A1.',
-    'ach.curiosity-about.t': 'Vista al taller',
+    'ach.curiosity-about.t': 'Visita al taller',
     'ach.curiosity-about.d': 'Visita la página "Sobre el proyecto".',
     'ach.curiosity-language.t': 'Multilingüe en potencia',
     'ach.curiosity-language.d': 'Abre el selector de idioma.',
@@ -326,7 +326,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     'fb.again': 'Enviar otro',
     'fb.ok.sub': 'Tu ticket queda registrado.',
     'fb.ok.id': 'Identificador del ticket',
-    'sim.loading': 'Preparando el simulakro…',
+    'sim.loading': 'Preparando el simulacro…',
     'sim.seed': 'cada semilla es un examen distinto. Guarda la URL para repetir (o retar a alguien con) exactamente este.',
     'sim.tbl.what': 'Qué hay',
     'sim.tbl.points': 'Puntos',
@@ -470,7 +470,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     'exercise.flash.learning': 'Lo aprendo',
     'exercise.flash.known': 'Lo sabía',
     'exercise.flash.round': 'Ronda terminada: sabías {0} de {1}.',
-    'sources.statement': 'El currículum sigue los estándares CEFR oficiales para los niveles A1-C2 del euskera. Las explicaciones, ejemplos y ejercicios son material original. Vocabulario y reglas gramaticales son hechos lingüísticos de dominio público.',
+    'sources.statement': 'El currículum sigue los estándares oficiales del MCER para los niveles A1-C2 del euskera. Las explicaciones, ejemplos y ejercicios son material original. Vocabulario y reglas gramaticales son hechos lingüísticos de dominio público.',
   },
   // Peninsulares (planned, sin traducciones aún)
   'ca': {
