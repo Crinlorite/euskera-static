@@ -3,7 +3,7 @@ import Euskera from '../../../components/ui/Euskera.astro';
 import Buscador from '../../../components/ui/Buscador.svelte';
 import RootLayout from '../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../../i18n/config';
-import { t } from '../../../i18n/ui';
+import { t, tp } from '../../../i18n/ui';
 import { ajusta, minimoDescripcion } from '../../../lib/seo-texto.mjs';
 import { temasDe, entradasDe, slugTema, LOCALE_ENTRADAS } from '../../../lib/hiztegia';
 
@@ -27,7 +27,7 @@ for (const e of entradas) {
 const letras = [...porLetra.keys()].sort();
 
 const descripcion = ajusta(
-  `${t(locale, 'hiz.sub')}: ${totalPalabras} ${t(locale, 'hiz.words')}, ${temas.length} ${t(locale, 'hiz.themes').toLowerCase()}.`,
+  `${t(locale, 'hiz.sub')}: ${totalPalabras} ${tp(locale, 'hiz.words', totalPalabras)}, ${temas.length} ${tp(locale, 'hiz.themes', temas.length).toLowerCase()}.`,
   t(locale, 'site.description'), minimoDescripcion(locale),
 );
 ---
@@ -41,7 +41,7 @@ const descripcion = ajusta(
       <h1 class="display">{t(locale, 'hiz.title')}</h1>
       <p class="hiz-sub">{t(locale, 'hiz.sub')}</p>
       <p class="hiz-lead">{t(locale, 'hiz.lead')}</p>
-      <p class="hiz-meta">{totalPalabras} {t(locale, 'hiz.words')} · {temas.length} {t(locale, 'hiz.themes').toLowerCase()}</p>
+      <p class="hiz-meta">{totalPalabras} {tp(locale, 'hiz.words', totalPalabras)} · {temas.length} {tp(locale, 'hiz.themes', temas.length).toLowerCase()}</p>
     </header>
 
     {locale === LOCALE_ENTRADAS && <Buscador client:load fuente={`/${locale}/hiztegia/buscador.json`} />}
@@ -54,7 +54,7 @@ const descripcion = ajusta(
             <a class="tema-card" href={`/${locale}/hiztegia/gaiak/${slugTema(tema.unidad)}/`}>
               <span class="tema-nivel">{tema.unidad.split('/')[0].toUpperCase()}</span>
               <span class="tema-titulo"><Euskera locale={locale}>{tema.titulo}</Euskera></span>
-              <span class="tema-n">{tema.palabras.length} {t(locale, 'hiz.words')}</span>
+              <span class="tema-n">{tema.palabras.length} {tp(locale, 'hiz.words', tema.palabras.length)}</span>
             </a>
           </li>
         ))}

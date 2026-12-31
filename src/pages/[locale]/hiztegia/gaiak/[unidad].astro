@@ -2,7 +2,7 @@
 import Euskera from '../../../../components/ui/Euskera.astro';
 import RootLayout from '../../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, LANGUAGES, type LocaleCode } from '../../../../i18n/config';
-import { t } from '../../../../i18n/ui';
+import { t, tp } from '../../../../i18n/ui';
 import { ajusta, minimoDescripcion } from '../../../../lib/seo-texto.mjs';
 import { temasDe, slugTema, LOCALE_ENTRADAS, type Tema } from '../../../../lib/hiztegia';
 
@@ -37,7 +37,7 @@ const descripcion = ajusta(
       </p>
       <h1 class="display"><Euskera locale={locale}>{tema.titulo}</Euskera></h1>
       <p class="meta">
-        {tema.palabras.length} {t(locale, 'hiz.words')} ·
+        {tema.palabras.length} {tp(locale, 'hiz.words', tema.palabras.length)} ·
         <a href={`/${locale}/${nivel}/${unidad}/`}>{t(locale, 'hiz.learn')}</a>
       </p>
     </header>

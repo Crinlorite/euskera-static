@@ -334,7 +334,7 @@
     <ActivityGrid {cells} {locale} label={gridLabel} />
     {#if words || hizCount}
       <p class="words">
-        {#if words}<span><strong>{words}</strong> {t(locale, 'progress.words')}</span>{/if}
+        {#if words}<span><strong>{words}</strong> {tp(locale, 'progress.words', words)}</span>{/if}
         {#if hizCount}<a href={hizHref}>{t(locale, 'hiz.title')}: {hizCount}</a>{/if}
       </p>
     {/if}
