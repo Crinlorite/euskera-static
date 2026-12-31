@@ -21,7 +21,7 @@ const privacidadJolas = !hayJolas(locale) ? null : (TEXTOS_JOLAS as Record<strin
 const intro = t(locale, 'priv.intro').replace(/ ?[(（]Google Play[)）]/, '<span class="sin-ios">$&</span>');
 const descripcion = ajusta(sinMarcado(t(locale, 'priv.intro')), t(locale, 'site.tagline'), minimoDescripcion(locale));
 ---
-<RootLayout locale={locale} title={t(locale, 'priv.title')} description={descripcion}>
+<RootLayout locale={locale} title={t(locale, 'priv.title')} description={descripcion} noindex>
   <article class="container prose">
     <h1>{t(locale, 'priv.title')}</h1>
     <p class="updated">{t(locale, 'priv.updated')}</p>

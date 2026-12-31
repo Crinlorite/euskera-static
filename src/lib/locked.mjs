@@ -43,13 +43,13 @@ export function esPersonal(pathname) {
 }
 
 /**
- * Paginas legales que llevan el nombre del titular (los terminos del servicio):
- * se enlazan desde las tiendas y el pie, pero no se ofrecen a los buscadores.
+ * Paginas legales que llevan el nombre del titular (los terminos del servicio y la
+ * politica de privacidad): se enlazan desde las tiendas y el pie, pero no se ofrecen a los buscadores.
  * Llevan prefijo de idioma.
  */
-export const LEGAL_PATHS = ['terminos'];
+export const LEGAL_PATHS = ['terminos', 'privacidad'];
 
-/** ¿Es una pagina legal fuera de buscadores? (/<idioma>/terminos/) */
+/** ¿Es una pagina legal fuera de buscadores? (/<idioma>/terminos/, /<idioma>/privacidad/) */
 export function esLegal(pathname) {
   return LEGAL_PATHS.includes(pathname.replace(/^\/+/, '').split('/')[1]);
 }
