@@ -13,24 +13,24 @@ covers:
 exercises:
 - id: ex-esk-mc1
   type: multiple-choice
-  prompt: '"فالأول، غادي ناخد شلادة" كاتقال…'
+  prompt: '"فالأول، غادي ناخد شلاضة" كتقال…'
   options:
   - 'Hasteko, entsalada hartuko dut'
   - 'Hasteko, entsalada hartu dut'
   - 'Bigarrenerako, entsalada hartu dut'
   - 'Hasteko, entsalada hartuko duzu'
   answer: 0
-  explanation: '*Hasteko* (باش نبداو) + *entsalada hartuko dut* (غادي ناخد شلادة). تركيبة معروفة.'
+  explanation: '*Hasteko* (باش نبداو) + *entsalada hartuko dut* (غادي ناخد شلاضة). تركيبة معروفة.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: "\"بالنسبة ليا، الحوت\" كاتقال…"
+  prompt: '"بالنسبة ليا، الحوت" كتقال…'
   options:
   - 'Niretzat, arraina'
   - 'Zuretzat, arraina'
   - 'Nirekin, arraina'
   - 'Nire arraina da'
   answer: 0
-  explanation: "*Niretzat* — \"ليا / بالنسبة ليا\" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة."
+  explanation: '*Niretzat* — "ليا / بالنسبة ليا" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كتطلبو فطبلة وحدة.'
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: باش تسول اللي معاك "وليك نتا؟" = Eta ___?
@@ -52,28 +52,47 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "شنو بغيتي؟" }
-    - { eu: "Zer hartuko duzu?", es: "شنو غادي تاخد؟" }
-    - { eu: "Hartuko dut...", es: "غادي ناخد..." }
-    - { eu: "Niretzat...", es: "بالنسبة ليا..." }
-    - { eu: "Eta zuretzat?", es: "وليك نتا؟" }
-    - { eu: "Hasteko...", es: "باش نبداو..." }
-    - { eu: "Bigarrenerako...", es: "فالثاني..." }
-    - { eu: "Postrerako...", es: "فالديسير..." }
-    - { eu: "Edateko, ardo beltza", es: "للشرب، شراب حمر" }
-    - { eu: "Nahiago dut...", es: "كانفضل..." }
-    - { eu: "Ez dut nahi", es: "ما بغيتش" }
-    - { eu: "Ez zait gustatzen", es: "ما كايعجبنيش" }
+  - eu: "Zer nahi duzu?"
+    es: "شنو بغيتي؟"
+  - eu: "Zer hartuko duzu?"
+    es: "شنو غادي تاخد؟"
+  - eu: "Hartuko dut..."
+    es: "غادي ناخد..."
+  - eu: "Niretzat..."
+    es: "بالنسبة ليا..."
+  - eu: "Eta zuretzat?"
+    es: "وليك نتا؟"
+  - eu: "Hasteko..."
+    es: "باش نبداو..."
+  - eu: "Bigarrenerako..."
+    es: "فالثاني..."
+  - eu: "Postrerako..."
+    es: "فالديسير..."
+  - eu: "Edateko, ardo beltza"
+    es: "للشرب، شراب حمر"
+  - eu: "Nahiago dut..."
+    es: "كنفضل..."
+  - eu: "Ez dut nahi"
+    es: "ما بغيتش"
+  - eu: "Ez zait gustatzen"
+    es: "ما كيعجبنيش"
 - id: ex-esk-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hasteko, entsalada', es: 'باش نبداو، شلادة' }
-  - { eu: 'Bigarrenerako, legatza', es: 'فالثاني، الميرلا' }
-  - { eu: 'Postrerako, izozkia', es: 'فالديسير، لاكلاص' }
-  - { eu: 'Edateko, ardo zuria', es: 'للشرب، شراب بيض' }
-  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'ليا الميرلا، ونتا؟' }
-  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'ليا الميرلا وليه/ليها اللحم' }
-  - { eu: 'Nahiago dut arraina haragia baino', es: 'كانفضل الحوت على اللحم' }
+  - eu: "Hasteko, entsalada"
+    es: "باش نبداو، شلاضة"
+  - eu: "Bigarrenerako, legatza"
+    es: "فالثاني، الميرلا"
+  - eu: "Postrerako, izozkia"
+    es: "فالديسير، گلاص"
+  - eu: "Edateko, ardo zuria"
+    es: "للشرب، شراب بيض"
+  - eu: "Niretzat legatza, eta zuretzat?"
+    es: "ليا الميرلا، وليك نتا؟"
+  - eu: "Niretzat legatza eta beretzat haragia"
+    es: "ليا الميرلا وليه/ليها اللحم"
+  - eu: "Nahiago dut arraina haragia baino"
+    es: "كنفضل الحوت على اللحم"
 ---
 
 هاد الدرس كيجمع الجمل باش تطلب فالطبلة: ترتب lehen/bigarren/postrea، تقول "بالنسبة ليا" وتبين شنو كتفضل.

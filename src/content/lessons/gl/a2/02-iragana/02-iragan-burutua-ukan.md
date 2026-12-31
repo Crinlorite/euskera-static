@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" significa…'
   options:
-  - Estou lendo o libro
-  - Teño lido o libro
-  - Lin o libro
-  - Vou ler o libro
+  - 'Estou lendo o libro'
+  - 'Hoxe lin o libro'
+  - 'Lin o libro'
+  - 'Vou ler o libro'
   answer: 2
   explanation: '*Nuen* é o pasado de *dut* (eu o). *Irakurri nuen* = "lin" (pasado completo).'
 - id: ex-a2-ir2-mc2
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "eles o" (sing.), pasado. *Zituzten* sería plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Merquei as entradas = Sarrerak erosi ___ .
+  prompt: 'Merquei as entradas (onte) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Como o obxecto é plural (*sarrerak*), o auxiliar vai en plural: *nituen*.'

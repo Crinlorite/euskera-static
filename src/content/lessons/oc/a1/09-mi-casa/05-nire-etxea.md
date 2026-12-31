@@ -28,7 +28,7 @@ exercises:
   type: fill-in-blank
   prompt: "Era mia casa ei luminosa = Nire etxea ___ da."
   answers: ["argitsua", "argia", argiz betea]
-  explanation: "\"Argitsua\" = luminós/a (de \"argi\" = lutz + sufix -tsu d'abondància). Tanben vau \"argia\"."
+  explanation: '"Argitsua" = luminós/a (de "argi" = lutz + sufixe -tsu d''abondància). Tanben vau "argia".'
 - id: ex-09-05-mc2
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" signifique...'
@@ -42,53 +42,53 @@ exercises:
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
-  - eu: argitsua
-    es: luminós/osa
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: petit/a
-  - eu: lasaia
-    es: tranquil/a
-  - eu: berria
-    es: nau/naua
-  - eu: zaharra
-    es: vielh/a
+  - eu: "argitsua"
+    es: "luminós/osa"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "petit/a"
+  - eu: "lasaia"
+    es: "tranquil/tranquilla"
+  - eu: "berria"
+    es: "nau/naua"
+  - eu: "zaharra"
+    es: "vielh/a"
 - id: ex-09-05-fc
   type: flashcards
   cards:
-  - eu: Nolakoa da zure etxea?
-    es: Com ei era tua casa?
-  - eu: argitsua
-    es: luminós/a
-  - eu: iluna
-    es: escur/a
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: petit/a
-  - eu: lasaia
-    es: tranquil/a
-  - eu: zaratatsua
-    es: bruient/a
-  - eu: berria
-    es: nau/a
-  - eu: zaharra
-    es: vielh/a
-  - eu: erosoa
-    es: comòde/a
-  - eu: Non dago zure etxea?
-    es: A on ei era tua casa?
-  - eu: erdigunean
-    es: en centre
-  - eu: auzo lasai batean
-    es: en un quartier tranquil
-  - eu: hirugarren solairuan
-    es: en tresau solèr
-  - eu: Etxeak badu igogailurik?
-    es: Era casa a ascensor?
-  - eu: Norekin bizi zara?
-    es: Damb qui viues?
+  - eu: "Nolakoa da zure etxea?"
+    es: "Com ei era tua casa?"
+  - eu: "argitsua"
+    es: "luminós/a"
+  - eu: "iluna"
+    es: "escur/a"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "petit/a"
+  - eu: "lasaia"
+    es: "tranquil/tranquilla"
+  - eu: "zaratatsua"
+    es: "brusent/a"
+  - eu: "berria"
+    es: "nau/a"
+  - eu: "zaharra"
+    es: "vielh/a"
+  - eu: "erosoa"
+    es: "comòde/a"
+  - eu: "Non dago zure etxea?"
+    es: "A on ei era tua casa?"
+  - eu: "erdigunean"
+    es: "en centre"
+  - eu: "auzo lasai batean"
+    es: "en un barri tranquil"
+  - eu: "hirugarren solairuan"
+    es: "en tresau solèr"
+  - eu: "Etxeak badu igogailurik?"
+    es: "Era casa a ascensor?"
+  - eu: "Norekin bizi zara?"
+    es: "Damb qui viues?"
 ---
 
 Aguesta leçon intègre tot çò deth tèma 9: es abitacions, es mòbles, es prètzhèts e damb qui viues. Er objectiu ei que pogues **descríuer era tua casa** en frases simples, coma se te demanèssen en classa o en ua conversacion informau.

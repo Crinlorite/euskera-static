@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-03-em-mc1
   type: multiple-choice
-  prompt: '"Goizean" bedeutet…'
+  prompt: '„Goizean“ bedeutet…'
   options:
   - in der Nacht
   - am Morgen
   - am Mittag
   - jetzt sofort
   answer: 1
-  explanation: '"Goiz" = Morgen; mit dem Lokativ "-ean": „am Morgen“.'
+  explanation: '„Goiz“ = Morgen; mit dem Lokativ „-ean“: „am Morgen“.'
 - id: ex-03-em-mc2
   type: multiple-choice
   prompt: Du möchtest „acht Uhr morgens“ sagen. Wie sagst du das?
@@ -42,7 +42,7 @@ exercises:
   - arratsaldeetan
   - arrastian
   - arrastirian
-  explanation: '"Arratsalde" = Nachmittag; mit dem Lokativ "-(e)an": *arratsaldean* (am Nachmittag).'
+  explanation: '„Arratsalde“ = Nachmittag; mit dem Lokativ „-(e)an“: *arratsaldean* (am Nachmittag).'
 - id: ex-03-em-fb2
   type: fill-in-blank
   prompt: In der Nacht = ___ (ergänze das ganze Wort).
@@ -53,61 +53,61 @@ exercises:
   - gauaz
   - gauetan
   - arratsean
-  explanation: '"Gau" = Nacht; mit dem Lokativ "-ean": *gauean*.'
+  explanation: '„Gau“ = Nacht; mit dem Lokativ „-ean“: *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: am Morgen
-  - eu: eguerdian
-    es: am Mittag
-  - eu: arratsaldean
-    es: am Nachmittag
-  - eu: iluntzean
-    es: in der Abenddämmerung
-  - eu: gauean
-    es: in der Nacht
-  - eu: gaur
-    es: heute
-  - eu: bihar
-    es: morgen (nächster Tag)
-  - eu: atzo
-    es: gestern
+  - eu: "goizean"
+    es: "am Morgen"
+  - eu: "eguerdian"
+    es: "am Mittag"
+  - eu: "arratsaldean"
+    es: "am Nachmittag"
+  - eu: "iluntzean"
+    es: "in der Abenddämmerung"
+  - eu: "gauean"
+    es: "am Abend / in der Nacht"
+  - eu: "gaur"
+    es: "heute"
+  - eu: "bihar"
+    es: "morgen (nächster Tag)"
+  - eu: "atzo"
+    es: "gestern"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: der Morgen
-  - eu: eguerdia
-    es: der Mittag
-  - eu: arratsaldea
-    es: der Nachmittag
-  - eu: iluntzea
-    es: die Abenddämmerung
-  - eu: gaua
-    es: die Nacht
-  - eu: goizean
-    es: am Morgen
-  - eu: eguerdian
-    es: am Mittag
-  - eu: arratsaldean
-    es: am Nachmittag
-  - eu: iluntzean
-    es: in der Abenddämmerung
-  - eu: gauean
-    es: in der Nacht
-  - eu: goizeko zortziak
-    es: acht Uhr morgens
-  - eu: arratsaldeko hirurak
-    es: drei Uhr nachmittags
-  - eu: gaueko hamarrak
-    es: zehn Uhr abends
-  - eu: gaur
-    es: heute
-  - eu: atzo
-    es: gestern
-  - eu: bihar
-    es: morgen (nächster Tag)
+  - eu: "goiza"
+    es: "der Morgen"
+  - eu: "eguerdia"
+    es: "der Mittag"
+  - eu: "arratsaldea"
+    es: "der Nachmittag"
+  - eu: "iluntzea"
+    es: "die Abenddämmerung"
+  - eu: "gaua"
+    es: "der Abend / die Nacht"
+  - eu: "goizean"
+    es: "am Morgen"
+  - eu: "eguerdian"
+    es: "am Mittag"
+  - eu: "arratsaldean"
+    es: "am Nachmittag"
+  - eu: "iluntzean"
+    es: "in der Abenddämmerung"
+  - eu: "gauean"
+    es: "am Abend / in der Nacht"
+  - eu: "goizeko zortziak"
+    es: "acht Uhr morgens"
+  - eu: "arratsaldeko hirurak"
+    es: "drei Uhr nachmittags"
+  - eu: "gaueko hamarrak"
+    es: "zehn Uhr abends"
+  - eu: "gaur"
+    es: "heute"
+  - eu: "atzo"
+    es: "gestern"
+  - eu: "bihar"
+    es: "morgen (nächster Tag)"
 ---
 
 Die Tageszeiten im Baskischen funktionieren mit zwei Schlüsselsuffixen: **`-(e)an`** („in/am“) und **`-(e)ko`** („von“), je nachdem, wofür du sie verwendest. Das Gute ist, dass sie regelmäßig mit allen Wörtern kombiniert werden.
@@ -122,7 +122,7 @@ Die Tageszeiten im Baskischen funktionieren mit zwei Schlüsselsuffixen: **`-(e)
 | *iluntzea* | die Abenddämmerung |
 | *gaua* | der Abend / die Nacht |
 
-## „Am Morgen / am Nachmittag“ — Lokativ `-(e)an`
+## „Am Morgen / am Nachmittag“ – Lokativ `-(e)an`
 
 Um zu sagen, wann (zu welcher Tageszeit) etwas passiert, füge **-(e)an** an den Wortstamm an:
 
@@ -134,13 +134,13 @@ Um zu sagen, wann (zu welcher Tageszeit) etwas passiert, füge **-(e)an** an den
 | in der Abenddämmerung | **iluntzean** |
 | am Abend / in der Nacht | **gauean** |
 
-> *Goizean kafea hartzen dut.* — Am Morgen trinke ich Kaffee.
+> *Goizean kafea hartzen dut.* – Am Morgen trinke ich Kaffee.
 >
-> *Arratsaldean lagunekin egoten naiz.* — Am Nachmittag bin ich mit Freunden zusammen.
+> *Arratsaldean lagunekin egoten naiz.* – Am Nachmittag bin ich mit Freunden zusammen.
 >
-> *Gauean lo egiten dut.* — In der Nacht schlafe ich.
+> *Gauean lo egiten dut.* – In der Nacht schlafe ich.
 
-## „Vom Morgen / vom Nachmittag“ — Suffix `-(e)ko`
+## „Vom Morgen / vom Nachmittag“ – Suffix `-(e)ko`
 
 Um anzugeben, **zu welcher Tageszeit**, stellst du das Wort mit **-(e)ko** vor die Uhrzeit:
 
@@ -151,9 +151,9 @@ Um anzugeben, **zu welcher Tageszeit**, stellst du das Wort mit **-(e)ko** vor d
 | 5 Uhr nachmittags | **arratsaldeko bostak** |
 | 9 Uhr abends | **gaueko bederatziak** |
 
-> *Goizeko zazpietan esnatzen naiz.* — Ich wache um sieben Uhr morgens auf.
+> *Goizeko zazpietan esnatzen naiz.* – Ich wache um sieben Uhr morgens auf.
 >
-> *Arratsaldeko hirurak dira.* — Es ist drei Uhr nachmittags.
+> *Arratsaldeko hirurak dira.* – Es ist drei Uhr nachmittags.
 
 ## Grundlegende Zeitangaben
 
@@ -173,10 +173,10 @@ Diese werden dir täglich begegnen:
 
 ## Alles zusammen
 
-> *Bihar goizean lanera joango naiz.* — Morgen früh werde ich zur Arbeit gehen.
+> *Bihar goizean lanera joango naiz.* – Morgen früh werde ich zur Arbeit gehen.
 >
-> *Atzo arratsaldean zinemara joan ginen.* — Gestern Nachmittag sind wir ins Kino gegangen.
+> *Atzo arratsaldean zinemara joan ginen.* – Gestern Nachmittag sind wir ins Kino gegangen.
 >
-> *Gaur gaueko hamarretan afalduko dut.* — Heute um zehn Uhr abends werde ich zu Abend essen.
+> *Gaur gaueko hamarretan afalduko dut.* – Heute um zehn Uhr abends werde ich zu Abend essen.
 
-> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* — jene Zeit der Abenddämmerung, zu der die *kuadrillas* zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.
+> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* – jene Zeit der Abenddämmerung, zu der die *kuadrillas* zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.

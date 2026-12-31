@@ -79,22 +79,22 @@ exercises:
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
-  - eu: altua
-    es: înalt
-  - eu: baxua
-    es: scund
-  - eu: handia
-    es: mare
-  - eu: txikia
-    es: mic
-  - eu: lodia
-    es: gras
-  - eu: argala
-    es: slab
-  - eu: polita
-    es: frumos
-  - eu: itsusia
-    es: urât
+  - eu: "altua"
+    es: "înalt"
+  - eu: "baxua"
+    es: "scund"
+  - eu: "handia"
+    es: "mare"
+  - eu: "txikia"
+    es: "mic"
+  - eu: "lodia"
+    es: "gras"
+  - eu: "argala"
+    es: "slab"
+  - eu: "polita"
+    es: "drăguț"
+  - eu: "itsusia"
+    es: "urât"
 ---
 
 Când vrei să descrii cum este o persoană sau un lucru într-un mod **stabil** (fizic, în general), în bască folosim întrebarea **Nolakoa da?** („cum este?”) și răspundem cu verbul **izan** + un adjectiv cu terminația `-a`.

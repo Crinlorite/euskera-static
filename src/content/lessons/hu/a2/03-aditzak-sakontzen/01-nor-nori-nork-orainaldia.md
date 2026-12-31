@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(én) neki (azt)" — a középen álló -o- jelöli a harmadik személyű NORI-t.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Vettem Ainarának egy ajándékot = Ainarari opari bat erosi ___ ."
+  prompt: 'Vettem Ainarának egy ajándékot (ma) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK első személy, NORI = ő. Az *Ainarari* pedig a NORI jelét kapja: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

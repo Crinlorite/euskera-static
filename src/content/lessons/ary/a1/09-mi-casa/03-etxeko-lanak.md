@@ -34,7 +34,7 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (حرفياً \"نقّى الماعن\") = غسل الماعن. كيتقال حتى \"harrikoa egin\"."
+  explanation: '"Ontziak garbitu" (حرفيا "نقّى الماعن") = غسل الماعن. كيتقال حتى "harrikoa egin".'
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" معناها...'

@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" quiere decir…'
   options:
-  - Hue soi en Bilbao
-  - Manyana seré en Bilbao
-  - Ahiere estié en Bilbao
-  - He estau en Bilbao
+  - 'Hue soi en Bilbau'
+  - 'Manyana seré en Bilbau'
+  - 'Ahiere estié en Bilbau'
+  - 'He estau en Bilbau'
   answer: 2
   explanation: 'Atzo = ahiere. Egon nintzen = estié. Pasau completo: feito concreto y zarrau.'
 - id: ex-a2-ir1-fb1
@@ -47,49 +47,49 @@ exercises:
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
-  - eu: nintzen
-    es: yo yera / estié
-  - eu: zinen
-    es: tú yeras / estiés
-  - eu: zen
-    es: él/ella yera / estió
-  - eu: ginen
-    es: yéranos / estiemos
-  - eu: zineten
-    es: yéraz / estiez
-  - eu: ziren
-    es: yeran / estioron
-  - eu: nengoen
-    es: yo estaba (sintetico, egon)
-  - eu: zegoen
-    es: él/ella estaba (sintetico)
-  - eu: zeuden
-    es: estaban (sintetico)
-  - eu: atzo
-    es: ahiere
-  - eu: bart
-    es: anueit
-  - eu: joan den astean
-    es: a semana pasada
-  - eu: duela bi urte
-    es: fa dos anyos
-  - eu: orduan
-    es: allora
+  - eu: "nintzen"
+    es: "yo yera / estié"
+  - eu: "zinen"
+    es: "tu yeras / estiés"
+  - eu: "zen"
+    es: "él/ella yera / estió"
+  - eu: "ginen"
+    es: "yéranos / estiemos"
+  - eu: "zineten"
+    es: "yéraz / estiez"
+  - eu: "ziren"
+    es: "yeran / estioron"
+  - eu: "nengoen"
+    es: "yo estaba (sintetico, egon)"
+  - eu: "zegoen"
+    es: "él/ella estaba (sintetico)"
+  - eu: "zeuden"
+    es: "estaban (sintetico)"
+  - eu: "atzo"
+    es: "ahiere"
+  - eu: "bart"
+    es: "anueit"
+  - eu: "joan den astean"
+    es: "a semana pasada"
+  - eu: "duela bi urte"
+    es: "fa dos anyos"
+  - eu: "orduan"
+    es: "allora"
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: Ahiere estié/estaba en casa
-  - eu: Joan den astean Donostian
-    es: A semana pasada en Sant Sabastián
-  - eu: Ikasleak ginen
-    es: Yéranos estudiants
-  - eu: Bart pozik nengoen
-    es: Anueit estaba contento
-  - eu: Zergatik zineten han?
-    es: Por qué yéraz astí?
-  - eu: Duela urtebete
-    es: Fa un anyo
+  - eu: "Atzo etxean nintzen"
+    es: "Ahiere estié/estaba en casa"
+  - eu: "Joan den astean Donostian"
+    es: "A semana pasada en Donostia"
+  - eu: "Ikasleak ginen"
+    es: "Yéranos estudiants"
+  - eu: "Bart pozik nengoen"
+    es: "Anueit estaba contento"
+  - eu: "Zergatik zineten han?"
+    es: "Por qué yéraz astí?"
+  - eu: "Duela urtebete"
+    es: "Fa un anyo"
 ---
 
 Ya conoixes o **pasau recient** (*joan naiz*, *jan dut*) d'A1. En A2 fas un trango decisivo: o **pasau completo** (*iragan burutua*). Ye o equivalent a o "estié / facié / dicié" que fas servir pa narrar feitos zarraus, leixans u ya distants en o tiempo.

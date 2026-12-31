@@ -46,7 +46,7 @@ exercises:
   - ساكن مع واحد صاحبي فالشقة
   - ساكن مع خويا
   answer: 1
-  explanation: '"Bikotekide" = الشريك/الشريكة (حرفياً: "عضو فالزوج"). مع -arekin = "مع الشريك".'
+  explanation: '"Bikotekide" = الشريك/الشريكة (حرفيا: "عضو فالزوج"). مع -arekin = "مع الشريك".'
 - id: ex-09-04-fc
   type: flashcards
   cards:

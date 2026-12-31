@@ -5,7 +5,7 @@ code: 05-aholkuak-eta-ukapena
 unit: 01-egoerak
 level: a2
 order: 5
-title: Aholkuak eta ukapena — conseyos y imperativo negativo
+title: 'Aholkuak eta ukapena — consellos y imperativo negativo'
 estimatedMinutes: 14
 covers:
 - a2-agintera-uses
@@ -31,7 +31,7 @@ exercises:
   - 'Ye millor que no descanses'
   - 'Ye millor que descanses'
   answer: 3
-  explanation: '*Hobe duzu + -tzea* = "ye millor que (tu)…" — formula clau pa dar conseyos.'
+  explanation: '*Hobe duzu + -tzea* = "ye millor que (tu)…" — formula clau pa dar consellos.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
   prompt: No minches tanto = ___ jan hainbeste.
@@ -42,7 +42,7 @@ exercises:
   explanation: 'O imperativo negativo simple ye *ez* + participio: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
-  prompt: Sería millor caminar mas = Hobe litzateke gehiago ___.
+  prompt: 'Sería millor caminar más = Hobe litzateke gehiago ___.'
   answers:
   - ibiltzea
   - ibili
@@ -54,41 +54,41 @@ exercises:
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
-  - eu: ez erre
-    es: no fumes
-  - eu: ez edan alkoholik
-    es: no bebas alcol
-  - eu: ez gehiegi jan
-    es: no minches masiau
-  - eu: ez geratu ohean
-    es: no te quedes en o leito
-  - eu: ez hartu hotzik
-    es: no pilles fredor
-  - eu: hobe duzu...
-    es: ye millor que tu...
-  - eu: komeni zaizu
-    es: te conviene
-  - eu: aholkua ematea
-    es: dar un conseyo
-  - eu: garrantzitsua da
-    es: ye important
-  - eu: saiatu
-    es: prebar
+  - eu: "ez erre"
+    es: "no fumes"
+  - eu: "ez edan alkoholik"
+    es: "no bebas alcol"
+  - eu: "ez gehiegi jan"
+    es: "no minches masiau"
+  - eu: "ez geratu ohean"
+    es: "no te quedes en o leito"
+  - eu: "ez hartu hotzik"
+    es: "no pilles fredor"
+  - eu: "hobe duzu..."
+    es: "ye millor que tu..."
+  - eu: "komeni zaizu"
+    es: "te conviene"
+  - eu: "aholkua ematea"
+    es: "dar un consello"
+  - eu: "garrantzitsua da"
+    es: "ye important"
+  - eu: "saiatu"
+    es: "prebar"
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:
-  - eu: Ez erre
-    es: No fumes
-  - eu: Ez edan asko
-    es: No bebas muito
-  - eu: Hartu fruta
-    es: Mincha fruita
-  - eu: Egin kirola
-    es: Fe esporte
-  - eu: Ondo lo egin
-    es: Dorme bien
-  - eu: Saiatu lasai egoten
-    es: Intenta estar tranquilo
+  - eu: "Ez erre"
+    es: "No fumes"
+  - eu: "Ez edan asko"
+    es: "No bebas muito"
+  - eu: "Hartu fruta"
+    es: "Mincha fruita"
+  - eu: "Egin kirola"
+    es: "Fe esporte"
+  - eu: "Ondo lo egin"
+    es: "Duerme bien"
+  - eu: "Saiatu lasai egoten"
+    es: "Intenta estar tranquilo"
 ---
 
 Ista lección integra os tres temas d'a unidat: damos **consellos**, prohibicions y recomendacions pa una vida sana. Aprenderás o **imperativo negativo** y un grapau de formulas A2 muito productivas pa opinar sobre o que cal fer.

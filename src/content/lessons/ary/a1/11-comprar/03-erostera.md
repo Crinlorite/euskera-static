@@ -48,7 +48,7 @@ exercises:
   explanation: '*Azkena, mesedez?* هي الجملة اللي كتستعمل ديما باش تسول شكون اللخر فالصف.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'البياع: "شي حاجة خرا؟" بالباسكية = "___?"'
+  prompt: 'البياع: "شي حاجة أخرى؟" بالباسكية = "___?"'
   answers:
   - Besterik
   - besterik
@@ -70,40 +70,47 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* ولا *Besterik nahi duzu?* — "شي حاجة خرا؟" / "بغيتي شي حاجة خرا؟"'
+  explanation: '*Besterik?* ولا *Besterik nahi duzu?* — "شي حاجة أخرى؟" / "بغيتي شي حاجة أخرى؟"'
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: شكون اللخر، عافاك؟ (فالصف)
-  - eu: Zer nahi duzu?
-    es: شنو بغيتي؟
-  - eu: Jarriko al didazu...?
-    es: واش تعطيني...؟
-  - eu: Hartuko dut
-    es: غادي ناخدو / غانديه
-  - eu: 'Eman ogia, mesedez'
-    es: 'عطيني الخبز عافاك'
-  - eu: Besterik?
-    es: شي حاجة خرا؟
-  - eu: Ez, besterik ez
-    es: لا، والو
-  - eu: Tori!
-    es: هاك!
-  - eu: Eskerrik asko!
-    es: شكرا بزاف!
-  - eu: Zuri!
-    es: وانتا! (جواب على الشكر)
+  - eu: "Azkena, mesedez?"
+    es: "شكون اللخر، عافاك؟ (فالصف)"
+  - eu: "Zer nahi duzu?"
+    es: "شنو بغيتي؟"
+  - eu: "Jarriko al didazu...?"
+    es: "واش تعطيني...؟"
+  - eu: "Hartuko dut"
+    es: "غادي ناخدو / غادي نديه"
+  - eu: "Eman ogia, mesedez"
+    es: "عطيني الخبز عافاك"
+  - eu: "Besterik?"
+    es: "شي حاجة أخرى؟"
+  - eu: "Ez, besterik ez"
+    es: "لا، والو"
+  - eu: "Tori!"
+    es: "هاك!"
+  - eu: "Eskerrik asko!"
+    es: "شكرا بزاف!"
+  - eu: "Zuri!"
+    es: "الشكر ليك! (جواب على الشكر)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
-  - { eu: 'Eman kilo bat sagar, mesedez', es: 'عطيني كيلو ديال التفاح، عافاك' }
-  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'واش تعطيني كيلو ديال التفاح؟' }
-  - { eu: 'Hartuko dut kilo bat sagar', es: 'غاناخد كيلو ديال التفاح' }
-  - { eu: 'Nolakoa nahi duzu?', es: 'كيفاش بغيتيه؟' }
-  - { eu: 'Zenbat nahi duzu?', es: 'شحال بغيتي؟' }
-  - { eu: 'Pentsatu duzu?', es: 'واش فكرتي؟' }
-  - { eu: 'Zenbat da dena?', es: 'شحال كلشي؟' }
+  - eu: "Eman kilo bat sagar, mesedez"
+    es: "عطيني كيلو ديال التفاح، عافاك"
+  - eu: "Jarriko al didazu kilo bat sagar?"
+    es: "واش تعطيني كيلو ديال التفاح؟"
+  - eu: "Hartuko dut kilo bat sagar"
+    es: "غادي ناخد كيلو ديال التفاح"
+  - eu: "Nolakoa nahi duzu?"
+    es: "كيفاش بغيتيه؟"
+  - eu: "Zenbat nahi duzu?"
+    es: "شحال بغيتي؟"
+  - eu: "Pentsatu duzu?"
+    es: "واش فكرتي؟"
+  - eu: "Zenbat da dena?"
+    es: "شحال كلشي؟"
 ---
 
 هاد الدرس كيعلمك الجمل اللي كتعاود بزاف فالحانوت. بربعة ولا خمسة ديال الجمل تقدر تدبر راسك فقريب كاع المواقف.

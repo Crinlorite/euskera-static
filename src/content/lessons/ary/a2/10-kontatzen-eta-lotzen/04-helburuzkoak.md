@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da" كتعني…'
   options:
-  - هادا تطبيق كيتعلم الباسكية
-  - هادا تطبيق مصاوب بالباسكية
-  - هادا تطبيق باش تتعلم الباسكية
-  - هادا تطبيق تايتعلم الباسكية دابا
+  - 'هادا تطبيق كيتعلم الباسكية'
+  - 'هادا تطبيق مصاوب بالباسكية'
+  - 'هادا تطبيق باش تتعلم الباسكية'
+  - 'هادا تطبيق كيتعلم الباسكية دابا'
   answer: 2
   explanation: '*-tzeko* = باش + فعل: ikas**teko** = باش تتعلم. (إيه، بحال Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
@@ -42,7 +42,7 @@ exercises:
   explanation: "Etorri (حركة) + laguntz**era** = جيت نعاون(ك). الأخرين: \"هادي باش نعاونك\"، \"عاونتك\" و\"نتا اللي كتعاوني\"."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: خاصني نظاظر باش نقرا = betaurrekoak behar ditut ___.
+  prompt: 'خاصني نظاضر باش نقرا = betaurrekoak behar ditut ___.'
   answers:
   - irakurtzeko
   - leitzeko
@@ -58,30 +58,30 @@ exercises:
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:
-  - eu: ikasteko
-    es: باش نتعلم
-  - eu: irakurtzeko
-    es: باش نقرا
-  - eu: lo egiteko
-    es: باش ننعس
-  - eu: ordaintzeko
-    es: باش نخلص
-  - eu: ikastera
-    es: نتعلم (حركة)
-  - eu: bazkaltzera
-    es: نتغدى (حركة)
-  - eu: erostera noa
-    es: غادي نشري
-  - eu: bisitatzera etorri dira
-    es: جاو يزوروا
-  - eu: zertarako?
-    es: علاش؟ / باش ندير شنو؟
-  - eu: horretarako
-    es: لهادشي
-  - eu: laguntzeko prest
-    es: موجود باش يعاون
-  - eu: denbora aurrezteko
-    es: باش نربحو الوقت
+  - eu: "ikasteko"
+    es: "باش نتعلم"
+  - eu: "irakurtzeko"
+    es: "باش نقرا"
+  - eu: "lo egiteko"
+    es: "باش ننعس"
+  - eu: "ordaintzeko"
+    es: "باش نخلص"
+  - eu: "ikastera"
+    es: "نتعلم (حركة)"
+  - eu: "bazkaltzera"
+    es: "نتغدى (حركة)"
+  - eu: "erostera noa"
+    es: "غادي نشري"
+  - eu: "bisitatzera etorri dira"
+    es: "جاو يزورو"
+  - eu: "zertarako?"
+    es: "علاش؟ / باش ندير شنو؟"
+  - eu: "horretarako"
+    es: "لهادشي"
+  - eu: "laguntzeko prest"
+    es: "موجود باش يعاون"
+  - eu: "denbora aurrezteko"
+    es: "باش نربحو الوقت"
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:

@@ -25,7 +25,7 @@ exercises:
   explanation: '"Ditut" = "jo è (a diuèrsi)" — forma de "ukan" (auer) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Cossí se ditz "tres" en basc?
+  prompt: 'Com se ditz "tres" en basc?'
   options:
   - bat
   - bi

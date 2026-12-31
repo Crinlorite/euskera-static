@@ -70,12 +70,18 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Fun (puntual)" }
-    - { eu: "Joaten nintzen", es: "Ía (hábito)" }
-    - { eu: "Joan naiz", es: "Teño ido" }
-    - { eu: "Joaten ari nintzen", es: "Ía camiño" }
-    - { eu: "Bizi nintzen Bilbon", es: "Vivía en Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Fun a Bilbao onte" }
+  - eu: "Joan nintzen"
+    es: "Fun (puntual)"
+  - eu: "Joaten nintzen"
+    es: "Ía (hábito)"
+  - eu: "Joan naiz"
+    es: "Fun (hoxe)"
+  - eu: "Joaten ari nintzen"
+    es: "Ía camiño"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Vivía en Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Fun a Bilbao onte"
 ---
 
 O **imperfecto** do éuscaro (*iragan ez-burutua*) corresponde, a grandes trazos, ao "comía / vivía / ía / traballaba" do galego. Serve para contar:

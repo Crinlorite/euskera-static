@@ -31,7 +31,7 @@ exercises:
   - '불규칙 동사이기 때문에'
   - '1변화 동사이기 때문에'
   answer: 1
-  explanation: 목적어가 없는 동사(가다, 오다, 일어나다...)는 izan (naiz/zara/da)을 사용합니다. 목적어가 있는 동사는 ukan (dut/duzu/du)을 사용합니다.
+  explanation: '목적어가 없는 동사(가다, 오다, 잠에서 깨다...)는 izan (naiz/zara/da)을 사용합니다. 목적어가 있는 동사는 ukan (dut/duzu/du)을 사용합니다.'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: '"Maialen이 늦게 왔다"라고 말하고 싶습니다. 어떻게 말해야 할까요?'
@@ -44,53 +44,53 @@ exercises:
   explanation: '*Etorri* (오다)는 자동사이므로 *izan*을 사용합니다. "그녀" → *da*. 주어에 -k가 붙지 않습니다. 결과: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: 나는 늦게 일어났다 = Berandu esnatu ___.
+  prompt: '나는 늦게 잠에서 깼다 (오늘) = Berandu esnatu ___.'
   answers:
   - naiz
-  explanation: '"Esnatu" (일어나다)는 자동사이므로 izan을 사용합니다; "나" → *naiz*.'
+  explanation: '"Esnatu" (잠에서 깨다)는 자동사이므로 izan을 사용합니다; "나" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: 그들은 영화관에 갔다 = Zinera joan ___.
+  prompt: '그들은 영화관에 갔다 (오늘) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan"은 izan을 사용합니다; "그들" → *dira*. 결과: *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
-  - eu: joan naiz
-    es: 갔다
-  - eu: etorri naiz
-    es: 왔다
-  - eu: ibili naiz
-    es: 걸었다 / 돌아다녔다
-  - eu: esnatu naiz
-    es: 일어났다 (잠에서 깼다)
-  - eu: jaiki naiz
-    es: 일어났다 (몸을 일으켰다)
-  - eu: dutxatu naiz
-    es: 샤워했다
-  - eu: jantzi naiz
-    es: 옷을 입었다
-  - eu: oheratu naiz
-    es: 자러 갔다 / 누웠다
-  - eu: lokartu naiz
-    es: 잠들었다
-  - eu: erori naiz
-    es: 넘어졌다
-  - eu: eseri naiz
-    es: 앉았다
-  - eu: igo naiz
-    es: 올라갔다
-  - eu: jaitsi naiz
-    es: 내려갔다
-  - eu: sartu naiz
-    es: 들어갔다
-  - eu: atera naiz
-    es: 나왔다
-  - eu: gaixotu naiz
-    es: 아프게 되었다
-  - eu: egon naiz
-    es: 있었다 / 지냈다
+  - eu: "joan naiz"
+    es: "갔다"
+  - eu: "etorri naiz"
+    es: "왔다"
+  - eu: "ibili naiz"
+    es: "걸었다 / 돌아다녔다"
+  - eu: "esnatu naiz"
+    es: "잠에서 깼다"
+  - eu: "jaiki naiz"
+    es: "일어났다 (몸을 일으켰다)"
+  - eu: "dutxatu naiz"
+    es: "샤워했다"
+  - eu: "jantzi naiz"
+    es: "옷을 입었다"
+  - eu: "oheratu naiz"
+    es: "자러 갔다 / 누웠다"
+  - eu: "lokartu naiz"
+    es: "잠들었다"
+  - eu: "erori naiz"
+    es: "넘어졌다"
+  - eu: "eseri naiz"
+    es: "앉았다"
+  - eu: "igo naiz"
+    es: "올라갔다"
+  - eu: "jaitsi naiz"
+    es: "내려갔다"
+  - eu: "sartu naiz"
+    es: "들어갔다"
+  - eu: "atera naiz"
+    es: "나왔다"
+  - eu: "gaixotu naiz"
+    es: "아프게 되었다"
+  - eu: "egon naiz"
+    es: "있었다 / 지냈다"
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:

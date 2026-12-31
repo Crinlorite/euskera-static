@@ -24,7 +24,7 @@ exercises:
   explanation: “Zenbat balio du?” 的字面意思是“它值多少钱？”。也可以用更口语化的 “Zenbat da?”。
 - id: ex-prec-mc2
   type: multiple-choice
-  prompt: '"Kiloa zortzi eurotan dago" 的意思是…'
+  prompt: '"Kiloa zortzi eurotan dago" 的意思是……'
   options:
   - 一公斤八欧元
   - 一公斤卖完了

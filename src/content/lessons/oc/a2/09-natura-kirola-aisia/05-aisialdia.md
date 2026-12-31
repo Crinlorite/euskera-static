@@ -5,7 +5,7 @@ code: 05-aisialdia
 unit: 09-natura-kirola-aisia
 level: a2
 order: 5
-title: Aisialdia — concèrts, musèus e eth plan dera fin de setmana
+title: 'Aisialdia — concèrts, musèus e eth plan deth cap de setmana'
 estimatedMinutes: 13
 covers:
 - a2-weekend-leisure
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = agotar-se: sarrerak agortu dira = entrades agotades. Eth drama de quinsevolh fan.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da astearteetan" signifique que es dimars…'
+  prompt: '"Museoa doan da astearteetan" signifique qu''es dimars…'
   options:
   - Eth musèu barre
   - Eth musèu daurís peth vrèspe
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Doan* = de franc. Apunta-te es dies *doan* des musèus — truc d''agenda culturau de nivèu.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
-  prompt: È comprat dues entrades entath concèrt = kontzerturako bi ___ erosi ditut.
+  prompt: 'È crompat dues entrades entath concèrt = kontzerturako bi ___ erosi ditut.'
   answers:
   - sarrera
   - txartel

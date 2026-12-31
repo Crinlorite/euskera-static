@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "man, ko ci moom" — -o- ci digg bi mooy màndarga NORI persona 3.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Jëndal naa Ainara kado = Ainarari opari bat erosi ___ ."
+  prompt: 'Jëndal naa Ainara kado (tey) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK persona 1, NORI = moom. Te *Ainarari* am na màndarga NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

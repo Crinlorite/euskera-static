@@ -62,18 +62,18 @@ exercises:
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
-  - eu: irakasle
-    es: учител/ка
-  - eu: erizain
-    es: медицинска сестра
-  - eu: sukaldari
-    es: готвач/ка
-  - eu: kazetari
-    es: журналист/ка
-  - eu: mekanikari
-    es: механик
-  - eu: arkitekto
-    es: архитект
+  - eu: "irakasle"
+    es: "учител/ка"
+  - eu: "erizain"
+    es: "медицинска сестра / медицински брат"
+  - eu: "sukaldari"
+    es: "готвач/ка"
+  - eu: "kazetari"
+    es: "журналист/ка"
+  - eu: "mekanikari"
+    es: "механик"
+  - eu: "arkitekto"
+    es: "архитект"
 ---
 
 A2 ти отваря света на **работата** отвъд "студент съм / учител съм". Сега вече говориш за:

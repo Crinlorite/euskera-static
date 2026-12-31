@@ -22,28 +22,28 @@ exercises:
   - Auzoan tabernan dago?
   - Auzoan tabernara dago?
   answer: 1
-  explanation: '"Bada(go)" wyraża istnienie, a "tabernarik" to forma w partytywie z końcówką "-rik", typowa dla pytań i przeczeń dotyczących istnienia.'
+  explanation: '„Bada(go)” wyraża istnienie, a „tabernarik” to forma w partytywie z końcówką „-rik”, typowa dla pytań i przeczeń dotyczących istnienia.'
 - id: ex-bd-mc2
   type: multiple-choice
-  prompt: '"Ez dago supermerkaturik" oznacza…'
+  prompt: '„Ez dago supermerkaturik” oznacza…'
   options:
   - Nie jestem w supermarkecie
   - Supermarket nie znajduje się tam
   - Nie ma supermarketu
   - Idę do supermarketu
   answer: 2
-  explanation: '"Ez dago + X-rik" = "nie ma X". Partytyw -rik jest używany z rzeczownikami nieokreślonymi w przeczeniach.'
+  explanation: '„Ez dago + X-rik” = „nie ma X”. Partytyw -rik jest używany z rzeczownikami nieokreślonymi w przeczeniach.'
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Tak, jest = Bai, ___."
   answers: ["badago", "badaude", "bada", badira]
-  explanation: "\"Badago\" to połączone \"bai dago\": typowa odpowiedź twierdząca na pytanie \"ba al dago…?\". Pasują też \"badaude\" (gdy jest ich kilka) i \"bada\"."
+  explanation: '„Badago” to połączone „bai dago”: typowa odpowiedź twierdząca na pytanie „ba al dago…?”. Pasują też „badaude” (gdy jest ich kilka) i „bada”.'
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Przeczenie: Tutaj nie ma piekarni = Hemen ez dago okindegi___.'
   answers:
   - rik
-  explanation: 'Z "ez dago" (nie ma) rzeczownik dostaje "-rik" po samogłosce: "okindegi" + rik = "okindegirik". Po spółgłosce jest "-ik".'
+  explanation: 'Z „ez dago” (nie ma) rzeczownik dostaje „-rik” po samogłosce: „okindegi” + rik = „okindegirik”. Po spółgłosce jest „-ik”.'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Kluczowa różnica między „dago” a „badago”:"
@@ -53,7 +53,7 @@ exercises:
   - 'dago to czas teraźniejszy, badago to czas przeszły'
   - 'dago to liczba pojedyncza, badago to liczba mnoga'
   answer: 0
-  explanation: "\"Dago\" to neutralna forma oznaczająca „znajduje się” albo „jest (istnieje)” (Hemen taberna bat dago). \"Ba-\" to \"tak\" doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest."
+  explanation: '„Dago” to neutralna forma oznaczająca „znajduje się” albo „jest (istnieje)” (Hemen taberna bat dago). „Ba-” to „tak” doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest.'
 - id: ex-bd-fc
   type: flashcards
   cards:

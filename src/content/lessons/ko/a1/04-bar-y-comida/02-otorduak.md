@@ -73,20 +73,20 @@ exercises:
 - id: ex-otr-mp
   type: match-pairs
   pairs:
-  - eu: gosaria
-    es: 아침 식사
-  - eu: hamaiketakoa
-    es: 오전 간식
-  - eu: bazkaria
-    es: 점심 식사
-  - eu: askaria
-    es: 간식
-  - eu: afaria
-    es: 저녁 식사
-  - eu: jan
-    es: 먹다
-  - eu: edan
-    es: 마시다
+  - eu: "gosaria"
+    es: "아침 식사"
+  - eu: "hamaiketakoa"
+    es: "오전 간식"
+  - eu: "bazkaria"
+    es: "점심 식사"
+  - eu: "askaria"
+    es: "오후 간식"
+  - eu: "afaria"
+    es: "저녁 식사"
+  - eu: "jan"
+    es: "먹다"
+  - eu: "edan"
+    es: "마시다"
 ---
 
 바스크어에서는 하루의 각 식사를 부르는 이름이 있습니다. 이 이름들을 알아두면 일상에 대해 이야기하는 데 도움이 될 것입니다. 또한 한국어에는 직접적으로 대응하는 단어가 없는 바스크 고유의 식사가 있는데, 바로 **hamaiketako**입니다.

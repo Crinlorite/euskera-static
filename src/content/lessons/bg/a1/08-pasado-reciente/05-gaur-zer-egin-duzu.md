@@ -36,12 +36,12 @@ exercises:
   explanation: 'На баски подлогът на преходните глаголи получава белега NORK (-k): Mikel**ek** прочете вестника.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Закусих препечени филийки и кафе = Tostadak eta kafea ___ ___ (попълни: причастие + спомагателен глагол за \"аз\")."
+  prompt: 'Закусих препечени филийки и кафе (днес) = Tostadak eta kafea ___ ___ (попълни: причастие + спомагателен глагол за "аз").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "За \"вземане/ядене на няколко неща\" се използва *ditut* (спомагателната форма на ukan за множествено число): *hartu ditut*. Става и *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Отидох до euskaltegi пеша = Euskaltegira oinez ___ ___ (попълни: причастие + спомагателен глагол).'
+  prompt: 'Отидох до euskaltegi пеша (днес) = Euskaltegira oinez ___ ___ (попълни: причастие + спомагателен глагол).'
   answers:
   - joan naiz
   explanation: Непреходното "Joan" + "naiz" за 1-во лице = "joan naiz".

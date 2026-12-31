@@ -34,7 +34,7 @@ exercises:
   explanation: Les verbes sans complément d'objet (aller, venir, se réveiller…) prennent izan (naiz/zara/da). Ceux qui ont un complément d'objet prennent ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Vous voulez dire « Maialen est venue tard ». Comment le dites-vous ?
+  prompt: 'Tu veux dire « Maialen est venue tard ». Comment le dis-tu ?'
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (venir) est intransitif : il prend *izan*. « Elle » → *da*. Sans -k sur le sujet. Résultat : *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Je me suis réveillé tard = Berandu esnatu ___.
+  prompt: 'Je me suis réveillé tard (aujourd''hui) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '« Esnatu » (se réveiller) est intransitif : il prend izan ; « je » → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Ils sont allés au cinéma = Zinera joan ___.
+  prompt: 'Ils sont allés au cinéma (aujourd''hui) = Zinera joan ___.'
   answers:
   - dira
   explanation: '« Joan » prend izan ; « ils » → *dira*. Résultat : *haiek zinera joan dira*.'
@@ -94,12 +94,18 @@ exercises:
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:
-  - { eu: 'Joan naiz', es: 'Je suis allé(e)' }
-  - { eu: 'Joan zara', es: 'Tu es allé(e)' }
-  - { eu: 'Joan da', es: 'Il/Elle est allé(e)' }
-  - { eu: 'Joan gara', es: 'Nous sommes allés/allées' }
-  - { eu: 'Joan zarete', es: 'Vous êtes allé(e)s' }
-  - { eu: 'Joan dira', es: 'Ils/Elles sont allés/allées' }
+  - eu: "Joan naiz"
+    es: "Je suis allé(e)"
+  - eu: "Joan zara"
+    es: "Tu es allé(e)"
+  - eu: "Joan da"
+    es: "Il/Elle est allé(e)"
+  - eu: "Joan gara"
+    es: "Nous sommes allés/allées"
+  - eu: "Joan zarete"
+    es: "Vous êtes allés/allées"
+  - eu: "Joan dira"
+    es: "Ils/Elles sont allés/allées"
 ---
 
 Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :

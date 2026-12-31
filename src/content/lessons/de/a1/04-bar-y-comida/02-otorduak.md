@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-otr-mc1
   type: multiple-choice
-  prompt: '"Bazkaria" bedeutet …'
+  prompt: '„Bazkaria“ bedeutet …'
   options:
   - das Frühstück
   - das Mittagessen
@@ -119,19 +119,19 @@ Jede Mahlzeit des Tages hat im Baskischen ihren eigenen Namen. Diese zu kennen, 
 
 Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, nimmt man am einfachsten das Verb **izan** („sein“), nicht „haben“ (du wirst auch *gosea dut* hören, „ich habe Hunger“):
 
-- **Gose naiz.** — Ich habe Hunger. (wörtlich: „ich bin hungrig“)
-- **Egarri naiz.** — Ich habe Durst. (wörtlich: „ich bin durstig“)
-- **Maialen gose da.** — Maialen hat Hunger.
-- **Gu egarri gara.** — Wir haben Durst.
+- **Gose naiz.** – Ich habe Hunger. (wörtlich: „ich bin hungrig“)
+- **Egarri naiz.** – Ich habe Durst. (wörtlich: „ich bin durstig“)
+- **Maialen gose da.** – Maialen hat Hunger.
+- **Gu egarri gara.** – Wir haben Durst.
 
 > Diese Konstruktion mag dich überraschen. Im Baskischen werden körperliche Empfindungen wie Hunger, Durst oder Müdigkeit oft mit *gose / egarri* + *izan* ausgedrückt, als wären sie ein Seinszustand. Du wirst das auch bei *logura naiz* (ich bin müde / schläfrig) sehen. Achtung: „Mir ist kalt“ folgt diesem Muster nicht – man sagt *hotzak nago*, mit *egon*.
 
 ## Typische Sätze
 
-- *Goizean gosaria hartzen dut.* — Morgens frühstücke ich (wörtlich: „ich nehme das Frühstück“).
-- *Hamaiketakoa egiten dugu lankideekin.* — Wir machen das *hamaiketako* mit den Kollegen.
-- *Etxean bazkaltzen dut.* — Ich esse zu Hause zu Mittag.
-- *Afari ona prestatu dugu.* — Wir haben ein gutes Abendessen zubereitet.
-- *Gose naiz, zer dago jateko?* — Ich habe Hunger, was gibt es zu essen?
+- *Goizean gosaria hartzen dut.* – Morgens frühstücke ich (wörtlich: „ich nehme das Frühstück“).
+- *Hamaiketakoa egiten dugu lankideekin.* – Wir machen das *hamaiketako* mit den Kollegen.
+- *Etxean bazkaltzen dut.* – Ich esse zu Hause zu Mittag.
+- *Afari ona prestatu dugu.* – Wir haben ein gutes Abendessen zubereitet.
+- *Gose naiz, zer dago jateko?* – Ich habe Hunger, was gibt es zu essen?
 
 > **Kultureller Hinweis:** Die Essenszeiten im Baskenland (*Euskal Herria*) ähneln denen auf der restlichen Iberischen Halbinsel: frühes Frühstück, *hamaiketako* gegen elf, *bazkaria* gegen 13–15 Uhr, Nachmittagsimbiss gegen 18 Uhr und Abendessen um 21 Uhr oder später.

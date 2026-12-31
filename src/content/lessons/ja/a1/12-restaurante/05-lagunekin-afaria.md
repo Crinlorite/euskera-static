@@ -23,7 +23,7 @@ exercises:
   - 'Afaria prestatu nahi duzu?'
   - 'Etorri zara afaltzera?'
   answer: 0
-  explanation: '*Etorri nahi duzu...?* — 「来たいですか…？」。*Afaltzera* = 「夕食に」（動詞に伴う方向格）。'
+  explanation: '*Etorri nahi duzu...?* — 「来たいですか…？」。*Afaltzera* = 「夕食に」（動詞に伴う向格）。'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: 「わかった、何時に会う？」は…と言います。

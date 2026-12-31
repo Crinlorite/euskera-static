@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: to switch on
-  - eu: itzali
-    es: to switch off
-  - eu: gorde
-    es: to save
-  - eu: ezabatu
-    es: to delete
-  - eu: deskargatu
-    es: to download
-  - eu: partekatu
-    es: to share
+  - eu: "piztu"
+    es: "to turn on"
+  - eu: "itzali"
+    es: "to turn off"
+  - eu: "gorde"
+    es: "to save"
+  - eu: "ezabatu"
+    es: "to delete"
+  - eu: "deskargatu"
+    es: "to download"
+  - eu: "partekatu"
+    es: "to share"
 ---
 
 From paper to pixel: the lesson on **everyday technology**. Vocabulary you use a hundred times a day — now in Basque, which also boasts transparent and well-constructed words (*pasahitza* = pass word; *sakelakoa* = "the one for the pocket").

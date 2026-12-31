@@ -32,7 +32,7 @@ exercises:
   explanation: '*Pilota* (pelota vasca) xógase no *frontoia*. As outras: natación, ciclismo e remo.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: "Adestro dúas veces por semana = astean bitan ___ naiz."
+  prompt: 'Adéstrome dúas veces por semana = astean bitan ___ naiz.'
   answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = adestrar(se); vai con NOR: entrenatzen naiz. *Astean bitan* = dúas veces por semana."
 - id: ex-a2-na3-fb2

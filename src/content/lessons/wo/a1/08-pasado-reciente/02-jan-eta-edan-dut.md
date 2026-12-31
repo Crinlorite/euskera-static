@@ -34,13 +34,13 @@ exercises:
   explanation: "Ci Hegoalde *gosaldu* jëf bu am obje la (am na obje bu nëbb: ndékki). Sije bi ànd na ak NORK (-k): *Mikelek*; jëf ju taxaw mooy *du*. Ci Iparralde ànd na ak *da* te amul -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Jënd nanu mburu = Ogia erosi ___.
+  prompt: 'Jënd nanu mburu (tey) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" ànd na ak ukan; "nun" → *dugu*. Sije: *guk*. Li ci génn: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Naan nañu biiñ = Ardoa edan ___.
+  prompt: 'Naan nañu biiñ (tey) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" ànd na ak ukan; "ñoom" → *dute*. Sije: *haiek*. Li ci génn: *haiek ardoa edan dute*.'

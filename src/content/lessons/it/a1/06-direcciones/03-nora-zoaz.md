@@ -63,57 +63,57 @@ exercises:
   - A fare cosa vai al bar?
   - Dov'è il bar?
   answer: 2
-  explanation: '"Zertara" = a cosa (a fare cosa); tipicamente si risponde con un verbo + -tzera: "kafe bat hartzera" (a prendere un caffè).'
+  explanation: '"Zertara" = a fare cosa; tipicamente si risponde con un verbo + -tzera: "kafe bat hartzera" (a prendere un caffè).'
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: Dove?
-  - eu: Nora zoaz?
-    es: Dove vai?
-  - eu: Nora doa?
-    es: Dove va?
-  - eu: etxera
-    es: a casa
-  - eu: eskolara
-    es: a scuola
-  - eu: euskaltegira
-    es: all'euskaltegi
-  - eu: tabernara
-    es: al bar
-  - eu: lanera
-    es: al lavoro
-  - eu: hondartzara
-    es: in spiaggia
-  - eu: mendira
-    es: in montagna
-  - eu: Bilbora
-    es: a Bilbao
-  - eu: Iruñera
-    es: a Pamplona
-  - eu: Madrilera
-    es: a Madrid
-  - eu: Zertara?
-    es: A cosa?
-  - eu: erostera
-    es: a comprare
-  - eu: bazkaltzera
-    es: a pranzare
-  - eu: ikastera
-    es: a studiare
+  - eu: "Nora?"
+    es: "Dove?"
+  - eu: "Nora zoaz?"
+    es: "Dove vai?"
+  - eu: "Nora doa?"
+    es: "Dove va?"
+  - eu: "etxera"
+    es: "a casa"
+  - eu: "eskolara"
+    es: "a scuola"
+  - eu: "euskaltegira"
+    es: "all'euskaltegi"
+  - eu: "tabernara"
+    es: "al bar"
+  - eu: "lanera"
+    es: "al lavoro"
+  - eu: "hondartzara"
+    es: "in spiaggia"
+  - eu: "mendira"
+    es: "in montagna"
+  - eu: "Bilbora"
+    es: "a Bilbao"
+  - eu: "Iruñera"
+    es: "a Pamplona"
+  - eu: "Madrilera"
+    es: "a Madrid"
+  - eu: "Zertara?"
+    es: "A fare cosa?"
+  - eu: "erostera"
+    es: "a comprare"
+  - eu: "bazkaltzera"
+    es: "a pranzare"
+  - eu: "ikastera"
+    es: "a studiare"
 - id: ex-nz-mp
   type: match-pairs
   pairs:
-  - eu: Nora zoaz?
-    es: Dove vai?
-  - eu: Etxera noa
-    es: Vado a casa
-  - eu: Eskolara noa
-    es: Vado a scuola
-  - eu: Zertara zoaz?
-    es: A cosa vai?
-  - eu: Erostera
-    es: A fare la spesa
+  - eu: "Nora zoaz?"
+    es: "Dove vai?"
+  - eu: "Etxera noa"
+    es: "Vado a casa"
+  - eu: "Eskolara noa"
+    es: "Vado a scuola"
+  - eu: "Zertara zoaz?"
+    es: "A fare cosa vai?"
+  - eu: "Erostera"
+    es: "A comprare"
 ---
 
 Il **caso NORA** (chiamato anche *allativo*) indica **la destinazione** di un movimento: dove vai. In italiano si traduce normalmente con la preposizione **"a"** ("vado *a* casa", "*a* Bilbao", "*al* parco").

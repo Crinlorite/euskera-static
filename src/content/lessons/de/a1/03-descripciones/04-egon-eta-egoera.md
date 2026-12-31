@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: zufrieden
-  - eu: triste
-    es: traurig
-  - eu: nekatuta
-    es: müde
-  - eu: haserre
-    es: wütend
-  - eu: gaixorik
-    es: krank
-  - eu: ondo
-    es: gut
-  - eu: gaizki
-    es: schlecht
-  - eu: lasai
-    es: ruhig (gerade)
+  - eu: "pozik"
+    es: "froh"
+  - eu: "triste"
+    es: "traurig"
+  - eu: "nekatuta"
+    es: "müde"
+  - eu: "haserre"
+    es: "wütend"
+  - eu: "gaixorik"
+    es: "krank"
+  - eu: "ondo"
+    es: "gut"
+  - eu: "gaizki"
+    es: "schlecht"
+  - eu: "lasai"
+    es: "ruhig (gerade)"
 ---
 
 Im Baskischen gibt es zwei Verben, wo das Deutsche nur „sein“ verwendet. Du kennst bereits **izan** („sein“ für Eigenschaften). Jetzt kommt **egon**, das mit „sein“ übersetzt wird, wenn wir über **vorübergehende Zustände** sprechen: wie es jemandem heute, jetzt gerade, in diesem Moment geht.
@@ -136,30 +136,30 @@ Die große Falle: Die Zustandswörter, die mit **egon** stehen (*pozik*, *lasai*
 | *ondo* | gut |
 | *gaizki* | schlecht |
 
-> Einige von diesen haben Endungen auf `-ik` (*pozik*, *gaixorik*) oder `-ta` (*nekatuta*, *ezkonduta*); andere sind Adverbien (*ondo*, *gaizki*); wieder andere sind Adjektive, die ohne Artikel wie Adverbien verwendet werden (*haserre*, *triste*, *lasai*, *urduri*). Keines von ihnen hat die typische `-a`-Endung der Adjektive, die mit *izan* verwendet werden. Das ist keine allgemeine Regel von *egon*: Bei anderen Adjektiven hörst du das `-a` durchaus, vor allem in Hegoalde (*Gazia dago zopa* — „die Suppe ist salzig“; *Oso ona dago* — „es ist sehr gut“).
+> Einige von diesen haben Endungen auf `-ik` (*pozik*, *gaixorik*) oder `-ta` (*nekatuta*, *ezkonduta*); andere sind Adverbien (*ondo*, *gaizki*); wieder andere sind Adjektive, die ohne Artikel wie Adverbien verwendet werden (*haserre*, *triste*, *lasai*, *urduri*). Keines von ihnen hat die typische `-a`-Endung der Adjektive, die mit *izan* verwendet werden. Das ist keine allgemeine Regel von *egon*: Bei anderen Adjektiven hörst du das `-a` durchaus, vor allem in Hegoalde (*Gazia dago zopa* – „die Suppe ist salzig“; *Oso ona dago* – „es ist sehr gut“).
 
 ## Typische Sätze
 
-- *Ni pozik **nago**.* — Ich bin froh.
-- *Maialen triste **dago**.* — Maialen ist traurig.
-- *Zu nekatuta **zaude**?* — Bist du müde?
-- *Gu haserre **gaude**.* — Wir sind wütend.
-- *Haiek gaixorik **daude**.* — Sie sind krank.
+- *Ni pozik **nago**.* – Ich bin froh.
+- *Maialen triste **dago**.* – Maialen ist traurig.
+- *Zu nekatuta **zaude**?* – Bist du müde?
+- *Gu haserre **gaude**.* – Wir sind wütend.
+- *Haiek gaixorik **daude**.* – Sie sind krank.
 
 ## Nach dem Befinden fragen
 
-- **Nola zaude?** — Wie geht es dir?
-- **Zer moduz?** — Wie geht's? (umgangssprachlicher)
-- **Ondo, eskerrik asko. Eta zu?** — Gut, danke. Und dir?
-- **Nekatuta nago.** — Ich bin müde.
-- **Pixka bat gaixorik nago.** — Ich bin ein bisschen krank.
+- **Nola zaude?** – Wie geht es dir?
+- **Zer moduz?** – Wie geht's? (umgangssprachlicher)
+- **Ondo, eskerrik asko. Eta zu?** – Gut, danke. Und dir?
+- **Nekatuta nago.** – Ich bin müde.
+- **Pixka bat gaixorik nago.** – Ich bin ein bisschen krank.
 
 ## Egon für Ortsangaben
 
 Neben Zuständen wird **egon** verwendet, um zu sagen, **wo** jemand oder etwas ist:
 
-- *Etxean nago.* — Ich bin zu Hause.
-- *Maialen lanean dago.* — Maialen ist bei der Arbeit.
-- *Liburuak mahaian daude.* — Die Bücher sind auf dem Tisch.
+- *Etxean nago.* – Ich bin zu Hause.
+- *Maialen lanean dago.* – Maialen ist bei der Arbeit.
+- *Liburuak mahaian daude.* – Die Bücher sind auf dem Tisch.
 
 > Dies überschneidet sich auf interessante Weise mit *izan*: *Ni ikaslea naiz* („ich bin Student/in“ = Beruf, Eigenschaft), aber *Ni ikastetxean nago* („ich bin in der Schule“ = Ort). In der nächsten Lektion sehen wir uns den Kontrast genauer an.

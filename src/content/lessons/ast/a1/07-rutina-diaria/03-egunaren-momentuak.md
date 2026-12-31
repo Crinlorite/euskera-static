@@ -57,22 +57,22 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: pela mañana
-  - eu: eguerdian
-    es: al mediudía
-  - eu: arratsaldean
-    es: pela tarde
-  - eu: iluntzean
-    es: al atapecer
-  - eu: gauean
-    es: pela nueche
-  - eu: gaur
-    es: güei
-  - eu: bihar
-    es: mañana (día siguiente)
-  - eu: atzo
-    es: ayeri
+  - eu: "goizean"
+    es: "pela mañana"
+  - eu: "eguerdian"
+    es: "al mediudía"
+  - eu: "arratsaldean"
+    es: "pela tarde"
+  - eu: "iluntzean"
+    es: "al tapecer"
+  - eu: "gauean"
+    es: "pela nueche"
+  - eu: "gaur"
+    es: "güei"
+  - eu: "bihar"
+    es: "mañana (día siguiente)"
+  - eu: "atzo"
+    es: "ayeri"
 - id: ex-03-em-fc
   type: flashcards
   cards:

@@ -14,20 +14,20 @@ exercises:
 - id: ex-mu-mp
   type: match-pairs
   pairs:
-  - eu: joan
-    es: مشى / غادي
-  - eu: etorri
-    es: جا
-  - eu: ibili
-    es: دار / تحرك
-  - eu: sartu
-    es: دخل
-  - eu: irten
-    es: خرج
-  - eu: igo
-    es: طلع
-  - eu: jaitsi
-    es: هبط
+  - eu: "joan"
+    es: "مشى"
+  - eu: "etorri"
+    es: "جا"
+  - eu: "ibili"
+    es: "دار / تحرك"
+  - eu: "sartu"
+    es: "دخل"
+  - eu: "irten"
+    es: "خرج"
+  - eu: "igo"
+    es: "طلع"
+  - eu: "jaitsi"
+    es: "هبط"
 - id: ex-mu-fb1
   type: fill-in-blank
   prompt: أنا غادي = Ni ___.

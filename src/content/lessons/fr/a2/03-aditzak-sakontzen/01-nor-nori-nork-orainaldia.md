@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(moi) je le lui (à lui/elle)" — le -o- au milieu marque le NORI 3e personne.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "J'ai acheté un cadeau à Ainara = Ainarari opari bat erosi ___ ."
+  prompt: 'J''ai acheté un cadeau à Ainara (aujourd''hui) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 1re pers. avec NORI=lui/elle. Et *Ainarari* porte la marque NORI : *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

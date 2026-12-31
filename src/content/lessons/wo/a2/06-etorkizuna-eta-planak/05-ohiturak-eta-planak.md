@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Fan lañu teg "ohi" ci kàddu gu nangu?
   options:
-  - 'Ci muj, ci ginnaaw jëf ju taxaw ji'
+  - 'Ci muj, ci ginnaaw jëf ju taxaw bi'
   - 'Ci ginnaaw partisip bi te amul jëf ju taxaw'
-  - 'Ci diggante partisip bi ak jëf ju taxaw ji'
-  - 'Ci njëlbéen, ci kanam sije bi'
+  - 'Ci diggante partisip bi ak jëf ju taxaw bi'
+  - 'Ci njëlbéen, ci kanamu sije bi'
   answer: 2
   explanation: 'Partisip + **ohi** + jëf ju taxaw: bazkaldu **ohi** dugu, etorri **ohi** da. Du ci kanam, du ci muj.'
 - id: ex-a2-et5-mc3
@@ -39,7 +39,7 @@ exercises:
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = faraloon naa def (ohi + jëf ju taxaw ci pase). Yeneen yi: dinaa def / damay def / def naa ko téy.'
+  explanation: '*Egin ohi nuen* = faraloon naa def (ohi + jëf ju taxaw ci pase). Yeneen yi: dinaa def / damay def / def naa ko tey.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
   prompt: Faral nanu lekk ci kër maam bu jigéen = amonaren etxean bazkaldu ___ dugu.

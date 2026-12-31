@@ -5,7 +5,7 @@ code: 05-nire-auzokideak
 unit: 10-mi-gente
 level: a1
 order: 5
-title: Nire auzokideak — Drei Nachbarn beschreiben
+title: Nire auzokideak – Drei Nachbarn beschreiben
 estimatedMinutes: 12
 covers:
 - social-relations
@@ -26,19 +26,19 @@ exercises:
   explanation: "Zuerst stellst du sie vor (Hau X da), dann fügst du Informationen hinzu (Bera Y da), und zum Schluss erzählst du, was sie macht (Berak Z egiten du)."
 - id: ex-10-05-mc2
   type: multiple-choice
-  prompt: '"Nire bizilaguna 75 urteko jubilatua da" bedeutet …'
+  prompt: '„Nire bizilaguna 75 urteko jubilatua da“ bedeutet …'
   options:
   - Mein Nachbar ist 75 Jahre alt und im Ruhestand
   - Mein Nachbar ist vor 75 Jahren in Rente gegangen
   - Mein Nachbar arbeitet in der 75
   - Ich habe 75 Nachbarn im Ruhestand
   answer: 0
-  explanation: '"75 urteko jubilatua" = ein 75-jähriger Rentner. Struktur: "X urteko Y" gibt Alter + Substantiv an.'
+  explanation: '„75 urteko jubilatua“ = ein 75-jähriger Rentner. Struktur: „X urteko Y“ gibt Alter + Substantiv an.'
 - id: ex-10-05-fb1
   type: fill-in-blank
   prompt: "Meine Nachbarn sind sympathisch = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" oder \"jatorrak\" sind die beiden gebräuchlichsten Adjektive für „sympathisch/nett“ im Plural. Es geht auch \"sinpatikoak\"."
+  explanation: '„Atseginak“ oder „jatorrak“ sind die beiden gebräuchlichsten Adjektive für „sympathisch/nett“ im Plural. Es geht auch „sinpatikoak“.'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
@@ -99,11 +99,11 @@ Diese Lektion fasst alles aus Thema 10 zusammen. Hier übst du etwas Konkretes u
 
 Halte dich für jeden Nachbarn immer an diese Bausteine. Wenn du sie hast, ergibt sich die Beschreibung von selbst:
 
-1. **Vorstellung** — *Hau nire bizilaguna da. Bera X-koa da.* (woher er/sie kommt)
-2. **Alter / Familienstand** — *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
-3. **Beruf** — *Bera Y da.* oder *Y-an lan egiten du.*
-4. **Charakter** — *Oso jatorra da.* oder *Lasaia / Berritsua da.*
-5. **Eigenes Detail** — etwas, das du beobachtest: wann du ihn/sie siehst, was er/sie macht.
+1. **Vorstellung** – *Hau nire bizilaguna da. Bera X-koa da.* (woher er/sie kommt)
+2. **Alter / Familienstand** – *X urte ditu. Ezkonduta dago. / Ezkongabea da.*
+3. **Beruf** – *Bera Y da.* oder *Y-an lan egiten du.*
+4. **Charakter** – *Oso jatorra da.* oder *Lasaia / Berritsua da.*
+5. **Eigenes Detail** – etwas, das du beobachtest: wann du ihn/sie siehst, was er/sie macht.
 
 > Du musst nicht alle fünf Punkte nennen. Mit drei hast du schon eine Beschreibung.
 
@@ -123,7 +123,7 @@ Halte dich für jeden Nachbarn immer an diese Bausteine. Wenn du sie hast, ergib
 
 ## Beispieltext
 
-> *Nire atarian hiru bizilagun nagusi ditugu — bakoitza solairu batean.*
+> *Nire atarian hiru bizilagun nagusi ditugu – bakoitza solairu batean.*
 >
 > ***Lehenengoa Marina da.*** *Bera 70 urteko jubilatua da, lehenengo solairuan bizi da. Bakarrik bizi da, baina txakur batekin. Oso atsegina eta berritsua da: igogailuan beti hitz egiten du.*
 >

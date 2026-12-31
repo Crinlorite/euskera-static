@@ -52,18 +52,30 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "Que veux-tu ?" }
-    - { eu: "Zer hartuko duzu?", es: "Que vas-tu prendre ?" }
-    - { eu: "Hartuko dut...", es: "Je vais prendre..." }
-    - { eu: "Niretzat...", es: "Pour moi..." }
-    - { eu: "Eta zuretzat?", es: "Et pour toi ?" }
-    - { eu: "Hasteko...", es: "Pour commencer..." }
-    - { eu: "Bigarrenerako...", es: "Comme plat principal..." }
-    - { eu: "Postrerako...", es: "En dessert..." }
-    - { eu: "Edateko, ardo beltza", es: "Pour boire, du vin rouge" }
-    - { eu: "Nahiago dut...", es: "Je préfère..." }
-    - { eu: "Ez dut nahi", es: "Je ne veux pas" }
-    - { eu: "Ez zait gustatzen", es: "Je n'aime pas" }
+  - eu: "Zer nahi duzu?"
+    es: "Que désirez-vous ?"
+  - eu: "Zer hartuko duzu?"
+    es: "Qu'allez-vous prendre ?"
+  - eu: "Hartuko dut..."
+    es: "Je vais prendre..."
+  - eu: "Niretzat..."
+    es: "Pour moi..."
+  - eu: "Eta zuretzat?"
+    es: "Et pour toi ?"
+  - eu: "Hasteko..."
+    es: "Pour commencer..."
+  - eu: "Bigarrenerako..."
+    es: "Comme plat principal..."
+  - eu: "Postrerako..."
+    es: "En dessert..."
+  - eu: "Edateko, ardo beltza"
+    es: "Pour boire, du vin rouge"
+  - eu: "Nahiago dut..."
+    es: "Je préfère..."
+  - eu: "Ez dut nahi"
+    es: "Je ne veux pas"
+  - eu: "Ez zait gustatzen"
+    es: "Je n'aime pas"
 - id: ex-esk-mp
   type: match-pairs
   pairs:

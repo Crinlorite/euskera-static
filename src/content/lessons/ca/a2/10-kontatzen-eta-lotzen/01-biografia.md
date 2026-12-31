@@ -45,34 +45,34 @@ exercises:
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
-  - eu: jaio
-    es: néixer
-  - eu: hazi
-    es: créixer
-  - eu: ikasketak egin
-    es: estudiar (cursar estudis)
-  - eu: lanean hasi
-    es: començar a treballar
-  - eu: ezkondu
-    es: casar-se
-  - eu: seme-alabak izan
-    es: tenir fills
-  - eu: bizi izan
-    es: viure (una època)
-  - eu: erretiroa hartu
-    es: jubilar-se
-  - eu: hil
-    es: morir
-  - eu: gaztaroa
-    es: la joventut
-  - eu: ezaguna egin zen
-    es: es va fer conegut/da
-  - eu: sari bat irabazi zuen
-    es: va guanyar un premi
-  - eu: garai hartan
-    es: en aquella època
-  - eu: urte askoan
-    es: durant molts anys
+  - eu: "jaio"
+    es: "néixer"
+  - eu: "hazi"
+    es: "créixer"
+  - eu: "ikasketak egin"
+    es: "estudiar (cursar estudis)"
+  - eu: "lanean hasi"
+    es: "començar a treballar"
+  - eu: "ezkondu"
+    es: "casar-se"
+  - eu: "seme-alabak izan"
+    es: "tenir fills"
+  - eu: "bizi izan"
+    es: "viure (una època)"
+  - eu: "erretiroa hartu"
+    es: "jubilar-se"
+  - eu: "hil"
+    es: "morir"
+  - eu: "gaztaroa"
+    es: "la joventut"
+  - eu: "ezaguna egin zen"
+    es: "es va fer conegut/coneguda"
+  - eu: "sari bat irabazi zuen"
+    es: "va guanyar un premi"
+  - eu: "garai hartan"
+    es: "en aquella època"
+  - eu: "urte askoan"
+    es: "durant molts anys"
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:

@@ -45,38 +45,51 @@ exercises:
   type: fill-in-blank
   prompt: "A barát miatt = lagun___ ."
   answers: ["arengatik", "agatik", aren erruz, aren kulpaz]
-  explanation: "NORENGATIK okhatározó eset. Egyes számban *-ren-*nel is, anélkül is jó: *lagunarengatik* = *lagunagatik* = a barát miatt. Többes számban *-engatik*: *lagunengatik* = a barátok miatt."
+  explanation: 'NORENGATIK okhatározó eset. Egyes számban *-ren-* taggal is, anélkül is jó: *lagunarengatik* = *lagunagatik* = a barát miatt. Többes számban *-engatik*: *lagunengatik* = a barátok miatt.'
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "számára (címzett, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "-ig (NORAINO)" }
-    - { eu: "-(r)antz", es: "felé (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "miatt (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "-i (hely/idő, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "nekem, a számomra" }
-    - { eu: "guretzat", es: "nekünk, a számunkra" }
-    - { eu: "mendiraino", es: "a hegyig" }
-    - { eu: "etxerantz", es: "haza felé" }
-    - { eu: "zergatik", es: "miért? (ok)" }
-    - { eu: "Bilboko", es: "bilbaói (jelző)" }
-    - { eu: "gaurko", es: "mai" }
-    - { eu: "atzoko", es: "tegnapi" }
+  - eu: "-(r)entzat"
+    es: "számára (címzett, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "-ig (NORAINO)"
+  - eu: "-(r)antz"
+    es: "felé (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "miatt (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "-i (hely/idő, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "nekem, számomra"
+  - eu: "guretzat"
+    es: "nekünk, számunkra"
+  - eu: "mendiraino"
+    es: "a hegyig"
+  - eu: "etxerantz"
+    es: "hazafelé"
+  - eu: "zergatik"
+    es: "miért? (ok)"
+  - eu: "Bilboko"
+    es: "bilbaói (jelző)"
+  - eu: "gaurko"
+    es: "mai"
+  - eu: "atzoko"
+    es: "tegnapi"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: a barátnak
-  - eu: mendiraino
-    es: a hegyig
-  - eu: etxerantz
-    es: haza felé
-  - eu: lagunarengatik
-    es: a barát miatt
-  - eu: Bilboko jendea
-    es: a bilbaói emberek
-  - eu: gaurko egunkaria
-    es: a mai újság
+  - eu: "lagunarentzat"
+    es: "a barátnak"
+  - eu: "mendiraino"
+    es: "a hegyig"
+  - eu: "etxerantz"
+    es: "hazafelé"
+  - eu: "lagunarengatik"
+    es: "a barát miatt"
+  - eu: "Bilboko jendea"
+    es: "a bilbaói emberek"
+  - eu: "gaurko egunkaria"
+    es: "a mai újság"
 ---
 
 Ez az összefoglaló lecke **négy új esetet** ismétel át, amelyekkel az A2 bővíti az A1 eszköztárát (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ezek bármelyik A2-es vizsgán előfordulnak, és teljessé teszik a baszk "esetrózsát".

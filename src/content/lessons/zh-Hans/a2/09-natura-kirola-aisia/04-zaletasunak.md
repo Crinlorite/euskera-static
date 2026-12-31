@@ -45,7 +45,7 @@ exercises:
   - afiziorik
   - hobby
   - hobbyrik
-  explanation: '*Zaletasuna* = 爱好。“Nire zaletasun gogokoena”或“nire zaletasunik gogokoena”——两种说法都可以（-ik是最高级形式，见第04单元）。'
+  explanation: '*Zaletasuna* = 爱好。“Nire zaletasun gogokoena”或“nire zaletasunik gogokoena”——两种说法都可以（最高级可搭配 -ik，见第04单元）。'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:

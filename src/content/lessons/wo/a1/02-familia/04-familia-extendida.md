@@ -5,7 +5,7 @@ code: 04-familia-extendida
 unit: 02-familia
 level: a1
 order: 4
-title: Njaboot bu yaatu
+title: 'Njaboot gu yaatu'
 estimatedMinutes: 10
 covers:
 - family-extended

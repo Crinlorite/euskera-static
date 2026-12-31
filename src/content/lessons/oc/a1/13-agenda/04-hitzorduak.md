@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"Quèdi damb Mikel deman" se ditz…'
+  prompt: '"Quedarè damb Mikel deman" se ditz…'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
@@ -55,47 +55,47 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: rendètz-vos
-  - eu: bilera
-    es: reünion
-  - eu: Bilera dut
-    es: È reünion
-  - eu: Mikelekin geratu naiz
-    es: È quedat damb Mikel
-  - eu: Mikelekin geratuko naiz
-    es: Quedarè damb Mikel
-  - eu: Zer ordutan geratuko gara?
-    es: A quina ora quedam?
-  - eu: Bederatziak aldera
-    es: Cap as nau
-  - eu: Libre nago
-    es: Sò liure
-  - eu: Lanpetuta nago
-    es: Sò ocupat/ada
-  - eu: Ezin dut, beste plan bat dut
-    es: Non pòdi, è un aute plan
-  - eu: Ados!
-    es: D'acòrd!
-  - eu: dentista
-    es: dentista
-  - eu: medikua
-    es: eth metge
+  - eu: "hitzordua"
+    es: "rendètz-vos"
+  - eu: "bilera"
+    es: "reünion"
+  - eu: "Bilera dut"
+    es: "È reünion"
+  - eu: "Mikelekin geratu naiz"
+    es: "È quedat damb Mikel"
+  - eu: "Mikelekin geratuko naiz"
+    es: "Quedarè damb Mikel"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "A quina ora quedam?"
+  - eu: "Bederatziak aldera"
+    es: "Cap as nau"
+  - eu: "Libre nago"
+    es: "Sò liure"
+  - eu: "Lanpetuta nago"
+    es: "Sò ocupat/ada"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "Non pòdi, è un aute plan"
+  - eu: "Ados!"
+    es: "D'acòrd!"
+  - eu: "dentista"
+    es: "dentista"
+  - eu: "medikua"
+    es: "eth mètge"
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: encontre
-  - eu: bilera
-    es: reünion
-  - eu: libre
-    es: liure
-  - eu: lanpetuta
-    es: ocupat/da
-  - eu: geratu
-    es: donar-se encontre
-  - eu: geratuko gara
-    es: mos trobaram
+  - eu: "hitzordua"
+    es: "rendètz-vos"
+  - eu: "bilera"
+    es: "reünion"
+  - eu: "libre"
+    es: "liure"
+  - eu: "lanpetuta"
+    es: "ocupat/ada"
+  - eu: "geratu"
+    es: "quedar"
+  - eu: "geratuko gara"
+    es: "quedaram"
 ---
 
 Ua agenda viva ei plea de rendètz-vos e compromisi. Aguesta leçon t'ensenhe a parlar-ne: auer un rendètz-vos, quedar damb quauquarrés, díder se ès liure.

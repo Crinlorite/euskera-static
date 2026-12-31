@@ -15,22 +15,22 @@ exercises:
 - id: ex-aatz-mp
   type: match-pairs
   pairs:
-  - eu: aurrean
-    es: delantre
-  - eu: atzean
-    es: detrás
-  - eu: ondoan
-    es: al llau
-  - eu: gainean
-    es: encima
-  - eu: azpian
-    es: debaxo
-  - eu: artean
-    es: ente
-  - eu: ezkerrean
-    es: a la esquierda
-  - eu: eskuinean
-    es: a la drecha
+  - eu: "aurrean"
+    es: "delantre"
+  - eu: "atzean"
+    es: "detrás"
+  - eu: "ondoan"
+    es: "al llau"
+  - eu: "gainean"
+    es: "enriba"
+  - eu: "azpian"
+    es: "debaxo"
+  - eu: "artean"
+    es: "ente"
+  - eu: "ezkerrean"
+    es: "a la esquierda"
+  - eu: "eskuinean"
+    es: "a la derecha"
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '"El gatu ta debaxo de la mesa" — la pallabra correuta ye:'
@@ -71,34 +71,34 @@ exercises:
 - id: ex-aatz-fc
   type: flashcards
   cards:
-  - eu: aurrean
-    es: delantre
-  - eu: atzean
-    es: detrás
-  - eu: ondoan
-    es: al llau
-  - eu: gainean
-    es: enriba
-  - eu: azpian
-    es: debaxo
-  - eu: artean
-    es: ente
-  - eu: ezkerrean
-    es: a la esquierda
-  - eu: eskuinean
-    es: a la drecha
-  - eu: barruan
-    es: dientro
-  - eu: kanpoan
-    es: fuera
-  - eu: erdian
-    es: nel mediu
-  - eu: hemen
-    es: equí
-  - eu: hor
-    es: ehí
-  - eu: han
-    es: ellí
+  - eu: "aurrean"
+    es: "delantre"
+  - eu: "atzean"
+    es: "detrás"
+  - eu: "ondoan"
+    es: "al llau"
+  - eu: "gainean"
+    es: "enriba"
+  - eu: "azpian"
+    es: "debaxo"
+  - eu: "artean"
+    es: "ente"
+  - eu: "ezkerrean"
+    es: "a la esquierda"
+  - eu: "eskuinean"
+    es: "a la derecha"
+  - eu: "barruan"
+    es: "dientro"
+  - eu: "kanpoan"
+    es: "fuera"
+  - eu: "erdian"
+    es: "nel mediu"
+  - eu: "hemen"
+    es: "equí"
+  - eu: "hor"
+    es: "ehí"
+  - eu: "han"
+    es: "ellí"
 ---
 
 Una vegada sabes dicir "ta en X", el siguiente pasu ye dicir **ónde exautamente**: enriba, debaxo, al llau, detrás… N'eusquera estes posiciones constrúyense siempre col patrón **llugar de referencia + posición**.

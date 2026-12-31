@@ -30,60 +30,60 @@ exercises:
   - واش نگلس؟
   - ما تگلسش
   answer: 0
-  explanation: 'الأمر الإيجابي اللي كيتستعمل بزاف كيتكون غير بـpartizipioa: *hartu* (خود)، *eseri* (گلس). و"عافاك" هي *mesedez*.'
+  explanation: 'الأمر الإيجابي اللي كيتستعمل بزاف كيتكون غير بـ partizipioa: *hartu* (خود)، *eseri* (گلس). و"عافاك" هي *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "عطيني الما، عافاك = ___ ura, mesedez."
   answers: ["emadazu", "eman", "eman iezadazu", idazu, indazu, emadak, emadan, eman niri]
-  explanation: "*Emadazu* = \"عطيني\" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ*zu* و لـ*niri*). وحتى partizipioa بوحدو صالح: *Eman ura, mesedez*."
+  explanation: '*Emadazu* = "عطيني" (صيغة الأمر NOR-NORI-NORK مع *eman*، موجهة لـ *zu* ولـ *niri*). وحتى partizipioa بوحدو صالح: *Eman ura, mesedez*.'
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
-  - eu: zatoz
-    es: أجي (نتا)
-  - eu: zatozte
-    es: أجيو (نتوما)
-  - eu: zoaz
-    es: سير (نتا)
-  - eu: zoazte
-    es: سيرو (نتوما)
-  - eu: hartu
-    es: خود / شد
-  - eu: eseri
-    es: گلس
-  - eu: jaiki
-    es: نوض
-  - eu: itxoin
-    es: تسنى
-  - eu: entzun
-    es: سمع
-  - eu: errepikatu
-    es: عاود
-  - eu: idatzi
-    es: كتب
-  - eu: irakurri
-    es: قرا
-  - eu: emadazu
-    es: عطيني
-  - eu: esadazu
-    es: گول ليا
-  - eu: lasai
-    es: هدن راسك (بشوية)
+  - eu: "zatoz"
+    es: "أجي (نتا)"
+  - eu: "zatozte"
+    es: "أجيو (نتوما)"
+  - eu: "zoaz"
+    es: "سير (نتا)"
+  - eu: "zoazte"
+    es: "سيرو (نتوما)"
+  - eu: "hartu"
+    es: "خود / شد"
+  - eu: "eseri"
+    es: "گلس"
+  - eu: "jaiki"
+    es: "نوض"
+  - eu: "itxoin"
+    es: "تسنى"
+  - eu: "entzun"
+    es: "سمع"
+  - eu: "errepikatu"
+    es: "عاود"
+  - eu: "idatzi"
+    es: "كتب"
+  - eu: "irakurri"
+    es: "قرا"
+  - eu: "emadazu"
+    es: "عطيني"
+  - eu: "esadazu"
+    es: "قول ليا"
+  - eu: "lasai"
+    es: "هدن راسك (بشوية)"
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
-  - eu: Zatoz hona
-    es: أجي لهنا
-  - eu: Hartu hau
-    es: خود هادي
-  - eu: Eseri hemen
-    es: گلس هنا
-  - eu: Esadazu egia
-    es: گول ليا الصح
-  - eu: Itxoin pixka bat
-    es: تسنى شوية
-  - eu: Errepikatu mesedez
-    es: عاود عافاك
+  - eu: "Zatoz hona"
+    es: "أجي لهنا"
+  - eu: "Hartu hau"
+    es: "خود هادي"
+  - eu: "Eseri hemen"
+    es: "گلس هنا"
+  - eu: "Esadazu egia"
+    es: "قول ليا الصح"
+  - eu: "Itxoin pixka bat"
+    es: "تسنى شوية"
+  - eu: "Errepikatu mesedez"
+    es: "عاود عافاك"
 ---
 
 **صيغة الأمر** (*agintera*) كتستعمل باش تعطي تعليمات، تطلب حوايج، ولا تعطي نصائح. فالباسكية هي **ساهلة بزاف كثر من داكشي اللي كيبان**: الصيغة اللي كتستعمل بزاف تقريبا ديما هي نفس **partizipioa** ديال الفعل.

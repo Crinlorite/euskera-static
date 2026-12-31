@@ -15,20 +15,20 @@ exercises:
 - id: ex-no-mp
   type: match-pairs
   pairs:
-  - eu: jo ezkerrera
-    es: xira a la esquierda
-  - eu: jo eskuinera
-    es: xira a la derecha
-  - eu: segi aurrera
-    es: sigue rectu / p'alantre
-  - eu: zeharkatu
-    es: crucia
-  - eu: igo eskailerak
-    es: xube les escaleres
-  - eu: jaitsi aldapa
-    es: baxa la cuesta
-  - eu: egin atzera
-    es: vuelvi atrás
+  - eu: "jo ezkerrera"
+    es: "xira a la esquierda"
+  - eu: "jo eskuinera"
+    es: "xira a la derecha"
+  - eu: "segi aurrera"
+    es: "sigui rectu / p'alantre"
+  - eu: "zeharkatu"
+    es: "crucia"
+  - eu: "igo eskailerak"
+    es: "xubi les escaleres"
+  - eu: "jaitsi aldapa"
+    es: "baxa la cuesta"
+  - eu: "egin atzera"
+    es: "vuelvi atrás"
 - id: ex-no-mc1
   type: multiple-choice
   prompt: ¿Cómo diríes "xira a la esquierda nel semáforu"?
@@ -51,7 +51,7 @@ exercises:
   explanation: "De \"zehar\" (al traviés). \"Zeharkatu kalea / zebra-bidea\" = cruciar la cai / el pasu de cebra."
 - id: ex-no-fb1
   type: fill-in-blank
-  prompt: Sigue rectu = ___ aurrera.
+  prompt: 'Sigui rectu = ___ aurrera.'
   answers:
   - Segi
   - segi
@@ -69,7 +69,7 @@ exercises:
   - Zuzen jarraitu
   - Jo zuzen
   - Zoaz zuzen
-  explanation: '"Segi aurrera" o "jarraitu aurrera" — dambos válidos pa "sigue rectu".'
+  explanation: '"Segi aurrera" o "jarraitu aurrera" — dambos válidos pa "sigui rectu".'
 - id: ex-no-mc3
   type: multiple-choice
   prompt: Quies pidir señes pa llegar al hospital. ¿Qué dices?
@@ -83,26 +83,46 @@ exercises:
 - id: ex-no-fc
   type: flashcards
   cards:
-    - { eu: "ezkerra", es: "esquierda" }
-    - { eu: "eskuina", es: "derecha" }
-    - { eu: "aurrera", es: "p'alantre" }
-    - { eu: "atzera", es: "p'atrás" }
-    - { eu: "jo ezkerrera", es: "xira a la esquierda" }
-    - { eu: "jo eskuinera", es: "xira a la derecha" }
-    - { eu: "segi aurrera", es: "sigue rectu" }
-    - { eu: "jarraitu zuzen", es: "continúa rectu" }
-    - { eu: "zeharkatu", es: "cruciar" }
-    - { eu: "zebra-bidea", es: "pasu de cebra" }
-    - { eu: "semaforoa", es: "semáforu" }
-    - { eu: "bidegurutzea", es: "cruce" }
-    - { eu: "errepidea", es: "carretera" }
-    - { eu: "kalea", es: "cai" }
-    - { eu: "aldapa", es: "cuesta" }
-    - { eu: "eskailerak", es: "escaleres" }
-    - { eu: "igo", es: "xubir" }
-    - { eu: "jaitsi", es: "baxar" }
-    - { eu: "gertu", es: "cerca" }
-    - { eu: "urrun", es: "lloñe" }
+  - eu: "ezkerra"
+    es: "esquierda"
+  - eu: "eskuina"
+    es: "derecha"
+  - eu: "aurrera"
+    es: "p'alantre"
+  - eu: "atzera"
+    es: "p'atrás"
+  - eu: "jo ezkerrera"
+    es: "xira a la esquierda"
+  - eu: "jo eskuinera"
+    es: "xira a la derecha"
+  - eu: "segi aurrera"
+    es: "sigui rectu"
+  - eu: "jarraitu zuzen"
+    es: "continúa rectu"
+  - eu: "zeharkatu"
+    es: "cruciar"
+  - eu: "zebra-bidea"
+    es: "pasu de cebra"
+  - eu: "semaforoa"
+    es: "semáforu"
+  - eu: "bidegurutzea"
+    es: "cruce"
+  - eu: "errepidea"
+    es: "carretera"
+  - eu: "kalea"
+    es: "cai"
+  - eu: "aldapa"
+    es: "cuesta"
+  - eu: "eskailerak"
+    es: "escaleres"
+  - eu: "igo"
+    es: "xubir"
+  - eu: "jaitsi"
+    es: "baxar"
+  - eu: "gertu"
+    es: "cerca"
+  - eu: "urrun"
+    es: "lloñe"
 ---
 
 Cuando daquién te pregunta cómo llegar a un sitiu — o cuando te pierdes y preguntes tu — necesites un puñáu de verbos imperativos y d'alverbios de direición. Nesta lleición axuntamos lo esencial.

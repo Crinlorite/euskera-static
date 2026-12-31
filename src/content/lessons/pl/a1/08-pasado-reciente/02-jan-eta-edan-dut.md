@@ -34,13 +34,13 @@ exercises:
   explanation: "W Hegoalde *gosaldu* jest przechodni (ma domyślne dopełnienie: śniadanie). Podmiot przyjmuje NORK (-k): *Mikelek*; czasownik posiłkowy to *du*. W Iparralde łączy się z *da* i bez -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Kupiliśmy chleb = Ogia erosi ___.
+  prompt: 'Kupiliśmy chleb (dzisiaj) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" łączy się z ukan; „my” → *dugu*. Podmiot: *guk*. Wynik: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Oni/one wypili/wypiły wino = Ardoa edan ___.
+  prompt: 'Oni/one wypili/wypiły wino (dzisiaj) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" łączy się z ukan; „oni/one” → *dute*. Podmiot: *haiek*. Wynik: *haiek ardoa edan dute*.'
@@ -66,38 +66,38 @@ exercises:
 - id: ex-02-jed-fc
   type: flashcards
   cards:
-  - eu: jan dut
-    es: zjadłem/-am
-  - eu: edan dut
-    es: wypiłem/-am
-  - eu: ikusi dut
-    es: zobaczyłem/-am
-  - eu: irakurri dut
-    es: przeczytałem/-am
-  - eu: erosi dut
-    es: kupiłem/-am
-  - eu: egin dut
-    es: zrobiłem/-am
-  - eu: ekarri dut
-    es: przyniosłem/-am
-  - eu: eraman dut
-    es: zaniosłem/-am
-  - eu: hartu dut
-    es: wziąłem/-am
-  - eu: eskatu dut
-    es: poprosiłem/-am / zamówiłem/-am
-  - eu: ikasi dut
-    es: nauczyłem/-am się
-  - eu: gosaldu dut
-    es: zjadłem/-am śniadanie
-  - eu: bazkaldu dut
-    es: zjadłem/-am obiad
-  - eu: afaldu dut
-    es: zjadłem/-am kolację
-  - eu: lan egin dut
-    es: pracowałem/-am
-  - eu: lo egin dut
-    es: spałem/-am
+  - eu: "jan dut"
+    es: "zjadłem/-am"
+  - eu: "edan dut"
+    es: "wypiłem/-am"
+  - eu: "ikusi dut"
+    es: "zobaczyłem/-am"
+  - eu: "irakurri dut"
+    es: "przeczytałem/-am"
+  - eu: "erosi dut"
+    es: "kupiłem/-am"
+  - eu: "egin dut"
+    es: "zrobiłem/-am"
+  - eu: "ekarri dut"
+    es: "przyniosłem/-am"
+  - eu: "eraman dut"
+    es: "zaniosłem/-am"
+  - eu: "hartu dut"
+    es: "wziąłem/wzięłam"
+  - eu: "eskatu dut"
+    es: "poprosiłem/-am / zamówiłem/-am"
+  - eu: "ikasi dut"
+    es: "nauczyłem/-am się"
+  - eu: "gosaldu dut"
+    es: "zjadłem/-am śniadanie"
+  - eu: "bazkaldu dut"
+    es: "zjadłem/-am obiad"
+  - eu: "afaldu dut"
+    es: "zjadłem/-am kolację"
+  - eu: "lan egin dut"
+    es: "pracowałem/-am"
+  - eu: "lo egin dut"
+    es: "spałem/-am"
 ---
 
 **Czasowniki przechodnie** to te, które przyjmują dopełnienie: ktoś je *coś*, widzi *coś*, czyta *coś*. W języku baskijskim te czasowniki używają czasownika posiłkowego **ukan** (dut, duzu, du…). W czasie przeszłym niedawnym wzór jest następujący:

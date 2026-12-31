@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-de4-mc1
   type: multiple-choice
-  prompt: '"Uste dut ona dela" 的意思是…'
+  prompt: '"Uste dut ona dela" 的意思是……'
   options:
   - 我认为这很好
   - 我想成为好人
   - 这好吗？
   - 我不认为这很好
   answer: 0
-  explanation: '*Uste dut + -ela* = “我认为...” 加上带-ela的从句动词。*Da → dela*。'
+  explanation: '*Uste dut + -ela* = “我认为……” 加上带-ela的从句动词。*Da → dela*。'
 - id: ex-a2-de4-mc2
   type: multiple-choice
   prompt: 在巴斯克语中，表示“因为”的从句后缀怎么说？
@@ -41,28 +41,28 @@ exercises:
 - id: ex-a2-de4-fc
   type: flashcards
   cards:
-  - eu: uste dut
-    es: 我认为
-  - eu: iruditzen zait
-    es: 在我看来
-  - eu: nire ustez
-    es: 依我之见
-  - eu: badakit
-    es: '我知道'
-  - eu: ados nago
-    es: 我同意
-  - eu: ez nago ados
-    es: 我不同意
-  - eu: -lako
-    es: 因为（后缀）
-  - eu: zeren
-    es: 因为（连词）
-  - eu: -(e)la
-    es: '...这回事（补语）'
-  - eu: argi dago
-    es: 很明显
-  - eu: egia da
-    es: 是真的
+  - eu: "uste dut"
+    es: "我认为"
+  - eu: "iruditzen zait"
+    es: "在我看来"
+  - eu: "nire ustez"
+    es: "依我之见"
+  - eu: "badakit"
+    es: "我知道"
+  - eu: "ados nago"
+    es: "我同意"
+  - eu: "ez nago ados"
+    es: "我不同意"
+  - eu: "-lako"
+    es: "因为（后缀）"
+  - eu: "zeren"
+    es: "因为（连词）"
+  - eu: "-(e)la"
+    es: "……这回事（补语）"
+  - eu: "argi dago"
+    es: "很明显"
+  - eu: "egia da"
+    es: "是真的"
 - id: ex-a2-de4-mp
   type: match-pairs
   pairs:

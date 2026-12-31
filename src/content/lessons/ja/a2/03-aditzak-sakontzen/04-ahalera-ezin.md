@@ -39,19 +39,32 @@ exercises:
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-    - { eu: "dezaket", es: "私は（それを）できる [NOR-NORK]" }
-    - { eu: "dezakezu", es: "君は（それを）できる" }
-    - { eu: "dezake", es: "彼/彼女は（それを）できる" }
-    - { eu: "dezakegu", es: "私たちは（それを）できる" }
-    - { eu: "dezakete", es: "彼ら/彼女らは（それを）できる" }
-    - { eu: "naiteke", es: "私はできる（NOR; 行く、来る、いる）" }
-    - { eu: "zaitezke", es: "君はできる（NOR）" }
-    - { eu: "daiteke", es: "彼/彼女はできる（NOR）" }
-    - { eu: "gaitezke", es: "私たちはできる（NOR）" }
-    - { eu: "daitezke", es: "彼ら/彼女らはできる（NOR）" }
-    - { eu: "ezin dut", es: "私はできない（NOR-NORK）" }
-    - { eu: "ezin naiz etorri", es: "来られない（NOR）" }
-    - { eu: "ahal duzu?", es: "できる？（口語のバリエーション）" }
+  - eu: "dezaket"
+    es: "私は（それを）できる [NOR-NORK]"
+  - eu: "dezakezu"
+    es: "あなたは（それを）できる"
+  - eu: "dezake"
+    es: "彼/彼女は（それを）できる"
+  - eu: "dezakegu"
+    es: "私たちは（それを）できる"
+  - eu: "dezakete"
+    es: "彼ら/彼女らは（それを）できる"
+  - eu: "naiteke"
+    es: "私はできる（NOR; 行く、来る、いる）"
+  - eu: "zaitezke"
+    es: "あなたはできる（NOR）"
+  - eu: "daiteke"
+    es: "彼/彼女はできる（NOR）"
+  - eu: "gaitezke"
+    es: "私たちはできる（NOR）"
+  - eu: "daitezke"
+    es: "彼ら/彼女らはできる（NOR）"
+  - eu: "ezin dut"
+    es: "私はできない（NOR-NORK）"
+  - eu: "ezin naiz etorri"
+    es: "来られない（NOR）"
+  - eu: "ahal duzu?"
+    es: "できる？（口語のバリエーション）"
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:

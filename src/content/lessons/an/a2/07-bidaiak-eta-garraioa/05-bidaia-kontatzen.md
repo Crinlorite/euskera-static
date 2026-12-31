@@ -39,56 +39,56 @@ exercises:
   explanation: 'NOR-NORK en pasau, nusatros: **genuen**. L''anecdota clasica de tot viache que se precie.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Lo pasemos muit bien = oso ondo pasatu ___.
+  prompt: 'Lo pasemos muito bien = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = pasar-lo bien. En pasau, nusatros: oso ondo pasatu **genuen**. A frase que resume tot buen viache.'
 - id: ex-a2-bi5-fc
   type: flashcards
   cards:
-  - eu: bidaia
-    es: o viache
-  - eu: oporrak
-    es: as vacanzas
-  - eu: iaz
-    es: l'anyo pasau
-  - eu: itzulera
-    es: a tornada / o regreso
-  - eu: oso ondo pasatu genuen
-    es: lo pasemos muit bien
-  - eu: argazkiak atera genituen
-    es: ficiemos fotos
-  - eu: toki askotara joan ginen
-    es: fuemos ta muitos puestos
-  - eu: jende jatorra ezagutu genuen
-    es: conociemos chent maixica
-  - eu: galdu egin ginen
-    es: nos perdiemos
-  - eu: merezi izan zuen
-    es: valió la pena
-  - eu: oroigarria
-    es: o recuerdo (souvenir)
-  - eu: paisaia ikusgarria
-    es: un paisache impresionant
-  - eu: bertako janaria
-    es: a chenta local
-  - eu: hurrengoan
-    es: a proxima vegada
+  - eu: "bidaia"
+    es: "o viache"
+  - eu: "oporrak"
+    es: "as vacanzas"
+  - eu: "iaz"
+    es: "l'anyo pasau"
+  - eu: "itzulera"
+    es: "a tornada / o regreso"
+  - eu: "oso ondo pasatu genuen"
+    es: "lo pasemos muito bien"
+  - eu: "argazkiak atera genituen"
+    es: "faciemos fotos"
+  - eu: "toki askotara joan ginen"
+    es: "fuemos ta muitos puestos"
+  - eu: "jende jatorra ezagutu genuen"
+    es: "conoixiemos chent maja"
+  - eu: "galdu egin ginen"
+    es: "nos perdiemos"
+  - eu: "merezi izan zuen"
+    es: "valió a pena"
+  - eu: "oroigarria"
+    es: "o recuerdo (souvenir)"
+  - eu: "paisaia ikusgarria"
+    es: "un paisache impresionant"
+  - eu: "bertako janaria"
+    es: "a chenta local"
+  - eu: "hurrengoan"
+    es: "a proxima vegada"
 - id: ex-a2-bi5-mp
   type: match-pairs
   pairs:
-  - eu: Nora joan zineten?
-    es: T'an fuérez?
-  - eu: Norekin joan zinen?
-    es: Con qui fués?
-  - eu: Zer ikusi zenuten?
-    es: Qué viéz?
-  - eu: Zer moduz bidaia?
-    es: Qué tal o viache?
-  - eu: Primeran, merezi izan zuen
-    es: Chenial, valió la pena
-  - eu: Hurrengoan zurekin!
-    es: A proxima vegada con tu!
+  - eu: "Nora joan zineten?"
+    es: "T'an fuérez?"
+  - eu: "Norekin joan zinen?"
+    es: "Con quí fués?"
+  - eu: "Zer ikusi zenuten?"
+    es: "Qué viez?"
+  - eu: "Zer moduz bidaia?"
+    es: "Qué tal o viache?"
+  - eu: "Primeran, merezi izan zuen"
+    es: "Chenial, valió a pena"
+  - eu: "Hurrengoan zurekin!"
+    es: "A proxima vegada con tu!"
 ---
 
 Cierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar — remata **cuan lo cuentas**. Aquí metes a treballar TOT o pasau d'a unidat 02 con o vocabulario nuevo d'ista.

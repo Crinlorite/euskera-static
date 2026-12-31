@@ -13,22 +13,22 @@ exercises:
 - id: ex-hl-mp
   type: match-pairs
   pairs:
-  - eu: taberna
-    es: حانة
-  - eu: okindegia
-    es: مخبز
-  - eu: botika
-    es: صيدلية
-  - eu: liburutegia
-    es: مكتبة
-  - eu: eliza
-    es: كنيسة
-  - eu: merkatua
-    es: سوق
-  - eu: banketxea
-    es: بنك
-  - eu: ospitalea
-    es: مستشفى
+  - eu: "taberna"
+    es: "حانة"
+  - eu: "okindegia"
+    es: "مخبز"
+  - eu: "botika"
+    es: "صيدلية"
+  - eu: "liburutegia"
+    es: "مكتبة (للقراءة)"
+  - eu: "eliza"
+    es: "كنيسة"
+  - eu: "merkatua"
+    es: "سوق"
+  - eu: "banketxea"
+    es: "بنك"
+  - eu: "ospitalea"
+    es: "مستشفى"
 - id: ex-hl-mc1
   type: multiple-choice
   prompt: تحتاج إلى شراء خبز. إلى أي نوع من المتاجر تذهب؟

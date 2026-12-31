@@ -94,7 +94,7 @@ exercises:
     es: distruge lanul de porumb
 ---
 
-De la peisaj la locuitorii săi: **animalele** — cele de casă, cele de la fermă și cele din pădure. Vocabular plăcut, plin de cuvinte compuse care spun povești (*basurdea* = "porc de pădure").
+De la peisaj la locuitorii săi: **animalele** — cele de casă, cele de la fermă și cele din pădure. Vocabular plăcut, plin de cuvinte compuse care spun povești (*basurdea* = „porc de pădure”).
 
 ## Acasă
 

@@ -47,57 +47,57 @@ exercises:
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
-  - eu: jan dut
-    es: he minchau
-  - eu: edan dut
-    es: he bebiu
-  - eu: ikusi dut
-    es: he visto
-  - eu: irakurri dut
-    es: he leyiu
-  - eu: erosi dut
-    es: he mercau
-  - eu: egin dut
-    es: he feito
-  - eu: hartu dut
-    es: he preso / he collíu
-  - eu: ikasi dut
-    es: he aprendiu / he estudiau
+  - eu: "jan dut"
+    es: "he minchau"
+  - eu: "edan dut"
+    es: "he bebiu"
+  - eu: "ikusi dut"
+    es: "he visto"
+  - eu: "irakurri dut"
+    es: "he leyiu"
+  - eu: "erosi dut"
+    es: "he mercau"
+  - eu: "egin dut"
+    es: "he feito"
+  - eu: "hartu dut"
+    es: "he preso / he pillau"
+  - eu: "ikasi dut"
+    es: "he aprendiu / he estudiau"
 - id: ex-02-jed-fc
   type: flashcards
   cards:
-  - eu: jan dut
-    es: he minchau
-  - eu: edan dut
-    es: he bebiu
-  - eu: ikusi dut
-    es: he visto
-  - eu: irakurri dut
-    es: he leyiu
-  - eu: erosi dut
-    es: he mercau
-  - eu: egin dut
-    es: he feito
-  - eu: ekarri dut
-    es: he trayiu
-  - eu: eraman dut
-    es: he levau
-  - eu: hartu dut
-    es: he preso / he pillau
-  - eu: eskatu dut
-    es: he pediu
-  - eu: ikasi dut
-    es: he aprendiu
-  - eu: gosaldu dut
-    es: he almorzau
-  - eu: bazkaldu dut
-    es: he minchau (a meyodía)
-  - eu: afaldu dut
-    es: he cenau
-  - eu: lan egin dut
-    es: he treballau
-  - eu: lo egin dut
-    es: he dormiu
+  - eu: "jan dut"
+    es: "he minchau"
+  - eu: "edan dut"
+    es: "he bebiu"
+  - eu: "ikusi dut"
+    es: "he visto"
+  - eu: "irakurri dut"
+    es: "he leyiu"
+  - eu: "erosi dut"
+    es: "he mercau"
+  - eu: "egin dut"
+    es: "he feito"
+  - eu: "ekarri dut"
+    es: "he trayiu"
+  - eu: "eraman dut"
+    es: "he levau"
+  - eu: "hartu dut"
+    es: "he preso / he pillau"
+  - eu: "eskatu dut"
+    es: "he demandau"
+  - eu: "ikasi dut"
+    es: "he aprendiu"
+  - eu: "gosaldu dut"
+    es: "he almorzau"
+  - eu: "bazkaldu dut"
+    es: "he minchau (a meyodía)"
+  - eu: "afaldu dut"
+    es: "he cenau"
+  - eu: "lan egin dut"
+    es: "he treballau"
+  - eu: "lo egin dut"
+    es: "he dormiu"
 ---
 
 Os **verbos transitivos** son os que levan obchecto: belún mincha *bella cosa*, veye *bella cosa*, leye *bella cosa*. En basco istos verbos fan servir l'auxiliar **ukan** (dut, duzu, du…). En o pasau recient, a formula ye:

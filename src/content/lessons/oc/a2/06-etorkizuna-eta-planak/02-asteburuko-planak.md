@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etzi" signifique…'
   options:
-  - Abans-d'ager
-  - Anueit
-  - Passat deman
-  - Er an passat
+  - 'Delàger'
+  - 'Anet'
+  - 'Deman passat'
+  - 'Er an passat'
   answer: 2
-  explanation: Era parelha deth passat *herenegun* (abans-d'ager) ei *etzi* (passat deman). Bihar → etzi, coma atzo → herenegun.
+  explanation: 'Era parelha deth passat *herenegun* (delàger) ei *etzi* (deman passat). Bihar → etzi, coma atzo → herenegun.'
 - id: ex-a2-et2-mc2
   type: multiple-choice
   prompt: Quina exprimís ua INTENCION (non un hèt segur)?
@@ -43,7 +43,7 @@ exercises:
   explanation: '*Datorren* (que ven) marque eth futur: datorren astean/hilean/urtean. *Joan den astean* ei just eth contrari: era setmana passada.'
 - id: ex-a2-et2-fb1
   type: fill-in-blank
-  prompt: Qué haràs aguesta fin de setmana? = Zer ___ duzu asteburu honetan?
+  prompt: 'Qué haràs aguest cap de setmana? = Zer ___ duzu asteburu honetan?'
   answers:
   - egingo
   - eginen
@@ -60,49 +60,49 @@ exercises:
 - id: ex-a2-et2-fc
   type: flashcards
   cards:
-  - eu: bihar
-    es: deman
-  - eu: etzi
-    es: passat deman
-  - eu: datorren astean
-    es: era setmana que ven
-  - eu: datorren hilean
-    es: eth mes que ven
-  - eu: datorren urtean
-    es: er an que ven
-  - eu: hurrengo egunean
-    es: ara jornada seguenta
-  - eu: laster
-    es: lèu
-  - eu: aurten
-    es: enguan
-  - eu: asteburuan
-    es: era fin de setmana
-  - eu: oporretan
-    es: de vacances
-  - eu: asmoa dut
-    es: è intencion
-  - eu: erabaki dut
-    es: è decidit
-  - eu: plana
-    es: eth plan
-  - eu: gogoa daukat
-    es: è ganes
+  - eu: "bihar"
+    es: "deman"
+  - eu: "etzi"
+    es: "deman passat"
+  - eu: "datorren astean"
+    es: "era setmana que ven"
+  - eu: "datorren hilean"
+    es: "eth mes que ven"
+  - eu: "datorren urtean"
+    es: "er an que ven"
+  - eu: "hurrengo egunean"
+    es: "ara jornada següenta"
+  - eu: "laster"
+    es: "lèu"
+  - eu: "aurten"
+    es: "enguan"
+  - eu: "asteburuan"
+    es: "eth cap de setmana"
+  - eu: "oporretan"
+    es: "de vacances"
+  - eu: "asmoa dut"
+    es: "è intencion"
+  - eu: "erabaki dut"
+    es: "è decidit"
+  - eu: "plana"
+    es: "eth plan"
+  - eu: "gogoa daukat"
+    es: "è ganes"
 - id: ex-a2-et2-mp
   type: match-pairs
   pairs:
-  - eu: atzo
-    es: ager (passat)
-  - eu: bihar
-    es: deman (futur)
-  - eu: herenegun
-    es: abans-d'ager
-  - eu: etzi
-    es: depús deman
-  - eu: joan den astean
-    es: era setmana passada
-  - eu: datorren astean
-    es: era setmana que ven
+  - eu: "atzo"
+    es: "ager (passat)"
+  - eu: "bihar"
+    es: "deman (futur)"
+  - eu: "herenegun"
+    es: "delàger"
+  - eu: "etzi"
+    es: "deman passat"
+  - eu: "joan den astean"
+    es: "era setmana passada"
+  - eu: "datorren astean"
+    es: "era setmana que ven"
 ---
 
 Ja sabes bastir eth futur. Ara tòque **emplegà'c entad aquerò que servís de vertat en dia a dia: hèr plans**. Aguesta leçon te da es marcaires de temps futur e es estructures entà exprimir intencions e decisions.

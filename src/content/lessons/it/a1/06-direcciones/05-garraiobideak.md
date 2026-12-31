@@ -14,13 +14,20 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-    - { eu: "oinez", es: "a piedi" }
-    - { eu: "autoz", es: "in macchina" }
-    - { eu: "autobusez", es: "in autobus" }
-    - { eu: "trenez", es: "in treno" }
-    - { eu: "bizikletaz", es: "in bicicletta" }
-    - { eu: "hegazkinez", es: "in aereo" }
-    - { eu: "itsasontziz", es: "in nave" }
+  - eu: "oinez"
+    es: "a piedi"
+  - eu: "autoz"
+    es: "in macchina"
+  - eu: "autobusez"
+    es: "in autobus"
+  - eu: "trenez"
+    es: "in treno"
+  - eu: "bizikletaz"
+    es: "in bicicletta"
+  - eu: "hegazkinez"
+    es: "in aereo"
+  - eu: "itsasontziz"
+    es: "in barca"
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Come si dice "Vado in autobus"?

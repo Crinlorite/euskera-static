@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: Lan nga def téy? — pase bu jege
+title: 'Lan nga def tey? — pase bu jege'
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer egin duzu gaur?" maanaam mooy…'
   options:
-  - Lan ngay def bés bu ne?
-  - Lan nga def téy?
-  - Lan ngay def ëllëg?
-  - Ban waxtu la?
+  - 'Lan ngay def bés bu ne?'
+  - 'Lan nga def tey?'
+  - 'Lan ngay def ëllëg?'
+  - 'Ban waxtu la?'
   answer: 1
   explanation: '"Egin" mooy partisip bu "def"; "duzu" mooy anam bu ukan ngir "yow". Boole = "def nga".'
 - id: ex-01-zedi-mc2
@@ -34,45 +34,45 @@ exercises:
   explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñàkk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Lekk naa = jan ___ (jëf ju taxaw bu "man + obje").
+  prompt: 'Lekk naa (tey) = jan ___ (jëf ju taxaw bu "man + obje").'
   answers:
   - dut
   explanation: '"Jan" (lekk) jëf bu am obje la: ànd na ak ukan. "Man" → *dut*. Li ci génn: *jan dut* (lekk naa).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Dem naa = joan ___ (jëf ju taxaw bu "man" amul obje).
+  prompt: 'Dem naa (tey) = joan ___ (jëf ju taxaw bu "man" amul obje).'
   answers:
   - naiz
   explanation: '"Joan" (dem) jëf bu amul obje la: ànd na ak izan. "Man" → *naiz*. Li ci génn: *joan naiz* (dem naa).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: Lan nga def téy?
-  - eu: Zer egin du Mikelek?
-    es: Lan la Mikel def?
-  - eu: Zer egin duzue gaur?
-    es: Lan ngeen def téy?
-  - eu: gaur
-    es: téy
-  - eu: gaur goizean
-    es: téy ci suba
-  - eu: gaur arratsaldean
-    es: téy ci ngoon
-  - eu: partizipioa
-    es: 'partisip (anu jëf bi: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: lekk naa
-  - eu: joan naiz
-    es: dem naa
-  - eu: ikusi dut
-    es: gis naa
-  - eu: etorri naiz
-    es: ñëw naa
-  - eu: gosaldu dut
-    es: ndékki naa
-  - eu: esnatu naiz
-    es: yewwu naa
+  - eu: "Zer egin duzu gaur?"
+    es: "Lan nga def tey?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Lan la Mikel def?"
+  - eu: "Zer egin duzue gaur?"
+    es: "Lan ngeen def tey?"
+  - eu: "gaur"
+    es: "tey"
+  - eu: "gaur goizean"
+    es: "tey ci suba"
+  - eu: "gaur arratsaldean"
+    es: "tey ci ngoon"
+  - eu: "partizipioa"
+    es: "partisip (anu jëf bi: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "lekk naa"
+  - eu: "joan naiz"
+    es: "dem naa"
+  - eu: "ikusi dut"
+    es: "gis naa"
+  - eu: "etorri naiz"
+    es: "ñëw naa"
+  - eu: "gosaldu dut"
+    es: "ndékki naa"
+  - eu: "esnatu naiz"
+    es: "yewwu naa"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

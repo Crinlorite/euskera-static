@@ -34,45 +34,45 @@ exercises:
   explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen è il passato prossimo. Con -tzen è l''abituale.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Ho mangiato = jan ___ (ausiliare per "io + oggetto").
+  prompt: 'Ho mangiato (oggi) = jan ___ (ausiliare per "io + oggetto").'
   answers:
   - dut
   explanation: '"Jan" (mangiare) è transitivo: richiede ukan. "Io" → *dut*. Risultato: *jan dut* (ho mangiato).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Sono andato = joan ___ (ausiliare per "io" senza oggetto).
+  prompt: 'Sono andato/a (oggi) = joan ___ (ausiliare per "io" senza oggetto).'
   answers:
   - naiz
-  explanation: '"Joan" (andare) è intransitivo: richiede izan. "Io" → *naiz*. Risultato: *joan naiz* (sono andato).'
+  explanation: '"Joan" (andare) è intransitivo: richiede izan. "Io" → *naiz*. Risultato: *joan naiz* (sono andato/a).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: Cosa hai fatto oggi?
-  - eu: Zer egin du Mikelek?
-    es: Cosa ha fatto Mikel?
-  - eu: Zer egin duzue gaur?
-    es: Cosa avete fatto oggi?
-  - eu: gaur
-    es: oggi
-  - eu: gaur goizean
-    es: stamattina
-  - eu: gaur arratsaldean
-    es: oggi pomeriggio
-  - eu: partizipioa
-    es: 'participio (forma del verbo: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: ho mangiato
-  - eu: joan naiz
-    es: sono andato
-  - eu: ikusi dut
-    es: ho visto
-  - eu: etorri naiz
-    es: sono venuto
-  - eu: gosaldu dut
-    es: ho fatto colazione
-  - eu: esnatu naiz
-    es: mi sono svegliato
+  - eu: "Zer egin duzu gaur?"
+    es: "Cosa hai fatto oggi?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Cosa ha fatto Mikel?"
+  - eu: "Zer egin duzue gaur?"
+    es: "Cosa avete fatto oggi?"
+  - eu: "gaur"
+    es: "oggi"
+  - eu: "gaur goizean"
+    es: "stamattina"
+  - eu: "gaur arratsaldean"
+    es: "oggi pomeriggio"
+  - eu: "partizipioa"
+    es: "participio (forma del verbo: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "ho mangiato"
+  - eu: "joan naiz"
+    es: "sono andato/a"
+  - eu: "ikusi dut"
+    es: "ho visto"
+  - eu: "etorri naiz"
+    es: "sono venuto/a"
+  - eu: "gosaldu dut"
+    es: "ho fatto colazione"
+  - eu: "esnatu naiz"
+    es: "mi sono svegliato/a"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

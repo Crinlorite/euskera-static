@@ -15,22 +15,22 @@ exercises:
 - id: ex-aatz-mp
   type: match-pairs
   pairs:
-  - eu: aurrean
-    es: in front
-  - eu: atzean
-    es: behind
-  - eu: ondoan
-    es: next to
-  - eu: gainean
-    es: on top
-  - eu: azpian
-    es: underneath
-  - eu: artean
-    es: between
-  - eu: ezkerrean
-    es: to the left
-  - eu: eskuinean
-    es: to the right
+  - eu: "aurrean"
+    es: "in front"
+  - eu: "atzean"
+    es: "behind"
+  - eu: "ondoan"
+    es: "next to"
+  - eu: "gainean"
+    es: "on, on top of"
+  - eu: "azpian"
+    es: "under"
+  - eu: "artean"
+    es: "between"
+  - eu: "ezkerrean"
+    es: "to the left"
+  - eu: "eskuinean"
+    es: "to the right"
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '"The cat is under the table" — the correct word is:'
@@ -71,34 +71,34 @@ exercises:
 - id: ex-aatz-fc
   type: flashcards
   cards:
-  - eu: aurrean
-    es: in front
-  - eu: atzean
-    es: behind
-  - eu: ondoan
-    es: next to
-  - eu: gainean
-    es: 'on'
-  - eu: azpian
-    es: under
-  - eu: artean
-    es: between
-  - eu: ezkerrean
-    es: to the left
-  - eu: eskuinean
-    es: to the right
-  - eu: barruan
-    es: inside
-  - eu: kanpoan
-    es: outside
-  - eu: erdian
-    es: in the middle
-  - eu: hemen
-    es: here
-  - eu: hor
-    es: there
-  - eu: han
-    es: over there
+  - eu: "aurrean"
+    es: "in front"
+  - eu: "atzean"
+    es: "behind"
+  - eu: "ondoan"
+    es: "next to"
+  - eu: "gainean"
+    es: "on, on top of"
+  - eu: "azpian"
+    es: "under"
+  - eu: "artean"
+    es: "between"
+  - eu: "ezkerrean"
+    es: "to the left"
+  - eu: "eskuinean"
+    es: "to the right"
+  - eu: "barruan"
+    es: "inside"
+  - eu: "kanpoan"
+    es: "outside"
+  - eu: "erdian"
+    es: "in the middle"
+  - eu: "hemen"
+    es: "here"
+  - eu: "hor"
+    es: "there"
+  - eu: "han"
+    es: "over there"
 ---
 
 Once you know how to say "it's in X", the next step is to say **exactly where**: on, under, next to, behind… In Basque, these positions are always constructed with the pattern **reference point + position**.

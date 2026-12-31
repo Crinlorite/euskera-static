@@ -29,48 +29,48 @@ exercises:
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota* (الكورة الباسكية) كاتلعب ف *frontoia*. الأخرين: العوم، الدراجات والتجديف.'
+  explanation: '*Pilota* (الكورة الباسكية) كتلعب فـ *frontoia*. الأخرين: العوم، الدراجات والتجديف.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: "كانتدرب جوج مرات ف السيمانة = astean bitan ___ naiz."
+  prompt: 'كنتدرب جوج مرات فالسيمانة = astean bitan ___ naiz.'
   answers: ["entrenatzen", trebatzen, prestatzen]
-  explanation: "*Entrenatu* = تدرب؛ وكيمشي مع NOR: entrenatzen naiz. *Astean bitan* = جوج مرات ف السيمانة."
+  explanation: '*Entrenatu* = تدرب؛ وكيمشي مع NOR: entrenatzen naiz. *Astean bitan* = جوج مرات فالسيمانة.'
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: "كانعرف نعوم لا باس = nahiko ondo ___ dakit."
+  prompt: 'كنعرف نعوم لا باس = nahiko ondo ___ dakit.'
   answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
-  explanation: "*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كانعرف نعوم)؛ وحتى *igerian dakit*. بحال *hitz egiten dakit* — المهارات كاتقال ب JAKIN."
+  explanation: '*Igeri egin* = عام؛ مع *jakin*: igeri dakit (كنعرف نعوم)؛ وحتى *igerian dakit*. بحال *hitz egiten dakit* — المهارات كتقال بـ JAKIN.'
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
-  - eu: kirola
-    es: الرياضة
-  - eu: futbola
-    es: الكورة
-  - eu: saskibaloia
-    es: الباسكيط
-  - eu: igeriketa
-    es: العوم
-  - eu: txirrindularitza
-    es: الدراجات
-  - eu: korrika egin
-    es: جرى
-  - eu: pilota
-    es: الكورة الباسكية
-  - eu: arrauna
-    es: التجديف
-  - eu: mendi-ibilia
-    es: المشي ف الجبل
-  - eu: taldea
-    es: الفرقة
-  - eu: partida
-    es: الماتش
-  - eu: irabazi
-    es: ربح
-  - eu: galdu
-    es: خسر
-  - eu: entrenatu
-    es: تدرب
+  - eu: "kirola"
+    es: "الرياضة"
+  - eu: "futbola"
+    es: "الكورة"
+  - eu: "saskibaloia"
+    es: "الباسكيط"
+  - eu: "igeriketa"
+    es: "العوم"
+  - eu: "txirrindularitza"
+    es: "الدراجات"
+  - eu: "korrika egin"
+    es: "جرى"
+  - eu: "pilota"
+    es: "الكورة الباسكية"
+  - eu: "arrauna"
+    es: "التجديف"
+  - eu: "mendi-ibilia"
+    es: "المشي فالجبل"
+  - eu: "taldea"
+    es: "الفرقة"
+  - eu: "partida"
+    es: "الماتش"
+  - eu: "irabazi"
+    es: "ربح"
+  - eu: "galdu"
+    es: "خسر"
+  - eu: "entrenatu"
+    es: "تدرب"
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:

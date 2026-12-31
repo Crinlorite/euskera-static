@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "Ci taxawaay bu léegi (\"téy sonn naa\") jëfandikool *egon* + *nekatuta*. Ak *izan* dañuy wax *nekatua naiz*; *nekatuta naiz* baaxul."
+  explanation: 'Ci taxawaay bu léegi ("tey sonn naa") jëfandikool *egon* + *nekatuta*. Ak *izan* dañuy wax *nekatua naiz*; *nekatuta naiz* baaxul.'
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen kontaan na)

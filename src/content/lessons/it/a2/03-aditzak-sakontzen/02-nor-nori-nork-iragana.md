@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Eman zion liburua" significa…'
   options:
-  - Gli/Le dà il libro
-  - Gli/Le ha dato il libro
-  - Gli/Le diede il libro
-  - Ti diede il libro
+  - 'Gli/Le dà il libro'
+  - 'Gli/Le ha dato il libro (oggi)'
+  - 'Gli/Le diede il libro'
+  - 'Ti diede il libro'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK passato: "lui/lei glielo (a lui/lei)". Forma completa al passato: "gli/le diede".'
 - id: ex-a2-ad2-mc2

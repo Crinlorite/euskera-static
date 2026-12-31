@@ -23,7 +23,7 @@ exercises:
   explanation: '*Kontua, mesedez* ist die universelle Formel, um nach der Rechnung zu fragen.'
 - id: ex-kont-mc2
   type: multiple-choice
-  prompt: '"Kobratuko al didazu?" bedeutet …'
+  prompt: '„Kobratuko al didazu?“ bedeutet …'
   options:
   - Wie viel kostet es?
   - Kann ich zahlen?
@@ -33,12 +33,12 @@ exercises:
   explanation: '*Kobratu* – kassieren; *al* – Fragepartikel; *didazu* – „(du) mir“. Höfliche Form.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: "\"Kann ich mit Karte bezahlen?\" = Txartelaz ___ dezaket?"
+  prompt: '„Kann ich mit Karte bezahlen?“ = Txartelaz ___ dezaket?'
   answers: ["ordain", "ordaindu", paga, pagatu]
   explanation: "*Ordaindu* – bezahlen. *Ordain dezaket?* – „kann ich bezahlen?“."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: "\"Ich habe kein Wechselgeld\" = Ez ___ kanbiorik."
+  prompt: '„Ich habe kein Wechselgeld“ = Ez ___ kanbiorik.'
   answers: ["daukat", "dut"]
   explanation: "*Daukat* – „ich habe“ (von *eduki*); es geht auch *dut*. Mit Verneinung + unbestimmtem Objekt → *kanbio**rik***."
 - id: ex-kont-fc
@@ -71,11 +71,16 @@ exercises:
 - id: ex-kont-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Fünfzehn Euro und zwanzig Cent' }
-  - { eu: 'Eskudirutan ordainduko dut', es: 'Ich zahle bar' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Hier ist Ihr Wechselgeld' }
-  - { eu: 'Zuri! Agur!', es: 'Ich danke Ihnen! Tschüss!' }
-  - { eu: 'Hurrengora arte!', es: 'Bis zum nächsten Mal!' }
+  - eu: "Hamabost euro eta hogei zentimo"
+    es: "Fünfzehn Euro und zwanzig Cent"
+  - eu: "Eskudirutan ordainduko dut"
+    es: "Ich zahle bar"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Hier ist Ihr Wechselgeld"
+  - eu: "Zuri! Agur!"
+    es: "Ich habe zu danken! Tschüss!"
+  - eu: "Hurrengora arte!"
+    es: "Bis zum nächsten Mal!"
 ---
 
 Der Abschluss des Essens hat sein eigenes kleines Drehbuch: nach der Rechnung fragen, bezahlen und sich verabschieden.
@@ -94,8 +99,8 @@ Drei Möglichkeiten, alle sind korrekt:
 
 ## Der Gesamtbetrag
 
-- **Zenbat da dena?** — Wie viel macht das zusammen?
-- **Hamabost euro eta hogei zentimo.** — Fünfzehn Euro und zwanzig Cent.
+- **Zenbat da dena?** – Wie viel macht das zusammen?
+- **Hamabost euro eta hogei zentimo.** – Fünfzehn Euro und zwanzig Cent.
 
 ## Bezahlen
 
@@ -119,9 +124,9 @@ Im Baskenland ist **Trinkgeld nicht obligatorisch**. Üblich ist:
 
 ## Sich verabschieden
 
-- **Eskerrik asko, oso goxo zegoen!** — Vielen Dank, es war sehr lecker!
-- **Zuri! Agur!** — Ich habe zu danken! Tschüss!
-- **Hurrengora arte!** — Bis zum nächsten Mal!
+- **Eskerrik asko, oso goxo zegoen!** – Vielen Dank, es war sehr lecker!
+- **Zuri! Agur!** – Ich habe zu danken! Tschüss!
+- **Hurrengora arte!** – Bis zum nächsten Mal!
 
 ## Komplette Mini-Sequenz
 

@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "Entà presentar ua vesia grana que viu sola, quin orde ei mès naturau?"
+  prompt: 'Entà presentar ua vesia grana que viu soleta, quin orde ei mès naturau?'
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"
@@ -42,55 +42,55 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: simpatic/a (pròche)
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: alègre
-  - eu: lasaia
-    es: tranquil/a
-  - eu: berritsua
-    es: parlaire/a
-  - eu: zaratatsua
-    es: bruient/a
+  - eu: "jatorra"
+    es: "simpatic/a (propdan)"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "alègre"
+  - eu: "lasaia"
+    es: "tranquil/tranquilla"
+  - eu: "berritsua"
+    es: "parlaire/a"
+  - eu: "zaratatsua"
+    es: "brusent/a"
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: eth mèn vesin / era mia vesia
-  - eu: nire bizilagunak
-    es: es mèns vesins
-  - eu: nire ondoko bizilaguna
-    es: eth mèn vesin / era mia vesia de man costat
-  - eu: lehenengo solairukoa
-    es: deth prumèr solèr
-  - eu: bigarren solairukoa
-    es: deth dusau solèr
-  - eu: jatorra
-    es: simpatic/a
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: alègre/a
-  - eu: lasaia
-    es: tranquil/a
-  - eu: berritsua
-    es: parlaire/a
-  - eu: zaratatsua
-    es: bruient/a
-  - eu: jubilatua
-    es: jubilat/ada
-  - eu: gaztea
-    es: joen/a
-  - eu: zaharra
-    es: gran/a
-  - eu: Asko hitz egiten du
-    es: Parle fòrça
-  - eu: Ez dut askotan ikusten
-    es: Non la veigui soent
-  - eu: Beti pozik dago
-    es: Tostemp ei content/a
+  - eu: "nire bizilaguna"
+    es: "eth mèn vesin / era mia vesia"
+  - eu: "nire bizilagunak"
+    es: "es mèns vesins"
+  - eu: "nire ondoko bizilaguna"
+    es: "eth mèn vesin / era mia vesia de man costat"
+  - eu: "lehenengo solairukoa"
+    es: "deth prumèr solèr"
+  - eu: "bigarren solairukoa"
+    es: "deth dusau solèr"
+  - eu: "jatorra"
+    es: "simpatic/a"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "alègre/alègra"
+  - eu: "lasaia"
+    es: "tranquil/tranquilla"
+  - eu: "berritsua"
+    es: "parlaire/a"
+  - eu: "zaratatsua"
+    es: "brusent/a"
+  - eu: "jubilatua"
+    es: "jubilat/ada"
+  - eu: "gaztea"
+    es: "joen/a"
+  - eu: "zaharra"
+    es: "gran/a"
+  - eu: "Asko hitz egiten du"
+    es: "Parle fòrça"
+  - eu: "Ez dut askotan ikusten"
+    es: "Non la veigui soent"
+  - eu: "Beti pozik dago"
+    es: "Tostemp ei content/a"
 ---
 
 Aguesta leçon intègre tot çò deth tèma 10. Ací practiques quauquarren de concrèt e util: **descríuer a tres vesins tòns** damb frases simples mès connectades. Ei era pròva de huec d'A1 — e ei exactament çò que se trabalhe enes prumères presentacions de classa.
@@ -111,7 +111,7 @@ Per cada vesin, seguís tostemp aguesti tròci. Se les as, era descripcion se ba
 
 | Basc | Aranés |
 |---|---|
-| *jatorra* | simpatic/a, pròche |
+| *jatorra* | simpatic/a, propdan |
 | *atsegina* | agradable |
 | *alaia* | alègre/alègra |
 | *lasaia* | tranquil/tranquilla |

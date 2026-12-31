@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Cuenta'l to día de güei (lleición integradora)
+title: 'Cunta''l to día de güei (lleición integradora)'
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -36,42 +36,42 @@ exercises:
   explanation: 'N''eusquera el suxetu de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** lleó''l periódicu.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Almorcé tostaes y café = Tostadak eta kafea ___ ___ (rellena: participiu + auxiliar pa \"yo\")."
+  prompt: 'Almorcé tostaes y café (güei) = Tostadak eta kafea ___ ___ (rellena: participiu + auxiliar pa "yo").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
-  explanation: "Pa \"tomar/comer delles coses\" úsase *ditut* (auxiliar plural de ukan): *hartu ditut*. Tamién val *gosaldu ditut*."
+  explanation: 'Pa "tomar/comer delles coses" úsase *ditut* (auxiliar plural d''ukan): *hartu ditut*. Tamién val *gosaldu ditut*.'
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Fui al euskaltegi a pie = Euskaltegira oinez ___ ___ (rellena: participiu + auxiliar).'
+  prompt: 'Fui al euskaltegi a pie (güei) = Euskaltegira oinez ___ ___ (rellena: participiu + auxiliar).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitivu + "naiz" pa 1ª persona = "joan naiz".'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
-  - eu: Gaur zer egin duzu?
-    es: ¿Qué fixisti güei?
-  - eu: Gaur goizean lanera joan naiz
-    es: Esta mañana fui al trabayu
-  - eu: Etxean gosaldu dut
-    es: Almorcé en casa
-  - eu: Eguerdian lagunekin bazkaldu dut
-    es: A mediudía comí con amigos
-  - eu: Arratsaldean kafea hartu dut
-    es: Pela tarde tomé café
-  - eu: Buelta bat eman dut
-    es: Di una vuelta
-  - eu: Erosketak egin ditut
-    es: Fici la compra
-  - eu: Etxera bueltatu naiz
-    es: Volví a casa
-  - eu: Telebista ikusi dut
-    es: Vi la tele
-  - eu: Hamaiketan oheratu naiz
-    es: Acostéme a les once
-  - eu: Lasai egon naiz
-    es: Tuvi tranquilu/a
-  - eu: Asko ikasi dut
-    es: Deprendí muncho
+  - eu: "Gaur zer egin duzu?"
+    es: "¿Qué fixisti güei?"
+  - eu: "Gaur goizean lanera joan naiz"
+    es: "Esta mañana fui al trabayu"
+  - eu: "Etxean gosaldu dut"
+    es: "Almorcé en casa"
+  - eu: "Eguerdian lagunekin bazkaldu dut"
+    es: "A mediudía comí con amigos"
+  - eu: "Arratsaldean kafea hartu dut"
+    es: "Pela tarde tomé café"
+  - eu: "Buelta bat eman dut"
+    es: "Di una vuelta"
+  - eu: "Erosketak egin ditut"
+    es: "Fixi la compra"
+  - eu: "Etxera bueltatu naiz"
+    es: "Volví a casa"
+  - eu: "Telebista ikusi dut"
+    es: "Vi la tele"
+  - eu: "Hamaiketan oheratu naiz"
+    es: "Acostéme a les once"
+  - eu: "Lasai egon naiz"
+    es: "Tuvi tranquilu/a"
+  - eu: "Asko ikasi dut"
+    es: "Deprendí muncho"
 - id: ex-05-gze-mp
   type: match-pairs
   pairs:

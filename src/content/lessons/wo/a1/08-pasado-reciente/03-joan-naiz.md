@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (ñëw) jëf bu amul obje la: ànd na ak *izan*. "Moom" → *da*. Amul -k ci sije bi. Li ci génn: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Yàgg naa yewwu = Berandu esnatu ___.
+  prompt: 'Yeex naa yewwu (tey) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (yewwu) jëf bu amul obje la: ànd na ak izan; "man" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Dem nañu sinemaa = Zinera joan ___.
+  prompt: 'Dem nañu sinemaa (tey) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" ànd na ak izan; "ñoom" → *dira*. Li ci génn: *haiek zinera joan dira*.'

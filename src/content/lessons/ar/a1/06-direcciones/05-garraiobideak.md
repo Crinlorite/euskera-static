@@ -14,13 +14,20 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-    - { eu: "oinez", es: "مشيًا" }
-    - { eu: "autoz", es: "بالسيارة" }
-    - { eu: "autobusez", es: "بالحافلة" }
-    - { eu: "trenez", es: "بالقطار" }
-    - { eu: "bizikletaz", es: "بالدراجة" }
-    - { eu: "hegazkinez", es: "بالطائرة" }
-    - { eu: "itsasontziz", es: "بالسفينة" }
+  - eu: "oinez"
+    es: "سيرًا على الأقدام"
+  - eu: "autoz"
+    es: "بالسيارة"
+  - eu: "autobusez"
+    es: "بالحافلة"
+  - eu: "trenez"
+    es: "بالقطار"
+  - eu: "bizikletaz"
+    es: "بالدراجة"
+  - eu: "hegazkinez"
+    es: "بالطائرة"
+  - eu: "itsasontziz"
+    es: "بالقارب"
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: كيف تقول "أذهب بالحافلة"؟
@@ -33,17 +40,17 @@ exercises:
   explanation: '"Autobus" + اللاحقة -ez (للأداة) = "autobusez" (بالحافلة، طريقة التنقل).'
 - id: ex-ga-fb1
   type: fill-in-blank
-  prompt: أذهب سيراً على الأقدام = ___ noa.
+  prompt: 'أذهب سيرًا على الأقدام = ___ noa.'
   answers:
   - Oinez
   - oinez
-  explanation: '"Oinez" هي الصيغة الثابتة لـ "سيراً على الأقدام" (حرفياً "بالقدم").'
+  explanation: '"Oinez" هي الصيغة الثابتة لـ "سيرًا على الأقدام" (حرفيًا "بالقدم").'
 - id: ex-ga-fb2
   type: fill-in-blank
-  prompt: أذهب إلى بامبلونا بالقطار = Iruñera ___ noa.
+  prompt: 'أذهب إلى بنبلونة بالقطار = Iruñera ___ noa.'
   answers:
   - trenez
-  explanation: '"Tren" + ez = "trenez" (بالقطار): وسيلة النقل تأخذ "-z"، و"-ez" بعد حرف ساكن. أما "Iruñera" فهي الوجهة (إلى بامبلونا).'
+  explanation: '"Tren" + ez = "trenez" (بالقطار): وسيلة النقل تأخذ "-z"، و"-ez" بعد حرف ساكن. أما "Iruñera" فهي الوجهة (إلى بنبلونة).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" تعني…'
@@ -63,24 +70,38 @@ exercises:
   - Nola zoaz eskolara?
   - Non dago eskola?
   answer: 2
-  explanation: '"Nola?" تعني "كيف؟". للسؤال عن وسيلة النقل نستخدم "Nola zoaz…?" أو أيضاً "Zerez zoaz?".'
+  explanation: '"Nola?" تعني "كيف؟". للسؤال عن وسيلة النقل نستخدم "Nola zoaz…?" أو أيضًا "Zerez zoaz?".'
 - id: ex-ga-fc
   type: flashcards
   cards:
-    - { eu: "oinez", es: "سيراً على الأقدام" }
-    - { eu: "autoz", es: "بالسيارة" }
-    - { eu: "autobusez", es: "بالحافلة" }
-    - { eu: "trenez", es: "بالقطار" }
-    - { eu: "bizikletaz", es: "بالدراجة" }
-    - { eu: "motorrez", es: "بالدراجة النارية" }
-    - { eu: "hegazkinez", es: "بالطائرة" }
-    - { eu: "itsasontziz", es: "بالقارب" }
-    - { eu: "taxiz", es: "بسيارة الأجرة" }
-    - { eu: "metroz", es: "بالمترو" }
-    - { eu: "Nola zoaz?", es: "كيف تذهب؟" }
-    - { eu: "Zerez zoaz?", es: "بأي وسيلة تذهب؟" }
-    - { eu: "garraiobide", es: "وسيلة نقل" }
-    - { eu: "ibilbide", es: "مسار / خط سير" }
+  - eu: "oinez"
+    es: "سيرًا على الأقدام"
+  - eu: "autoz"
+    es: "بالسيارة"
+  - eu: "autobusez"
+    es: "بالحافلة"
+  - eu: "trenez"
+    es: "بالقطار"
+  - eu: "bizikletaz"
+    es: "بالدراجة"
+  - eu: "motorrez"
+    es: "بالدراجة النارية"
+  - eu: "hegazkinez"
+    es: "بالطائرة"
+  - eu: "itsasontziz"
+    es: "بالقارب"
+  - eu: "taxiz"
+    es: "بسيارة الأجرة"
+  - eu: "metroz"
+    es: "بالمترو"
+  - eu: "Nola zoaz?"
+    es: "كيف تذهب؟"
+  - eu: "Zerez zoaz?"
+    es: "بأي وسيلة تذهب؟"
+  - eu: "garraiobide"
+    es: "وسيلة نقل"
+  - eu: "ibilbide"
+    es: "مسار / خط سير"
 ---
 
 لإنهاء الوحدة، ينقصنا جزء واحد: **كيف تتنقل**. في العربية نستخدم «بـ + وسيلة النقل» («بالسيارة»، «بالحافلة»). في اللغة الباسكية، تُستخدم اللاحقة **`-z`** (حالة *الأداة* أو *instrumentala*)، والتي تُضاف إلى وسيلة النقل، والمفاجأة أنها تُضاف أيضًا إلى كلمة "قدم".

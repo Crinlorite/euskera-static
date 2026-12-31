@@ -14,37 +14,37 @@ covers:
 exercises:
 - id: ex-menu-mc1
   type: multiple-choice
-  prompt: '"Lehen platera" bedeutet…'
+  prompt: '„Lehen platera“ bedeutet…'
   options:
   - Nachtisch
   - erster Gang
   - Hauptgang
   - Getränk
   answer: 1
-  explanation: '*Lehen platera* — erster Gang. *Lehen* bedeutet "erste/r".'
+  explanation: '*Lehen platera* – erster Gang. *Lehen* bedeutet „erste/r“.'
 - id: ex-menu-mc2
   type: multiple-choice
-  prompt: '"Postrea" heißt auf Deutsch…'
+  prompt: '„Postrea“ heißt auf Deutsch…'
   options:
   - Getränk
   - Aperitif
   - Nachtisch
   - Hauptgericht
   answer: 2
-  explanation: '*Postrea* — Nachtisch. Die Übersetzung ist direkt.'
+  explanation: '*Postrea* – Nachtisch. Die Übersetzung ist direkt.'
 - id: ex-menu-fb1
   type: fill-in-blank
-  prompt: '"Tagesmenü" = Eguneko ___'
+  prompt: '„Tagesmenü“ = Eguneko ___'
   answers:
   - menua
-  explanation: '*Eguneko menua* — wörtlich "das Menü des Tages" (eguneko = des Tages).'
+  explanation: '*Eguneko menua* – wörtlich „das Menü des Tages“ (eguneko = des Tages).'
 - id: ex-menu-fb2
   type: fill-in-blank
-  prompt: 'Du bestellst "Salat und Fisch". Der Kellner bestätigt: "Hasteko, entsalada eta bigarrenerako, ___."'
+  prompt: 'Du bestellst „Salat und Fisch“. Der Kellner bestätigt: „Hasteko, entsalada eta bigarrenerako, ___.“'
   answers:
   - arraina
   - arrainkia
-  explanation: '*Arraina* — Fisch. *Bigarrenerako* — "für den zweiten (Gang)".'
+  explanation: '*Arraina* – Fisch. *Bigarrenerako* – „für den zweiten (Gang)“.'
 - id: ex-menu-fc
   type: flashcards
   cards:
@@ -112,7 +112,7 @@ Die Speisekarte lesen zu können, öffnet dir Türen. In den meisten Restaurants
 
 Der Kellner fragt meistens:
 
-- **Menua ala karta nahi duzue?** — Möchtet ihr das Tagesmenü oder à la carte?
+- **Menua ala karta nahi duzue?** – Möchtet ihr das Tagesmenü oder à la carte?
 
 ## Die Teile des Menüs
 
@@ -130,12 +130,12 @@ Der Kellner fragt meistens:
 
 Salate, Suppen und Hülsenfrüchte sind üblich:
 
-- *entsalada mistoa* — gemischter Salat
-- *entsalada errusiarra* — russischer Salat
-- *zopa* — Suppe
-- *porrusalda* — Lauch-Kartoffel-Suppe
-- *babarrunak* — Bohnen
-- *paella* — Paella
+- *entsalada mistoa* – gemischter Salat
+- *entsalada errusiarra* – russischer Salat
+- *zopa* – Suppe
+- *porrusalda* – Lauch-Kartoffel-Suppe
+- *babarrunak* – Bohnen
+- *paella* – Paella
 
 ## Bigarren platera
 
@@ -152,21 +152,21 @@ Hier wird unterschieden zwischen **arrainak** (Fisch) und **haragiak** (Fleisch)
 
 Klassische Nachtische in baskischen Restaurants:
 
-- *flana* — Flan
-- *izozkia* — Eis
-- *sagar tarta* — Apfelkuchen
-- *mamia* — Dickmilch
-- *arroz-esnea* — Milchreis
-- *gazta eta intxaurrak* — Käse mit Walnüssen
+- *flana* – Flan
+- *izozkia* – Eis
+- *sagar tarta* – Apfelkuchen
+- *mamia* – Dickmilch
+- *arroz-esnea* – Milchreis
+- *gazta eta intxaurrak* – Käse mit Walnüssen
 
 ## Edariak (Getränke)
 
-- *ardo beltza* — Rotwein
-- *ardo gorria* — Rosé oder Clairet
-- *ardo zuria* — Weißwein
-- *garagardoa* — Bier
-- *sagardoa* — Apfelwein (Cidre)
-- *ura* — Wasser
-- *kafea* — Kaffee
+- *ardo beltza* – Rotwein
+- *ardo gorria* – Rosé oder Clairet
+- *ardo zuria* – Weißwein
+- *garagardoa* – Bier
+- *sagardoa* – Apfelwein (Cidre)
+- *ura* – Wasser
+- *kafea* – Kaffee
 
 > **Kultureller Hinweis:** **arroz-esnea, mamia und gazta-intxaurrak** sind die drei landestypischsten Nachtische. Wenn du sie auf der Karte siehst, ist das ein gutes Zeichen dafür, dass du an einem Ort mit traditioneller Küche bist.

@@ -29,7 +29,7 @@ exercises:
   - Aireportuan
   - Errepidean
   answer: 2
-  explanation: '*Aireportua* = aeroporto. La *geltokia* è per treno/autobus, il *portua* per le navi e la *errepidea* è la strada.'
+  explanation: '*Aireportua* = aeroporto. La *geltokia* è per treno/autobus, il *portua* per le navi e l''*errepidea* è la strada.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
   prompt: Vado al lavoro a piedi = lanera ___ joaten naiz.

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-edj-mc1
   type: multiple-choice
-  prompt: '"Kafe hutsa" bedeutet…'
+  prompt: '„Kafe hutsa“ bedeutet…'
   options:
   - Milchkaffee
   - Cortado
@@ -135,12 +135,12 @@ Als Begleitung zu deinem Getränk:
 
 Fast alle diese Wörter haben ein **`-a`** am Ende, wenn sie „neutral“ in einem Satz erscheinen: Das ist der Artikel „der / die / das“.
 
-- *Ardoa gustatzen zait.* — Ich mag Wein.
-- *Ura nahi dut.* — Ich möchte Wasser.
+- *Ardoa gustatzen zait.* – Ich mag Wein.
+- *Ura nahi dut.* – Ich möchte Wasser.
 
 Wenn du „einen/eine/ein“ bestellst, verschwindet das `-a` und **bat** („eins/ein/eine“) tritt hinzu:
 
-- *Kafe **bat**, mesedez.* — Einen Kaffee, bitte.
-- *Garagardo **bat**.* — Ein Bier.
+- *Kafe **bat**, mesedez.* – Einen Kaffee, bitte.
+- *Garagardo **bat**.* – Ein Bier.
 
 > In Lektion 3 wirst du das im Detail sehen. Lerne vorerst die Formen mit `-a`, um sie auf der Speisekarte der Bar wiederzuerkennen.

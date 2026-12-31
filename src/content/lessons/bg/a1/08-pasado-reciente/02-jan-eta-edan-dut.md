@@ -24,7 +24,7 @@ exercises:
   explanation: '"Irakurri" (чета) + "dut" (аз + допълнение) = "прочетох". Липсата на -tzen бележи близко минало.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "Как би казал \"Микел закуси вкъщи\"?"
+  prompt: 'Как се казва "Микел закуси вкъщи"?'
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
@@ -34,13 +34,13 @@ exercises:
   explanation: "В Хегоалде *gosaldu* е преходен (има скрито допълнение: закуската). Подлогът е с NORK (-k): *Mikelek*; спомагателният глагол е *du*. В Ипаралде върви с *da* и без -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Купихме хляб = Ogia erosi ___.
+  prompt: 'Купихме хляб (днес) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" е с ukan; "ние" → *dugu*. Подлог: *guk*. Резултат: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Пиха вино = Ardoa edan ___.
+  prompt: 'Пиха вино (днес) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" е с ukan; "те" → *dute*. Подлог: *haiek*. Резултат: *haiek ardoa edan dute*.'

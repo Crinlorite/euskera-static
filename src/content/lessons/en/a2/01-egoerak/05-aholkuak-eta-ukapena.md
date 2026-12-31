@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:
-  - eu: Ez erre
-    es: Don't smoke
-  - eu: Ez edan asko
-    es: Don't drink a lot
-  - eu: Hartu fruta
-    es: Eat fruit
-  - eu: Egin kirola
-    es: Do sport
-  - eu: Ondo lo egin
-    es: Sleep well
-  - eu: Saiatu lasai egoten
-    es: Try to stay calm
+  - eu: "Ez erre"
+    es: "Don't smoke"
+  - eu: "Ez edan asko"
+    es: "Don't drink a lot"
+  - eu: "Hartu fruta"
+    es: "Eat fruit"
+  - eu: "Egin kirola"
+    es: "Do sports"
+  - eu: "Ondo lo egin"
+    es: "Sleep well"
+  - eu: "Saiatu lasai egoten"
+    es: "Try to stay calm"
 ---
 
 This lesson integrates the three topics of the unit: we give **advice**, prohibitions, and recommendations for a healthy life. You're going to learn the **negative imperative** and a handful of very productive A2 formulas for giving opinions on what should be done.

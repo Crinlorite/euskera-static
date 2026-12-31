@@ -16,10 +16,10 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: '"Naiz" — это форма глагола "izan" (быть) для "я".'
+  explanation: '"Naiz" — это форма глагола "izan" (быть) для «я».'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Вы хотите сказать «Я Maialen». Как это сказать?
+  prompt: 'Вы хотите сказать «Я Майален». Как это сказать?'
   options:
   - Ni Maialen naiz
   - Ni Maialen da
@@ -45,13 +45,20 @@ exercises:
 - id: ex-02-pres-mp
   type: match-pairs
   pairs:
-  - { eu: 'Ni Hodei naiz', es: 'Я Hodei' }
-  - { eu: 'Zu Hodei zara?', es: 'Ты Hodei?' }
-  - { eu: 'Hura Hodei da', es: 'Он — Hodei' }
-  - { eu: 'Ni Maialen naiz', es: 'Я Maialen' }
-  - { eu: 'Hura Maialen da', es: 'Она — Maialen' }
-  - { eu: 'Zer moduz?', es: 'Как дела?' }
-  - { eu: 'Ni ere ondo', es: 'У меня тоже хорошо' }
+  - eu: "Ni Hodei naiz"
+    es: "Я Одей"
+  - eu: "Zu Hodei zara?"
+    es: "Ты Одей?"
+  - eu: "Hura Hodei da"
+    es: "Он — Одей"
+  - eu: "Ni Maialen naiz"
+    es: "Я Майален"
+  - eu: "Hura Maialen da"
+    es: "Она — Майален"
+  - eu: "Zer moduz?"
+    es: "Как дела?"
+  - eu: "Ni ere ondo"
+    es: "У меня тоже хорошо"
 ---
 
 Чтобы представиться по-баскски, достаточно очень простой формулы: **Ni** (я) + ваше имя + **naiz** (есть).

@@ -23,17 +23,17 @@ exercises:
   explanation: '"Zer" = qué; "ordu" = ora; "da" = ei. Literaument: "Quina ora ei?".'
 - id: ex-01-zod-mc2
   type: multiple-choice
-  prompt: Ei la ua en punt. Cossí ac dides?
+  prompt: 'Ei era ua en punt. Com ac dides?'
   options:
   - Bata da
   - Ordu bata da
   - Bat da
   - Hamabiak dira
   answer: 1
-  explanation: 'La ua ei especiala: se ditz "ordu bata da" (singular, damb er article "-a").'
+  explanation: 'Era ua ei especiau: se ditz "ordu bata da" (singular, damb er article "-a").'
 - id: ex-01-zod-mc3
   type: multiple-choice
-  prompt: Son es cinc en punt. Cossí ac dides?
+  prompt: 'Son es cinc en punt. Com ac dides?'
   options:
   - Bost da
   - Bostak da
@@ -46,38 +46,38 @@ exercises:
   prompt: Son es ueit = Zortziak ___.
   answers:
   - dira
-  explanation: '"Dira" ei era 3au persona deth plurau deth vèrb "izan". Es ores (exceptat era ua) son plurales.'
+  explanation: '"Dira" ei era 3au persona deth plurau deth vèrb "izan". Es ores (exceptat era ua) son pluraus.'
 - id: ex-01-zod-fc
   type: flashcards
   cards:
-  - eu: Zer ordu da?
-    es: Quina ora ei?
-  - eu: Ordu bata da
-    es: Ei la ua
-  - eu: Ordu biak dira
-    es: Son es dues
-  - eu: Hirurak dira
-    es: Son es tres
-  - eu: Laurak dira
-    es: Son es quate
-  - eu: Bostak dira
-    es: Son es cinc
-  - eu: Seiak dira
-    es: Son es sies
-  - eu: Zazpiak dira
-    es: Son es sèt
-  - eu: Zortziak dira
-    es: Son es ueit
-  - eu: Bederatziak dira
-    es: Son es nau
-  - eu: Hamarrak dira
-    es: Son es dètz
-  - eu: Hamaikak dira
-    es: Son es onze
-  - eu: Hamabiak dira
-    es: Son es dotze
-  - eu: ordu
-    es: ora
+  - eu: "Zer ordu da?"
+    es: "Quina ora ei?"
+  - eu: "Ordu bata da"
+    es: "Ei era ua"
+  - eu: "Ordu biak dira"
+    es: "Son es dues"
+  - eu: "Hirurak dira"
+    es: "Son es tres"
+  - eu: "Laurak dira"
+    es: "Son es quate"
+  - eu: "Bostak dira"
+    es: "Son es cinc"
+  - eu: "Seiak dira"
+    es: "Son es sies"
+  - eu: "Zazpiak dira"
+    es: "Son es sèt"
+  - eu: "Zortziak dira"
+    es: "Son es ueit"
+  - eu: "Bederatziak dira"
+    es: "Son es nau"
+  - eu: "Hamarrak dira"
+    es: "Son es dètz"
+  - eu: "Hamaikak dira"
+    es: "Son es onze"
+  - eu: "Hamabiak dira"
+    es: "Son es dotze"
+  - eu: "ordu"
+    es: "ora"
 - id: ex-01-zod-mp
   type: match-pairs
   pairs:

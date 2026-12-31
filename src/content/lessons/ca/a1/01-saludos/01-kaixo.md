@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Què significa "Kaixo"?
   options:
-  - Hola
-  - Adéu
-  - Si us plau
-  - Gràcies
+  - 'Hola'
+  - 'Adeu'
+  - 'Si us plau'
+  - 'Gràcies'
   answer: 0
   explanation: '"Kaixo" és la salutació més comuna en basc, equivalent a "hola".'
 - id: ex-01-kaixo-mc2
@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Hola
-  - eu: Hepa / Aupa
-    es: Hola! (informal)
-  - eu: Egun on
-    es: Bon dia
-  - eu: Eguerdi on
-    es: Bon migdia
-  - eu: Arratsalde on
-    es: Bona tarda
-  - eu: Gabon
-    es: Bona nit
-  - eu: Aspaldiko
-    es: Quant de temps!
-  - eu: Agur
-    es: Adéu
-  - eu: Gero arte
-    es: Fins després
-  - eu: Bihar arte
-    es: Fins demà
-  - eu: Ondo ibili
-    es: Que vagi bé
-  - eu: Eskerrik asko
-    es: Moltes gràcies
-  - eu: Ez horregatik
-    es: De res
+  - eu: "Kaixo"
+    es: "Hola"
+  - eu: "Hepa / Aupa"
+    es: "Hola! (informal)"
+  - eu: "Egun on"
+    es: "Bon dia"
+  - eu: "Eguerdi on"
+    es: "Bon migdia"
+  - eu: "Arratsalde on"
+    es: "Bona tarda"
+  - eu: "Gabon"
+    es: "Bona nit"
+  - eu: "Aspaldiko"
+    es: "Quant de temps!"
+  - eu: "Agur"
+    es: "Adeu"
+  - eu: "Gero arte"
+    es: "Fins després"
+  - eu: "Bihar arte"
+    es: "Fins demà"
+  - eu: "Ondo ibili"
+    es: "Que vagi bé"
+  - eu: "Eskerrik asko"
+    es: "Moltes gràcies"
+  - eu: "Ez horregatik"
+    es: "De res"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Hola
-  - eu: Agur
-    es: Adéu
-  - eu: Egun on
-    es: Bon dia
-  - eu: Gabon
-    es: Bona nit
-  - eu: Gero arte
-    es: Fins després
-  - eu: Eskerrik asko
-    es: Moltes gràcies
+  - eu: "Kaixo"
+    es: "Hola"
+  - eu: "Agur"
+    es: "Adeu"
+  - eu: "Egun on"
+    es: "Bon dia"
+  - eu: "Gabon"
+    es: "Bona nit"
+  - eu: "Gero arte"
+    es: "Fins després"
+  - eu: "Eskerrik asko"
+    es: "Moltes gràcies"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Bona tarda = Arratsalde ___.'

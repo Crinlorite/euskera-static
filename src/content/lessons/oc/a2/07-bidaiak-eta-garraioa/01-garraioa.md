@@ -5,7 +5,7 @@ code: 01-garraioa
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 1
-title: Garraioa — moir-se peth mon
+title: 'Garraioa — mòir-se peth mon'
 estimatedMinutes: 12
 covers:
 - a2-transport-vocab
@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Trena galdu dut" signifique…'
   options:
-  - Èi crompat eth tren
-  - Èi perdut eth tren
-  - Èi pres eth tren
-  - Eth tren arribe tard
+  - 'È crompat eth tren'
+  - 'È perdut eth tren'
+  - 'È pres eth tren'
+  - 'Eth tren arribe tard'
   answer: 1
-  explanation: '*Galdu* = pèrder. Era frasa mès trista de quina estacion que siga: èi perdut eth tren.'
+  explanation: '*Galdu* = pèrder. Era frasa mès trista de quina estacion que sigue: è perdut eth tren.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: A on espères er avion?
@@ -46,34 +46,34 @@ exercises:
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:
-  - eu: trena
-    es: eth tren
-  - eu: autobusa
-    es: er autobús
-  - eu: hegazkina
-    es: er avion
-  - eu: itsasontzia
-    es: eth vaishèth
-  - eu: bizikleta
-    es: era bicicleta
-  - eu: oinez
-    es: a pè
-  - eu: geltokia
-    es: era estacion / parada
-  - eu: aireportua
-    es: er aeropòrt
-  - eu: portua
-    es: eth pòrt
-  - eu: bidaiaria
-    es: eth viatgèr / passatgèr
-  - eu: gidaria
-    es: eth conductor
-  - eu: trena hartu
-    es: préner eth tren
-  - eu: trena galdu
-    es: pèrder eth tren
-  - eu: norabidea
-    es: era direccion / eth rumbe
+  - eu: "trena"
+    es: "eth tren"
+  - eu: "autobusa"
+    es: "er autobús"
+  - eu: "hegazkina"
+    es: "er avion"
+  - eu: "itsasontzia"
+    es: "eth vaishèth"
+  - eu: "bizikleta"
+    es: "era bicicleta"
+  - eu: "oinez"
+    es: "a pè"
+  - eu: "geltokia"
+    es: "era estacion / parada"
+  - eu: "aireportua"
+    es: "er aeropòrt"
+  - eu: "portua"
+    es: "eth pòrt"
+  - eu: "bidaiaria"
+    es: "eth viatgèr / passatgèr"
+  - eu: "gidaria"
+    es: "eth conductor"
+  - eu: "trena hartu"
+    es: "préner eth tren"
+  - eu: "trena galdu"
+    es: "pèrder eth tren"
+  - eu: "norabidea"
+    es: "era direccion / eth rumb"
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:

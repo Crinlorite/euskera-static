@@ -48,7 +48,7 @@ exercises:
   explanation: '"No bi ha" = "ez dago" + substantivo con "-rik": "ospitalerik". En cambio, pa decir que bi''n ha un se fa servir "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
-  prompt: Qué pregunta fa belún que quiere saber an ye a panadería?
+  prompt: 'Qué pregunta fa belún que quiere saber an ye a fornería?'
   options:
   - Ba al dago okindegirik?
   - Non dago okindegia?

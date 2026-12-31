@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: Biographie — raconter une vie
+title: 'Biografia — raconter une vie'
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -19,7 +19,7 @@ exercises:
     - "J'ai déménagé à Vitoria en 1990"
     - "J'ai travaillé à Vitoria jusqu'en 1990"
   answer: 1
-  explanation: "*Jaio* = naître : jaio nintzen = je suis né. Avec l'année à l'inessif : 1990**ean** (en 1990 ; *hamar* se termine par une consonne : compare avec 1982**an**)."
+  explanation: '*Jaio* = naître : jaio nintzen = je suis né. Avec l''année au locatif : 1990**ean** (en 1990 ; *hamar* se termine par une consonne : compare avec 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Quel est l'ORDRE naturel d'une biographie ?
@@ -38,7 +38,7 @@ exercises:
   explanation: 'Eux deux, NOR pluriel au passé : **ziren**. *Ezkondu* = se marier.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Il a fait des études de médecine à Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Il a fait des études de médecine à Bilbao (il y a des années) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (pluriel) + il/elle au passé → NOR-NORK pluriel : egin **zituen**.'

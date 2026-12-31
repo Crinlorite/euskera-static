@@ -25,7 +25,7 @@ exercises:
   explanation: '"Ditut" = "أنا عندي (بزاف ديال الحوايج)" — شكل من الفعل "ukan" (عند / ملك) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: كيفاش كاتقول "تلاتة" بالباسكية؟
+  prompt: 'كيفاش كتقول "تلاتة" بالباسكية؟'
   options:
   - bat
   - bi
@@ -36,30 +36,30 @@ exercises:
 - id: ex-zs-fc
   type: flashcards
   cards:
-  - eu: bat
-    es: واحد
-  - eu: bi
-    es: جوج
-  - eu: hiru
-    es: تلاتة
-  - eu: lau
-    es: ربعة
-  - eu: bost
-    es: خمسة
-  - eu: hamar
-    es: عشرة
-  - eu: Zenbat senide zarete?
-    es: شحال نتوما من خو؟
-  - eu: senide
-    es: خو/أخت (بشكل عام)
-  - eu: dut
-    es: عندي (حاجة وحدة)
-  - eu: ditut
-    es: عندي (بزاف ديال الحوايج)
-  - eu: ez dut anaiarik
-    es: ما عنديش خوت (النفي ب -rik)
-  - eu: Zenbat urte dituzu?
-    es: شحال فعمرك؟
+  - eu: "bat"
+    es: "واحد"
+  - eu: "bi"
+    es: "جوج"
+  - eu: "hiru"
+    es: "تلاتة"
+  - eu: "lau"
+    es: "ربعة"
+  - eu: "bost"
+    es: "خمسة"
+  - eu: "hamar"
+    es: "عشرة"
+  - eu: "Zenbat senide zarete?"
+    es: "شحال نتوما من خو؟"
+  - eu: "senide"
+    es: "خو/خت (بشكل عام)"
+  - eu: "dut"
+    es: "عندي (حاجة وحدة)"
+  - eu: "ditut"
+    es: "عندي (بزاف ديال الحوايج)"
+  - eu: "ez dut anaiarik"
+    es: "ما عنديش خوت (النفي بـ -rik)"
+  - eu: "Zenbat urte dituzu?"
+    es: "شحال فعمرك؟"
 - id: ex-zs-mp
   type: match-pairs
   pairs:

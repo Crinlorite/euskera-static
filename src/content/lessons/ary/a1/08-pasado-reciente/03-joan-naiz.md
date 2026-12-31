@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (جا) فعل لازم: كياخد *izan*. "هي" → *da*. بلا -k فالفاعل. النتيجة: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: فقت معطل = Berandu esnatu ___.
+  prompt: 'فقت معطل (اليوم) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (فاق) فعل لازم: كياخد izan؛ "أنا" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: مشاو للسينما = Zinera joan ___.
+  prompt: 'مشاو للسينما (اليوم) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" كياخد izan؛ "هوما" → *dira*. النتيجة: *haiek zinera joan dira*.'

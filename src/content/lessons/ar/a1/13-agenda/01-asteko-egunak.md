@@ -20,7 +20,7 @@ exercises:
   - asteazkena
   - igandea
   answer: 0
-  explanation: '*Astelehena* — أول يوم في الأسبوع (حرفياً "أول-يوم-في-الأسبوع").'
+  explanation: '*Astelehena* — أول يوم في الأسبوع (حرفيًا "أول-يوم-في-الأسبوع").'
 - id: ex-eg-mc2
   type: multiple-choice
   prompt: 'ما معنى "asteburua"؟'
@@ -30,7 +30,7 @@ exercises:
   - 'نهاية الأسبوع'
   - 'الأسبوع القادم'
   answer: 2
-  explanation: '*Asteburua* — عطلة نهاية الأسبوع، حرفياً "نهاية الأسبوع".'
+  explanation: '*Asteburua* — عطلة نهاية الأسبوع، حرفيًا "نهاية الأسبوع".'
 - id: ex-eg-fb1
   type: fill-in-blank
   prompt: "\"أذهب إلى المجمع الرياضي يوم الاثنين\" = ___ kiroldegira noa."

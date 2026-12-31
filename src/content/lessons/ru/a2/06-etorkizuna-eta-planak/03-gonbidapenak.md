@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = отличная идея. Остальные варианты — это отказ или перенос: не могу / в другой день / мне совсем не нравится.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Почему бы нам не пойти в горы?" (предложение) = …'
+  prompt: '«Почему бы нам не пойти в горы?» (предложение) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?

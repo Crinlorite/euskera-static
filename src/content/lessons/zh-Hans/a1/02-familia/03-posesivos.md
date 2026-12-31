@@ -48,16 +48,26 @@ exercises:
 - id: ex-pos-fc
   type: flashcards
   cards:
-  - { eu: 'Nire ama', es: '我的妈妈' }
-  - { eu: 'Zure aita', es: '你的爸爸' }
-  - { eu: 'Bere arreba', es: '他的姐姐或妹妹' }
-  - { eu: 'Gure etxea', es: '我们的房子' }
-  - { eu: 'Zuen lagunak', es: '你们的朋友' }
-  - { eu: 'Beren autoa', es: '他们的车' }
-  - { eu: 'Nire aita Mattin da', es: '我的爸爸是 Mattin' }
-  - { eu: 'Zure ama nongoa da?', es: '你的妈妈是哪里人？' }
-  - { eu: 'Bere arreba Donostiakoa da', es: '他的姐姐或妹妹是 Donostia 人' }
-  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: '我们的祖父母住在毕尔巴鄂' }
+  - eu: "Nire ama"
+    es: "我的妈妈"
+  - eu: "Zure aita"
+    es: "你的爸爸"
+  - eu: "Bere arreba"
+    es: "他的姐姐或妹妹"
+  - eu: "Gure etxea"
+    es: "我们的房子"
+  - eu: "Zuen lagunak"
+    es: "你们的朋友"
+  - eu: "Beren autoa"
+    es: "他们的车"
+  - eu: "Nire aita Mattin da"
+    es: "我的爸爸是 Mattin"
+  - eu: "Zure ama nongoa da?"
+    es: "你的妈妈是哪里人？"
+  - eu: "Bere arreba Donostiakoa da"
+    es: "他的姐姐或妹妹是多诺斯蒂亚人"
+  - eu: "Gure aitona-amonak Bilbon bizi dira"
+    es: "我们的祖父母住在毕尔巴鄂"
 ---
 
 巴斯克语的所有格放在**名词之前**，和中文一样。它不根据所拥有物品的性别而改变形式（只有 *nire* 一种形式）。

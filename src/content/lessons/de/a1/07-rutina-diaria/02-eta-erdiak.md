@@ -20,7 +20,7 @@ exercises:
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 'Für „halb“ verwendet man „eta erdiak“ (wörtlich „und Hälften“; der Plural steht hier). Die Zahl steht ohne „-ak“ vor „eta erdiak“: „bost eta erdiak“.'
+  explanation: 'Für „halb“ verwendet man „eta erdiak“ (wörtlich „und Hälften“; der Plural steht hier). Die Zahl steht ohne „-ak“ vor „eta erdiak“: „bost eta erdiak“. Achtung: Das Baskische zählt von der vergangenen Stunde aus („fünf und halb“), das Deutsche auf die nächste hin („halb sechs“).'
 - id: ex-02-ee-mc2
   type: multiple-choice
   prompt: Es ist Viertel nach drei. Wie sagst du das?
@@ -63,24 +63,24 @@ exercises:
 - id: ex-02-ee-fc
   type: flashcards
   cards:
-  - eu: eta erdiak
-    es: halb (3:30 = hiru eta erdiak)
-  - eu: eta laurden
-    es: Viertel nach (3:15 = hirurak eta laurden)
-  - eu: laurden gutxi
-    es: Viertel vor (2:45 = hirurak laurden gutxi)
-  - eu: gutxi
-    es: vor (in Zeitangaben)
-  - eu: Hirurak eta laurden dira
-    es: Es ist Viertel nach drei
-  - eu: Bederatziak laurden gutxi dira
-    es: Es ist Viertel vor neun
-  - eu: Hamarrak eta hamar dira
-    es: Es ist zehn nach zehn
-  - eu: Zortziak hamar gutxi dira
-    es: Es ist zehn vor acht
-  - eu: Sei eta erdiak dira
-    es: Es ist halb sieben
+  - eu: "eta erdiak"
+    es: "halb (3:30, halb vier = hiru eta erdiak)"
+  - eu: "eta laurden"
+    es: "Viertel nach (3:15 = hirurak eta laurden)"
+  - eu: "laurden gutxi"
+    es: "Viertel vor (2:45 = hirurak laurden gutxi)"
+  - eu: "gutxi"
+    es: "vor (in Zeitangaben)"
+  - eu: "Hirurak eta laurden dira"
+    es: "Es ist Viertel nach drei"
+  - eu: "Bederatziak laurden gutxi dira"
+    es: "Es ist Viertel vor neun"
+  - eu: "Hamarrak eta hamar dira"
+    es: "Es ist zehn nach zehn"
+  - eu: "Zortziak hamar gutxi dira"
+    es: "Es ist zehn vor acht"
+  - eu: "Sei eta erdiak dira"
+    es: "Es ist halb sieben"
 - id: ex-02-ee-mp
   type: match-pairs
   pairs:
@@ -96,7 +96,7 @@ exercises:
 
 Für die Minuten gibt es im Baskischen drei Konstruktionen, die fast alles abdecken: **eta erdiak** (halb), **eta laurden** (Viertel nach) und **gutxi** (vor). Der Trick besteht darin zu wissen, wo jedes Element platziert wird.
 
-## „Halb“ — der Sonderfall
+## „Halb“ – der Sonderfall
 
 Achtung: Das Baskische zählt von der vergangenen Stunde aus: *bost eta erdiak* („fünf und halb“) ist **halb sechs**, nicht halb fünf. Anders als bei den anderen Angaben steht bei „halb“ der Plural nicht an der Stunde, sondern am Wort für „halb“: Die Zahl bleibt ohne *-ak*, und *erdiak* trägt den Plural. Das Verb bleibt im Plural (*dira*), auch um 1:30:
 
@@ -126,7 +126,7 @@ Wenn Minuten nach der vollen Stunde vergangen sind, verwendest du die Formel **S
 
 **Laurden** bedeutet „Viertel“, also **eta laurden** = „Viertel nach“.
 
-## „Vor“ — gutxi steht dahinter
+## „Vor“ – gutxi steht dahinter
 
 Nach der halben Stunde bezieht man sich auf die nächste volle Stunde und verwendet das Wort **gutxi** („vor“). Die Reihenfolge ist: **NÄCHSTE STUNDE-ak + MINUTEN + gutxi**.
 

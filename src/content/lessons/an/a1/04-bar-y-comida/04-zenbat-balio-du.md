@@ -5,7 +5,7 @@ code: 04-zenbat-balio-du
 unit: 04-bar-y-comida
 level: a1
 order: 4
-title: Zenbat balio du? Precios y cantidatz
+title: 'Zenbat balio du? Precios y cantidaz'
 estimatedMinutes: 11
 covers:
 - prices
@@ -39,7 +39,7 @@ exercises:
   explanation: '*hiru* = 3.'
 - id: ex-zbd-fb2
   type: fill-in-blank
-  prompt: Prenderé dos cafés = Bi kafe ___ ___.
+  prompt: 'Preneré dos cafés = Bi kafe ___ ___.'
   answers:
   - hartuko ditut
   - edango ditut

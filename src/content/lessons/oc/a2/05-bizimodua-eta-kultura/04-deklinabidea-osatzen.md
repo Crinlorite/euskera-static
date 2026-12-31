@@ -5,7 +5,7 @@ code: 04-deklinabidea-osatzen
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 4
-title: Deklinabidea osatzen — declinacions naues A2
+title: 'Deklinabidea osatzen — declinasons naues A2'
 estimatedMinutes: 15
 covers:
 - a2-norentzat
@@ -17,22 +17,22 @@ exercises:
   type: multiple-choice
   prompt: "\"Lagunarentzat opari bat erosi dut\" signifique…"
   options:
-    - "Èi crompat un present deth amic"
-    - "Èi crompat un present entà er amic"
-    - "Èi crompat un present damb er amic"
-    - "Èi crompat un present per er amic"
+  - 'È crompat un present der amic'
+  - 'È crompat un present entar amic'
+  - 'È crompat un present damb er amic'
+  - 'È crompat un present per amic'
   answer: 1
-  explanation: "Eth sufix *-rentzat* ei eth cas destinatiu: \"entà X\". *Lagunarentzat* = entar amic."
+  explanation: 'Eth sufixe *-rentzat* ei eth cas destinatiu: "entà X". *Lagunarentzat* = entar amic.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: Qué signifique "Bilboraino joan zen"?
   options:
-  - Tornèc de Bilbao
-  - Passèc per Bilbao
-  - Anèc dinc a Bilbao
-  - Viu en Bilbao
+  - 'Tornèc de Bilbao'
+  - 'Passèc per Bilbao'
+  - 'Anèc enquia Bilbao'
+  - 'Viu en Bilbao'
   answer: 2
-  explanation: '*-raino* = "dinc a" (limit deth movement). *Bilboraino* = dinc a Bilbao.'
+  explanation: '*-raino* = "enquia" (limit deth movement). *Bilboraino* = enquia Bilbao.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
   prompt: Cap ara montanha = mendi___ .
@@ -49,34 +49,47 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "entà (destinatari, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "dinc a (NORAINO)" }
-    - { eu: "-(r)antz", es: "cap a (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "per causa de (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "de (lòc/temps, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "entà jo" }
-    - { eu: "guretzat", es: "entà nosati" }
-    - { eu: "mendiraino", es: "dinc ara montanha" }
-    - { eu: "etxerantz", es: "cap a casa" }
-    - { eu: "zergatik", es: "perqué? (motiu)" }
-    - { eu: "Bilboko", es: "de Bilbao (atributiu)" }
-    - { eu: "gaurko", es: "d'aué" }
-    - { eu: "atzoko", es: "d'ager" }
+  - eu: "-(r)entzat"
+    es: "entà (destinatari, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "enquia (NORAINO)"
+  - eu: "-(r)antz"
+    es: "cap a (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "per causa de (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "de (lòc/temps, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "entà jo"
+  - eu: "guretzat"
+    es: "entà nosati"
+  - eu: "mendiraino"
+    es: "enquiara montanha"
+  - eu: "etxerantz"
+    es: "cap a casa"
+  - eu: "zergatik"
+    es: "perqué? (motiu)"
+  - eu: "Bilboko"
+    es: "de Bilbao (atributiu)"
+  - eu: "gaurko"
+    es: "d'aué"
+  - eu: "atzoko"
+    es: "d'ager"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: entar amic
-  - eu: mendiraino
-    es: dinc ara montanha
-  - eu: etxerantz
-    es: cap a casa
-  - eu: lagunarengatik
-    es: per (causa de) er amic
-  - eu: Bilboko jendea
-    es: era gent de Bilbao
-  - eu: gaurko egunkaria
-    es: eth jornau d'aué
+  - eu: "lagunarentzat"
+    es: "entar amic"
+  - eu: "mendiraino"
+    es: "enquiara montanha"
+  - eu: "etxerantz"
+    es: "cap a casa"
+  - eu: "lagunarengatik"
+    es: "per (causa de) er amic"
+  - eu: "Bilboko jendea"
+    es: "era gent de Bilbao"
+  - eu: "gaurko egunkaria"
+    es: "eth jornau d'aué"
 ---
 
 Aguesta leçon integradora repasse **quate declinasons naues** que A2 ahig ath repertòri d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son es qu'apareishen en quinsevolh examen A2 e complèten era "ròsa" deth basc.

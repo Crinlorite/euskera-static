@@ -53,7 +53,7 @@ exercises:
   - gela
   - ganbera
   - lotegia
-  explanation: '"Logela" = "lo" (sòm) + "gela" (sala).'
+  explanation: '"Logela" = "lo" (sòn) + "gela" (sala).'
 - id: ex-09-01-fc
   type: flashcards
   cards:

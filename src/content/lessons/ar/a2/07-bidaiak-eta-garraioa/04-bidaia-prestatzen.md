@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Maleta prestatuko dut gaur gauean" تعني...'
   options:
-  - سأجهز حقيبة السفر هذه الليلة
-  - جهزت حقيبة السفر الليلة الماضية
-  - أنا أجهز حقيبة السفر
-  - عادةً أجهز حقيبة السفر ليلاً
+  - 'سأجهز حقيبة السفر هذه الليلة'
+  - 'جهزت حقيبة السفر الليلة الماضية'
+  - 'أنا أجهز حقيبة السفر'
+  - 'عادةً أجهز حقيبة السفر ليلًا'
   answer: 0
   explanation: '*Prestatuko dut* = مستقبل (*prestatu* + *-ko*). الليلة الماضية كانت ستكون *prestatu nuen*؛ الآن، *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Pasaportea* = جواز السفر. *errolda-agiria* هو إثبات التسجيل في سجل السكان، و*ordutegia* هو الجدول الزمني، و*errezeta* هي الوصفة الطبية.'
 - id: ex-a2-bi4-mc3
   type: multiple-choice
-  prompt: 'اختر الخطة المرتبة جيداً للعطلة:'
+  prompt: 'اختر الخطة المرتبة جيدًا للعطلة:'
   options:
   - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
   - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'

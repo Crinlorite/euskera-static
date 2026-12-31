@@ -87,8 +87,8 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 
 > **X baino Y-AGO(A)**
 
-- **baino** echivalează cu "decât" și stă chiar după al doilea termen al comparației (X): *Olatz **baino** altuagoa* = mai înalt decât Olatz.
-- **-ago** se adaugă adjectivului sau adverbului (precum "-er" din engleză; în română, în schimb, se pune „mai” în față).
+- **baino** echivalează cu „decât” și stă chiar după al doilea termen al comparației (X): *Olatz **baino** altuagoa* = mai înalt decât Olatz.
+- **-ago** se adaugă adjectivului sau adverbului (precum „-er” din engleză; în română, în schimb, se pune „mai” în față).
 - Dacă este însoțit de un substantiv articulat, adjectivul poartă **-a** sa obișnuită: *altuago**a***.
 
 | Română | Bască |
@@ -109,7 +109,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 | Cafeaua este mai scumpă decât ceaiul | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi aleargă mai repede decât mine | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordine:** în bască, "decât" (*baino*) stă după lucrul cu care se compară și înaintea adjectivului, nu după adjectiv. **X baino Y-agoa** înseamnă literal "X decât Y-mai".
+> **Ordine:** în bască, „decât” (*baino*) stă după lucrul cu care se compară și înaintea adjectivului, nu după adjectiv. **X baino Y-agoa** înseamnă literal „X decât Y-mai”.
 
 ## Adjective neregulate
 
@@ -152,9 +152,9 @@ Când compari **acțiuni** sau **cantități**, *gehiago / gutxiago* funcționea
 >
 > *Goizago etorriko naiz bihar.* — Voi veni mai devreme mâine.
 
-## Negația: "mai puțin decât"
+## Negația: „mai puțin decât”
 
-Pentru "mai puțin decât", formula naturală este **baino + gutxiago**:
+Pentru „mai puțin decât”, formula naturală este **baino + gutxiago**:
 
 > *Landerrek nik baino **gutxiago** lan egiten du.* — Lander muncește mai puțin decât mine.
 
@@ -162,7 +162,7 @@ Sau cu comparativul inversat:
 
 > *Olatz Lander baino **txikiagoa** da.* (= Lander este mai înalt decât Olatz, formulat invers.)
 
-## Negații cu *hain* — "nu atât de"
+## Negații cu *hain* — „nu atât de”
 
 O formulă foarte productivă:
 
@@ -172,7 +172,7 @@ O formulă foarte productivă:
 | Nu atât de repede | *Ez **hain** azkar* |
 | Nu este atât de mare pe cât credeai | *Ez da uste zenuen **bezain** handia* |
 
-> *Hain* se folosește pentru "atât de". Combinat cu *ez*, funcționează pentru a atenua comparațiile.
+> *Hain* se folosește pentru „atât de”. Combinat cu *ez*, funcționează pentru a atenua comparațiile.
 
 ## Mini-dialog
 

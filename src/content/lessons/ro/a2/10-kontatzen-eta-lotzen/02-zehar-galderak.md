@@ -120,9 +120,9 @@ Până azi întrebai direct: *Etorriko da?* Acum vei învăța să întrebi **in
 
 Cum se lipește **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nu există o regulă de un rând: *da, gara, zara, dira* schimbă *-a* cu *-en*; *du, dago* și cele terminate în consoană adaugă *-en*; cele care se termină în marcă de persoană —*duzu, dugu, dute*— și *dauka*, doar *-n*; *-t* final trece la *-da-*. Urechea ta se va obișnui în două zile.)
 
-## "Ea" — cuvântul joker
+## „Ea” — cuvântul joker
 
-Pentru întrebările de da/nu, limba bască adaugă ***ea*** (= "să vedem dacă / dacă"):
+Pentru întrebările de da/nu, limba bască adaugă ***ea*** (= „să vedem dacă / dacă”):
 
 > *Galdetu diot **ea gurekin bazkalduko duen**.* — L-am întrebat dacă va mânca cu noi.
 >

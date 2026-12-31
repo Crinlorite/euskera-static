@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-de5-mc1
   type: multiple-choice
-  prompt: '"Beldur naiz" 意思是…'
+  prompt: '"Beldur naiz" 意思是……'
   options:
   - 我很生气
   - 我冷
@@ -24,7 +24,7 @@ exercises:
   explanation: '*Beldur* = 害怕。*Beldur naiz* = “我害怕”（字面意思是：“我是害怕”）。在巴斯克语中，许多情感都与 *izan* 连用。'
 - id: ex-a2-de5-mc2
   type: multiple-choice
-  prompt: '"Hala ere, etorriko naiz" 意思是…'
+  prompt: '"Hala ere, etorriko naiz" 意思是……'
   options:
   - 因此，我会来
   - 然而，我会来

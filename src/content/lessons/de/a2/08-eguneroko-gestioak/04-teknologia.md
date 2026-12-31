@@ -5,14 +5,14 @@ code: 04-teknologia
 unit: 08-eguneroko-gestioak
 level: a2
 order: 4
-title: Teknologia — der Computer, das Handy und das Netz
+title: Teknologia – der Computer, das Handy und das Netz
 estimatedMinutes: 12
 covers:
 - a2-tech-basics
 exercises:
 - id: ex-a2-ge4-mc1
   type: multiple-choice
-  prompt: '"Pasahitza ahaztu dut" — was hast du vergessen?'
+  prompt: '„Pasahitza ahaztu dut“ – was hast du vergessen?'
   options:
   - Das Ladegerät
   - Das Passwort
@@ -92,7 +92,7 @@ exercises:
     es: teilen
 ---
 
-Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du hundertmal am Tag benutzt — jetzt auf Baskisch, das außerdem transparente und gut konstruierte Wörter zu bieten hat (*pasahitza* = Wort zum Passieren; *sakelakoa* = „das für die Tasche“).
+Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du hundertmal am Tag benutzt – jetzt auf Baskisch, das außerdem transparente und gut konstruierte Wörter zu bieten hat (*pasahitza* = Wort zum Passieren; *sakelakoa* = „das für die Tasche“).
 
 ## Die Geräte
 
@@ -119,11 +119,11 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 | Die App | *aplikazioa* |
 | Die Website | *webgunea* |
 
-> ***Zein da wifiaren pasahitza**?* — Wie lautet das WLAN-Passwort?
+> ***Zein da wifiaren pasahitza**?* – Wie lautet das WLAN-Passwort?
 >
-> ***Pasahitza ahaztu dut** eta orain berri bat sortu behar dut. Berriro.* — Ich habe das Passwort vergessen und muss jetzt ein neues erstellen. Schon wieder.
+> ***Pasahitza ahaztu dut** eta orain berri bat sortu behar dut. Berriro.* – Ich habe das Passwort vergessen und muss jetzt ein neues erstellen. Schon wieder.
 >
-> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* — Um das Konto zu erstellen, brauchst du eine E-Mail-Adresse und ein Passwort.
+> *Kontua sortzeko, **posta elektronikoa eta pasahitza** behar dituzu.* – Um das Konto zu erstellen, brauchst du eine E-Mail-Adresse und ein Passwort.
 
 ## Digitale Verben
 
@@ -138,11 +138,11 @@ Vom Papier zum Pixel: die Lektion über **Alltagstechnologie**. Vokabeln, die du
 | Suchen (im Netz) | *bilatu* |
 | Funktionieren / laufen | *ibili / funtzionatu* |
 
-> *Ordenagailua **gaizki dabil**; **itzali eta piztu** — betiko konponbidea.* — Der Computer funktioniert schlecht; schalte ihn aus und wieder ein — die übliche Lösung.
+> *Ordenagailua **gaizki dabil**; **itzali eta piztu** – betiko konponbidea.* – Der Computer funktioniert schlecht; schalte ihn aus und wieder ein – die übliche Lösung.
 >
-> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* — Hast du die Fotos gespeichert? Lösche nichts!
+> *Argazkiak **gorde dituzu**? Ez **ezabatu** ezer!* – Hast du die Fotos gespeichert? Lösche nichts!
 >
-> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* — Die App herunterladen, das Konto erstellen und fertig.
+> *Aplikazioa **deskargatu**, kontua **sortu** eta listo.* – Die App herunterladen, das Konto erstellen und fertig.
 
 ## Dialog: Technischer Support in der Familie
 

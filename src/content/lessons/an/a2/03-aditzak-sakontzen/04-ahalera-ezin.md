@@ -39,28 +39,47 @@ exercises:
 - id: ex-a2-ad4-fc
   type: flashcards
   cards:
-    - { eu: "dezaket", es: "puedo (lo) [NOR-NORK]" }
-    - { eu: "dezakezu", es: "puez (lo)" }
-    - { eu: "dezake", es: "puede (lo)" }
-    - { eu: "dezakegu", es: "podemos (lo)" }
-    - { eu: "dezakete", es: "pueden (lo)" }
-    - { eu: "naiteke", es: "puedo (NOR; ir, vinir, estar)" }
-    - { eu: "zaitezke", es: "puez (NOR)" }
-    - { eu: "daiteke", es: "puede (NOR)" }
-    - { eu: "gaitezke", es: "podemos (NOR)" }
-    - { eu: "daitezke", es: "pueden (NOR)" }
-    - { eu: "ezin dut", es: "no puedo (NOR-NORK)" }
-    - { eu: "ezin naiz etorri", es: "no puedo vinir (NOR)" }
-    - { eu: "ahal duzu?", es: "puez? (variant coloquial)" }
+  - eu: "dezaket"
+    es: "puedo (lo) [NOR-NORK]"
+  - eu: "dezakezu"
+    es: "puez (lo)"
+  - eu: "dezake"
+    es: "puede (lo)"
+  - eu: "dezakegu"
+    es: "podemos (lo)"
+  - eu: "dezakete"
+    es: "pueden (lo)"
+  - eu: "naiteke"
+    es: "puedo (NOR; ir, venir, estar)"
+  - eu: "zaitezke"
+    es: "puez (NOR)"
+  - eu: "daiteke"
+    es: "puede (NOR)"
+  - eu: "gaitezke"
+    es: "podemos (NOR)"
+  - eu: "daitezke"
+    es: "pueden (NOR)"
+  - eu: "ezin dut"
+    es: "no puedo (NOR-NORK)"
+  - eu: "ezin naiz etorri"
+    es: "no puedo venir (NOR)"
+  - eu: "ahal duzu?"
+    es: "puez? (variant coloquial)"
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke?", es: "Puez venir?" }
-    - { eu: "Egin dezakezu", es: "Puetz fer-lo" }
-    - { eu: "Ezin naiz etorri", es: "No puedo vinir" }
-    - { eu: "Ezin nintzen joan", es: "No podeba ir" }
-    - { eu: "Lagundu ahal duzu?", es: "Puez aduyar?" }
-    - { eu: "Ezin daiteke jakin", es: "No se puede saber" }
+  - eu: "Etor zaitezke?"
+    es: "Puez venir?"
+  - eu: "Egin dezakezu"
+    es: "Puez fer-lo"
+  - eu: "Ezin naiz etorri"
+    es: "No puedo venir"
+  - eu: "Ezin nintzen joan"
+    es: "No podeba ir"
+  - eu: "Lagundu ahal duzu?"
+    es: "Puez aduyar?"
+  - eu: "Ezin daiteke jakin"
+    es: "No se puede saber"
 ---
 
 Pa decir "puedo / puede / podemos" en basco tiens dos opcions, una **formal** (ahalera con auxiliar especial) y una **coloquial** (*ahal* con auxiliar normal). En A2 te conviene reconoixer as dos.

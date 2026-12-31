@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: 你好
-  - eu: Hepa / Aupa
-    es: 你好！（非正式）
-  - eu: Egun on
-    es: 早上好
-  - eu: Eguerdi on
-    es: 中午好
-  - eu: Arratsalde on
-    es: 下午好
-  - eu: Gabon
-    es: 晚上好
-  - eu: Aspaldiko
-    es: 好久不见！
-  - eu: Agur
-    es: 再见
-  - eu: Gero arte
-    es: 待会见
-  - eu: Bihar arte
-    es: 明天见
-  - eu: Ondo ibili
-    es: 祝你顺利
-  - eu: Eskerrik asko
-    es: 非常感谢
-  - eu: Ez horregatik
-    es: 不客气
+  - eu: "Kaixo"
+    es: "你好"
+  - eu: "Hepa / Aupa"
+    es: "你好！（非正式）"
+  - eu: "Egun on"
+    es: "早上好"
+  - eu: "Eguerdi on"
+    es: "中午好"
+  - eu: "Arratsalde on"
+    es: "下午好"
+  - eu: "Gabon"
+    es: "晚上好 / 晚安"
+  - eu: "Aspaldiko"
+    es: "好久不见！"
+  - eu: "Agur"
+    es: "再见"
+  - eu: "Gero arte"
+    es: "待会见"
+  - eu: "Bihar arte"
+    es: "明天见"
+  - eu: "Ondo ibili"
+    es: "祝你顺利"
+  - eu: "Eskerrik asko"
+    es: "非常感谢"
+  - eu: "Ez horregatik"
+    es: "不客气"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: 你好
-  - eu: Agur
-    es: 再见
-  - eu: Egun on
-    es: 早上好
-  - eu: Gabon
-    es: 晚安
-  - eu: Gero arte
-    es: 回头见
-  - eu: Eskerrik asko
-    es: 非常感谢
+  - eu: "Kaixo"
+    es: "你好"
+  - eu: "Agur"
+    es: "再见"
+  - eu: "Egun on"
+    es: "早上好"
+  - eu: "Gabon"
+    es: "晚上好 / 晚安"
+  - eu: "Gero arte"
+    es: "待会见"
+  - eu: "Eskerrik asko"
+    es: "非常感谢"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: '下午好 = Arratsalde ___.'

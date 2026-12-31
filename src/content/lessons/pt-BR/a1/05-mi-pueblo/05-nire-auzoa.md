@@ -39,7 +39,7 @@ exercises:
   prompt: Moro perto do centro = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "moro" (eu). Lembre-se que para "morar em" usamos sempre "bizi".'
+  explanation: '"Bizi naiz" = "moro" (eu). Lembre-se de que para "morar em" usamos sempre "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: Na minha cidade não há hospital = Nire herrian ez dago ospitale___.

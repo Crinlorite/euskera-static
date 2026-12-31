@@ -58,38 +58,38 @@ exercises:
 - id: ex-nd-fc
   type: flashcards
   cards:
-  - eu: Non?
-    es: أين؟
-  - eu: Non dago?
-    es: أين هو/هي؟
-  - eu: Non daude?
-    es: أين هم/هن؟
-  - eu: Non zaude?
-    es: أين أنت؟
-  - eu: kalean
-    es: في الشارع
-  - eu: etxean
-    es: في المنزل
-  - eu: euskaltegian
-    es: في الـ euskaltegi
-  - eu: tabernan
-    es: في الحانة
-  - eu: parkean
-    es: في الحديقة
-  - eu: Bilbon
-    es: في بلباو
-  - eu: Donostian
-    es: في دونوستيا
-  - eu: Iruñean
-    es: في بنبلونة
-  - eu: Madrilen
-    es: في مدريد
-  - eu: nago
-    es: أنا أكون
-  - eu: dago
-    es: هو/هي يكون/تكون
-  - eu: daude
-    es: هم/هن يكونون/يكن
+  - eu: "Non?"
+    es: "أين؟"
+  - eu: "Non dago?"
+    es: "أين هو/هي؟"
+  - eu: "Non daude?"
+    es: "أين هم/هن/هي؟"
+  - eu: "Non zaude?"
+    es: "أين أنت؟"
+  - eu: "kalean"
+    es: "في الشارع"
+  - eu: "etxean"
+    es: "في المنزل"
+  - eu: "euskaltegian"
+    es: "في الـ euskaltegi"
+  - eu: "tabernan"
+    es: "في الحانة"
+  - eu: "parkean"
+    es: "في الحديقة"
+  - eu: "Bilbon"
+    es: "في بلباو"
+  - eu: "Donostian"
+    es: "في دونوستيا"
+  - eu: "Iruñean"
+    es: "في بنبلونة"
+  - eu: "Madrilen"
+    es: "في مدريد"
+  - eu: "nago"
+    es: "أنا أكون"
+  - eu: "dago"
+    es: "هو/هي يكون/تكون"
+  - eu: "daude"
+    es: "هم/هن يكونون/يكن"
 - id: ex-nd-mp
   type: match-pairs
   pairs:

@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — 스포츠, 프론톤에서 강까지
+title: 'Kirolak — 스포츠, 프론톤에서 하구까지'
 estimatedMinutes: 13
 covers:
 - a2-sports

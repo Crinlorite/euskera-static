@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(أنا) ـهولو (ليه/ليها)" — الـ -o- اللي فالوسط كتبين NORI الشخص الثالث.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "شريت هدية لـ Ainara = Ainarari opari bat erosi ___ ."
+  prompt: 'شريت هدية لـ Ainara (اليوم) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK الشخص 1 مع NORI=هو/هي. و *Ainarari* فيها علامة NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

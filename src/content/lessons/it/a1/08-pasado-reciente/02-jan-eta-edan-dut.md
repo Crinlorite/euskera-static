@@ -34,13 +34,13 @@ exercises:
   explanation: "In Hegoalde *gosaldu* è transitivo (ha un complemento oggetto implicito: la colazione). Il soggetto usa il caso NORK (-k): *Mikelek*; l'ausiliare è *du*. In Iparralde va con *da* e senza -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Abbiamo comprato il pane = Ogia erosi ___.
+  prompt: 'Abbiamo comprato il pane (oggi) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" regge ukan; "noi" → *dugu*. Soggetto: *guk*. Risultato: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Hanno bevuto vino = Ardoa edan ___.
+  prompt: 'Hanno bevuto vino (oggi) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" regge ukan; "loro" → *dute*. Soggetto: *haiek*. Risultato: *haiek ardoa edan dute*.'

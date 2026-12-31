@@ -42,18 +42,18 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: 상냥한 (다정한)
-  - eu: atsegina
-    es: 친절한
-  - eu: alaia
-    es: 쾌활한
-  - eu: lasaia
-    es: 조용한
-  - eu: berritsua
-    es: 수다스러운
-  - eu: zaratatsua
-    es: 시끄러운
+  - eu: "jatorra"
+    es: "상냥한 (다정한)"
+  - eu: "atsegina"
+    es: "친절한"
+  - eu: "alaia"
+    es: "쾌활한"
+  - eu: "lasaia"
+    es: "차분한"
+  - eu: "berritsua"
+    es: "수다스러운"
+  - eu: "zaratatsua"
+    es: "시끄러운"
 - id: ex-10-05-fc
   type: flashcards
   cards:

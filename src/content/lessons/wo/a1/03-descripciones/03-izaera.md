@@ -20,7 +20,7 @@ exercises:
   - jaaxle
   - noppi
   answer: 1
-  explanation: '*alaia* mooy "bég". Mooy benn ci melokaan yu jikko yu gën a bari.'
+  explanation: '*alaia* mooy "bég". Mooy benn ci melokaan yu jikko yu gën a bare.'
 - id: ex-iza-mc2
   type: multiple-choice
   prompt: Bëgg nga wax "Sama baay ku bëgg liggéey la". Ban mel moo jub?
@@ -43,7 +43,7 @@ exercises:
   explanation: '*atsegina* walla *jatorra* mën nañu ci "ku neex" / "ku yéwén".'
 - id: ex-iza-fb2
   type: fill-in-blank
-  prompt: Hura isila da, baina ni ___ naiz. (Moom noppi la, waaye man ku bare wax laa)
+  prompt: 'Hura isila da, baina ni ___ naiz. (Moom ku noppi la, waaye man ku bare wax laa)'
   answers:
   - berritsua
   - hiztuna

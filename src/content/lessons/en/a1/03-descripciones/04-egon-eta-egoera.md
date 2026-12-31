@@ -46,59 +46,59 @@ exercises:
 - id: ex-egon-fc
   type: flashcards
   cards:
-  - eu: nago
-    es: I am
-  - eu: zaude
-    es: you are
-  - eu: dago
-    es: he/she is
-  - eu: gaude
-    es: we are
-  - eu: zaudete
-    es: you (pl.) are
-  - eu: daude
-    es: they are
-  - eu: pozik
-    es: happy
-  - eu: triste
-    es: sad
-  - eu: nekatuta
-    es: tired
-  - eu: haserre
-    es: angry
-  - eu: lasai
-    es: calm (state)
-  - eu: urduri
-    es: nervous (state)
-  - eu: gaixorik
-    es: ill
-  - eu: ondo
-    es: well
-  - eu: gaizki
-    es: bad
-  - eu: Nola zaude?
-    es: How are you?
-  - eu: Zer moduz zaude?
-    es: How's it going?
+  - eu: "nago"
+    es: "I am"
+  - eu: "zaude"
+    es: "you are"
+  - eu: "dago"
+    es: "he/she is"
+  - eu: "gaude"
+    es: "we are"
+  - eu: "zaudete"
+    es: "you (pl.) are"
+  - eu: "daude"
+    es: "they are"
+  - eu: "pozik"
+    es: "happy"
+  - eu: "triste"
+    es: "sad"
+  - eu: "nekatuta"
+    es: "tired"
+  - eu: "haserre"
+    es: "angry"
+  - eu: "lasai"
+    es: "calm (state)"
+  - eu: "urduri"
+    es: "nervous (state)"
+  - eu: "gaixorik"
+    es: "ill"
+  - eu: "ondo"
+    es: "well"
+  - eu: "gaizki"
+    es: "bad / unwell"
+  - eu: "Nola zaude?"
+    es: "How are you?"
+  - eu: "Zer moduz zaude?"
+    es: "How's it going?"
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: happy
-  - eu: triste
-    es: sad
-  - eu: nekatuta
-    es: tired
-  - eu: haserre
-    es: angry
-  - eu: gaixorik
-    es: ill
-  - eu: ondo
-    es: well
-  - eu: gaizki
-    es: badly
-  - eu: lasai
-    es: calm (right now)
+  - eu: "pozik"
+    es: "happy"
+  - eu: "triste"
+    es: "sad"
+  - eu: "nekatuta"
+    es: "tired"
+  - eu: "haserre"
+    es: "angry"
+  - eu: "gaixorik"
+    es: "ill"
+  - eu: "ondo"
+    es: "well"
+  - eu: "gaizki"
+    es: "bad / unwell"
+  - eu: "lasai"
+    es: "calm (right now)"
 ---
 
 In Basque there are two verbs where English uses just one. You already know **izan** ("to be" for qualities). Now it's time for **egon**, which translates as "to be" when we talk about **temporary states**: how someone is today, right now, at this moment.

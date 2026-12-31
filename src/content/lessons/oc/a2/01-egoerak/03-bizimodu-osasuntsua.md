@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: "Qué vò díder \"Birziklatu behar dugu\"?"
   options:
-    - "Auem de reciclar"
-    - "Auem de codinar"
-    - "Auem de córrer"
-    - "Auem de pausar"
+  - 'Auem de reciclar'
+  - 'Auem de codinar'
+  - 'Auem de córrer'
+  - 'Auem de repausar'
   answer: 0
   explanation: "*Birziklatu* = reciclar. *Behar dugu* = auem de."
 - id: ex-a2-eg3-mc2
@@ -37,50 +37,50 @@ exercises:
   prompt: Cambiament climatic = klima ___ .
   answers:
   - aldaketa
-  explanation: '*Aldaketa* = cambiament. *Klima-aldaketa* ei un tèrme fixe.'
+  explanation: '*Aldaketa* = cambiament. *Klima-aldaketa* ei un tèrme fix.'
 - id: ex-a2-eg3-fc
   type: flashcards
   cards:
-  - eu: bizimodu osasuntsua
-    es: vida sana
-  - eu: kirola egin
-    es: hèr espòrt
-  - eu: paseatu
-    es: passejar
-  - eu: ondo lo egin
-    es: dromir ben
-  - eu: erre
-    es: humar
-  - eu: alkohola edan
-    es: béuer alcòl
-  - eu: dieta orekatua
-    es: dieta equilibrada
-  - eu: barazkiak
-    es: verdura
-  - eu: fruta
-    es: fruta
-  - eu: ingurumena
-    es: miei ambient
-  - eu: kutsadura
-    es: contaminacion
-  - eu: zaborra
-    es: escobilhes
-  - eu: birziklatu
-    es: reciclar
-  - eu: edukiontzia
-    es: contenidor
-  - eu: berreskuratu
-    es: recuperar
-  - eu: klima-aldaketa
-    es: cambiament climatic
-  - eu: energia berriztagarria
-    es: energia renovabla
-  - eu: auzoa
-    es: eth barri
-  - eu: jaiak
-    es: es hèstes
-  - eu: boluntariotza
-    es: volontariat
+  - eu: "bizimodu osasuntsua"
+    es: "vida sana"
+  - eu: "kirola egin"
+    es: "hèr espòrt"
+  - eu: "paseatu"
+    es: "passejar"
+  - eu: "ondo lo egin"
+    es: "dromir ben"
+  - eu: "erre"
+    es: "humar"
+  - eu: "alkohola edan"
+    es: "béuer alcoòl"
+  - eu: "dieta orekatua"
+    es: "dieta equilibrada"
+  - eu: "barazkiak"
+    es: "verdura"
+  - eu: "fruta"
+    es: "fruta"
+  - eu: "ingurumena"
+    es: "miei ambient"
+  - eu: "kutsadura"
+    es: "contaminacion"
+  - eu: "zaborra"
+    es: "escobilhes"
+  - eu: "birziklatu"
+    es: "reciclar"
+  - eu: "edukiontzia"
+    es: "contenedor"
+  - eu: "berreskuratu"
+    es: "recuperar"
+  - eu: "klima-aldaketa"
+    es: "cambiament climatic"
+  - eu: "energia berriztagarria"
+    es: "energia renovabla"
+  - eu: "auzoa"
+    es: "eth barri"
+  - eu: "jaiak"
+    es: "es hèstes"
+  - eu: "boluntariotza"
+    es: "volontariat"
 - id: ex-a2-eg3-mp
   type: match-pairs
   pairs:

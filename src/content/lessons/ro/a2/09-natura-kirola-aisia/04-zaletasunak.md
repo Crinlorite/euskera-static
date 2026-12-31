@@ -94,7 +94,7 @@ exercises:
     es: Gătesc acum
 ---
 
-Ce faci când nu faci nimic? Această lecție este despre **hobby-uri** — și despre elementul gramatical care le guvernează: verbul transformat în substantiv cu **-tzea** (*irakurtzea* = "cititul").
+Ce faci când nu faci nimic? Această lecție este despre **hobby-uri** — și despre elementul gramatical care le guvernează: verbul transformat în substantiv cu **-tzea** (*irakurtzea* = „cititul”).
 
 ## Elementul: -t(z)ea
 
@@ -110,7 +110,7 @@ De la A1 cunoști *gustatzen zait* cu lucruri (*kafea gustatzen zait*). Pentru a
 | Ne place să călătorim | *Bidaiatzea gustatzen zaigu* |
 | Nu-mi place deloc să mă trezesc devreme | *Ez zait batere gustatzen goiz jaikitzea* |
 
-Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie la comandă; se schimbă doar "ce".
+Tot NOR-NORI pe care îl știi deja (*zait, zaio, zaigu…*) continuă să fie la comandă; se schimbă doar „ce”.
 
 ## Catalogul de hobby-uri
 

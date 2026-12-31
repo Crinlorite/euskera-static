@@ -14,18 +14,18 @@ exercises:
 - id: ex-dendak-mp
   type: match-pairs
   pairs:
-  - eu: harategia
-    es: الگزارة
-  - eu: okindegia
-    es: المخبزة
-  - eu: arrandegia
-    es: حانوت الحوت
-  - eu: fruta-denda
-    es: حانوت الفواكه
-  - eu: supermerkatua
-    es: السوبرمارشي
-  - eu: kutxazain automatikoa
-    es: الشباك الأوتوماتيكي
+  - eu: "harategia"
+    es: "الگزارة"
+  - eu: "okindegia"
+    es: "المخبزة"
+  - eu: "arrandegia"
+    es: "حانوت الحوت"
+  - eu: "fruta-denda"
+    es: "حانوت الفواكه"
+  - eu: "supermerkatua"
+    es: "السوبرمارشي"
+  - eu: "kutxazain automatikoa"
+    es: "الگيشي الأوتوماتيكي"
 - id: ex-dendak-mc1
   type: multiple-choice
   prompt: فين كتشري الخبز؟
@@ -38,7 +38,7 @@ exercises:
   explanation: '"Okindegia" جاية من *okin* (خبّاز)؛ واللاحقة *-degi* معناها "البلاصة اللي فيها…".'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: بغيتي تشري legatza (الميرلان). لأشمن حانوت غادي تمشي؟
+  prompt: 'بغيتي تشري legatza (الميرلا). لأشمن حانوت غادي تمشي؟'
   options:
   - Harategira
   - Okindegira
@@ -54,34 +54,34 @@ exercises:
 - id: ex-dendak-fc
   type: flashcards
   cards:
-  - eu: denda
-    es: حانوت (بشكل عام)
-  - eu: harategia
-    es: الگزارة
-  - eu: okindegia
-    es: المخبزة
-  - eu: arrandegia
-    es: حانوت الحوت
-  - eu: fruta-denda
-    es: حانوت الفواكه
-  - eu: supermerkatua
-    es: السوبرمارشي
-  - eu: hipermerkatua
-    es: الهايبرمارشي
-  - eu: azoka
-    es: السوق
-  - eu: plaza
-    es: الساحة (سوق فالهوا الطلق)
-  - eu: kutxazain automatikoa
-    es: الشباك الأوتوماتيكي
-  - eu: banketxea
-    es: البنكة
-  - eu: postetxea
-    es: البوسطة
-  - eu: tabako-denda
-    es: حانوت الدخان
-  - eu: liburu-denda
-    es: المكتبة
+  - eu: "denda"
+    es: "حانوت (بشكل عام)"
+  - eu: "harategia"
+    es: "الگزارة"
+  - eu: "okindegia"
+    es: "المخبزة"
+  - eu: "arrandegia"
+    es: "حانوت الحوت"
+  - eu: "fruta-denda"
+    es: "حانوت الفواكه"
+  - eu: "supermerkatua"
+    es: "السوبرمارشي"
+  - eu: "hipermerkatua"
+    es: "الهايبرمارشي"
+  - eu: "azoka"
+    es: "السوق"
+  - eu: "plaza"
+    es: "الساحة (سوق فالهوا الطلق)"
+  - eu: "kutxazain automatikoa"
+    es: "الگيشي الأوتوماتيكي"
+  - eu: "banketxea"
+    es: "البنكة"
+  - eu: "postetxea"
+    es: "البوسطة"
+  - eu: "tabako-denda"
+    es: "حانوت الدخان"
+  - eu: "liburu-denda"
+    es: "المكتبة"
 ---
 
 ملي كتمشي تقضي فـ Euskal Herria، غالبا كل حاجة عندها الحانوت ديالها، خصوصا فالقرى والحومات. إلا تعلمتي السميات غادي يسهال عليك تتحرك وتفهم اللوحات.

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"我明天和 Mikel 见面" 的说法是…'
+  prompt: '"我明天和 Mikel 见面" 的说法是……'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
@@ -24,7 +24,7 @@ exercises:
   explanation: '*Mikel + -ekin* (和) = *Mikelekin*。*Geratuko naiz* — 我将会见面。'
 - id: ex-hit-mc2
   type: multiple-choice
-  prompt: '"我五点有个会" =…'
+  prompt: '"我五点有个会" =……'
   options:
   - Bilera dut bostetan
   - Bilera bostak da

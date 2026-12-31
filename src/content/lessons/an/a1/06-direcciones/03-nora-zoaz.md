@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-nz-mc1
   type: multiple-choice
-  prompt: ¿Cómo se diz "Voi ta Bilbao"?
+  prompt: '¿Cómo se diz "Voi ta Bilbau"?'
   options:
   - Bilbon noa
   - Bilbora noa
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + sufixo -ra (caso NORA) = "Bilbora", "ta Bilbao".'
+  explanation: '"Bilbo" + sufixo -ra (caso NORA) = "Bilbora", "ta Bilbau".'
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: Voi ta casa = Etxe___ noa.
@@ -58,49 +58,49 @@ exercises:
   type: multiple-choice
   prompt: ¿Qué quier decir "Zertara zoaz tabernara?"
   options:
-  - ¿Qui va a o bar?
-  - ¿De qué bar viens?
-  - ¿A qué vas a o bar?
-  - An ye o bar?
+  - '¿Quí va a o bar?'
+  - '¿De qué bar viens?'
+  - '¿A qué vas a o bar?'
+  - 'An ye o bar?'
   answer: 2
   explanation: '"Zertara" = a qué (a fer qué); tipicament se responde con verbo + -tzera: "kafe bat hartzera" (a prener un café).'
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: ¿T'an?
-  - eu: Nora zoaz?
-    es: ¿T'an vas?
-  - eu: Nora doa?
-    es: ¿T'an va?
-  - eu: etxera
-    es: ta casa
-  - eu: eskolara
-    es: ta la escuela
-  - eu: euskaltegira
-    es: a l'euskaltegi
-  - eu: tabernara
-    es: a o bar
-  - eu: lanera
-    es: a o treballo
-  - eu: hondartzara
-    es: ta la placha
-  - eu: mendira
-    es: a o mont
-  - eu: Bilbora
-    es: ta Bilbao
-  - eu: Iruñera
-    es: ta Pamplona
-  - eu: Madrilera
-    es: ta Madrit
-  - eu: Zertara?
-    es: ¿A qué?
-  - eu: erostera
-    es: a mercar
-  - eu: bazkaltzera
-    es: a minchar
-  - eu: ikastera
-    es: a estudiar
+  - eu: "Nora?"
+    es: "¿T'an?"
+  - eu: "Nora zoaz?"
+    es: "¿T'an vas?"
+  - eu: "Nora doa?"
+    es: "¿T'an va?"
+  - eu: "etxera"
+    es: "ta casa"
+  - eu: "eskolara"
+    es: "ta la escuela"
+  - eu: "euskaltegira"
+    es: "a l'euskaltegi"
+  - eu: "tabernara"
+    es: "a o bar"
+  - eu: "lanera"
+    es: "a o treballo"
+  - eu: "hondartzara"
+    es: "ta la placha"
+  - eu: "mendira"
+    es: "a o mont"
+  - eu: "Bilbora"
+    es: "ta Bilbau"
+  - eu: "Iruñera"
+    es: "ta Pamplona"
+  - eu: "Madrilera"
+    es: "ta Madrit"
+  - eu: "Zertara?"
+    es: "¿A qué?"
+  - eu: "erostera"
+    es: "a mercar"
+  - eu: "bazkaltzera"
+    es: "a minchar"
+  - eu: "ikastera"
+    es: "a estudiar"
 - id: ex-nz-mp
   type: match-pairs
   pairs:

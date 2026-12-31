@@ -71,14 +71,22 @@ exercises:
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-    - { eu: "kafea", es: "قهوة" }
-    - { eu: "kafesnea", es: "قهوة بالحليب" }
-    - { eu: "ura", es: "ماء" }
-    - { eu: "ardo beltza", es: "نبيذ أحمر" }
-    - { eu: "garagardoa", es: "بيرة" }
-    - { eu: "sagardoa", es: "عصير التفاح المخمّر (سيدرا)" }
-    - { eu: "zukua", es: "عصير" }
-    - { eu: "tea", es: "شاي" }
+  - eu: "kafea"
+    es: "قهوة"
+  - eu: "kafesnea"
+    es: "قهوة بالحليب"
+  - eu: "ura"
+    es: "ماء"
+  - eu: "ardo beltza"
+    es: "نبيذ أحمر"
+  - eu: "garagardoa"
+    es: "بيرة"
+  - eu: "sagardoa"
+    es: "سيدر (نبيذ التفاح)"
+  - eu: "zukua"
+    es: "عصير"
+  - eu: "tea"
+    es: "شاي"
 ---
 
 جزء كبير من الحياة الاجتماعية في بلاد الباسك (Euskal Herria) يدور في الحانة (**taberna**). معرفة المشروبات والمأكولات الأساسية باللغة الباسكية ستفتح لك أبوابًا فورية: مجموعة من الأصدقاء، زيارة لقرية جديدة، جولة *poteo*. لنبدأ بالمفردات.

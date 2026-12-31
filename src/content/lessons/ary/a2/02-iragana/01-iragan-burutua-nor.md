@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" كتعني…'
   options:
-  - اليوم أنا ف Bilbao
-  - غدا غادي نكون ف Bilbao
-  - البارح كنت ف Bilbao
-  - سبق ليا كنت ف Bilbao
+  - 'اليوم أنا فـ Bilbao'
+  - 'غدا غادي نكون فـ Bilbao'
+  - 'البارح كنت فـ Bilbao'
+  - 'سبق ليا كنت فـ Bilbao'
   answer: 2
   explanation: 'Atzo = البارح. Egon nintzen = كنت. الماضي الكامل: حاجة محددة وسالات.'
 - id: ex-a2-ir1-fb1
@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: البارح كنت فالدار
-  - eu: Joan den astean Donostian
-    es: السيمانة اللي فاتت ف San Sebastián
-  - eu: Ikasleak ginen
-    es: كنا طلبة
-  - eu: Bart pozik nengoen
-    es: البارح فالليل كنت فرحان
-  - eu: Zergatik zineten han?
-    es: علاش كنتو تما؟
-  - eu: Duela urtebete
-    es: هادي عام
+  - eu: "Atzo etxean nintzen"
+    es: "البارح كنت فالدار"
+  - eu: "Joan den astean Donostian"
+    es: "السيمانة اللي فاتت فـ San Sebastián"
+  - eu: "Ikasleak ginen"
+    es: "كنا طلبة"
+  - eu: "Bart pozik nengoen"
+    es: "البارح فالليل كنت فرحان"
+  - eu: "Zergatik zineten han?"
+    es: "علاش كنتو تما؟"
+  - eu: "Duela urtebete"
+    es: "هادي عام"
 ---
 
 ديجا كتعرف **الماضي القريب** (*joan naiz*، *jan dut*) من A1. فـ A2 غادي تدير خطوة مهمة: **الماضي الكامل** (*iragan burutua*). هو اللي كتستعمل باش تحكي على حوايج سالات، بعيدة ولا فاتت بزاف فالوقت: "مشيت / كنت / درت / قلت".

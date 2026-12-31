@@ -33,9 +33,9 @@ exercises:
   explanation: '*Asteburua* — cap de setmana, literal "el final de setmana".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"Vaig al poliesportiu el dilluns\" = ___ kiroldegira noa."
+  prompt: '"Dilluns vaig al poliesportiu" = ___ kiroldegira noa.'
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "*-(e)an* en dies = \"el\". *Astelehenean* — \"el dilluns\"."
+  explanation: '*-(e)an* en dies marca la data. *Astelehenean* — "dilluns" (sense article).'
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tots els dilluns" = ___'
@@ -51,30 +51,30 @@ exercises:
 - id: ex-eg-fc
   type: flashcards
   cards:
-  - eu: astelehena
-    es: dilluns
-  - eu: asteartea
-    es: dimarts
-  - eu: asteazkena
-    es: dimecres
-  - eu: osteguna
-    es: dijous
-  - eu: ostirala
-    es: divendres
-  - eu: larunbata
-    es: dissabte
-  - eu: igandea
-    es: diumenge
-  - eu: astelehenean
-    es: el dilluns
-  - eu: ostiralean
-    es: el divendres
-  - eu: asteburuan
-    es: el cap de setmana
-  - eu: astelehenero
-    es: tots els dilluns
-  - eu: egunero
-    es: cada dia / tots els dies
+  - eu: "astelehena"
+    es: "dilluns"
+  - eu: "asteartea"
+    es: "dimarts"
+  - eu: "asteazkena"
+    es: "dimecres"
+  - eu: "osteguna"
+    es: "dijous"
+  - eu: "ostirala"
+    es: "divendres"
+  - eu: "larunbata"
+    es: "dissabte"
+  - eu: "igandea"
+    es: "diumenge"
+  - eu: "astelehenean"
+    es: "dilluns (quan?)"
+  - eu: "ostiralean"
+    es: "divendres (quan?)"
+  - eu: "asteburuan"
+    es: "el cap de setmana"
+  - eu: "astelehenero"
+    es: "tots els dilluns"
+  - eu: "egunero"
+    es: "cada dia / tots els dies"
 - id: ex-eg-mp
   type: match-pairs
   pairs:

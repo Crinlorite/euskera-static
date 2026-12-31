@@ -37,7 +37,7 @@ exercises:
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Bu fekkee mu liggéey ci euskaltegi, li gën a mëna nekk mooy jàngalekat la (irakaslea)."
+  explanation: 'Bu fekkee mu liggéey ci euskaltegi, li gën a mën a nekk mooy jàngalekat la (irakaslea).'
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Am na 40 at = Berrogei urte ___.

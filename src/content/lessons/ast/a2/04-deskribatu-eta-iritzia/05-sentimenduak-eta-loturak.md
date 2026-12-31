@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hala ere* = sicasí, entá asina. Ye un conector adversativu mui útil.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
-  prompt: Toi nerviosu pol exame = Azterketagatik urduri ___ .
+  prompt: 'Toi nerviosu pol esame = Azterketagatik urduri ___ .'
   answers:
   - nago
   - nabil

@@ -47,7 +47,7 @@ exercises:
   - gauerako
   - Gauerako
   - arratserako
-  explanation: '*Gau* (notte) + *-rako* (per) → *gauerako* — "per la notte".'
+  explanation: '*Gau* (sera / notte) + *-rako* (per) → *gauerako* — "per la sera".'
 - id: ex-jat1-fc
   type: flashcards
   cards:

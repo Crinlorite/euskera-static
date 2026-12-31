@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" تعني أن قطعة الملابس...'
   options:
-  - غالية جدًا
-  - كبيرة جدًا
-  - جميلة جدًا
-  - صغيرة جدًا
+  - 'غالية أكثر من اللازم'
+  - 'كبيرة أكثر من اللازم'
+  - 'جميلة جدًا'
+  - 'صغيرة أكثر من اللازم'
   answer: 1
-  explanation: 'اللاحقة *-egi* من الوحدة 04 (gehiegi/gutxiegi) تُطبّق على المقاس: handi**egi**a = كبير جدًا؛ txiki**egi**a = صغير جدًا.'
+  explanation: 'اللاحقة *-egi* من الوحدة 04 (gehiegi/gutxiegi) تُطبّق على المقاس: handi**egi**a = كبير أكثر من اللازم؛ txiki**egi**a = صغير أكثر من اللازم.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "تريد إرجاع شيء ما واستعادة نقودك. تقول..."
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "هل يمكنني تجربة هذا البنطال؟ = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): proba **ditzaket** أو، مع الجذر، **proba ditzaket** (بصيغة الجمع: كلمة \"praka\" تأتي بصيغة الجمع)."
+  explanation: '*Probatu* = يجرّب. مع صيغة الإمكانية (ahalera): **proba ditzaket** (بصيغة الجمع: كلمة "praka" تأتي بصيغة الجمع).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: إنه صغير عليّ؛ أريد تغييره = txiki geratzen zait; ___ nahi dut.
@@ -56,20 +56,34 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "يجرّب" }
-    - { eu: "probagela", es: "غرفة القياس" }
-    - { eu: "neurria", es: "المقاس" }
-    - { eu: "ondo geratzen zait", es: "يناسبني جيدًا" }
-    - { eu: "txikiegia", es: "صغير جدًا" }
-    - { eu: "handiegia", es: "كبير جدًا" }
-    - { eu: "aldatu", es: "يغيّر" }
-    - { eu: "itzuli", es: "يُرجع" }
-    - { eu: "dirua itzuli", es: "إرجاع المال" }
-    - { eu: "tiketa", es: "الإيصال" }
-    - { eu: "merkealdia", es: "التخفيضات" }
-    - { eu: "deskontua", es: "الخصم" }
-    - { eu: "beste kolore batean", es: "بلون آخر" }
-    - { eu: "akats bat dauka", es: "به عيب" }
+  - eu: "probatu"
+    es: "يجرّب"
+  - eu: "probagela"
+    es: "غرفة القياس"
+  - eu: "neurria"
+    es: "المقاس"
+  - eu: "ondo geratzen zait"
+    es: "يناسبني جيدًا"
+  - eu: "txikiegia"
+    es: "صغير أكثر من اللازم"
+  - eu: "handiegia"
+    es: "كبير أكثر من اللازم"
+  - eu: "aldatu"
+    es: "يغيّر"
+  - eu: "itzuli"
+    es: "يُرجع"
+  - eu: "dirua itzuli"
+    es: "إرجاع المال"
+  - eu: "tiketa"
+    es: "الإيصال"
+  - eu: "merkealdia"
+    es: "التخفيضات"
+  - eu: "deskontua"
+    es: "الخصم"
+  - eu: "beste kolore batean"
+    es: "بلون آخر"
+  - eu: "akats bat dauka"
+    es: "به عيب"
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:

@@ -14,18 +14,18 @@ exercises:
 - id: ex-10-02-mp
   type: match-pairs
   pairs:
-  - eu: irakaslea
-    es: professore/professoressa
-  - eu: ikaslea
-    es: studente/studentessa
-  - eu: medikua
-    es: medico
-  - eu: erizaina
-    es: infermiere/a
-  - eu: sukaldaria
-    es: cuoco/a
-  - eu: kazetaria
-    es: giornalista
+  - eu: "irakaslea"
+    es: "insegnante"
+  - eu: "ikaslea"
+    es: "studente/studentessa"
+  - eu: "medikua"
+    es: "medico"
+  - eu: "erizaina"
+    es: "infermiere/a"
+  - eu: "sukaldaria"
+    es: "cuoco/a"
+  - eu: "kazetaria"
+    es: "giornalista"
 - id: ex-10-02-mc1
   type: multiple-choice
   prompt: Chi è un "polizia"?

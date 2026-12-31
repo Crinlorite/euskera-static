@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: Naka nga ko wax sa xarit "ndax bëgg nga ñëw reer?"
+  prompt: 'Naka nga koy waxe sa xarit "ndax bëgg nga ñëw reer?"'
   options:
   - 'Etorri nahi duzu afaltzera?'
   - 'Etorri zara bazkaltzera?'

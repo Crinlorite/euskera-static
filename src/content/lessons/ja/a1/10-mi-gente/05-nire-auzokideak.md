@@ -42,18 +42,18 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: 親しみやすい、気さくな
-  - eu: atsegina
-    es: 感じのいい
-  - eu: alaia
-    es: 陽気な
-  - eu: lasaia
-    es: 静かな
-  - eu: berritsua
-    es: おしゃべりな
-  - eu: zaratatsua
-    es: うるさい
+  - eu: "jatorra"
+    es: "親しみやすい、気さくな"
+  - eu: "atsegina"
+    es: "親切な"
+  - eu: "alaia"
+    es: "陽気な"
+  - eu: "lasaia"
+    es: "静かな"
+  - eu: "berritsua"
+    es: "おしゃべりな"
+  - eu: "zaratatsua"
+    es: "うるさい"
 - id: ex-10-05-fc
   type: flashcards
   cards:

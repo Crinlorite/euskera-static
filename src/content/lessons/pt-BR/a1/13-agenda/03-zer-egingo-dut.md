@@ -77,14 +77,22 @@ exercises:
 - id: ex-fut-mp
   type: match-pairs
   pairs:
-  - { eu: 'Bilbora joango naiz', es: 'Irei a Bilbao' }
-  - { eu: 'Bihar etorriko da', es: 'Virá amanhã' }
-  - { eu: 'Pizza jango dugu', es: 'Comeremos pizza' }
-  - { eu: 'Kafea eskatuko dut', es: 'Pedirei café' }
-  - { eu: 'Filma ikusiko dut', es: 'Verei o filme' }
-  - { eu: 'Filma ez dut ikusiko', es: 'Não verei o filme' }
-  - { eu: 'Joango al gara mendira?', es: 'Iremos à montanha?' }
-  - { eu: 'Larunbatean lan egingo dut', es: 'No sábado trabalharei' }
+  - eu: "Bilbora joango naiz"
+    es: "Irei a Bilbao"
+  - eu: "Bihar etorriko da"
+    es: "Virá amanhã"
+  - eu: "Pizza jango dugu"
+    es: "Comeremos pizza"
+  - eu: "Kafea eskatuko dut"
+    es: "Pedirei café"
+  - eu: "Filma ikusiko dut"
+    es: "Verei o filme"
+  - eu: "Filma ez dut ikusiko"
+    es: "Não verei o filme"
+  - eu: "Joango al gara mendira?"
+    es: "Iremos ao monte?"
+  - eu: "Larunbatean lan egingo dut"
+    es: "No sábado trabalharei"
 ---
 
 O **futuro** em basco é muito regular: você adiciona uma partícula ao verbo na sua forma base e mantém o auxiliar conjugado no presente. Com esta lição, você desbloqueia quase qualquer "farei, irei, verei...".

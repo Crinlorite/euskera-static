@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da"는... 라는 뜻입니다.'
   options:
-  - 바스크어를 배우는 앱입니다
-  - 바스크어로 만들어진 앱입니다
-  - 바스크어를 배우기 위한 앱입니다
-  - 바스크어를 배우고 있는 앱입니다
+  - '앱이 스스로 바스크어를 배웁니다'
+  - '바스크어로 만들어진 앱입니다'
+  - '바스크어를 배우기 위한 앱입니다'
+  - '바스크어를 배우고 있는 앱입니다'
   answer: 2
   explanation: '*-tzeko* = 동사 원형 + ~기 위해: ikas**teko** = 배우기 위해. (네, Kaixo처럼요 😄.)'
 - id: ex-a2-ko4-mc2

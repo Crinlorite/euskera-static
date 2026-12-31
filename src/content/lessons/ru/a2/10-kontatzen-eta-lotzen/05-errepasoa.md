@@ -22,7 +22,7 @@ exercises:
   explanation: 'Bihar (завтра) требует будущего времени: joango naiz. В остальных смешаны несовместимые временные маркеры и времена — классическая ошибка, которую уровень A2 уже не прощает.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
-  prompt: ПОВТОРЕНИЕ · "Я дал(а) ключи соседу" = …
+  prompt: 'ПОВТОРЕНИЕ · «Я дал(а) ключи соседу» = …'
   options:
   - Giltzak bizilagunari eman dizkiot
   - Giltzak bizilagunak eman dit
@@ -42,7 +42,7 @@ exercises:
   explanation: Gaztetan + egunero + egiten nuen = имперфект для привычных действий. Остальные три — это сегодня-недавнее прошлое / будущее / прямо сейчас.
 - id: ex-a2-ko5-mc4
   type: multiple-choice
-  prompt: ПОВТОРЕНИЕ · "Я не знаю, будет ли музей открыт" = …
+  prompt: 'ПОВТОРЕНИЕ · «Я не знаю, будет ли музей открыт» = …'
   options:
   - Ez dakit museoa irekita dagoela
   - Ez dakit museoa irekita egongo den
@@ -71,30 +71,30 @@ exercises:
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: я пошёл / я ходил / я пойду
-  - eu: eman dizkiot
-    es: отдал(а) их ему
-  - eu: hartu ohi dut
-    es: обычно беру
-  - eu: ez dakit non dagoen
-    es: не знаю, где он/она/оно
-  - eu: iritsi nintzenean
-    es: когда я пришёл/пришла
-  - eu: bazkaldu ondoren
-    es: после обеда
-  - eu: ikasteko / ikastera
-    es: чтобы учиться / учиться (с движением)
-  - eu: handiegia
-    es: слишком большой
-  - eu: euria egingo du
-    es: будет дождь
-  - eu: merezi izan zuen
-    es: это того стоило
-  - eu: ondo iruditzen zait
-    es: по-моему, хорошо
-  - eu: zorionak, A2 gaindituta!
-    es: поздравляю, A2 пройден!
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "я сходил(а) / я ходил(а) / я пойду"
+  - eu: "eman dizkiot"
+    es: "отдал(а) их ему"
+  - eu: "hartu ohi dut"
+    es: "обычно беру"
+  - eu: "ez dakit non dagoen"
+    es: "не знаю, где он/она/оно"
+  - eu: "iritsi nintzenean"
+    es: "когда я пришёл/пришла"
+  - eu: "bazkaldu ondoren"
+    es: "после обеда"
+  - eu: "ikasteko / ikastera"
+    es: "чтобы учиться / учиться (с движением)"
+  - eu: "handiegia"
+    es: "слишком большой"
+  - eu: "euria egingo du"
+    es: "будет дождь"
+  - eu: "merezi izan zuen"
+    es: "это того стоило"
+  - eu: "ondo iruditzen zait"
+    es: "по-моему, хорошо"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "поздравляю, A2 пройден!"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:

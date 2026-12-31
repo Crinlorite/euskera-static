@@ -51,32 +51,43 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-    - { eu: "agenda", es: "график, бележник" }
-    - { eu: "Asteko agenda", es: "Седмичният график" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "Какво ще правиш в понеделник?" }
-    - { eu: "Kiroldegira joango naiz", es: "Ще отида в спортния комплекс" }
-    - { eu: "Lagunekin afaltzera joango gara", es: "Ще отидем на вечеря с приятелите" }
-    - { eu: "Asteburu honetan mendira joango gara", es: "Този уикенд ще отидем в планината" }
-    - { eu: "Datorren astean lan asko izango dut", es: "Следващата седмица ще имам много работа" }
-    - { eu: "Ostiralean parranda egingo dugu", es: "В петък ще излезем да купонясваме" }
-    - { eu: "Bilera dut hamarretan", es: "В десет имам събрание" }
-    - { eu: "Libre zaude?", es: "Свободен ли си?" }
-    - { eu: "Geratuko gara?", es: "Ще се видим ли?" }
+  - eu: "agenda"
+    es: "график, бележник"
+  - eu: "Asteko agenda"
+    es: "Седмичният график"
+  - eu: "Zer egingo duzu astelehenean?"
+    es: "Какво ще правиш в понеделник?"
+  - eu: "Kiroldegira joango naiz"
+    es: "Ще отида в спортния комплекс"
+  - eu: "Lagunekin afaltzera joango gara"
+    es: "Ще отидем на вечеря с приятелите"
+  - eu: "Asteburu honetan mendira joango gara"
+    es: "Този уикенд ще отидем в планината"
+  - eu: "Datorren astean lan asko izango dut"
+    es: "Следващата седмица ще имам много работа"
+  - eu: "Ostiralean parranda egingo dugu"
+    es: "В петък ще излезем да купонясваме"
+  - eu: "Bilera dut hamarretan"
+    es: "В десет имам събрание"
+  - eu: "Libre zaude?"
+    es: "Свободен/свободна ли си?"
+  - eu: "Geratuko gara?"
+    es: "Ще се видим ли?"
 - id: ex-nast-mp
   type: match-pairs
   pairs:
-  - eu: datorren astean
-    es: следващата седмица
-  - eu: asteburuan
-    es: през уикенда
-  - eu: bihar
-    es: утре
-  - eu: etzi
-    es: вдругиден
-  - eu: gaur arratsaldean
-    es: днес следобед
-  - eu: libre nago
-    es: свободен съм
+  - eu: "datorren astean"
+    es: "следващата седмица"
+  - eu: "asteburuan"
+    es: "през уикенда"
+  - eu: "bihar"
+    es: "утре"
+  - eu: "etzi"
+    es: "вдругиден"
+  - eu: "gaur arratsaldean"
+    es: "днес следобед"
+  - eu: "libre nago"
+    es: "свободен/свободна съм"
 ---
 
 Последният урок от раздела: ще съставим **цяла седмица**, като съчетаем всичко научено. Дни, бъдеще време, срещи, думи за време… езикът на планирането.

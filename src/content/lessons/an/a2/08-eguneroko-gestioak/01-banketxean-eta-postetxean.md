@@ -40,7 +40,7 @@ exercises:
   explanation: '*Kontua ireki* (u *zabaldu*) = ubrir una cuenta. Os dos verbos valen.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
-  prompt: Quiero ninviar este paquet ta Alemanya = pakete hau Alemaniara ___ nahi dut.
+  prompt: 'Quiero ninviar iste paquet ta Alemanya = pakete hau Alemaniara ___ nahi dut.'
   answers:
   - bidali
   - igorri
@@ -49,49 +49,49 @@ exercises:
 - id: ex-a2-ge1-fc
   type: flashcards
   cards:
-  - eu: banketxea
-    es: o banco
-  - eu: postetxea
-    es: correyos
-  - eu: kontua
-    es: a cuenta
-  - eu: dirua atera
-    es: quitar diners
-  - eu: dirua sartu
-    es: ingresar diners
-  - eu: transferentzia
-    es: a transferencia
-  - eu: kutxazaina
-    es: o caixero automatico
-  - eu: txartela
-    es: a tarcheta
-  - eu: gutuna
-    es: a carta
-  - eu: paketea
-    es: o paquet
-  - eu: zigilua
-    es: o siello
-  - eu: bidali
-    es: ninviar
-  - eu: jaso
-    es: recibir
-  - eu: sinatu
-    es: signar
+  - eu: "banketxea"
+    es: "o banco"
+  - eu: "postetxea"
+    es: "correyos"
+  - eu: "kontua"
+    es: "a cuenta"
+  - eu: "dirua atera"
+    es: "quitar diners"
+  - eu: "dirua sartu"
+    es: "ingresar diners"
+  - eu: "transferentzia"
+    es: "a transferencia"
+  - eu: "kutxazaina"
+    es: "o caixero automatico"
+  - eu: "txartela"
+    es: "a tarcheta"
+  - eu: "gutuna"
+    es: "a carta"
+  - eu: "paketea"
+    es: "o paquet"
+  - eu: "zigilua"
+    es: "o siello"
+  - eu: "bidali"
+    es: "ninviar"
+  - eu: "jaso"
+    es: "recibir"
+  - eu: "sinatu"
+    es: "sinyar"
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
-  - eu: Dirua atera
-    es: Quitar diners
-  - eu: Dirua sartu
-    es: Ingresar diners
-  - eu: Transferentzia egin
-    es: Fer una transferencia
-  - eu: Paketea bidali
-    es: Ninviar un paquet
-  - eu: Paketea jaso
-    es: Recibir un paquet
-  - eu: Hemen sinatu, mesedez
-    es: Signe aquí, por favor
+  - eu: "Dirua atera"
+    es: "Quitar diners"
+  - eu: "Dirua sartu"
+    es: "Ingresar diners"
+  - eu: "Transferentzia egin"
+    es: "Fer una transferencia"
+  - eu: "Paketea bidali"
+    es: "Ninviar un paquet"
+  - eu: "Paketea jaso"
+    es: "Recibir un paquet"
+  - eu: "Hemen sinatu, mesedez"
+    es: "Sinye aquí, por favor"
 ---
 
 Nueva unidat: **a vida practica**. Denguno no viacha toz os días, pero tot o mundo remata en o banco u en correyos. Prencipiamos por astí — y veyerás cuánto A1 reciclas: numeros, precios, *nahi dut*, *behar dut*…

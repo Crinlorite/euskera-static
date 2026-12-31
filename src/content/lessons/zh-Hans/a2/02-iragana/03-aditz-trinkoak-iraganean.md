@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lanera nindoan goizeko zortzietan" 的意思是……'
   options:
-  - 我八点去上班
-  - 我八点会去上班
-  - 我八点去了上班（一次性）
-  - 我（过去）八点去上班
+  - '我八点去上班'
+  - '我八点会去上班'
+  - '我八点去上班了（一次性）'
+  - '我（过去）八点去上班'
   answer: 3
   explanation: '*Nindoan* 是 *joan* 的综合未完成过去时：它描述的是过去正在进行或习惯性的动作，而不是一个已完成的、一次性的事件。'
 - id: ex-a2-ir3-mc2
@@ -29,7 +29,7 @@ exercises:
   - nentorren
   - nintzen
   answer: 2
-  explanation: '*Nentorren* = 我（当时）在来。它对应的现在时形式是 *nator* (我来)。'
+  explanation: '*Nentorren* = 我（当时）正在来的路上。它对应的现在时形式是 *nator* (我来)。'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
   prompt: Garazi 当时正在山里走动（散步） = Garazi mendian ___ .
@@ -52,47 +52,47 @@ exercises:
 - id: ex-a2-ir3-fc
   type: flashcards
   cards:
-  - eu: nindoan
-    es: （我）当时在去
-  - eu: zindoazen
-    es: （你）当时在去
-  - eu: zihoan
-    es: （他/她）当时在去
-  - eu: gindoazen
-    es: （我们）当时在去
-  - eu: zihoazen
-    es: （他们）当时在去
-  - eu: nentorren
-    es: （我）当时在来
-  - eu: zentozen
-    es: （你）当时在来
-  - eu: zetorren
-    es: （他/她）当时在来
-  - eu: gentozen
-    es: （我们）当时在来
-  - eu: zetozen
-    es: （他们）当时在来
-  - eu: nenbilen
-    es: （我）当时在走动
-  - eu: zebilen
-    es: （他/她）当时在走动
-  - eu: zebiltzan
-    es: （他们）当时在走动
+  - eu: "nindoan"
+    es: "（我）当时正在去的路上"
+  - eu: "zindoazen"
+    es: "（你）当时正在去的路上"
+  - eu: "zihoan"
+    es: "（他/她）当时正在去的路上"
+  - eu: "gindoazen"
+    es: "（我们）当时正在去的路上"
+  - eu: "zihoazen"
+    es: "（他们）当时正在去的路上"
+  - eu: "nentorren"
+    es: "（我）当时正在来的路上"
+  - eu: "zentozen"
+    es: "（你）当时正在来的路上"
+  - eu: "zetorren"
+    es: "（他/她）当时正在来的路上"
+  - eu: "gentozen"
+    es: "（我们）当时正在来的路上"
+  - eu: "zetozen"
+    es: "（他们）当时正在来的路上"
+  - eu: "nenbilen"
+    es: "（我）当时在走动"
+  - eu: "zebilen"
+    es: "（他/她）当时在走动"
+  - eu: "zebiltzan"
+    es: "（他们）当时在走动"
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: 我（当时）正在去
-  - eu: nentorren
-    es: 我当时在来
-  - eu: nenbilen
-    es: 我（当时）在走动
-  - eu: neukan
-    es: 我（过去）有
-  - eu: nekien
-    es: 我（过去）知道
-  - eu: nengoen
-    es: 我（当时）在
+  - eu: "nindoan"
+    es: "（我）当时正在去的路上"
+  - eu: "nentorren"
+    es: "（我）当时正在来的路上"
+  - eu: "nenbilen"
+    es: "（我）当时在走动"
+  - eu: "neukan"
+    es: "我（过去）有"
+  - eu: "nekien"
+    es: "我（过去）知道"
+  - eu: "nengoen"
+    es: "我（当时）在"
 ---
 
 **综合动词** (*aditz trinkoak*) 是少数几个巴斯克语动词，它们**无需助动词**即可变位，仅用一个词构成。你已经学过它们的现在时形式：*noa, nator, nabil, daukat, dakit, nago*。在过去时中，它们有对应的形式，你需要能够认出它们，并掌握最常用的那些。

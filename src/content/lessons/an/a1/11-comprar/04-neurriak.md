@@ -5,7 +5,7 @@ code: 04-neurriak
 unit: 11-comprar
 level: a1
 order: 4
-title: Cantidatz y mesuras (neurriak)
+title: 'Cantidaz y mesuras (neurriak)'
 estimatedMinutes: 10
 covers:
 - quantities-units
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Un quilo de mazanas" en basco ye…'
+  prompt: '"Un kilo de mazanas" en basco ye…'
   options:
   - Sagar bat
   - Kilo bat sagar
@@ -33,14 +33,14 @@ exercises:
   explanation: '"*Dozena bat*" sigue o mesmo patrón que *kilo bat*: cantidat + producto sin articlo.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Meyo quilo de tomate" = kilo ___ tomate.'
+  prompt: '"Meyo kilo de tomate" = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat
-  explanation: '*Kilo erdi* — "meyo quilo". *Erdi* (meyo) va DEZAGA d''a unidat, a o revés que en aragonés.'
+  explanation: '*Kilo erdi* — "meyo kilo". *Erdi* (meyo) va DEZAGA d''a unidat, a o revés que en aragonés.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mas" en basco (pa demandar un poquet mas en a botiga) = ___.'
+  prompt: '"Más" en basco (pa demandar un poquet más en a botiga) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -48,49 +48,57 @@ exercises:
   - apur bat gehiago
   - gehixeago
   - haboro
-  explanation: '*Gehiago* (mas) y *gutxiago* (menos) son os dos comparativos basicos pa regular as cantidatz.'
+  explanation: '*Gehiago* (más) y *gutxiago* (menos) son os dos comparativos basicos pa regular as cantidaz.'
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: un quilo
-  - eu: kilo erdi
-    es: meyo quilo
-  - eu: bi kilo
-    es: dos quilos
-  - eu: 200 g (berrehun gramo)
-    es: 200 gramos
-  - eu: litro bat
-    es: un litro
-  - eu: litro erdi
-    es: meyo litro
-  - eu: dozena bat
-    es: una docena
-  - eu: pakete bat
-    es: un paquet
-  - eu: botila bat
-    es: una botella
-  - eu: lata bat
-    es: una lata
-  - eu: gehiago
-    es: mas
-  - eu: gutxiago
-    es: menos
-  - eu: pixka bat
-    es: un poquet
-  - eu: nahikoa
-    es: prou
+  - eu: "kilo bat"
+    es: "un kilo"
+  - eu: "kilo erdi"
+    es: "meyo kilo"
+  - eu: "bi kilo"
+    es: "dos kilos"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 gramos"
+  - eu: "litro bat"
+    es: "un litro"
+  - eu: "litro erdi"
+    es: "meyo litro"
+  - eu: "dozena bat"
+    es: "una docena"
+  - eu: "pakete bat"
+    es: "un paquet"
+  - eu: "botila bat"
+    es: "una botella"
+  - eu: "lata bat"
+    es: "una lata"
+  - eu: "gehiago"
+    es: "más"
+  - eu: "gutxiago"
+    es: "menos"
+  - eu: "pixka bat"
+    es: "un poquet"
+  - eu: "nahikoa"
+    es: "prou"
 - id: ex-neur-mp
   type: match-pairs
   pairs:
-  - { eu: 'kilo bat sagar', es: 'un quilo de mazanas' }
-  - { eu: 'bi kilo tomate', es: 'dos quilos de tomate' }
-  - { eu: 'kilo erdi piper', es: 'meyo quilo de pimientos' }
-  - { eu: 'litro bat ur', es: 'un litro d''augua' }
-  - { eu: 'litro erdi esne', es: 'meyo litro de leit' }
-  - { eu: 'pakete bat makarroi', es: 'un paquet de macarrons' }
-  - { eu: 'botila bat ardo', es: 'una botella de vin' }
-  - { eu: 'lata bat tomate', es: 'una lata de tomate' }
+  - eu: "kilo bat sagar"
+    es: "un kilo de mazanas"
+  - eu: "bi kilo tomate"
+    es: "dos kilos de tomate"
+  - eu: "kilo erdi piper"
+    es: "meyo kilo de pimientos"
+  - eu: "litro bat ur"
+    es: "un litro d'augua"
+  - eu: "litro erdi esne"
+    es: "meyo litro de leit"
+  - eu: "pakete bat makarroi"
+    es: "un paquet de macarrons"
+  - eu: "botila bat ardo"
+    es: "una botella de vin"
+  - eu: "lata bat tomate"
+    es: "una lata de tomate"
 ---
 
 Saber demandar cantidaz concretas ye a diferencia entre "una mazana" y "un kilo de mazanas". O patrón en basco ye muito regular y siempre o mesmo.

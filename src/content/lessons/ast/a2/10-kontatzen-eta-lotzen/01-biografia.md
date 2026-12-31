@@ -38,41 +38,41 @@ exercises:
   explanation: 'Ellos dos, NOR plural en pasáu: **ziren**. *Ezkondu* = casase.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Estudió medicina en Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Estudió medicina en Bilbao (hai años) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (plural) + él/ella en pasáu → NOR-NORK plural: egin **zituen**.'
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
-  - eu: jaio
-    es: nacer
-  - eu: hazi
-    es: crecer
-  - eu: ikasketak egin
-    es: estudiar (cursar estudios)
-  - eu: lanean hasi
-    es: empezar a trabayar
-  - eu: ezkondu
-    es: casase
-  - eu: seme-alabak izan
-    es: tener fíos
-  - eu: bizi izan
-    es: vivir (una dómina)
-  - eu: erretiroa hartu
-    es: xubilase
-  - eu: hil
-    es: morrer
-  - eu: gaztaroa
-    es: la mocedá
-  - eu: ezaguna egin zen
-    es: fízose conocíu/ida
-  - eu: sari bat irabazi zuen
-    es: ganó un premiu
-  - eu: garai hartan
-    es: naquella dómina
-  - eu: urte askoan
-    es: mientres munchos años
+  - eu: "jaio"
+    es: "nacer"
+  - eu: "hazi"
+    es: "crecer"
+  - eu: "ikasketak egin"
+    es: "estudiar (cursar estudios)"
+  - eu: "lanean hasi"
+    es: "empezar a trabayar"
+  - eu: "ezkondu"
+    es: "casase"
+  - eu: "seme-alabak izan"
+    es: "tener fíos"
+  - eu: "bizi izan"
+    es: "vivir (una dómina)"
+  - eu: "erretiroa hartu"
+    es: "xubilase"
+  - eu: "hil"
+    es: "morrer"
+  - eu: "gaztaroa"
+    es: "la mocedá"
+  - eu: "ezaguna egin zen"
+    es: "fíxose conocíu/ida"
+  - eu: "sari bat irabazi zuen"
+    es: "ganó un premiu"
+  - eu: "garai hartan"
+    es: "naquella dómina"
+  - eu: "urte askoan"
+    es: "mientres munchos años"
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:

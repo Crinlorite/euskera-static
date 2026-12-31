@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "هوما ـه" (مفرد)، ماضي. *Zituzten* غادي تكون للجمع.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: شريت التيكيات = Sarrerak erosi ___ .
+  prompt: 'شريت التيكيات (البارح) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'حيت المفعول جمع (sarrerak)، الفعل المساعد كيجي فالجمع: *nituen*.'

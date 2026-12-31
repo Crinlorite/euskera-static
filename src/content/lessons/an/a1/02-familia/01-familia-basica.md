@@ -5,7 +5,7 @@ code: 01-familia-basica
 unit: 02-familia
 level: a1
 order: 1
-title: Familia básica
+title: 'Familia basica'
 estimatedMinutes: 12
 covers:
 - family-basics

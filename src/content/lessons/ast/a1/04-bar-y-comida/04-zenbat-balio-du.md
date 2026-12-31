@@ -47,7 +47,7 @@ exercises:
   - edango dut
   - edanen ditut
   - edanen dut
-  explanation: 'Pa "delles coses" lo más habitual ye *ditut*; *dut* tamién ye correcto.'
+  explanation: 'Pa "delles coses" lo más habitual ye *ditut*; *dut* tamién ye correuto.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

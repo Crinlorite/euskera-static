@@ -30,7 +30,7 @@ exercises:
     - "Nem fogok elmenni"
     - "Nem mentem el"
   answer: 1
-  explanation: "*Ezin* + segédige + ige = nem tudni. A segédige az igéé: a *joan* a *naiz*zal áll → *Ezin naiz joan* = nem tudok elmenni."
+  explanation: '*Ezin* + segédige + ige = nem tudni. A segédige az igéé: a *joan* a *naiz*-zal áll → *Ezin naiz joan* = nem tudok elmenni.'
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "Meg tudom csinálni ezt = Hau egin ___ ."

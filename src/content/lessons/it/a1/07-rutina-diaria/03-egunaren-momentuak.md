@@ -45,7 +45,7 @@ exercises:
   explanation: '"Arratsalde" = pomeriggio; con il locativo "-(e)an": *arratsaldean* (di pomeriggio).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Di notte = ___ (completa la parola).
+  prompt: 'Di sera / di notte = ___ (completa la parola).'
   answers:
   - gauean
   - Gauean
@@ -53,61 +53,61 @@ exercises:
   - gauaz
   - gauetan
   - arratsean
-  explanation: '"Gau" = notte; con il locativo "-ean": *gauean*.'
+  explanation: '"Gau" = sera / notte; con il locativo "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: di mattina
-  - eu: eguerdian
-    es: a mezzogiorno
-  - eu: arratsaldean
-    es: di pomeriggio
-  - eu: iluntzean
-    es: al tramonto
-  - eu: gauean
-    es: di notte
-  - eu: gaur
-    es: oggi
-  - eu: bihar
-    es: domani (giorno seguente)
-  - eu: atzo
-    es: ieri
+  - eu: "goizean"
+    es: "di mattina"
+  - eu: "eguerdian"
+    es: "a mezzogiorno"
+  - eu: "arratsaldean"
+    es: "di pomeriggio"
+  - eu: "iluntzean"
+    es: "al tramonto"
+  - eu: "gauean"
+    es: "di sera / di notte"
+  - eu: "gaur"
+    es: "oggi"
+  - eu: "bihar"
+    es: "domani (giorno seguente)"
+  - eu: "atzo"
+    es: "ieri"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: la mattina
-  - eu: eguerdia
-    es: il mezzogiorno
-  - eu: arratsaldea
-    es: il pomeriggio
-  - eu: iluntzea
-    es: il tramonto
-  - eu: gaua
-    es: la notte
-  - eu: goizean
-    es: di mattina
-  - eu: eguerdian
-    es: a mezzogiorno
-  - eu: arratsaldean
-    es: di pomeriggio
-  - eu: iluntzean
-    es: al tramonto
-  - eu: gauean
-    es: di notte
-  - eu: goizeko zortziak
-    es: le otto di mattina
-  - eu: arratsaldeko hirurak
-    es: le tre del pomeriggio
-  - eu: gaueko hamarrak
-    es: le dieci di sera
-  - eu: gaur
-    es: oggi
-  - eu: atzo
-    es: ieri
-  - eu: bihar
-    es: domani (giorno seguente)
+  - eu: "goiza"
+    es: "la mattina"
+  - eu: "eguerdia"
+    es: "il mezzogiorno"
+  - eu: "arratsaldea"
+    es: "il pomeriggio"
+  - eu: "iluntzea"
+    es: "il tramonto"
+  - eu: "gaua"
+    es: "la sera / la notte"
+  - eu: "goizean"
+    es: "di mattina"
+  - eu: "eguerdian"
+    es: "a mezzogiorno"
+  - eu: "arratsaldean"
+    es: "di pomeriggio"
+  - eu: "iluntzean"
+    es: "al tramonto"
+  - eu: "gauean"
+    es: "di sera / di notte"
+  - eu: "goizeko zortziak"
+    es: "le otto di mattina"
+  - eu: "arratsaldeko hirurak"
+    es: "le tre del pomeriggio"
+  - eu: "gaueko hamarrak"
+    es: "le dieci di sera"
+  - eu: "gaur"
+    es: "oggi"
+  - eu: "atzo"
+    es: "ieri"
+  - eu: "bihar"
+    es: "domani (giorno seguente)"
 ---
 
 Le parti della giornata in basco funzionano con due suffissi chiave: **`-(e)an`** ("in/a/di") e **`-(e)ko`** ("di") a seconda di come li usi. Il bello è che si combinano in modo regolare con tutte le parole.

@@ -34,13 +34,13 @@ exercises:
   explanation: 'Ez a kulcs: a particípium + segédige -tzen NÉLKÜL közelmúlt. A -tzen végződéssel szokásos cselekvés.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Ettem = jan ___ (segédige az "én + tárgy" esetre).
+  prompt: 'Ettem (ma) = jan ___ (segédige az "én + tárgy" esetre).'
   answers:
   - dut
   explanation: 'A "Jan" (enni) tárgyas ige: az ukan segédigével áll. "Én" → *dut*. Eredmény: *jan dut* (ettem).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Elmentem = joan ___ (segédige az "én" esetre, tárgy nélkül).
+  prompt: 'Elmentem (ma) = joan ___ (segédige az "én" esetre, tárgy nélkül).'
   answers:
   - naiz
   explanation: 'A "Joan" (menni) tárgyatlan ige: az izan segédigével áll. "Én" → *naiz*. Eredmény: *joan naiz* (elmentem).'
@@ -76,14 +76,22 @@ exercises:
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:
-  - { eu: 'Joaten naiz', es: 'megyek' }
-  - { eu: 'Joan naiz', es: 'elmentem' }
-  - { eu: 'Jaten dut', es: 'eszem' }
-  - { eu: 'Jan dut', es: 'ettem' }
-  - { eu: 'Etortzen naiz', es: 'jövök' }
-  - { eu: 'Etorri naiz', es: 'eljöttem' }
-  - { eu: 'Ikusten dut', es: 'látok' }
-  - { eu: 'Ikusi dut', es: 'láttam' }
+  - eu: "Joaten naiz"
+    es: "járok"
+  - eu: "Joan naiz"
+    es: "elmentem"
+  - eu: "Jaten dut"
+    es: "eszem"
+  - eu: "Jan dut"
+    es: "ettem"
+  - eu: "Etortzen naiz"
+    es: "jövök"
+  - eu: "Etorri naiz"
+    es: "eljöttem"
+  - eu: "Ikusten dut"
+    es: "látok"
+  - eu: "Ikusi dut"
+    es: "láttam"
 ---
 
 Baszkul ahhoz, hogy elmondd, mit csináltál nemrég — főleg ma —, az **orainaldi burutua** (szó szerint "befejezett jelen") alakot használjuk, amely a magyar múlt időnek felel meg (*ettem / elmentem*). Ezt nevezzük **közelmúltnak**. A magyar múlt idővel ellentétben a tegnapi dolgokra általában nem ezt használjuk: azokra külön alak van (A2).

@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: contentu
-  - eu: triste
-    es: triste
-  - eu: nekatuta
-    es: cansáu
-  - eu: haserre
-    es: enfadáu
-  - eu: gaixorik
-    es: enfermu
-  - eu: ondo
-    es: bien
-  - eu: gaizki
-    es: mal
-  - eu: lasai
-    es: tranquilu (agora)
+  - eu: "pozik"
+    es: "contentu"
+  - eu: "triste"
+    es: "murniu"
+  - eu: "nekatuta"
+    es: "cansáu"
+  - eu: "haserre"
+    es: "enoxáu"
+  - eu: "gaixorik"
+    es: "amaláu"
+  - eu: "ondo"
+    es: "bien"
+  - eu: "gaizki"
+    es: "mal"
+  - eu: "lasai"
+    es: "tranquilu (agora)"
 ---
 
 N'eusquera hai dos verbos que reparten d'otra manera lo que n'asturianu dicimos con «ser» y «tar». Yá conoces **izan** ("ser/tar" pa cualidaes). Agora toca **egon**, que se traduz como "tar" cuando falamos d'**estaos pasaxeros**: cómo ta daquién güei, agora mesmo, nesti momentu.

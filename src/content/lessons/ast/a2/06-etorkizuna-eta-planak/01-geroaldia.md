@@ -57,34 +57,34 @@ exercises:
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: voi dir
-  - eu: etorriko da
-    es: va venir
-  - eu: egingo dut
-    es: voi facelo
-  - eu: ikusiko dugu
-    es: vamos velo
-  - eu: hartuko duzu
-    es: vas coyelo / tomalo
-  - eu: jango dute
-    es: van comer
-  - eu: emango dizut
-    es: voi dátelo
-  - eu: esango diot
-    es: voi dicí-ylo
-  - eu: izango da
-    es: va ser
-  - eu: izango dut
-    es: voi tenelo
-  - eu: egongo gara
-    es: vamos tar
-  - eu: ikasiko dut
-    es: voi aprender / estudiar
-  - eu: erosiko dugu
-    es: vamos mercalo
-  - eu: helduko da
-    es: va llegar
+  - eu: "joango naiz"
+    es: "voi dir"
+  - eu: "etorriko da"
+    es: "va venir"
+  - eu: "egingo dut"
+    es: "voi facelo"
+  - eu: "ikusiko dugu"
+    es: "vamos velo"
+  - eu: "hartuko duzu"
+    es: "vas coyelo / tomalo"
+  - eu: "jango dute"
+    es: "van comer"
+  - eu: "emango dizut"
+    es: "voi dátelo"
+  - eu: "esango diot"
+    es: "voi dicí-ylo"
+  - eu: "izango da"
+    es: "va ser"
+  - eu: "izango dut"
+    es: "voi tenelo"
+  - eu: "egongo gara"
+    es: "vamos tar"
+  - eu: "ikasiko dut"
+    es: "voi deprender / estudiar"
+  - eu: "erosiko dugu"
+    es: "vamos mercalo"
+  - eu: "helduko da"
+    es: "va llegar"
 - id: ex-a2-et1-mp
   type: match-pairs
   pairs:

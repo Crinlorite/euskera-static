@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-10-03-mc1
   type: multiple-choice
-  prompt: Jak przedstawisz kogoś, kto stoi obok ciebie? "To jest moja przyjaciółka"
+  prompt: 'Jak przedstawisz kogoś, kto stoi obok ciebie? „To jest moja przyjaciółka”'
   options:
   - Hau nire laguna da
   - Ni nire laguna naiz
   - Bera nire laguna naiz
   - Hau nire laguna naiz
   answer: 0
-  explanation: Do przedstawiania używasz zaimka wskazującego "hau" (ten/ta/to) + *nire laguna* + "da" (trzecia osoba liczby pojedynczej).
+  explanation: 'Do przedstawiania używasz zaimka wskazującego „hau” (ten/ta/to) + *nire laguna* + „da” (trzecia osoba liczby pojedynczej).'
 - id: ex-10-03-fb1
   type: fill-in-blank
   prompt: On jest moim sąsiadem = ___ nire bizilaguna da.
@@ -30,32 +30,32 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" lub "hura" oznaczają on/ona w języku baskijskim. "Bera" to forma częściej używana w mowie potocznej.'
+  explanation: '„Bera” lub „hura” oznaczają on/ona w języku baskijskim. „Bera” to forma częściej używana w mowie potocznej.'
 - id: ex-10-03-mc2
   type: multiple-choice
-  prompt: '"Bera nire lankidea da" oznacza...'
+  prompt: '„Bera nire lankidea da” oznacza...'
   options:
   - 'Jestem jego/jej kolegą/koleżanką z klasy'
   - 'Jesteś moim kolegą/moją koleżanką z pracy'
   - 'On/ona jest moim kolegą/moją koleżanką z pracy'
   - 'On/ona jest moim kolegą/moją koleżanką z klasy'
   answer: 2
-  explanation: '"Bera" = on/ona, "lankidea" = kolega/koleżanka z pracy, "da" = jest.'
+  explanation: '„Bera” = on/ona, „lankidea” = kolega/koleżanka z pracy, „da” = jest.'
 - id: ex-10-03-mp
   type: match-pairs
   pairs:
-  - eu: hau
-    es: ten/ta (blisko)
-  - eu: hori
-    es: tamten/tamta (średnio daleko)
-  - eu: hura
-    es: tamten/tamta (daleko)
-  - eu: bera
-    es: on/ona
-  - eu: haiek
-    es: oni/one
-  - eu: Nor da hau?
-    es: Kto to jest?
+  - eu: "hau"
+    es: "ten/ta (blisko mnie)"
+  - eu: "hori"
+    es: "ten/ta (blisko ciebie)"
+  - eu: "hura"
+    es: "tamten/tamta (daleko)"
+  - eu: "bera"
+    es: "on/ona"
+  - eu: "haiek"
+    es: "oni/one"
+  - eu: "Nor da hau?"
+    es: "Kto to jest?"
 - id: ex-10-03-fc
   type: flashcards
   cards:

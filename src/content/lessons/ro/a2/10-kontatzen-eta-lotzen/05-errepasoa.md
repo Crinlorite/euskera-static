@@ -98,18 +98,18 @@ exercises:
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:
-  - eu: Etorkizuna eta planak
-    es: 'viitorul: voi merge'
-  - eu: Bidaiak eta garraioa
-    es: 'călătorii: dus-întors'
-  - eu: Eguneroko gestioak
-    es: 'treburi: a cere o programare'
-  - eu: Natura, kirola eta aisia
-    es: 'timp liber: îmi place…'
-  - eu: Kontatzen eta lotzen
-    es: 'a lega fraze: când…, ca să…, dacă…'
-  - eu: Hurrengo geltokia
-    es: 'nivelul B1!'
+  - eu: "Etorkizuna eta planak"
+    es: "viitorul: voi merge"
+  - eu: "Bidaiak eta garraioa"
+    es: "călătorii: dus-întors"
+  - eu: "Eguneroko gestioak"
+    es: "treburi: a cere o programare"
+  - eu: "Natura, kirola eta aisia"
+    es: "timp liber: îmi place…"
+  - eu: "Kontatzen eta lotzen"
+    es: "a lega propoziții: când…, ca să…, dacă…"
+  - eu: "Hurrengo geltokia"
+    es: "nivelul B1!"
 ---
 
 Ultima lecție de A2. **Nu există gramatică nouă** — există ceva mai bun: dovada că tot ce ai învățat funcționează ÎMPREUNĂ. Format de examen: citește, ascultă-ți vocea interioară în bască și răspunde. *Ea zer moduz!*

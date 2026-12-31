@@ -31,16 +31,16 @@ exercises:
     - "Mikelek etxean gosaltzen du"
     - "Mikel etxean gosaltzen da"
   answer: 1
-  explanation: "ف Hegoalde *gosaldu* فعل متعدي (فيه مفعول ضمني: الفطور). الفاعل كياخد NORK (-k): *Mikelek*؛ والمساعد هو *du*. ف Iparralde كيمشي مع *da* وبلا -k: *Mikel gosaldu da*."
+  explanation: 'فـ Hegoalde *gosaldu* فعل متعدي (فيه مفعول ضمني: الفطور). الفاعل كياخد NORK (-k): *Mikelek*؛ والمساعد هو *du*. فـ Iparralde كيمشي مع *da* وبلا -k: *Mikel gosaldu da*.'
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: شرينا الخبز = Ogia erosi ___.
+  prompt: 'شرينا الخبز (اليوم) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" كياخد ukan؛ "حنا" → *dugu*. الفاعل: *guk*. النتيجة: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: شربو الشراب = Ardoa edan ___.
+  prompt: 'شربو الشراب (اليوم) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" كياخد ukan؛ "هوما" → *dute*. الفاعل: *haiek*. النتيجة: *haiek ardoa edan dute*.'

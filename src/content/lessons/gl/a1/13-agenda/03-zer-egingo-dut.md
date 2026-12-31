@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-fut-mc1
   type: multiple-choice
-  prompt: '"Irei a Bilbo mañá" dise…'
+  prompt: '"Irei a Bilbao mañá" dise…'
   options:
   - Bihar Bilbora joaten naiz
   - Bihar Bilbora joango naiz

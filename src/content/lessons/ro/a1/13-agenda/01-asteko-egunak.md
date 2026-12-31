@@ -100,9 +100,9 @@ exercises:
 
 | Bască | Română | Indiciu |
 |---|---|---|
-| *astelehena* | luni | aste + lehen = "prima zi a săptămânii" |
-| *asteartea* | marți | aste + arte = "în timpul săptămânii" |
-| *asteazkena* | miercuri | aste + azken = "ultima zi a săptămânii de lucru" (ist.) |
+| *astelehena* | luni | aste + lehen = „prima zi a săptămânii” |
+| *asteartea* | marți | aste + arte = „în timpul săptămânii” |
+| *asteazkena* | miercuri | aste + azken = „ultima zi a săptămânii de lucru” (ist.) |
 | *osteguna* | joi | egun = zi |
 | *ostirala* | vineri | împarte rădăcina *ortzi/osti-* (cer) cu *osteguna* |
 | *larunbata* | sâmbătă | larun + bata |
@@ -110,7 +110,7 @@ exercises:
 
 > **Indiciu mnemonic:** cuvântul **aste** (săptămână) apare la începutul primelor trei zile. *Astelehen-, astearte-, asteazken-* aproape că numără cu voce tare începutul, mijlocul și sfârșitul săptămânii.
 
-## Cum se spune "luni" — sufixul `-(e)an`
+## Cum se spune „luni” — sufixul `-(e)an`
 
 Pentru a data un eveniment, se adaugă `-(e)an` la zi:
 
@@ -127,7 +127,7 @@ Pentru a data un eveniment, se adaugă `-(e)an` la zi:
 - *Astelehenean lan egiten dut.* — Luni lucrez.
 - *Larunbatean afaltzera joango gara.* — Sâmbătă vom merge la cină.
 
-## Cum se spune "în fiecare X" — sufixul `-ero`
+## Cum se spune „în fiecare X” — sufixul `-ero`
 
 Pentru frecvență regulată:
 

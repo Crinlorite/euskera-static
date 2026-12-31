@@ -33,14 +33,14 @@ exercises:
     es: rechts
 - id: ex-aatz-mc1
   type: multiple-choice
-  prompt: '"Die Katze ist unter dem Tisch" — das richtige Wort ist:'
+  prompt: '„Die Katze ist unter dem Tisch“ – das richtige Wort ist:'
   options:
   - gainean
   - azpian
   - ondoan
   - atzean
   answer: 1
-  explanation: '"Azpian" = unter. "Gainean" = auf.'
+  explanation: '„Azpian“ = unter. „Gainean“ = auf.'
 - id: ex-aatz-mc2
   type: multiple-choice
   prompt: Wie sagt man „vor der Kirche“?
@@ -57,10 +57,10 @@ exercises:
   answers:
   - gainean
   - gainaldean
-  explanation: '"Gainean" = auf; "azpian" ist das Gegenteil: unter. Die Ortsangabe steht hinter dem Bezugswort, nicht davor wie im Deutschen: "mahaiaren gainean" (auf dem Tisch).'
+  explanation: '„Gainean“ = auf; „azpian“ ist das Gegenteil: unter. Die Ortsangabe steht hinter dem Bezugswort, nicht davor wie im Deutschen: „mahaiaren gainean“ (auf dem Tisch).'
 - id: ex-aatz-mc3
   type: multiple-choice
-  prompt: '"Hemen", "hor", "han" bedeuten jeweils:'
+  prompt: '„Hemen“, „hor“, „han“ bedeuten jeweils:'
   options:
   - dort, da, hier
   - hier, da, dort
@@ -137,15 +137,15 @@ Muster: Zuerst der Bezugspunkt, **dann** die Position. Es ist genau umgekehrt wi
 
 ## Vollständige Beispiele
 
-- **Liburua mahaiaren gainean dago.** — Das Buch ist auf dem Tisch.
-- **Katua aulkiaren azpian dago.** — Die Katze ist unter dem Stuhl.
-- **Eliza plazaren erdian dago.** — Die Kirche ist in der Mitte des Platzes.
-- **Botika eskolaren ondoan dago.** — Die Apotheke ist neben der Schule.
-- **Ni Maiteren eta Anaren artean nago.** — Ich bin zwischen Maite und Ana.
+- **Liburua mahaiaren gainean dago.** – Das Buch ist auf dem Tisch.
+- **Katua aulkiaren azpian dago.** – Die Katze ist unter dem Stuhl.
+- **Eliza plazaren erdian dago.** – Die Kirche ist in der Mitte des Platzes.
+- **Botika eskolaren ondoan dago.** – Die Apotheke ist neben der Schule.
+- **Ni Maiteren eta Anaren artean nago.** – Ich bin zwischen Maite und Ana.
 
 ## Ortsadverbien: hemen / hor / han
 
-Um schnell auf etwas zu zeigen, gibt es drei Adverbien — es sind **drei Entfernungen** (näherungsweise vergleichbar mit *hier / da / dort* im Deutschen):
+Um schnell auf etwas zu zeigen, gibt es drei Adverbien – es sind **drei Entfernungen** (näherungsweise vergleichbar mit *hier / da / dort* im Deutschen):
 
 | Baskisch | Deutsch | Wann |
 |---|---|---|
@@ -157,18 +157,18 @@ Um schnell auf etwas zu zeigen, gibt es drei Adverbien — es sind **drei Entfer
 
 Schnelle Beispiele:
 
-- **Hemen** taberna bat dago. — Hier gibt es eine Bar.
-- **Hor** parkea dago. — Da ist der Park.
-- **Han** dago euskaltegia. — Das *euskaltegi* ist dort.
+- **Hemen** taberna bat dago. – Hier gibt es eine Bar.
+- **Hor** parkea dago. – Da ist der Park.
+- **Han** dago euskaltegia. – Das *euskaltegi* ist dort.
 
 ## Mini-Dialog: Verstecken spielen
 
-> — *Pilota mahaiaren azpian dago?* — Ist der Ball unter dem Tisch?
+> — *Pilota mahaiaren azpian dago?* – Ist der Ball unter dem Tisch?
 >
-> — *Ez, pilota ez dago mahaiaren azpian.* — Nein, der Ball ist nicht unter dem Tisch.
+> — *Ez, pilota ez dago mahaiaren azpian.* – Nein, der Ball ist nicht unter dem Tisch.
 >
-> — *Aulkiaren atzean dago?* — Ist er hinter dem Stuhl?
+> — *Aulkiaren atzean dago?* – Ist er hinter dem Stuhl?
 >
-> — *Bai, hor dago!* — Ja, da ist er!
+> — *Bai, hor dago!* – Ja, da ist er!
 
 > **Tipp:** Alle Positionen haben bereits das Suffix `-an` eingebaut (*aurre-an*, *atze-an*, *azpi-an*…). Du musst nichts weiter hinzufügen.

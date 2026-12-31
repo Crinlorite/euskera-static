@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
-  - eu: txakurra
-    es: ladra y paseya
-  - eu: katua
-    es: dorme 16 horas
-  - eu: behia
-    es: da leit
-  - eu: ardia
-    es: da lana y queso
-  - eu: txoria
-    es: canta a l'alba
-  - eu: basurdea
-    es: estricalla o panizal
+  - eu: "txakurra"
+    es: "ladra y paseya"
+  - eu: "katua"
+    es: "duerme 16 horas"
+  - eu: "behia"
+    es: "da leit"
+  - eu: "ardia"
+    es: "da lana y queso"
+  - eu: "txoria"
+    es: "canta a l'alba"
+  - eu: "basurdea"
+    es: "estricalla o panizal"
 ---
 
 D'o paisache a os suyos habitants: **os animals** — os de casa, os d'o mas y os d'a selva. Vocabulario agradeixiu, plen de parolas composadas que contan historias (*basurdea* = "tocín d'a selva").

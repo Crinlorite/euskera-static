@@ -20,7 +20,7 @@ exercises:
     - "Jëlal juróom-ñetti piliir"
     - "Jëlal benn piliir juróom-ñetti waxtu yu ne"
   answer: 3
-  explanation: "*Behin* = benn yoon: *zortzi orduan behin* = benn yoon ci juróom-ñetti waxtu. Bu amul lim ci kanam dees na jëfandikoo sufiks *-ero*: *orduero* (waxtu bu ne), *egunero* (bés bu ne)."
+  explanation: '*Behin* = benn yoon: *zortzi orduan behin* = benn yoon ci juróom-ñetti waxtu. Bu amul lim ci kanam dees na jëfandikoo sufiks *-ero*: *orduero* (waxtu wu ne), *egunero* (bés bu ne).'
 - id: ex-a2-eg2-mc2
   type: multiple-choice
   prompt: '"Hobeto nago" maanaam mooy…'
@@ -33,41 +33,54 @@ exercises:
   explanation: '*Hobeto* mooy gën a baax. *Hobe* mooy melokaan "gën a baax" te *hobeto* mooy abverb.'
 - id: ex-a2-eg2-fb1
   type: fill-in-blank
-  prompt: Bëgg naa laaj rëndewu = Hitzordua eskatu nahi ___.
+  prompt: 'Bëgg naa laaj randewu = Hitzordua eskatu nahi ___.'
   answers:
   - dut
-  explanation: '*Nahi izan* jëf ju am obje la: am na *dut*. *Hitzordua eskatu nahi dut* — bëgg naa laaj rëndewu.'
+  explanation: '*Nahi izan* jëf ju am obje la: am na *dut*. *Hitzordua eskatu nahi dut* — bëgg naa laaj randewu.'
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-    - { eu: "hitzordua eskatu", es: "laaj rëndewu" }
-    - { eu: "hartu", es: "jël" }
-    - { eu: "orduero", es: "waxtu wu ne" }
-    - { eu: "zortzi orduan behin", es: "juróom-ñetti waxtu yu ne" }
-    - { eu: "egunero", es: "bés bu ne" }
-    - { eu: "jan baino lehen", es: "balaa lekk" }
-    - { eu: "jan ondoren", es: "gannaaw lekk" }
-    - { eu: "hobeto", es: "gën a baax (abverb)" }
-    - { eu: "okerrago", es: "gën a bon (abverb)" }
-    - { eu: "berdin", es: "noonu" }
-    - { eu: "errezeta", es: "ordonaŋs" }
-    - { eu: "baja", es: "konje" }
-    - { eu: "kontsulta", es: "seet" }
+  - eu: "hitzordua eskatu"
+    es: "laaj randewu"
+  - eu: "hartu"
+    es: "jël"
+  - eu: "orduero"
+    es: "waxtu wu ne"
+  - eu: "zortzi orduan behin"
+    es: "juróom-ñetti waxtu yu ne"
+  - eu: "egunero"
+    es: "bés bu ne"
+  - eu: "jan baino lehen"
+    es: "balaa lekk"
+  - eu: "jan ondoren"
+    es: "gannaaw lekk"
+  - eu: "hobeto"
+    es: "gën a baax (abverb)"
+  - eu: "okerrago"
+    es: "gën a bon (abverb)"
+  - eu: "berdin"
+    es: "noonu"
+  - eu: "errezeta"
+    es: "ordonaŋs"
+  - eu: "baja"
+    es: "konje"
+  - eu: "kontsulta"
+    es: "seet"
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
-  - eu: Zer duzu?
-    es: Lan la la dal?
-  - eu: Noiztik?
-    es: Li ko dale kañ?
-  - eu: Min ematen dizu?
-    es: Dafa la metti?
-  - eu: Hartu hau
-    es: Jëlal lii
-  - eu: Itzuli astebete barru
-    es: Dellul ci benn ayubés
-  - eu: Atseden hartu
-    es: Noppaliku
+  - eu: "Zer duzu?"
+    es: "Lan moo la dal?"
+  - eu: "Noiztik?"
+    es: "Li ko dale kañ?"
+  - eu: "Min ematen dizu?"
+    es: "Dafa la metti?"
+  - eu: "Hartu hau"
+    es: "Jëlal lii"
+  - eu: "Itzuli astebete barru"
+    es: "Dellul ci benn ayubés"
+  - eu: "Atseden hartu"
+    es: "Noppaliku"
 ---
 
 Njàng bii mooy jëfandikoo bu mat ci seet bu doktoor. Mu boole kos bu njàng bu njëkk ak kàddu yu jamono (ñaata yoon, balaa / gannaaw) ak kàddu yu bare. Seet bi mooy benn ci barab yu gën a am njariñ ci A2: feeñ na ci bépp egzame bu ofisel.

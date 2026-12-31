@@ -5,7 +5,7 @@ code: 01-herriko-lekuak
 unit: 05-mi-pueblo
 level: a1
 order: 1
-title: Places in Town
+title: 'Places in town'
 estimatedMinutes: 10
 covers:
 - places-town

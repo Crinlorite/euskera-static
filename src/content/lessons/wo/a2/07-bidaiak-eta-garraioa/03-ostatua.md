@@ -29,7 +29,7 @@ exercises:
   - Harreran
   - Igogailuan
   answer: 2
-  explanation: '*Harrera* = résepsiyoŋ bi (jóge *hartu*, nangu). Yeneen yi: pisiin, waañ ak asansër.'
+  explanation: '*Harrera* = résepsiyoŋ bi (jóge *hartu*, nangu). Yeneen yi: pisiin, waañ ak asaŋsëer.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "Def naa résërwe ngir ñaari guddi = bi gautarako ___ egin dut."
@@ -37,7 +37,7 @@ exercises:
   explanation: "*Erreserba egin* = def résërwe. *Bi gautarako* = ngir ñaari guddi (kas bu ngir: ak *bi*, *gau* amul artikul, *gau-tarako*)."
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
-  prompt: Ca ban waxtu war nañu bàyyi néeg bi? = zer ordutan utzi behar da ___?
+  prompt: 'Ca ban waxtu lañu war a bàyyi néeg bi? = zer ordutan utzi behar da ___?'
   answers:
   - gela
   - logela
@@ -46,49 +46,49 @@ exercises:
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
-  - eu: hotela
-    es: otel bi
-  - eu: landetxea
-    es: kër ci àll
-  - eu: aterpetxea
-    es: albergu bi
-  - eu: gela
-    es: néeg bi
-  - eu: gela bikoitza
-    es: néegu ñaari nit
-  - eu: banakako gela
-    es: néegu kenn
-  - eu: erreserba
-    es: résërwe bi
-  - eu: harrera
-    es: résepsiyoŋ bi
-  - eu: giltza
-    es: caabi bi
-  - eu: gosaria barne
-    es: ndékki bu bokk
-  - eu: gau baterako
-    es: ngir benn guddi
-  - eu: bista ederra
-    es: gis bu rafet
-  - eu: igogailua
-    es: asansër bi
-  - eu: ohea
-    es: lal bi
+  - eu: "hotela"
+    es: "otel bi"
+  - eu: "landetxea"
+    es: "kër ci àll"
+  - eu: "aterpetxea"
+    es: "albergu bi"
+  - eu: "gela"
+    es: "néeg bi"
+  - eu: "gela bikoitza"
+    es: "néegu ñaari nit"
+  - eu: "banakako gela"
+    es: "néegu kenn"
+  - eu: "erreserba"
+    es: "résërwe bi"
+  - eu: "harrera"
+    es: "résepsiyoŋ bi"
+  - eu: "giltza"
+    es: "caabi bi"
+  - eu: "gosaria barne"
+    es: "ndékki bu bokk"
+  - eu: "gau baterako"
+    es: "ngir benn guddi"
+  - eu: "bista ederra"
+    es: "gis bu rafet"
+  - eu: "igogailua"
+    es: "asaŋsëer bi"
+  - eu: "ohea"
+    es: "lal bi"
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: Am naa résërwe
-  - eu: Zure izena, mesedez?
-    es: Sa tur, ngir Yàlla?
-  - eu: Hemen duzu giltza
-    es: Caabi baa ngi nii
-  - eu: Zer ordutan da gosaria?
-    es: Ca ban waxtu ndékki bi?
-  - eu: Bista ederra du gelak
-    es: Néeg bi am na gis bu rafet
-  - eu: Wifia doan da
-    es: Wifi bi amul njëg
+  - eu: "Erreserba bat daukat"
+    es: "Am naa résërwe"
+  - eu: "Zure izena, mesedez?"
+    es: "Sa tur, ngir Yàlla?"
+  - eu: "Hemen duzu giltza"
+    es: "Caabi baa ngi nii"
+  - eu: "Zer ordutan da gosaria?"
+    es: "Ca ban waxtu la ndékki bi?"
+  - eu: "Bista ederra du gelak"
+    es: "Néeg bi am na gis bu rafet"
+  - eu: "Wifia doan da"
+    es: "Wifi bi amul njëg"
 ---
 
 Xam nga ni ngay àgg; léegi **nelaw** la. Jóge otel ba kër ci àll (*landetxea* — loolu ci Euskal Herria la lool), njàng bii dafay wax résërwe bi, dugg ci otel, ak laaj yi ci dal bi.

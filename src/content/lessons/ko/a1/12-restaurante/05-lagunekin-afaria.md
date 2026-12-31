@@ -5,7 +5,7 @@ code: 05-lagunekin-afaria
 unit: 12-restaurante
 level: a1
 order: 5
-title: 친구들과 저녁 식사 (통합 수업)
+title: '친구들과 저녁 식사 (통합 학습)'
 estimatedMinutes: 12
 covers:
 - restaurant-vocab

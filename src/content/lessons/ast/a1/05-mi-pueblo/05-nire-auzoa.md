@@ -36,10 +36,10 @@ exercises:
   explanation: '"Auzo + an" (nel barriu) ye l''allugamientu; "parke handi bat" ye''l suxetu qu''esiste; "dago" ye''l verbu.'
 - id: ex-na-fb1
   type: fill-in-blank
-  prompt: Vivu cerca del centru = Erdigunetik gertu ___ naiz.
+  prompt: 'Vivo cerca del centru = Erdigunetik gertu ___ naiz.'
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "vivu" (yo). Alcuérdate de que pa "vivir en" usamos siempre "bizi".'
+  explanation: '"Bizi naiz" = "vivo" (yo). Alcuérdate de que pa "vivir en" usamos siempre "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: Nel mio pueblu nun hai hospital = Nire herrian ez dago ospitale___.

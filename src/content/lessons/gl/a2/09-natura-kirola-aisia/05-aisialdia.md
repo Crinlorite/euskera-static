@@ -5,7 +5,7 @@ code: 05-aisialdia
 unit: 09-natura-kirola-aisia
 level: a2
 order: 5
-title: Aisialdia — concertos, museos e o plan da finde
+title: 'Aisialdia — concertos, museos e o plan da fin de semana'
 estimatedMinutes: 13
 covers:
 - a2-weekend-leisure

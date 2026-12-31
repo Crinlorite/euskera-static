@@ -29,7 +29,7 @@ exercises:
   - bazkaria
   - afaria
   answer: 1
-  explanation: 'A *hamaiketakoa* (szó szerint: "a tizenegy órai") ez a délelőtti tízórai, nagyon baszk szokás.'
+  explanation: 'A *hamaiketakoa* (szó szerint: "a tizenegy órai") a délelőtti tízórai, nagyon baszk szokás.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "Enni (ige) = ___."

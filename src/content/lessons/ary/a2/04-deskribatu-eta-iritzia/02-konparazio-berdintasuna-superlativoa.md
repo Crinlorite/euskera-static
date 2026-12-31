@@ -41,47 +41,47 @@ exercises:
 - id: ex-a2-de2-fc
   type: flashcards
   cards:
-  - eu: bezain
-    es: قد... (بحال)
-  - eu: adina
-    es: قد ما (الكمية)
-  - eu: beste
-    es: قد ما
-  - eu: zu bezain
-    es: قدّك (فصفة)
-  - eu: zuk adina
-    es: قد ما نتا
-  - eu: politena
-    es: الأزين
-  - eu: handiena
-    es: الأكبر
-  - eu: txikiena
-    es: الأصغر
-  - eu: onena
-    es: الأحسن
-  - eu: okerrena
-    es: الأخيب
-  - eu: azkarrena
-    es: الأسرع
-  - eu: gehien
-    es: اللي كتر
-  - eu: gutxien
-    es: اللي قل
+  - eu: "bezain"
+    es: "قد... (بحال)"
+  - eu: "adina"
+    es: "قد ما (الكمية)"
+  - eu: "beste"
+    es: "قد ما"
+  - eu: "zu bezain"
+    es: "قدّك (فصفة)"
+  - eu: "zuk adina"
+    es: "قد ما نتا"
+  - eu: "politena"
+    es: "الأزين"
+  - eu: "handiena"
+    es: "الأكبر"
+  - eu: "txikiena"
+    es: "الأصغر"
+  - eu: "onena"
+    es: "الأحسن"
+  - eu: "okerrena"
+    es: "الأخيب"
+  - eu: "azkarrena"
+    es: "الأسرع"
+  - eu: "gehien"
+    es: "اللي كثر"
+  - eu: "gutxien"
+    es: "اللي قل"
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
-  - eu: zu bezain ona
-    es: مزيان قدّك
-  - eu: zuk adina ikasi
-    es: نقرا قد ما كتقرا نتا
-  - eu: mundu zabaleko handiena
-    es: الأكبر فالعالم
-  - eu: denetan onena
-    es: الأحسن فيهم كاملين
-  - eu: lagun guztietan altuena
-    es: الأطول بين الصحاب
-  - eu: gehien gustatzen zaidana
-    es: اللي كيعجبني كتر
+  - eu: "zu bezain ona"
+    es: "مزيان قدّك"
+  - eu: "zuk adina ikasi"
+    es: "نقرا قد ما كتقرا نتا"
+  - eu: "mundu zabaleko handiena"
+    es: "الأكبر فالعالم"
+  - eu: "denetan onena"
+    es: "الأحسن فيهم كاملين"
+  - eu: "lagun guztietan altuena"
+    es: "الأطول بين الصحاب"
+  - eu: "gehien gustatzen zaidana"
+    es: "اللي كيعجبني كثر"
 ---
 
 فهاد الدرس غادي تكمّل عائلة المقارنات بجوج حوايج:

@@ -19,7 +19,7 @@ exercises:
   - He pillau o tren
   - O tren plega tardi
   answer: 1
-  explanation: '*Galdu* = perder. A frase mas trista de cualsiquier estación: he perdiu o tren.'
+  explanation: '*Galdu* = perder. A frase más triste de cualsiquier estación: he perdiu o tren.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
   prompt: An esperas l'avión?

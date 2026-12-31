@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = imperfèt abituau. Aué-passat recent / futur / ara madeish son es autes tres.'
+  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = imperfècte abituau. Aué-passat recent / futur / ara madeish son es autes tres.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: REPÀS · "Non sabi se eth musèu serà daurit" = …
@@ -49,10 +49,10 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Qüestion indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («que i ei»), non un dobte.'
+  explanation: 'Qüestion indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («qu''i ei»), non un dobte.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
-  prompt: REPÀS · Quan èri petita, solie anar ara platja = *txikia* ___, *hondartzara joan ohi nintzen*.
+  prompt: 'REPÀS · Quan èra petita, solia anar tara plaja = *txikia* ___, *hondartzara joan ohi nintzen*.'
   answers:
   - nintzenean
   - nintzelarik
@@ -61,55 +61,55 @@ exercises:
   explanation: 'Passat + *-nean* (*denborazkoak*) + *ohi* (abitud): *txikia nintzen**ean***, *joan **ohi** nintzen*. Dues pèces dera unitat, amassa.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
-  prompt: REPÀS · Auem viengut a celebrar eth tòn aniversari = *zure urtebetetzea* ___ *etorri gara*.
+  prompt: 'REPÀS · Auem vengut a celebrar eth tòn anniversari = *zure urtebetetzea* ___ *etorri gara*.'
   answers:
   - ospatzera
   - ospatzeko
   - ospatzen
   - ospatzearren
-  explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leccion d''ager, ath servici dera hèsta.'
+  explanation: 'Movement (*etorri*) + finalitat = *-tzera*: *ospatzera etorri gara*. Era leçon d''ager, ath servici dera hèsta.'
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: anèri / anaua / anarè
-  - eu: eman dizkiot
-    es: les i è dat
-  - eu: hartu ohi dut
-    es: soli préner
-  - eu: ez dakit non dagoen
-    es: non sabi a on ei
-  - eu: iritsi nintzenean
-    es: quan arribèri
-  - eu: bazkaldu ondoren
-    es: dempús de dinar
-  - eu: ikasteko / ikastera
-    es: entà apréner / a apréner
-  - eu: handiegia
-    es: tròp gran
-  - eu: euria egingo du
-    es: plourà
-  - eu: merezi izan zuen
-    es: paguèc era pena
-  - eu: ondo iruditzen zait
-    es: me semble ben
-  - eu: zorionak, A2 gaindituta!
-    es: Enorabona, A2 superat!
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "anè / anaua / anarè"
+  - eu: "eman dizkiot"
+    es: "li les è dat"
+  - eu: "hartu ohi dut"
+    es: "sòli préner"
+  - eu: "ez dakit non dagoen"
+    es: "non sabi a on ei"
+  - eu: "iritsi nintzenean"
+    es: "quan arribè"
+  - eu: "bazkaldu ondoren"
+    es: "dempús de dinar"
+  - eu: "ikasteko / ikastera"
+    es: "entà apréner / a apréner"
+  - eu: "handiegia"
+    es: "tròp gran"
+  - eu: "euria egingo du"
+    es: "plourà"
+  - eu: "merezi izan zuen"
+    es: "valec era pena"
+  - eu: "ondo iruditzen zait"
+    es: "me semble ben"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "Enorabona, A2 superat!"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:
-  - eu: Etorkizuna eta planak
-    es: 'eth futur: anarè'
-  - eu: Bidaiak eta garraioa
-    es: 'viatjar: anada e tornada'
-  - eu: Eguneroko gestioak
-    es: 'gestions: demanar un rendètz-vos'
-  - eu: Natura, kirola eta aisia
-    es: 'temps liure: m''agrade…'
-  - eu: Kontatzen eta lotzen
-    es: 'junhèr frases: quan…, entà…, se…'
-  - eu: Hurrengo geltokia
-    es: 'eth nivèu B1!'
+  - eu: "Etorkizuna eta planak"
+    es: "eth futur: anarè"
+  - eu: "Bidaiak eta garraioa"
+    es: "viatjar: anada e tornada"
+  - eu: "Eguneroko gestioak"
+    es: "gestions: demanar un rendètz-vos"
+  - eu: "Natura, kirola eta aisia"
+    es: "temps liure: m'agrade…"
+  - eu: "Kontatzen eta lotzen"
+    es: "júnher frases: quan…, entà…, se…"
+  - eu: "Hurrengo geltokia"
+    es: "eth nivèu B1!"
 ---
 
 Darrèra leçon der A2. **Non i a gramatica naua** — i a quauquarren de milhor: era pròva que tot çò qu'as aprenut foncione AMASSA. Format examen: lieg, escota era tua votz interiora en basc e respon. *Ea zer moduz!*

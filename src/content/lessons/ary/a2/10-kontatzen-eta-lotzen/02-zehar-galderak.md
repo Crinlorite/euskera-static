@@ -19,7 +19,7 @@ exercises:
   - ما بغيتوش يجي
   - كيقول بلي ما جايش
   answer: 0
-  explanation: 'سؤال غير مباشر: ez dakit + فعل ب **-n** (etorriko de**n**) = ما عرفتش واش غادي يجي.'
+  explanation: 'سؤال غير مباشر: ez dakit + فعل بـ **-n** (etorriko de**n**) = ما عرفتش واش غادي يجي.'
 - id: ex-a2-ko2-mc2
   type: multiple-choice
   prompt: 'كمّل: "Galdetu diot ea gurekin bazkalduko ___."'
@@ -32,7 +32,7 @@ exercises:
   explanation: 'من بعد *ea* (واش)، الفعل المساعد كياخد **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) كتكون للإخبار ("كيقول بلي…")، ماشي للسؤال.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
-  prompt: شمن وحدة مستعملة فيها مزيان السؤال غير المباشر ب "non"؟
+  prompt: 'شمن وحدة مستعملة فيها مزيان السؤال غير المباشر بـ "non"؟'
   options:
   - Ez dakit non dago geltokia
   - Ez dakit non dagoen geltokia
@@ -61,34 +61,34 @@ exercises:
   - ote daukan
   - duen ala ez
   - daukan ala ez
-  explanation: 'Ea + -n: du → du**en** (ولا dauka → dauka**n**). بجوج صالحين ل "واش عندها".'
+  explanation: 'Ea + -n: du → du**en** (ولا dauka → dauka**n**). بجوج صالحين لـ "واش عندها".'
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit egia den
-    es: 'ما عرفتش واش هادشي بصح'
-  - eu: ea etorriko den
-    es: نشوفو واش غادي يجي
-  - eu: galdetu
-    es: سوّل
-  - eu: erantzun
-    es: جاوب
-  - eu: ez dakit non dagoen
-    es: ما عرفتش فين كاين
-  - eu: ez dakit zer nahi duen
-    es: ما عرفتش شنو بغا
-  - eu: ez dakit nola egiten den
-    es: ما عرفتش كيفاش كتدار
-  - eu: badakizu noiz datorren?
-    es: واش عارف فوقاش جاي؟
-  - eu: ikusiko dugu ea...
-    es: غادي نشوفو واش...
-  - eu: ziur ez nago
-    es: ما متأكدش
-  - eu: baietz uste dut
-    es: كنظن اه
-  - eu: ezetz uste dut
-    es: كنظن لا
+  - eu: "ez dakit egia den"
+    es: "ما عرفتش واش هادشي بصح"
+  - eu: "ea etorriko den"
+    es: "نشوفو واش غادي يجي"
+  - eu: "galdetu"
+    es: "سوّل"
+  - eu: "erantzun"
+    es: "جاوب"
+  - eu: "ez dakit non dagoen"
+    es: "ما عرفتش فين كاين"
+  - eu: "ez dakit zer nahi duen"
+    es: "ما عرفتش شنو بغا"
+  - eu: "ez dakit nola egiten den"
+    es: "ما عرفتش كيفاش كتدار"
+  - eu: "badakizu noiz datorren?"
+    es: "واش عارف فوقاش جاي؟"
+  - eu: "ikusiko dugu ea..."
+    es: "غادي نشوفو واش..."
+  - eu: "ziur ez nago"
+    es: "ما متأكدش"
+  - eu: "baietz uste dut"
+    es: "كنظن آه"
+  - eu: "ezetz uste dut"
+    es: "كنظن لا"
 - id: ex-a2-ko2-mp
   type: match-pairs
   pairs:

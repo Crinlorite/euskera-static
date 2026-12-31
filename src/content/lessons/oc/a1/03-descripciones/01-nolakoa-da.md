@@ -15,15 +15,15 @@ exercises:
   type: multiple-choice
   prompt: Qué vò díder "Nolakoa zara?"
   options:
-  - Coma te clames?
-  - Coma ès?
-  - Coma estàs?
-  - D'on ès?
+  - 'Com te dides?'
+  - 'Com ès?'
+  - 'Com te tròbes?'
+  - 'D''on ès?'
   answer: 1
-  explanation: '"Nolakoa" qüestione pera qualitat o eth "coma ei" de quauquarren o quauquarrés — descripcion permanenta, non estat passatgèr.'
+  explanation: '"Nolakoa" demane pera qualitat o eth "com ei" de quauquarren o quauquarrés — descripcion permanenta, non estat passatgèr.'
 - id: ex-nlk-mc2
   type: multiple-choice
-  prompt: Vòs díder "Sò nauta". Coma ac dides?
+  prompt: 'Vòs díder "Sò nauta". Com ac dides?'
   options:
   - Ni altu naiz
   - Ni altua naiz
@@ -39,62 +39,62 @@ exercises:
   explanation: 'Adjectiu + article `-a` quan descriues ua qualitat: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
-  prompt: Hura ___ da. (Eth ei baish) — utilize "baxu" + article.
+  prompt: 'Hura ___ da. (Eth ei baish) — utiliza "baxu" + article.'
   answers:
   - baxua
   explanation: 'Forma estandard: er adjectiu tostemp damb `-a` finau.'
 - id: ex-nlk-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: Coma ès?
-  - eu: Nolakoa da?
-    es: Coma ei (eth/era)?
-  - eu: altua
-    es: naut/nauta
-  - eu: baxua
-    es: baish/baisha
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: petit/petita
-  - eu: lodia
-    es: gras/grassa
-  - eu: argala
-    es: prim/prima
-  - eu: gaztea
-    es: joen
-  - eu: heldua
-    es: adult/adulta (gran)
-  - eu: zaharra
-    es: vielh/vielha
-  - eu: polita
-    es: polit/polida
-  - eu: itsusia
-    es: lèd/lèda
-  - eu: ederra
-    es: beròi/beròia
-  - eu: dotorea
-    es: elegant/eleganta
+  - eu: "Nolakoa zara?"
+    es: "Com ès?"
+  - eu: "Nolakoa da?"
+    es: "Com ei (eth/era)?"
+  - eu: "altua"
+    es: "naut/nauta"
+  - eu: "baxua"
+    es: "baish/baisha"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "petit/petita"
+  - eu: "lodia"
+    es: "gras/grassa"
+  - eu: "argala"
+    es: "prim/prima"
+  - eu: "gaztea"
+    es: "joen"
+  - eu: "heldua"
+    es: "adult/adulta (gran)"
+  - eu: "zaharra"
+    es: "vielh/vielha"
+  - eu: "polita"
+    es: "polit/polida"
+  - eu: "itsusia"
+    es: "lèg/lèja"
+  - eu: "ederra"
+    es: "beròi/beròia"
+  - eu: "dotorea"
+    es: "elegant/eleganta"
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
-  - eu: altua
-    es: naut
-  - eu: baxua
-    es: baish
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: petit
-  - eu: lodia
-    es: gras
-  - eu: argala
-    es: prim
-  - eu: polita
-    es: polit
-  - eu: itsusia
-    es: lèd
+  - eu: "altua"
+    es: "naut"
+  - eu: "baxua"
+    es: "baish"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "petit"
+  - eu: "lodia"
+    es: "gras"
+  - eu: "argala"
+    es: "prim"
+  - eu: "polita"
+    es: "polit"
+  - eu: "itsusia"
+    es: "lèg"
 ---
 
 Quan vòs descríuer com ei ua persona o ua causa de manèra **establa** (fisicament, en generau), en basc utilizam era qüestion **Nolakoa da?** ("com ei?") e responem damb eth vèrb **izan** + un adjectiu damb era marca `-a` finau.

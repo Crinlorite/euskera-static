@@ -5,7 +5,7 @@ code: 05-erosketak
 unit: 11-comprar
 level: a1
 order: 5
-title: Hèr era crompa (leccion integradora)
+title: 'Hèr era crompa (leçon integradora)'
 estimatedMinutes: 12
 covers:
 - shopping-dialogue
@@ -23,7 +23,7 @@ exercises:
   - Erdia bat kilo sagar
   - Sagarra erdi mesedez
   answer: 1
-  explanation: 'Modèl quantitat + producte sense article: **kilo erdi sagar** (un miei quilò de pomes).'
+  explanation: 'Modèl quantitat + producte sense article: **kilo erdi sagar** (miei quilò de pomes).'
 - id: ex-eros-mc2
   type: multiple-choice
   prompt: '"Non i a pan" se ditz…'
@@ -64,18 +64,18 @@ exercises:
 - id: ex-eros-mp
   type: match-pairs
   pairs:
-  - eu: harategia
-    es: carnisseria
-  - eu: okindegia
-    es: forn de pan
-  - eu: arrandegia
-    es: peishateria
-  - eu: Zenbat da?
-    es: Quant ei?
-  - eu: Hartuko dut
-    es: M'ac emporti
-  - eu: Besterik?
-    es: Quauquarren mès?
+  - eu: "harategia"
+    es: "carnisseria"
+  - eu: "okindegia"
+    es: "horn de pan"
+  - eu: "arrandegia"
+    es: "peishateria"
+  - eu: "Zenbat da?"
+    es: "Quant ei?"
+  - eu: "Hartuko dut"
+    es: "M'ac emporti"
+  - eu: "Besterik?"
+    es: "Quauquarren mès?"
 ---
 
 Aguesta leçon intègre çò qu'auem aprenut ena unitat. Vam a hèr ua **lista dera crompa**, distribuir es productes per botiga e simular un mini-dialòg.

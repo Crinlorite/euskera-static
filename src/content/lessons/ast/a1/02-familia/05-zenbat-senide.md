@@ -5,7 +5,7 @@ code: 05-zenbat-senide
 unit: 02-familia
 level: a1
 order: 5
-title: Cuántos hermanos tienes? (Zenbat senide?)
+title: '¿Cuántos hermanos tienes? (Zenbat senide?)'
 estimatedMinutes: 12
 covers:
 - ukan-basic
@@ -25,7 +25,7 @@ exercises:
   explanation: '"Ditut" = "yo tengo (a dellos)" — forma de "ukan" (tener) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Cómo se diz "tres" n'eusquera?
+  prompt: '¿Cómo se diz "tres" n''eusquera?'
   options:
   - bat
   - bi
@@ -36,30 +36,30 @@ exercises:
 - id: ex-zs-fc
   type: flashcards
   cards:
-  - eu: bat
-    es: ún
-  - eu: bi
-    es: dos
-  - eu: hiru
-    es: tres
-  - eu: lau
-    es: cuatro
-  - eu: bost
-    es: cinco
-  - eu: hamar
-    es: diez
-  - eu: Zenbat senide zarete?
-    es: Cuántos hermanos sois?
-  - eu: senide
-    es: hermanu/a (xenéricu)
-  - eu: dut
-    es: tengo (1 cosa)
-  - eu: ditut
-    es: tengo (delles coses)
-  - eu: ez dut anaiarik
-    es: nun tengo hermanos (negación con -rik)
-  - eu: Zenbat urte dituzu?
-    es: Cuántos años tienes?
+  - eu: "bat"
+    es: "ún"
+  - eu: "bi"
+    es: "dos"
+  - eu: "hiru"
+    es: "tres"
+  - eu: "lau"
+    es: "cuatro"
+  - eu: "bost"
+    es: "cinco"
+  - eu: "hamar"
+    es: "diez"
+  - eu: "Zenbat senide zarete?"
+    es: "¿Cuántos hermanos sois?"
+  - eu: "senide"
+    es: "hermanu/a (xenéricu)"
+  - eu: "dut"
+    es: "tengo (1 cosa)"
+  - eu: "ditut"
+    es: "tengo (delles coses)"
+  - eu: "ez dut anaiarik"
+    es: "nun tengo hermanos (negación con -rik)"
+  - eu: "Zenbat urte dituzu?"
+    es: "¿Cuántos años tienes?"
 - id: ex-zs-mp
   type: match-pairs
   pairs:

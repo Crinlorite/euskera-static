@@ -29,7 +29,7 @@ exercises:
   - Harreran
   - Igogailuan
   answer: 2
-  explanation: '*Harrera* = the reception (from *hartu*, to receive). The others: pool, kitchen, and elevator.'
+  explanation: '*Harrera* = the reception desk (from *hartu*, to receive). The others: pool, kitchen, and elevator.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "I've made a reservation for two nights = bi gautarako ___ egin dut."
@@ -46,34 +46,34 @@ exercises:
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
-  - eu: hotela
-    es: the hotel
-  - eu: landetxea
-    es: the rural guesthouse
-  - eu: aterpetxea
-    es: the hostel
-  - eu: gela
-    es: the room
-  - eu: gela bikoitza
-    es: double room
-  - eu: banakako gela
-    es: single room
-  - eu: erreserba
-    es: the reservation
-  - eu: harrera
-    es: the reception
-  - eu: giltza
-    es: the key
-  - eu: gosaria barne
-    es: breakfast included
-  - eu: gau baterako
-    es: for one night
-  - eu: bista ederra
-    es: good view
-  - eu: igogailua
-    es: the elevator
-  - eu: ohea
-    es: the bed
+  - eu: "hotela"
+    es: "the hotel"
+  - eu: "landetxea"
+    es: "the rural guesthouse"
+  - eu: "aterpetxea"
+    es: "the hostel"
+  - eu: "gela"
+    es: "the room"
+  - eu: "gela bikoitza"
+    es: "double room"
+  - eu: "banakako gela"
+    es: "single room"
+  - eu: "erreserba"
+    es: "the reservation"
+  - eu: "harrera"
+    es: "the reception desk"
+  - eu: "giltza"
+    es: "the key"
+  - eu: "gosaria barne"
+    es: "breakfast included"
+  - eu: "gau baterako"
+    es: "for one night"
+  - eu: "bista ederra"
+    es: "good view"
+  - eu: "igogailua"
+    es: "the elevator"
+  - eu: "ohea"
+    es: "the bed"
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:

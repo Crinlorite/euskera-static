@@ -5,7 +5,7 @@ code: 03-zer-egingo-dut
 unit: 13-agenda
 level: a1
 order: 3
-title: Future Tense (-ko / -go)
+title: 'Future tense (-ko / -go)'
 estimatedMinutes: 11
 covers:
 - future-koGo

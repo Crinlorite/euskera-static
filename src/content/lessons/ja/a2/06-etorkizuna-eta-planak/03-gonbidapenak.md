@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-et3-mc1
   type: multiple-choice
-  prompt: '"Nirekin afaldu nahi duzu?" は、～する言い方です。'
+  prompt: '"Nirekin afaldu nahi duzu?" は、〜する言い方です。'
   options:
   - 謝る
   - 予定を断る
   - 感謝を伝える
   - 誰かを招待する
   answer: 3
-  explanation: '*Nahi duzu…?* (～したいですか？) + 動詞は、最も直接的な招待の仕方です：私と夕食に行きませんか？'
+  explanation: '*Nahi duzu…?* (〜したいですか？) + 動詞は、最も直接的な招待の仕方です：私と夕食に行きませんか？'
 - id: ex-a2-et3-mc2
   type: multiple-choice
   prompt: これらの返事のうち、予定を承諾しているのはどれですか？
@@ -60,34 +60,34 @@ exercises:
 - id: ex-a2-et3-fc
   type: flashcards
   cards:
-  - eu: nahi duzu…?
-    es: ～したいですか？
-  - eu: zergatik ez…?
-    es: ～しませんか？
-  - eu: geratuko gara?
-    es: 会いますか？
-  - eu: ondo iruditzen zait
-    es: いいですね
-  - eu: primeran!
-    es: 最高！
-  - eu: ados
-    es: OKです
-  - eu: ezin dut
-    es: 無理です
-  - eu: sentitzen dut
-    es: ごめんなさい
-  - eu: beste plan bat daukat
-    es: 別の予定があります
-  - eu: beste egun batean
-    es: また今度
-  - eu: non geratuko gara?
-    es: どこで会いますか？
-  - eu: zure zain egongo naiz
-    es: 待っています
-  - eu: gonbidatzen zaitut
-    es: 招待します
-  - eu: nire kontu
-    es: 私が奢ります / 私の勘定で
+  - eu: "nahi duzu…?"
+    es: "〜したいですか？"
+  - eu: "zergatik ez…?"
+    es: "〜しませんか？"
+  - eu: "geratuko gara?"
+    es: "会いますか？"
+  - eu: "ondo iruditzen zait"
+    es: "いいですね"
+  - eu: "primeran!"
+    es: "最高！"
+  - eu: "ados"
+    es: "OKです"
+  - eu: "ezin dut"
+    es: "無理です"
+  - eu: "sentitzen dut"
+    es: "ごめんなさい"
+  - eu: "beste plan bat daukat"
+    es: "別の予定があります"
+  - eu: "beste egun batean"
+    es: "また今度"
+  - eu: "non geratuko gara?"
+    es: "どこで会いますか？"
+  - eu: "zure zain egongo naiz"
+    es: "待っています"
+  - eu: "gonbidatzen zaitut"
+    es: "招待します"
+  - eu: "nire kontu"
+    es: "私が奢ります / 私の勘定で"
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:

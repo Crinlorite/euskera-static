@@ -30,7 +30,7 @@ exercises:
   - ¿Ties cambiu?
   - ¿Quies más?
   answer: 1
-  explanation: '*Kobratu* — cobrar; *al* — partícula d''entruga; *didazu* — "(tú) me/a min". Forma cortés.'
+  explanation: '*Kobratu* — cobrar; *al* — partícula d''entruga; *didazu* — "(tu) me/a min". Forma cortés.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"¿Puedo pagar con tarxeta?\" = Txartelaz ___ dezaket?"

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: '"Maialen은 활발해요 (일반적으로, 그녀는 그런 사람이에요)"라고 말하려면...을 사용합니다.'
+  prompt: '"Maialen은 쾌활해요 (일반적으로, 그녀는 그런 사람이에요)"라고 말하려면...을 사용합니다.'
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -54,41 +54,41 @@ exercises:
 - id: ex-ive-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: 어떤 사람이에요? (특성)
-  - eu: Nola zaude?
-    es: 어떻게 지내요? (상태)
-  - eu: alaia naiz
-    es: 저는 활발해요 (항상)
-  - eu: pozik nago
-    es: 기분이 좋아요 (지금)
-  - eu: lasaia da
-    es: 그는 차분해요 (성격)
-  - eu: lasai dago
-    es: 그는 차분한 상태예요 (지금 이 순간)
-  - eu: urduria naiz
-    es: 저는 예민해요 (성격)
-  - eu: urduri nago
-    es: 저는 초조해요 (지금)
-  - eu: gaztea da
-    es: 젊어요
-  - eu: nekatuta dago
-    es: 피곤해요
+  - eu: "Nolakoa zara?"
+    es: "어떤 사람이에요? (특성)"
+  - eu: "Nola zaude?"
+    es: "어떻게 지내요? (상태)"
+  - eu: "alaia naiz"
+    es: "저는 쾌활해요 (항상)"
+  - eu: "pozik nago"
+    es: "기분이 좋아요 (지금)"
+  - eu: "lasaia da"
+    es: "그는 차분해요 (성격)"
+  - eu: "lasai dago"
+    es: "그는 차분한 상태예요 (지금 이 순간)"
+  - eu: "urduria naiz"
+    es: "저는 예민해요 (성격)"
+  - eu: "urduri nago"
+    es: "저는 초조해요 (지금)"
+  - eu: "gaztea da"
+    es: "젊어요"
+  - eu: "nekatuta dago"
+    es: "피곤해요"
 - id: ex-ive-mp
   type: match-pairs
   pairs:
-  - eu: alaia da
-    es: 활발해요 (항상)
-  - eu: pozik dago
-    es: 기분이 좋아요 (지금)
-  - eu: urduria naiz
-    es: 저는 예민해요 (성격)
-  - eu: urduri nago
-    es: 긴장돼요 (지금)
-  - eu: ona da
-    es: 좋은 사람이에요 (특성)
-  - eu: ondo dago
-    es: 괜찮아요 (상태)
+  - eu: "alaia da"
+    es: "쾌활해요 (항상)"
+  - eu: "pozik dago"
+    es: "기분이 좋아요 (지금)"
+  - eu: "urduria naiz"
+    es: "저는 예민해요 (성격)"
+  - eu: "urduri nago"
+    es: "저는 초조해요 (지금)"
+  - eu: "ona da"
+    es: "좋은 사람이에요 (특성)"
+  - eu: "ondo dago"
+    es: "괜찮아요 (상태)"
 ---
 
 이것은 아마 바스크어 A1 레벨에서 가장 까다로운 구분일 것입니다. 한국어에서는 둘 다 "~이다/~하다"로 말하지만, 바스크어는 동사를 나누어 쓰며 중요한 점이 두 가지 있습니다: **(1) 형용사의 형태가 바뀝니다** 그리고 **(2) 일부 단어는 두 동사 중 하나와만 사용됩니다**.

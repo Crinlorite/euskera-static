@@ -79,11 +79,11 @@ Limba bască are o particularitate foarte interesantă în vocabularul familiei:
 
 Prin urmare:
 
-> **Egoitz** spune: *"Nire arreba Maialen da."* (Sora mea este Maialen.)
+> **Egoitz** spune: *„Nire arreba Maialen da.”* (Sora mea este Maialen.)
 >
-> **Maialen** spune: *"Nire ahizpa Naia da."* (Sora mea este Naia.)
+> **Maialen** spune: *„Nire ahizpa Naia da.”* (Sora mea este Naia.)
 >
-> Atât Egoitz, cât și Maialen spun: *"Nire anaia Hodei da."* (Fratele meu este Hodei.)
+> Atât Egoitz, cât și Maialen spun: *„Nire anaia Hodei da.”* (Fratele meu este Hodei.)
 >
 > Ceea ce contează este a cui soră este, nu cine vorbește: despre sora lui Egoitz toți spun *arreba*; despre cea a lui Maialen, *ahizpa*.
 

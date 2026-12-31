@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = j''ai dormi dans l''avion (passé). Les autres : futur, habitude et une opinion au présent.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Nous avons raté le train du retour = itzulerako trena galdu ___.
+  prompt: 'Nous avons raté le train du retour (hier) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK au passé, nous : **genuen**. L''anecdote classique de tout voyage qui se respecte.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: On s'est très bien amusés = oso ondo pasatu ___.
+  prompt: 'On s''est très bien amusés (hier) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = s''amuser, passer un bon moment. Au passé, nous : oso ondo pasatu **genuen**. La phrase qui résume tout bon voyage.'

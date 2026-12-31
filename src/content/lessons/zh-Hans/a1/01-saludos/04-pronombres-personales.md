@@ -35,7 +35,7 @@ exercises:
   explanation: 对于“我们”，动词“izan”的形式是“gara”。
 - id: ex-04-pp-mc1
   type: multiple-choice
-  prompt: 用于“你们”的“是/在”动词形式是什么？
+  prompt: '用于“你们”的“是”动词形式是什么？'
   options:
   - naiz
   - zara

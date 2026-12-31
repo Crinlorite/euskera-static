@@ -73,18 +73,18 @@ exercises:
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Salut
-  - eu: Agur
-    es: Au revoir
-  - eu: Egun on
-    es: Bonjour
-  - eu: Gabon
-    es: Bonne nuit
-  - eu: Gero arte
-    es: À plus tard
-  - eu: Eskerrik asko
-    es: Merci beaucoup
+  - eu: "Kaixo"
+    es: "Salut"
+  - eu: "Agur"
+    es: "Au revoir"
+  - eu: "Egun on"
+    es: "Bonjour"
+  - eu: "Gabon"
+    es: "Bonsoir / Bonne nuit"
+  - eu: "Gero arte"
+    es: "À plus tard"
+  - eu: "Eskerrik asko"
+    es: "Merci beaucoup"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Bon après-midi = Arratsalde ___.'
@@ -101,7 +101,7 @@ En basque, les salutations changent selon le moment de la journée. La formule u
 | Matin, jusqu'à midi | *Egun on* | Bonjour |
 | Midi / heure du déjeuner | *Eguerdi on* | Bon midi |
 | Après-midi, après le déjeuner | *Arratsalde on* | Bon après-midi |
-| Soir et au revoir le soir | *Gabon* | Bonsoir |
+| Soir et au revoir le soir | *Gabon* | Bonsoir / Bonne nuit |
 | À tout moment | *Kaixo* / *Hepa* / *Aupa* | Salut |
 
 `On` signifie « bon », et apparaît dans de nombreuses salutations : *egun on* est littéralement « bon jour ».

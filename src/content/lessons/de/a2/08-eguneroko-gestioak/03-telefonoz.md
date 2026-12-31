@@ -5,7 +5,7 @@ code: 03-telefonoz
 unit: 08-eguneroko-gestioak
 level: a2
 order: 3
-title: Telefonoz — Anrufe und Nachrichten
+title: Telefonoz – Anrufe und Nachrichten
 estimatedMinutes: 12
 covers:
 - a2-phone-messages
@@ -19,10 +19,10 @@ exercises:
   - Ez dago inor
   - Barkatu, banoa
   answer: 1
-  explanation: '*Bai, esan?* („Ja, sag/bitte?“) ist die klassische Antwort, wenn man abhebt. *Agur* ist zum Verabschieden — kein guter Anfang 😄.'
+  explanation: '*Bai, esan?* („Ja, sag/bitte?“) ist die klassische Antwort, wenn man abhebt. *Agur* ist zum Verabschieden – kein guter Anfang 😄.'
 - id: ex-a2-ge3-mc2
   type: multiple-choice
-  prompt: '"Okerreko zenbakia da" bedeutet …'
+  prompt: '„Okerreko zenbakia da“ bedeutet …'
   options:
   - Es ist eine geheime Nummer
   - Das Telefon ist ausgeschaltet
@@ -44,7 +44,7 @@ exercises:
   - telefonoz deituko
   - dei egingo
   - hots egingo
-  explanation: '*Deitu* + -ko = deituko. Achte auf das NOR-NORI-NORK: deituko **dizut** (ich werde dich anrufen — wörtl. „dir“, da *deitu* im Baskischen mit dem Dativ steht).'
+  explanation: '*Deitu* + -ko = deituko. Achte auf das NOR-NORI-NORK: deituko **dizut** (ich werde dich anrufen – wörtl. „dir“, da *deitu* im Baskischen mit dem Dativ steht).'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
@@ -93,7 +93,7 @@ exercises:
     es: Ich rufe dich später an
 ---
 
-In einer anderen Sprache zu telefonieren, ist einschüchternd — man sieht das Gesicht nicht, es gibt keine Gesten. Deshalb ist diese Lektion **voller fertiger Formeln**: feste Redewendungen, die immer funktionieren, vom formellen Anruf bis zur WhatsApp-Sprachnachricht.
+In einer anderen Sprache zu telefonieren, ist einschüchternd – man sieht das Gesicht nicht, es gibt keine Gesten. Deshalb ist diese Lektion **voller fertiger Formeln**: feste Redewendungen, die immer funktionieren, vom formellen Anruf bis zur WhatsApp-Sprachnachricht.
 
 ## Abheben und fragen
 
@@ -118,7 +118,7 @@ In einer anderen Sprache zu telefonieren, ist einschüchternd — man sieht das 
 >
 > *— **Mikel naiz**, lanekoa. Eskerrik asko!*
 
-Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deitzeko* (dass er/sie mich anrufen soll: Bitten gehen mit *-t(z)eko*; Mitteilungen mit *-la*, wie *bilera bihar dela*) — das NOR-NORI-NORK aus Einheit 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
+Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich werde es ihm/ihr sagen), *deitzeko* (dass er/sie mich anrufen soll: Bitten gehen mit *-t(z)eko*; Mitteilungen mit *-la*, wie *bilera bihar dela*) – das NOR-NORI-NORK aus Einheit 03 regiert am Telefon. Anrufen ist *deitu* + NORI: *deitu diot* (ich habe ihn/sie angerufen), *deituko dizut* (ich werde dich anrufen).
 
 ## Technische Probleme (die Klassiker)
 
@@ -131,18 +131,18 @@ Achte darauf: *esan behar diot* (ich muss es ihm/ihr sagen), *esango diot* (ich 
 | Die Verbindung wurde unterbrochen | *Deia moztu da* |
 | Falsche Nummer | *Okerreko zenbakia* |
 
-> *Barkatu, **gaizki entzuten da**. Igogailuan nago — **gero deituko dizut**!* — Entschuldigung, ich höre dich schlecht. Ich bin im Aufzug — ich rufe dich später an!
+> *Barkatu, **gaizki entzuten da**. Igogailuan nago – **gero deituko dizut**!* – Entschuldigung, ich höre dich schlecht. Ich bin im Aufzug – ich rufe dich später an!
 
 ## Nachrichten (gaur egungo bizitza)
 
-> ***Mezu bat bidali dizut** WhatsAppez.* — Ich habe dir eine Nachricht per WhatsApp geschickt.
+> ***Mezu bat bidali dizut** WhatsAppez.* – Ich habe dir eine Nachricht per WhatsApp geschickt.
 >
-> ***Audioa entzun duzu**?* — Hast du die Sprachnachricht gehört?
+> ***Audioa entzun duzu**?* – Hast du die Sprachnachricht gehört?
 >
-> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* — Anstatt anzurufen, schreib bitte: Ich bin in einer Besprechung.
+> *Deitu beharrean, **idatzi**, mesedez: bileran nago.* – Anstatt anzurufen, schreib bitte: Ich bin in einer Besprechung.
 
 ## Der Anrufbeantworter / Die Ansage
 
-> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* — Hallo! Ich kann gerade nicht ans Telefon gehen. Hinterlasse bitte eine Nachricht nach dem Signalton, und ich rufe dich so bald wie möglich zurück. Danke!
+> *«Kaixo! Orain ezin dut telefonoa hartu. **Utzi mezua** seinalearen ondoren, eta **lehenbailehen deituko dizut**. Eskerrik asko!»* – Hallo! Ich kann gerade nicht ans Telefon gehen. Hinterlasse bitte eine Nachricht nach dem Signalton, und ich rufe dich so bald wie möglich zurück. Danke!
 
 *Lehenbailehen* = so bald wie möglich. Ein elegantes Wort, das dein wahrgenommenes Niveau um zwei Punkte anhebt. 😄

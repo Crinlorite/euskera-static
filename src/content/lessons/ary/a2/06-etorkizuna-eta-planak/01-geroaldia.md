@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "partizipioak اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen*، الشكل ديال نافارا وإيبارالدي، حتى هي صحيحة ف batua؛ فهاد الكورس كنتمرنو على *egingo*، اللي منتشرة كتر.)"
+  explanation: 'partizipioak اللي كيساليو بـ *-n* كياخدو *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (*Eginen*، الشكل ديال نافارا وإيبارالدي، حتى هي صحيحة فـ batua؛ فهاد الكورس كنتمرنو على *egingo*، اللي منتشرة كثر.)'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'كمّل: "Datorren urtean 30 urte ___ ditut."'

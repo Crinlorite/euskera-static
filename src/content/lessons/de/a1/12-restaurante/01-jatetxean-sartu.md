@@ -21,64 +21,64 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"ein Tisch für zwei Personen\". *-entzat* heißt „für“; steht eine Zahl davor, steht das Nomen ohne Artikel (bi lagun + -entzat)."
+  explanation: '„Mahai bat bi lagunentzat“ = „ein Tisch für zwei Personen“. *-entzat* heißt „für“; steht eine Zahl davor, steht das Nomen ohne Artikel (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
-  prompt: '"Erreserba egin nahi dut" bedeutet…'
+  prompt: '„Erreserba egin nahi dut“ bedeutet…'
   options:
   - 'Ich möchte die Rechnung bezahlen'
   - 'Ich möchte eine Reservierung machen'
   - 'Ich möchte eine Reservierung stornieren'
   - 'Ich möchte den Tisch wechseln'
   answer: 1
-  explanation: '*Erreserba egin* — "eine Reservierung machen". *Nahi dut* — "ich will".'
+  explanation: '*Erreserba egin* – „eine Reservierung machen“. *Nahi dut* – „ich will“.'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 'Der Kellner fragt: "Auf welchen Namen?" = "___ izenean?"'
+  prompt: 'Der Kellner fragt: „Auf welchen Namen?“ = „___ izenean?“'
   answers:
   - Noren
   - noren
   - Zeinen
-  explanation: '*Noren?* — Fragegenitiv: "wessen?". *Noren izenean?* ist die Standardformel.'
+  explanation: '*Noren?* – Fragegenitiv: „wessen?“. *Noren izenean?* ist die Standardformel.'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: '"Für morgen Abend" = Bihar ___'
+  prompt: '„Für morgen Abend“ = Bihar ___'
   answers:
   - gauerako
   - Gauerako
   - arratserako
-  explanation: '*Gau* (Nacht) + *-rako* (für) → *gauerako* — "für die Nacht".'
+  explanation: '*Gau* (Abend, Nacht) + *-rako* (für) → *gauerako* – „für den Abend“.'
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: Restaurant
-  - eu: erretegia
-    es: Grillrestaurant
-  - eu: sagardotegia
-    es: Cidrerie
-  - eu: pizzeria
-    es: Pizzeria
-  - eu: hanburgeseria
-    es: Burger-Restaurant
-  - eu: elkartea
-    es: gastronomische Gesellschaft
-  - eu: mahaia
-    es: Tisch
-  - eu: zerbitzaria
-    es: Kellner, Kellnerin
-  - eu: bezeroa
-    es: Kunde
-  - eu: erreserba
-    es: Reservierung
-  - eu: Mahai bat, mesedez
-    es: Einen Tisch, bitte
-  - eu: Lau lagunentzat
-    es: Für vier Personen
-  - eu: Noren izenean?
-    es: Auf welchen Namen?
-  - eu: Bihar gauerako
-    es: Für morgen Abend
+  - eu: "jatetxea"
+    es: "Restaurant"
+  - eu: "erretegia"
+    es: "Grillrestaurant"
+  - eu: "sagardotegia"
+    es: "Cidrerie"
+  - eu: "pizzeria"
+    es: "Pizzeria"
+  - eu: "hanburgeseria"
+    es: "Burger-Restaurant"
+  - eu: "elkartea"
+    es: "gastronomische Gesellschaft"
+  - eu: "mahaia"
+    es: "Tisch"
+  - eu: "zerbitzaria"
+    es: "Kellner, Kellnerin"
+  - eu: "bezeroa"
+    es: "Gast (im Laden: Kunde)"
+  - eu: "erreserba"
+    es: "Reservierung"
+  - eu: "Mahai bat, mesedez"
+    es: "Einen Tisch, bitte"
+  - eu: "Lau lagunentzat"
+    es: "Für vier Personen"
+  - eu: "Noren izenean?"
+    es: "Auf welchen Namen?"
+  - eu: "Bihar gauerako"
+    es: "Für morgen Abend"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:
@@ -105,9 +105,9 @@ Der erste Schritt beim Restaurantbesuch: eintreten, grüßen, nach einem Tisch f
 
 ## Die Personen der Szene
 
-- **Bezeroa** — der Gast (im Laden: der Kunde)
-- **Zerbitzaria** — der Kellner / die Kellnerin
-- **Mahaia** — der Tisch
+- **Bezeroa** – der Gast (im Laden: der Kunde)
+- **Zerbitzaria** – der Kellner / die Kellnerin
+- **Mahaia** – der Tisch
 
 ## Ankunft ohne Reservierung
 
@@ -117,37 +117,37 @@ Der erste Schritt beim Restaurantbesuch: eintreten, grüßen, nach einem Tisch f
 
 Nützliche Sätze:
 
-- **Mahai bat, mesedez.** — Einen Tisch, bitte.
-- **Bi lagunentzat / lau lagunentzat.** — Für zwei / vier Personen.
-- **Eserlekurik baduzue?** — Haben Sie Platz?
+- **Mahai bat, mesedez.** – Einen Tisch, bitte.
+- **Bi lagunentzat / lau lagunentzat.** – Für zwei / vier Personen.
+- **Eserlekurik baduzue?** – Haben Sie Platz?
 
 ## Eine Reservierung machen
 
 Am Telefon oder persönlich gibt es ein fast festes Skript:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ist das das Restaurant „Kutixi“?
+> — *Egun on! "Kutixi" jatetxea al da?* – Ist das das Restaurant „Kutixi“?
 >
-> — *Bai, hala da. Zer nahi duzu?* — Ja. Was wünschen Sie?
+> — *Bai, hala da. Zer nahi duzu?* – Ja. Was wünschen Sie?
 >
-> — *Erreserba bat egin nahi dut, bihar gauerako.* — Ich möchte eine Reservierung für morgen Abend machen.
+> — *Erreserba bat egin nahi dut, bihar gauerako.* – Ich möchte eine Reservierung für morgen Abend machen.
 >
-> — *Zenbat lagunentzat?* — Für wie viele Personen?
+> — *Zenbat lagunentzat?* – Für wie viele Personen?
 >
-> — *Lau lagun izango gara.* — Wir sind zu viert.
+> — *Lau lagun izango gara.* – Wir sind zu viert.
 >
-> — *Zer ordutan afaldu nahi duzue?* — Um wie viel Uhr möchten Sie zu Abend essen?
+> — *Zer ordutan afaldu nahi duzue?* – Um wie viel Uhr möchten Sie zu Abend essen?
 >
-> — *Bederatziak aldera.* — Gegen neun.
+> — *Bederatziak aldera.* – Gegen neun.
 >
-> — *Noren izenean?* — Auf welchen Namen?
+> — *Noren izenean?* – Auf welchen Namen?
 >
-> — *Mikelen izenean.* — Auf den Namen Mikel.
+> — *Mikelen izenean.* – Auf den Namen Mikel.
 
 ## Sätze, die du hören wirst
 
-- **Itxaron pixka bat, mesedez.** — Warten Sie einen Moment, bitte.
-- **Jarraitu mesedez.** — Folgen Sie mir bitte (auf den Tisch zeigend).
-- **Hemen daukazue.** — Hier, bitte.
-- **Karta nahi duzue?** — Möchten Sie die Speisekarte?
+- **Itxaron pixka bat, mesedez.** – Warten Sie einen Moment, bitte.
+- **Jarraitu mesedez.** – Folgen Sie mir bitte (auf den Tisch zeigend).
+- **Hemen daukazue.** – Hier, bitte.
+- **Karta nahi duzue?** – Möchten Sie die Speisekarte?
 
 > **Kultureller Hinweis:** Die **elkarteak** oder gastronomischen Gesellschaften sind typische Orte in Euskal Herria, wo die Mitglieder das Essen selbst zubereiten und danach aufräumen. Sie funktionieren nicht wie öffentliche Restaurants, aber es ist gut zu wissen, dass es sie gibt, denn du wirst das Wort sehr oft hören.

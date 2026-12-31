@@ -41,28 +41,28 @@ exercises:
 - id: ex-a2-de4-fc
   type: flashcards
   cards:
-  - eu: uste dut
-    es: я думаю
-  - eu: iruditzen zait
-    es: мне кажется
-  - eu: nire ustez
-    es: по моему мнению
-  - eu: badakit
-    es: 'я знаю'
-  - eu: ados nago
-    es: я согласен
-  - eu: ez nago ados
-    es: я не согласен
-  - eu: -lako
-    es: потому что (суффикс)
-  - eu: zeren
-    es: потому что (союз)
-  - eu: -(e)la
-    es: что (в придаточном)
-  - eu: argi dago
-    es: ясно
-  - eu: egia da
-    es: это правда
+  - eu: "uste dut"
+    es: "я думаю"
+  - eu: "iruditzen zait"
+    es: "мне кажется"
+  - eu: "nire ustez"
+    es: "по моему мнению"
+  - eu: "badakit"
+    es: "я знаю"
+  - eu: "ados nago"
+    es: "я согласен/согласна"
+  - eu: "ez nago ados"
+    es: "я не согласен/согласна"
+  - eu: "-lako"
+    es: "потому что (суффикс)"
+  - eu: "zeren"
+    es: "потому что (союз)"
+  - eu: "-(e)la"
+    es: "что (в придаточном)"
+  - eu: "argi dago"
+    es: "ясно"
+  - eu: "egia da"
+    es: "это правда"
 - id: ex-a2-de4-mp
   type: match-pairs
   pairs:

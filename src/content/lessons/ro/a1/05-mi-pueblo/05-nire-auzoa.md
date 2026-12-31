@@ -134,7 +134,7 @@ O descriere tipică a unui cartier sau sat urmează această ordine:
 | *erdigunean* | în centru |
 | *kanpoaldean* | la periferie |
 
-> Amintește-ți: adjectivele în limba bască se pun **după substantiv** și li se adaugă articolul `-a`. *Auzo + handi + a* → *auzo handia* ("cartierul mare"); *auzo + txiki + a* → *auzo txikia*.
+> Amintește-ți: adjectivele în limba bască se pun **după substantiv** și li se adaugă articolul `-a`. *Auzo + handi + a* → *auzo handia* („cartierul mare”); *auzo + txiki + a* → *auzo txikia*.
 
 ## Combinarea tuturor elementelor: exemplu model
 

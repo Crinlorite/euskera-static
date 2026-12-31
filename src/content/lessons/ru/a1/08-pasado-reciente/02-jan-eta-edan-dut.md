@@ -21,7 +21,7 @@ exercises:
   - Я собираюсь прочитать газету
   - Газета читает
   answer: 1
-  explanation: '"Irakurri" (читать) + "dut" (я + дополнение) = "я прочитал(а)". Отсутствие *-tzen* указывает на недавнее прошлое.'
+  explanation: '"Irakurri" (читать) + "dut" (я + дополнение) = «я прочитал(а)». Отсутствие *-tzen* указывает на недавнее прошлое.'
 - id: ex-02-jed-mc2
   type: multiple-choice
   prompt: "Как бы вы сказали «Микель позавтракал дома»?"
@@ -34,70 +34,70 @@ exercises:
   explanation: "В Hegoalde *gosaldu* — переходный глагол (имеет подразумеваемое дополнение: завтрак). Подлежащее ставится в падеж NORK (-k): *Mikelek*; вспомогательный глагол — *du*. В Iparralde он идёт с *da* и без -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Мы купили хлеб = Ogia erosi ___.
+  prompt: 'Мы купили хлеб (сегодня) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" требует *ukan*; «мы» → *dugu*. Подлежащее: *guk*. Результат: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Они выпили вино = Ardoa edan ___.
+  prompt: 'Они выпили вино (сегодня) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" требует *ukan*; «они» → *dute*. Подлежащее: *haiek*. Результат: *haiek ardoa edan dute*.'
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
-  - eu: jan dut
-    es: я поел(а)
-  - eu: edan dut
-    es: я выпил(а)
-  - eu: ikusi dut
-    es: я увидел(а)
-  - eu: irakurri dut
-    es: я прочитал(а)
-  - eu: erosi dut
-    es: я купил(а)
-  - eu: egin dut
-    es: я сделал(а)
-  - eu: hartu dut
-    es: я взял(а)
-  - eu: ikasi dut
-    es: я выучил(а) / позанимался(-ась)
+  - eu: "jan dut"
+    es: "я съел(а)"
+  - eu: "edan dut"
+    es: "я выпил(а)"
+  - eu: "ikusi dut"
+    es: "я увидел(а)"
+  - eu: "irakurri dut"
+    es: "я прочитал(а)"
+  - eu: "erosi dut"
+    es: "я купил(а)"
+  - eu: "egin dut"
+    es: "я сделал(а)"
+  - eu: "hartu dut"
+    es: "я взял(а) / принял(а)"
+  - eu: "ikasi dut"
+    es: "я выучил(а) / учил(а)"
 - id: ex-02-jed-fc
   type: flashcards
   cards:
-  - eu: jan dut
-    es: я съел(а)
-  - eu: edan dut
-    es: я выпил(а)
-  - eu: ikusi dut
-    es: я увидел(а)
-  - eu: irakurri dut
-    es: я прочитал(а)
-  - eu: erosi dut
-    es: я купил(а)
-  - eu: egin dut
-    es: я сделал(а)
-  - eu: ekarri dut
-    es: я принёс(ла)
-  - eu: eraman dut
-    es: я унёс(ла) / отнёс(ла)
-  - eu: hartu dut
-    es: я взял(а) / принял(а)
-  - eu: eskatu dut
-    es: я попросил(а) / заказал(а)
-  - eu: ikasi dut
-    es: я выучил(а)
-  - eu: gosaldu dut
-    es: я позавтракал(а)
-  - eu: bazkaldu dut
-    es: я пообедал(а)
-  - eu: afaldu dut
-    es: я поужинал(а)
-  - eu: lan egin dut
-    es: я работал(а)
-  - eu: lo egin dut
-    es: я спал(а)
+  - eu: "jan dut"
+    es: "я съел(а)"
+  - eu: "edan dut"
+    es: "я выпил(а)"
+  - eu: "ikusi dut"
+    es: "я увидел(а)"
+  - eu: "irakurri dut"
+    es: "я прочитал(а)"
+  - eu: "erosi dut"
+    es: "я купил(а)"
+  - eu: "egin dut"
+    es: "я сделал(а)"
+  - eu: "ekarri dut"
+    es: "я принёс(ла)"
+  - eu: "eraman dut"
+    es: "я унёс(ла) / отнёс(ла)"
+  - eu: "hartu dut"
+    es: "я взял(а) / принял(а)"
+  - eu: "eskatu dut"
+    es: "я попросил(а) / заказал(а)"
+  - eu: "ikasi dut"
+    es: "я выучил(а) / учил(а)"
+  - eu: "gosaldu dut"
+    es: "я позавтракал(а)"
+  - eu: "bazkaldu dut"
+    es: "я пообедал(а)"
+  - eu: "afaldu dut"
+    es: "я поужинал(а)"
+  - eu: "lan egin dut"
+    es: "я работал(а)"
+  - eu: "lo egin dut"
+    es: "я спал(а)"
 ---
 
 **Переходные глаголы** — это те, которые имеют при себе дополнение: кто-то ест *что-то*, видит *что-то*, читает *что-то*. В баскском языке эти глаголы используют вспомогательный глагол **ukan** (dut, duzu, du…). В недавнем прошлом формула такая:
@@ -142,7 +142,7 @@ exercises:
 | Zuek | **ikusi duzue** | Вы увидели |
 | Haiek | **ikusi dute** | Они увидели |
 
-> Подлежащее при переходных глаголах имеет показатель **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Вы будете часто его встречать, особенно когда подлежащее — это имя: *Mikelek* (Микель сделал...), *Maialenek* (Майален сделала...). Если это вас путает, на уровне А1 можно опускать местоимение и оставлять только глагол: контекста будет достаточно.
+> Подлежащее при переходных глаголах имеет показатель **NORK** (-k): *nik, zuk, hark, guk, zuek, haiek*. Вы будете часто его встречать, особенно когда подлежащее — это имя: *Mikelek* (Микель сделал...), *Maialenek* (Майален сделала...). Если это вас путает, на уровне A1 можно опускать местоимение и оставлять только глагол: контекста будет достаточно.
 
 ## Типичные фразы
 

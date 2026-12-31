@@ -75,18 +75,18 @@ exercises:
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:
-  - eu: Pozik nago
-    es: I'm happy
-  - eu: Triste dago
-    es: He/She is sad
-  - eu: Beldur naiz
-    es: I'm scared
-  - eu: Haserre dago
-    es: He/She is angry
-  - eu: Lotsa ematen dit
-    es: I'm embarrassed
-  - eu: Urduri jartzen naiz
-    es: I get nervous
+  - eu: "Pozik nago"
+    es: "I'm happy"
+  - eu: "Triste dago"
+    es: "He/She is sad"
+  - eu: "Beldur naiz"
+    es: "I'm afraid"
+  - eu: "Haserre dago"
+    es: "He/She is angry"
+  - eu: "Lotsa ematen dit"
+    es: "I'm embarrassed"
+  - eu: "Urduri jartzen naiz"
+    es: "I get nervous"
 ---
 
 This lesson integrates two very productive A2 blocks:

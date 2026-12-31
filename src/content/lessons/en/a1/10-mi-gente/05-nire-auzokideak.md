@@ -42,18 +42,18 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: nice (friendly)
-  - eu: atsegina
-    es: pleasant
-  - eu: alaia
-    es: cheerful
-  - eu: lasaia
-    es: quiet
-  - eu: berritsua
-    es: talkative, chatty
-  - eu: zaratatsua
-    es: noisy
+  - eu: "jatorra"
+    es: "nice (friendly)"
+  - eu: "atsegina"
+    es: "pleasant"
+  - eu: "alaia"
+    es: "cheerful"
+  - eu: "lasaia"
+    es: "quiet, calm"
+  - eu: "berritsua"
+    es: "talkative, chatty"
+  - eu: "zaratatsua"
+    es: "noisy"
 - id: ex-10-05-fc
   type: flashcards
   cards:

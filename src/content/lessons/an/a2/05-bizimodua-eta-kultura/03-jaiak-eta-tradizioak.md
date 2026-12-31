@@ -64,17 +64,23 @@ exercises:
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-    - { eu: "San Joan", es: "23 de chunio: fogueras" }
-    - { eu: "Olentzero", es: "24 d'aviento: carbonero" }
-    - { eu: "Korrika", es: "corredura por o basco" }
-    - { eu: "Aste Nagusia", es: "Semana Gran de Bilbao" }
-    - { eu: "Aratusteak", es: "carnaval" }
-    - { eu: "Santa Agata", es: "cantos por as casas" }
+  - eu: "San Joan"
+    es: "23 de chunio: fogueras"
+  - eu: "Olentzero"
+    es: "24 d'aviento: carbonero"
+  - eu: "Korrika"
+    es: "corredura por o basco"
+  - eu: "Aste Nagusia"
+    es: "Semana Gran de Bilbau"
+  - eu: "Aratusteak"
+    es: "carnaval"
+  - eu: "Santa Agata"
+    es: "cantos por as casas"
 - id: ex-a2-bz3-fb1
   type: fill-in-blank
   prompt: 'No solo en Donostia, tamién en Bilbau = Ez bakarrik Donostian, baita Bilbon ___.'
   answers: ['ere']
-  explanation: '*Ez bakarrik X, baita Y ere* = "no solo X, tamién Y": *baita* va devant de lo que s''anyade y *ere*, dezaga.'
+  explanation: '*Ez bakarrik X, baita Y ere* = "no solo X, tamién Y": *baita* va devant de lo que s''adhibe y *ere*, dezaga.'
 ---
 
 Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa **comparar epocas y puestos** ("antes... agora", "tanto en X como en Y"). Ye o vocabulario imprescindible pa cualsiquier conversación cultural en A2.

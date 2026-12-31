@@ -19,7 +19,7 @@ exercises:
   - 'Ardia'
   - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = eth senglar (basa + urde, "pòrc deth bòsc"). Vaca, oelha e can son animaus domestics.'
+  explanation: '*Basurdea* = eth sanglièr (basa + urde, "pòrc deth bòsc"). Vaca, oelha e can son animaus domestics.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" vò díder…'
@@ -49,49 +49,49 @@ exercises:
 - id: ex-a2-na2-fc
   type: flashcards
   cards:
-  - eu: txakurra
-    es: eth can
-  - eu: katua
-    es: eth gat
-  - eu: behia
-    es: era vaca
-  - eu: ardia
-    es: era oelha
-  - eu: zaldia
-    es: eth chivau
-  - eu: oiloa
-    es: era garia
-  - eu: txerria
-    es: eth pòrc
-  - eu: txoria
-    es: er audèth
-  - eu: arraina
-    es: eth peish
-  - eu: basurdea
-    es: eth senglar
-  - eu: otsoa
-    es: eth lop
-  - eu: hartza
-    es: er os
-  - eu: azeria
-    es: era guèine
-  - eu: putrea
-    es: eth vutre
+  - eu: "txakurra"
+    es: "eth can"
+  - eu: "katua"
+    es: "eth gat"
+  - eu: "behia"
+    es: "era vaca"
+  - eu: "ardia"
+    es: "era oelha"
+  - eu: "zaldia"
+    es: "eth chivau"
+  - eu: "oiloa"
+    es: "era garia"
+  - eu: "txerria"
+    es: "eth pòrc"
+  - eu: "txoria"
+    es: "er audèth"
+  - eu: "arraina"
+    es: "eth peish"
+  - eu: "basurdea"
+    es: "eth sanglièr"
+  - eu: "otsoa"
+    es: "eth lop"
+  - eu: "hartza"
+    es: "er os"
+  - eu: "azeria"
+    es: "era vop"
+  - eu: "putrea"
+    es: "er arrian"
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
-  - eu: txakurra
-    es: brave e se passege
-  - eu: katua
-    es: dormís 16 ores
-  - eu: behia
-    es: da lèit
-  - eu: ardia
-    es: da lana e hormatge
-  - eu: txoria
-    es: cante ena punta deth dia
-  - eu: basurdea
-    es: destròce eth milhocar
+  - eu: "txakurra"
+    es: "laire e se passege"
+  - eu: "katua"
+    es: "dormís 16 ores"
+  - eu: "behia"
+    es: "da lèit"
+  - eu: "ardia"
+    es: "da lana e hormatge"
+  - eu: "txoria"
+    es: "cante ena punta deth dia"
+  - eu: "basurdea"
+    es: "destròce eth milhocar"
 ---
 
 Deth paisatge as sòns abitants: **es animaus** — es de casa, es deth mas e es deth bòsc. Vocabulari agradiu, plen de mots compausadi que conden istòries (*basurdea* = "pòrc deth bòsc").

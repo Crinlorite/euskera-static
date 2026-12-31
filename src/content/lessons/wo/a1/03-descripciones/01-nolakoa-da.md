@@ -23,7 +23,7 @@ exercises:
   explanation: '"Nolakoa" mooy laaj ci mel walla naka la kenn — wone bu sax, du taxawaay bu léegi.'
 - id: ex-nlk-mc2
   type: multiple-choice
-  prompt: Bëgg nga wax "Njool laa". Naka nga koy wax?
+  prompt: 'Bëgg nga wax "Njool laa". Naka nga koy waxe?'
   options:
   - Ni altu naiz
   - Ni altua naiz
@@ -39,7 +39,7 @@ exercises:
   explanation: 'Melokaan + artikul `-a` boo wonee mel bu sax: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
-  prompt: Hura ___ da. (Gàtt la) — jëfandikool "baxu" + artikul.
+  prompt: 'Hura ___ da. (Gàtt na) — jëfandikool "baxu" + artikul.'
   answers:
   - baxua
   explanation: 'Mel bu ñu miin: melokaan bi saa su ne am na `-a` ci muj.'

@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — «Кофе, пожалуйста». Существительное теряет `-a` при использовании с *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Я возьму кортадо" = Ebakia ___ ___.'
+  prompt: '«Я возьму кортадо» = Ebakia ___ ___.'
   answers:
   - hartuko dut
   - edango dut
@@ -42,7 +42,7 @@ exercises:
   explanation: '*hartuko dut* = «я возьму». Это очень распространённый способ сделать заказ.'
 - id: ex-tab-fb2
   type: fill-in-blank
-  prompt: '"Хочешь кофе?" = ___ ___ kafea?'
+  prompt: '«Хочешь кофе?» = ___ ___ kafea?'
   answers:
   - Nahi duzu
   - Nahi al duzu

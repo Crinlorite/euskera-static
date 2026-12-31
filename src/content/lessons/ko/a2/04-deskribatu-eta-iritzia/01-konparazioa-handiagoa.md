@@ -67,18 +67,18 @@ exercises:
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: 'baino handiagoa'
-    es: '~보다 더 큰'
-  - eu: gehiago
-    es: 더 많이 (양)
-  - eu: gutxiago
-    es: 덜
-  - eu: hobea
-    es: 더 좋은
-  - eu: okerragoa
-    es: 더 나쁜
-  - eu: azkarragoa
-    es: 더 빠른
+  - eu: "baino handiagoa"
+    es: "~보다 더 큰"
+  - eu: "gehiago"
+    es: "더 많이 (양)"
+  - eu: "gutxiago"
+    es: "더 적게"
+  - eu: "hobea"
+    es: "더 좋은"
+  - eu: "okerragoa"
+    es: "더 나쁜"
+  - eu: "azkarragoa"
+    es: "더 빠른"
 ---
 
 비교는 언어에서 가장 일상적인 행위 중 하나입니다: *이것은 저것보다 더 크다*, *나는 너보다 키가 작다*, *토르티야가 어제보다 더 맛있다*. 바스크어에서는 그 공식이 매우 규칙적이어서, 일단 익히고 나면 수많은 새로운 문장을 만들 수 있습니다.

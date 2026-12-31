@@ -38,7 +38,7 @@ exercises:
   explanation: 'Eles dois, NOR plural no passado: **ziren**. *Ezkondu* = casar-se.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Estudou medicina em Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Estudou medicina em Bilbao (há anos) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (plural) + ele/ela no passado → NOR-NORK plural: egin **zituen**.'

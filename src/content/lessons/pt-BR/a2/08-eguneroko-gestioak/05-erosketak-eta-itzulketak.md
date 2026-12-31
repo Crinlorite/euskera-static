@@ -29,7 +29,7 @@ exercises:
     - "Beste kolore bat baduzue?"
     - "Poltsa bat nahi dut"
   answer: 1
-  explanation: "*Dirua itzuliko didazue?* = vocês me devolvem o dinheiro? *Itzuli* é o verbo estrela da lição: devolver E voltar. Atenção: *Dirua itzuli nahi nuke* seria \"(eu) quereria devolver o dinheiro\"."
+  explanation: '*Dirua itzuliko didazue?* = vocês me devolvem o dinheiro? *Itzuli* é o verbo estrela da lição: devolver E voltar. Atenção: *Dirua itzuli nahi nuke* seria "(eu) gostaria de devolver o dinheiro".'
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Para trocar ou devolver algo, quase sempre vão te pedir…
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Posso experimentar estas calças? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = experimentar. Com a *ahalera*: proba **ditzaket** ou, com a raiz, **proba ditzaket** (plural: a peça \"praka\" vai no plural)."
+  explanation: '*Probatu* = experimentar. Com a *ahalera*: **proba ditzaket** (plural: a peça "praka" vai no plural).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Fica pequeno em mim; quero trocar = txiki geratzen zait; ___ nahi dut.

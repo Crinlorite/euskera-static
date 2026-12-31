@@ -5,7 +5,7 @@ code: 01-natura
 unit: 09-natura-kirola-aisia
 level: a2
 order: 1
-title: A natureza — o monte, o mar e a paisaxe
+title: 'Natura — o monte, o mar e a paisaxe'
 estimatedMinutes: 12
 covers:
 - a2-nature-vocab

@@ -5,7 +5,7 @@ code: 02-nor-nori-nork-iragana
 unit: 03-aditzak-sakontzen
 level: a2
 order: 2
-title: NOR-NORI-NORK Vergangenheit — ich sagte es ihm/ihr, er/sie gab es mir
+title: NOR-NORI-NORK Vergangenheit – ich sagte es ihm/ihr, er/sie gab es mir
 estimatedMinutes: 13
 covers:
 - a2-nor-nori-nork-past
@@ -13,17 +13,17 @@ covers:
 exercises:
 - id: ex-a2-ad2-mc1
   type: multiple-choice
-  prompt: '"Eman zion liburua" bedeutet …'
+  prompt: '„Eman zion liburua“ bedeutet …'
   options:
-  - Er/Sie gibt ihm/ihr das Buch
-  - Er/Sie hat ihm/ihr das Buch gegeben
-  - Er/Sie gab ihm/ihr das Buch
-  - Er/Sie gab dir das Buch
+  - 'Er/Sie gibt ihm/ihr das Buch'
+  - 'Er/Sie hat ihm/ihr das Buch gegeben (heute)'
+  - 'Er/Sie gab ihm/ihr das Buch'
+  - 'Er/Sie gab dir das Buch'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK Vergangenheit: „er/sie es ihm/ihr“. Vollständige Vergangenheitsform: „er/sie gab ihm/ihr“.'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Wie sagt man „Ich sagte es dir“?
+  prompt: 'Wie sagt man „Ich sagte es dir“ (gestern)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = „ich es dir (Vergangenheit)“. *Esan nizun* = „ich sagte es dir“.'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Er/Sie gab mir ein Buch = Liburu bat eman ___ .
+  prompt: 'Er/Sie gab mir ein Buch (gestern) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = „er/sie es mir (Vergangenheit)“.'
@@ -83,7 +83,7 @@ Das NOR-NORI-NORK in der Vergangenheit folgt der gleichen Logik wie das Präsens
 
 ## Die Formel
 
-> **partizipioa + NORK + i + NORI + n** (am Ende) — in der Vergangenheit steht der, der handelt, vorn: *n-i-zu-n* (ich dir), *zen-i-da-n* (du mir), *z-i-da-n* (er mir), *gen-i-o-n* (wir ihm/ihr), *z-i-o-te-n* (sie ihm/ihr)
+> **partizipioa + NORK + i + NORI + n** (am Ende) – in der Vergangenheit steht der, der handelt, vorn: *n-i-zu-n* (ich dir), *zen-i-da-n* (du mir), *z-i-da-n* (er mir), *gen-i-o-n* (wir ihm/ihr), *z-i-o-te-n* (sie ihm/ihr)
 
 Im Vergleich zum Präsens ändert sich Folgendes:
 
@@ -96,11 +96,11 @@ Tabelle Vergangenheit, NOR Singular („es“):
 
 | NORI ↓ / NORK → | nik | zuk | hark | guk | zuek | haiek |
 |---|---|---|---|---|---|---|
-| niri | — | **zenidan** | **zidan** | — | **zenidaten** | **zidaten** |
-| zuri | **nizun** | — | **zizun** | **genizun** | — | **zizuten** |
+| niri | – | **zenidan** | **zidan** | – | **zenidaten** | **zidaten** |
+| zuri | **nizun** | – | **zizun** | **genizun** | – | **zizuten** |
 | hari | **nion** | **zenion** | **zion** | **genion** | **zenioten** | **zioten** |
-| guri | — | **zenigun** | **zigun** | — | **zeniguten** | **ziguten** |
-| zuei | **nizuen** | — | **zizuen** | **genizuen** | — | **zizueten** |
+| guri | – | **zenigun** | **zigun** | – | **zeniguten** | **ziguten** |
+| zuei | **nizuen** | – | **zizuen** | **genizuen** | – | **zizueten** |
 | haiei | **nien** | **zenien** | **zien** | **genien** | **zenieten** | **zieten** |
 
 > Die vier Felder, die du auf A2-Niveau am häufigsten verwenden wirst: **nion (ich es ihm/ihr), zion (er/sie es ihm/ihr), nizun (ich es dir), zidan (er/sie es mir)**. Von diesen ausgehend werden die anderen gebildet.
@@ -129,7 +129,7 @@ Vergleiche Präsens und Vergangenheit:
 | zidan | **zizkidan** | er/sie es mir / er/sie sie mir |
 | genion | **genizkion** | wir es ihm/ihr / wir sie ihm/ihr |
 
-> *Aitak liburu bi **eman zizkidan** atzo.* — Mein Vater gab mir gestern zwei Bücher.
+> *Aitak liburu bi **eman zizkidan** atzo.* – Mein Vater gab mir gestern zwei Bücher.
 
 ## Beispiele im Kontext
 
@@ -146,12 +146,12 @@ Vergleiche Präsens und Vergangenheit:
 
 Einige alltägliche Verben stehen fast immer im NOR-NORI-NORK:
 
-- *Esan zion* — er/sie sagte es ihm/ihr
-- *Eman zidan* — er/sie gab es mir
-- *Galdetu zion* — er/sie fragte ihn/sie
-- *Erantzun nion* — ich antwortete ihm/ihr
-- *Ekarri ziguten* — sie brachten es uns
-- *Erosi nion* — ich kaufte es ihm/ihr
+- *Esan zion* – er/sie sagte es ihm/ihr
+- *Eman zidan* – er/sie gab es mir
+- *Galdetu zion* – er/sie fragte ihn/sie
+- *Erantzun nion* – ich antwortete ihm/ihr
+- *Ekarri ziguten* – sie brachten es uns
+- *Erosi nion* – ich kaufte es ihm/ihr
 
 ## Mini-Erzählung
 

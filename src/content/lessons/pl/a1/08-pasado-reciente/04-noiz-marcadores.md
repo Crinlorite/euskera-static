@@ -5,7 +5,7 @@ code: 04-noiz-marcadores
 unit: 08-pasado-reciente
 level: a1
 order: 4
-title: Kiedy? Znaczniki czasu (gaur, atzo, gaur goizean)
+title: 'Kiedy? Określenia czasu (gaur, atzo, gaur goizean)'
 estimatedMinutes: 10
 covers:
 - recent-past-time-markers
@@ -52,24 +52,24 @@ exercises:
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
-  - eu: gaur
-    es: dzisiaj
-  - eu: atzo
-    es: wczoraj
-  - eu: bihar
-    es: jutro
-  - eu: etzi
-    es: pojutrze
-  - eu: gaur goizean
-    es: dziś rano
-  - eu: gaur arratsaldean
-    es: dziś po południu
-  - eu: atzo gauean
-    es: wczoraj wieczorem
-  - eu: orain
-    es: teraz
-  - eu: lehen
-    es: wcześniej
+  - eu: "gaur"
+    es: "dzisiaj"
+  - eu: "atzo"
+    es: "wczoraj"
+  - eu: "bihar"
+    es: "jutro"
+  - eu: "etzi"
+    es: "pojutrze"
+  - eu: "gaur goizean"
+    es: "dziś rano"
+  - eu: "gaur arratsaldean"
+    es: "dziś po południu"
+  - eu: "atzo gauean"
+    es: "wczoraj w nocy"
+  - eu: "orain"
+    es: "teraz"
+  - eu: "lehen"
+    es: "wcześniej"
 - id: ex-04-nm-fc
   type: flashcards
   cards:

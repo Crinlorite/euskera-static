@@ -5,7 +5,7 @@ code: 02-udaletxean
 unit: 08-eguneroko-gestioak
 level: a2
 order: 2
-title: Udaletxean — papièra e rendètz-vos
+title: 'Udaletxean — paperèra e rendètz-vos'
 estimatedMinutes: 12
 covers:
 - a2-town-hall
@@ -19,12 +19,12 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = eth padron; *errolda-agiria* = eth volant d''empadronament. Eth papièr mès demanat der ajuntament.'
+  explanation: '*Errolda* = eth padron; *errolda-agiria* = eth volant d''empadronament. Eth papèr mès demanat der ajuntament.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" vò díder que…'
   options:
-  - 'Pòdes anar sense rendètz-vos'
+  - 'Pòs anar sense rendètz-vos'
   - 'Cau demanar un rendètz-vos ena web'
   - 'Era web des rendètz-vos non foncione'
   - 'Te sonaràn entà dar-te rendètz-vos'
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Hitzordua* = eth rendètz-vos (hitz + ordu: "ora de paraula") + *eskatu* = demanar. Era frasa deth nòste temps.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: Quin document te demanaràn quasi segur en quinsevolh finestrèla?
+  prompt: 'Quin document te demanaràn quasi segur en quinsevolh hiestron?'
   options:
   - Aterkia
   - Bainujantzia
@@ -42,7 +42,7 @@ exercises:
   explanation: '*NANa* (nortasun-agiri nazionala) = eth DNI. Era rèsta ei entara maleta dera unitat anteriora 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
-  prompt: Vòi demanar un rendètz-vos = ___ eskatu nahi dut.
+  prompt: 'Voi demanar un rendètz-vos = ___ eskatu nahi dut.'
   answers:
   - hitzordua
   - hitzordu bat
@@ -51,60 +51,60 @@ exercises:
   - zita bat
   - ordua
   - txanda bat
-  explanation: '*Hitzordua eskatu* = demanar un rendètz-vos. Tanben ac sentiràs coma *txanda eskatu* (demanar torn).'
+  explanation: '*Hitzordua eskatu* = demanar un rendètz-vos. Tanben ac senteràs coma *txanda eskatu* (demanar torn).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank
-  prompt: Quini papièrs è de portar? = zer agiri ekarri behar ___?
+  prompt: 'Quini papèrs è de portar? = zer agiri ekarri behar ___?'
   answers:
   - ditut
   - dut
-  explanation: 'Plurau (agiriak = diuèrsi papièrs) → NOR-NORK plurau: behar **ditut**. Era papièra ei tostemp en plurau, per desgràcia.'
+  explanation: 'Plurau (agiriak = diuèrsi papèrs) → NOR-NORK plurau: behar **ditut**. Era paperèra ei tostemp en plurau, per desgràcia.'
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:
-  - eu: udaletxea
-    es: er ajuntament
-  - eu: errolda
-    es: eth padron
-  - eu: errolda-agiria
-    es: volant d'empadronament
-  - eu: NANa
-    es: eth DNI
-  - eu: agiria
-    es: eth document / certificat
-  - eu: hitzordua
-    es: eth rendètz-vos
-  - eu: txanda
-    es: eth torn
-  - eu: eskabidea
-    es: era sollicitud
-  - eu: bete
-    es: emplenar
-  - eu: epea
-    es: eth termini
-  - eu: leihatila
-    es: era finestrèla
-  - eu: fotokopia
-    es: era fotocòpia
-  - eu: gidabaimena
-    es: eth permés de condusir
-  - eu: doan
-    es: de franc
+  - eu: "udaletxea"
+    es: "er ajuntament"
+  - eu: "errolda"
+    es: "eth padron"
+  - eu: "errolda-agiria"
+    es: "volant d'empadronament"
+  - eu: "NANa"
+    es: "eth DNI"
+  - eu: "agiria"
+    es: "eth document / certificat"
+  - eu: "hitzordua"
+    es: "eth rendètz-vos"
+  - eu: "txanda"
+    es: "eth torn"
+  - eu: "eskabidea"
+    es: "era sollicitud"
+  - eu: "bete"
+    es: "reamplir"
+  - eu: "epea"
+    es: "eth termini"
+  - eu: "leihatila"
+    es: "eth hiestron"
+  - eu: "fotokopia"
+    es: "era fotocòpia"
+  - eu: "gidabaimena"
+    es: "eth permís de condusir"
+  - eu: "doan"
+    es: "de franc"
 - id: ex-a2-ge2-mp
   type: match-pairs
   pairs:
-  - eu: Hitzordua eskatu
-    es: Demanar encontre
-  - eu: Eskabidea bete
-    es: Emplenar era sollicitud
-  - eu: NANaren fotokopia
-    es: Fotocòpia deth DNI
-  - eu: Zein leihatilatan?
-    es: En quina finestrèla?
-  - eu: Epea bukatu da
-    es: Eth termini a acabat
-  - eu: Doan da
-    es: Ei de franc
+  - eu: "Hitzordua eskatu"
+    es: "Demanar rendètz-vos"
+  - eu: "Eskabidea bete"
+    es: "Reamplir era sollicitud"
+  - eu: "NANaren fotokopia"
+    es: "Fotocòpia deth DNI"
+  - eu: "Zein leihatilatan?"
+    es: "En quin hiestron?"
+  - eu: "Epea bukatu da"
+    es: "Eth termini a acabat"
+  - eu: "Doan da"
+    es: "Ei de franc"
 ---
 
 Eth patron finau dera vida adulta: **era paperèra**. Respira: damb dètz paraules ben triades (*agiria, hitzordua, bete, epea…*) suberviues a quinsevolh hiestron — en basc, ath delà, damb un arridolet deth foncionari de regal.

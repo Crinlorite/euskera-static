@@ -20,7 +20,7 @@ exercises:
   - عافاك
   - شكرا
   answer: 0
-  explanation: '"Kaixo" هي التحية اللي كتستعمل بزاف فالباسكية، بحال "السلام" أو "salut".'
+  explanation: '"Kaixo" هي التحية اللي كتستعمل بزاف فالباسكية، بحال "السلام".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: الليل وتلاقيتي مع صاحبك. كيفاش غادي تسلم عليه؟
@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: السلام
-  - eu: Hepa / Aupa
-    es: سلام! (عادي بين الصحاب)
-  - eu: Egun on
-    es: صباح الخير
-  - eu: Eguerdi on
-    es: نهارك مبروك (وقت الغدا)
-  - eu: Arratsalde on
-    es: مسا الخير
-  - eu: Gabon
-    es: تصبح على خير
-  - eu: Aspaldiko
-    es: شحال هادي!
-  - eu: Agur
-    es: بسلامة
-  - eu: Gero arte
-    es: نتشاوفو من بعد
-  - eu: Bihar arte
-    es: حتى لغدا
-  - eu: Ondo ibili
-    es: الله يعاون
-  - eu: Eskerrik asko
-    es: شكرا بزاف
-  - eu: Ez horregatik
-    es: بلا جميل
+  - eu: "Kaixo"
+    es: "السلام"
+  - eu: "Hepa / Aupa"
+    es: "سلام! (عادي بين الصحاب)"
+  - eu: "Egun on"
+    es: "صباح الخير"
+  - eu: "Eguerdi on"
+    es: "نهارك مبروك (وقت الغدا)"
+  - eu: "Arratsalde on"
+    es: "مسا الخير"
+  - eu: "Gabon"
+    es: "مسا الخير / تصبح على خير"
+  - eu: "Aspaldiko"
+    es: "شحال هادي!"
+  - eu: "Agur"
+    es: "بسلامة"
+  - eu: "Gero arte"
+    es: "نتشاوفو من بعد"
+  - eu: "Bihar arte"
+    es: "حتى لغدا"
+  - eu: "Ondo ibili"
+    es: "الله يعاون"
+  - eu: "Eskerrik asko"
+    es: "شكرا بزاف"
+  - eu: "Ez horregatik"
+    es: "بلا جميل"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: السلام
-  - eu: Agur
-    es: بسلامة
-  - eu: Egun on
-    es: صباح الخير
-  - eu: Gabon
-    es: تصبح على خير
-  - eu: Gero arte
-    es: نتشاوفو من بعد
-  - eu: Eskerrik asko
-    es: شكرا بزاف
+  - eu: "Kaixo"
+    es: "السلام"
+  - eu: "Agur"
+    es: "بسلامة"
+  - eu: "Egun on"
+    es: "صباح الخير"
+  - eu: "Gabon"
+    es: "مسا الخير / تصبح على خير"
+  - eu: "Gero arte"
+    es: "نتشاوفو من بعد"
+  - eu: "Eskerrik asko"
+    es: "شكرا بزاف"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'مسا الخير = Arratsalde ___.'

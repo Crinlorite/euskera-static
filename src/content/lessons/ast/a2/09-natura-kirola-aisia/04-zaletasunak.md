@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Irakurtzea gustatzen zait" quier dicir…'
   options:
-  - Quiero lleer agora
-  - Préstame lleer
-  - Sé lleer
-  - Toi lleyendo
+  - 'Quiero lleer agora'
+  - 'Préstame lleer'
+  - 'Sé lleer'
+  - 'Toi lleendo'
   answer: 1
   explanation: 'El verbu en *-tzea* conviértese en "cosa": irakur**tzea** = el lleer → préstame LLEER. La pieza clave de la lleición.'
 - id: ex-a2-na4-mc2
@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:
-  - eu: Irakurtzea gustatzen zait
-    es: Préstame lleer
-  - eu: Abestea gustatzen zaio
-    es: Gústa-y cantar
-  - eu: Bidaiatzea gustatzen zaigu
-    es: Gústanos viaxar
-  - eu: Margotzen dakit
-    es: Sé pintar
-  - eu: Dantzatzera noa
-    es: Voi baillar
-  - eu: Kozinatzen ari naiz
-    es: Toi cocinando
+  - eu: "Irakurtzea gustatzen zait"
+    es: "Préstame lleer"
+  - eu: "Abestea gustatzen zaio"
+    es: "Présta-y cantar"
+  - eu: "Bidaiatzea gustatzen zaigu"
+    es: "Préstanos viaxar"
+  - eu: "Margotzen dakit"
+    es: "Sé pintar"
+  - eu: "Dantzatzera noa"
+    es: "Voi baillar"
+  - eu: "Kozinatzen ari naiz"
+    es: "Toi cocinando"
 ---
 
 ¿Qué faes cuando nun faes nada? Esta lleición va d'**aficiones** — y de la pieza de gramática que les gobierna: el verbu convertíu en sustantivu con **-tzea** (*irakurtzea* = "el lleer").

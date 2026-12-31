@@ -40,7 +40,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"Nu am rest\" = Ez ___ kanbiorik."
   answers: ["daukat", "dut"]
-  explanation: "*Daukat* — „am” (de la *eduki*); merge și *dut*. Cu negație + obiect nedefinit → *kanbio**rik***."
+  explanation: '*Daukat* — „am” (de la *eduki*); merge și *dut*. Cu negație + complement nedefinit → *kanbio**rik***.'
 - id: ex-kont-fc
   type: flashcards
   cards:

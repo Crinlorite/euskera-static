@@ -5,14 +5,14 @@ code: 05-aisialdia
 unit: 09-natura-kirola-aisia
 level: a2
 order: 5
-title: Aisialdia — Konzerte, Museen und der Plan fürs Wochenende
+title: Aisialdia – Konzerte, Museen und der Plan fürs Wochenende
 estimatedMinutes: 13
 covers:
 - a2-weekend-leisure
 exercises:
 - id: ex-a2-na5-mc1
   type: multiple-choice
-  prompt: '"Sarrerak agortu dira" — schlechte Nachrichten: …'
+  prompt: '„Sarrerak agortu dira“ – schlechte Nachrichten: …'
   options:
   - Das Konzert beginnt spät
   - Die Eintrittskarten sind ausverkauft
@@ -22,14 +22,14 @@ exercises:
   explanation: '*Agortu* = ausverkauft sein: sarrerak agortu dira = die Eintrittskarten sind ausverkauft. Das Drama eines jeden Fans.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '"Museoa doan da astearteetan" bedeutet, dass dienstags…'
+  prompt: '„Museoa doan da astearteetan“ bedeutet, dass dienstags…'
   options:
   - Das Museum schließt
   - Das Museum öffnet nachmittags
   - Der Eintritt ist kostenlos
   - Es gibt eine Führung
   answer: 2
-  explanation: '*Doan* = gratis. Merke dir die *doan*-Tage der Museen — ein Profi-Tipp für den Kulturkalender.'
+  explanation: '*Doan* = gratis. Merke dir die *doan*-Tage der Museen – ein Profi-Tipp für den Kulturkalender.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
   prompt: Ich habe zwei Eintrittskarten für das Konzert gekauft = kontzerturako bi ___ erosi ditut.
@@ -39,7 +39,7 @@ exercises:
   - sarrera-txartel
   - sarrera txartel
   - tiket
-  explanation: '*Sarrera* = die Eintrittskarte (auch der physische "Eingang" eines Ortes). Kontzertu**rako** = für das Konzert (Destinativ).'
+  explanation: '*Sarrera* = die Eintrittskarte (auch der physische „Eingang“ eines Ortes). Kontzertu**rako** = für das Konzert (Destinativ).'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "Um wie viel Uhr beginnt die Vorstellung? = zer ordutan ___ da emanaldia?"
@@ -93,7 +93,7 @@ exercises:
     es: umeekin arratsaldea pasatzeko
 ---
 
-Abschluss der Einheit: **städtische Freizeit** — Konzerte, Theater, Museen und Märkte. Hier kommt alles zusammen: die Pläne (Einheit 06), das Verabreden (Einheit 06), die Vorlieben (vorherige Lektion) und das Geld für die Eintrittskarten (A1). A2 fängt an, sich wie das echte Leben anzufühlen.
+Abschluss der Einheit: **städtische Freizeit** – Konzerte, Theater, Museen und Märkte. Hier kommt alles zusammen: die Pläne (Einheit 06), das Verabreden (Einheit 06), die Vorlieben (vorherige Lektion) und das Geld für die Eintrittskarten (A1). A2 fängt an, sich wie das echte Leben anzufühlen.
 
 ## Das Menü fürs Wochenende
 
@@ -120,17 +120,17 @@ Abschluss der Einheit: **städtische Freizeit** — Konzerte, Theater, Museen un
 | Die Vorstellung / die Vorführung | *emanaldia* |
 | Die Schlange | *ilara* |
 
-> *Kontzerturako **sarrerak erosi ditut** — azkenak! Ia **agortuta zeuden**.* — Ich habe die Karten für das Konzert gekauft — die letzten! Sie waren fast ausverkauft.
+> *Kontzerturako **sarrerak erosi ditut** – azkenak! Ia **agortuta zeuden**.* – Ich habe die Karten für das Konzert gekauft – die letzten! Sie waren fast ausverkauft.
 >
-> *Museoa **doan da** asteazken arratsaldeetan.* — Das Museum ist mittwochnachmittags kostenlos.
+> *Museoa **doan da** asteazken arratsaldeetan.* – Das Museum ist mittwochnachmittags kostenlos.
 >
-> ***Zer ordutan hasten da** emanaldia?* — Um wie viel Uhr beginnt die Vorstellung?
+> ***Zer ordutan hasten da** emanaldia?* – Um wie viel Uhr beginnt die Vorstellung?
 
 ## Einen Plan vorschlagen (alles zusammen)
 
 > *— Aizu, **zer egingo dugu** larunbatean?*
 >
-> *— Bi plan ditut: goizean **azokara** joan — bertako gazta erosi nahi dut — eta arratsaldean **erakusketa berria** ikusi Artiumen.*
+> *— Bi plan ditut: goizean **azokara** joan – bertako gazta erosi nahi dut – eta arratsaldean **erakusketa berria** ikusi Artiumen.*
 >
 > *— **Ondo iruditzen zait** goizekoa… baina arratsalderako beste ideia bat: **kontzertua** dago gaztetxean, **doan**!*
 >
@@ -140,10 +140,10 @@ Abschluss der Einheit: **städtische Freizeit** — Konzerte, Theater, Museen un
 
 ## Erzählen, wie es war (Vergangenheit + Meinung)
 
-> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* — Das Konzert war unglaublich: zweieinhalb Stunden, die Leute haben von Anfang an getanzt. Eine tolle Atmosphäre.
+> *Kontzertua **izugarria izan zen**: bi ordu eta erdi, jendea **dantzan** hasieratik. **Giro ederra**.* – Das Konzert war unglaublich: zweieinhalb Stunden, die Leute haben von Anfang an getanzt. Eine tolle Atmosphäre.
 >
-> *Antzezlana **polita zen**, baina **luzeegia** — hiru ordu!* — Das Stück war schön, aber zu lang: drei Stunden! (Das Suffix *-egi*, immer zur Stelle.)
+> *Antzezlana **polita zen**, baina **luzeegia** – hiru ordu!* – Das Stück war schön, aber zu lang: drei Stunden! (Das Suffix *-egi*, immer zur Stelle.)
 >
-> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* — Auf dem Markt haben wir Käse, Brot und Apfelwein gekauft. Es hat sich gelohnt.
+> *Azokan **gazta, ogia eta sagardoa** erosi genituen. **Merezi izan zuen**.* – Auf dem Markt haben wir Käse, Brot und Apfelwein gekauft. Es hat sich gelohnt.
 
-> **Hinweis:** Die baskische Kulturszene hat ihre eigenen Wörter: *gaztetxea* (das selbstverwaltete Jugendzentrum für günstige Konzerte), *bertso-saioa* (eine Session von *bertsolaris*), *herriko jaiak*… Und der größte *Azoka* von allen: **Durangoko Azoka**, die baskische Buch- und Plattenmesse im Dezember — die jährliche Pilgerreise für lesebegeisterte Basken.
+> **Hinweis:** Die baskische Kulturszene hat ihre eigenen Wörter: *gaztetxea* (das selbstverwaltete Jugendzentrum für günstige Konzerte), *bertso-saioa* (eine Session von *bertsolaris*), *herriko jaiak*… Und der größte *Azoka* von allen: **Durangoko Azoka**, die baskische Buch- und Plattenmesse im Dezember – die jährliche Pilgerreise für lesebegeisterte Basken.

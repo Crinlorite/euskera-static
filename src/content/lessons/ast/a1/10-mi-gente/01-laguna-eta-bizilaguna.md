@@ -13,12 +13,18 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "amigu/a" }
-    - { eu: "bizilaguna", es: "vecín/ina" }
-    - { eu: "ikaskidea", es: "compañeru/a de clase" }
-    - { eu: "lankidea", es: "compañeru/a de trabayu" }
-    - { eu: "ezaguna", es: "conocíu/ida" }
-    - { eu: "kuadrilla", es: "cuadrila / grupu d'amigos" }
+  - eu: "laguna"
+    es: "amigu/a"
+  - eu: "bizilaguna"
+    es: "vecín/ina"
+  - eu: "ikaskidea"
+    es: "compañeru/a de clase"
+  - eu: "lankidea"
+    es: "compañeru/a de trabayu"
+  - eu: "ezaguna"
+    es: "conocíu/ida"
+  - eu: "kuadrilla"
+    es: "cuadriella / grupu d'amigos"
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: ¿Quién ye'l to "bizilaguna"?
@@ -41,26 +47,40 @@ exercises:
   explanation: '"Lan" (trabayu) + "kide" (miembru/compañeru) = "compañeru de trabayu".'
 - id: ex-10-01-fb1
   type: fill-in-blank
-  prompt: "La mio cuadrila = nire ___."
+  prompt: 'La mio cuadriella = nire ___.'
   answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
   explanation: "\"Kuadrilla\" ye un préstamu del castellán \"cuadrilla\", y n'Euskal Herria ye central na vida social."
 - id: ex-10-01-fc
   type: flashcards
   cards:
-    - { eu: "laguna", es: "amigu/a" }
-    - { eu: "lagun mina", es: "amigu/a íntimu/a" }
-    - { eu: "bizilaguna", es: "vecín/a" }
-    - { eu: "auzokidea", es: "vecín/a (del barriu)" }
-    - { eu: "auzoa", es: "barriu" }
-    - { eu: "ikaskidea", es: "compañeru/a de clase" }
-    - { eu: "lankidea", es: "compañeru/a de trabayu" }
-    - { eu: "ezaguna", es: "conocíu/a" }
-    - { eu: "ezezaguna", es: "desconocíu/a" }
-    - { eu: "kuadrilla", es: "cuadrila" }
-    - { eu: "kuadrillakide", es: "miembru de la cuadrila" }
-    - { eu: "bikotekidea", es: "pareya" }
-    - { eu: "nire ondoko bizilaguna", es: "el mio vecín/a de la vera" }
-    - { eu: "gazteen kuadrilla", es: "la cuadrila de los mozos" }
+  - eu: "laguna"
+    es: "amigu/a"
+  - eu: "lagun mina"
+    es: "amigu/a íntimu/a"
+  - eu: "bizilaguna"
+    es: "vecín/a"
+  - eu: "auzokidea"
+    es: "vecín/a (del barriu)"
+  - eu: "auzoa"
+    es: "barriu"
+  - eu: "ikaskidea"
+    es: "compañeru/a de clase"
+  - eu: "lankidea"
+    es: "compañeru/a de trabayu"
+  - eu: "ezaguna"
+    es: "conocíu/a"
+  - eu: "ezezaguna"
+    es: "desconocíu/a"
+  - eu: "kuadrilla"
+    es: "cuadriella"
+  - eu: "kuadrillakide"
+    es: "miembru de la cuadriella"
+  - eu: "bikotekidea"
+    es: "pareya"
+  - eu: "nire ondoko bizilaguna"
+    es: "el mio vecín/a de la vera"
+  - eu: "gazteen kuadrilla"
+    es: "la cuadriella de los mozos"
 ---
 
 Nesta unidá centrámonos na xente que te rodea: los **bizilagunak** (vecinos), los **lagunak** (amigos), los del trabayu y los de clase. L'eusquera tien pallabres precises pa estremar estos tipos de rellación, y munches comparten el sufixu **`-kide`** ("compañeru/miembru").

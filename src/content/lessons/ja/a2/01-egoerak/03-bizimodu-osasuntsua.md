@@ -21,7 +21,7 @@ exercises:
     - "私たちは走らなければならない"
     - "私たちは休まなければならない"
   answer: 0
-  explanation: "*Birziklatu* = リサイクルする。*Behar dugu* = 私たちは～しなければならない。"
+  explanation: '*Birziklatu* = リサイクルする。*Behar dugu* = 私たちは〜しなければならない。'
 - id: ex-a2-eg3-mc2
   type: multiple-choice
   prompt: 「Kirola egiten dut astean hiru aldiz」の意味は…

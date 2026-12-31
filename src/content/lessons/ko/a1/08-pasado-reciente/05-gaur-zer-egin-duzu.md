@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: '"오늘 아침에 늦게 일어났어요"의 올바른 번역은 무엇인가요?'
+  prompt: '"오늘 아침에 늦게 잠에서 깼어요"의 올바른 번역은 무엇인가요?'
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
@@ -36,12 +36,12 @@ exercises:
   explanation: '바스크어에서는 타동사의 주어에 NORK 표지(-k)를 붙입니다: Mikel**ek** 신문을 읽었다.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "토스트와 커피로 아침을 먹었어요 = Tostadak eta kafea ___ ___ (빈칸 채우기: \"나\"에 해당하는 분사 + 조동사)."
+  prompt: '토스트와 커피로 아침을 먹었어요 (오늘) = Tostadak eta kafea ___ ___ (빈칸 채우기: "나"에 해당하는 분사 + 조동사).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "\"여러 가지를 먹다/마시다\"의 경우, *ukan*의 복수형 조동사인 *ditut*을 사용합니다: *hartu ditut*. *gosaldu ditut*도 됩니다."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'euskaltegi에 걸어갔어요 = Euskaltegira oinez ___ ___ (빈칸 채우기: 분사 + 조동사).'
+  prompt: 'euskaltegi에 걸어갔어요 (오늘) = Euskaltegira oinez ___ ___ (빈칸 채우기: 분사 + 조동사).'
   answers:
   - joan naiz
   explanation: 자동사 "Joan" + 1인칭 "naiz" = "joan naiz".

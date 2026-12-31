@@ -19,7 +19,7 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = l''anagrafe; *errolda-agiria* = l''attestazione di iscrizione all''anagrafe (senza firma). Il documento più richiesto in municipio.'
+  explanation: '*Errolda* = l''anagrafe; *errolda-agiria* = l''attestazione di iscrizione all''anagrafe. Il documento più richiesto in municipio.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa che…'
@@ -62,34 +62,34 @@ exercises:
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:
-  - eu: udaletxea
-    es: il municipio
-  - eu: errolda
-    es: l'anagrafe
-  - eu: errolda-agiria
-    es: attestazione di iscrizione all'anagrafe (senza firma)
-  - eu: NANa
-    es: la carta d'identità
-  - eu: agiria
-    es: il documento / certificato
-  - eu: hitzordua
-    es: l'appuntamento
-  - eu: txanda
-    es: il turno
-  - eu: eskabidea
-    es: la richiesta / il modulo
-  - eu: bete
-    es: compilare
-  - eu: epea
-    es: il termine / la scadenza
-  - eu: leihatila
-    es: lo sportello
-  - eu: fotokopia
-    es: la fotocopia
-  - eu: gidabaimena
-    es: la patente di guida
-  - eu: doan
-    es: gratis
+  - eu: "udaletxea"
+    es: "il municipio"
+  - eu: "errolda"
+    es: "l'anagrafe"
+  - eu: "errolda-agiria"
+    es: "attestazione di iscrizione all'anagrafe"
+  - eu: "NANa"
+    es: "la carta d'identità"
+  - eu: "agiria"
+    es: "il documento / certificato"
+  - eu: "hitzordua"
+    es: "l'appuntamento"
+  - eu: "txanda"
+    es: "il turno"
+  - eu: "eskabidea"
+    es: "la richiesta / il modulo"
+  - eu: "bete"
+    es: "compilare"
+  - eu: "epea"
+    es: "il termine / la scadenza"
+  - eu: "leihatila"
+    es: "lo sportello"
+  - eu: "fotokopia"
+    es: "la fotocopia"
+  - eu: "gidabaimena"
+    es: "la patente di guida"
+  - eu: "doan"
+    es: "gratis"
 - id: ex-a2-ge2-mp
   type: match-pairs
   pairs:

@@ -52,30 +52,30 @@ exercises:
 - id: ex-tab-fc
   type: flashcards
   cards:
-  - eu: mesedez
-    es: s'il vous plaît
-  - eu: eskerrik asko
-    es: merci beaucoup
-  - eu: ez horregatik
-    es: de rien
-  - eu: Zer nahi duzu?
-    es: Que veux-tu ?
-  - eu: Nahi duzu kafea?
-    es: Tu veux du café ?
-  - eu: Kafe bat mesedez
-    es: Un café, s'il vous plaît
-  - eu: Hartuko dut...
-    es: Je prendrai...
-  - eu: Niretzat...
-    es: Pour moi...
-  - eu: Beste bat mesedez
-    es: Un autre, s'il vous plaît
-  - eu: Aizu!
-    es: Eh ! (pour appeler le serveur)
-  - eu: ona dago
-    es: c'est bon
-  - eu: goxoa da
-    es: c'est délicieux/savoureux
+  - eu: "mesedez"
+    es: "s'il vous plaît"
+  - eu: "eskerrik asko"
+    es: "merci beaucoup"
+  - eu: "ez horregatik"
+    es: "de rien"
+  - eu: "Zer nahi duzu?"
+    es: "Que voulez-vous ?"
+  - eu: "Nahi duzu kafea?"
+    es: "Tu veux du café ?"
+  - eu: "Kafe bat mesedez"
+    es: "Un café, s'il vous plaît"
+  - eu: "Hartuko dut..."
+    es: "Je prendrai..."
+  - eu: "Niretzat..."
+    es: "Pour moi..."
+  - eu: "Beste bat mesedez"
+    es: "Un autre, s'il vous plaît"
+  - eu: "Aizu!"
+    es: "Eh ! (pour appeler le serveur)"
+  - eu: "ona dago"
+    es: "c'est bon"
+  - eu: "goxoa da"
+    es: "c'est délicieux/savoureux"
 - id: ex-tab-mp
   type: match-pairs
   pairs:

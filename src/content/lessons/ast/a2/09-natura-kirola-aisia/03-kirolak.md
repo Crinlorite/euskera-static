@@ -74,18 +74,18 @@ exercises:
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:
-  - eu: frontoia
-    es: pilota
-  - eu: igerilekua
-    es: igeriketa
-  - eu: itsasoa
-    es: arrauna (traineras)
-  - eu: errepidea
-    es: txirrindularitza
-  - eu: zelaia
-    es: futbola
-  - eu: mendia
-    es: mendi-ibilia
+  - eu: "frontoia"
+    es: "pilota"
+  - eu: "igerilekua"
+    es: "igeriketa"
+  - eu: "itsasoa"
+    es: "arrauna (traineres)"
+  - eu: "errepidea"
+    es: "txirrindularitza"
+  - eu: "zelaia"
+    es: "futbola"
+  - eu: "mendia"
+    es: "mendi-ibilia"
 ---
 
 Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Euskal Herria eso inclúi deportes que nun verás en nengún otru sitiu del mundu.

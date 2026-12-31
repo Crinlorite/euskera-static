@@ -23,7 +23,7 @@ exercises:
   explanation: '*alaia* signifie "joyeux". C''est l''un des adjectifs de caractère les plus courants.'
 - id: ex-iza-mc2
   type: multiple-choice
-  prompt: Vous voulez dire "Mon père est travailleur". Quelle est la forme correcte ?
+  prompt: 'Tu veux dire "Mon père est travailleur". Quelle est la forme correcte ?'
   options:
   - Nire aita lan da
   - Nire aita langilea da

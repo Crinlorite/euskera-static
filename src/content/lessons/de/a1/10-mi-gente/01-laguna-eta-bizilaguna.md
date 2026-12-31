@@ -21,29 +21,29 @@ exercises:
     - { eu: "kuadrilla", es: "Clique / Freundesgruppe" }
 - id: ex-10-01-mc1
   type: multiple-choice
-  prompt: Wer ist dein "bizilaguna"?
+  prompt: 'Wer ist dein „bizilaguna“?'
   options:
   - Dein Bruder
   - Dein Chef
   - Dein Nachbar
   - Dein Lehrer
   answer: 2
-  explanation: '"Bizi" (leben) + "laguna" (Gefährte/Gefährtin) = "Wohngenosse/Wohngenossin" → Nachbar/in (aus deinem Hauseingang oder Viertel).'
+  explanation: '„Bizi“ (leben) + „laguna“ (Gefährte/Gefährtin) = „Wohngenosse/Wohngenossin“ → Nachbar/in (aus deinem Hauseingang oder Viertel).'
 - id: ex-10-01-mc2
   type: multiple-choice
-  prompt: '"Lankidea" setzt sich zusammen aus…'
+  prompt: '„Lankidea“ setzt sich zusammen aus…'
   options:
   - lan (Arbeit) + kide (Kollege)
   - lan (Arbeit) + idea (Idee)
   - la + nike (Glück)
   - lan (viel) + kide (Familienmitglied)
   answer: 0
-  explanation: '"Lan" (Arbeit) + "kide" (Mitglied/Kollege) = "Arbeitskollege".'
+  explanation: '„Lan“ (Arbeit) + „kide“ (Mitglied/Kollege) = „Arbeitskollege“.'
 - id: ex-10-01-fb1
   type: fill-in-blank
   prompt: "Meine Clique = nire ___."
   answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
-  explanation: "\"Kuadrilla\" ist ein Lehnwort aus dem Spanischen \"cuadrilla\" und ist im Baskenland von zentraler Bedeutung für das soziale Leben."
+  explanation: '„Kuadrilla“ ist ein Lehnwort aus dem Spanischen „cuadrilla“ und ist im Baskenland von zentraler Bedeutung für das soziale Leben.'
 - id: ex-10-01-fc
   type: flashcards
   cards:
@@ -99,11 +99,11 @@ Beide werden als „Nachbar“ übersetzt, aber es gibt eine Nuance:
 
 In der Alltagssprache werden sie vermischt, aber in formellen Kontexten (Hausversammlungen, Aushänge im Eingangsbereich) erscheint normalerweise **bizilaguna**.
 
-## Kuadrilla — mehr als nur eine Gruppe von Freunden
+## Kuadrilla – mehr als nur eine Gruppe von Freunden
 
 Die **kuadrilla** ist eine soziale Institution, die sehr typisch für das Baskenland ist: eine geschlossene Gruppe von Freunden, die sich normalerweise in der Jugend bildet und jahrzehntelang bestehen bleibt.
 
-- **Nire kuadrillarekin afaltzera noa.** — Ich gehe mit meiner Clique zum Abendessen.
-- **Bera nire kuadrillakidea da.** — Er/Sie ist aus meiner Clique.
+- **Nire kuadrillarekin afaltzera noa.** – Ich gehe mit meiner Clique zum Abendessen.
+- **Bera nire kuadrillakidea da.** – Er/Sie ist aus meiner Clique.
 
 > **Kultureller Hinweis:** Der Unterschied zwischen „Freunden“ und „kuadrilla“ besteht darin, dass sich die Clique **regelmäßig** trifft (jede Woche), eigene Rituale hat (das Sonntagsessen, die Dorffeste, die Runde durch bestimmte Bars) und oft vererbt wird: Söhne und Töchter lernen sich kennen und bilden ihre eigene Clique in Anlehnung an die ihrer Eltern.

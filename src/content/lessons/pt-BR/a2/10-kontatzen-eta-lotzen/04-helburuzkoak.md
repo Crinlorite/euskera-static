@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — para que e a que
+title: 'Helburuzkoak — para quê e a quê'
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses

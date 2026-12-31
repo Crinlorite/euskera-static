@@ -36,24 +36,24 @@ exercises:
 - id: ex-fe-fc
   type: flashcards
   cards:
-  - eu: osaba
-    es: oncle
-  - eu: izeba
-    es: tia
-  - eu: lehengusu
-    es: cosin
-  - eu: lehengusina
-    es: cosia
-  - eu: iloba
-    es: nebot, neboda
-  - eu: aitaginarreba
-    es: sògre
-  - eu: amaginarreba
-    es: sògra
-  - eu: koinatu
-    es: conhat
-  - eu: koinata
-    es: conhada
+  - eu: "osaba"
+    es: "oncle"
+  - eu: "izeba"
+    es: "tia"
+  - eu: "lehengusu"
+    es: "cosin"
+  - eu: "lehengusina"
+    es: "cosia"
+  - eu: "iloba"
+    es: "nebot, neboda"
+  - eu: "aitaginarreba"
+    es: "sògre"
+  - eu: "amaginarreba"
+    es: "sògra"
+  - eu: "koinatu"
+    es: "cunhat"
+  - eu: "koinata"
+    es: "cunhada"
 - id: ex-fe-fb1
   type: fill-in-blank
   prompt: '"Nire ___ Bilbon bizi da" = Eth mèn oncle viu en Bilbao. (Era paraula acabe en "-ba", coma "izeba".)'

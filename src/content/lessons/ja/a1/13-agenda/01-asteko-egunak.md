@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "「月曜日にスポーツセンターへ行きます」 = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "曜日に付く *-(e)an* は「～に」を意味します。*Astelehenean* は「月曜日に」です。"
+  explanation: '曜日に付く *-(e)an* は「〜に」を意味します。*Astelehenean* は「月曜日に」です。'
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: 「毎週月曜日」 = ___
@@ -47,7 +47,7 @@ exercises:
   - astelehen guzietan
   - astelehen oro
   - astelehen bakoitzean
-  explanation: 接尾辞 *-ero* は「毎週～」や「毎～」を意味します。*astelehenero* は「毎週月曜日」です。
+  explanation: '接尾辞 *-ero* は「毎週〜」や「毎〜」を意味します。*astelehenero* は「毎週月曜日」です。'
 - id: ex-eg-fc
   type: flashcards
   cards:

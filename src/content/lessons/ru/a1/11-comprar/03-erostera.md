@@ -21,7 +21,7 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Дадите мне..., пожалуйста?". Вежливая и распространённая структура.'
+  explanation: '"Jarriko al didazu… mesedez?" = «Дадите мне..., пожалуйста?». Вежливая и распространённая структура.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" означает…'
@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hartuko dut* — будущее время от *hartu* (брать/взять). Используется для подтверждения покупки.'
 - id: ex-erostera-fb1
   type: fill-in-blank
-  prompt: 'Чтобы занять очередь: "Кто последний, пожалуйста?" → ___, mesedez?'
+  prompt: 'Чтобы занять очередь: «Кто последний, пожалуйста?» → ___, mesedez?'
   answers:
   - Azkena
   - azkena
@@ -48,7 +48,7 @@ exercises:
   explanation: '*Azkena, mesedez?* — это универсальная формула, чтобы спросить, кто последний в очереди.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Продавец: "Что-нибудь ещё?" на баскском = "___?"'
+  prompt: 'Продавец: «Что-нибудь ещё?» на баскском = "___?"'
   answers:
   - Besterik
   - besterik
@@ -70,7 +70,7 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* или *Besterik nahi duzu?* — "что-нибудь ещё?" / "хотите что-нибудь ещё?"'
+  explanation: '*Besterik?* или *Besterik nahi duzu?* — «что-нибудь ещё?» / «хотите что-нибудь ещё?»'
 - id: ex-erostera-fc
   type: flashcards
   cards:

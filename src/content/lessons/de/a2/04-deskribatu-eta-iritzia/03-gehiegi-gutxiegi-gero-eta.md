@@ -5,7 +5,7 @@ code: 03-gehiegi-gutxiegi-gero-eta
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 3
-title: Gehiegi, gutxiegi, gero eta — zu viel, zu wenig und progressiv
+title: Gehiegi, gutxiegi, gero eta – zu viel, zu wenig und progressiv
 estimatedMinutes: 12
 covers:
 - a2-comp-excess
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-de3-mc1
   type: multiple-choice
-  prompt: '"Gehiegi jan dut" bedeutet…'
+  prompt: '„Gehiegi jan dut“ bedeutet…'
   options:
   - Ich habe viel gegessen
   - Ich habe wenig gegessen
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Gehiegi* = „zu viel“ (übermäßige Menge). Anders als *asko* (viel).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
-  prompt: '"Gero eta hotzago" bedeutet…'
+  prompt: '„Gero eta hotzago“ bedeutet…'
   options:
   - Ziemlich kalt
   - So kalt wie gestern
@@ -81,7 +81,7 @@ Diese Lektion vervollständigt die Vergleiche mit zwei weiteren Elementen:
 
 Plus einige nützliche Modifikatoren zur Nuancierung (*pixka bat, askoz, dezente*).
 
-## Das Suffix -**egi** — „zu“
+## Das Suffix -**egi** – „zu“
 
 Um auszudrücken, dass etwas **übermäßig** ist, fügst du **-egi** an das Adjektiv an (*handiegi da* = *handiegia da*; *beroegi dago*):
 
@@ -95,11 +95,11 @@ Um auszudrücken, dass etwas **übermäßig** ist, fügst du **-egi** an das Adj
 | *zaila* (schwierig) | *zail**egia*** |
 | *azkarra* (schnell) | *azkarr**egia*** |
 
-> *Alkandora hau **handiegia** da niretzat.* — Dieses Hemd ist zu groß für mich.
+> *Alkandora hau **handiegia** da niretzat.* – Dieses Hemd ist zu groß für mich.
 >
-> *Kafea **beroegi** dago.* — Der Kaffee ist zu heiß.
+> *Kafea **beroegi** dago.* – Der Kaffee ist zu heiß.
 >
-> *Ikastaroa **zailegia** zen guretzat.* — Der Kurs war zu schwierig für uns.
+> *Ikastaroa **zailegia** zen guretzat.* – Der Kurs war zu schwierig für uns.
 
 ## *Gehiegi* und *gutxiegi*
 
@@ -112,11 +112,11 @@ Als eigenständige Adverbien:
 | Zu viele Leute | *jende **gehiegi*** |
 | Zu wenig Wasser | *ur **gutxiegi*** |
 
-> *Gehiegi jan dut.* — Ich habe zu viel gegessen.
+> *Gehiegi jan dut.* – Ich habe zu viel gegessen.
 >
-> *Gutxiegi lo egiten duzu.* — Du schläfst (zu) wenig.
+> *Gutxiegi lo egiten duzu.* – Du schläfst (zu) wenig.
 >
-> *Hori **gehiegi** da niretzat.* — Das ist zu viel für mich.
+> *Hori **gehiegi** da niretzat.* – Das ist zu viel für mich.
 
 ## Der progressive Komparativ: *gero eta + -ago*
 
@@ -135,15 +135,15 @@ Für „**immer mehr X**“ oder „**immer weniger X**“ verwendet das Baskisc
 | Immer schneller | *Gero eta **azkarrago*** |
 | Immer langsamer | *Gero eta **polikiago*** |
 
-> *Bilbo gero eta handiagoa da.* — Bilbao wird immer größer.
+> *Bilbo gero eta handiagoa da.* – Bilbao wird immer größer.
 >
-> *Eguraldia gero eta okerrago dago.* — Das Wetter wird immer schlechter.
+> *Eguraldia gero eta okerrago dago.* – Das Wetter wird immer schlechter.
 >
-> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Die jungen Leute sprechen immer weniger Baskisch.
+> *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* – Die jungen Leute sprechen immer weniger Baskisch.
 
-> **Eselsbrücke:** *gero eta* wörtlich „später und“ — die Idee ist „später, und später, und dann noch mehr...“. Es ist die baskische Art, eine Steigerung auszudrücken.
+> **Eselsbrücke:** *gero eta* wörtlich „später und“ – die Idee ist „später, und später, und dann noch mehr...“. Es ist die baskische Art, eine Steigerung auszudrücken.
 
-## *Hain* — „so“ (mit oder ohne Verneinung)
+## *Hain* – „so“ (mit oder ohne Verneinung)
 
 | Deutsch | Baskisch |
 |---|---|
@@ -153,7 +153,7 @@ Für „**immer mehr X**“ oder „**immer weniger X**“ verwendet das Baskisc
 
 > Für „nicht so... wie...“ wird *bezain* verwendet (vorherige Lektion):
 >
-> *Ez da zuk uste duzun bezain ona.* — Es ist nicht so gut, wie du denkst.
+> *Ez da zuk uste duzun bezain ona.* – Es ist nicht so gut, wie du denkst.
 
 ## Mengenmodifikatoren
 
@@ -167,16 +167,16 @@ Um Vergleiche zu nuancieren:
 | Viel | *askoz* | *Askoz hobea* (viel besser) |
 | Sehr viel | *askoz ere* | *Askoz ere hobea* (noch viel besser) |
 
-> *Etxe hau zurea **baino askoz** handiagoa da.* — Dieses Haus ist viel größer als deins.
+> *Etxe hau zurea **baino askoz** handiagoa da.* – Dieses Haus ist viel größer als deins.
 >
-> *Pixka bat goizago etorriko naiz.* — Ich werde ein bisschen früher kommen.
+> *Pixka bat goizago etorriko naiz.* – Ich werde ein bisschen früher kommen.
 
 ## *Hain... ezen* (gehobenes Register) / *hainbeste...*
 
 Über das strikte A2-Niveau hinaus ist es nützlich, Folgendes zu erkennen:
 
-- *Hain* + Adjektiv + *non/ezen* — so..., dass: *Hain pozik zegoen, non kantatzen hasi zen* (er war so glücklich, dass er anfing zu singen).
-- *Hainbeste* — so viel (betonte Menge): *Hainbeste lan dago!*
+- *Hain* + Adjektiv + *non/ezen* – so..., dass: *Hain pozik zegoen, non kantatzen hasi zen* (er war so glücklich, dass er anfing zu singen).
+- *Hainbeste* – so viel (betonte Menge): *Hainbeste lan dago!*
 
 ## Mini-Text
 

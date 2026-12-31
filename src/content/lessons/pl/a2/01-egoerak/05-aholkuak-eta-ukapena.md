@@ -21,7 +21,7 @@ exercises:
   - Paliłem/am
   - Palę
   answer: 0
-  explanation: 'Tryb rozkazujący przeczący tworzy się za pomocą *ez* + participium: *ez erre* = nie pal.'
+  explanation: 'Tryb rozkazujący przeczący tworzy się za pomocą *ez* + imiesłów: *ez erre* = nie pal.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" to…'
@@ -39,7 +39,7 @@ exercises:
   - ez
   - ez ezazu
   - ez dezazula
-  explanation: 'Prosty tryb rozkazujący przeczący to *ez* + participium: *ez jan*.'
+  explanation: 'Prosty tryb rozkazujący przeczący to *ez* + imiesłów: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Byłoby lepiej więcej chodzić = Hobe litzateke gehiago ___.

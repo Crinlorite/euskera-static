@@ -20,7 +20,7 @@ exercises:
   - واش جيتي؟
   - واش غادي تجي؟
   answer: 1
-  explanation: '*Zaitezke* هي الشكل ديال *zaitez* ف ahalera = "تقدر (لازم)". *Etor zaitezke* = واش تقدر تجي؟'
+  explanation: '*Zaitezke* هي الشكل ديال *zaitez* فـ ahalera = "تقدر (لازم)". *Etor zaitezke* = واش تقدر تجي؟'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
   prompt: "\"Ezin naiz joan\" هي…"

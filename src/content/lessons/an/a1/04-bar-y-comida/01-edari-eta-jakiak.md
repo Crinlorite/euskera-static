@@ -32,7 +32,7 @@ exercises:
   explanation: '*ura* (con articlo) u *ur* (sin él).'
 - id: ex-edj-fb1
   type: fill-in-blank
-  prompt: Sidra (tipica vasca) = ___.
+  prompt: 'Sidra (tipica basca) = ___.'
   answers:
   - sagardoa
   - sagardo

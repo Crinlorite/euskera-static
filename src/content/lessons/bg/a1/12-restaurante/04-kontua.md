@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kobratuko al didazu?" означава…'
   options:
-  - Колко струва?
-  - Може ли да платя?
-  - Имате ли дребни?
-  - Искаш ли още?
+  - 'Колко струва?'
+  - 'Може ли да платя?'
+  - 'Имате ли дребни?'
+  - 'Искате ли още?'
   answer: 1
   explanation: '*Kobratu* — таксувам; *al* — въпросителна частица; *didazu* — "(ти) на мен". Учтива форма.'
 - id: ex-kont-fb1
@@ -71,11 +71,16 @@ exercises:
 - id: ex-kont-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Петнайсет евро и двайсет цента' }
-  - { eu: 'Eskudirutan ordainduko dut', es: 'Ще платя в брой' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Ето ви рестото' }
-  - { eu: 'Zuri! Agur!', es: 'Аз ви благодаря! Довиждане!' }
-  - { eu: 'Hurrengora arte!', es: 'До следващия път!' }
+  - eu: "Hamabost euro eta hogei zentimo"
+    es: "Петнайсет евро и двайсет цента"
+  - eu: "Eskudirutan ordainduko dut"
+    es: "Ще платя в брой"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Ето Ви рестото"
+  - eu: "Zuri! Agur!"
+    es: "И аз на Вас! Довиждане!"
+  - eu: "Hurrengora arte!"
+    es: "До следващия път!"
 ---
 
 Краят на храненето има свой малък сценарий: искаш сметката, плащаш и се сбогуваш.

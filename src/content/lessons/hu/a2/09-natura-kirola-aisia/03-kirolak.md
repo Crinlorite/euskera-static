@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — sport, a frontontól a folyótorkolatig
+title: 'Kirolak — sport, a pelotapályától a folyótorkolatig'
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -22,14 +22,14 @@ exercises:
   explanation: '*Irabazi* = nyerni; örök riválisa a *galdu* = veszíteni. A döntetlen *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Melyik a fronton sportja?
+  prompt: 'Melyik a "frontoia" sportja?'
   options:
   - Igeriketa
   - Pilota
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: 'A *pilota* (baszk labda) a *frontoia*-ban játszott sport. A többi: úszás, kerékpározás és evezés.'
+  explanation: 'A *pilota* (baszk pelota) a *frontoia*-ban játszott sport. A többi: úszás, kerékpározás és evezés.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Hetente kétszer edzek = astean bitan ___ naiz."
@@ -43,34 +43,34 @@ exercises:
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
-  - eu: kirola
-    es: a sport
-  - eu: futbola
-    es: a foci
-  - eu: saskibaloia
-    es: a kosárlabda
-  - eu: igeriketa
-    es: az úszás
-  - eu: txirrindularitza
-    es: a kerékpározás
-  - eu: korrika egin
-    es: futni
-  - eu: pilota
-    es: a baszk labda (pilota)
-  - eu: arrauna
-    es: az evezés
-  - eu: mendi-ibilia
-    es: a túrázás
-  - eu: taldea
-    es: a csapat
-  - eu: partida
-    es: a meccs
-  - eu: irabazi
-    es: nyerni
-  - eu: galdu
-    es: veszíteni
-  - eu: entrenatu
-    es: edzeni
+  - eu: "kirola"
+    es: "a sport"
+  - eu: "futbola"
+    es: "a foci"
+  - eu: "saskibaloia"
+    es: "a kosárlabda"
+  - eu: "igeriketa"
+    es: "az úszás"
+  - eu: "txirrindularitza"
+    es: "a kerékpározás"
+  - eu: "korrika egin"
+    es: "futni"
+  - eu: "pilota"
+    es: "a baszk pelota (pilota)"
+  - eu: "arrauna"
+    es: "az evezés"
+  - eu: "mendi-ibilia"
+    es: "a túrázás"
+  - eu: "taldea"
+    es: "a csapat"
+  - eu: "partida"
+    es: "a meccs"
+  - eu: "irabazi"
+    es: "nyerni"
+  - eu: "galdu"
+    es: "veszíteni"
+  - eu: "entrenatu"
+    es: "edzeni"
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:

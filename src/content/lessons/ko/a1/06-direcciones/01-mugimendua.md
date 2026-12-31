@@ -14,20 +14,20 @@ exercises:
 - id: ex-mu-mp
   type: match-pairs
   pairs:
-  - eu: joan
-    es: 가다
-  - eu: etorri
-    es: 오다
-  - eu: ibili
-    es: 돌아다니다 / 움직이다
-  - eu: sartu
-    es: 들어가다
-  - eu: irten
-    es: 나가다
-  - eu: igo
-    es: 올라가다
-  - eu: jaitsi
-    es: 내려가다
+  - eu: "joan"
+    es: "가다"
+  - eu: "etorri"
+    es: "오다"
+  - eu: "ibili"
+    es: "다니다 / 돌아다니다"
+  - eu: "sartu"
+    es: "들어가다"
+  - eu: "irten"
+    es: "나가다"
+  - eu: "igo"
+    es: "올라가다"
+  - eu: "jaitsi"
+    es: "내려가다"
 - id: ex-mu-fb1
   type: fill-in-blank
   prompt: 나는 간다 = Ni ___.
@@ -53,7 +53,7 @@ exercises:
   - 어디에 있니?
   - 어디쯤 다니고 있니?
   answer: 1
-  explanation: '"Nora" = 어디에; "zoaz" = 가다 ("joan"의 "zu"에 대한 통합형).'
+  explanation: '"Nora" = 어디로; "zoaz" = 가다 ("joan"의 "zu"에 대한 통합형).'
 - id: ex-mu-mc2
   type: multiple-choice
   prompt: '"Sartu"와 그 반대말인 "irten"은 각각 다음과 같은 뜻입니다:'
@@ -67,50 +67,50 @@ exercises:
 - id: ex-mu-fc
   type: flashcards
   cards:
-  - eu: joan
-    es: 가다
-  - eu: noa
-    es: 가다 (나)
-  - eu: zoaz
-    es: 가다 (너)
-  - eu: doa
-    es: 가다 (그/그녀)
-  - eu: goaz
-    es: 가다 (우리)
-  - eu: zoazte
-    es: 가다 (너희)
-  - eu: doaz
-    es: 가다 (그들)
-  - eu: etorri
-    es: 오다
-  - eu: nator
-    es: 오다 (나)
-  - eu: zatoz
-    es: 오다 (너)
-  - eu: dator
-    es: 오다 (그/그녀)
-  - eu: gatoz
-    es: 오다 (우리)
-  - eu: zatozte
-    es: 오다 (너희)
-  - eu: datoz
-    es: 오다 (그들)
-  - eu: ibili
-    es: 다니다 / (이리저리) 다니다
-  - eu: nabil
-    es: 다니다 (나)
-  - eu: zabiltza
-    es: 다니다 (너)
-  - eu: dabil
-    es: 다니다 (그/그녀)
-  - eu: sartu
-    es: 들어가다
-  - eu: irten
-    es: 나가다
-  - eu: igo
-    es: 올라가다
-  - eu: jaitsi
-    es: 내려가다
+  - eu: "joan"
+    es: "가다"
+  - eu: "noa"
+    es: "가다 (나)"
+  - eu: "zoaz"
+    es: "가다 (너)"
+  - eu: "doa"
+    es: "가다 (그/그녀)"
+  - eu: "goaz"
+    es: "가다 (우리)"
+  - eu: "zoazte"
+    es: "가다 (너희)"
+  - eu: "doaz"
+    es: "가다 (그들)"
+  - eu: "etorri"
+    es: "오다"
+  - eu: "nator"
+    es: "오다 (나)"
+  - eu: "zatoz"
+    es: "오다 (너)"
+  - eu: "dator"
+    es: "오다 (그/그녀)"
+  - eu: "gatoz"
+    es: "오다 (우리)"
+  - eu: "zatozte"
+    es: "오다 (너희)"
+  - eu: "datoz"
+    es: "오다 (그들)"
+  - eu: "ibili"
+    es: "다니다 / 돌아다니다"
+  - eu: "nabil"
+    es: "다니다 (나)"
+  - eu: "zabiltza"
+    es: "다니다 (너)"
+  - eu: "dabil"
+    es: "다니다 (그/그녀)"
+  - eu: "sartu"
+    es: "들어가다"
+  - eu: "irten"
+    es: "나가다"
+  - eu: "igo"
+    es: "올라가다"
+  - eu: "jaitsi"
+    es: "내려가다"
 ---
 
 세 가지 기본 동사가 계속해서 나올 겁니다: **joan** (가다), **etorri** (오다), **ibili** (다니다, "이리저리 움직이다"). 이 세 동사 모두 현재 시제에서 아주 많이 사용되는 **통합형** (조동사 없음) 형태를 가집니다 — 덩어리로 외워두는 것이 좋습니다.

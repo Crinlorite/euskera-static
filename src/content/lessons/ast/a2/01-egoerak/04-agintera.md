@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Eseri, mesedez" quier dicir…'
   options:
-  - Sienta, por favor
-  - Sentéme, por favor
-  - ¿Siento?
-  - Nun sientes
+  - 'Siéntate, por favor'
+  - 'Sentéme, por favor'
+  - '¿Siéntome?'
+  - 'Nun te sientes'
   answer: 0
   explanation: 'L''imperativu afirmativu más usáu fórmase cenciellamente col participiu: *hartu* (toma), *eseri* (siéntate). El "por favor" ye *mesedez*.'
 - id: ex-a2-eg4-fb1
@@ -39,51 +39,51 @@ exercises:
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
-  - eu: zatoz
-    es: ven (tu)
-  - eu: zatozte
-    es: veníi (vós)
-  - eu: zoaz
-    es: vete (tu)
-  - eu: zoazte
-    es: díi (vós)
-  - eu: hartu
-    es: toma / cueyi
-  - eu: eseri
-    es: sienta
-  - eu: jaiki
-    es: llevántate
-  - eu: itxoin
-    es: espera
-  - eu: entzun
-    es: escucha
-  - eu: errepikatu
-    es: repite
-  - eu: idatzi
-    es: escribe
-  - eu: irakurri
-    es: llee
-  - eu: emadazu
-    es: dame
-  - eu: esadazu
-    es: dime
-  - eu: lasai
-    es: tranquilu/a (asela)
+  - eu: "zatoz"
+    es: "ven (tu)"
+  - eu: "zatozte"
+    es: "veníi (vós)"
+  - eu: "zoaz"
+    es: "vete (tu)"
+  - eu: "zoazte"
+    es: "díi (vós)"
+  - eu: "hartu"
+    es: "toma / cueyi"
+  - eu: "eseri"
+    es: "siéntate"
+  - eu: "jaiki"
+    es: "llevántate"
+  - eu: "itxoin"
+    es: "espera"
+  - eu: "entzun"
+    es: "escucha"
+  - eu: "errepikatu"
+    es: "repiti"
+  - eu: "idatzi"
+    es: "escribi"
+  - eu: "irakurri"
+    es: "llei"
+  - eu: "emadazu"
+    es: "dame"
+  - eu: "esadazu"
+    es: "dime"
+  - eu: "lasai"
+    es: "tranquilu/a (asela)"
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
-  - eu: Zatoz hona
-    es: Ven equí
-  - eu: Hartu hau
-    es: Toma esto
-  - eu: Eseri hemen
-    es: Sienta equí
-  - eu: Esadazu egia
-    es: Dime la verdá
-  - eu: Itxoin pixka bat
-    es: Espera un poco
-  - eu: Errepikatu mesedez
-    es: Repite por favor
+  - eu: "Zatoz hona"
+    es: "Ven equí"
+  - eu: "Hartu hau"
+    es: "Toma esto"
+  - eu: "Eseri hemen"
+    es: "Siéntate equí"
+  - eu: "Esadazu egia"
+    es: "Dime la verdá"
+  - eu: "Itxoin pixka bat"
+    es: "Espera un poco"
+  - eu: "Errepikatu mesedez"
+    es: "Repiti por favor"
 ---
 
 L'**imperativu** (*agintera*) sirve pa dar instrucciones, facer pidimientos y dar conseyos. N'eusquera ye **muncho más cenciellu de lo que paez**: la forma más usada coincide cuasi siempre col **participiu** del verbu.

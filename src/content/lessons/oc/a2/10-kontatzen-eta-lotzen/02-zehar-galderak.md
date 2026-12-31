@@ -14,25 +14,25 @@ exercises:
   type: multiple-choice
   prompt: '"Ez dakit etorriko den" signifique…'
   options:
-  - Non sabi se vierà
-  - Sabi que non vierà
-  - Non vòi que vengue
-  - Ditz que non ven
+  - 'Non sabi se vierà'
+  - 'Sabi que non vierà'
+  - 'Non voi que vengue'
+  - 'Ditz que non ven'
   answer: 0
-  explanation: 'Demanda indirècta: ez dakit + vèrb damb **-n** (etorriko de**n**) = non sabi se vierà.'
+  explanation: 'Demana indirècta: ez dakit + vèrb damb **-n** (etorriko de**n**) = non sabi se vierà.'
 - id: ex-a2-ko2-mc2
   type: multiple-choice
-  prompt: 'Complete: "Galdetu diot ea gurekin bazkalduko ___."'
+  prompt: 'Completa: "Galdetu diot ea gurekin bazkalduko ___."'
   options:
   - du
   - duen
   - duela
   - dute
   answer: 1
-  explanation: 'Darrèr de *ea* (se), er auxiliar pren **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) serie entàs afirmacions ("ditz que…"), non entàs demandes.'
+  explanation: 'Darrèr de *ea* (se), er auxiliar pren **-n**: bazkalduko du → bazkalduko du**en**. *-la* (duela) serie entàs afirmacions ("ditz que…"), non entàs demanes.'
 - id: ex-a2-ko2-mc3
   type: multiple-choice
-  prompt: Quin emplegue ben era demanda indirècta damb "non"?
+  prompt: 'Quin emplegue ben era demana indirècta damb "non"?'
   options:
   - Ez dakit non dago geltokia
   - Ez dakit non dagoen geltokia
@@ -65,45 +65,45 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit egia den
-    es: 'non sai s''ei vertat'
-  - eu: ea etorriko den
-    es: a veir se vierà
-  - eu: galdetu
-    es: demanar
-  - eu: erantzun
-    es: respóner
-  - eu: ez dakit non dagoen
-    es: non sabi a on ei
-  - eu: ez dakit zer nahi duen
-    es: non sabi qué vò
-  - eu: ez dakit nola egiten den
-    es: non sabi com se hè
-  - eu: badakizu noiz datorren?
-    es: sabs quan ven?
-  - eu: ikusiko dugu ea...
-    es: veiram a veir se...
-  - eu: ziur ez nago
-    es: non sò segur/a
-  - eu: baietz uste dut
-    es: creigui que òc
-  - eu: ezetz uste dut
-    es: creigui que non
+  - eu: "ez dakit egia den"
+    es: "non sabi s'ei vertat"
+  - eu: "ea etorriko den"
+    es: "a veir se vierà"
+  - eu: "galdetu"
+    es: "demanar"
+  - eu: "erantzun"
+    es: "respóner"
+  - eu: "ez dakit non dagoen"
+    es: "non sabi a on ei"
+  - eu: "ez dakit zer nahi duen"
+    es: "non sabi qué vò"
+  - eu: "ez dakit nola egiten den"
+    es: "non sabi com se hè"
+  - eu: "badakizu noiz datorren?"
+    es: "sabes quan ven?"
+  - eu: "ikusiko dugu ea..."
+    es: "veiram a veir se..."
+  - eu: "ziur ez nago"
+    es: "non sò segur/a"
+  - eu: "baietz uste dut"
+    es: "creigui que òc"
+  - eu: "ezetz uste dut"
+    es: "creigui que non"
 - id: ex-a2-ko2-mp
   type: match-pairs
   pairs:
-  - eu: Nor da? → ez dakit nor den
-    es: qui ei → non sabi qui ei
-  - eu: Non dago? → ez dakit non dagoen
-    es: a on ei → non sabi a on ei
-  - eu: Zer nahi du? → ez dakit zer nahi duen
-    es: qué vò → non sabi qué vò
-  - eu: Etorriko da? → ea etorriko den
-    es: vierà → a veir se vierà
-  - eu: Noiz da? → badakizu noiz den?
-    es: quan ei → sabs quan ei?
-  - eu: Nola egiten da? → ez dakit nola egiten den
-    es: com se hè → non sabi com se hè
+  - eu: "Nor da? → ez dakit nor den"
+    es: "qui ei → non sabi qui ei"
+  - eu: "Non dago? → ez dakit non dagoen"
+    es: "a on ei → non sabi a on ei"
+  - eu: "Zer nahi du? → ez dakit zer nahi duen"
+    es: "qué vò → non sabi qué vò"
+  - eu: "Etorriko da? → ea etorriko den"
+    es: "vierà → a veir se vierà"
+  - eu: "Noiz da? → badakizu noiz den?"
+    es: "quan ei → sabes quan ei?"
+  - eu: "Nola egiten da? → ez dakit nola egiten den"
+    es: "com se hè → non sabi com se hè"
 ---
 
 Enquia aué demanaues dirèctament: *Etorriko da?* Ara apreneràs a demanar **de biais indirècte**: *non sabi **se vierà***, *demana-li **se a temps***. Son es *zehar-galderak* (demanes indirèctes), e eth sòn truc ei ua soleta letra: **-n**.

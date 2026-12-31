@@ -34,13 +34,13 @@ exercises:
   explanation: "حالة مؤقتة → *egon* + كلمة بلا `-a`. *pozik* هي الاختيار الطبيعي."
 - id: ex-ive-fb1
   type: fill-in-blank
-  prompt: باّ عصبي (هكا هو) = Nire aita urduria ___.
+  prompt: 'بّا عصبي (هكا هو) = Nire aita urduria ___.'
   answers:
   - da
   explanation: 'صفة → *izan*: *da*.'
 - id: ex-ive-fb2
   type: fill-in-blank
-  prompt: اليوم باّ متوتر (حالة ديال اليوم) = Gaur nire aita urduri ___.
+  prompt: 'اليوم بّا متوتر (حالة ديال اليوم) = Gaur nire aita urduri ___.'
   answers:
   - dago
   - dabil

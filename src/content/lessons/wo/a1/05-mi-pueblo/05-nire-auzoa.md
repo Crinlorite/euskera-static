@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-na-mc1
   type: multiple-choice
-  prompt: Bëgg nga wax "Sama gox tuuti la te rafet la". Naka nga koy waxe?
+  prompt: 'Bëgg nga wax "Sama gox tuuti na te rafet na". Naka nga koy waxe?'
   options:
   - Nire auzoa txikia eta polita da
   - Nire auzoa txikiak eta politak dira
@@ -59,51 +59,51 @@ exercises:
 - id: ex-na-fc
   type: flashcards
   cards:
-  - eu: nire auzoa
-    es: sama gox
-  - eu: nire herria
-    es: sama dëkk
-  - eu: hiri
-    es: dëkk bu mag
-  - eu: erdigunea
-    es: digg bi
-  - eu: kalea
-    es: mbedd mi
-  - eu: plaza
-    es: pénc mi
-  - eu: jende asko
-    es: nit ñu bare
-  - eu: jende gutxi
-    es: nit ñu néew
-  - eu: handi
-    es: mag
-  - eu: txiki
-    es: tuuti
-  - eu: polit
-    es: rafet
-  - eu: lasai
-    es: teey
-  - eu: Nolakoa da zure auzoa?
-    es: Naka sa gox mel?
-  - eu: Zer dago zure auzoan?
-    es: Lan am ci sa gox?
-  - eu: Non bizi zara?
-    es: Fan nga dëkk?
+  - eu: "nire auzoa"
+    es: "sama gox"
+  - eu: "nire herria"
+    es: "sama dëkk"
+  - eu: "hiri"
+    es: "dëkk bu mag"
+  - eu: "erdigunea"
+    es: "digg bi"
+  - eu: "kalea"
+    es: "mbedd mi"
+  - eu: "plaza"
+    es: "pénc mi"
+  - eu: "jende asko"
+    es: "nit ñu bare"
+  - eu: "jende gutxi"
+    es: "nit ñu néew"
+  - eu: "handi"
+    es: "mag"
+  - eu: "txiki"
+    es: "tuuti"
+  - eu: "polit"
+    es: "rafet"
+  - eu: "lasai"
+    es: "teey"
+  - eu: "Nolakoa da zure auzoa?"
+    es: "Naka sa gox mel?"
+  - eu: "Zer dago zure auzoan?"
+    es: "Lan moo am ci sa gox?"
+  - eu: "Non bizi zara?"
+    es: "Fan nga dëkk?"
 - id: ex-na-mp
   type: match-pairs
   pairs:
-  - eu: Nolakoa da zure herria?
-    es: Naka sa dëkk mel?
-  - eu: Zer dago auzoan?
-    es: Lan am ci gox gi?
-  - eu: Non dago euskaltegia?
-    es: Fan la euskaltegi bi nekk?
-  - eu: Ba al dago tabernarik?
-    es: Ndax am na benn bar?
-  - eu: erdigunea
-    es: digg bi
-  - eu: hiri handi bat
-    es: benn dëkk bu mag bu rëy
+  - eu: "Nolakoa da zure herria?"
+    es: "Naka sa dëkk mel?"
+  - eu: "Zer dago auzoan?"
+    es: "Lan moo am ci gox gi?"
+  - eu: "Non dago euskaltegia?"
+    es: "Fan la euskaltegi bi nekk?"
+  - eu: "Ba al dago tabernarik?"
+    es: "Ndax am na benn bar?"
+  - eu: "erdigunea"
+    es: "digg bi"
+  - eu: "hiri handi bat"
+    es: "benn dëkk bu mag bu rëy"
 ---
 
 Njàng bii boole na lépp ci unite bi: kosu barab yi, lokatif (locatif) `-(e)an`, pozisyoŋ yu barab (*aurrean*, *ondoan*…), ak wuute gi **am / nekk ci barab** (*badago* / *dago*). Bu jeexee, mën nga nettali sa gox walla sa dëkk ak kàddu yu ñuy wax.

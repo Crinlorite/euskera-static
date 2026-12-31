@@ -33,7 +33,7 @@ exercises:
   explanation: 在巴斯克语中，"Bera" 或 "hura" 意为“他/她”。"Bera" 是口语中更常用的形式。
 - id: ex-10-03-mc2
   type: multiple-choice
-  prompt: '"Bera nire lankidea da" 的意思是...'
+  prompt: '"Bera nire lankidea da" 的意思是……'
   options:
   - '我是他/她的同学'
   - '你是我的同事'

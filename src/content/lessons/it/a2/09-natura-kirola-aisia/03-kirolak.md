@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — sport, dal frontone all'estuario
+title: 'Kirolak — sport, dallo sferisterio all''estuario'
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Irabazi* = vincere; il suo eterno rivale, *galdu* = perdere. Pareggiare è *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Qual è lo sport del frontone?
+  prompt: 'Qual è lo sport dello sferisterio?'
   options:
   - Igeriketa
   - Pilota

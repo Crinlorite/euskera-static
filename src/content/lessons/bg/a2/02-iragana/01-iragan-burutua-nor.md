@@ -30,7 +30,7 @@ exercises:
   - Вчера бях в Билбао
   - Бил съм в Билбао
   answer: 2
-  explanation: 'Atzo = вчера. Egon nintzen = бях (някъде). Завършено минало: конкретен и приключил факт.'
+  explanation: 'Atzo = вчера. Egon nintzen = бях (някъде). Минало свършено: конкретен и приключил факт.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
   prompt: Преди две години бяхме съседи = Duela bi urte bizilagunak ___ .

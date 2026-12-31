@@ -29,7 +29,7 @@ exercises:
   - درب
   - نهر
   answer: 2
-  explanation: '*Bidezidorra* = الممر (*bide* + *zidor*، طريق ضيق). من حيث يسير الـ *mendizale* الحقيقي.'
+  explanation: '*Bidezidorra* = الدرب (*bide* + *zidor*، طريق ضيق). من حيث يسير الـ *mendizale* الحقيقي.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
   prompt: "النهر يمر عبر الوادي = ibaia ___ pasatzen da. (haran + -tik)"

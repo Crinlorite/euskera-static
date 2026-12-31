@@ -5,7 +5,7 @@ code: 02-zehar-galderak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 2
-title: Zehar-galderak — ich weiß nicht, ob er/sie kommt
+title: Zehar-galderak – ich weiß nicht, ob er/sie kommt
 estimatedMinutes: 14
 covers:
 - a2-indirect-questions
@@ -120,15 +120,15 @@ Bisher hast du direkt gefragt: *Etorriko da?* Jetzt lernst du, **indirekt** zu f
 
 Wie das **-n** angehängt wird: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Es gibt keine Einzeiler-Regel: *da, gara, zara, dira* ersetzen das *-a* durch *-en*; *du, dago* und die auf einen Konsonanten endenden Formen fügen *-en* an; die Formen, die auf eine Personenmarkierung enden —*duzu, dugu, dute*— und *dauka* nur *-n*; das auslautende *-t* wird zu *-da-*. Dein Gehör macht das in zwei Tagen von allein.)
 
-## „Ea“ — das Joker-Wort
+## „Ea“ – das Joker-Wort
 
 Für Ja/Nein-Fragen fügt das Baskische ***ea*** (= „ob / mal sehen, ob“) hinzu:
 
-> *Galdetu diot **ea gurekin bazkalduko duen**.* — Ich habe ihn/sie gefragt, ob er/sie mit uns zu Mittag essen wird.
+> *Galdetu diot **ea gurekin bazkalduko duen**.* – Ich habe ihn/sie gefragt, ob er/sie mit uns zu Mittag essen wird.
 >
-> *Ikusiko dugu **ea eguraldi ona egiten duen**.* — Wir werden sehen, ob das Wetter gut wird.
+> *Ikusiko dugu **ea eguraldi ona egiten duen**.* – Wir werden sehen, ob das Wetter gut wird.
 >
-> ***Ea garaiz iristen garen**!* — Hoffentlich kommen wir pünktlich an!
+> ***Ea garaiz iristen garen**!* – Hoffentlich kommen wir pünktlich an!
 
 Dieses letzte, alleinstehende *ea…!* ist reines gesprochenes Baskisch: Wunsch + Spannung in einem Wort.
 
@@ -156,8 +156,8 @@ Dieses letzte, alleinstehende *ea…!* ist reines gesprochenes Baskisch: Wunsch 
 
 Verwechsle die indirekte Frage nicht mit der indirekten Aussage (Einheit 04):
 
-> *Esan dit etorriko **dela**.* — Er/Sie hat mir gesagt, **dass** er/sie kommen wird. (Aussage → **-la**)
+> *Esan dit etorriko **dela**.* – Er/Sie hat mir gesagt, **dass** er/sie kommen wird. (Aussage → **-la**)
 >
-> *Galdetu dit **ea** etorriko **den**.* — Er/Sie hat mich gefragt, **ob** er/sie kommen wird. (Frage → **-n**)
+> *Galdetu dit **ea** etorriko **den**.* – Er/Sie hat mich gefragt, **ob** er/sie kommen wird. (Frage → **-n**)
 
 **Dass = -la · Ob = (ea) -n.** Mit diesem Spickzettel ist die Lektion geschafft.

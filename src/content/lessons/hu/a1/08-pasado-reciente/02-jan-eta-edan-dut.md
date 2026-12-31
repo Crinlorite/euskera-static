@@ -34,13 +34,13 @@ exercises:
   explanation: "Hegoaldéban a *gosaldu* tárgyas (rejtett tárgya van: a reggeli). Az alany NORK (-k) végződést kap: *Mikelek*; a segédige *du*. Iparraldéban *da*-val áll, -k nélkül: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Vettünk kenyeret = Ogia erosi ___.
+  prompt: 'Vettünk kenyeret (ma) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: 'Az "Erosi" az ukan igével áll; "mi" → *dugu*. Alany: *guk*. Eredmény: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Bort ittak = Ardoa edan ___.
+  prompt: 'Bort ittak (ma) = Ardoa edan ___.'
   answers:
   - dute
   explanation: 'Az "Edan" az ukan igével áll; "ők" → *dute*. Alany: *haiek*. Eredmény: *haiek ardoa edan dute*.'

@@ -5,14 +5,14 @@ code: 05-erosketak-eta-itzulketak
 unit: 08-eguneroko-gestioak
 level: a2
 order: 5
-title: Erosketak eta itzulketak — Umtausch und Rückgaben
+title: Erosketak eta itzulketak – Umtausch und Rückgaben
 estimatedMinutes: 13
 covers:
 - a2-shopping-returns
 exercises:
 - id: ex-a2-ge5-mc1
   type: multiple-choice
-  prompt: '"Handiegia da" bedeutet, dass das Kleidungsstück … ist'
+  prompt: '„Handiegia da“ bedeutet, dass das Kleidungsstück … ist'
   options:
   - Zu teuer
   - Zu groß
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Kann ich diese Hose anprobieren? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = anprobieren. Mit Ahalera: proba **ditzaket** oder, mit dem Stamm, **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist)."
+  explanation: '*Probatu* = anprobieren. Mit Ahalera: **proba ditzaket** (Plural: „praka“ steht im Baskischen im Plural, auch wenn es nur eine Hose ist).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Es ist mir zu klein; ich möchte es umtauschen = txiki geratzen zait; ___ nahi dut.
@@ -110,7 +110,7 @@ Einkaufen kannst du schon seit A1. Diese Lektion ist **Level 2 im Geschäft**: K
 >
 > *— Ez… **txikiegiak dira**. **42an badituzue**?*
 
-*Geratzen zait* — reines NOR-NORI: das Kleidungsstück (NOR) passt MIR (NORI). Im Plural: *geratzen zaizkit* (sie passen mir).
+*Geratzen zait* – reines NOR-NORI: das Kleidungsstück (NOR) passt MIR (NORI). Im Plural: *geratzen zaizkit* (sie passen mir).
 
 ## Umtauschen und zurückgeben
 
@@ -138,11 +138,11 @@ Achte auf das verkettete NOR-NORI-NORK: *itzuliko didazue* (ihr werdet es mir zu
 
 ## Schlussverkauf und Preise (Wiederholung mit Pfiff)
 
-> ***Merkealdia** dago: dena **% 50ean**!* — Es ist Schlussverkauf: alles 50 % reduziert!
+> ***Merkealdia** dago: dena **% 50ean**!* – Es ist Schlussverkauf: alles 50 % reduziert!
 >
-> *Deskontuarekin, **19,95 euro** bakarrik.* — Mit dem Rabatt nur 19,95 €.
+> *Deskontuarekin, **19,95 euro** bakarrik.* – Mit dem Rabatt nur 19,95 €.
 >
-> *Bi erosita, **hirugarrena doan**.* — Zwei kaufen, das dritte gratis.
+> *Bi erosita, **hirugarrena doan**.* – Zwei kaufen, das dritte gratis.
 
 ## Die Zusammenfassung für die Hosentasche
 

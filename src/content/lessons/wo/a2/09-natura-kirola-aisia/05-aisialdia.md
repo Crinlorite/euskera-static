@@ -5,7 +5,7 @@ code: 05-aisialdia
 unit: 09-natura-kirola-aisia
 level: a2
 order: 5
-title: Aisialdia — konsër, mize ak plaan bu diw-ayubés
+title: 'Aisialdia — konsër, mize ak plaan bu wikën'
 estimatedMinutes: 13
 covers:
 - a2-weekend-leisure
@@ -29,7 +29,7 @@ exercises:
   - Tike bi amul njëg
   - Am na seetaan bu jiite
   answer: 2
-  explanation: '*Doan* = amul njëg. Bindal bés yi *doan* ci mize yi — pexe bu ajenda bu aada, bu niwoo.'
+  explanation: '*Doan* = amul njëg. Bindal bés yi *doan* ci mize yi — pexe bu ajeenda bu aada, bu niwoo.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
   prompt: Jënd naa ñaari tike ngir konsër bi = kontzerturako bi ___ erosi ditut.

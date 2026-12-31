@@ -33,10 +33,10 @@ exercises:
   type: multiple-choice
   prompt: '"Etxea hirugarren solairuan dago" كتعني...'
   options:
-  - الدار فيها تلاتة د البيوت
-  - الدار كاينة فالطابق التالت
-  - الدار فيها تلاتة د الشراجم
-  - الدار كتسوا تلاتة آلاف
+  - 'الدار فيها تلاتة ديال البيوت'
+  - 'الدار كاينة فالطابق التالت'
+  - 'الدار فيها تلاتة ديال الشراجم'
+  - 'الدار كتسوا تلاتة آلاف'
   answer: 1
   explanation: '"Hirugarren" = التالت، "solairua" = الطابق، "dago" = كاينة. "كاينة فالطابق التالت".'
 - id: ex-09-05-mp
@@ -57,38 +57,38 @@ exercises:
 - id: ex-09-05-fc
   type: flashcards
   cards:
-  - eu: Nolakoa da zure etxea?
-    es: كيفاش دايرة الدار ديالك؟
-  - eu: argitsua
-    es: فيه الضو
-  - eu: iluna
-    es: مظلم
-  - eu: handia
-    es: كبير
-  - eu: txikia
-    es: صغير
-  - eu: lasaia
-    es: مهدّن
-  - eu: zaratatsua
-    es: فيه الصداع
-  - eu: berria
-    es: جديد
-  - eu: zaharra
-    es: قديم
-  - eu: erosoa
-    es: مريح
-  - eu: Non dago zure etxea?
-    es: فين كاينة الدار ديالك؟
-  - eu: erdigunean
-    es: فوسط المدينة
-  - eu: auzo lasai batean
-    es: فحومة هادية
-  - eu: hirugarren solairuan
-    es: فالطابق التالت
-  - eu: Etxeak badu igogailurik?
-    es: واش الدار فيها السانسور؟
-  - eu: Norekin bizi zara?
-    es: مع من ساكن؟
+  - eu: "Nolakoa da zure etxea?"
+    es: "كيفاش دايرة الدار ديالك؟"
+  - eu: "argitsua"
+    es: "فيه الضو"
+  - eu: "iluna"
+    es: "مظلم"
+  - eu: "handia"
+    es: "كبير"
+  - eu: "txikia"
+    es: "صغير"
+  - eu: "lasaia"
+    es: "مهدّن"
+  - eu: "zaratatsua"
+    es: "فيه الصداع"
+  - eu: "berria"
+    es: "جديد"
+  - eu: "zaharra"
+    es: "قديم"
+  - eu: "erosoa"
+    es: "مريح"
+  - eu: "Non dago zure etxea?"
+    es: "فين كاينة الدار ديالك؟"
+  - eu: "erdigunean"
+    es: "فوسط المدينة"
+  - eu: "auzo lasai batean"
+    es: "فحومة هادية"
+  - eu: "hirugarren solairuan"
+    es: "فالطابق التالت"
+  - eu: "Etxeak badu igogailurik?"
+    es: "واش الدار فيها الأسانسور؟"
+  - eu: "Norekin bizi zara?"
+    es: "مع من ساكن؟"
 ---
 
 هاد الدرس كيجمع كلشي ديال الموضوع 9: البيوت، الأثاث، خدمة الدار ومع من ساكن. الهدف هو تقدر **توصف الدار ديالك** بجمل ساهلة، بحال إلا كانو كيسولوك فالقسم ولا فشي هضرة عادية.

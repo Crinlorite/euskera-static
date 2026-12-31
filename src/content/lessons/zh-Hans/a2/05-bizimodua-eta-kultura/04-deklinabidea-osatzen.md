@@ -22,7 +22,7 @@ exercises:
     - "我和那位朋友一起买了一件礼物"
     - "我因为那位朋友买了一件礼物"
   answer: 1
-  explanation: "后缀 *-rentzat* 是目的格：“为了X”。*Lagunarentzat* = 为了朋友。"
+  explanation: '后缀 *-rentzat* 是目的格：“为X / 给X”。*Lagunarentzat* = 为朋友。'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: '"Bilboraino joan zen" 是什么意思？'
@@ -49,34 +49,47 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "为了 (接收者, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "直到 (NORAINO)" }
-    - { eu: "-(r)antz", es: "朝向 (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "因为 (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "的 (地点/时间, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "为我" }
-    - { eu: "guretzat", es: "为我们" }
-    - { eu: "mendiraino", es: "直到山" }
-    - { eu: "etxerantz", es: "朝向家" }
-    - { eu: "zergatik", es: "为什么？ (原因)" }
-    - { eu: "Bilboko", es: "毕尔巴鄂的 (定语)" }
-    - { eu: "gaurko", es: "今天的" }
-    - { eu: "atzoko", es: "昨天的" }
+  - eu: "-(r)entzat"
+    es: "为 / 给 (接收者, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "直到 (NORAINO)"
+  - eu: "-(r)antz"
+    es: "朝向 (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "因为 (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "的 (地点/时间, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "为我"
+  - eu: "guretzat"
+    es: "为我们"
+  - eu: "mendiraino"
+    es: "直到山"
+  - eu: "etxerantz"
+    es: "朝向家"
+  - eu: "zergatik"
+    es: "为什么？ (原因)"
+  - eu: "Bilboko"
+    es: "毕尔巴鄂的 (定语)"
+  - eu: "gaurko"
+    es: "今天的"
+  - eu: "atzoko"
+    es: "昨天的"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: 为了朋友
-  - eu: mendiraino
-    es: 直到山
-  - eu: etxerantz
-    es: 往家的方向
-  - eu: lagunarengatik
-    es: 因为朋友
-  - eu: Bilboko jendea
-    es: 毕尔巴鄂的人
-  - eu: gaurko egunkaria
-    es: 今天的报纸
+  - eu: "lagunarentzat"
+    es: "为朋友"
+  - eu: "mendiraino"
+    es: "直到山"
+  - eu: "etxerantz"
+    es: "往家的方向"
+  - eu: "lagunarengatik"
+    es: "因为朋友"
+  - eu: "Bilboko jendea"
+    es: "毕尔巴鄂的人"
+  - eu: "gaurko egunkaria"
+    es: "今天的报纸"
 ---
 
 这节综合课复习A2级别在A1级别（NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN）的基础上新增的**四个新变格**。它们会出现在任何A2级别的考试中，并补全了巴斯克语的“变格玫瑰图”。

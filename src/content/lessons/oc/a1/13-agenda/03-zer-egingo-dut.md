@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-fut-mc1
   type: multiple-choice
-  prompt: '"Anarèi a Bilbo deman" se ditz…'
+  prompt: '"Anarè tà Bilbao deman" se ditz…'
   options:
   - Bihar Bilbora joaten naiz
   - Bihar Bilbora joango naiz
@@ -31,14 +31,14 @@ exercises:
   - ikusten dut
   - ikuste
   answer: 1
-  explanation: 'Es vèrbs acabats en *-i* higen *-ko*: *ikusi → ikusiko*.'
+  explanation: 'Es vèrbs acabats en *-i* ahigen *-ko*: *ikusi → ikusiko*.'
 - id: ex-fut-fb1
   type: fill-in-blank
-  prompt: '"Deman ac veirèi" = Bihar ikusi___ dut.'
+  prompt: '"Deman ac veirè" = Bihar ikusi___ dut.'
   answers:
   - ko
   - KO
-  explanation: '*Ikusi* + *-ko* = *ikusiko*. La particula -ko marque eth futur.'
+  explanation: '*Ikusi* + *-ko* = *ikusiko*. Era particula -ko marque eth futur.'
 - id: ex-fut-fb2
   type: fill-in-blank
   prompt: '"Anarè damb vosati" = Zuekin joan___ naiz.'
@@ -46,34 +46,34 @@ exercises:
   - go
   - GO
   - en
-  explanation: '*Joan* + *-go* (pr’amor qu’acabe en -n) = *joango*. La particula ei *-go* dempús de consonanta nasau.'
+  explanation: '*Joan* + *-go* (pr''amor qu''acabe en -n) = *joango*. Era particula ei *-go* dempús de consonanta nasau.'
 - id: ex-fut-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: anarèi
-  - eu: etorriko zara?
-    es: vieràs?
-  - eu: ikusiko dut
-    es: ac veirèi
-  - eu: eskatuko dugu
-    es: demanaram
-  - eu: jango dut
-    es: minjarèi
-  - eu: edango dugu
-    es: beueram
-  - eu: lan egingo dut
-    es: trabalharèi
-  - eu: erosiko dut
-    es: ac cromparè
-  - eu: esango diot
-    es: ac li dirèi
-  - eu: egongo gara
-    es: i seram
-  - eu: izango da
-    es: serà
-  - eu: ekarriko dut
-    es: ac portarèi
+  - eu: "joango naiz"
+    es: "anarè"
+  - eu: "etorriko zara?"
+    es: "vieràs?"
+  - eu: "ikusiko dut"
+    es: "ac veirè"
+  - eu: "eskatuko dugu"
+    es: "demanaram"
+  - eu: "jango dut"
+    es: "minjarè"
+  - eu: "edango dugu"
+    es: "beueram"
+  - eu: "lan egingo dut"
+    es: "trabalharè"
+  - eu: "erosiko dut"
+    es: "ac cromparè"
+  - eu: "esango diot"
+    es: "ac li dirè"
+  - eu: "egongo gara"
+    es: "i seram"
+  - eu: "izango da"
+    es: "serà"
+  - eu: "ekarriko dut"
+    es: "ac portarè"
 - id: ex-fut-mp
   type: match-pairs
   pairs:

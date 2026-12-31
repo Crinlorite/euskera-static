@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Qué quiere decir "Zer ordu da?"
   options:
-  - ¿Cuántos anyos tiens?
-  - ¿Qué hora ye?
-  - ¿Cuán te devantas?
-  - ¿D'an yes?
+  - '¿Cuántos anyos tiens?'
+  - '¿Qué hora ye?'
+  - '¿Cuan te devantas?'
+  - '¿D''an yes?'
   answer: 1
   explanation: '"Zer" = qué; "ordu" = hora; "da" = ye. Literalment: "¿Qué hora ye?".'
 - id: ex-01-zod-mc2
@@ -46,7 +46,7 @@ exercises:
   prompt: Son as ueito = Zortziak ___.
   answers:
   - dira
-  explanation: '"Dira" ye la 3ª persona d''o plural d''o verbo "izan". Las horas (fueras d''a una) son plurals.'
+  explanation: '"Dira" ye a 3ª persona d''o plural d''o verbo "izan". As horas (fueras d''a una) son plurals.'
 - id: ex-01-zod-fc
   type: flashcards
   cards:

@@ -36,7 +36,7 @@ exercises:
   explanation: '*Larunbatean* (el sábadu) + *Maialenekin* (con Maialen) + *geratuko naiz* (voi quedar) + *kafea hartzeko* (pa tomar un café).'
 - id: ex-nast-fb1
   type: fill-in-blank
-  prompt: '"La selmana que vien voi tener exames" = ___ astean azterketak izango ditut.'
+  prompt: '"La selmana que vien voi tener esames" = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
   - hurrengo

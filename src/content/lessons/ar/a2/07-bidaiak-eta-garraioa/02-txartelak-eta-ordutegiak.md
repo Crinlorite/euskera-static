@@ -19,7 +19,7 @@ exercises:
   - 'Joaneko bi txartel'
   - 'Bihar goizeko txartel bat'
   answer: 1
-  explanation: '*Joan-etorria* = ذهاب وعودة (حرفياً "الذهاب-المجيء"). *Joaneko txartela* تعني ذهاب فقط.'
+  explanation: '*Joan-etorria* = ذهاب وعودة (حرفيًا "الذهاب-المجيء"). *Joaneko txartela* تعني ذهاب فقط.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" تسأل عن...'
@@ -52,7 +52,7 @@ exercises:
   - dabil
   - doa
   - dator
-  explanation: '*Berandu dabil* = متأخر. الفعل *ibili* يستخدم أيضاً للتعبير عن كيفية عمل شيء ما: *ondo dabil* (يعمل بشكل جيد).'
+  explanation: '*Berandu dabil* = متأخر. الفعل *ibili* يستخدم أيضًا للتعبير عن كيفية عمل شيء ما: *ondo dabil* (يعمل بشكل جيد).'
 - id: ex-a2-bi2-fc
   type: flashcards
   cards:

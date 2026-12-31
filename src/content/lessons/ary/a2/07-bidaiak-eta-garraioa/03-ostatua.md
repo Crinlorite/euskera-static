@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" كيطلب…'
   options:
-  - بيت ديال واحد بلا فطور
-  - بيت ديال جوج والفطور داخل
-  - جوج بيوت ديال واحد
-  - طابلة لجوج مع الفطور
+  - 'بيت ديال واحد بلا فطور'
+  - 'بيت ديال جوج والفطور داخل'
+  - 'جوج بيوت ديال واحد'
+  - 'طبلة لجوج مع الفطور'
   answer: 1
   explanation: '*Gela bikoitza* = بيت ديال جوج؛ *gosaria barne* = الفطور داخل. *Nahi nuke* = بغيت (الصيغة المؤدبة اللي كتعرف من قبل).'
 - id: ex-a2-bi3-mc2
@@ -29,7 +29,7 @@ exercises:
   - Harreran
   - Igogailuan
   answer: 2
-  explanation: '*Harrera* = الاستقبال (من *hartu*، استقبل). الباقيين: البيسين، الكوزينة والسانسور.'
+  explanation: '*Harrera* = الاستقبال (من *hartu*، استقبل). الباقيين: البيسين، الكوزينة والأسانسور.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "درت حجز لجوج ليالي = bi gautarako ___ egin dut."
@@ -42,38 +42,38 @@ exercises:
   - gela
   - logela
   - ganbera
-  explanation: '*Gela* = البيت. *Utzi behar da* = خاص تخويه — الـcheck-out المعروف.'
+  explanation: '*Gela* = البيت. *Utzi behar da* = خاص تخويه — الـ check-out المعروف.'
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
-  - eu: hotela
-    es: الأوطيل
-  - eu: landetxea
-    es: دار فالبادية
-  - eu: aterpetxea
-    es: الأوبيرج
-  - eu: gela
-    es: البيت
-  - eu: gela bikoitza
-    es: بيت ديال جوج
-  - eu: banakako gela
-    es: بيت ديال واحد
-  - eu: erreserba
-    es: الحجز
-  - eu: harrera
-    es: الاستقبال
-  - eu: giltza
-    es: الساروت
-  - eu: gosaria barne
-    es: الفطور داخل
-  - eu: gau baterako
-    es: لليلة وحدة
-  - eu: bista ederra
-    es: منظر زوين
-  - eu: igogailua
-    es: السانسور
-  - eu: ohea
-    es: الناموسية
+  - eu: "hotela"
+    es: "الأوطيل"
+  - eu: "landetxea"
+    es: "دار فالبادية"
+  - eu: "aterpetxea"
+    es: "الأوبيرج"
+  - eu: "gela"
+    es: "البيت"
+  - eu: "gela bikoitza"
+    es: "بيت ديال جوج"
+  - eu: "banakako gela"
+    es: "بيت ديال واحد"
+  - eu: "erreserba"
+    es: "الحجز"
+  - eu: "harrera"
+    es: "الاستقبال"
+  - eu: "giltza"
+    es: "الساروت"
+  - eu: "gosaria barne"
+    es: "الفطور داخل"
+  - eu: "gau baterako"
+    es: "لليلة وحدة"
+  - eu: "bista ederra"
+    es: "منظر زوين"
+  - eu: "igogailua"
+    es: "الأسانسور"
+  - eu: "ohea"
+    es: "الناموسية"
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:

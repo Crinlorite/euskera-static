@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: 「Ogitarteko」の意味は…
   options:
-  - ピンチョ
-  - サンドイッチ
-  - ワンプレート料理
-  - デザート
+  - 'ピンチョ'
+  - 'サンドイッチ'
+  - '盛り合わせプレート'
+  - 'デザート'
   answer: 1
   explanation: '*ogitartekoa*は*ogi*（パン）+ *arte*（間）に由来します。「パンの間のもの」という意味で、サンドイッチのことです。'
 - id: ex-pin-mc2
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "ピンチョス" }
-    - { eu: "ogitartekoa", es: "サンドイッチ" }
-    - { eu: "plater konbinatua", es: "ワンプレート料理" }
-    - { eu: "errazioa", es: "ラシオン（大皿）" }
-    - { eu: "txorizoa", es: "チョリソ" }
-    - { eu: "txistorra", es: "チストラ" }
-    - { eu: "gazta", es: "チーズ" }
-    - { eu: "tortilla", es: "トルティージャ" }
+  - eu: "pintxoa"
+    es: "ピンチョス"
+  - eu: "ogitartekoa"
+    es: "サンドイッチ"
+  - eu: "plater konbinatua"
+    es: "盛り合わせプレート"
+  - eu: "errazioa"
+    es: "ラシオン（大皿）"
+  - eu: "txorizoa"
+    es: "チョリソ"
+  - eu: "txistorra"
+    es: "チストラ"
+  - eu: "gazta"
+    es: "チーズ"
+  - eu: "tortilla"
+    es: "トルティージャ"
 ---
 
 バスクのバル文化は、主に3つの形式を中心に成り立っています。**pintxo**（ピンチョ：カウンターで食べる小さな一品）、**ogitarteko**（オギタルテコ：サンドイッチ）、そして**plater konbinatua**（プラテル・コンビナトゥア：盛り合わせプレート）です。これらのバリエーションの頼み方を知っておけば、どこでも食事を楽しめます。
@@ -129,7 +137,7 @@ exercises:
 >
 > — *Niretzat tortilla pintxoa eta zurito bat.* — 僕はトルティージャのピンチョとスリート（小グラスのビール）を一杯。
 >
-> — *Eta zuretzat?* — 君は？
+> — *Eta zuretzat?* — あなたは？
 >
 > — *Nik gazta errazio bat eta ardo beltz bat hartuko ditut.* — 私はチーズのラシオンを一つと赤ワインを一杯もらうよ。
 >

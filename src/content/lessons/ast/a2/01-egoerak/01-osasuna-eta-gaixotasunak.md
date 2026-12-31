@@ -20,7 +20,7 @@ exercises:
   - Tengo fame
   - Tengo fríu
   answer: 0
-  explanation: '*Sukarra* ye la fiebre. La estructura *X daukat* (tengo X) sirve pa casi cualquier síntoma.'
+  explanation: '*Sukarra* ye la fiebre. La estructura *X daukat* (tengo X) sirve pa cuasi cualquier síntoma.'
 - id: ex-a2-eg1-mc2
   type: multiple-choice
   prompt: Na consulta'l médicu dizte "Zer duzu?". ¿Qué te ta preguntando?
@@ -40,46 +40,46 @@ exercises:
 - id: ex-a2-eg1-fc
   type: flashcards
   cards:
-  - eu: osasuna
-    es: la salú
-  - eu: gaixotasuna
-    es: la enfermedá
-  - eu: gaixorik
-    es: malu/a
-  - eu: sukarra
-    es: fiebre
-  - eu: eztula
-    es: tos
-  - eu: doministikua
-    es: espirriu
-  - eu: marranta
-    es: ronquera / catarru
-  - eu: katarroa
-    es: catarru
-  - eu: gripea
-    es: la gripe
-  - eu: buruko mina
-    es: dolor de cabeza
-  - eu: eztarriko mina
-    es: dolor de gargüelu
-  - eu: sabeleko mina
-    es: dolor de barriga
-  - eu: hortzeko mina
-    es: dolor de mueles
-  - eu: bizkarreko mina
-    es: dolor d'espalda
-  - eu: zauria
-    es: la firida
-  - eu: hanka apurtu
-    es: romper la pierna
-  - eu: errezeta
-    es: la receta
-  - eu: sendagaia / botika
-    es: el medicamentu
-  - eu: pilula
-    es: pastilla
-  - eu: txertoa
-    es: la vacuna
+  - eu: "osasuna"
+    es: "la salú"
+  - eu: "gaixotasuna"
+    es: "la enfermedá"
+  - eu: "gaixorik"
+    es: "malu/a"
+  - eu: "sukarra"
+    es: "fiebre"
+  - eu: "eztula"
+    es: "tos"
+  - eu: "doministikua"
+    es: "espirríu"
+  - eu: "marranta"
+    es: "ronquera / catarru"
+  - eu: "katarroa"
+    es: "catarru"
+  - eu: "gripea"
+    es: "la gripe"
+  - eu: "buruko mina"
+    es: "dolor de cabeza"
+  - eu: "eztarriko mina"
+    es: "dolor de gargüelu"
+  - eu: "sabeleko mina"
+    es: "dolor de barriga"
+  - eu: "hortzeko mina"
+    es: "dolor de mueles"
+  - eu: "bizkarreko mina"
+    es: "dolor d'espalda"
+  - eu: "zauria"
+    es: "la firida"
+  - eu: "hanka apurtu"
+    es: "romper la pierna"
+  - eu: "errezeta"
+    es: "la receta"
+  - eu: "sendagaia / botika"
+    es: "el medicamentu"
+  - eu: "pilula"
+    es: "pastilla"
+  - eu: "txertoa"
+    es: "la vacuna"
 - id: ex-a2-eg1-mp
   type: match-pairs
   pairs:

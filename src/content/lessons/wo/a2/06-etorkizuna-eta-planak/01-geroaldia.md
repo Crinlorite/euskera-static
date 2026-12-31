@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, melo bu Navarra ak Iparralde, batua itam la bu baax; ci kurs bii *egingo* lañuy jëfënte, bu gën a yaatu.)"
+  explanation: 'Partisip yu jeex ci *-n* dañuy jël *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, melo bu Navarra ak Iparralde, batua itam la bu baax; ci kurs bii *egingo* lañuy jëfandikoo, bu gën a yaatu.)'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Mottali: "Datorren urtean 30 urte ___ ditut."'

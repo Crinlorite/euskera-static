@@ -30,7 +30,7 @@ exercises:
   - Hier, j'étais à Bilbao
   - J'ai été à Bilbao
   answer: 2
-  explanation: 'Atzo = hier. Egon nintzen = j''étais / je fus. Passé complet : fait concret et terminé.'
+  explanation: 'Atzo = hier. Egon nintzen = j''étais / je fus. Passé accompli : fait concret et terminé.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
   prompt: Il y a deux ans, nous étions voisins = Duela bi urte bizilagunak ___ .

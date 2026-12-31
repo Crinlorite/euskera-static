@@ -36,12 +36,12 @@ exercises:
   explanation: 'In basco il soggetto dei verbi transitivi ha la marca NORK (-k): Mikel**ek** ha letto il giornale.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Ho mangiato fette tostate e caffè per colazione = Tostadak eta kafea ___ ___ (completa: participio + ausiliare per \"io\")."
+  prompt: 'Ho mangiato fette tostate e caffè per colazione (oggi) = Tostadak eta kafea ___ ___ (completa: participio + ausiliare per "io").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Per \"prendere/mangiare più cose\" si usa *ditut* (ausiliare plurale di ukan): *hartu ditut*. Va bene anche *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Sono andato/a all''euskaltegi a piedi = Euskaltegira oinez ___ ___ (completa: participio + ausiliare).'
+  prompt: 'Sono andato/a all''euskaltegi a piedi (oggi) = Euskaltegira oinez ___ ___ (completa: participio + ausiliare).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitivo + "naiz" per la 1ª persona = "joan naiz".'

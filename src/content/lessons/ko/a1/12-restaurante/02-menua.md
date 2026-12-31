@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: 첫 번째 요리
-  - eu: bigarren platera
-    es: 두 번째 요리
-  - eu: postrea
-    es: 디저트
-  - eu: edaria
-    es: 음료
-  - eu: eguneko menua
-    es: 오늘의 메뉴
-  - eu: karta
-    es: 메뉴판
+  - eu: "lehen platera"
+    es: "첫 번째 요리"
+  - eu: "bigarren platera"
+    es: "두 번째 요리"
+  - eu: "postrea"
+    es: "디저트"
+  - eu: "edaria"
+    es: "음료"
+  - eu: "eguneko menua"
+    es: "오늘의 메뉴"
+  - eu: "karta"
+    es: "단품 메뉴"
 ---
 
 메뉴를 읽을 줄 알면 선택의 폭이 넓어집니다. 대부분의 *jatetxeak*에서는 첫 번째 요리, 두 번째 요리, 디저트의 세 부분으로 이루어진 고전적인 구조를 볼 수 있습니다.

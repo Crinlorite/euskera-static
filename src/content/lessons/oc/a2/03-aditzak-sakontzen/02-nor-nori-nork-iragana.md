@@ -20,7 +20,7 @@ exercises:
   - Li dèc eth libre
   - Te dèc eth libre
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK passat: "eth/era li ac (a eth/era)". Passat complet: "li dèc".'
+  explanation: '*Zion* = NOR-NORI-NORK passat: "eth/era li ac (a eth/era)". Passat complèt: "li dèc".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
   prompt: Com se ditz "T'ac diguí"?
@@ -40,43 +40,43 @@ exercises:
 - id: ex-a2-ad2-fc
   type: flashcards
   cards:
-  - eu: nizun
-    es: jo t'ac (passat)
-  - eu: nion
-    es: jo li ac (passat)
-  - eu: zenidan
-    es: tu m'ac (passat)
-  - eu: zion
-    es: eth/era li ac (passat)
-  - eu: zidan
-    es: eth/era m'ac (passat)
-  - eu: zigun
-    es: eth/era nos ac (passat)
-  - eu: genion
-    es: nosati li ac (passat)
-  - eu: zioten
-    es: eri/eres li ac (passat)
-  - eu: ziguten
-    es: eri/eres nos ac (passat)
-  - eu: zizkidan
-    es: eth/era m'es (pl., passat)
-  - eu: nizkion
-    es: jo li es (pl., passat)
+  - eu: "nizun"
+    es: "jo t'ac (passat)"
+  - eu: "nion"
+    es: "jo li ac (passat)"
+  - eu: "zenidan"
+    es: "tu m'ac (passat)"
+  - eu: "zion"
+    es: "eth/era li ac (passat)"
+  - eu: "zidan"
+    es: "eth/era m'ac (passat)"
+  - eu: "zigun"
+    es: "eth/era mos ac (passat)"
+  - eu: "genion"
+    es: "nosati li ac (passat)"
+  - eu: "zioten"
+    es: "eri/eres li ac (passat)"
+  - eu: "ziguten"
+    es: "eri/eres mos ac (passat)"
+  - eu: "zizkidan"
+    es: "eth/era me les (pl., passat)"
+  - eu: "nizkion"
+    es: "jo li les (pl., passat)"
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
-  - eu: eman zidan
-    es: me dèc
-  - eu: eman nizun
-    es: te dèri
-  - eu: eman zion
-    es: li dèc
-  - eu: eman nion
-    es: li dèri
-  - eu: eman ziguten
-    es: mos dèren
-  - eu: eman nizkion
-    es: li dèri (es)
+  - eu: "eman zidan"
+    es: "me dèc"
+  - eu: "eman nizun"
+    es: "te dè"
+  - eu: "eman zion"
+    es: "li dèc"
+  - eu: "eman nion"
+    es: "li dè"
+  - eu: "eman ziguten"
+    es: "mos dèren"
+  - eu: "eman nizkion"
+    es: "li dè (les)"
 ---
 
 Eth passat NOR-NORI-NORK seguís era madeisha logica qu'eth present, mès damb marques de **passat** (es terminacions en -**n** e era iniciala que càmbie).
@@ -140,7 +140,7 @@ Compara present e passat:
 | M'ac regalèc era mia mairia | *Amonak oparitu **zidan*** |
 | Mos ac ensenhèc eth professor | *Irakasleak erakutsi **zigun*** |
 | Les escriuí ua letra | *Eskutitz bat idatzi **nien*** |
-| Per qué non m'ac diguères? | *Zergatik ez **zenidan** esan?* |
+| Per qué non m'ac digueres? | *Zergatik ez **zenidan** esan?* |
 
 ## Vèrbs especiaus damb NOR-NORI-NORK passat
 

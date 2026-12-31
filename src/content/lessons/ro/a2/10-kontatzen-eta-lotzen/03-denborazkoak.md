@@ -106,7 +106,7 @@ Propozițiile tale știu deja CE s-a întâmplat; această lecție te învață 
 
 Se construiește pe **-n**-ul pe care l-ai învățat ieri la *zehar-galderak* (vezi cum se leagă totul?):
 
-| Directă | Cu "când" |
+| Directă | Cu „când” |
 |---|---|
 | *iristen naiz* | *iristen naiz**enean*** — când ajung |
 | *iritsi nintzen* | *iritsi nintzen**ean*** — când am ajuns |

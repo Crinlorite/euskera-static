@@ -76,12 +76,18 @@ exercises:
 - id: ex-prec-mp
   type: match-pairs
   pairs:
-  - { eu: 'Botilak lau euro balio du', es: 'Бутилката струва 4 евро' }
-  - { eu: 'Hau garestia da!', es: 'Това е скъпо!' }
-  - { eu: 'Merkeak ere ez!', es: 'Не са и евтини!' }
-  - { eu: 'Zenbat da dena?', es: 'Колко е всичко?' }
-  - { eu: 'Tori!', es: 'Заповядай!' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Ето ви рестото' }
+  - eu: "Botilak lau euro balio du"
+    es: "Бутилката струва 4 евро"
+  - eu: "Hau garestia da!"
+    es: "Това е скъпо!"
+  - eu: "Merkeak ere ez!"
+    es: "Не са и евтини!"
+  - eu: "Zenbat da dena?"
+    es: "Колко е всичко?"
+  - eu: "Tori!"
+    es: "Заповядай!"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Ето Ви рестото"
 ---
 
 За да пазаруваш, трябва да можеш да питаш за цената и да разбираш отговора. На баски има два основни въпроса, според това дали гледаш продукт на щанда, или вече искаш да платиш.

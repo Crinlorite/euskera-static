@@ -15,15 +15,15 @@ exercises:
   type: multiple-choice
   prompt: '"Alaia" signifique…'
   options:
-  - avorrit
-  - alègre
-  - nerviós
-  - calhat
+  - 'engüejat'
+  - 'alègre'
+  - 'nerviós'
+  - 'carat'
   answer: 1
   explanation: '*alaia* ei "alègre". Ei un des adjectius de caractèr mès comuns.'
 - id: ex-iza-mc2
   type: multiple-choice
-  prompt: Vòs díder "Mèn pair ei trabalhador". Quina ei era forma corrècta?
+  prompt: 'Vòs díder "Eth mèn pair ei trabalhador". Quina ei era forma corrècta?'
   options:
   - Nire aita lan da
   - Nire aita langilea da
@@ -43,7 +43,7 @@ exercises:
   explanation: '*atsegina* o *jatorra* servissen entà "simpatica" / "agradable".'
 - id: ex-iza-fb2
   type: fill-in-blank
-  prompt: Hura isila da, baina ni ___ naiz. (Eth ei calhat, mès jo sò parlaire)
+  prompt: 'Hura isila da, baina ni ___ naiz. (Eth ei carat, mès jo sò parlaire)'
   answers:
   - berritsua
   - hiztuna
@@ -64,61 +64,61 @@ exercises:
 - id: ex-iza-fc
   type: flashcards
   cards:
-  - eu: alaia
-    es: alègre
-  - eu: jatorra
-    es: simpatic, agradable
-  - eu: atsegina
-    es: amable, agradable
-  - eu: ona
-    es: bon/bona
-  - eu: txarra
-    es: maishant/maishanta
-  - eu: isila
-    es: calhat/silenciós
-  - eu: berritsua
-    es: parlaire
-  - eu: lasaia
-    es: tranquille
-  - eu: urduria
-    es: nerviós
-  - eu: langilea
-    es: trabalhador
-  - eu: alferra
-    es: mandrós/pigre
-  - eu: ausarta
-    es: valent
-  - eu: beldurtia
-    es: medrós
-  - eu: bihurria
-    es: trast
-  - eu: zintzoa
-    es: formau, onrat
-  - eu: serioa
-    es: seriós
-  - eu: lotsatia
-    es: timid
-  - eu: bikaina
-    es: excellent, estupend
+  - eu: "alaia"
+    es: "alègre"
+  - eu: "jatorra"
+    es: "simpatic, agradable"
+  - eu: "atsegina"
+    es: "amable, agradable"
+  - eu: "ona"
+    es: "bon/bona"
+  - eu: "txarra"
+    es: "maishant/maishanta"
+  - eu: "isila"
+    es: "carat/silenciós"
+  - eu: "berritsua"
+    es: "parlaire"
+  - eu: "lasaia"
+    es: "tranquil"
+  - eu: "urduria"
+    es: "nerviós"
+  - eu: "langilea"
+    es: "trabalhador"
+  - eu: "alferra"
+    es: "guiterós/pigre"
+  - eu: "ausarta"
+    es: "valent"
+  - eu: "beldurtia"
+    es: "paurós"
+  - eu: "bihurria"
+    es: "trast"
+  - eu: "zintzoa"
+    es: "formau, onèst"
+  - eu: "serioa"
+    es: "seriós"
+  - eu: "lotsatia"
+    es: "timid"
+  - eu: "bikaina"
+    es: "excellent, formidable"
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: alègre
-  - eu: isila
-    es: calhat
-  - eu: berritsua
-    es: parlaire
-  - eu: lasaia
-    es: tranquil
-  - eu: urduria
-    es: nerviós
-  - eu: langilea
-    es: trabalhador
-  - eu: alferra
-    es: mandrós
-  - eu: jatorra
-    es: simpatic
+  - eu: "alaia"
+    es: "alègre"
+  - eu: "isila"
+    es: "carat"
+  - eu: "berritsua"
+    es: "parlaire"
+  - eu: "lasaia"
+    es: "tranquil"
+  - eu: "urduria"
+    es: "nerviós"
+  - eu: "langilea"
+    es: "trabalhador"
+  - eu: "alferra"
+    es: "guiterós"
+  - eu: "jatorra"
+    es: "simpatic"
 ---
 
 Après de descríuer com ei ua persona fisicament, çò naturau ei explicar **com ei per laguens**: eth sòn caractèr, era sua manèra d'èster. En basc, aguesti adjectius tanben se bastissen damb **izan** + adjectiu + `-a`, parièr qu'es fisics.

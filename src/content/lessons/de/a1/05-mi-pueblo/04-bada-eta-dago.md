@@ -5,7 +5,7 @@ code: 04-bada-eta-dago
 unit: 05-mi-pueblo
 level: a1
 order: 4
-title: Gibt es…? — Existenz mit bada/badago
+title: Gibt es…? – Existenz mit bada/badago
 estimatedMinutes: 12
 covers:
 - existence-bada
@@ -22,28 +22,28 @@ exercises:
   - Auzoan tabernan dago?
   - Auzoan tabernara dago?
   answer: 1
-  explanation: '"Bada(go)" drückt Existenz aus und „tabernarik“ ist der Partitiv „-rik“, der typisch für Existenzfragen und -verneinungen ist.'
+  explanation: '„Bada(go)“ drückt Existenz aus und „tabernarik“ ist der Partitiv „-rik“, der typisch für Existenzfragen und -verneinungen ist.'
 - id: ex-bd-mc2
   type: multiple-choice
-  prompt: '"Ez dago supermerkaturik" bedeutet …'
+  prompt: '„Ez dago supermerkaturik“ bedeutet …'
   options:
   - Ich bin nicht im Supermarkt
   - Der Supermarkt ist nicht da
   - Es gibt keinen Supermarkt
   - Ich gehe zum Supermarkt
   answer: 2
-  explanation: '"Ez dago + X-rik" = „es gibt kein/e/n X“. Der Partitiv -rik wird bei unbestimmten Substantiven in der Verneinung verwendet.'
+  explanation: '„Ez dago + X-rik“ = „es gibt kein/e/n X“. Der Partitiv -rik wird bei unbestimmten Substantiven in der Verneinung verwendet.'
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Ja, es gibt = Bai, ___."
   answers: ["badago", "badaude", "bada", badira]
-  explanation: "\"Badago\" = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“. Es gehen auch \"badaude\" (wenn es mehrere sind) und \"bada\"."
+  explanation: '„Badago“ = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“. Es gehen auch „badaude“ (wenn es mehrere sind) und „bada“.'
 - id: ex-bd-fb2
   type: fill-in-blank
   prompt: 'Verneinung: Hier gibt es keine Bäckerei = Hemen ez dago okindegi___.'
   answers:
   - rik
-  explanation: 'Bei "ez dago" (es gibt kein/e/n) erhält das Substantiv nach einem Vokal "-rik": "okindegi" + rik = "okindegirik". Nach einem Konsonanten ist es "-ik".'
+  explanation: 'Bei „ez dago“ (es gibt kein/e/n) erhält das Substantiv nach einem Vokal „-rik“: „okindegi“ + rik = „okindegirik“. Nach einem Konsonanten ist es „-ik“.'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Hauptunterschied zwischen „dago“ und „badago“:"
@@ -53,7 +53,7 @@ exercises:
   - 'dago ist Präsens, badago ist Vergangenheit'
   - 'dago ist Singular, badago ist Plural'
   answer: 0
-  explanation: "\"Dago\" ist die neutrale Form für „ist“ oder „es gibt“ (Hemen taberna bat dago). \"Ba-\" ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt."
+  explanation: '„Dago“ ist die neutrale Form für „ist“ oder „es gibt“ (Hemen taberna bat dago). „Ba-“ ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt.'
 - id: ex-bd-fc
   type: flashcards
   cards:
@@ -98,8 +98,8 @@ Im Deutschen verwenden wir zwei verschiedene Verben, „geben“ („es gibt“)
 
 | Konzept | Muster im Baskischen | Beispiel |
 |---|---|---|
-| **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* — Gibt es eine Bar im Viertel? |
-| **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. — Die Bar ist in der Straße. |
+| **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* – Gibt es eine Bar im Viertel? |
+| **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. – Die Bar ist in der Straße. |
 
 Wenn du fragst, ob etwas **existiert** (nicht wo es ist, sondern ob es das gibt), verwende das Muster mit **bada(go)**.
 
@@ -107,25 +107,25 @@ Wenn du fragst, ob etwas **existiert** (nicht wo es ist, sondern ob es das gibt)
 
 Beide Formen sind gebräuchlich:
 
-- **Ba al dago + X-rik?** — Standardform (mit der Fragepartikel *al*).
-- **Bada(go) + X-rik?** — umgangssprachliche Form, ohne *al*.
+- **Ba al dago + X-rik?** – Standardform (mit der Fragepartikel *al*).
+- **Bada(go) + X-rik?** – umgangssprachliche Form, ohne *al*.
 
 Beispiele:
 
-- ***Ba al dago* botikarik herrian?** — Gibt es eine Apotheke im Dorf?
-- ***Badago* supermerkaturik auzoan?** — Gibt es einen Supermarkt im Viertel?
-- ***Ba al dago* komun publikorik?** — Gibt es öffentliche Toiletten?
+- ***Ba al dago* botikarik herrian?** – Gibt es eine Apotheke im Dorf?
+- ***Badago* supermerkaturik auzoan?** – Gibt es einen Supermarkt im Viertel?
+- ***Ba al dago* komun publikorik?** – Gibt es öffentliche Toiletten?
 
 ## Die bejahende Antwort
 
 Um mit **„Ja, gibt es“** zu antworten, verwendet man die Verschmelzung **bai, badago**:
 
-- **Bai, badago.** — Ja, gibt es (eins).
-- **Bai, badaude.** — Ja, gibt es (mehrere).
+- **Bai, badago.** – Ja, gibt es (eins).
+- **Bai, badaude.** – Ja, gibt es (mehrere).
 
 Und man kann sie erweitern:
 
-- **Bai, badago botika handi bat eskolaren ondoan.** — Ja, es gibt eine große Apotheke neben der Schule.
+- **Bai, badago botika handi bat eskolaren ondoan.** – Ja, es gibt eine große Apotheke neben der Schule.
 
 ## Die verneinende Antwort: -rik
 
@@ -138,19 +138,19 @@ Um **„es gibt keine/n“** zu sagen, verwenden wir den Partitiv **`-rik`** am 
 | *Ez dago **kafetegirik**.* | Es gibt kein Café. |
 | *Ez dago **komun publikorik**.* | Es gibt keine öffentlichen Toiletten. |
 
-> Das Suffix **`-rik`** (oder `-ik` nach einem Konsonanten) ist der „Partitiv“: Es kennzeichnet ein unbestimmtes Substantiv in Fragen und Verneinungen. Wir werden es auch bei anderen Verben sehen (*Ez dut anaiarik* — „ich habe keine Brüder“).
+> Das Suffix **`-rik`** (oder `-ik` nach einem Konsonanten) ist der „Partitiv“: Es kennzeichnet ein unbestimmtes Substantiv in Fragen und Verneinungen. Wir werden es auch bei anderen Verben sehen (*Ez dut anaiarik* – „ich habe keine Brüder“).
 
 ## Wenn du schon weißt, dass es existiert – Frage nach dem Ort
 
 Sobald dir bestätigt wird, dass es existiert, ist es naheliegend zu fragen, **wo es ist**, und dann wechselst du zum Muster aus der vorherigen Lektion:
 
-> — *Ba al dago kutxazain automatikorik herrian?* — Gibt es einen Geldautomaten im Dorf?
+> — *Ba al dago kutxazain automatikorik herrian?* – Gibt es einen Geldautomaten im Dorf?
 >
-> — *Bai, badago.* — Ja, gibt es.
+> — *Bai, badago.* – Ja, gibt es.
 >
-> — ***Non dago?*** — Wo ist er?
+> — ***Non dago?*** – Wo ist er?
 >
-> — *Banketxearen ondoan dago.* — Er ist neben der Bank.
+> — *Banketxearen ondoan dago.* – Er ist neben der Bank.
 
 ## Vollständiger Mini-Dialog
 

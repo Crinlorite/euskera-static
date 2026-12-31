@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: '"Okindegia" kommt von *okin* (Bäcker); das Suffix *-degi* bedeutet „Ort, an dem es ... gibt“.'
+  explanation: '„Okindegia“ kommt von *okin* (Bäcker); das Suffix *-degi* bedeutet „Ort, an dem es ... gibt“.'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: Du möchtest legatza (Seehecht) kaufen. In welches Geschäft gehst du?
@@ -122,8 +122,8 @@ Viele Geschäftsnamen enden auf **-tegi** (oder **-degi** nach *n* oder *l*, wie
 
 Um zu einem Geschäft zu gehen, verwende den Fall **NORA** mit dem Suffix `-ra` (Ziel):
 
-- *Okindegi**ra** noa.* — Ich gehe zur Bäckerei.
-- *Harategi**ra** joango naiz.* — Ich werde zur Metzgerei gehen.
-- *Fruta-denda**ra** joaten naiz astero.* — Ich gehe jede Woche in den Obstladen.
+- *Okindegi**ra** noa.* – Ich gehe zur Bäckerei.
+- *Harategi**ra** joango naiz.* – Ich werde zur Metzgerei gehen.
+- *Fruta-denda**ra** joaten naiz astero.* – Ich gehe jede Woche in den Obstladen.
 
 > **Kultureller Hinweis:** Viele Familien teilen ihre Einkäufe immer noch auf: den Fisch im *arrandegia* des Viertels, das Brot im *okindegia*, und nur den Rest im Supermarkt. Es ist üblich, „*okindegira noa*“ als alltäglichen Ausdruck zu hören.

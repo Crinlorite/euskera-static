@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — الرياضة، من ملعب الباسك إلى المصب
+title: 'Kirolak — الرياضة، من ملعب frontoia إلى المصب'
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Irabazi* = الفوز؛ غريمها الأزلي، *galdu* = الخسارة. التعادل هو *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: ما هي رياضة ملعب الفرونتون؟
+  prompt: 'ما هي رياضة ملعب *frontoia*؟'
   options:
   - Igeriketa
   - Pilota
@@ -37,7 +37,7 @@ exercises:
   explanation: "*Entrenatu* = يتدرّب؛ ويأتي مع NOR: entrenatzen naiz. *Astean bitan* = مرتين في الأسبوع."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: "أعرف السباحة جيدًا = nahiko ondo ___ dakit."
+  prompt: 'أعرف السباحة جيدًا إلى حد ما = nahiko ondo ___ dakit.'
   answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
   explanation: "*Igeri egin* = يسبح؛ مع الفعل *jakin*: *igeri dakit* (أعرف السباحة)؛ وأيضًا *igerian dakit*. مثل *hitz egiten dakit* — للتعبير عن المهارات مع الفعل JAKIN."
 - id: ex-a2-na3-fc

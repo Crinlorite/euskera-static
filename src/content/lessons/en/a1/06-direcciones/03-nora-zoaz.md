@@ -104,16 +104,16 @@ exercises:
 - id: ex-nz-mp
   type: match-pairs
   pairs:
-  - eu: Nora zoaz?
-    es: Where are you going?
-  - eu: Etxera noa
-    es: I'm going home
-  - eu: Eskolara noa
-    es: I'm going to school
-  - eu: Zertara zoaz?
-    es: What are you going for?
-  - eu: Erostera
-    es: To go shopping
+  - eu: "Nora zoaz?"
+    es: "Where are you going?"
+  - eu: "Etxera noa"
+    es: "I'm going home"
+  - eu: "Eskolara noa"
+    es: "I'm going to school"
+  - eu: "Zertara zoaz?"
+    es: "What are you going for?"
+  - eu: "Erostera"
+    es: "To buy"
 ---
 
 The **NORA case** (also called *allative*) marks the **destination** of a movement: where you are going. In English, it's usually translated with the preposition **"to"** ("I'm going *to* the house", "*to* Bilbao", "*to the* park").

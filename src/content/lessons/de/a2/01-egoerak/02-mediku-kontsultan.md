@@ -5,7 +5,7 @@ code: 02-mediku-kontsultan
 unit: 01-egoerak
 level: a2
 order: 2
-title: Mediku-kontsultan — Dialog in der Arztpraxis
+title: Mediku-kontsultan – Dialog in der Arztpraxis
 estimatedMinutes: 12
 covers:
 - a2-doctor-visit
@@ -36,7 +36,7 @@ exercises:
   prompt: Ich möchte einen Termin vereinbaren = Hitzordua eskatu nahi ___.
   answers:
   - dut
-  explanation: '*Nahi izan* ist transitiv: es erfordert *dut*. *Hitzordua eskatu nahi dut* — ich möchte einen Termin vereinbaren.'
+  explanation: '*Nahi izan* ist transitiv: es erfordert *dut*. *Hitzordua eskatu nahi dut* – ich möchte einen Termin vereinbaren.'
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
@@ -78,9 +78,9 @@ Diese Lektion ist eine **vollständige Simulation eines Arztbesuchs**. Sie verbi
 
 Varianten:
 
-- *Hitzordua emango didazu?* — Können Sie mir einen Termin geben?
-- *Larrialdietara joan behar dut.* — Ich muss in die Notaufnahme.
-- *Bihar goizerako badago tarterik?* — Gibt es morgen früh einen freien Termin?
+- *Hitzordua emango didazu?* – Können Sie mir einen Termin geben?
+- *Larrialdietara joan behar dut.* – Ich muss in die Notaufnahme.
+- *Bihar goizerako badago tarterik?* – Gibt es morgen früh einen freien Termin?
 
 ## Häufigkeit mit -**ero** / -**ro**
 
@@ -102,10 +102,10 @@ Um „jede + Zeiteinheit“ auszudrücken, hängt das Baskische an das Zeitnomen
 
 Die Anweisungen des Arztes enthalten oft diese Formulierungen:
 
-- *Jan **baino lehen*** — vor dem Essen
-- *Jan **ondoren*** / *Jan **eta gero*** — nach dem Essen
-- *Goizean baraurik* — morgens auf nüchternen Magen
-- *Lo egin baino lehen* — vor dem Schlafen
+- *Jan **baino lehen*** – vor dem Essen
+- *Jan **ondoren*** / *Jan **eta gero*** – nach dem Essen
+- *Goizean baraurik* – morgens auf nüchternen Magen
+- *Lo egin baino lehen* – vor dem Schlafen
 
 ## „Besser“ / „schlechter“
 
@@ -118,7 +118,7 @@ Um zu antworten, wie es dir geht:
 | Unverändert | *Berdin nago* |
 | Viel besser | *Askoz hobeto* |
 
-> **Hinweis:** *hobe* (Adjektiv) und *hobeto* (Adverb) sind unregelmäßig. Es gibt kein *\*onago* — der Komparativ von *ona* ist *hobea*. Wir werden das in Einheit 4 im Detail behandeln.
+> **Hinweis:** *hobe* (Adjektiv) und *hobeto* (Adverb) sind unregelmäßig. Es gibt kein *\*onago* – der Komparativ von *ona* ist *hobea*. Wir werden das in Einheit 4 im Detail behandeln.
 
 ## Beispieldialog
 
@@ -136,11 +136,11 @@ Um zu antworten, wie es dir geht:
 
 ## Wichtige Sätze zum Auswendiglernen
 
-- *Hitzordua eskatu nahi dut.* — Ich möchte einen Termin vereinbaren.
-- *Min handia daukat hemen.* — Ich habe hier starke Schmerzen.
-- *Duela bi egun hasi zen.* — Es hat vor zwei Tagen angefangen.
-- *Errezeta emango dizut.* — Ich gebe Ihnen ein Rezept.
-- *Errezetarik gabe saltzen al duzue?* — Verkaufen Sie das rezeptfrei?
-- *Bajan nago.* — Ich bin krankgeschrieben.
+- *Hitzordua eskatu nahi dut.* – Ich möchte einen Termin vereinbaren.
+- *Min handia daukat hemen.* – Ich habe hier starke Schmerzen.
+- *Duela bi egun hasi zen.* – Es hat vor zwei Tagen angefangen.
+- *Errezeta emango dizut.* – Ich gebe Ihnen ein Rezept.
+- *Errezetarik gabe saltzen al duzue?* – Verkaufen Sie das rezeptfrei?
+- *Bajan nago.* – Ich bin krankgeschrieben.
 
 > **Kultureller Hinweis:** Osakidetza (das öffentliche baskische Gesundheitssystem) hat seine eigene zweisprachige Terminologie; viele Formulare und Schilder erscheinen zuerst auf Baskisch. Sich mit Wörtern wie *anbulatorioa*, *larrialdiak* oder *errezeta* vertraut zu machen, hilft dir, dich in jeder Einrichtung zurechtzufinden.

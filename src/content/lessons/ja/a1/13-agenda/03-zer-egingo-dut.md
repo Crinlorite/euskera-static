@@ -41,7 +41,7 @@ exercises:
   explanation: '*Ikusi* + *-ko* = *ikusiko*。語尾の -ko が未来を表します。'
 - id: ex-fut-fb2
   type: fill-in-blank
-  prompt: 「君たちと一緒に行きます」 = Zuekin joan___ naiz.
+  prompt: '「あなたたちと一緒に行きます」 = Zuekin joan___ naiz.'
   answers:
   - go
   - GO
@@ -50,30 +50,30 @@ exercises:
 - id: ex-fut-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: 行きます
-  - eu: etorriko zara?
-    es: 来ますか？
-  - eu: ikusiko dut
-    es: それを見ます
-  - eu: eskatuko dugu
-    es: 注文します
-  - eu: jango dut
-    es: 食べます
-  - eu: edango dugu
-    es: 飲みます
-  - eu: lan egingo dut
-    es: 働きます
-  - eu: erosiko dut
-    es: それを買います
-  - eu: esango diot
-    es: 彼／彼女にそれを言います
-  - eu: egongo gara
-    es: います／いる予定です
-  - eu: izango da
-    es: 〜でしょう
-  - eu: ekarriko dut
-    es: それを持ってきます
+  - eu: "joango naiz"
+    es: "行きます"
+  - eu: "etorriko zara?"
+    es: "来ますか？"
+  - eu: "ikusiko dut"
+    es: "それを見ます"
+  - eu: "eskatuko dugu"
+    es: "注文します"
+  - eu: "jango dut"
+    es: "食べます"
+  - eu: "edango dugu"
+    es: "飲みます"
+  - eu: "lan egingo dut"
+    es: "働きます"
+  - eu: "erosiko dut"
+    es: "それを買います"
+  - eu: "esango diot"
+    es: "彼/彼女にそれを言います"
+  - eu: "egongo gara"
+    es: "います／いる予定です"
+  - eu: "izango da"
+    es: "〜でしょう"
+  - eu: "ekarriko dut"
+    es: "それを持ってきます"
 - id: ex-fut-mp
   type: match-pairs
   pairs:

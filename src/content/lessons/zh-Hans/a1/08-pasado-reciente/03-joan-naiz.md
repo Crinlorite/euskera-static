@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-03-jn-mc1
   type: multiple-choice
-  prompt: '"Etxera joan naiz" 的意思是…'
+  prompt: '"Etxera joan naiz" 的意思是……'
   options:
   - 我回家
   - 我回家了
@@ -31,7 +31,7 @@ exercises:
   - '因为它是一个不规则动词'
   - '因为它属于第一变位动词'
   answer: 1
-  explanation: 不带宾语的动词（去、来、醒来...）使用 izan (naiz/zara/da)。带宾语的动词使用 ukan (dut/duzu/du)。
+  explanation: '不带宾语的动词（去、来、醒来……）使用 izan (naiz/zara/da)。带宾语的动词使用 ukan (dut/duzu/du)。'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 你想说“Maialen 来晚了”。应该怎么说？
@@ -44,53 +44,53 @@ exercises:
   explanation: '*Etorri* (来) 是不及物动词，所以使用 *izan*。“她” → *da*。主语不带 *-k*。结果是：*Maialen berandu etorri da*。'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: 我醒晚了 = Berandu esnatu ___。
+  prompt: '我醒晚了（今天） = Berandu esnatu ___。'
   answers:
   - naiz
   explanation: '"*Esnatu*" (醒来) 是不及物动词，使用 izan；“我” → *naiz*。'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: 他们去看电影了 = Zinera joan ___。
+  prompt: '他们去看电影了（今天） = Zinera joan ___。'
   answers:
   - dira
   explanation: '"*Joan*" 使用 izan；“他们” → *dira*。结果是：*haiek zinera joan dira*。'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
-  - eu: joan naiz
-    es: 我去了
-  - eu: etorri naiz
-    es: 我来了
-  - eu: ibili naiz
-    es: 我走过 / 我逛过
-  - eu: esnatu naiz
-    es: 我醒了
-  - eu: jaiki naiz
-    es: 我起床了
-  - eu: dutxatu naiz
-    es: 我洗澡了
-  - eu: jantzi naiz
-    es: 我穿好衣服了
-  - eu: oheratu naiz
-    es: 我上床睡觉了
-  - eu: lokartu naiz
-    es: 我睡着了
-  - eu: erori naiz
-    es: 我摔倒了
-  - eu: eseri naiz
-    es: 我坐下了
-  - eu: igo naiz
-    es: 我上去了
-  - eu: jaitsi naiz
-    es: 我下去了
-  - eu: sartu naiz
-    es: 我进去了
-  - eu: atera naiz
-    es: 我出去了
-  - eu: gaixotu naiz
-    es: 我生病了
-  - eu: egon naiz
-    es: 我待过 / 我在过
+  - eu: "joan naiz"
+    es: "我去了"
+  - eu: "etorri naiz"
+    es: "我来了"
+  - eu: "ibili naiz"
+    es: "我走过 / 我逛过"
+  - eu: "esnatu naiz"
+    es: "我醒了"
+  - eu: "jaiki naiz"
+    es: "我起床了"
+  - eu: "dutxatu naiz"
+    es: "我洗澡了"
+  - eu: "jantzi naiz"
+    es: "我穿好衣服了"
+  - eu: "oheratu naiz"
+    es: "我上床睡觉了"
+  - eu: "lokartu naiz"
+    es: "我睡着了"
+  - eu: "erori naiz"
+    es: "我摔倒了"
+  - eu: "eseri naiz"
+    es: "我坐下了"
+  - eu: "igo naiz"
+    es: "我上去了"
+  - eu: "jaitsi naiz"
+    es: "我下去了"
+  - eu: "sartu naiz"
+    es: "我进去了"
+  - eu: "atera naiz"
+    es: "我出去了"
+  - eu: "gaixotu naiz"
+    es: "我生病了"
+  - eu: "egon naiz"
+    es: "我待过"
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:

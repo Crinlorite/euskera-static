@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Завтра я пойду в спорткомплекс\" =…"
+  prompt: '«Завтра я пойду в спорткомплекс» =…'
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
@@ -26,7 +26,7 @@ exercises:
   explanation: "Будущее время: *joan + go = joango* + *naiz* (я). *Kiroldegira* = в спорткомплекс (суффикс направления -ra)."
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"В субботу я встречусь с Майален выпить кофе" =…'
+  prompt: '«В субботу я встречусь с Майален выпить кофе» =…'
   options:
   - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
   - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
@@ -36,7 +36,7 @@ exercises:
   explanation: '*Larunbatean* (в субботу) + *Maialenekin* (с Майален) + *geratuko naiz* (встречусь) + *kafea hartzeko* (чтобы выпить кофе).'
 - id: ex-nast-fb1
   type: fill-in-blank
-  prompt: '"На следующей неделе у меня будут экзамены" = ___ astean azterketak izango ditut.'
+  prompt: '«На следующей неделе у меня будут экзамены» = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
   - hurrengo
@@ -44,24 +44,35 @@ exercises:
   explanation: '*Datorren* — «следующий» (букв. «который идёт»). *Datorren astean* — «на следующей неделе».'
 - id: ex-nast-fb2
   type: fill-in-blank
-  prompt: '"В пятницу я пойду гулять с друзьями" = Ostiralean lagunekin atera___ naiz.'
+  prompt: '«В пятницу я пойду гулять с друзьями» = Ostiralean lagunekin atera___ naiz.'
   answers:
   - ko
   explanation: '*Atera* + *ko* + *naiz* = *aterako naiz* (пойду гулять). Глагол на -a → -ko.'
 - id: ex-nast-fc
   type: flashcards
   cards:
-    - { eu: "agenda", es: "ежедневник" }
-    - { eu: "Asteko agenda", es: "Расписание на неделю" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "Что ты будешь делать в понедельник?" }
-    - { eu: "Kiroldegira joango naiz", es: "Я пойду в спорткомплекс" }
-    - { eu: "Lagunekin afaltzera joango gara", es: "Мы пойдём ужинать с друзьями" }
-    - { eu: "Asteburu honetan mendira joango gara", es: "На этих выходных мы пойдём в горы" }
-    - { eu: "Datorren astean lan asko izango dut", es: "На следующей неделе у меня будет много работы" }
-    - { eu: "Ostiralean parranda egingo dugu", es: "В пятницу пойдём тусоваться" }
-    - { eu: "Bilera dut hamarretan", es: "У меня встреча в десять" }
-    - { eu: "Libre zaude?", es: "Ты свободен?" }
-    - { eu: "Geratuko gara?", es: "Встретимся?" }
+  - eu: "agenda"
+    es: "ежедневник"
+  - eu: "Asteko agenda"
+    es: "Расписание на неделю"
+  - eu: "Zer egingo duzu astelehenean?"
+    es: "Что ты будешь делать в понедельник?"
+  - eu: "Kiroldegira joango naiz"
+    es: "Я пойду в спорткомплекс"
+  - eu: "Lagunekin afaltzera joango gara"
+    es: "Мы пойдём ужинать с друзьями"
+  - eu: "Asteburu honetan mendira joango gara"
+    es: "На этих выходных мы пойдём в горы"
+  - eu: "Datorren astean lan asko izango dut"
+    es: "На следующей неделе у меня будет много работы"
+  - eu: "Ostiralean parranda egingo dugu"
+    es: "В пятницу пойдём тусоваться"
+  - eu: "Bilera dut hamarretan"
+    es: "У меня собрание в десять"
+  - eu: "Libre zaude?"
+    es: "Ты свободен/свободна?"
+  - eu: "Geratuko gara?"
+    es: "Встретимся?"
 - id: ex-nast-mp
   type: match-pairs
   pairs:

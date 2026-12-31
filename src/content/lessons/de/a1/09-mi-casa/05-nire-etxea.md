@@ -5,7 +5,7 @@ code: 05-nire-etxea
 unit: 09-mi-casa
 level: a1
 order: 5
-title: Nire etxea — Das eigene Haus beschreiben
+title: Nire etxea – Das eigene Haus beschreiben
 estimatedMinutes: 12
 covers:
 - house-description
@@ -23,22 +23,22 @@ exercises:
   - Norekin bizi zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Zenbat" = wie viel/e, "gela" = Zimmer, "ditu" = es hat (mehrere Objekte).'
+  explanation: '„Zenbat“ = wie viel/e, „gela“ = Zimmer, „ditu“ = es hat (mehrere Objekte).'
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "Mein Haus ist hell = Nire etxea ___ da."
   answers: ["argitsua", "argia", argiz betea]
-  explanation: "\"Argitsua\" = hell (von \"argi\" = Licht + Suffix -tsu für Fülle). Es geht auch \"argia\"."
+  explanation: '„Argitsua“ = hell (von „argi“ = Licht + Suffix -tsu für Fülle). Es geht auch „argia“.'
 - id: ex-09-05-mc2
   type: multiple-choice
-  prompt: '"Etxea hirugarren solairuan dago" bedeutet ...'
+  prompt: '„Etxea hirugarren solairuan dago“ bedeutet ...'
   options:
   - Das Haus hat drei Zimmer
   - Das Haus ist im dritten Stockwerk
   - Das Haus hat drei Fenster
   - Das Haus kostet dreitausend
   answer: 1
-  explanation: '"Hirugarren" = dritte/r/s, "solairua" = Stockwerk, "dago" = es ist/befindet sich. „Es ist im dritten Stockwerk“.'
+  explanation: '„Hirugarren“ = dritte/r/s, „solairua“ = Stockwerk, „dago“ = es ist/befindet sich. „Es ist im dritten Stockwerk“.'
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
@@ -120,7 +120,7 @@ In dieser Lektion wird alles aus Thema 9 zusammengefasst: die Zimmer, die Möbel
 | *garestia* | teuer |
 | *merkea* | billig |
 
-> Erinnere dich an das Muster **NOLAKOA da?**, das du schon in anderen Einheiten gesehen hast: Die Antwort enthält das Adjektiv + das finale `-a` + das Verb *izan*. Bsp.: *Nire etxea **handia da**.* — Mein Haus ist groß.
+> Erinnere dich an das Muster **NOLAKOA da?**, das du schon in anderen Einheiten gesehen hast: Die Antwort enthält das Adjektiv + das finale `-a` + das Verb *izan*. Bsp.: *Nire etxea **handia da**.* – Mein Haus ist groß.
 
 ## Ein Beispielabsatz
 

@@ -21,7 +21,7 @@ exercises:
   - أنا خائف
   - أنا سعيد
   answer: 2
-  explanation: '*Beldur* = خوف. *Beldur naiz* = "أنا خائف" (حرفياً: "أنا خوف"). في اللغة الباسكية، العديد من المشاعر تأتي مع *izan*.'
+  explanation: '*Beldur* = خوف. *Beldur naiz* = "أنا خائف" (حرفيًا: "أنا خوف"). في اللغة الباسكية، العديد من المشاعر تأتي مع *izan*.'
 - id: ex-a2-de5-mc2
   type: multiple-choice
   prompt: '"Hala ere, etorriko naiz" تعني...'
@@ -31,7 +31,7 @@ exercises:
   - لأنني سآتي
   - إذا سآتي
   answer: 1
-  explanation: '*Hala ere* = مع ذلك، رغم ذلك. إنه رابط استدراكي مفيد جداً.'
+  explanation: '*Hala ere* = مع ذلك، رغم ذلك. إنه رابط استدراكي مفيد جدًا.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
   prompt: أنا متوتر بسبب الامتحان = Azterketagatik urduri ___ .
@@ -42,51 +42,51 @@ exercises:
 - id: ex-a2-de5-fc
   type: flashcards
   cards:
-  - eu: pozik
-    es: سعيد/ة
-  - eu: triste
-    es: حزين/ة
-  - eu: haserre
-    es: غاضب/ة
-  - eu: urduri
-    es: متوتر/ة
-  - eu: lasai
-    es: هادئ/ة
-  - eu: aspertuta
-    es: شاعر/ة بالملل
-  - eu: nekatuta
-    es: متعب/ة
-  - eu: beldur naiz
-    es: أنا خائف/ة
-  - eu: lotsatuta
-    es: خجلان/ة
-  - eu: maitemindurik
-    es: مغرم/ة
-  - eu: beraz
-    es: لذلك
-  - eu: hala ere
-    es: مع ذلك
-  - eu: gainera
-    es: بالإضافة إلى ذلك
-  - eu: azkenik
-    es: أخيراً
-  - eu: alde batetik / bestetik
-    es: من ناحية / من ناحية أخرى
+  - eu: "pozik"
+    es: "سعيد/ة"
+  - eu: "triste"
+    es: "حزين/ة"
+  - eu: "haserre"
+    es: "غاضب/ة"
+  - eu: "urduri"
+    es: "متوتر/ة"
+  - eu: "lasai"
+    es: "هادئ/ة"
+  - eu: "aspertuta"
+    es: "شاعر/ة بالملل"
+  - eu: "nekatuta"
+    es: "متعب/ة"
+  - eu: "beldur naiz"
+    es: "أنا خائف/ة"
+  - eu: "lotsatuta"
+    es: "خجلان/ة"
+  - eu: "maitemindurik"
+    es: "مغرم/ة"
+  - eu: "beraz"
+    es: "لذلك"
+  - eu: "hala ere"
+    es: "مع ذلك"
+  - eu: "gainera"
+    es: "بالإضافة إلى ذلك"
+  - eu: "azkenik"
+    es: "أخيرًا"
+  - eu: "alde batetik / bestetik"
+    es: "من ناحية / من ناحية أخرى"
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:
-  - eu: Pozik nago
-    es: أنا سعيد
-  - eu: Triste dago
-    es: هو/هي حزين/ة
-  - eu: Beldur naiz
-    es: أنا خائف
-  - eu: Haserre dago
-    es: هو/هي غاضب/ة
-  - eu: Lotsa ematen dit
-    es: يُشعرني بالخجل
-  - eu: Urduri jartzen naiz
-    es: أتوتّر / أصير متوتراً
+  - eu: "Pozik nago"
+    es: "أنا سعيد"
+  - eu: "Triste dago"
+    es: "هو/هي حزين/ة"
+  - eu: "Beldur naiz"
+    es: "أنا خائف"
+  - eu: "Haserre dago"
+    es: "هو/هي غاضب/ة"
+  - eu: "Lotsa ematen dit"
+    es: "يُشعرني بالخجل"
+  - eu: "Urduri jartzen naiz"
+    es: "أتوتّر / أصير متوترًا"
 ---
 
 يدمج هذا الدرس قسمين مهمين جدًا من المستوى A2:

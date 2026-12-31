@@ -5,7 +5,7 @@ code: 04-iritzia-eta-konpletiboak
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 4
-title: Iritzia eta konpletiboak — Giving opinions and completive clauses with -ela
+title: 'Iritzia eta konpletiboak — giving opinions and completive clauses with -ela'
 estimatedMinutes: 13
 covers:
 - a2-opinion

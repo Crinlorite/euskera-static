@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 「Filmak gustatzen zaizkit」の意味は…
   options:
-  - 私は映画が好きです
-  - 私は一本の映画が好きです
-  - 私は映画（複数）が好きです
-  - 君は映画（複数）が好きです
+  - '私は映画が好きです'
+  - '私は一本の映画が好きです'
+  - '私は映画（複数）が好きです'
+  - 'あなたは映画（複数）が好きです'
   answer: 2
   explanation: '*Zaizkit* = 「（私に）〜が好きです」 — NORが複数のNOR-NORI形です。'
 - id: ex-a2-ad3-mc2
@@ -39,32 +39,32 @@ exercises:
 - id: ex-a2-ad3-fc
   type: flashcards
   cards:
-  - eu: zait
-    es: 私に（単数）
-  - eu: zaizu
-    es: 君に（単数）
-  - eu: zaio
-    es: 彼/彼女に（単数）
-  - eu: zaigu
-    es: 私たちに（単数）
-  - eu: zaizue
-    es: 君たちに（単数）
-  - eu: zaie
-    es: 彼ら/彼女らに（単数）
-  - eu: zaizkit
-    es: 私に（複数）
-  - eu: zaizkio
-    es: 彼/彼女に（複数）
-  - eu: gustatu zait
-    es: 気に入りました
-  - eu: iruditzen zait
-    es: 〜と思います
-  - eu: ahaztu zait
-    es: 忘れてしまいました
-  - eu: erori zaio
-    es: 彼/彼女は落としました
-  - eu: gertatu zait
-    es: 私に起こりました
+  - eu: "zait"
+    es: "私に（単数）"
+  - eu: "zaizu"
+    es: "あなたに（単数）"
+  - eu: "zaio"
+    es: "彼/彼女に（単数）"
+  - eu: "zaigu"
+    es: "私たちに（単数）"
+  - eu: "zaizue"
+    es: "あなたたちに（単数）"
+  - eu: "zaie"
+    es: "彼ら/彼女らに（単数）"
+  - eu: "zaizkit"
+    es: "私に（複数）"
+  - eu: "zaizkio"
+    es: "彼/彼女に（複数）"
+  - eu: "gustatu zait"
+    es: "気に入りました"
+  - eu: "iruditzen zait"
+    es: "〜と思います"
+  - eu: "ahaztu zait"
+    es: "忘れてしまいました"
+  - eu: "erori zaio"
+    es: "彼/彼女は落としました"
+  - eu: "gertatu zait"
+    es: "私に起こりました"
 - id: ex-a2-ad3-mp
   type: match-pairs
   pairs:

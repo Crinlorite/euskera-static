@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Yes en a frutería. Cómo demandas meyo kilo de manzanas?
+  prompt: 'Yes en a frutería. Cómo demandas meyo kilo de mazanas?'
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez
   - Erdia bat kilo sagar
   - Sagarra erdi mesedez
   answer: 1
-  explanation: 'Patrón cantidat + producto sin articlo: **kilo erdi sagar** (meyo kilo de manzanas).'
+  explanation: 'Patrón cantidat + producto sin articlo: **kilo erdi sagar** (meyo kilo de mazanas).'
 - id: ex-eros-mc2
   type: multiple-choice
   prompt: '"No bi ha pan" se diz…'
@@ -41,41 +41,55 @@ exercises:
   explanation: "*Dena* significa \"tot\"."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: "Pa preguntar si tienen un producto: \"En teniz leit?\" = Esne___ badaukazue?"
+  prompt: 'Pa preguntar si tienen un producto: "En tenez leit?" = Esne___ badaukazue?'
   answers: ["rik", a]
   explanation: "Pregunta d'existencia con obchecto indefiniu = partitivo **-rik** (esne**rik**)."
 - id: ex-eros-fc
   type: flashcards
   cards:
-    - { eu: "erosketa-zerrenda", es: "lista d'a compra" }
-    - { eu: "Zer behar dugu?", es: "Qué mos cal?" }
-    - { eu: "Ez dago ogirik", es: "No bi ha pan" }
-    - { eu: "Esnerik badaukazue?", es: "En teniz leit?" }
-    - { eu: "Bai, badago", es: "Sí, bi ha" }
-    - { eu: "Ez, ez dago", es: "No, no bi ha" }
-    - { eu: "Erosketak egitera noa", es: "Voi a fer a compra" }
-    - { eu: "barazkiak", es: "verduras" }
-    - { eu: "frutak", es: "fruitas" }
-    - { eu: "haragia", es: "carne" }
-    - { eu: "arraina", es: "peix" }
-    - { eu: "esnea", es: "leit" }
-    - { eu: "ogia", es: "pan" }
-    - { eu: "arrautzak", es: "uevos" }
+  - eu: "erosketa-zerrenda"
+    es: "lista d'a compra"
+  - eu: "Zer behar dugu?"
+    es: "Qué nos cal?"
+  - eu: "Ez dago ogirik"
+    es: "No bi ha pan"
+  - eu: "Esnerik badaukazue?"
+    es: "En tenez leit?"
+  - eu: "Bai, badago"
+    es: "Sí, bi ha"
+  - eu: "Ez, ez dago"
+    es: "No, no bi ha"
+  - eu: "Erosketak egitera noa"
+    es: "Voi a fer a compra"
+  - eu: "barazkiak"
+    es: "verduras"
+  - eu: "frutak"
+    es: "fruitas"
+  - eu: "haragia"
+    es: "carne"
+  - eu: "arraina"
+    es: "peix"
+  - eu: "esnea"
+    es: "leit"
+  - eu: "ogia"
+    es: "pan"
+  - eu: "arrautzak"
+    es: "uegos"
 - id: ex-eros-mp
   type: match-pairs
   pairs:
-  - eu: harategia
-    es: carnicería
-  - eu: okindegia
-    es: forno
-  - eu: arrandegia
-    es: pescatería
-  - eu: Zenbat da?
-    es: Cuánto ye?
-  - eu: Hartuko dut
-    es: Lo prengo
-  - eu: Besterik?
-    es: Bella cosa mas?
+  - eu: "harategia"
+    es: "carnicería"
+  - eu: "okindegia"
+    es: "forno"
+  - eu: "arrandegia"
+    es: "pescatería"
+  - eu: "Zenbat da?"
+    es: "Cuánto ye?"
+  - eu: "Hartuko dut"
+    es: "Lo prengo"
+  - eu: "Besterik?"
+    es: "Bella cosa más?"
 ---
 
 Ista lección integra lo aprendiu en a unidat. Imos a fer una **lista d'a compra**, distribuir productos por botiga y simular un mini-dialogo.

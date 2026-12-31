@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "eu... a você (passado)". *Esan nizun* = "eu te disse".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Me deu um livro = Liburu bat eman ___ .
+  prompt: 'Me deu um livro (ontem) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "ele/ela... a mim (passado)".'

@@ -113,7 +113,7 @@ exercises:
     es: a coborî
 ---
 
-Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni) și **ibili** (a umbla, "a se mișca dintr-o parte în alta"). Toate trei au forme **sintetice** (fără auxiliar) care se folosesc foarte mult la prezent — și este bine să le înveți ca un bloc.
+Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni) și **ibili** (a umbla, „a se mișca dintr-o parte în alta”). Toate trei au forme **sintetice** (fără auxiliar) care se folosesc foarte mult la prezent — și este bine să le înveți ca un bloc.
 
 ## Joan — a merge
 
@@ -152,7 +152,7 @@ Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni
 | zuek | **zabiltzate** | umblați |
 | haiek | **dabiltza** | umblă |
 
-> *Ibili* servește și pentru a întreba "ce mai faci" / "cu ce te ocupi": **Zer zabiltza?** — Ce mai faci? / Ce meșterești? Este foarte frecvent ca salut între persoane care se cunosc.
+> *Ibili* servește și pentru a întreba „ce mai faci” / „cu ce te ocupi”: **Zer zabiltza?** — Ce mai faci? / Ce meșterești? Este foarte frecvent ca salut între persoane care se cunosc.
 
 ## Alte verbe de mișcare utile
 
@@ -166,7 +166,7 @@ Trei verbe de bază vor apărea constant: **joan** (a merge), **etorri** (a veni
 
 ## De ce sunt importante formele sintetice
 
-În bască, majoritatea verbelor se conjugă cu un **auxiliar**: *jan dut* (am mâncat), *ikusi dut* (am văzut). Dar câteva verbe foarte frecvente — printre care **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — au o conjugare proprie "compactă" (*sintetică*) care se folosește la prezent. Deoarece apar foarte des, este mai ușor să memorezi cele șase forme decât să faci ocoluri.
+În bască, majoritatea verbelor se conjugă cu un **auxiliar**: *jan dut* (am mâncat), *ikusi dut* (am văzut). Dar câteva verbe foarte frecvente — printre care **joan**, **etorri**, **egon**, **ibili**, **eduki**, **jakin** — au o conjugare proprie „compactă” (*sintetică*) care se folosește la prezent. Deoarece apar foarte des, este mai ușor să memorezi cele șase forme decât să faci ocoluri.
 
 ## Mini-conversație
 

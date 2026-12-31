@@ -69,47 +69,47 @@ exercises:
 - id: ex-nzt-fc
   type: flashcards
   cards:
-  - eu: Nondik?
-    es: من أين؟
-  - eu: Nondik zatoz?
-    es: من أين أنت قادم؟
-  - eu: Nondik dator?
-    es: من أين هو/هي قادم(ة)؟
-  - eu: etxetik
-    es: من المنزل
-  - eu: lanetik
-    es: من العمل
-  - eu: euskaltegitik
-    es: من الـ euskaltegi
-  - eu: eskolatik
-    es: من المدرسة
-  - eu: tabernatik
-    es: من الحانة
-  - eu: dendatik
-    es: من المتجر
-  - eu: medikutik
-    es: 'من عيادة الطبيب'
-  - eu: Bilbotik
-    es: من بلباو
-  - eu: Iruñetik
-    es: من بنبلونة
-  - eu: Madriletik
-    es: من مدريد
-  - eu: Nondik nora?
-    es: من أين إلى أين؟
+  - eu: "Nondik?"
+    es: "من أين؟"
+  - eu: "Nondik zatoz?"
+    es: "من أين أنت قادم؟"
+  - eu: "Nondik dator?"
+    es: "من أين هو/هي قادم/ة؟"
+  - eu: "etxetik"
+    es: "من المنزل"
+  - eu: "lanetik"
+    es: "من العمل"
+  - eu: "euskaltegitik"
+    es: "من الـ euskaltegi"
+  - eu: "eskolatik"
+    es: "من المدرسة"
+  - eu: "tabernatik"
+    es: "من الحانة"
+  - eu: "dendatik"
+    es: "من المتجر"
+  - eu: "medikutik"
+    es: "من عيادة الطبيب"
+  - eu: "Bilbotik"
+    es: "من بلباو"
+  - eu: "Iruñetik"
+    es: "من بنبلونة"
+  - eu: "Madriletik"
+    es: "من مدريد"
+  - eu: "Nondik nora?"
+    es: "من أين إلى أين؟"
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
-  - eu: Nondik zatoz?
-    es: من أين أنت قادم؟
-  - eu: Lanetik nator
-    es: أنا قادم من العمل
-  - eu: Etxetik dator
-    es: هو/هي قادم(ة) من المنزل
-  - eu: Hemendik hara
-    es: من هنا إلى هنالك
-  - eu: Bilbotik Donostiara
-    es: من بلباو إلى دونوستيا
+  - eu: "Nondik zatoz?"
+    es: "من أين أنت قادم؟"
+  - eu: "Lanetik nator"
+    es: "أنا قادم من العمل"
+  - eu: "Etxetik dator"
+    es: "هو/هي قادم/ة من المنزل"
+  - eu: "Hemendik hara"
+    es: "من هنا إلى هنالك"
+  - eu: "Bilbotik Donostiara"
+    es: "من بلباو إلى دونوستيا"
 ---
 
 إذا تعلمنا في الدرس السابق **NORA** (إلى أين تذهب)، فالآن يأتي نظيرها: **NONDIK** — *من أين* تأتي. اللاحقة هي **`-tik`**. ليست صعبة في حد ذاتها؛ المهم هو **عدم الخلط بينها** وبين NORA.

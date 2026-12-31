@@ -39,7 +39,7 @@ exercises:
   - NANa
   - Kargagailua
   answer: 2
-  explanation: '*NANa* (nortasun-agiri nazionala) = البطاقة الوطنية. الباقي ديال الباليزة ديال الوحدة اللي فاتت 😄.'
+  explanation: '*NANa* (nortasun-agiri nazionala) = البطاقة الوطنية. الباقي ديال الفاليزا ديال الوحدة اللي فاتت 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
   prompt: بغيت نطلب موعد = ___ eskatu nahi dut.

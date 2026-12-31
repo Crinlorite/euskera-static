@@ -33,17 +33,17 @@ exercises:
   - Ogia ez du
   - Ez ogia da
   answer: 1
-  explanation: 'مع النفي + مفعول غير محدد كنستعملو الـ partitif *-rik*: **ogi-rik**.'
+  explanation: 'مع النفي + مفعول غير محدد كنستعملو الپارتيتيف *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: "\"شحال كولشي؟\" = Zenbat da ___?"
+  prompt: '"شحال كلشي؟" = Zenbat da ___?'
   answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
-  explanation: "*Dena* معناها \"كولشي\"."
+  explanation: '*Dena* معناها "كلشي".'
 - id: ex-eros-fb2
   type: fill-in-blank
   prompt: "باش تسول واش عندهم شي منتوج: \"واش عندكم الحليب؟\" = Esne___ badaukazue?"
   answers: ["rik", a]
-  explanation: "سؤال على الوجود مع مفعول غير محدد = partitif **-rik** (esne**rik**)."
+  explanation: 'سؤال على الوجود مع مفعول غير محدد = الپارتيتيف **-rik** (esne**rik**).'
 - id: ex-eros-fc
   type: flashcards
   cards:

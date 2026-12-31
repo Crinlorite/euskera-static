@@ -16,68 +16,68 @@ exercises:
   type: multiple-choice
   prompt: '"Uste dut ona dela" signifique…'
   options:
-  - Credi qu'ei bon
-  - Pensi èster bon
-  - Ei bon?
-  - Non credi que sigue bon
+  - 'Creigui qu''ei bon'
+  - 'Pensi èster bon'
+  - 'Ei bon?'
+  - 'Non creigui que sigue bon'
   answer: 0
-  explanation: '*Uste dut + -ela* = "credi que..." damb vèrb subordinat en -ela. *Da → dela*.'
+  explanation: '*Uste dut + -ela* = "creigui que..." damb vèrb subordinat en -ela. *Da → dela*.'
 - id: ex-a2-de4-mc2
   type: multiple-choice
-  prompt: Com se ditz "perque" coma sufix subordinant en basc?
+  prompt: 'Com se ditz "perque" coma sufixe subordinant en basc?'
   options:
   - zeren
   - beraz
   - hala ere
   - -lako
   answer: 3
-  explanation: '*-lako* ei eth sufix causau subordinat: *etorri delako* = "perque a vengut". *Zeren* ei era conjuncion iniciau alternativa.'
+  explanation: '*-lako* ei eth sufixe causau subordinat: *etorri delako* = "perque a vengut". *Zeren* ei era conjuncion iniciau alternativa.'
 - id: ex-a2-de4-fb1
   type: fill-in-blank
-  prompt: Sèi que vierà = Badakit etorriko ___ .
+  prompt: 'Sabi que vierà = Badakit etorriko ___ .'
   answers:
   - dela
-  explanation: '*Etorriko da → etorriko dela* (sufix -ela en frasa completiva).'
+  explanation: '*Etorriko da → etorriko dela* (sufixe -ela en frasa completiva).'
 - id: ex-a2-de4-fc
   type: flashcards
   cards:
-  - eu: uste dut
-    es: credi
-  - eu: iruditzen zait
-    es: me semble
-  - eu: nire ustez
-    es: segontes era mia opinion
-  - eu: badakit
-    es: '(ac) sèi'
-  - eu: ados nago
-    es: sò d'acòrd
-  - eu: ez nago ados
-    es: non sò d'acòrd
-  - eu: -lako
-    es: perque (sufix)
-  - eu: zeren
-    es: perque (conjuncion)
-  - eu: -(e)la
-    es: que (completiu)
-  - eu: argi dago
-    es: ei clar
-  - eu: egia da
-    es: ei vertat
+  - eu: "uste dut"
+    es: "creigui"
+  - eu: "iruditzen zait"
+    es: "me semble"
+  - eu: "nire ustez"
+    es: "segontes era mia opinion"
+  - eu: "badakit"
+    es: "(ac) sabi"
+  - eu: "ados nago"
+    es: "sò d'acòrd"
+  - eu: "ez nago ados"
+    es: "non sò d'acòrd"
+  - eu: "-lako"
+    es: "perque (sufixe)"
+  - eu: "zeren"
+    es: "perque (conjuncion)"
+  - eu: "-(e)la"
+    es: "que (completiu)"
+  - eu: "argi dago"
+    es: "ei clar"
+  - eu: "egia da"
+    es: "ei vertat"
 - id: ex-a2-de4-mp
   type: match-pairs
   pairs:
-  - eu: Uste dut etorriko dela
-    es: Credi que vierà
-  - eu: Badakit nahi duzula
-    es: Sèi que vòs
-  - eu: Ez dut uste ona denik
-    es: Non credi que sigue bon
-  - eu: Etorri delako
-    es: Pr'amor qu'a vengut
-  - eu: Egia delako
-    es: Perque ei vertat
-  - eu: Argi dago zaila dela
-    es: Ei clar qu'ei dificil
+  - eu: "Uste dut etorriko dela"
+    es: "Creigui que vierà"
+  - eu: "Badakit nahi duzula"
+    es: "Sabi que vòs"
+  - eu: "Ez dut uste ona denik"
+    es: "Non creigui que sigue bon"
+  - eu: "Etorri delako"
+    es: "Pr'amor qu'a vengut"
+  - eu: "Egia delako"
+    es: "Perque ei vertat"
+  - eu: "Argi dago zaila dela"
+    es: "Ei clar qu'ei dificil"
 ---
 
 Tà A2 exprimir era opinion ei ua des **competéncies clau**. Aguesta leçon te da:

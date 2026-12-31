@@ -14,21 +14,21 @@ exercises:
 - id: ex-10-02-mp
   type: match-pairs
   pairs:
-  - eu: irakaslea
-    es: profesor/a
-  - eu: ikaslea
-    es: estudiante
-  - eu: medikua
-    es: medico/a
-  - eu: erizaina
-    es: infermero/a
-  - eu: sukaldaria
-    es: cocinero/a
-  - eu: kazetaria
-    es: periodista
+  - eu: "irakaslea"
+    es: "profesor/a"
+  - eu: "ikaslea"
+    es: "estudiant"
+  - eu: "medikua"
+    es: "medico/a"
+  - eu: "erizaina"
+    es: "enfermero/a"
+  - eu: "sukaldaria"
+    es: "cocinero/a"
+  - eu: "kazetaria"
+    es: "periodista"
 - id: ex-10-02-mc1
   type: multiple-choice
-  prompt: Qui ye un "polizia"?
+  prompt: 'Quí ye un "polizia"?'
   options:
   - Un medico
   - Un policía
@@ -54,50 +54,50 @@ exercises:
 - id: ex-10-02-fc
   type: flashcards
   cards:
-  - eu: lanbidea
-    es: profesión
-  - eu: ikaslea
-    es: estudiant
-  - eu: irakaslea
-    es: profesor/a
-  - eu: medikua
-    es: medico/a
-  - eu: erizaina
-    es: infermero/a
-  - eu: sukaldaria
-    es: cocinero/a
-  - eu: kazetaria
-    es: periodista
-  - eu: polizia
-    es: policía
-  - eu: dendaria
-    es: dependent/a
-  - eu: zerbitzaria
-    es: cambrero/a
-  - eu: mekanikaria
-    es: mecanico/a
-  - eu: idazlea
-    es: escritor/a
-  - eu: abokatua
-    es: advogau/advogada
-  - eu: arkitektoa
-    es: arquitecto/a
-  - eu: igeltseroa
-    es: paleta
-  - eu: nekazaria
-    es: agricultor/a
-  - eu: arrantzalea
-    es: pescador/a
-  - eu: langilea
-    es: treballador/a
-  - eu: jubilatua
-    es: chubilau/chubilada
-  - eu: langabea
-    es: en o paro / desemplegau/desemplegada
-  - eu: Zer da zure lanbidea?
-    es: Cuál ye a tuya profesión?
-  - eu: Zertan egiten duzu lan?
-    es: En qué treballas?
+  - eu: "lanbidea"
+    es: "profesión"
+  - eu: "ikaslea"
+    es: "estudiant"
+  - eu: "irakaslea"
+    es: "profesor/a"
+  - eu: "medikua"
+    es: "medico/a"
+  - eu: "erizaina"
+    es: "enfermero/a"
+  - eu: "sukaldaria"
+    es: "cocinero/a"
+  - eu: "kazetaria"
+    es: "periodista"
+  - eu: "polizia"
+    es: "policía"
+  - eu: "dendaria"
+    es: "dependent/a"
+  - eu: "zerbitzaria"
+    es: "cambrero/a"
+  - eu: "mekanikaria"
+    es: "mecanico/a"
+  - eu: "idazlea"
+    es: "escritor/a"
+  - eu: "abokatua"
+    es: "avogau/avogada"
+  - eu: "arkitektoa"
+    es: "arquitecto/a"
+  - eu: "igeltseroa"
+    es: "paleta"
+  - eu: "nekazaria"
+    es: "agricultor/a"
+  - eu: "arrantzalea"
+    es: "pescador/a"
+  - eu: "langilea"
+    es: "treballador/a"
+  - eu: "jubilatua"
+    es: "chubilau/chubilada"
+  - eu: "langabea"
+    es: "en o paro / desemplegau/desemplegada"
+  - eu: "Zer da zure lanbidea?"
+    es: "Cuál ye a tuya profesión?"
+  - eu: "Zertan egiten duzu lan?"
+    es: "En qué treballas?"
 ---
 
 Ista lección **amplía** as profesions que ya viés en a unidat de descripción personal. Aquí tiens un repertorio mayor, centrando-se en as que amaneixen en historias y conversacions cutianas sobre vecins.

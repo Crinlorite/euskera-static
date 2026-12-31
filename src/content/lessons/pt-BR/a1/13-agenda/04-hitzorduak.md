@@ -55,32 +55,32 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: encontro, compromisso
-  - eu: bilera
-    es: reunião
-  - eu: Bilera dut
-    es: Tenho reunião
-  - eu: Mikelekin geratu naiz
-    es: Encontrei com o Mikel
-  - eu: Mikelekin geratuko naiz
-    es: Encontrarei com o Mikel
-  - eu: Zer ordutan geratuko gara?
-    es: A que horas vamos nos encontrar?
-  - eu: Bederatziak aldera
-    es: Por volta das nove
-  - eu: Libre nago
-    es: Estou livre
-  - eu: Lanpetuta nago
-    es: Estou ocupado/a
-  - eu: Ezin dut, beste plan bat dut
-    es: Não posso, tenho outro plano
-  - eu: Ados!
-    es: De acordo!
-  - eu: dentista
-    es: dentista
-  - eu: medikua
-    es: o médico
+  - eu: "hitzordua"
+    es: "encontro, compromisso"
+  - eu: "bilera"
+    es: "reunião"
+  - eu: "Bilera dut"
+    es: "Tenho reunião"
+  - eu: "Mikelekin geratu naiz"
+    es: "Marquei um encontro com o Mikel"
+  - eu: "Mikelekin geratuko naiz"
+    es: "Encontrarei com o Mikel"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "A que horas vamos nos encontrar?"
+  - eu: "Bederatziak aldera"
+    es: "Por volta das nove"
+  - eu: "Libre nago"
+    es: "Estou livre"
+  - eu: "Lanpetuta nago"
+    es: "Estou ocupado/a"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "Não posso, tenho outro plano"
+  - eu: "Ados!"
+    es: "De acordo!"
+  - eu: "dentista"
+    es: "dentista"
+  - eu: "medikua"
+    es: "o médico"
 - id: ex-hit-mp
   type: match-pairs
   pairs:

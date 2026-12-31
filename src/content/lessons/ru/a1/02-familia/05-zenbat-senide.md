@@ -36,30 +36,30 @@ exercises:
 - id: ex-zs-fc
   type: flashcards
   cards:
-  - eu: bat
-    es: один
-  - eu: bi
-    es: два
-  - eu: hiru
-    es: три
-  - eu: lau
-    es: четыре
-  - eu: bost
-    es: пять
-  - eu: hamar
-    es: десять
-  - eu: Zenbat senide zarete?
-    es: Сколько вас братьев и сестёр?
-  - eu: senide
-    es: брат/сестра (общее)
-  - eu: dut
-    es: у меня есть (1 вещь)
-  - eu: ditut
-    es: у меня есть (несколько вещей)
-  - eu: ez dut anaiarik
-    es: у меня нет братьев (отрицание с -rik)
-  - eu: Zenbat urte dituzu?
-    es: Сколько тебе лет?
+  - eu: "bat"
+    es: "один"
+  - eu: "bi"
+    es: "два"
+  - eu: "hiru"
+    es: "три"
+  - eu: "lau"
+    es: "четыре"
+  - eu: "bost"
+    es: "пять"
+  - eu: "hamar"
+    es: "десять"
+  - eu: "Zenbat senide zarete?"
+    es: "Сколько вас, братьев и сестёр?"
+  - eu: "senide"
+    es: "брат/сестра (общее)"
+  - eu: "dut"
+    es: "у меня есть (1 вещь)"
+  - eu: "ditut"
+    es: "у меня есть (несколько вещей)"
+  - eu: "ez dut anaiarik"
+    es: "у меня нет братьев (отрицание с -rik)"
+  - eu: "Zenbat urte dituzu?"
+    es: "Сколько тебе лет?"
 - id: ex-zs-mp
   type: match-pairs
   pairs:

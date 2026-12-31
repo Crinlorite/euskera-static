@@ -24,14 +24,14 @@ exercises:
   explanation: '"Atzo" = ieri; "arratsaldean" = după-amiaza. Combinate: "ieri după-amiază".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Vrei să spui "Azi dimineață am luat micul dejun acasă". Cum o spui?
+  prompt: 'Vrei să spui "Azi-dimineață am luat micul dejun acasă". Cum o spui?'
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
   - Atzo goizean etxean gosaldu dut
   - Gaur goizean etxean gosaltzen dut
   answer: 1
-  explanation: '"Gaur goizean" = "azi dimineață". Și cum este trecut recent, "gosaldu dut" fără -tzen.'
+  explanation: '"Gaur goizean" = "azi-dimineață". Și cum este trecut recent, "gosaldu dut" fără -tzen.'
 - id: ex-04-nm-mc3
   type: multiple-choice
   prompt: 'Fă distincția: "askotan" vs "behin". Ce înseamnă?'
@@ -73,42 +73,42 @@ exercises:
 - id: ex-04-nm-fc
   type: flashcards
   cards:
-  - eu: gaur
-    es: azi
-  - eu: atzo
-    es: ieri
-  - eu: bihar
-    es: mâine
-  - eu: etzi
-    es: poimâine
-  - eu: orain
-    es: acum
-  - eu: lehen
-    es: înainte
-  - eu: gero
-    es: apoi, după aceea
-  - eu: gaur goizean
-    es: azi dimineață / în această dimineață
-  - eu: gaur eguerdian
-    es: azi la prânz
-  - eu: gaur arratsaldean
-    es: azi după-amiază / în această după-amiază
-  - eu: gaur gauean
-    es: diseară / în această seară
-  - eu: atzo goizean
-    es: ieri dimineață
-  - eu: atzo arratsaldean
-    es: ieri după-amiază
-  - eu: atzo gauean
-    es: aseară
-  - eu: aste honetan
-    es: săptămâna aceasta
-  - eu: behin
-    es: o dată
-  - eu: bi aldiz
-    es: de două ori
-  - eu: oraintxe
-    es: chiar acum
+  - eu: "gaur"
+    es: "azi"
+  - eu: "atzo"
+    es: "ieri"
+  - eu: "bihar"
+    es: "mâine"
+  - eu: "etzi"
+    es: "poimâine"
+  - eu: "orain"
+    es: "acum"
+  - eu: "lehen"
+    es: "înainte"
+  - eu: "gero"
+    es: "apoi, după aceea"
+  - eu: "gaur goizean"
+    es: "azi-dimineață / în această dimineață"
+  - eu: "gaur eguerdian"
+    es: "azi la prânz"
+  - eu: "gaur arratsaldean"
+    es: "azi după-amiază / în această după-amiază"
+  - eu: "gaur gauean"
+    es: "diseară / în această seară"
+  - eu: "atzo goizean"
+    es: "ieri-dimineață"
+  - eu: "atzo arratsaldean"
+    es: "ieri după-amiază"
+  - eu: "atzo gauean"
+    es: "aseară"
+  - eu: "aste honetan"
+    es: "săptămâna aceasta"
+  - eu: "behin"
+    es: "o dată"
+  - eu: "bi aldiz"
+    es: "de două ori"
+  - eu: "oraintxe"
+    es: "chiar acum"
 ---
 
 Pentru a povesti bine ce s-a întâmplat, trebuie să spui **când**. Această lecție îți oferă marcatorii care se combină cu trecutul recent pentru a ancora acțiunile în timp.
@@ -143,7 +143,7 @@ Marcatorii se combină cu *goizean*, *arratsaldean*, *gauean* și altele asemene
 | *atzo gauean* | aseară |
 | *bihar goizean* | mâine-dimineață |
 
-> **Atenție:** *gaur gauean* înseamnă "în această seară" (seara care urmează sau pe care o trăiești); *atzo gauean* înseamnă "aseară". Limba bască face o distincție foarte clară.
+> **Atenție:** *gaur gauean* înseamnă „în această seară” (seara care urmează sau pe care o trăiești); *atzo gauean* înseamnă „aseară”. Limba bască face o distincție foarte clară.
 
 ## Frecvență și repetări
 
@@ -187,4 +187,4 @@ Nu este singura posibilitate — limba bască permite mutarea elementelor pentru
 >
 > *— **Gaur goizean** lanera joan naiz oinez. **Eguerdian** lagunekin bazkaldu dut tabernan. **Arratsaldean** etxera bueltatu naiz eta liburua irakurri dut. **Gauean** ez dut afaldu, asko jan baitut bazkarian.*
 
-> **Notă:** *gaur* acoperă întreaga zi curentă. Dacă vrei să specifici, adaugă momentul (*gaur goizean*, *gaur arratsaldean*). În conversațiile obișnuite, *Zer egin duzu gaur?* se înțelege ca "ce ai făcut azi în general?".
+> **Notă:** *gaur* acoperă întreaga zi curentă. Dacă vrei să specifici, adaugă momentul (*gaur goizean*, *gaur arratsaldean*). În conversațiile obișnuite, *Zer egin duzu gaur?* se înțelege ca „ce ai făcut azi în general?”.

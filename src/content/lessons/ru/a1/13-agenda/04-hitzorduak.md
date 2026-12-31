@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: «Я встречусь с Mikel завтра» будет...
+  prompt: '«Я встречусь с Микелем завтра» будет...'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
@@ -55,47 +55,47 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: запись, встреча
-  - eu: bilera
-    es: собрание
-  - eu: Bilera dut
-    es: У меня собрание
-  - eu: Mikelekin geratu naiz
-    es: Я договорился встретиться с Mikel
-  - eu: Mikelekin geratuko naiz
-    es: Я встречусь с Mikel
-  - eu: Zer ordutan geratuko gara?
-    es: Во сколько встретимся?
-  - eu: Bederatziak aldera
-    es: Около девяти
-  - eu: Libre nago
-    es: Я свободен/свободна
-  - eu: Lanpetuta nago
-    es: Я занят/занята
-  - eu: Ezin dut, beste plan bat dut
-    es: Не могу, у меня другие планы
-  - eu: Ados!
-    es: Договорились!
-  - eu: dentista
-    es: стоматолог
-  - eu: medikua
-    es: врач
+  - eu: "hitzordua"
+    es: "запись, встреча"
+  - eu: "bilera"
+    es: "собрание"
+  - eu: "Bilera dut"
+    es: "У меня собрание"
+  - eu: "Mikelekin geratu naiz"
+    es: "Я договорился/договорилась встретиться с Микелем"
+  - eu: "Mikelekin geratuko naiz"
+    es: "Я встречусь с Микелем"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "Во сколько встретимся?"
+  - eu: "Bederatziak aldera"
+    es: "Около девяти"
+  - eu: "Libre nago"
+    es: "Я свободен/свободна"
+  - eu: "Lanpetuta nago"
+    es: "Я занят/занята"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "Не могу, у меня другие планы"
+  - eu: "Ados!"
+    es: "Договорились!"
+  - eu: "dentista"
+    es: "стоматолог"
+  - eu: "medikua"
+    es: "врач"
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: встреча
-  - eu: bilera
-    es: собрание
-  - eu: libre
-    es: свободный
-  - eu: lanpetuta
-    es: занят/занята
-  - eu: geratu
-    es: договориться о встрече
-  - eu: geratuko gara
-    es: мы встретимся
+  - eu: "hitzordua"
+    es: "запись, встреча"
+  - eu: "bilera"
+    es: "собрание"
+  - eu: "libre"
+    es: "свободный"
+  - eu: "lanpetuta"
+    es: "занят/занята"
+  - eu: "geratu"
+    es: "договориться о встрече"
+  - eu: "geratuko gara"
+    es: "мы встретимся"
 ---
 
 Живой ежедневник полон встреч и договорённостей. Этот урок научит вас говорить о них: назначать встречу, договариваться с кем-то, говорить, свободны ли вы.

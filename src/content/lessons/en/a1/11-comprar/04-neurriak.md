@@ -52,45 +52,53 @@ exercises:
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: a kilo
-  - eu: kilo erdi
-    es: half a kilo
-  - eu: bi kilo
-    es: two kilos
-  - eu: 200 g (berrehun gramo)
-    es: 200 grams
-  - eu: litro bat
-    es: a litre
-  - eu: litro erdi
-    es: half a litre
-  - eu: dozena bat
-    es: a dozen
-  - eu: pakete bat
-    es: a packet
-  - eu: botila bat
-    es: a bottle
-  - eu: lata bat
-    es: a can
-  - eu: gehiago
-    es: more
-  - eu: gutxiago
-    es: less
-  - eu: pixka bat
-    es: a little
-  - eu: nahikoa
-    es: enough
+  - eu: "kilo bat"
+    es: "a kilo"
+  - eu: "kilo erdi"
+    es: "half a kilo"
+  - eu: "bi kilo"
+    es: "two kilos"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 grams"
+  - eu: "litro bat"
+    es: "a liter"
+  - eu: "litro erdi"
+    es: "half a liter"
+  - eu: "dozena bat"
+    es: "a dozen"
+  - eu: "pakete bat"
+    es: "a packet"
+  - eu: "botila bat"
+    es: "a bottle"
+  - eu: "lata bat"
+    es: "a can"
+  - eu: "gehiago"
+    es: "more"
+  - eu: "gutxiago"
+    es: "less"
+  - eu: "pixka bat"
+    es: "a little"
+  - eu: "nahikoa"
+    es: "enough"
 - id: ex-neur-mp
   type: match-pairs
   pairs:
-  - { eu: 'kilo bat sagar', es: 'a kilo of apples' }
-  - { eu: 'bi kilo tomate', es: 'two kilos of tomatoes' }
-  - { eu: 'kilo erdi piper', es: 'half a kilo of peppers' }
-  - { eu: 'litro bat ur', es: 'a litre of water' }
-  - { eu: 'litro erdi esne', es: 'half a litre of milk' }
-  - { eu: 'pakete bat makarroi', es: 'a packet of macaroni' }
-  - { eu: 'botila bat ardo', es: 'a bottle of wine' }
-  - { eu: 'lata bat tomate', es: 'a can of tomatoes' }
+  - eu: "kilo bat sagar"
+    es: "a kilo of apples"
+  - eu: "bi kilo tomate"
+    es: "two kilos of tomatoes"
+  - eu: "kilo erdi piper"
+    es: "half a kilo of peppers"
+  - eu: "litro bat ur"
+    es: "a liter of water"
+  - eu: "litro erdi esne"
+    es: "half a liter of milk"
+  - eu: "pakete bat makarroi"
+    es: "a packet of macaroni"
+  - eu: "botila bat ardo"
+    es: "a bottle of wine"
+  - eu: "lata bat tomate"
+    es: "a can of tomatoes"
 ---
 
 Knowing how to ask for specific quantities is the difference between "an apple" and "a kilo of apples". The pattern in Basque is very regular and always the same.

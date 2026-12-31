@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — "at nine" (inessive plural case for hours).'
+  explanation: '*Bederatzietan* — "at nine" (locative plural case for hours).'
 - id: ex-laf-fc
   type: flashcards
   cards:

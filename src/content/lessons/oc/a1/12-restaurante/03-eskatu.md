@@ -5,7 +5,7 @@ code: 03-eskatu
 unit: 12-restaurante
 level: a1
 order: 3
-title: Demanar eth menjar (eskatu)
+title: 'Demanar eth minjar (eskatu)'
 estimatedMinutes: 10
 covers:
 - ordering-food
@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-esk-mc1
   type: multiple-choice
-  prompt: '"De prumèr, vau a préner ensalada" se ditz…'
+  prompt: '"De prumèr, vau a préner enciam" se ditz…'
   options:
   - 'Hasteko, entsalada hartuko dut'
   - 'Hasteko, entsalada hartu dut'
   - 'Bigarrenerako, entsalada hartu dut'
   - 'Hasteko, entsalada hartuko duzu'
   answer: 0
-  explanation: '*Hasteko* (entà començar) + *entsalada hartuko dut* (prenerè ensalada). Estructura tipica.'
+  explanation: '*Hasteko* (entà començar) + *entsalada hartuko dut* (prenerè enciam). Estructura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Entà jo, eth peish\" se ditz…"
@@ -30,10 +30,10 @@ exercises:
   - 'Nirekin, arraina'
   - 'Nire arraina da'
   answer: 0
-  explanation: "*Niretzat* — \"entà jo\" (destinatari). Ei era formula naturau a l'ora de demanar ena taula compartida."
+  explanation: '*Niretzat* — "entà jo" (destinatari). Ei era formula naturau ara ora de demanar ena taula compartida.'
 - id: ex-esk-fb1
   type: fill-in-blank
-  prompt: Entà demanar "e entà tu?" ath ton acompanhant = Eta ___?
+  prompt: 'Entà demanar "e entà tu?" ath tòn acompanhant = Eta ___?'
   answers:
   - zuretzat
   - zuretzako
@@ -52,28 +52,47 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "Qué vòs?" }
-    - { eu: "Zer hartuko duzu?", es: "Qué vas a préner?" }
-    - { eu: "Hartuko dut...", es: "Vau a préner..." }
-    - { eu: "Niretzat...", es: "Entà jo..." }
-    - { eu: "Eta zuretzat?", es: "E entà tu?" }
-    - { eu: "Hasteko...", es: "Entà començar..." }
-    - { eu: "Bigarrenerako...", es: "De dusau..." }
-    - { eu: "Postrerako...", es: "De pòstre..." }
-    - { eu: "Edateko, ardo beltza", es: "Entà béuer, vin nere" }
-    - { eu: "Nahiago dut...", es: "Estimi mès..." }
-    - { eu: "Ez dut nahi", es: "Non vòi" }
-    - { eu: "Ez zait gustatzen", es: "Non me shaute" }
+  - eu: "Zer nahi duzu?"
+    es: "Qué vòs?"
+  - eu: "Zer hartuko duzu?"
+    es: "Qué vas a préner?"
+  - eu: "Hartuko dut..."
+    es: "Vau a préner..."
+  - eu: "Niretzat..."
+    es: "Entà jo..."
+  - eu: "Eta zuretzat?"
+    es: "E entà tu?"
+  - eu: "Hasteko..."
+    es: "Entà començar..."
+  - eu: "Bigarrenerako..."
+    es: "De dusau..."
+  - eu: "Postrerako..."
+    es: "De pòstre..."
+  - eu: "Edateko, ardo beltza"
+    es: "Entà béuer, vin nere"
+  - eu: "Nahiago dut..."
+    es: "M'estimi mès..."
+  - eu: "Ez dut nahi"
+    es: "Non voi"
+  - eu: "Ez zait gustatzen"
+    es: "Non me shaute"
 - id: ex-esk-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hasteko, entsalada', es: 'Entà començar, enciam' }
-  - { eu: 'Bigarrenerako, legatza', es: 'De dusau, merlan' }
-  - { eu: 'Postrerako, izozkia', es: 'De pòstre, gelat' }
-  - { eu: 'Edateko, ardo zuria', es: 'Entà béuer, vin blanc' }
-  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Entà jo, merlan, e entà tu?' }
-  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Entà jo merlan e entà eth/era carn' }
-  - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimi mès eth peish qu''era carn' }
+  - eu: "Hasteko, entsalada"
+    es: "Entà començar, enciam"
+  - eu: "Bigarrenerako, legatza"
+    es: "De dusau, merluç"
+  - eu: "Postrerako, izozkia"
+    es: "De pòstre, gelat"
+  - eu: "Edateko, ardo zuria"
+    es: "Entà béuer, vin blanc"
+  - eu: "Niretzat legatza, eta zuretzat?"
+    es: "Entà jo, merluç, e entà tu?"
+  - eu: "Niretzat legatza eta beretzat haragia"
+    es: "Entà jo merluç e entà eth/era carn"
+  - eu: "Nahiago dut arraina haragia baino"
+    es: "M'estimi mès eth peish qu'era carn"
 ---
 
 Aguesta leçon recuelh es formules entà demanar ena taula: estructurar lehen/bigarren/postrea, díder "entà jo" e mostrar preferéncies.

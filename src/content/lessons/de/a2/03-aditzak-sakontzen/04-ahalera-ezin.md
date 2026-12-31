@@ -5,7 +5,7 @@ code: 04-ahalera-ezin
 unit: 03-aditzak-sakontzen
 level: a2
 order: 4
-title: Ahalera und ezin — können und nicht können
+title: Ahalera und ezin – können und nicht können
 estimatedMinutes: 13
 covers:
 - a2-ahalera
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-ad4-mc1
   type: multiple-choice
-  prompt: '"Etor zaitezke?" bedeutet …'
+  prompt: '„Etor zaitezke?“ bedeutet …'
   options:
   - Kommst du?
   - Kannst du kommen?
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zaitezke* ist die Form von *zaitez* in der ahalera = „du kannst (intransitiv)“. *Etor zaitezke* = Kannst du kommen?'
 - id: ex-a2-ad4-mc2
   type: multiple-choice
-  prompt: "\"Ezin naiz joan\" ist …"
+  prompt: '„Ezin naiz joan“ ist …'
   options:
     - "Ich gehe nicht"
     - "Ich kann nicht gehen"
@@ -67,7 +67,7 @@ Um „ich kann / er/sie kann / wir können“ auf Baskisch zu sagen, hast du zwe
 
 Für „nicht können“ gibt es außerdem ein eigenes Wort: **ezin**.
 
-## Option 1: die umgangssprachliche Form — *ahal*
+## Option 1: die umgangssprachliche Form – *ahal*
 
 Die einfachste und die, die du am häufigsten hören wirst:
 
@@ -82,7 +82,7 @@ Die einfachste und die, die du am häufigsten hören wirst:
 
 > *Ahal* ändert seine Form nicht: Für das Perfekt und das Futur hängt man **izan / izango** an: *jakin ahal izan dut* (ich habe es erfahren können), *etorri ahal izango da* (er/sie wird kommen können). Das siehst du weiter unten.
 
-## Option 2: die „echte“ ahalera — *dezaket / naiteke*
+## Option 2: die „echte“ ahalera – *dezaket / naiteke*
 
 Es ist der Potentialis im eigentlichen Sinn, mit einem besonderen Hilfsverb. Es gibt zwei Reihen, je nachdem, ob das Verb transitiv oder intransitiv ist.
 
@@ -110,11 +110,11 @@ Es ist der Potentialis im eigentlichen Sinn, mit einem besonderen Hilfsverb. Es 
 | zuek | **zaitezkete** | ihr könnt |
 | haiek | **daitezke** | sie können |
 
-> *Etor naiteke?* — Kann ich kommen?
+> *Etor naiteke?* – Kann ich kommen?
 >
-> *Joan zaitezke?* — Kannst du gehen?
+> *Joan zaitezke?* – Kannst du gehen?
 >
-> *Hori egia izan daiteke.* — Das kann wahr sein.
+> *Hori egia izan daiteke.* – Das kann wahr sein.
 
 ## Die Formel mit Potentialis-Hilfsverb
 
@@ -125,7 +125,7 @@ Es ist der Potentialis im eigentlichen Sinn, mit einem besonderen Hilfsverb. Es 
 
 > **Der Verbstamm:** In der ahalera erscheint das Partizip „gekürzt“ (das ist der Stamm oder *aditzoina*): Die Endung *-i* fällt weg (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) und ebenso *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); die auf *-n* ändern sich nicht (*jan → jan*, *egin → egin*). Das ist ein typisches formelles Merkmal. *Jaiki* behält sein *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
-## *Ezin* — nicht können
+## *Ezin* – nicht können
 
 Die Verneinung der ahalera hat ihr eigenes Wort: **ezin**.
 
@@ -152,13 +152,13 @@ Die Verneinung der ahalera hat ihr eigenes Wort: **ezin**.
 | **ezin nintzen** | ich konnte nicht (NOR) |
 | **ezin nuen** | ich konnte nicht (NOR-NORK) |
 
-> *Atzo ezin nintzen joan, gaixorik nengoen.* — Gestern konnte ich nicht gehen, ich war krank.
+> *Atzo ezin nintzen joan, gaixorik nengoen.* – Gestern konnte ich nicht gehen, ich war krank.
 
 ## Modal vs. Hilfsverb: drei Arten, „du kannst es tun“ zu sagen
 
-1. **Umgangssprachlich:** *Egin ahal duzu.* — Die natürlichste Form in der gesprochenen Sprache.
-2. **Mit Potentialis-Hilfsverb:** *Egin dezakezu.* — Formeller oder in der Schriftsprache.
-3. **Verneinung mit ezin:** *Ezin duzu egin.* — Für „du kannst es nicht tun“.
+1. **Umgangssprachlich:** *Egin ahal duzu.* – Die natürlichste Form in der gesprochenen Sprache.
+2. **Mit Potentialis-Hilfsverb:** *Egin dezakezu.* – Formeller oder in der Schriftsprache.
+3. **Verneinung mit ezin:** *Ezin duzu egin.* – Für „du kannst es nicht tun“.
 
 Alle drei existieren nebeneinander. Auf A2-Niveau solltest du die ersten beiden bilden und alle erkennen können.
 
@@ -172,12 +172,12 @@ Alle drei existieren nebeneinander. Auf A2-Niveau solltest du die ersten beiden 
 
 ## Alltagsbeispiele
 
-- *Lagunduko didazu, mesedez?* — Hilfst du mir, bitte? (um einen Gefallen zu bitten, verwendet man das Futur, nicht *ahal*)
-- *Bihar ezin naiz etorri.* — Morgen kann ich nicht kommen.
-- *Hau uler dezaket.* — Das kann ich verstehen.
-- *Ezin duzu hori egin.* — Das kannst du nicht tun.
-- *Goazen lasai, denbora dugu eta.* — Gehen wir in Ruhe, wir haben ja Zeit.
-- *Etxea bihar eros daiteke.* — Das Haus kann morgen gekauft werden.
+- *Lagunduko didazu, mesedez?* – Hilfst du mir, bitte? (um einen Gefallen zu bitten, verwendet man das Futur, nicht *ahal*)
+- *Bihar ezin naiz etorri.* – Morgen kann ich nicht kommen.
+- *Hau uler dezaket.* – Das kann ich verstehen.
+- *Ezin duzu hori egin.* – Das kannst du nicht tun.
+- *Goazen lasai, denbora dugu eta.* – Gehen wir in Ruhe, wir haben ja Zeit.
+- *Etxea bihar eros daiteke.* – Das Haus kann morgen gekauft werden.
 
 ## Mini-Dialog
 

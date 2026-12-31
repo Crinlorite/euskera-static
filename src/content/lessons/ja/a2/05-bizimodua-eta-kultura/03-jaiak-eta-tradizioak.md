@@ -41,7 +41,7 @@ exercises:
   - ez udan, ez neguan
   - ala udan, ala neguan
   answer: 0
-  explanation: '*Bai... bai...* = 「～も～も」という配分的な表現です。*edo/ala* を使うと「～か～か」、*ez... ez...* は「～も～もない」となります。'
+  explanation: '*Bai... bai...* = 「〜も〜も」という配分的な表現です。*edo/ala* を使うと「〜か〜か」、*ez... ez...* は「〜も〜もない」となります。'
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:

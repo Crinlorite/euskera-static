@@ -15,68 +15,68 @@ exercises:
   type: multiple-choice
   prompt: 「*Eman zion liburua*」の意味は…
   options:
-  - 彼/彼女に本をあげる
-  - 彼/彼女に本をあげたところだ
-  - 彼/彼女に本をあげた
-  - 君に本をあげた
+  - '彼/彼女に本をあげる'
+  - '彼/彼女に本をあげたところだ'
+  - '彼/彼女に本をあげた'
+  - 'あなたに本をあげた'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK 過去形：「彼/彼女が、彼/彼女に、それを」。完了過去形：「彼/彼女にあげた」。'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: 「君にそれを言った」はバスク語で何と言いますか？
+  prompt: '「あなたにそれを言った」（昨日）はバスク語で何と言いますか？'
   options:
   - Esan dizut
   - Esan nizun
   - Esan zenidan
   - Esan didazu
   answer: 1
-  explanation: '*Nizun* = 「私が君にそれを（過去）」。*Esan nizun* = 「君にそれを言った」。'
+  explanation: '*Nizun* = 「私があなたにそれを（過去）」。*Esan nizun* = 「あなたにそれを言った」。'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: 私に本をくれた = *Liburu bat eman* ___ .
+  prompt: '私に本をくれた（昨日） = *Liburu bat eman* ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = 「彼/彼女が私にそれを（過去）」。'
 - id: ex-a2-ad2-fc
   type: flashcards
   cards:
-  - eu: nizun
-    es: 私が君にそれを（過去）
-  - eu: nion
-    es: 私が彼/彼女にそれを（過去）
-  - eu: zenidan
-    es: 君が私にそれを（過去）
-  - eu: zion
-    es: 彼/彼女が彼/彼女にそれを（過去）
-  - eu: zidan
-    es: 彼/彼女が私にそれを（過去）
-  - eu: zigun
-    es: 彼/彼女が私たちにそれを（過去）
-  - eu: genion
-    es: 私たちが彼/彼女にそれを（過去）
-  - eu: zioten
-    es: 彼らが彼/彼女にそれを（過去）
-  - eu: ziguten
-    es: 彼らが私たちにそれを（過去）
-  - eu: zizkidan
-    es: 彼/彼女が私にそれらを（複数、過去）
-  - eu: nizkion
-    es: 私が彼/彼女にそれらを（複数、過去）
+  - eu: "nizun"
+    es: "私があなたにそれを（過去）"
+  - eu: "nion"
+    es: "私が彼/彼女にそれを（過去）"
+  - eu: "zenidan"
+    es: "あなたが私にそれを（過去）"
+  - eu: "zion"
+    es: "彼/彼女が彼/彼女にそれを（過去）"
+  - eu: "zidan"
+    es: "彼/彼女が私にそれを（過去）"
+  - eu: "zigun"
+    es: "彼/彼女が私たちにそれを（過去）"
+  - eu: "genion"
+    es: "私たちが彼/彼女にそれを（過去）"
+  - eu: "zioten"
+    es: "彼らが彼/彼女にそれを（過去）"
+  - eu: "ziguten"
+    es: "彼らが私たちにそれを（過去）"
+  - eu: "zizkidan"
+    es: "彼/彼女が私にそれらを（複数、過去）"
+  - eu: "nizkion"
+    es: "私が彼/彼女にそれらを（複数、過去）"
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
-  - eu: eman zidan
-    es: 私にくれた
-  - eu: eman nizun
-    es: 君にあげた
-  - eu: eman zion
-    es: 彼／彼女は彼／彼女にあげた
-  - eu: eman nion
-    es: 私は彼／彼女にあげた
-  - eu: eman ziguten
-    es: 彼らは私たちにくれた
-  - eu: eman nizkion
-    es: 彼/彼女にあげた（それらを）
+  - eu: "eman zidan"
+    es: "私にくれた"
+  - eu: "eman nizun"
+    es: "あなたにあげた"
+  - eu: "eman zion"
+    es: "彼/彼女は彼/彼女にあげた"
+  - eu: "eman nion"
+    es: "私は彼/彼女にあげた"
+  - eu: "eman ziguten"
+    es: "彼らは私たちにくれた"
+  - eu: "eman nizkion"
+    es: "彼/彼女にあげた（それらを）"
 ---
 
 NOR-NORI-NORKの過去形は、現在形と同じロジックに従いますが、**過去**の印（語末の-**n**と語頭の変化）があります。

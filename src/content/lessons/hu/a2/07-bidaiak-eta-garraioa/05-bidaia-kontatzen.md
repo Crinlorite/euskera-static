@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = aludtam a repülőn (múlt). A többi: jövő, szokás és egy jelen idejű vélemény.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Lekéstük a visszafelé tartó vonatot = itzulerako trena galdu ___.
+  prompt: 'Lekéstük a visszafelé tartó vonatot (tegnap) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK múlt időben, mi: **genuen**. Minden valamirevaló utazás klasszikus anekdotája.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Nagyon jól éreztük magunkat = oso ondo pasatu ___.
+  prompt: 'Nagyon jól éreztük magunkat (tegnap) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = jól érezni magát. Múlt időben, mi: oso ondo pasatu **genuen**. A mondat, amely minden jó utazást összefoglal.'

@@ -27,7 +27,7 @@ exercises:
   explanation: '"Zer ordutan…?" = "в колко часа…?". Наставката "-tan" изпълнява ролята на "в (часа)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: Как би казал "В седем часа се събуждам"?
+  prompt: 'Как се казва "В седем часа се събуждам"?'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
@@ -44,7 +44,7 @@ exercises:
   explanation: '"В X часа" се образува с "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
-  prompt: Сутрин отивам на работа = Goizean ___ joaten naiz.
+  prompt: 'Сутрин ходя на работа = Goizean ___ joaten naiz.'
   answers:
   - lanera
   - Lanera

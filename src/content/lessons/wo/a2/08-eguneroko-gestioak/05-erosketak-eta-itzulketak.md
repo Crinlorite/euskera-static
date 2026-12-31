@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = natt. Ak ahalera: proba **ditzaket** walla, ak reen bi, **proba ditzaket** (plireer: yére «praka» ci plireer la)."
+  explanation: '*Probatu* = natt. Ak ahalera: **proba ditzaket** (plireer: yére «praka» ci plireer la).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Tuuti na ma; bëgg naa ko soppi = txiki geratzen zait; ___ nahi dut.

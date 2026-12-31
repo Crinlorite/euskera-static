@@ -5,7 +5,7 @@ code: 04-eguraldia
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 4
-title: Eguraldia — das Wetter und die Vorhersage
+title: Eguraldia – das Wetter und die Vorhersage
 estimatedMinutes: 13
 covers:
 - a2-weather
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-et4-mc1
   type: multiple-choice
-  prompt: '"Euria ari du" bedeutet …'
+  prompt: '„Euria ari du“ bedeutet …'
   options:
   - Es regnet gerade
   - Es wird regnen
@@ -129,27 +129,27 @@ In einem Land, in dem es am selben Vormittag sonnig sein, regnen und wieder sonn
 
 | Zeitpunkt | Konstruktion | Beispiel |
 |---|---|---|
-| **Genau jetzt** | Phänomen + ***ari du*** | *Euria **ari du**.* — Es regnet gerade. |
-| **Allgemein / heute** | Phänomen + ***egiten du*** | *Hotz handia **egiten du**.* — Es ist sehr kalt. |
-| **Vorhersage (Zukunft)** | Phänomen + ***egingo du*** | *Bihar euria **egingo du**.* — Morgen wird es regnen. |
+| **Genau jetzt** | Phänomen + ***ari du*** | *Euria **ari du**.* – Es regnet gerade. |
+| **Allgemein / heute** | Phänomen + ***egiten du*** | *Hotz handia **egiten du**.* – Es ist sehr kalt. |
+| **Vorhersage (Zukunft)** | Phänomen + ***egingo du*** | *Bihar euria **egingo du**.* – Morgen wird es regnen. |
 
 Andere Ausdrücke mit eigenen Verben:
 
-> *Eguzkia **atera da** / **aterako da**.* — Die Sonne ist herausgekommen / wird herauskommen.
+> *Eguzkia **atera da** / **aterako da**.* – Die Sonne ist herausgekommen / wird herauskommen.
 >
-> *Haizea **dabil**.* — Es ist windig (der Wind „geht“).
+> *Haizea **dabil**.* – Es ist windig (der Wind „geht“).
 >
-> ***Hodeitsu / eguzkitsu dago**.* — Es ist bewölkt / sonnig.
+> ***Hodeitsu / eguzkitsu dago**.* – Es ist bewölkt / sonnig.
 
 > **Achtung:** Im Baskischen „**macht**“ das Wetter Dinge mit *egin* und dem Hilfsverb **du** (ohne sichtbares Subjekt): *euria egingo du*, *bero handia egiten du*. Das ist anders als im Deutschen („es ist heiß“). Man kann es sich so merken, dass auch der Regen „gemacht“ wird.
 
 ## Wie man fragt
 
-> ***Zer eguraldi egiten du** zure herrian?* — Wie ist das Wetter in deinem Dorf?
+> ***Zer eguraldi egiten du** zure herrian?* – Wie ist das Wetter in deinem Dorf?
 >
-> ***Zer dio iragarpenak** biharko?* — Was sagt die Vorhersage für morgen?
+> ***Zer dio iragarpenak** biharko?* – Was sagt die Vorhersage für morgen?
 >
-> ***Zenbat gradu daude** kanpoan?* — Wie viel Grad sind es draußen?
+> ***Zenbat gradu daude** kanpoan?* – Wie viel Grad sind es draußen?
 
 ## Eine echte Vorhersage (wie im Fernsehen)
 

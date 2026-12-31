@@ -39,7 +39,7 @@ exercises:
   prompt: ساكن قريب من وسط المدينة = Erdigunetik gertu ___ naiz.
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "ساكن" (أنا). عقل بلي باش تقول "ساكن ف" كنستعملو ديما "bizi".'
+  explanation: '"Bizi naiz" = "ساكن" (أنا). عقل بلي باش تقول "ساكن فـ" كنستعملو ديما "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: فالدوار ديالي ما كاينش سبيطار = Nire herrian ez dago ospitale___.
@@ -92,18 +92,18 @@ exercises:
 - id: ex-na-mp
   type: match-pairs
   pairs:
-  - eu: Nolakoa da zure herria?
-    es: كيف داير الدوار ديالك؟
-  - eu: Zer dago auzoan?
-    es: شنو كاين فالحومة؟
-  - eu: Non dago euskaltegia?
-    es: فين كاين الـeuskaltegi؟
-  - eu: Ba al dago tabernarik?
-    es: واش كاين شي بار؟
-  - eu: erdigunea
-    es: وسط المدينة
-  - eu: hiri handi bat
-    es: مدينة كبيرة
+  - eu: "Nolakoa da zure herria?"
+    es: "كيف داير الدوار ديالك؟"
+  - eu: "Zer dago auzoan?"
+    es: "شنو كاين فالحومة؟"
+  - eu: "Non dago euskaltegia?"
+    es: "فين كاين الـ euskaltegi؟"
+  - eu: "Ba al dago tabernarik?"
+    es: "واش كاين شي بار؟"
+  - eu: "erdigunea"
+    es: "وسط المدينة"
+  - eu: "hiri handi bat"
+    es: "مدينة كبيرة"
 ---
 
 هاد الدرس كيجمع كلشي ديال الوحدة: مفردات البلايص، اللاحقة ديال المكان `-(e)an`، المواقع (*aurrean*، *ondoan*…)، والفرق بين **كاين / فين كاين** (*badago* / *dago*). ملي تكمل، غادي تقدر توصف الحومة ولا الدوار ديالك بجمل حقيقية.

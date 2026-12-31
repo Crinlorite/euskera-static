@@ -28,64 +28,64 @@ exercises:
   options:
   - 'Iragan burutua (joan nintzen)'
   - 'Настоящее время для привычек (joaten naiz)'
-  - 'Недавнее прошедшее (joan naiz)'
+  - 'Недавнее прошлое (joan naiz)'
   - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Сцена, описание и привычные действия передаются имперфектом. Единичные действия, которые двигают историю вперёд, передаются с помощью *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Месяц назад я ездил(-а) в Доностию = *Duela hilabete Donostiara joan* ___ .
+  prompt: 'Месяц назад я ездил(а) в Доностию = *Duela hilabete Donostiara joan* ___ .'
   answers:
   - nintzen
   explanation: 'Единичное действие в прошлом: *причастие + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: сначала / вначале
-  - eu: ondoren
-    es: затем / далее
-  - eu: gero
-    es: потом
-  - eu: azkenean
-    es: наконец / в конце
-  - eu: bat-batean
-    es: вдруг
-  - eu: bitartean
-    es: тем временем
-  - eu: geroago
-    es: позже
-  - eu: orduan
-    es: тогда
-  - eu: 'duela bost urte'
-    es: 'пять лет назад'
-  - eu: '1990ean jaio nintzen'
-    es: 'я родился(-ась) в 1990 году'
-  - eu: '2010ean hasi nintzen'
-    es: 'я начал(-а) в 2010 году'
-  - eu: ezagutu
-    es: познакомиться (с кем-то)
-  - eu: oroitzapen
-    es: воспоминание
-  - eu: bidaiatu
-    es: путешествовать
-  - eu: ezkondu
-    es: жениться / выйти замуж
+  - eu: "lehenengo"
+    es: "сначала / вначале"
+  - eu: "ondoren"
+    es: "затем / далее"
+  - eu: "gero"
+    es: "потом"
+  - eu: "azkenean"
+    es: "наконец / в конце"
+  - eu: "bat-batean"
+    es: "вдруг"
+  - eu: "bitartean"
+    es: "тем временем"
+  - eu: "geroago"
+    es: "позже"
+  - eu: "orduan"
+    es: "тогда"
+  - eu: "duela bost urte"
+    es: "пять лет назад"
+  - eu: "1990ean jaio nintzen"
+    es: "я родился/родилась в 1990 году"
+  - eu: "2010ean hasi nintzen"
+    es: "я начал(а) в 2010 году"
+  - eu: "ezagutu"
+    es: "познакомиться (с кем-то)"
+  - eu: "oroitzapen"
+    es: "воспоминание"
+  - eu: "bidaiatu"
+    es: "путешествовать"
+  - eu: "ezkondu"
+    es: "жениться / выйти замуж"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:
-  - eu: jaio nintzen
-    es: я родился(-ась)
-  - eu: ezkondu zen
-    es: он женился / она вышла замуж
-  - eu: bidaiatu zuten
-    es: они путешествовали
-  - eu: ezagutu nuen
-    es: я познакомился(-ась)
-  - eu: maitemindu nintzen
-    es: я влюбился(-ась)
-  - eu: utzi zuen lana
-    es: он(а) уволился(-ась) с работы
+  - eu: "jaio nintzen"
+    es: "я родился/родилась"
+  - eu: "ezkondu zen"
+    es: "он женился / она вышла замуж"
+  - eu: "bidaiatu zuten"
+    es: "они путешествовали"
+  - eu: "ezagutu nuen"
+    es: "я познакомился/познакомилась"
+  - eu: "maitemindu nintzen"
+    es: "я влюбился/влюбилась"
+  - eu: "utzi zuen lana"
+    es: "он/она уволился/уволилась с работы"
 ---
 
 Этот урок — **обобщающий**: он объединяет полное прошедшее, имперфект и длительный аспект, чтобы вы научились **рассказывать о каком-либо событии**, используя «хореографию» времён, характерную для баскского языка.

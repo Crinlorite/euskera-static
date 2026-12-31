@@ -20,7 +20,7 @@ exercises:
   - Ngir Yàlla
   - Jërejëf
   answer: 0
-  explanation: '"Kaixo" mooy nuyu bi gën a bari ci euskera, ni "Nanga def".'
+  explanation: '"Kaixo" mooy nuyu bi gën a bare ci euskera, ni "Nanga def".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: Guddi la, nga daje ak sa xarit. Naka nga koy nuyu?

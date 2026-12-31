@@ -30,7 +30,7 @@ exercises:
   - Bidaiatzen ari naiz
   - Bidaiatu dut
   answer: 0
-  explanation: '*-tzeko asmoa dut* = لدي نية أن... الأخريات في الماضي (*nuen*, *dut*) والمضارع المستمر (*ari naiz*).'
+  explanation: '*-tzeko asmoa dut* = لدي نية أن... الأخريات في الماضي (*nuen*، *dut*) والمضارع المستمر (*ari naiz*).'
 - id: ex-a2-et2-mc3
   type: multiple-choice
   prompt: '"الأسبوع القادم" هي…'

@@ -5,7 +5,7 @@ code: 03-besteak-aurkeztu
 unit: 10-mi-gente
 level: a1
 order: 3
-title: Eine andere Person vorstellen — Hau X da
+title: Eine andere Person vorstellen – Hau X da
 estimatedMinutes: 10
 covers:
 - third-person-introductions
@@ -33,7 +33,7 @@ exercises:
   explanation: „Bera“ oder „hura“ bedeuten er/sie im Baskischen. „Bera“ ist die in der Alltagssprache gebräuchlichere Form.
 - id: ex-10-03-mc2
   type: multiple-choice
-  prompt: '"Bera nire lankidea da" bedeutet...'
+  prompt: '„Bera nire lankidea da“ bedeutet...'
   options:
   - 'Ich bin sein/e Studienkollege/-kollegin'
   - 'Du bist mein/e Arbeitskollege/-kollegin'
@@ -140,7 +140,7 @@ Schau dir diese typische Vorstellung an, die im Unterricht oder bei der ersten B
 
 Wie du bereits von *izan* weißt, steht die Verneinung vor dem Verb:
 
-- *Hau **ez da** Egoitz.* — Das ist nicht Egoitz.
-- *Bera **ez da** mediku, irakaslea da.* — Er/Sie ist kein Arzt, sondern Lehrer/in.
+- *Hau **ez da** Egoitz.* – Das ist nicht Egoitz.
+- *Bera **ez da** mediku, irakaslea da.* – Er/Sie ist kein Arzt, sondern Lehrer/in.
 
 > **Tipp:** Um bei der Wortstellung nicht durcheinanderzukommen, merke dir, dass bei der Verneinung **ez immer direkt vor dem konjugierten Verb steht**: *ez da*, *ez naiz*, *ez gara*.

@@ -13,77 +13,77 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "Entà díder \"ven\" a ua persona (zu) en basc, quina forma utilizas?"
+  prompt: 'Entà díder "ven" a ua persona (zu) en basc, quina forma utilizes?'
   options:
     - "Etorri zara"
     - "Etortzen zara"
     - "Etorriko zara"
     - "Zatoz"
   answer: 3
-  explanation: "*Zatoz* ei era forma sintetica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en òrdes e demanes."
+  explanation: '*Zatoz* ei era forma sintetica der imperatiu de *etorri* (vier) entà *zu*. Ei era forma naturau en ordes e demanes.'
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" signifique…'
   options:
-  - Sei-te, per favor
-  - Prenguí sèti, per favor
-  - Me sèigui?
-  - Non te segues
+  - 'Sei-te, se te platz'
+  - 'Prenguí sèti, se vos platz'
+  - 'Me sèigui?'
+  - 'Non te segues'
   answer: 0
-  explanation: 'Er imperatiu afirmatiu mès utilizat se forme simplament damb eth participi: *hartu* (pren), *eseri* (sei-te). Eth "per favor" ei *mesedez*.'
+  explanation: 'Er imperatiu afirmatiu mès utilizat se forme simplament damb eth participi: *hartu* (pren), *eseri* (sei-te). Eth "se vos platz" ei *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
-  prompt: "Dona-me er aigua, per favor = ___ ura, mesedez."
+  prompt: 'Da-me er aigua, se te platz = ___ ura, mesedez.'
   answers: ["emadazu", "eman", "eman iezadazu", idazu, indazu, emadak, emadan, eman niri]
-  explanation: "*Emadazu* = \"dona-me\" (forma der imperatiu NOR-NORI-NORK damb *eman*, adreçat a *zu* e a *niri*). Tanben vau eth participi sol: *Eman ura, mesedez*."
+  explanation: '*Emadazu* = "da-me" (forma der imperatiu NOR-NORI-NORK damb *eman*, adreçat a *zu* e a *niri*). Tanben vau eth participi sol: *Eman ura, mesedez*.'
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
-  - eu: zatoz
-    es: ven (tu)
-  - eu: zatozte
-    es: venetz (vosati)
-  - eu: zoaz
-    es: vè-te (tu)
-  - eu: zoazte
-    es: anatz (vosatri)
-  - eu: hartu
-    es: pren
-  - eu: eseri
-    es: sei-te
-  - eu: jaiki
-    es: lèva-te
-  - eu: itxoin
-    es: espèra
-  - eu: entzun
-    es: escota
-  - eu: errepikatu
-    es: repetís
-  - eu: idatzi
-    es: escriu
-  - eu: irakurri
-    es: lig
-  - eu: emadazu
-    es: dona-me
-  - eu: esadazu
-    es: ditz-me
-  - eu: lasai
-    es: tranquil/a (calma-te)
+  - eu: "zatoz"
+    es: "ven (tu)"
+  - eu: "zatozte"
+    es: "vietz (vosati)"
+  - eu: "zoaz"
+    es: "vè-te (tu)"
+  - eu: "zoazte"
+    es: "vatz (vosati)"
+  - eu: "hartu"
+    es: "pren"
+  - eu: "eseri"
+    es: "sei-te"
+  - eu: "jaiki"
+    es: "lhèua-te"
+  - eu: "itxoin"
+    es: "espèra"
+  - eu: "entzun"
+    es: "escota"
+  - eu: "errepikatu"
+    es: "repetís"
+  - eu: "idatzi"
+    es: "escriu"
+  - eu: "irakurri"
+    es: "lieg"
+  - eu: "emadazu"
+    es: "da-me"
+  - eu: "esadazu"
+    es: "ditz-me"
+  - eu: "lasai"
+    es: "tranquil/tranquilla (calma-te)"
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
-  - eu: Zatoz hona
-    es: Ven ací
-  - eu: Hartu hau
-    es: Pren açò
-  - eu: Eseri hemen
-    es: Sei-te ací
-  - eu: Esadazu egia
-    es: Ditz-me era vertat
-  - eu: Itxoin pixka bat
-    es: Espèra un shinhau
-  - eu: Errepikatu mesedez
-    es: Repetís, per favor
+  - eu: "Zatoz hona"
+    es: "Ven ací"
+  - eu: "Hartu hau"
+    es: "Pren açò"
+  - eu: "Eseri hemen"
+    es: "Sei-te ací"
+  - eu: "Esadazu egia"
+    es: "Ditz-me era vertat"
+  - eu: "Itxoin pixka bat"
+    es: "Espèra un shinhau"
+  - eu: "Errepikatu mesedez"
+    es: "Repetís, se te platz"
 ---
 
 Er **imperatiu** (*agintera*) servís entà dar instruccions, hèr demanes e dar conselhs. En basc ei **plan mès simple que non semble**: era forma mès utilizada coincidís quasi tostemp damb eth **participi** deth vèrb.

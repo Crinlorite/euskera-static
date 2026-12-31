@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: включать
-  - eu: itzali
-    es: выключать
-  - eu: gorde
-    es: сохранять
-  - eu: ezabatu
-    es: удалять
-  - eu: deskargatu
-    es: скачивать
-  - eu: partekatu
-    es: делиться
+  - eu: "piztu"
+    es: "включить"
+  - eu: "itzali"
+    es: "выключить"
+  - eu: "gorde"
+    es: "сохранить"
+  - eu: "ezabatu"
+    es: "удалить"
+  - eu: "deskargatu"
+    es: "скачать"
+  - eu: "partekatu"
+    es: "поделиться"
 ---
 
 От бумаги к пикселю: урок о **повседневных технологиях**. Слова, которые вы используете сто раз в день, — теперь на баскском, который к тому же может похвастаться прозрачными и хорошо сконструированными словами (*pasahitza* = пропускное слово; *sakelakoa* = «карманный»).

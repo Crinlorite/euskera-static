@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehengusu" معناها...'
   options:
-  - ولد العم / ولد الخال
-  - خو
-  - جدّ
-  - الحمو (بّا د الراجل/المرا)
+  - 'ولد العم / ولد الخال'
+  - 'خو'
+  - 'جدّ'
+  - 'الحمو (بّا ديال الراجل/المرا)'
   answer: 0
   explanation: '"Lehengusu" = "ولد العم/الخال"؛ أما "lehengusina" فهي "بنت العم/الخال". و"الحمو" كيتقال "aitaginarreba".'
 - id: ex-fe-fc

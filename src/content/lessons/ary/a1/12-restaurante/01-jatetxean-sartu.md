@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-jat1-mc1
   type: multiple-choice
-  prompt: "كيفاش تطلب طابلة لجوج؟"
+  prompt: 'كيفاش تطلب طبلة لجوج؟'
   options:
   - 'Bi mahai lagun batentzat, mesedez'
   - 'Mahai bat bi lagunentzat, mesedez'
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"طابلة لجوج ديال الناس\". *-entzat* معناها \"ل\"؛ وملي كيكون عدد قبل الاسم، الاسم كيجي بلا أداة (bi lagun + -entzat)."
+  explanation: '"Mahai bat bi lagunentzat" = "طبلة لجوج ديال الناس". *-entzat* معناها "ل"؛ وملي كيكون عدد قبل الاسم، الاسم كيجي بلا أداة (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" معناها…'
@@ -51,34 +51,34 @@ exercises:
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: ريسطوران
-  - eu: erretegia
-    es: شواية
-  - eu: sagardotegia
-    es: محل ديال السيدرا
-  - eu: pizzeria
-    es: بيتزيريا
-  - eu: hanburgeseria
-    es: محل ديال الهمبرگر
-  - eu: elkartea
-    es: جمعية ديال الماكلة
-  - eu: mahaia
-    es: طابلة
-  - eu: zerbitzaria
-    es: سرباي، سربايا
-  - eu: bezeroa
-    es: كليان
-  - eu: erreserba
-    es: حجز
-  - eu: Mahai bat, mesedez
-    es: طابلة، عافاك
-  - eu: Lau lagunentzat
-    es: لربعة ديال الناس
-  - eu: Noren izenean?
-    es: على سمية شكون؟
-  - eu: Bihar gauerako
-    es: لغدا فالليل
+  - eu: "jatetxea"
+    es: "ريسطوران"
+  - eu: "erretegia"
+    es: "شواية"
+  - eu: "sagardotegia"
+    es: "محل ديال السيدر"
+  - eu: "pizzeria"
+    es: "بيتزيريا"
+  - eu: "hanburgeseria"
+    es: "محل ديال الهمبرگر"
+  - eu: "elkartea"
+    es: "جمعية ديال الماكلة"
+  - eu: "mahaia"
+    es: "طبلة"
+  - eu: "zerbitzaria"
+    es: "سرباي، سربايا"
+  - eu: "bezeroa"
+    es: "كليان"
+  - eu: "erreserba"
+    es: "حجز"
+  - eu: "Mahai bat, mesedez"
+    es: "طبلة، عافاك"
+  - eu: "Lau lagunentzat"
+    es: "لربعة ديال الناس"
+  - eu: "Noren izenean?"
+    es: "على سمية شكون؟"
+  - eu: "Bihar gauerako"
+    es: "لغدا فالليل"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:

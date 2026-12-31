@@ -34,13 +34,13 @@ exercises:
   explanation: "En Hegoalde *gosaldu* é transitivo (leva obxecto implícito: o almorzo). O suxeito vai con NORK (-k): *Mikelek*; o auxiliar é *du*. En Iparralde vai con *da* e sen -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Compramos pan = Ogia erosi ___.
+  prompt: 'Compramos pan (hoxe) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" leva ukan; "nós" → *dugu*. Suxeito: *guk*. Resultado: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Beberon viño = Ardoa edan ___.
+  prompt: 'Beberon viño (hoxe) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" leva ukan; "eles" → *dute*. Suxeito: *haiek*. Resultado: *haiek ardoa edan dute*.'

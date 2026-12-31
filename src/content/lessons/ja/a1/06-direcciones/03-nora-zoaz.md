@@ -36,7 +36,7 @@ exercises:
   - era
   - a
   - erat
-  explanation: '子音の後ろでは、接尾辞に -e- が挿入されます: 「Madril」→「Madrilera」。地名では「Madrila」も正しい形です。'
+  explanation: '子音の後ろでは、接尾辞に -e- が挿入されます：「Madril」→「Madrilera」。地名では「Madrila」も正しい形です。'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: 「Eskolara doa」の意味は何ですか？
@@ -46,7 +46,7 @@ exercises:
   - 学校から来ます
   - 学校のものです
   answer: 1
-  explanation: 「Eskola」+ ra (NORA格) = 「eskolara」（学校へ）; 「doa」= 「行く」（彼／彼女は）。
+  explanation: '「Eskola」+ ra (NORA格) = 「eskolara」（学校へ）; 「doa」= 「行く」（彼/彼女は）。'
 - id: ex-nz-fb3
   type: fill-in-blank
   prompt: 公園へ行きます = Parke___ goaz.
@@ -63,7 +63,7 @@ exercises:
   - 何をしにバルへ行きますか？
   - バルはどこですか？
   answer: 2
-  explanation: '「Zertara」= 何をしに; 通常は動詞 + -tzera で答えます: 「kafe bat hartzera」（コーヒーを飲みに）。'
+  explanation: '「Zertara」= 何をしに; 通常は動詞 + -tzera で答えます：「kafe bat hartzera」（コーヒーを飲みに）。'
 - id: ex-nz-fc
   type: flashcards
   cards:

@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etxera joan naiz" signifique…'
   options:
-  - Vau a casa
-  - È anada/anat a casa
-  - Vierè a casa
-  - Sò en casa
+  - 'Vau tà casa'
+  - 'È anat tà casa'
+  - 'Vierè tà casa'
+  - 'Sò en casa'
   answer: 1
-  explanation: '"Joan" + "naiz" sense -tzen marque eth passat recent: "è anada/anat". Era destinacion a -ra: *etxera* (a casa).'
+  explanation: '"Joan" + "naiz" sense -tzen marque eth passat recent: "è anat". Era destinacion a -ra: *etxera* (tà casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Per qué "joan" emplegue er auxiliar naiz e non pas dut?
@@ -29,12 +29,12 @@ exercises:
   - 'Perque eth sòn participi acabe en -n'
   - 'Perque ei un vèrb intransitiu'
   - 'Perque ei un vèrb irregular'
-  - 'Perque ei un vèrb dera prumèra conjugacion'
+  - 'Perque ei un vèrb dera prumèra conjugason'
   answer: 1
-  explanation: Es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es que an objècte an ukan (dut/duzu/du).
+  explanation: 'Es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es qu''an objècte an ukan (dut/duzu/du).'
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Vòs díder "Maialen a vengut tard". Quin ac dides?
+  prompt: 'Vòs díder "Maialen a vengut tard". Com ac dides?'
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -44,7 +44,7 @@ exercises:
   explanation: '*Etorri* (vier) ei intransitiu: a *izan*. "Era" → *da*. Sense -k en subjècte. Resultat: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: M'è desvelhada/desvelhat tard = Berandu esnatu ___.
+  prompt: 'M''è desvelhat tard = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (desvelhar-se) ei intransitiu: a izan; "jo" → *naiz*.'
@@ -57,40 +57,40 @@ exercises:
 - id: ex-03-jn-fc
   type: flashcards
   cards:
-  - eu: joan naiz
-    es: è anada/anat
-  - eu: etorri naiz
-    es: è venguda/vengut
-  - eu: ibili naiz
-    es: è anada/anat / è estat per aquiu
-  - eu: esnatu naiz
-    es: m'è desvelhada/desvelhat
-  - eu: jaiki naiz
-    es: m'è lheuada/lheuat
-  - eu: dutxatu naiz
-    es: m'è dochat
-  - eu: jantzi naiz
-    es: m'è vestida/vestit
-  - eu: oheratu naiz
-    es: m'è anada/anat a dormir
-  - eu: lokartu naiz
-    es: m'è adormida/adormit
-  - eu: erori naiz
-    es: è cadut
-  - eu: eseri naiz
-    es: m'è assetada/assetat
-  - eu: igo naiz
-    es: è pujada/pujat
-  - eu: jaitsi naiz
-    es: è baishada/baishat
-  - eu: sartu naiz
-    es: è entrada/entrat
-  - eu: atera naiz
-    es: è gessuda/gessut
-  - eu: gaixotu naiz
-    es: m'è malautida/malautit
-  - eu: egon naiz
-    es: è estada/estat
+  - eu: "joan naiz"
+    es: "è anat"
+  - eu: "etorri naiz"
+    es: "è vengut"
+  - eu: "ibili naiz"
+    es: "è anat / è estat per aquiu"
+  - eu: "esnatu naiz"
+    es: "m'è desvelhat"
+  - eu: "jaiki naiz"
+    es: "m'è lheuat"
+  - eu: "dutxatu naiz"
+    es: "m'è dochat"
+  - eu: "jantzi naiz"
+    es: "m'è vestit"
+  - eu: "oheratu naiz"
+    es: "m'è anat a dormir"
+  - eu: "lokartu naiz"
+    es: "m'è adormit"
+  - eu: "erori naiz"
+    es: "è queigut"
+  - eu: "eseri naiz"
+    es: "m'è seigut"
+  - eu: "igo naiz"
+    es: "è pujat"
+  - eu: "jaitsi naiz"
+    es: "è baishat"
+  - eu: "sartu naiz"
+    es: "è entrat"
+  - eu: "atera naiz"
+    es: "è gessut"
+  - eu: "gaixotu naiz"
+    es: "m'è emmalautit"
+  - eu: "egon naiz"
+    es: "è estat"
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:

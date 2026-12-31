@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kobratuko al didazu?" significa…'
   options:
-  - Cuánto cuesta?
-  - Me cobras?
-  - Tiens cambio?
-  - Quiers mas?
+  - 'Cuánto cuesta?'
+  - 'Me cobras?'
+  - 'Tiens cambio?'
+  - 'Quiers más?'
   answer: 1
   explanation: '*Kobratu* — cobrar; *al* — particla de pregunta; *didazu* — "(tu) me/a yo". Forma cortés.'
 - id: ex-kont-fb1

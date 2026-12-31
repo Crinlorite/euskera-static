@@ -56,18 +56,18 @@ exercises:
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
-  - eu: Zer duzu?
-    es: Что с вами?
-  - eu: Noiztik?
-    es: Как давно?
-  - eu: Min ematen dizu?
-    es: У вас болит?
-  - eu: Hartu hau
-    es: Прими это
-  - eu: Itzuli astebete barru
-    es: Вернитесь через неделю
-  - eu: Atseden hartu
-    es: Отдыхать
+  - eu: "Zer duzu?"
+    es: "Что с вами?"
+  - eu: "Noiztik?"
+    es: "Как давно?"
+  - eu: "Min ematen dizu?"
+    es: "У вас болит?"
+  - eu: "Hartu hau"
+    es: "Примите это"
+  - eu: "Itzuli astebete barru"
+    es: "Вернитесь через неделю"
+  - eu: "Atseden hartu"
+    es: "Отдыхать"
 ---
 
 Этот урок — **полная симуляция приёма у врача**. Он объединяет лексику из предыдущего урока с выражениями времени (как часто, до/после) и частыми формулами. Приём у врача — один из самых полезных контекстов для уровня A2: он встречается на любом официальном экзамене.

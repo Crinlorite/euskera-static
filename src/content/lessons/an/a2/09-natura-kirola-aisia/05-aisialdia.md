@@ -29,7 +29,7 @@ exercises:
   - A entrada ye de baldes
   - Bi ha visita guiada
   answer: 2
-  explanation: '*Doan* = de baldes. Apunta-te os días *doan* d''os museus — truco d''achenda cultural de livel.'
+  explanation: '*Doan* = de baldes. Apunta-te os días *doan* d''os museus — truco d''achenda cultural de ran.'
 - id: ex-a2-na5-fb1
   type: fill-in-blank
   prompt: He mercau dos entradas pa o concierto = kontzerturako bi ___ erosi ditut.

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nzt-mc1
   type: multiple-choice
-  prompt: '"جاي من بلباو" كاتقال:'
+  prompt: '"جاي من بلباو" كتقال:'
   options:
   - Bilbon nator
   - Bilbora nator
@@ -34,10 +34,10 @@ exercises:
   answers:
   - dik
   - etik
-  explanation: 'من بعد حرف ساكن، اللاحقة كاتبدّل: "Madril" → "Madrildik" ولا "Madriletik" (بجوج مقبولين).'
+  explanation: 'من بعد حرف ساكن، اللاحقة كتبدّل: "Madril" → "Madrildik" ولا "Madriletik" (بجوج مقبولين).'
 - id: ex-nzt-mc2
   type: multiple-choice
-  prompt: شنو كاتعني "Lanetik nator"؟
+  prompt: 'شنو كتعني "Lanetik nator"؟'
   options:
   - غادي للخدمة
   - أنا فالخدمة
@@ -69,47 +69,47 @@ exercises:
 - id: ex-nzt-fc
   type: flashcards
   cards:
-  - eu: Nondik?
-    es: منين؟
-  - eu: Nondik zatoz?
-    es: منين جاي؟
-  - eu: Nondik dator?
-    es: منين جاي (هو/هي)؟
-  - eu: etxetik
-    es: من الدار
-  - eu: lanetik
-    es: من الخدمة
-  - eu: euskaltegitik
-    es: من الـeuskaltegi
-  - eu: eskolatik
-    es: من المدرسة
-  - eu: tabernatik
-    es: من البار
-  - eu: dendatik
-    es: من الحانوت
-  - eu: medikutik
-    es: 'من عند الطبيب (من العيادة)'
-  - eu: Bilbotik
-    es: من بلباو
-  - eu: Iruñetik
-    es: من بمبلونة
-  - eu: Madriletik
-    es: من مدريد
-  - eu: Nondik nora?
-    es: منين لفين؟
+  - eu: "Nondik?"
+    es: "منين؟"
+  - eu: "Nondik zatoz?"
+    es: "منين جاي؟"
+  - eu: "Nondik dator?"
+    es: "منين جاي (هو/هي)؟"
+  - eu: "etxetik"
+    es: "من الدار"
+  - eu: "lanetik"
+    es: "من الخدمة"
+  - eu: "euskaltegitik"
+    es: "من الـ euskaltegi"
+  - eu: "eskolatik"
+    es: "من المدرسة"
+  - eu: "tabernatik"
+    es: "من البار"
+  - eu: "dendatik"
+    es: "من الحانوت"
+  - eu: "medikutik"
+    es: "من عند الطبيب (من العيادة)"
+  - eu: "Bilbotik"
+    es: "من بلباو"
+  - eu: "Iruñetik"
+    es: "من بامبلونا"
+  - eu: "Madriletik"
+    es: "من مدريد"
+  - eu: "Nondik nora?"
+    es: "منين لفين؟"
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
-  - eu: Nondik zatoz?
-    es: منين جاي؟
-  - eu: Lanetik nator
-    es: جاي من الخدمة
-  - eu: Etxetik dator
-    es: جاي من الدار
-  - eu: Hemendik hara
-    es: من هنا لتما
-  - eu: Bilbotik Donostiara
-    es: من بلباو لدونوستيا
+  - eu: "Nondik zatoz?"
+    es: "منين جاي؟"
+  - eu: "Lanetik nator"
+    es: "جاي من الخدمة"
+  - eu: "Etxetik dator"
+    es: "جاي من الدار"
+  - eu: "Hemendik hara"
+    es: "من هنا لهيه"
+  - eu: "Bilbotik Donostiara"
+    es: "من بلباو لدونوستيا"
 ---
 
 إلا فالدرس اللي فات تعلمنا **NORA** (فين غادي)، دابا جا صاحبو: **NONDIK** — *منين* جاي. اللاحقة هي **`-tik`**. بوحدها ماشي صعيبة؛ المهم هو **ما تخلطهاش** مع NORA.

@@ -21,14 +21,14 @@ exercises:
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + sufiks -ra (przypadek NORA) = "Bilbora", "do Bilbao".'
+  explanation: '"Bilbo" + przyrostek -ra (przypadek NORA) = "Bilbora", "do Bilbao".'
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: Idę do domu = Etxe___ noa.
   answers:
   - ra
   - rat
-  explanation: '"Etxe" + ra = "etxera" (do domu). Sufiks -ra to przypadek NORA.'
+  explanation: '"Etxe" + ra = "etxera" (do domu). Przyrostek -ra to przypadek NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
   prompt: Jadę do Madrytu = Madril___ noa.
@@ -36,7 +36,7 @@ exercises:
   - era
   - a
   - erat
-  explanation: 'Po spółgłosce sufiks wstawia -e-: "Madril" → "Madrilera". Przy nazwach miejsc poprawna jest też forma "Madrila".'
+  explanation: 'Po spółgłosce przyrostek wstawia -e-: "Madril" → "Madrilera". Przy nazwach miejsc poprawna jest też forma "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Co znaczy "Eskolara doa"?

@@ -24,7 +24,7 @@ exercises:
   - '¿A qué hora te chitas?'
   - '¿A qué hora almuerzas?'
   answer: 1
-  explanation: '"Zer ordutan…?" = "¿a qué hora…?". O sufixo "-tan" s''usa pa decir "a las (horas)".'
+  explanation: '"Zer ordutan…?" = "¿a qué hora…?". O sufixo "-tan" s''usa pa decir "a as (horas)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
   prompt: ¿Cómo dirías "A as siet me dispierto"?
@@ -34,14 +34,14 @@ exercises:
   - Zazpiak dira esnatzen
   - Zazpiko esnatu naiz
   answer: 1
-  explanation: 'Pa decir "a las (horas)" s''emplega "-etan" sobre a hora plural: zazpi**etan** = a as siet.'
+  explanation: 'Pa decir "a as (horas)" s''emplega "-etan" sobre a hora plural: zazpi**etan** = a as siet.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
   prompt: A as nueu = ___ (replena a parola completa).
   answers:
   - bederatzietan
   - Bederatzietan
-  explanation: 'A hora "a las X" se forma con "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
+  explanation: 'A hora "a as X" se forma con "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
   prompt: De maitins voi ta o treballo = Goizean ___ joaten naiz.

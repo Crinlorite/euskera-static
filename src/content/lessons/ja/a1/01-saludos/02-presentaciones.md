@@ -19,7 +19,7 @@ exercises:
   explanation: 「naiz」は「izan」（〜である）の「私」に対応する形です。
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: 「私はMaialenです」と言いたいとき、どう言いますか？
+  prompt: '「私はマイアレンです」と言いたいとき、どう言いますか？'
   options:
   - Ni Maialen naiz
   - Ni Maialen da
@@ -30,28 +30,35 @@ exercises:
 - id: ex-02-pres-fc
   type: flashcards
   cards:
-  - eu: Ni naiz
-    es: 私は〜です
-  - eu: Zu zara
-    es: あなたは〜です
-  - eu: Hura da
-    es: 彼／彼女は〜です
-  - eu: Zer moduz?
-    es: 調子はどう？
-  - eu: Ondo, eskerrik asko
-    es: 元気です、ありがとう
-  - eu: Ni ere ondo
-    es: 私も元気です
+  - eu: "Ni naiz"
+    es: "私は〜です"
+  - eu: "Zu zara"
+    es: "あなたは〜です"
+  - eu: "Hura da"
+    es: "彼/彼女は〜です"
+  - eu: "Zer moduz?"
+    es: "調子はどう？"
+  - eu: "Ondo, eskerrik asko"
+    es: "元気です、ありがとう"
+  - eu: "Ni ere ondo"
+    es: "私も元気です"
 - id: ex-02-pres-mp
   type: match-pairs
   pairs:
-  - { eu: 'Ni Hodei naiz', es: '私はHodeiです' }
-  - { eu: 'Zu Hodei zara?', es: 'あなたはHodeiですか？' }
-  - { eu: 'Hura Hodei da', es: '彼はHodeiです' }
-  - { eu: 'Ni Maialen naiz', es: '私はMaialenです' }
-  - { eu: 'Hura Maialen da', es: '彼女はMaialenです' }
-  - { eu: 'Zer moduz?', es: '調子はどう？' }
-  - { eu: 'Ni ere ondo', es: '私も元気です' }
+  - eu: "Ni Hodei naiz"
+    es: "私はオデイです"
+  - eu: "Zu Hodei zara?"
+    es: "あなたはオデイですか？"
+  - eu: "Hura Hodei da"
+    es: "彼はオデイです"
+  - eu: "Ni Maialen naiz"
+    es: "私はマイアレンです"
+  - eu: "Hura Maialen da"
+    es: "彼女はマイアレンです"
+  - eu: "Zer moduz?"
+    es: "調子はどう？"
+  - eu: "Ni ere ondo"
+    es: "私も元気です"
 ---
 
 バスク語で自己紹介するには、とてもシンプルな型で十分です。**Ni**（私）＋ 自分の名前 ＋ **naiz**（です）。

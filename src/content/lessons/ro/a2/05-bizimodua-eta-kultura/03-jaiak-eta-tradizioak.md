@@ -64,12 +64,18 @@ exercises:
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-    - { eu: "San Joan", es: "23 iunie: focuri de tabără" }
-    - { eu: "Olentzero", es: "24 decembrie: cărbunarul" }
-    - { eu: "Korrika", es: "cursa pentru limba bască" }
-    - { eu: "Aste Nagusia", es: "Săptămâna Mare din Bilbao" }
-    - { eu: "Aratusteak", es: "carnaval" }
-    - { eu: "Santa Agata", es: "cântece pe la case" }
+  - eu: "San Joan"
+    es: "23 iunie: focuri de tabără"
+  - eu: "Olentzero"
+    es: "24 decembrie: cărbunarul"
+  - eu: "Korrika"
+    es: "cursa pentru limba bască"
+  - eu: "Aste Nagusia"
+    es: "Marea săptămână festivă din Bilbao"
+  - eu: "Aratusteak"
+    es: "carnaval"
+  - eu: "Santa Agata"
+    es: "cântece pe la case"
 - id: ex-a2-bz3-fb1
   type: fill-in-blank
   prompt: 'Nu doar în Donostia, ci și în Bilbao = Ez bakarrik Donostian, baita Bilbon ___.'
@@ -77,7 +83,7 @@ exercises:
   explanation: '*Ez bakarrik X, baita Y ere* = „nu doar X, ci și Y”: *baita* stă înaintea a ceea ce se adaugă, iar *ere*, după.'
 ---
 
-Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători și obiceiuri** și pentru a **compara epoci și locuri** ("înainte... acum", "atât în X, cât și în Y"). Este vocabularul esențial pentru orice conversație culturală la nivelul A2.
+Această lecție îți oferă instrumentele pentru a vorbi despre **sărbători și obiceiuri** și pentru a **compara epoci și locuri** („înainte... acum”, „atât în X, cât și în Y”). Este vocabularul esențial pentru orice conversație culturală la nivelul A2.
 
 ## Sărbători basce: vocabular de bază
 

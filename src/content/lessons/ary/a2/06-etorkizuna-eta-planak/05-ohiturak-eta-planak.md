@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Igandeetan mendira joan ohi naiz" معناها…'
   options:
-  - نهار الحد غادي نمشي للجبل
-  - نهار الحد عادةً كنمشي للجبل
-  - الحد اللي فات مشيت للجبل
-  - راني غادي للجبل دابا
+  - 'نهار الحد غادي نمشي للجبل'
+  - 'نهار الحد عادة كنمشي للجبل'
+  - 'الحد اللي فات مشيت للجبل'
+  - 'راني غادي للجبل دابا'
   answer: 1
-  explanation: '*Ohi* بين partizipioa والفعل المساعد = "تعوّدت": joan **ohi** naiz = عادةً كنمشي. هي العلامة ديال العادة.'
+  explanation: '*Ohi* بين partizipioa والفعل المساعد = "تعوّدت": joan **ohi** naiz = عادة كنمشي. هي العلامة ديال العادة.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
   prompt: فين كتحط "ohi" فالجملة المثبتة؟
@@ -39,10 +39,10 @@ exercises:
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = كنت عادةً كندير (ohi + مساعد فالماضي). الباقيين: غادي ندير / كندير / درت اليوم.'
+  explanation: '*Egin ohi nuen* = كنت عادة كندير (ohi + مساعد فالماضي). الباقيين: غادي ندير / كندير / درت اليوم.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: عادةً كناكلو فدار الجدّة = amonaren etxean bazkaldu ___ dugu.
+  prompt: 'عادة كناكلو فدار الجدّة = amonaren etxean bazkaldu ___ dugu.'
   answers:
   - ohi
   explanation: 'الكليمة السحرية ديال العادة، بين partizipioa والمساعد: bazkaldu **ohi** dugu.'
@@ -55,49 +55,49 @@ exercises:
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
-  - eu: joan ohi naiz
-    es: عادةً كنمشي
-  - eu: egin ohi dut
-    es: عادةً كندير
-  - eu: bazkaldu ohi dugu
-    es: عادةً كناكلو
-  - eu: etorri ohi da
-    es: عادةً كيجي
-  - eu: erre ohi nuen
-    es: كنت كنكمي
-  - eu: joan ohi ginen
-    es: كنا كنمشيو
-  - eu: normalean
-    es: عادةً
-  - eu: gehienetan
-    es: أغلب المرات
-  - eu: batzuetan
-    es: مرات
-  - eu: ia beti
-    es: تقريبا ديما
-  - eu: ia inoiz ez
-    es: تقريبا عمّرني ما
-  - eu: igandeetan
-    es: كل نهار حد
-  - eu: goizero
-    es: كل صباح
-  - eu: urtero
-    es: كل عام
+  - eu: "joan ohi naiz"
+    es: "عادة كنمشي"
+  - eu: "egin ohi dut"
+    es: "عادة كندير"
+  - eu: "bazkaldu ohi dugu"
+    es: "عادة كناكلو"
+  - eu: "etorri ohi da"
+    es: "عادة كيجي"
+  - eu: "erre ohi nuen"
+    es: "كنت كنكمي"
+  - eu: "joan ohi ginen"
+    es: "كنا كنمشيو"
+  - eu: "normalean"
+    es: "عادة"
+  - eu: "gehienetan"
+    es: "أغلب المرات"
+  - eu: "batzuetan"
+    es: "مرات"
+  - eu: "ia beti"
+    es: "تقريبا ديما"
+  - eu: "ia inoiz ez"
+    es: "تقريبا عمّرني ما"
+  - eu: "igandeetan"
+    es: "كل نهار حد"
+  - eu: "goizero"
+    es: "كل صباح"
+  - eu: "urtero"
+    es: "كل عام"
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:
-  - eu: Joaten naiz / joan ohi naiz
-    es: 'عادة: كنمشي / عادةً كنمشي'
-  - eu: Joango naiz
-    es: 'المستقبل: غادي نمشي'
-  - eu: Joan nintzen
-    es: 'الماضي (مرة وحدة): مشيت'
-  - eu: Joaten nintzen
-    es: 'الماضي (عادة): كنت كنمشي'
-  - eu: Joan ohi nintzen
-    es: 'الماضي (عادة): كنت متعوّد نمشي'
-  - eu: Joaten ari naiz
-    es: 'دابا: راني غادي'
+  - eu: "Joaten naiz / joan ohi naiz"
+    es: "عادة: كنمشي / عادة كنمشي"
+  - eu: "Joango naiz"
+    es: "المستقبل: غادي نمشي"
+  - eu: "Joan nintzen"
+    es: "الماضي (مرة وحدة): مشيت"
+  - eu: "Joaten nintzen"
+    es: "الماضي (عادة): كنت كنمشي"
+  - eu: "Joan ohi nintzen"
+    es: "الماضي (عادة): كنت متعوّد نمشي"
+  - eu: "Joaten ari naiz"
+    es: "دابا: راني غادي"
 ---
 
 آخر درس فالوحدة — وسدّان ديال مرحلة كبيرة: دابا مع المستقبل فجيبك، **ولّيتي متحكم فالأزمنة التلاتة**. هاد الدرس كيزيد الحبة اللي فوق الحلوى (*ohi*، "التعوّد" بالباسكية) وكيخليك تحرّك نفس الفكرة بين الماضي، الحاضر-العادة والمستقبل. وهادشي بالضبط اللي بغات تسمع لجنة ديال A2.

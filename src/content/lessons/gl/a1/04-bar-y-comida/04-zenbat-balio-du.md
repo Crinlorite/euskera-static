@@ -200,4 +200,4 @@ Cando pides máis dun, lembra usar **ditut** ou **ditugu** no canto de *dut*/*du
 >
 > — *Eskerrik asko, eta hementxe dituzu atzerakoak.*
 >
-> Grazas, e aquí tes o troco.
+> Grazas, e aquí tes o cambio.

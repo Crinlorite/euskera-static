@@ -65,18 +65,18 @@ exercises:
 - id: ex-nast-mp
   type: match-pairs
   pairs:
-  - eu: datorren astean
-    es: ayubés bi di ñëw
-  - eu: asteburuan
-    es: wikën bi
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw ëllëg
-  - eu: gaur arratsaldean
-    es: téy ci ngoon
-  - eu: libre nago
-    es: féex naa
+  - eu: "datorren astean"
+    es: "ayubés bi di ñëw"
+  - eu: "asteburuan"
+    es: "wikën bi"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw ëllëg"
+  - eu: "gaur arratsaldean"
+    es: "tey ci ngoon"
+  - eu: "libre nago"
+    es: "féex naa"
 ---
 
 Njàng bu mujj ci unite bi: nuy def **ayubés bu mat** boole lépp li nga jàng. Bés yi, futir, randewu, kàddu yu kañ... làkk wi ngir plaan.

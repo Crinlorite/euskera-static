@@ -13,22 +13,22 @@ exercises:
 - id: ex-hl-mp
   type: match-pairs
   pairs:
-  - eu: taberna
-    es: bar
-  - eu: okindegia
-    es: forn de pan
-  - eu: botika
-    es: farmàcia
-  - eu: liburutegia
-    es: bibliotèca
-  - eu: eliza
-    es: glèisa
-  - eu: merkatua
-    es: mercat
-  - eu: banketxea
-    es: banc
-  - eu: ospitalea
-    es: espitau
+  - eu: "taberna"
+    es: "bar"
+  - eu: "okindegia"
+    es: "horn de pan"
+  - eu: "botika"
+    es: "farmàcia"
+  - eu: "liburutegia"
+    es: "bibliotèca"
+  - eu: "eliza"
+    es: "glèisa"
+  - eu: "merkatua"
+    es: "mercat"
+  - eu: "banketxea"
+    es: "banca"
+  - eu: "ospitalea"
+    es: "espitau"
 - id: ex-hl-mc1
   type: multiple-choice
   prompt: As de besonh crompar pan. A quin tipe de botiga vas?
@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ei eth forn de pan. "Oki(n)" se relacione damb "ogi" (pan) — eth lòc deth pan.'
+  explanation: '"Okindegia" ei eth horn de pan. "Oki(n)" se relacione damb "ogi" (pan) — eth lòc deth pan.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" ei…'
@@ -51,7 +51,7 @@ exercises:
   explanation: '"Osasun" vò díder "salut" e "etxe(a)" ei "casa": literaument "casa dera salut" = ambulatòri o centre de salut.'
 - id: ex-hl-fb1
   type: fill-in-blank
-  prompt: Vau a trèir sòs, vau ath banc = ___ noa.
+  prompt: 'Vau a trèir sòs, vau ara banca = ___ noa.'
   answers:
   - Banketxera
   - banketxera
@@ -59,64 +59,64 @@ exercises:
   - bankura
   - Diru-etxera
   - Diru etxera
-  explanation: '"Banketxe" (banc) + sufix -ra de direccion = banketxera, "ath banc".'
+  explanation: '"Banketxe" (banca) + sufixe -ra de direccion = banketxera, "ara banca".'
 - id: ex-hl-fc
   type: flashcards
   cards:
-  - eu: taberna
-    es: bar
-  - eu: kafetegia
-    es: cafeteria
-  - eu: jatetxea
-    es: restaurant
-  - eu: okindegia
-    es: forn de pan
-  - eu: harategia
-    es: carnisseria
-  - eu: arrandegia
-    es: peisheria
-  - eu: fruta-denda
-    es: fruteria
-  - eu: botika
-    es: farmàcia
-  - eu: merkatua
-    es: mercat
-  - eu: supermerkatua
-    es: supermercat
-  - eu: banketxea
-    es: banc
-  - eu: kutxazain automatikoa
-    es: caishièr automatic
-  - eu: liburutegia
-    es: bibliotèca
-  - eu: liburu-denda
-    es: libreria
-  - eu: ile-apaindegia
-    es: perruqueria
-  - eu: postetxea
-    es: burèu de corrèus
-  - eu: udaletxea
-    es: ajuntament
-  - eu: osasun-etxea
-    es: centre de salut
-  - eu: ospitalea
-    es: espitau
-  - eu: eliza
-    es: glèisa
-  - eu: eskola
-    es: escòla
-  - eu: euskaltegia
-    es: escòla de basc
-  - eu: kiroldegia
-    es: poliesportiu
-  - eu: parkea
-    es: parc
-  - eu: autobus-geltokia
-    es: arrèst de bus
-  - eu: tren-geltokia
-    es: gara de tren
-  - eu: gasolindegia
-    es: gasolinèra
+  - eu: "taberna"
+    es: "bar"
+  - eu: "kafetegia"
+    es: "cafeteria"
+  - eu: "jatetxea"
+    es: "restaurant"
+  - eu: "okindegia"
+    es: "horn de pan"
+  - eu: "harategia"
+    es: "carnisseria"
+  - eu: "arrandegia"
+    es: "peishateria"
+  - eu: "fruta-denda"
+    es: "fruteria"
+  - eu: "botika"
+    es: "farmàcia"
+  - eu: "merkatua"
+    es: "mercat"
+  - eu: "supermerkatua"
+    es: "supermercat"
+  - eu: "banketxea"
+    es: "banca"
+  - eu: "kutxazain automatikoa"
+    es: "caishèr automatic"
+  - eu: "liburutegia"
+    es: "bibliotèca"
+  - eu: "liburu-denda"
+    es: "libreria"
+  - eu: "ile-apaindegia"
+    es: "perruqueria"
+  - eu: "postetxea"
+    es: "burèu de corrèus"
+  - eu: "udaletxea"
+    es: "ajuntament"
+  - eu: "osasun-etxea"
+    es: "centre de salut"
+  - eu: "ospitalea"
+    es: "espitau"
+  - eu: "eliza"
+    es: "glèisa"
+  - eu: "eskola"
+    es: "escòla"
+  - eu: "euskaltegia"
+    es: "escòla de basc"
+  - eu: "kiroldegia"
+    es: "poliesportiu"
+  - eu: "parkea"
+    es: "parc"
+  - eu: "autobus-geltokia"
+    es: "arrèst de bus"
+  - eu: "tren-geltokia"
+    es: "gara de tren"
+  - eu: "gasolindegia"
+    es: "gasolinèra"
 ---
 
 Abans de saber dar indicacions, as de besonh eth vocabulari basic entà parlar deth barri (**auzoa**) e deth pòble (**herria**). En aguesta leçon amassam es lòcs e servicis mès tipics.

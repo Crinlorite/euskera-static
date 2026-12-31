@@ -25,14 +25,14 @@ exercises:
     es: Neffe/Nichte
 - id: ex-fe-mc1
   type: multiple-choice
-  prompt: '"Lehengusu" ist...'
+  prompt: '„Lehengusu“ ist...'
   options:
   - Cousin
   - Bruder
   - Großvater
   - Schwiegervater
   answer: 0
-  explanation: '"Lehengusu" = „Cousin“; "lehengusina" ist „Cousine“. „Schwiegervater“ heißt "aitaginarreba".'
+  explanation: '„Lehengusu“ = „Cousin“; „lehengusina“ ist „Cousine“. „Schwiegervater“ heißt „aitaginarreba“.'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -56,9 +56,9 @@ exercises:
     es: Schwägerin
 - id: ex-fe-fb1
   type: fill-in-blank
-  prompt: '"Nire ___ Bilbon bizi da" = Mein Onkel lebt in Bilbao. (Das Wort endet auf "-ba", wie "izeba".)'
+  prompt: '„Nire ___ Bilbon bizi da“ = Mein Onkel lebt in Bilbao. (Das Wort endet auf „-ba“, wie „izeba“.)'
   answers: ['osaba']
-  explanation: '"Osaba" = Onkel; "izeba" ist „Tante“.'
+  explanation: '„Osaba“ = Onkel; „izeba“ ist „Tante“.'
 ---
 
 Neben Eltern, Geschwistern und Kindern umfasst die erweiterte Familie auch Onkel, Tanten, Cousins, Cousinen, Neffen, Nichten und die angeheiratete Familie. Hier sind die gebräuchlichsten Vokabeln.
@@ -71,7 +71,7 @@ Neben Eltern, Geschwistern und Kindern umfasst die erweiterte Familie auch Onkel
 | *izeba* | Tante |
 | *lehengusu* | Cousin |
 | *lehengusina* | Cousine |
-| *iloba* | Neffe/Nichte (in einigen Dialekten auch „Enkel/in“ — der Kontext entscheidet) |
+| *iloba* | Neffe/Nichte (in einigen Dialekten auch „Enkel/in“ – der Kontext entscheidet) |
 
 ## Schwiegerfamilie
 
@@ -86,8 +86,8 @@ Neben Eltern, Geschwistern und Kindern umfasst die erweiterte Familie auch Onkel
 
 ## Anwendungsbeispiele
 
-- *Nire osaba Bilbon bizi da.* — Mein Onkel lebt in Bilbao.
-- *Bere lehengusinak hamabi urte ditu.* — Seine/Ihre Cousine ist zwölf Jahre alt.
-- *Zure koinata euskalduna da?* — Ist deine Schwägerin Baskin?
+- *Nire osaba Bilbon bizi da.* – Mein Onkel lebt in Bilbao.
+- *Bere lehengusinak hamabi urte ditu.* – Seine/Ihre Cousine ist zwölf Jahre alt.
+- *Zure koinata euskalduna da?* – Ist deine Schwägerin Baskin?
 
 > Die Wörter für die Schwiegerfamilie werden oft durch die Kombination bestehender Wörter gebildet (*aita-* + *ginarreba*). Man muss die innere Logik nicht auswendig lernen; sie prägen sich durch den Gebrauch von selbst ein.

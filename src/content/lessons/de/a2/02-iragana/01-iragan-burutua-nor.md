@@ -5,7 +5,7 @@ code: 01-iragan-burutua-nor
 unit: 02-iragana
 level: a2
 order: 1
-title: Iragan burutua NOR — Vergangenheit von izan und egon
+title: Iragan burutua NOR – Vergangenheit von izan und egon
 estimatedMinutes: 13
 covers:
 - a2-past-nor
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-ir1-mc1
   type: multiple-choice
-  prompt: Wie lautet die Vergangenheitsform von "izan" für "ni" (ich)?
+  prompt: 'Wie lautet die Vergangenheitsform von „izan“ für „ni“ (ich)?'
   options:
   - 'nintzen'
   - 'naiz'
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Nintzen* ist die Vergangenheit von *izan* für „ich“: „ich war“.'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
-  prompt: '"Atzo Bilbon egon nintzen" bedeutet …'
+  prompt: '„Atzo Bilbon egon nintzen“ bedeutet …'
   options:
   - Heute bin ich in Bilbao
   - Morgen werde ich in Bilbao sein
@@ -36,7 +36,7 @@ exercises:
   prompt: Vor zwei Jahren waren wir Nachbarn = Duela bi urte bizilagunak ___ .
   answers:
   - ginen
-  explanation: Vergangenheit von "izan" für "gu" (wir) = *ginen*.
+  explanation: 'Vergangenheit von „izan“ für „gu“ (wir) = *ginen*.'
 - id: ex-a2-ir1-fb2
   type: fill-in-blank
   prompt: Gestern Abend waren wir im Kino = Bart zinean egon ___ .
@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: Gestern war ich zu Hause
-  - eu: Joan den astean Donostian
-    es: Letzte Woche in San Sebastián
-  - eu: Ikasleak ginen
-    es: Wir waren Studenten
-  - eu: Bart pozik nengoen
-    es: Gestern Abend war ich zufrieden
-  - eu: Zergatik zineten han?
-    es: Warum wart ihr dort?
-  - eu: Duela urtebete
-    es: Vor einem Jahr
+  - eu: "Atzo etxean nintzen"
+    es: "Gestern war ich zu Hause"
+  - eu: "Joan den astean Donostian"
+    es: "Letzte Woche in Donostia"
+  - eu: "Ikasleak ginen"
+    es: "Wir waren Studenten"
+  - eu: "Bart pozik nengoen"
+    es: "Gestern Abend war ich zufrieden"
+  - eu: "Zergatik zineten han?"
+    es: "Warum wart ihr dort?"
+  - eu: "Duela urtebete"
+    es: "Vor einem Jahr"
 ---
 
 Du kennst bereits die **nahe Vergangenheit** (*joan naiz*, *jan dut*) aus A1. In A2 machst du einen entscheidenden Schritt: die **abgeschlossene Vergangenheit** (*iragan burutua*). Das ist das Äquivalent zum deutschen Präteritum („ich war / ich hatte / ich machte / ich sagte“), das du verwendest, um abgeschlossene, weit zurückliegende oder zeitlich ferne Ereignisse zu erzählen. Im Gespräch nimmt man im Deutschen dafür oft das Perfekt („gestern bin ich gegangen“); im Baskischen steht dafür die Vergangenheit: *atzo joan nintzen*.
@@ -109,7 +109,7 @@ Diese erste Lektion konzentriert sich auf die NOR-Verben: **izan** und **egon** 
 
 > Tipp: Das **n** am Ende erscheint in allen Formen (nintze**n**, zine**n**, ze**n**, gine**n**, zinete**n**, zire**n**). Es ist das klassische Merkmal der Vergangenheit im Baskischen.
 
-## Vergangenheit von *egon* (sein/sich befinden) — synthetisch
+## Vergangenheit von *egon* (sein/sich befinden) – synthetisch
 
 *Egon* hat synthetische Vergangenheitsformen, parallel zum Präsens *nago/zaude/dago...*:
 
@@ -150,25 +150,25 @@ Damit der Satz nach abgeschlossener Vergangenheit klingt, verwendet das Baskisch
 
 ## Typische Satzmuster
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Gestern war ich den ganzen Morgen zu Hause.
+> *Atzo ni etxean **nintzen** goiz osoan.* – Gestern war ich den ganzen Morgen zu Hause.
 >
-> *Joan den urtean Garazi Frantzian **zegoen**.* — Letztes Jahr war Garazi in Frankreich.
+> *Joan den urtean Garazi Frantzian **zegoen**.* – Letztes Jahr war Garazi in Frankreich.
 >
-> *Duela hamar urte ikaskideak **ginen**.* — Vor zehn Jahren waren wir Klassenkameraden.
+> *Duela hamar urte ikaskideak **ginen**.* – Vor zehn Jahren waren wir Klassenkameraden.
 >
-> *Bart kalean jende asko **zegoen**.* — Gestern Abend waren viele Leute auf der Straße.
+> *Bart kalean jende asko **zegoen**.* – Gestern Abend waren viele Leute auf der Straße.
 >
-> *Haurrak gu **ginen**, eta orain helduak gara.* — Wir waren die Kinder, und jetzt sind wir Erwachsene.
+> *Haurrak gu **ginen**, eta orain helduak gara.* – Wir waren die Kinder, und jetzt sind wir Erwachsene.
 
 ## Die Verneinung
 
 Genau wie im Präsens: **ez** vor dem Verb.
 
-> *Atzo ez nintzen lanean egon.* — Gestern war ich nicht bei der Arbeit.
+> *Atzo ez nintzen lanean egon.* – Gestern war ich nicht bei der Arbeit.
 >
-> *Ainara ez zegoen pozik orduan.* — Ainara war damals nicht glücklich.
+> *Ainara ez zegoen pozik orduan.* – Ainara war damals nicht glücklich.
 >
-> *Gu ez ginen ikaskideak.* — Wir waren keine Klassenkameraden.
+> *Gu ez ginen ikaskideak.* – Wir waren keine Klassenkameraden.
 
 ## Mini-Text
 

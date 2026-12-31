@@ -14,15 +14,15 @@ exercises:
   type: multiple-choice
   prompt: '"Igandeetan mendira joan ohi naiz" signifique…'
   options:
-  - Eth dimenge anarè ara montanha
-  - Es dimenges sòli anar ara montanha
-  - Eth dimenge passat anè ara montanha
-  - Sò anant ara montanha
+  - 'Eth dimenge anarè tara montanha'
+  - 'Es dimenges sòli anar tara montanha'
+  - 'Eth dimenge passat anè tara montanha'
+  - 'Sò en tot anar tara montanha'
   answer: 1
   explanation: '*Ohi* entre eth participi e er auxiliar = soler: joan **ohi** naiz = sòli anar. Ei ETH marcador d''abitud.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: A on se plaçe "ohi" en ua frasa afirmativa?
+  prompt: 'A on se place "ohi" en ua frasa afirmativa?'
   options:
   - 'Ath finau, darrèr der auxiliar'
   - 'Darrèr deth participi e sense auxiliar'
@@ -39,65 +39,65 @@ exercises:
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = solie hèr (ohi + auxiliar en passat). Es autes: harè / hè / è hèt aué.'
+  explanation: '*Egin ohi nuen* = solia hèr (ohi + auxiliar en passat). Es autes: harè / hè / è hèt aué.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
-  prompt: Solim dinar en casa dera mairia = amonaren etxean bazkaldu ___ dugu.
+  prompt: 'Solem dinar en casa dera mairia = amonaren etxean bazkaldu ___ dugu.'
   answers:
   - ohi
   explanation: 'Era parauleta magica dera abitud, entre participi e auxiliar: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
-  prompt: 'Abans solie fumar, ara non fumi e deman tanpòc fumarè: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
+  prompt: 'Abans solia humar, ara non humi e deman tanpòc humarè: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
-  explanation: 'Abitud en passat = ohi + auxiliar en PASSAT: erre ohi **nuen** (solie fumar). Es tres temps en ua frasa — ja es domines toti.'
+  explanation: 'Abitud en passat = ohi + auxiliar en PASSAT: erre ohi **nuen** (solia humar). Es tres temps en ua frasa — ja es domines toti.'
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
-  - eu: joan ohi naiz
-    es: sòli anar
-  - eu: egin ohi dut
-    es: sòli hèr
-  - eu: bazkaldu ohi dugu
-    es: solim dinar
-  - eu: etorri ohi da
-    es: sòl vier
-  - eu: erre ohi nuen
-    es: solie fumar
-  - eu: joan ohi ginen
-    es: solíem anar
-  - eu: normalean
-    es: normaument
-  - eu: gehienetan
-    es: era majoria de viatges
-  - eu: batzuetan
-    es: a viatges
-  - eu: ia beti
-    es: guaireben tostemp
-  - eu: ia inoiz ez
-    es: guaireben jamès
-  - eu: igandeetan
-    es: es dimenges
-  - eu: goizero
-    es: cada maitin
-  - eu: urtero
-    es: cada an
+  - eu: "joan ohi naiz"
+    es: "sòli anar"
+  - eu: "egin ohi dut"
+    es: "sòli hèr"
+  - eu: "bazkaldu ohi dugu"
+    es: "solem dinar"
+  - eu: "etorri ohi da"
+    es: "sòl vier"
+  - eu: "erre ohi nuen"
+    es: "solia humar"
+  - eu: "joan ohi ginen"
+    es: "solíem anar"
+  - eu: "normalean"
+    es: "normaument"
+  - eu: "gehienetan"
+    es: "era majoria de viatges"
+  - eu: "batzuetan"
+    es: "a viatges"
+  - eu: "ia beti"
+    es: "gaireben tostemp"
+  - eu: "ia inoiz ez"
+    es: "gaireben jamès"
+  - eu: "igandeetan"
+    es: "es dimenges"
+  - eu: "goizero"
+    es: "cada maitin"
+  - eu: "urtero"
+    es: "cada an"
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:
-  - eu: Joaten naiz / joan ohi naiz
-    es: 'ABITUD: vau / sòli anar'
-  - eu: Joango naiz
-    es: 'FUTUR: anarè'
-  - eu: Joan nintzen
-    es: 'PASSAT PUNTUAU: anè'
-  - eu: Joaten nintzen
-    es: 'PASSAT abitud: anaue'
-  - eu: Joan ohi nintzen
-    es: 'PASSAT abitud: solie anar'
-  - eu: Joaten ari naiz
-    es: 'ARA: sò en camin'
+  - eu: "Joaten naiz / joan ohi naiz"
+    es: "ABITUD: vau / sòli anar"
+  - eu: "Joango naiz"
+    es: "FUTUR: anarè"
+  - eu: "Joan nintzen"
+    es: "PASSAT PUNTUAU: anè"
+  - eu: "Joaten nintzen"
+    es: "PASSAT abitud: anaua"
+  - eu: "Joan ohi nintzen"
+    es: "PASSAT abitud: solia anar"
+  - eu: "Joaten ari naiz"
+    es: "ARA: sò en camin"
 ---
 
 Darrèra leçon dera unitat — e fin d'un cicle enorme: damb eth futur ja ena pòcha, **domines es tres temps**. Aguesta leçon ahig era guinda (*ohi*, eth "soler" basc) e te hè mòir ua madeisha idèa peth passat, present-abitud e futur. Aguest ei, exactament, çò qu'un tribunau d'A2 vò enténer.

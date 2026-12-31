@@ -21,7 +21,7 @@ exercises:
   - Bihar Bilbora joan naiz
   - Bilbora bihar dut
   answer: 1
-  explanation: '*Joango naiz* — *joan*(가다)의 미래형: 어미 *-go* + 보조 동사 *naiz*.'
+  explanation: '*Joango naiz* — *joan*(가다)의 미래형: 어미 *-go* + 조동사 *naiz*.'
 - id: ex-fut-mc2
   type: multiple-choice
   prompt: '"ikusi"(보다)의 미래형은 무엇일까요?'

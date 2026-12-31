@@ -24,7 +24,7 @@ exercises:
   explanation: "*Birziklatu* = 回收。*Behar dugu* = 我们必须。"
 - id: ex-a2-eg3-mc2
   type: multiple-choice
-  prompt: '"Kirola egiten dut astean hiru aldiz" 的意思是…'
+  prompt: '"Kirola egiten dut astean hiru aldiz" 的意思是……'
   options:
   - 我每周运动三小时
   - 我做三种运动

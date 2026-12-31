@@ -5,14 +5,14 @@ code: 04-zaletasunak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 4
-title: Zaletasunak — Hobbys mit -tzea
+title: Zaletasunak – Hobbys mit -tzea
 estimatedMinutes: 13
 covers:
 - a2-hobbies
 exercises:
 - id: ex-a2-na4-mc1
   type: multiple-choice
-  prompt: '"Irakurtzea gustatzen zait" bedeutet …'
+  prompt: '„Irakurtzea gustatzen zait“ bedeutet …'
   options:
   - Ich möchte jetzt lesen
   - Ich lese gerne
@@ -45,7 +45,7 @@ exercises:
   - afiziorik
   - hobby
   - hobbyrik
-  explanation: '*Zaletasuna* = das Hobby. „Nire zaletasun gogokoena“ oder „nire zaletasunik gogokoena“ — beides ist möglich (Superlativ mit *-ik*, Einheit 04).'
+  explanation: '*Zaletasuna* = das Hobby. „Nire zaletasun gogokoena“ oder „nire zaletasunik gogokoena“ – beides ist möglich (Superlativ mit *-ik*, Einheit 04).'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:
@@ -94,7 +94,7 @@ exercises:
     es: Ich koche gerade
 ---
 
-Was machst du, wenn du nichts tust? In dieser Lektion geht es um **Hobbys** — und um das Grammatikelement, das sie bestimmt: das Verb, das mit **-tzea** zu einem Substantiv wird (*irakurtzea* = „das Lesen“).
+Was machst du, wenn du nichts tust? In dieser Lektion geht es um **Hobbys** – und um das Grammatikelement, das sie bestimmt: das Verb, das mit **-tzea** zu einem Substantiv wird (*irakurtzea* = „das Lesen“).
 
 ## Das Element: -t(z)ea
 
@@ -129,11 +129,11 @@ Das ganze NOR-NORI, das du schon kennst (*zait, zaio, zaigu…*), gilt weiterhin
 
 ## Fragen und Angeben
 
-> ***Zer egitea gustatzen zaizu** denbora librean?* — Was machst du gerne in deiner Freizeit?
+> ***Zer egitea gustatzen zaizu** denbora librean?* – Was machst du gerne in deiner Freizeit?
 >
-> ***Zein da zure zaletasunik gogokoena**?* — Was ist dein Lieblingshobby?
+> ***Zein da zure zaletasunik gogokoena**?* – Was ist dein Lieblingshobby?
 >
-> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* — Mein Lieblingshobby ist Kochen: Jedes Wochenende probiere ich ein neues Rezept aus.
+> *Nire zaletasunik gogokoena **kozinatzea** da: asteburuero **errezeta berri bat** probatzen dut.* – Mein Lieblingshobby ist Kochen: Jedes Wochenende probiere ich ein neues Rezept aus.
 
 ## Drei Strukturen, drei Nuancen (Feinschliff)
 
@@ -143,7 +143,7 @@ Das ganze NOR-NORI, das du schon kennst (*zait, zaio, zaigu…*), gilt weiterhin
 | **-tzen dakit** | *Margotzen dakit* | ich kann es (Fähigkeit) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | ich tue es gerade (jetzt) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Ich kann nicht stricken, aber ich würde es gerne lernen. (Dieses elegante *gustatuko litzaidake* wirst du in B1 beherrschen — wir geben es dir hier als kleinen Vorgeschmack.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* – Ich kann nicht stricken, aber ich würde es gerne lernen. (Dieses elegante *gustatuko litzaidake* wirst du in B1 beherrschen – wir geben es dir hier als kleinen Vorgeschmack.)
 
 ## Dialog
 

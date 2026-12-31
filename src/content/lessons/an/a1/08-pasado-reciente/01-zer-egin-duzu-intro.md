@@ -21,7 +21,7 @@ exercises:
   - ¿Qué vas a fer manyana?
   - ¿Qué hora ye?
   answer: 1
-  explanation: '"Egin" ye o participio de "fer"; "duzu" ye a forma de ukan pa "tú". Chunto = "has feito".'
+  explanation: '"Egin" ye o participio de "fer"; "duzu" ye a forma de ukan pa "tu". Chunto = "has feito".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". ¿Cuál ye a diferencia?'

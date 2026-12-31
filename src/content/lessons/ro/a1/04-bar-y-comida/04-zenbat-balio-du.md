@@ -117,7 +117,7 @@ Pentru a întreba prețurile în bască și a înțelege ce ți se spune la cas�
 | *Zenbat dira denera?* | Cât este în total? |
 | *Paga daiteke?* | Se poate plăti? |
 
-> **Zenbat** înseamnă "cât / câți" — l-ai văzut deja în *Zenbat urte dituzu?* ("Câți ani ai?"). **Balio du** = "valorează / costă".
+> **Zenbat** înseamnă „cât / câți” — l-ai văzut deja în *Zenbat urte dituzu?* („Câți ani ai?”). **Balio du** = „valorează / costă”.
 
 ## Numerele până la 20 (recapitulare)
 
@@ -136,7 +136,7 @@ Ai văzut deja numerele de la 1 la 10 în unitatea despre familie. Iată-le pe c
 | 19 | *hemeretzi* |
 | 20 | *hogei* |
 
-> De la 12 la 17, observă cum este *hamar* ("zece") + cifra: *hamabi* = "zece-doi" = doisprezece. *Hamaika* (11) și *hemezortzi*/*hemeretzi* (18, 19) sunt neregulate.
+> De la 12 la 17, observă cum este *hamar* („zece”) + cifra: *hamabi* = „zece-doi” = doisprezece. *Hamaika* (11) și *hemezortzi*/*hemeretzi* (18, 19) sunt neregulate.
 
 ## Zecile: sistemul vigesimal
 
@@ -145,16 +145,16 @@ Aici este surpriza limbii basce. Zecile se numără **în grupuri de 20**:
 | Număr | Bască | Logică |
 |---|---|---|
 | 20 | *hogei* | bază |
-| 30 | *hogeita hamar* | "20 și 10" |
-| 40 | *berrogei* | "dublu 20" (*ber-* = dublu) |
-| 50 | *berrogeita hamar* | "dublu 20 și 10" |
-| 60 | *hirurogei* | "trei 20" (*hiru* = trei) |
-| 70 | *hirurogeita hamar* | "trei 20 și 10" |
-| 80 | *laurogei* | "patru 20" |
-| 90 | *laurogeita hamar* | "patru 20 și 10" |
+| 30 | *hogeita hamar* | „20 și 10” |
+| 40 | *berrogei* | „dublu 20” (*ber-* = dublu) |
+| 50 | *berrogeita hamar* | „dublu 20 și 10” |
+| 60 | *hirurogei* | „trei 20” (*hiru* = trei) |
+| 70 | *hirurogeita hamar* | „trei 20 și 10” |
+| 80 | *laurogei* | „patru 20” |
+| 90 | *laurogeita hamar* | „patru 20 și 10” |
 | 100 | *ehun* | bază |
 
-> Pentru numerele intermediare, urmezi aceeași logică: 25 = *hogeita bost* ("20 și 5"), 67 = *hirurogeita zazpi* ("trei 20 și 7"). La început este greu; cu practica de la bar și cu prețurile, vine de la sine.
+> Pentru numerele intermediare, urmezi aceeași logică: 25 = *hogeita bost* („20 și 5”), 67 = *hirurogeita zazpi* („trei 20 și 7”). La început este greu; cu practica de la bar și cu prețurile, vine de la sine.
 
 ## Cum să spui un preț
 
@@ -166,7 +166,7 @@ Aici este surpriza limbii basce. Zecile se numără **în grupuri de 20**:
 | 3 € | *hiru euro* |
 | 25 € | *hogeita bost euro* |
 
-> Observă că **euro** nu poartă `-a` când este precedat de un număr (la fel ca în *bi lagun*, "doi prieteni"). Sumele exacte în cenți se spun la fel ca în română: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
+> Observă că **euro** nu poartă `-a` când este precedat de un număr (la fel ca în *bi lagun*, „doi prieteni”). Sumele exacte în cenți se spun la fel ca în română: *hiru euro eta berrogeita hamar zentimo* (3,50 €).
 
 ## Cumpărarea mai multor articole
 

@@ -82,7 +82,7 @@ exercises:
     es: mi s-a întâmplat
 ---
 
-Verbele **NOR-NORI** sunt acelea în care ceva (NOR) "i se întâmplă cuiva" (NORI). Subiectul gramatical este **lucrul**, nu persoana — exact ca verbul *a plăcea* în română: *îmi place filmul* (mie îmi place el, filmul).
+Verbele **NOR-NORI** sunt acelea în care ceva (NOR) „i se întâmplă cuiva” (NORI). Subiectul gramatical este **lucrul**, nu persoana — exact ca verbul *a plăcea* în română: *îmi place filmul* (mie îmi place el, filmul).
 
 La A1 ai văzut deja *gustatzen zait*. La A2, extinzi acest model la alte verbe foarte utile.
 
@@ -194,4 +194,4 @@ Una dintre cele mai utile formule pentru A2:
 2. **Acordul NOR.** Dacă lucrul este la plural, auxiliarul este la plural: *zaizkit, zaizkio, zaizkigu...*
 3. **Există, în plus, un tratament de apropiere, *hitanoa* sau *hika***, cu forme proprii (*zait* → *zaidak / zaidan*, după cum vorbești unui bărbat sau unei femei). Este și el *batua*, dar se folosește doar între oameni foarte apropiați; la A2 este de ajuns să știi că există și să folosești formele din tabel.
 
-> **Notă culturală:** vorbitorii de limba bască tind să abuzeze (o spunem cu drag) de *iruditzen zait* pentru a-și exprima opinia cu o oarecare prudență: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Este versiunea bască a expresiei nuanțate "mi se pare că...".
+> **Notă culturală:** vorbitorii de limba bască tind să abuzeze (o spunem cu drag) de *iruditzen zait* pentru a-și exprima opinia cu o oarecare prudență: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Este versiunea bască a expresiei nuanțate „mi se pare că...”.

@@ -136,7 +136,7 @@ Această lecție integratoare recapitulează **patru declinări noi** pe care A2
 >
 > *Itsaso**rantz** dago etxea.* — Casa este orientată spre mare.
 
-> **Diferența față de NORA (-ra):** *NORA* indică o destinație concretă ("merg la Bilbao"); *NORANTZ* indică o direcție aproximativă ("merg spre Bilbao", fără garanția de a ajunge).
+> **Diferența față de NORA (-ra):** *NORA* indică o destinație concretă („merg la Bilbao”); *NORANTZ* indică o direcție aproximativă („merg spre Bilbao”, fără garanția de a ajunge).
 
 ## ZERGATIK / NORENGATIK — din cauza (motivativ)
 

@@ -5,7 +5,7 @@ code: 02-udaletxean
 unit: 08-eguneroko-gestioak
 level: a2
 order: 2
-title: Udaletxean — Papierkram und Termine
+title: Udaletxean – Papierkram und Termine
 estimatedMinutes: 12
 covers:
 - a2-town-hall
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Errolda* = das Melderegister; *errolda-agiria* = der Meldenachweis (ohne Unterschrift). Das meistgefragte Dokument im Rathaus.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
-  prompt: '"Hitzordua eskatu behar duzu webgunean" bedeutet…'
+  prompt: '„Hitzordua eskatu behar duzu webgunean“ bedeutet…'
   options:
   - 'Du kannst ohne vorherigen Termin hingehen'
   - 'Man muss online einen Termin vereinbaren'
@@ -107,7 +107,7 @@ exercises:
     es: Es ist kostenlos
 ---
 
-Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit zehn gut gewählten Wörtern (*agiria, hitzordua, bete, epea…*) überlebst du jeden Schalter — und auf Baskisch gibt's sogar ein Lächeln vom Beamten gratis dazu.
+Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit zehn gut gewählten Wörtern (*agiria, hitzordua, bete, epea…*) überlebst du jeden Schalter – und auf Baskisch gibt's sogar ein Lächeln vom Beamten gratis dazu.
 
 ## Der Wortschatz für den Papierkram
 
@@ -127,9 +127,9 @@ Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit ze
 
 ## Einen Termin vereinbaren (das moderne Ritual)
 
-> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* — Man muss vorher einen Termin vereinbaren, auf der Webseite oder per Telefon.
+> ***Hitzordua eskatu behar da** aurretik, webgunean edo telefonoz.* – Man muss vorher einen Termin vereinbaren, auf der Webseite oder per Telefon.
 >
-> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* — Ich habe heute um elf einen Termin für die Anmeldung.
+> *Hitzordua daukat **gaurko, hamaiketan**, erroldarako.* – Ich habe heute um elf einen Termin für die Anmeldung.
 
 ## Am Schalter
 
@@ -147,10 +147,10 @@ Der Endgegner des Erwachsenenlebens: **der Papierkram**. Atme tief durch: Mit ze
 
 ## Drei Sätze zum Überleben
 
-> ***Zer agiri ekarri behar ditut**?* — Welche Dokumente muss ich mitbringen?
+> ***Zer agiri ekarri behar ditut**?* – Welche Dokumente muss ich mitbringen?
 >
-> ***Noiz arte** daukat epea?* — Bis wann habe ich Frist?
+> ***Noiz arte** daukat epea?* – Bis wann habe ich Frist?
 >
-> ***Nork sinatu behar du**?* — Wer muss unterschreiben?
+> ***Nork sinatu behar du**?* – Wer muss unterschreiben?
 
-> **Hinweis:** *hitzordua* ist wörtlich „Stunde des Wortes“ (*hitza* + *ordua*) — der Arzttermin, der Termin im Rathaus oder ein romantisches Date: dasselbe Wort. Der Kontext (und dein Gesichtsausdruck) erledigt den Rest. 😄
+> **Hinweis:** *hitzordua* ist wörtlich „Stunde des Wortes“ (*hitza* + *ordua*) – der Arzttermin, der Termin im Rathaus oder ein romantisches Date: dasselbe Wort. Der Kontext (und dein Gesichtsausdruck) erledigt den Rest. 😄

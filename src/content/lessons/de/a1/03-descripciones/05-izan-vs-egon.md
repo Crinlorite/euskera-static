@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: Um zu sagen "Maialen ist fröhlich (im Allgemeinen, so ist sie)", verwenden wir...
+  prompt: 'Um zu sagen „Maialen ist fröhlich (im Allgemeinen, so ist sie)“, verwenden wir...'
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -24,7 +24,7 @@ exercises:
   explanation: Stabile Eigenschaft → *izan* + Adjektiv mit `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "Um zu sagen \"Heute ist Maialen fröhlich / zufrieden (es ist ein Zustand)\", verwenden wir..."
+  prompt: 'Um zu sagen „Heute ist Maialen fröhlich / zufrieden (es ist ein Zustand)“, verwenden wir...'
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"
@@ -50,7 +50,7 @@ exercises:
   prompt: Wir sind müde = Nekatuta ___.
   answers:
   - gaude
-  explanation: Form von *egon* für "wir" = *gaude*.
+  explanation: 'Form von *egon* für „wir“ = *gaude*.'
 - id: ex-ive-fc
   type: flashcards
   cards:
@@ -122,13 +122,13 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 
 ## Typische A1-Fälle
 
-- *Ni langilea naiz, baina gaur nekatuta nago.* — Ich bin fleißig, aber heute bin ich müde.
-- *Egoitz oso jatorra da, baina haserre dago.* — Egoitz ist sehr nett, aber er ist wütend.
-- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* — Maialens Mutter ist jung. Sie ist fröhlich, weil heute ihr Geburtstag ist.
+- *Ni langilea naiz, baina gaur nekatuta nago.* – Ich bin fleißig, aber heute bin ich müde.
+- *Egoitz oso jatorra da, baina haserre dago.* – Egoitz ist sehr nett, aber er ist wütend.
+- *Maialenen ama gaztea da. Pozik dago, gaur urtebetetzea da eta.* – Maialens Mutter ist jung. Sie ist fröhlich, weil heute ihr Geburtstag ist.
 
 ## Richtig fragen
 
 - **Nolakoa zara?** → beschreibe deinen Charakter / dein Aussehen (Verwendung von *izan*).
 - **Nola zaude?** oder **Zer moduz?** → erzähle, wie es dir heute geht (Verwendung von *egon*).
 
-> **Hinweis:** Im Deutschen ändert sich das Wort „nervös“ nicht, egal ob man sagt „ich bin nervös“ (Charakter) oder „ich bin nervös“ (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* — das klappt immer.
+> **Hinweis:** Im Deutschen ändert sich das Wort „nervös“ nicht, egal ob man sagt „ich bin nervös“ (Charakter) oder „ich bin nervös“ (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* – das klappt immer.

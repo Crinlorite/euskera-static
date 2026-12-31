@@ -40,14 +40,14 @@ exercises:
   - astero
   - datorren astean
   answer: 3
-  explanation: '*Datorren* (来る) は未来を示します: datorren astean/hilean/urtean。*Joan den astean* は正反対で、「先週」という意味です。'
+  explanation: '*Datorren* (来る) は未来を示します：datorren astean/hilean/urtean。*Joan den astean* は正反対で、「先週」という意味です。'
 - id: ex-a2-et2-fb1
   type: fill-in-blank
   prompt: 今週末は何をしますか？ = Zer ___ duzu asteburu honetan?
   answers:
   - egingo
   - eginen
-  explanation: '予定を尋ねる定番の質問です: *Zer egingo duzu?* — egin + -go + duzu。'
+  explanation: '予定を尋ねる定番の質問です：*Zer egingo duzu?* — egin + -go + duzu。'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: バスク語を勉強するつもりです = euskara ikasteko ___ dut.
@@ -56,7 +56,7 @@ exercises:
   - xedea
   - intentzioa
   - ideia
-  explanation: '*Asmoa* = 意図。構造: 動詞 + *-t(z)eko* + **asmoa** + ukan。'
+  explanation: '*Asmoa* = 意図。構造：動詞 + *-t(z)eko* + **asmoa** + ukan。'
 - id: ex-a2-et2-fc
   type: flashcards
   cards:

@@ -29,7 +29,7 @@ exercises:
   - ممر ديال الجبل
   - واد
   answer: 2
-  explanation: '*Bidezidorra* = الممر ديال الجبل (bide + zidor، طريق ضيقة). فين كيدوز الـmendizale الحقيقي.'
+  explanation: '*Bidezidorra* = الممر ديال الجبل (bide + zidor، طريق ضيقة). فين كيدوز الـ mendizale الحقيقي.'
 - id: ex-a2-na1-fb1
   type: fill-in-blank
   prompt: "الواد كيدوز من الوطا ديال الجبال = ibaia ___ pasatzen da. (haran + -tik)"

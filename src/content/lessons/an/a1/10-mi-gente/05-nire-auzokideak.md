@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "Pa presentar a una vecina mayor que vive sola, qué orden ye mas natural?"
+  prompt: 'Pa presentar a una vecina mayor que vive sola, qué orden ye más natural?'
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"
@@ -38,22 +38,22 @@ exercises:
   type: fill-in-blank
   prompt: "Os míos vecins son simpaticos = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" u \"jatorrak\" son os dos adchectivos mas usaus pa \"simpaticos/agradables\" en plural. Tamién vale \"sinpatikoak\"."
+  explanation: '"Atseginak" u "jatorrak" son os dos adchectivos más usaus pa "simpaticos/agradables" en plural. Tamién vale "sinpatikoak".'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: simpatico/a (cordial)
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: alegre
-  - eu: lasaia
-    es: tranquilo/a
-  - eu: berritsua
-    es: charrador/a
-  - eu: zaratatsua
-    es: ruidoso/a
+  - eu: "jatorra"
+    es: "simpatico/a (cordial)"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "alegre"
+  - eu: "lasaia"
+    es: "tranquilo/a"
+  - eu: "berritsua"
+    es: "charrador/a"
+  - eu: "zaratatsua"
+    es: "rudioso/a"
 - id: ex-10-05-fc
   type: flashcards
   cards:

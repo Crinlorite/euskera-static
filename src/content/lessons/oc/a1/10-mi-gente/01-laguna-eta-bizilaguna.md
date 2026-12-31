@@ -13,12 +13,18 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "amic/ga" }
-    - { eu: "bizilaguna", es: "vesin/a" }
-    - { eu: "ikaskidea", es: "companh/companha de classe" }
-    - { eu: "lankidea", es: "companh/companha de trabalh" }
-    - { eu: "ezaguna", es: "coneishut/da" }
-    - { eu: "kuadrilla", es: "grop d'amics" }
+  - eu: "laguna"
+    es: "amic/ga"
+  - eu: "bizilaguna"
+    es: "vesin/a"
+  - eu: "ikaskidea"
+    es: "companh/companha de classa"
+  - eu: "lankidea"
+    es: "companh/companha de trabalh"
+  - eu: "ezaguna"
+    es: "coneishut/da"
+  - eu: "kuadrilla"
+    es: "grop d'amics"
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui ei eth tòn "bizilaguna"?
@@ -31,7 +37,7 @@ exercises:
   explanation: '"Bizi" (víuer) + "laguna" (companh/companha) = "companh/companha de residéncia" → vesin/vesia (de tòn portau o barri).'
 - id: ex-10-01-mc2
   type: multiple-choice
-  prompt: '"Lankidea" se compose de…'
+  prompt: '"Lankidea" se compause de…'
   options:
   - lan (trabalh) + kide (companh)
   - lan (trabalh) + idea (idèa)
@@ -43,24 +49,38 @@ exercises:
   type: fill-in-blank
   prompt: "Eth mèn grop d'amics = nire ___."
   answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
-  explanation: "\"Kuadrilla\" ei un manlèu deth castelhan \"cuadrilla\", e en Euskal Herria ei centrau ena vida sociau."
+  explanation: '"Kuadrilla" ei un malhèu deth castelhan "cuadrilla", e en Euskal Herria ei centrau ena vida sociau.'
 - id: ex-10-01-fc
   type: flashcards
   cards:
-    - { eu: "laguna", es: "amic/amiga" }
-    - { eu: "lagun mina", es: "amic/amiga intime/a" }
-    - { eu: "bizilaguna", es: "vesin/vesia" }
-    - { eu: "auzokidea", es: "vesin/vesia (deth barri)" }
-    - { eu: "auzoa", es: "barri" }
-    - { eu: "ikaskidea", es: "companh/companha de classe" }
-    - { eu: "lankidea", es: "companh/companha de trabalh" }
-    - { eu: "ezaguna", es: "coneishut/coneishuda" }
-    - { eu: "ezezaguna", es: "desconeishut/desconeishuda" }
-    - { eu: "kuadrilla", es: "grop d'amics" }
-    - { eu: "kuadrillakide", es: "membre deth grop d'amics" }
-    - { eu: "bikotekidea", es: "parelha" }
-    - { eu: "nire ondoko bizilaguna", es: "mèn/mia vesin/vesia de man costat" }
-    - { eu: "gazteen kuadrilla", es: "eth grop d'amics des joeni" }
+  - eu: "laguna"
+    es: "amic/amiga"
+  - eu: "lagun mina"
+    es: "amic/amiga intim/a"
+  - eu: "bizilaguna"
+    es: "vesin/vesia"
+  - eu: "auzokidea"
+    es: "vesin/vesia (deth barri)"
+  - eu: "auzoa"
+    es: "barri"
+  - eu: "ikaskidea"
+    es: "companh/companha de classa"
+  - eu: "lankidea"
+    es: "companh/companha de trabalh"
+  - eu: "ezaguna"
+    es: "coneishut/coneishuda"
+  - eu: "ezezaguna"
+    es: "desconeishut/desconeishuda"
+  - eu: "kuadrilla"
+    es: "grop d'amics"
+  - eu: "kuadrillakide"
+    es: "membre deth grop d'amics"
+  - eu: "bikotekidea"
+    es: "parelha"
+  - eu: "nire ondoko bizilaguna"
+    es: "eth mèn vesin / era mia vesia de man costat"
+  - eu: "gazteen kuadrilla"
+    es: "eth grop d'amics des joeni"
 ---
 
 En aguesta unitat mos centram ena gent que t'entornege: es **bizilagunak** (vesins), es **lagunak** (amics), es deth trabalh e es de classa. Eth basc a paraules precises entà distinguir aguesti tipes de relacion, e fòrça compartissen eth sufixe **`-kide`** ("companh/membre").

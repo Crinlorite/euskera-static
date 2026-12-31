@@ -101,7 +101,7 @@ exercises:
 
 Penultima lecție a nivelului: exprimarea **scopului** — la ce folosește ceva și la ce mergi. Două sufixe înrudite, o regulă de distribuție foarte clară.
 
-## -TZEKO: "pentru" (scop, utilizare)
+## -TZEKO: „pentru” (scop, utilizare)
 
 > *Betaurrekoak **irakurtzeko** dira.* — Ochelarii sunt pentru citit.
 >
@@ -113,7 +113,7 @@ Penultima lecție a nivelului: exprimarea **scopului** — la ce folosește ceva
 
 Întrebarea: ***Zertarako**?* (pentru ce?) → *Horretarako* (pentru asta).
 
-## -TZERA: "să" (cu verbe de mișcare)
+## -TZERA: „să” (cu verbe de mișcare)
 
 Când există deplasare — *joan, etorri, atera, igo…* — limba bască folosește **-tzera**:
 
@@ -131,7 +131,7 @@ Când există deplasare — *joan, etorri, atera, igo…* — limba bască folos
 
 | Există mișcare? | Sufix | Exemplu |
 |---|---|---|
-| Nu — este un "pentru" | **-tzeko** | *Hau ikasteko da* |
+| Nu — este un „pentru” | **-tzeko** | *Hau ikasteko da* |
 | Da — mergi/vii SĂ | **-tzera** | *Ikastera noa* |
 
 > Capcană clasică: „merg să cumpăr” NU este viitor în bască — este mișcare: *erostera noa*. Viitorul adevărat îl ai deja: *erosiko dut*.

@@ -5,7 +5,7 @@ code: 02-asteburuko-planak
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 2
-title: Asteburuko planak — wax sa plaa ak sa mébét
+title: 'Asteburuko planak — wax sa plaan ak sa mébét'
 estimatedMinutes: 13
 covers:
 - a2-future-markers
@@ -47,7 +47,7 @@ exercises:
   answers:
   - egingo
   - eginen
-  explanation: 'Laaj bu mag bu plaa: *Zer egingo duzu?* — egin + -go + duzu.'
+  explanation: 'Laaj bu mag bu plaan: *Zer egingo duzu?* — egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: Am naa mébét jàng euskera = euskara ikasteko ___ dut.
@@ -60,34 +60,34 @@ exercises:
 - id: ex-a2-et2-fc
   type: flashcards
   cards:
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw-ëllëg
-  - eu: datorren astean
-    es: ayubés bi di ñëw
-  - eu: datorren hilean
-    es: weer bi di ñëw
-  - eu: datorren urtean
-    es: at mi di ñëw
-  - eu: hurrengo egunean
-    es: bés bi ci topp
-  - eu: laster
-    es: ci gaaw
-  - eu: aurten
-    es: at mii
-  - eu: asteburuan
-    es: wikën
-  - eu: oporretan
-    es: ci wakaas
-  - eu: asmoa dut
-    es: am naa mébét
-  - eu: erabaki dut
-    es: dogal naa
-  - eu: plana
-    es: plaa
-  - eu: gogoa daukat
-    es: bëgg naa
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw-ëllëg"
+  - eu: "datorren astean"
+    es: "ayubés bi di ñëw"
+  - eu: "datorren hilean"
+    es: "weer bi di ñëw"
+  - eu: "datorren urtean"
+    es: "at mi di ñëw"
+  - eu: "hurrengo egunean"
+    es: "bés bi ci topp"
+  - eu: "laster"
+    es: "ci gaaw"
+  - eu: "aurten"
+    es: "at mii"
+  - eu: "asteburuan"
+    es: "wikën"
+  - eu: "oporretan"
+    es: "ci wakaas"
+  - eu: "asmoa dut"
+    es: "am naa mébét"
+  - eu: "erabaki dut"
+    es: "dogal naa"
+  - eu: "plana"
+    es: "plaan"
+  - eu: "gogoa daukat"
+    es: "bëgg naa"
 - id: ex-a2-et2-mp
   type: match-pairs
   pairs:

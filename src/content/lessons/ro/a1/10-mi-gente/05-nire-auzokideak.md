@@ -38,59 +38,59 @@ exercises:
   type: fill-in-blank
   prompt: "Vecinii mei sunt simpatici = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" sau \"jatorrak\" sunt cele două adjective cel mai des folosite pentru \"simpatici/agreabili\" la plural. Merge și \"sinpatikoak\"."
+  explanation: '"Atseginak" sau "jatorrak" sunt cele două adjective cel mai des folosite pentru "simpatici/plăcuți" la plural. Merge și "sinpatikoak".'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: simpatic/ă (apropiat/ă)
-  - eu: atsegina
-    es: plăcut
-  - eu: alaia
-    es: vesel
-  - eu: lasaia
-    es: liniștit/ă
-  - eu: berritsua
-    es: vorbăreț/vorbăreață
-  - eu: zaratatsua
-    es: zgomotos/oasă
+  - eu: "jatorra"
+    es: "simpatic/ă (apropiat/ă)"
+  - eu: "atsegina"
+    es: "plăcut/ă"
+  - eu: "alaia"
+    es: "vesel/ă"
+  - eu: "lasaia"
+    es: "liniștit/ă"
+  - eu: "berritsua"
+    es: "vorbăreț/vorbăreață"
+  - eu: "zaratatsua"
+    es: "zgomotos/oasă"
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: vecinul/vecina mea
-  - eu: nire bizilagunak
-    es: vecinii mei
-  - eu: nire ondoko bizilaguna
-    es: vecinul/vecina mea de alături
-  - eu: lehenengo solairukoa
-    es: de la primul etaj
-  - eu: bigarren solairukoa
-    es: de la al doilea etaj
-  - eu: jatorra
-    es: simpatic/ă
-  - eu: atsegina
-    es: agreabil/ă
-  - eu: alaia
-    es: vesel/ă
-  - eu: lasaia
-    es: liniștit/ă
-  - eu: berritsua
-    es: vorbăreț/vorbăreață
-  - eu: zaratatsua
-    es: zgomotos/zgomotoasă
-  - eu: jubilatua
-    es: pensionar/ă
-  - eu: gaztea
-    es: tânăr/tânără
-  - eu: zaharra
-    es: în vârstă
-  - eu: Asko hitz egiten du
-    es: Vorbește mult
-  - eu: Ez dut askotan ikusten
-    es: Nu o văd des
-  - eu: Beti pozik dago
-    es: Este mereu bucuros/bucuroasă
+  - eu: "nire bizilaguna"
+    es: "vecinul meu/vecina mea"
+  - eu: "nire bizilagunak"
+    es: "vecinii mei"
+  - eu: "nire ondoko bizilaguna"
+    es: "vecinul meu/vecina mea de alături"
+  - eu: "lehenengo solairukoa"
+    es: "de la primul etaj"
+  - eu: "bigarren solairukoa"
+    es: "de la al doilea etaj"
+  - eu: "jatorra"
+    es: "simpatic/ă"
+  - eu: "atsegina"
+    es: "plăcut/ă"
+  - eu: "alaia"
+    es: "vesel/ă"
+  - eu: "lasaia"
+    es: "liniștit/ă"
+  - eu: "berritsua"
+    es: "vorbăreț/vorbăreață"
+  - eu: "zaratatsua"
+    es: "zgomotos/zgomotoasă"
+  - eu: "jubilatua"
+    es: "pensionar/ă"
+  - eu: "gaztea"
+    es: "tânăr/tânără"
+  - eu: "zaharra"
+    es: "în vârstă"
+  - eu: "Asko hitz egiten du"
+    es: "Vorbește mult"
+  - eu: "Ez dut askotan ikusten"
+    es: "Nu o văd des"
+  - eu: "Beti pozik dago"
+    es: "Este mereu bucuros/bucuroasă"
 ---
 
 Această lecție integrează totul din tema 10. Aici exersezi ceva concret și util: **să descrii trei dintre vecinii tăi** cu propoziții simple, dar conectate. Este proba de foc pentru nivelul A1 — și este exact ceea ce se lucrează la primele prezentări în clasă.

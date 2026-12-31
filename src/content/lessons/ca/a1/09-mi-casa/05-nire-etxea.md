@@ -38,7 +38,7 @@ exercises:
   - La casa té tres finestres
   - La casa costa tres mil
   answer: 1
-  explanation: '"Hirugarren" = tercer/a, "solairua" = pis, "dago" = està. "Està al tercer pis".'
+  explanation: '"Hirugarren" = tercer/a, "solairua" = pis, "dago" = és. "És al tercer pis".'
 - id: ex-09-05-mp
   type: match-pairs
   pairs:

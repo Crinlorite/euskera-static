@@ -14,41 +14,41 @@ covers:
 exercises:
 - id: ex-04-nm-mc1
   type: multiple-choice
-  prompt: '"Atzo arratsaldean" bedeutet …'
+  prompt: '„Atzo arratsaldean“ bedeutet …'
   options:
   - morgen Nachmittag
   - gestern Nachmittag
   - heute Nachmittag
   - jetzt sofort
   answer: 1
-  explanation: '"Atzo" = gestern; "arratsaldean" = am Nachmittag. Kombiniert: "gestern Nachmittag".'
+  explanation: '„Atzo“ = gestern; „arratsaldean“ = am Nachmittag. Kombiniert: „gestern Nachmittag“.'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: 'Du möchtest sagen: "Heute Morgen habe ich zu Hause gefrühstückt". Wie sagst du das?'
+  prompt: 'Du möchtest sagen: „Heute Morgen habe ich zu Hause gefrühstückt“. Wie sagst du das?'
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
   - Atzo goizean etxean gosaldu dut
   - Gaur goizean etxean gosaltzen dut
   answer: 1
-  explanation: '"Gaur goizean" = "heute Morgen". Und da es die nahe Vergangenheit ist, "gosaldu dut" ohne -tzen.'
+  explanation: '„Gaur goizean“ = „heute Morgen“. Und da es die nahe Vergangenheit ist, „gosaldu dut“ ohne -tzen.'
 - id: ex-04-nm-mc3
   type: multiple-choice
-  prompt: 'Unterscheide: "askotan" vs. "behin". Was bedeuten sie?'
+  prompt: 'Unterscheide: „askotan“ vs. „behin“. Was bedeuten sie?'
   options:
   - askotan = einmal; behin = oft
   - askotan = nie; behin = immer
   - askotan = oft; behin = einmal
   - Beide bedeuten dasselbe
   answer: 2
-  explanation: '"Askotan" = oft, viele Male. "Behin" = einmal (begleitet normalerweise einmalige Handlungen).'
+  explanation: '„Askotan“ = oft, viele Male. „Behin“ = einmal (begleitet normalerweise einmalige Handlungen).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
   prompt: Übermorgen = ___ (ergänze das Wort).
   answers:
   - etzi
   - Etzi
-  explanation: '"Etzi" = übermorgen. Die Zeitkette: atzo (gestern) → gaur (heute) → bihar (morgen) → etzi (übermorgen).'
+  explanation: '„Etzi“ = übermorgen. Die Zeitkette: atzo (gestern) → gaur (heute) → bihar (morgen) → etzi (übermorgen).'
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
@@ -161,15 +161,15 @@ Die Marker werden mit *goizean*, *arratsaldean*, *gauean* und den anderen aus de
 
 ## Sätze mit naher Vergangenheit und Markern
 
-> *Gaur goizean lanera joan naiz autoz.* — Heute Morgen bin ich mit dem Auto zur Arbeit gefahren.
+> *Gaur goizean lanera joan naiz autoz.* – Heute Morgen bin ich mit dem Auto zur Arbeit gefahren.
 >
-> *Gaur arratsaldean Mikelekin egon naiz.* — Heute Nachmittag war ich mit Mikel zusammen.
+> *Gaur arratsaldean Mikelekin egon naiz.* – Heute Nachmittag war ich mit Mikel zusammen.
 >
-> *Gaur oso berandu esnatu naiz.* — Heute bin ich sehr spät aufgewacht.
+> *Gaur oso berandu esnatu naiz.* – Heute bin ich sehr spät aufgewacht.
 >
-> *Gaur eguerdian etxean bazkaldu dut.* — Heute Mittag habe ich zu Hause gegessen.
+> *Gaur eguerdian etxean bazkaldu dut.* – Heute Mittag habe ich zu Hause gegessen.
 >
-> *Aste honetan bi aldiz egon naiz zinean.* — Diese Woche war ich zweimal im Kino.
+> *Aste honetan bi aldiz egon naiz zinean.* – Diese Woche war ich zweimal im Kino.
 
 ## Die Satzstellung
 
@@ -177,7 +177,7 @@ Im Baskischen ist die typische Satzstellung mit einem Zeitmarker:
 
 > **WANN + WO + WAS + VERB**
 
-> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Heute Morgen habe ich im Euskaltegi Baskisch gelernt.
+> **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. – Heute Morgen habe ich im Euskaltegi Baskisch gelernt.
 
 Das ist nicht die einzige Möglichkeit – das Baskische erlaubt es, die Elemente zu verschieben, um sie zu betonen – aber wenn du dich an diese Reihenfolge hältst, machst du nichts falsch.
 

@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = (fel)próbálni. Ahalerával: proba **ditzaket** vagy, a tővel, **proba ditzaket** (többes szám: a \"praka\" többes számban áll; a magyar „nadrág” viszont egyes számban)."
+  explanation: '*Probatu* = (fel)próbálni. Ahalerával: **proba ditzaket** (többes szám: a "praka" többes számban áll; a magyar "nadrág" viszont egyes számban).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Kicsi rám; ki szeretném cserélni = txiki geratzen zait; ___ nahi dut.

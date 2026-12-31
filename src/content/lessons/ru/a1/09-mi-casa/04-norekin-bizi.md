@@ -35,7 +35,7 @@ exercises:
   - с
   - без
   answer: 2
-  explanation: '"-rekin" указывает на совместность: "lagunarekin" = "с другом/подругой".'
+  explanation: '"-rekin" указывает на совместность: "lagunarekin" = «с другом/подругой».'
 - id: ex-09-04-fb1
   type: fill-in-blank
   prompt: Я живу с родителями = Gurasoe___ bizi naiz.
@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: Фраза "Bikotekidearekin bizi naiz" означает...
   options:
-  - Я живу один
-  - Я живу со своим партнёром
-  - Я живу с соседом
-  - Я живу с братом
+  - 'Я живу один/одна'
+  - 'Я живу со своим партнёром'
+  - 'Я живу с соседом'
+  - 'Я живу с братом'
   answer: 1
   explanation: '"Bikotekide" = партнёр (буквально: «член пары»). С суффиксом -arekin = «с партнёром».'
 - id: ex-09-04-fc

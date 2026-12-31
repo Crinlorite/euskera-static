@@ -67,7 +67,7 @@ exercises:
   - 거기, 여기, 저기
   - 여기, 저기, 거기
   answer: 1
-  explanation: '바스크어의 세 가지 거리 표현: HEMEN (나에게 가까움, "여기"), HOR (듣는 사람에게 가까움, "거기"), HAN (둘 모두에게서 멈, "저기").'
+  explanation: '바스크어의 세 가지 거리 표현: HEMEN (나에게 가까움, "여기"), HOR (듣는 사람에게 가까움, "거기"), HAN (둘 모두에게서 멂, "저기").'
 - id: ex-aatz-fc
   type: flashcards
   cards:

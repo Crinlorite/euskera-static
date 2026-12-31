@@ -100,7 +100,7 @@ Când mergi la cumpărături în Euskal Herria, fiecare produs are de obicei mag
 
 ## Indiciul ascuns: *-tegi* / *-degi*
 
-Multe denumiri de magazine se termină în **-tegi** (sau **-degi** după *n* sau *l*, ca în *okindegi* și *arrandegi*), un sufix vechi care înseamnă "loc unde există…":
+Multe denumiri de magazine se termină în **-tegi** (sau **-degi** după *n* sau *l*, ca în *okindegi* și *arrandegi*), un sufix vechi care înseamnă „loc unde există…”:
 
 - *okin* (brutar) → **okindegia** (brutărie)
 - *haragi* (carne) → **harategia** (măcelărie)
@@ -126,4 +126,4 @@ Pentru a spune că mergi la un magazin, folosește cazul **NORA** cu sufixul `-r
 - *Harategi**ra** joango naiz.* — Voi merge la măcelărie.
 - *Fruta-denda**ra** joaten naiz astero.* — Merg la aprozar în fiecare săptămână.
 
-> **Notă culturală:** multe familii încă fac cumpărăturile separat: peștele de la *arrandegia* din cartier, pâinea de la *okindegia* și doar restul de la supermarket. Este obișnuit să auzi "*okindegira noa*" ca expresie de rutină.
+> **Notă culturală:** multe familii încă fac cumpărăturile separat: peștele de la *arrandegia* din cartier, pâinea de la *okindegia* și doar restul de la supermarket. Este obișnuit să auzi „*okindegira noa*” ca expresie de rutină.

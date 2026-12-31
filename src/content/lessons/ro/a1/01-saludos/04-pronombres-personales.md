@@ -70,7 +70,7 @@ exercises:
 
 În basca standard (*euskara batua*) există șapte pronume personale:
 
-| Pronume | Cine | Verbul "izan" (NOR) |
+| Pronume | Cine | Verbul „izan” (NOR) |
 |---|---|---|
 | **ni** | eu | naiz |
 | **hi** | tu (informal/apropiat) | haiz |
@@ -84,7 +84,7 @@ exercises:
 
 ## Hi vs zu (important)
 
-În limba bască există două forme pentru "tu":
+În limba bască există două forme pentru „tu”:
 
 - **zu** → tu standard. Este forma folosită la cursuri, cu necunoscuți, cu colegii de muncă, cu oricine într-un registru neutru. **La A1 folosește mereu `zu`.**
 - **hi** → tu intim (*hitano*). Doar între prieteni apropiați, familie sau în unele sate ca registru obișnuit. Are propria sa conjugare (`haiz`, `duk`/`dun` cu marcă de gen a ascultătorului). Nu o studiem la A1.

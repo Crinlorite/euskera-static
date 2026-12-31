@@ -34,13 +34,13 @@ exercises:
   explanation: 'É a clave: o participio + auxiliar SEN -tzen é pasado recente. Con -tzen é habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Comín = jan ___ (auxiliar para "eu + obxecto").
+  prompt: 'Comín (hoxe) = jan ___ (auxiliar para "eu + obxecto").'
   answers:
   - dut
   explanation: '"Jan" (comer) é transitivo: leva ukan. "Eu" → *dut*. Resultado: *jan dut* (comín).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Fun = joan ___ (auxiliar para "eu" sen obxecto).
+  prompt: 'Fun (hoxe) = joan ___ (auxiliar para "eu" sen obxecto).'
   answers:
   - naiz
   explanation: '"Joan" (ir) é intransitivo: leva izan. "Eu" → *naiz*. Resultado: *joan naiz* (fun).'

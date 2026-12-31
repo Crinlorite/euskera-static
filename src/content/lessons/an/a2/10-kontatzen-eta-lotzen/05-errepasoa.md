@@ -67,49 +67,49 @@ exercises:
   - ospatzeko
   - ospatzen
   - ospatzearren
-  explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lición d''ahiere, a o servicio d''a fiesta.'
+  explanation: 'Movimiento (etorri) + finalidat = -tzera: ospatzera etorri gara. A lección d''ahiere, a o servicio d''a fiesta.'
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: fui / diba / iré
-  - eu: eman dizkiot
-    es: le los he dau
-  - eu: hartu ohi dut
-    es: goso pillar
-  - eu: ez dakit non dagoen
-    es: no sé an ye
-  - eu: iritsi nintzenean
-    es: cuan plegué
-  - eu: bazkaldu ondoren
-    es: dimpués de minchar
-  - eu: ikasteko / ikastera
-    es: pa aprender / a aprender
-  - eu: handiegia
-    es: masiau gran
-  - eu: euria egingo du
-    es: pleverá
-  - eu: merezi izan zuen
-    es: pagó a pena
-  - eu: ondo iruditzen zait
-    es: me pareix bien
-  - eu: zorionak, A2 gaindituta!
-    es: enhorabuena, A2 superau!
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "fui / diba / iré"
+  - eu: "eman dizkiot"
+    es: "le los he dau"
+  - eu: "hartu ohi dut"
+    es: "goso pillar"
+  - eu: "ez dakit non dagoen"
+    es: "no sé an ye"
+  - eu: "iritsi nintzenean"
+    es: "cuan plegué"
+  - eu: "bazkaldu ondoren"
+    es: "dimpués de minchar"
+  - eu: "ikasteko / ikastera"
+    es: "pa aprender / a aprender"
+  - eu: "handiegia"
+    es: "masiau gran"
+  - eu: "euria egingo du"
+    es: "pleverá"
+  - eu: "merezi izan zuen"
+    es: "pagó a pena"
+  - eu: "ondo iruditzen zait"
+    es: "me pareix bien"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "norabuena, A2 superau!"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:
-  - eu: Etorkizuna eta planak
-    es: 'o futuro: iré'
-  - eu: Bidaiak eta garraioa
-    es: 'viachar: ida y vuelta'
-  - eu: Eguneroko gestioak
-    es: 'chestions: pedir cita'
-  - eu: Natura, kirola eta aisia
-    es: 'tiempo libre: me fa goyo…'
-  - eu: Kontatzen eta lotzen
-    es: 'chunir frases: cuan…, pa…, si…'
-  - eu: Hurrengo geltokia
-    es: 'o nivel B1!'
+  - eu: "Etorkizuna eta planak"
+    es: "o futuro: iré"
+  - eu: "Bidaiak eta garraioa"
+    es: "viachar: ida y tornada"
+  - eu: "Eguneroko gestioak"
+    es: "chestions: demandar cita"
+  - eu: "Natura, kirola eta aisia"
+    es: "tiempo libre: me fa goyo…"
+  - eu: "Kontatzen eta lotzen"
+    es: "chunir frases: cuan…, pa…, si…"
+  - eu: "Hurrengo geltokia"
+    es: "o ran B1!"
 ---
 
 Zaguera lección de l'A2. **No bi ha gramatica nueva** — bi ha bella cosa millor: a preba de que tot lo que has aprendiu funciona CHUNTO. Formato examen: leye, escuita a tuya voz interior en basco y responde. *Ea zer moduz!*

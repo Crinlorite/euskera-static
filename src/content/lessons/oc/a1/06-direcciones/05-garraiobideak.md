@@ -14,23 +14,30 @@ exercises:
 - id: ex-ga-mp
   type: match-pairs
   pairs:
-    - { eu: "oinez", es: "a pè" }
-    - { eu: "autoz", es: "en veitura" }
-    - { eu: "autobusez", es: "en autobús" }
-    - { eu: "trenez", es: "en tren" }
-    - { eu: "bizikletaz", es: "en bicicleta" }
-    - { eu: "hegazkinez", es: "en avion" }
-    - { eu: "itsasontziz", es: "en vaishèth" }
+  - eu: "oinez"
+    es: "a pè"
+  - eu: "autoz"
+    es: "en coche"
+  - eu: "autobusez"
+    es: "en autobús"
+  - eu: "trenez"
+    es: "en tren"
+  - eu: "bizikletaz"
+    es: "en bicicleta"
+  - eu: "hegazkinez"
+    es: "en avion"
+  - eu: "itsasontziz"
+    es: "en vaishèth"
 - id: ex-ga-mc1
   type: multiple-choice
-  prompt: Cossi se ditz "Vau en autobús"?
+  prompt: 'Com se ditz "Vau en autobús"?'
   options:
   - Autobusera noa
   - Autobusan noa
   - Autobusez noa
   - Autobusetik noa
   answer: 2
-  explanation: '"Autobus" + sufix -ez (instrumentau) = "autobusez" (en autobús, mòde de movement).'
+  explanation: '"Autobus" + sufixe -ez (instrumentau) = "autobusez" (en autobús, mòde de movement).'
 - id: ex-ga-fb1
   type: fill-in-blank
   prompt: Vau a pè = ___ noa.
@@ -40,7 +47,7 @@ exercises:
   explanation: '"Oinez" ei era forma fixa per "a pè" (literaument "damb pè").'
 - id: ex-ga-fb2
   type: fill-in-blank
-  prompt: Vau a Pamplona en tren = Iruñera ___ noa.
+  prompt: 'Vau tà Pampalona en tren = Iruñera ___ noa.'
   answers:
   - trenez
   explanation: '"Tren" + ez = "trenez" (en tren): eth miei de transpòrt pòrte "-z", e "-ez" darrèr de consonanta. "Iruñera" ei era destinacion (tà Pampalona).'
@@ -48,39 +55,53 @@ exercises:
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" signifique…'
   options:
-  - Vien de Bilbao en avion
-  - Van a Bilbao en avion
-  - Ei en avion entà Bilbao
-  - Bilbao a un aeropòrt
+  - 'Vien de Bilbao en avion'
+  - 'Van tà Bilbao en avion'
+  - 'Ei en avion entà Bilbao'
+  - 'Bilbao a un aeropòrt'
   answer: 1
-  explanation: Bilbo + ra = a Bilbao; hegazkin + ez = en avion; doaz = van.
+  explanation: 'Bilbo + ra = tà Bilbao; hegazkin + ez = en avion; doaz = van.'
 - id: ex-ga-mc3
   type: multiple-choice
-  prompt: Cossi demandes "Cossi vas ara escòla?"
+  prompt: 'Com demanes "Com vas tara escòla?"'
   options:
   - Nora zoaz eskolara?
   - Nondik zatoz eskolatik?
   - Nola zoaz eskolara?
   - Non dago eskola?
   answer: 2
-  explanation: '"Nola?" signifique "cossi?". Per demandar peth miei de transpòrt utilizam "Nola zoaz…?" o tanben "Zerez zoaz?".'
+  explanation: '"Nola?" signifique "com?". Entà demanar peth miei de transpòrt utilizam "Nola zoaz…?" o tanben "Zerez zoaz?".'
 - id: ex-ga-fc
   type: flashcards
   cards:
-    - { eu: "oinez", es: "a pè" }
-    - { eu: "autoz", es: "en veitura" }
-    - { eu: "autobusez", es: "en autobús" }
-    - { eu: "trenez", es: "en tren" }
-    - { eu: "bizikletaz", es: "en bicicleta" }
-    - { eu: "motorrez", es: "en mòto" }
-    - { eu: "hegazkinez", es: "en avion" }
-    - { eu: "itsasontziz", es: "en vaishèth" }
-    - { eu: "taxiz", es: "en taxi" }
-    - { eu: "metroz", es: "en metro" }
-    - { eu: "Nola zoaz?", es: "Cossi vas?" }
-    - { eu: "Zerez zoaz?", es: "Damb quin miei vas?" }
-    - { eu: "garraiobide", es: "miei de transpòrt" }
-    - { eu: "ibilbide", es: "trajecte / itinerari" }
+  - eu: "oinez"
+    es: "a pè"
+  - eu: "autoz"
+    es: "en coche"
+  - eu: "autobusez"
+    es: "en autobús"
+  - eu: "trenez"
+    es: "en tren"
+  - eu: "bizikletaz"
+    es: "en bicicleta"
+  - eu: "motorrez"
+    es: "en mòto"
+  - eu: "hegazkinez"
+    es: "en avion"
+  - eu: "itsasontziz"
+    es: "en vaishèth"
+  - eu: "taxiz"
+    es: "en taxi"
+  - eu: "metroz"
+    es: "en metro"
+  - eu: "Nola zoaz?"
+    es: "Com vas?"
+  - eu: "Zerez zoaz?"
+    es: "Damb quin miei vas?"
+  - eu: "garraiobide"
+    es: "miei de transpòrt"
+  - eu: "ibilbide"
+    es: "trajècte / itinerari"
 ---
 
 Entà acabar era unitat mos cau ua pèça: **com te botges**. En aranés utilizam "en + transpòrt" ("en coche", "en autobús"). En basc s'utilize eth sufixe **`-z`** (cas *instrumentau*), que s'ahig ath miei de transpòrt e, susprenentament, tanben ara paraula per "pè".

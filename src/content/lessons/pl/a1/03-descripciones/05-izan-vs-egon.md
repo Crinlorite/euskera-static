@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: Aby powiedzieć "Maialen jest wesoła (ogólnie, taka już jest)", używamy…
+  prompt: 'Aby powiedzieć „Maialen jest wesoła (ogólnie, taka już jest)”, używamy…'
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -24,7 +24,7 @@ exercises:
   explanation: Stała cecha → *izan* + przymiotnik z `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "Aby powiedzieć \"Dziś Maialen jest wesoła / zadowolona (to stan)\", używamy…"
+  prompt: 'Aby powiedzieć „Dziś Maialen jest wesoła / zadowolona (to stan)”, używamy…'
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"
@@ -50,7 +50,7 @@ exercises:
   prompt: Jesteśmy zmęczeni = Nekatuta ___.
   answers:
   - gaude
-  explanation: Forma *egon* dla "my" = *gaude*.
+  explanation: 'Forma *egon* dla „my” = *gaude*.'
 - id: ex-ive-fc
   type: flashcards
   cards:

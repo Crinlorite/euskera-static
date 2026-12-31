@@ -59,30 +59,30 @@ exercises:
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
-  - eu: iristen naizenean
-    es: 当我到达时
-  - eu: iritsi nintzenean
-    es: 当我到达时（过去）
-  - eu: euria egiten duenean
-    es: 当下雨时
-  - eu: txikia nintzenean
-    es: 当我小时候
-  - eu: bazkaldu aurretik
-    es: 吃饭前
-  - eu: bazkaldu ondoren
-    es: 吃饭后
-  - eu: lanera joan baino lehen
-    es: 上班前
-  - eu: afaldu eta gero
-    es: 晚饭后
-  - eu: bitartean
-    es: 与此同时
-  - eu: lo egiten duen bitartean
-    es: 当他/她睡觉时
-  - eu: ordurako
-    es: 到那时
-  - eu: harrezkero
-    es: 从那时起
+  - eu: "iristen naizenean"
+    es: "当我到达时"
+  - eu: "iritsi nintzenean"
+    es: "当我到达时（过去）"
+  - eu: "euria egiten duenean"
+    es: "当下雨时"
+  - eu: "txikia nintzenean"
+    es: "当我小的时候"
+  - eu: "bazkaldu aurretik"
+    es: "吃饭前"
+  - eu: "bazkaldu ondoren"
+    es: "吃饭后"
+  - eu: "lanera joan baino lehen"
+    es: "上班前"
+  - eu: "afaldu eta gero"
+    es: "晚饭后"
+  - eu: "bitartean"
+    es: "与此同时"
+  - eu: "lo egiten duen bitartean"
+    es: "当他/她睡觉时"
+  - eu: "ordurako"
+    es: "到那时"
+  - eu: "harrezkero"
+    es: "从那时起"
 - id: ex-a2-ko3-mp
   type: match-pairs
   pairs:

@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: 传记 — 讲述一生
+title: 'Biografia — 传记：讲述一生'
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -38,7 +38,7 @@ exercises:
   explanation: 他们两个人，过去时的复数NOR形式：**ziren**。*Ezkondu* = 结婚。
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: 他/她在毕尔巴鄂学医 = medikuntza-ikasketak Bilbon egin ___.
+  prompt: '他/她以前在毕尔巴鄂学医 = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: Ikasketak (复数) + 过去时的他/她 → 复数NOR-NORK形式：egin **zituen**。

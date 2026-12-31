@@ -25,7 +25,7 @@ exercises:
   explanation: 习惯体 (-tzen + naiz/dut) 表达你通常做的事情：“我醒来” (每天)。
 - id: ex-04-ee-mc2
   type: multiple-choice
-  prompt: “Egunero gosaltzen dut” 的意思是…
+  prompt: '“Egunero gosaltzen dut” 的意思是……'
   options:
   - '我今天早上吃过早餐了'
   - '我每天都吃早餐'

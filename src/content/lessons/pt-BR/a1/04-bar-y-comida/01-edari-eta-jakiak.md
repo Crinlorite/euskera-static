@@ -49,25 +49,44 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-    - { eu: "kafea", es: "o café" }
-    - { eu: "kafe hutsa", es: "café puro" }
-    - { eu: "kafesnea", es: "café com leite" }
-    - { eu: "kafe ebakia", es: "café pingado" }
-    - { eu: "kafe deskafeinatua", es: "café descafeinado" }
-    - { eu: "infusioa", es: "infusão" }
-    - { eu: "tea", es: "chá" }
-    - { eu: "ura", es: "água" }
-    - { eu: "esnea", es: "leite" }
-    - { eu: "zukua", es: "suco" }
-    - { eu: "ardo beltza", es: "vinho tinto" }
-    - { eu: "ardo zuria", es: "vinho branco" }
-    - { eu: "garagardoa", es: "cerveja" }
-    - { eu: "zuritoa", es: "cerveja pequena (meio copo)" }
-    - { eu: "sagardoa", es: "sidra" }
-    - { eu: "ogia", es: "pão" }
-    - { eu: "gazta", es: "queijo" }
-    - { eu: "urdaiazpikoa", es: "presunto" }
-    - { eu: "tortilla", es: "tortilha" }
+  - eu: "kafea"
+    es: "o café"
+  - eu: "kafe hutsa"
+    es: "café puro"
+  - eu: "kafesnea"
+    es: "café com leite"
+  - eu: "kafe ebakia"
+    es: "café pingado"
+  - eu: "kafe deskafeinatua"
+    es: "café descafeinado"
+  - eu: "infusioa"
+    es: "infusão"
+  - eu: "tea"
+    es: "chá"
+  - eu: "ura"
+    es: "água"
+  - eu: "esnea"
+    es: "leite"
+  - eu: "zukua"
+    es: "suco"
+  - eu: "ardo beltza"
+    es: "vinho tinto"
+  - eu: "ardo zuria"
+    es: "vinho branco"
+  - eu: "garagardoa"
+    es: "cerveja"
+  - eu: "zuritoa"
+    es: "cerveja pequena (meio copo)"
+  - eu: "sagardoa"
+    es: "sidra"
+  - eu: "ogia"
+    es: "pão"
+  - eu: "gazta"
+    es: "queijo"
+  - eu: "urdaiazpikoa"
+    es: "presunto"
+  - eu: "tortilla"
+    es: "omelete"
 - id: ex-edj-mp
   type: match-pairs
   pairs:

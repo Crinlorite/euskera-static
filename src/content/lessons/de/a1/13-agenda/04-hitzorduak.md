@@ -14,17 +14,17 @@ covers:
 exercises:
 - id: ex-hit-mc1
   type: multiple-choice
-  prompt: '"Ich treffe mich morgen mit Mikel" sagt man...'
+  prompt: '„Ich treffe mich morgen mit Mikel“ sagt man...'
   options:
   - Bihar Mikelarekin geratuko naiz
   - Bihar Mikelekin geratuko naiz
   - Bihar Mikel naiz
   - Bihar Mikelan geratuko naiz
   answer: 1
-  explanation: '*Mikel + -ekin* (mit) = *Mikelekin*. *Geratuko naiz* — ich werde mich treffen.'
+  explanation: '*Mikel + -ekin* (mit) = *Mikelekin*. *Geratuko naiz* – ich werde mich treffen.'
 - id: ex-hit-mc2
   type: multiple-choice
-  prompt: '"Ich habe um fünf eine Besprechung" =…'
+  prompt: '„Ich habe um fünf eine Besprechung“ =…'
   options:
   - Bilera dut bostetan
   - Bilera bostak da
@@ -34,16 +34,16 @@ exercises:
   explanation: 'Im Baskischen ist die Wortstellung flexibel: *Bostetan bilera dut* und *Bilera dut bostetan* sind beide korrekt.'
 - id: ex-hit-fb1
   type: fill-in-blank
-  prompt: '"Um wie viel Uhr treffen wir uns?" = ___ ordutan geratuko gara?'
+  prompt: '„Um wie viel Uhr treffen wir uns?“ = ___ ordutan geratuko gara?'
   answers:
   - Zer
   - zer
   - Zein
   - Ze
-  explanation: '*Zer ordutan?* — „um wie viel Uhr?“ (wörtlich: „in welcher Stunde?“).'
+  explanation: '*Zer ordutan?* – „um wie viel Uhr?“ (wörtlich: „in welcher Stunde?“).'
 - id: ex-hit-fb2
   type: fill-in-blank
-  prompt: '"Gegen neun" = Bederatziak ___'
+  prompt: '„Gegen neun“ = Bederatziak ___'
   answers:
   - aldera
   - inguruan
@@ -51,7 +51,7 @@ exercises:
   - irian
   - ingurura
   - inguru
-  explanation: '*Aldera* — „gegen“, „ungefähr um“. *Bederatziak aldera* — „gegen neun“.'
+  explanation: '*Aldera* – „gegen“, „ungefähr um“. *Bederatziak aldera* – „gegen neun“.'
 - id: ex-hit-fc
   type: flashcards
   cards:
@@ -115,13 +115,13 @@ Ein lebendiger Terminkalender ist voll von Terminen und Verabredungen. In dieser
 
 Für „ich habe X“ wird das Verb *ukan* (`dut, du, dugu, ...`) verwendet:
 
-- **Bilera dut.** — Ich habe eine Besprechung.
-- **Hitzordua dut medikuarekin.** — Ich habe einen Termin beim Arzt.
-- **Osasun-azterketa du semearekin.** — Er/Sie hat eine ärztliche Kontrolluntersuchung mit seinem/ihrem Sohn.
+- **Bilera dut.** – Ich habe eine Besprechung.
+- **Hitzordua dut medikuarekin.** – Ich habe einen Termin beim Arzt.
+- **Osasun-azterketa du semearekin.** – Er/Sie hat eine ärztliche Kontrolluntersuchung mit seinem/ihrem Sohn.
 
 > Wenn du die Uhrzeit angeben möchtest, fügst du sie einfach am Anfang oder am Ende hinzu: *Bostetan bilera dut* / *Bilera dut bostetan*.
 
-## Sich mit jemandem treffen — `geratu` + `-ekin`
+## Sich mit jemandem treffen – `geratu` + `-ekin`
 
 `Geratu` bedeutet „bleiben/sich treffen“, und in Kombination mit dem Soziativ `-ekin` (mit):
 
@@ -136,11 +136,11 @@ Für „ich habe X“ wird das Verb *ukan* (`dut, du, dugu, ...`) verwendet:
 
 Typische Sätze, um eine Zeit festzulegen:
 
-- **Zer ordutan geratuko gara?** — Um wie viel Uhr treffen wir uns?
-- **Bostetan ondo?** — Passt es um fünf?
-- **Sei eta erdietan geratuko gara.** — Wir treffen uns um halb sieben.
-- **Bederatziak aldera.** — Gegen neun.
-- **Hamabietan.** — Um zwölf.
+- **Zer ordutan geratuko gara?** – Um wie viel Uhr treffen wir uns?
+- **Bostetan ondo?** – Passt es um fünf?
+- **Sei eta erdietan geratuko gara.** – Wir treffen uns um halb sieben.
+- **Bederatziak aldera.** – Gegen neun.
+- **Hamabietan.** – Um zwölf.
 
 `Aldera` = „gegen“, „ungefähr um“. Sehr nützlich, wenn du dich nicht auf eine genaue Uhrzeit festlegen möchtest.
 
@@ -155,10 +155,10 @@ Typische Sätze, um eine Zeit festzulegen:
 
 ## Zeit haben / beschäftigt sein
 
-- **Libre nago.** — Ich habe Zeit.
-- **Ordu hori libre dut.** — Um diese Zeit habe ich frei.
-- **Lanpetuta nago.** — Ich bin beschäftigt.
-- **Gauza asko egin behar ditut.** — Ich habe viel zu tun.
+- **Libre nago.** – Ich habe Zeit.
+- **Ordu hori libre dut.** – Um diese Zeit habe ich frei.
+- **Lanpetuta nago.** – Ich bin beschäftigt.
+- **Gauza asko egin behar ditut.** – Ich habe viel zu tun.
 
 ## Mini-Dialog
 
@@ -176,8 +176,8 @@ Typische Sätze, um eine Zeit festzulegen:
 
 Wenn du etwas absagst, ist es üblich, den Grund mit dem Suffix **-(e)lako** (weil) anzugeben, das an das konjugierte Verb angehängt wird (*dut* → *dudalako*, *nago* → *nagoelako*):
 
-- *Ezin dut, lan egin behar duda**lako**.* — Ich kann nicht, **weil** ich arbeiten muss.
-- *Ezin dut, gaixorik nago**elako**.* — Ich kann nicht, **weil** ich krank bin.
-- *Ezin dut, amarekin egon behar duda**lako**.* — Ich kann nicht, **weil** ich bei meiner Mutter sein muss.
+- *Ezin dut, lan egin behar duda**lako**.* – Ich kann nicht, **weil** ich arbeiten muss.
+- *Ezin dut, gaixorik nago**elako**.* – Ich kann nicht, **weil** ich krank bin.
+- *Ezin dut, amarekin egon behar duda**lako**.* – Ich kann nicht, **weil** ich bei meiner Mutter sein muss.
 
 > **Kultureller Hinweis:** In *Euskaltegis* (Baskisch-Sprachschulen) und in formellen Kontexten wird *hitzordua* für konkrete Termine (Arzt, Friseur) verwendet. Unter Freunden ist es natürlicher, *geratu* + *-ekin* zu verwenden, ohne das Wort *hitzordua*, es sei denn, du möchtest betonen, dass es sich um etwas Formelles handelt.

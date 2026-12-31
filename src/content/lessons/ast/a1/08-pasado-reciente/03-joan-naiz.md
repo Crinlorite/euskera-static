@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (venir) ye intransitivu: lleva *izan*. "Ella" → *da*. Ensin -k nel suxetu. Resultáu: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Espertéme tarde = Berandu esnatu ___.
+  prompt: 'Espertéme tarde (güei) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (espertase) ye intransitivu: lleva izan; "yo" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Foron al cine = Zinera joan ___.
+  prompt: 'Foron al cine (güei) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" lleva izan; "ellos" → *dira*. Resultáu: *haiek zinera joan dira*.'

@@ -31,7 +31,7 @@ exercises:
   - Sobremesa
   - Prato principal
   answer: 2
-  explanation: '*Postrea* — sobremesa. A tradución é directa.'
+  explanation: '*Postrea* — sobremesa. Vén do castelán "postre".'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menú do día" = Eguneko ___'

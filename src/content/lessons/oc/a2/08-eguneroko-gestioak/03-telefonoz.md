@@ -12,22 +12,22 @@ covers:
 exercises:
 - id: ex-a2-ge3-mc1
   type: multiple-choice
-  prompt: 'Sòne eth telefòn, respones en basc:'
+  prompt: 'Sone eth telefon, respones en basc:'
   options:
   - Agur!
   - Bai, esan?
   - Ez dago inor
   - Barkatu, banoa
   answer: 1
-  explanation: '*Bai, esan?* ("òc, digatz?") ei era responsa classica en despenjar. *Agur* ei entà comiadar-se — mal començament 😄.'
+  explanation: '*Bai, esan?* ("òc, digatz?") ei era responsa classica en despenjar. *Agur* ei entà despedir-se — mal començament 😄.'
 - id: ex-a2-ge3-mc2
   type: multiple-choice
   prompt: '"Okerreko zenbakia da" signifique…'
   options:
-  - Ei un numèro secret
-  - Eth telefòn ei amortat
-  - S'a equivocat de numèro
-  - Era linha ei ocupada
+  - 'Ei un numèro secret'
+  - 'Eth telefon ei amortat'
+  - 'S''a equivocat de numèro'
+  - 'Era linha ei ocupada'
   answer: 2
   explanation: '*Okerra* = erronèu: okerreko zenbakia = numèro erronèu. Ocupat serie *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
@@ -48,34 +48,34 @@ exercises:
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
-  - eu: deitu
-    es: aperar
-  - eu: deia
-    es: era aperada
-  - eu: mezua
-    es: eth messatge
-  - eu: mezua utzi
-    es: deishar un messatge
-  - eu: mezua bidali
-    es: enviar un messatge
-  - eu: hartu
-    es: agafar (eth telefòn)
-  - eu: eseki
-    es: penjar
-  - eu: okerreko zenbakia
-    es: numèro erronèu
-  - eu: komunikatzen ari da
-    es: comunique
-  - eu: estaldurarik ez
-    es: sense cobertura
-  - eu: bateria gabe geratu naiz
-    es: m'è demorat sense bateria
-  - eu: gero deituko dizut
-    es: t'apèri dempús
-  - eu: nor da?
-    es: qui ei?
-  - eu: une batez
-    es: un moment
+  - eu: "deitu"
+    es: "aperar"
+  - eu: "deia"
+    es: "era aperada"
+  - eu: "mezua"
+    es: "eth messatge"
+  - eu: "mezua utzi"
+    es: "deishar un messatge"
+  - eu: "mezua bidali"
+    es: "enviar un messatge"
+  - eu: "hartu"
+    es: "gahar (eth telefon)"
+  - eu: "eseki"
+    es: "penjar"
+  - eu: "okerreko zenbakia"
+    es: "numèro erronèu"
+  - eu: "komunikatzen ari da"
+    es: "comunique"
+  - eu: "estaldurarik ez"
+    es: "sense cobertura"
+  - eu: "bateria gabe geratu naiz"
+    es: "m'è demorat sense bateria"
+  - eu: "gero deituko dizut"
+    es: "t'apèri dempús"
+  - eu: "nor da?"
+    es: "qui ei?"
+  - eu: "une batez"
+    es: "un moment"
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:

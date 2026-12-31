@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK la trecut: „el/ea i l-a (dat) (lui/ei)”. Trecut complet (fapt încheiat): „i-a dat” (în altă zi).'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Cum se spune „Ți-am spus-o”?
+  prompt: 'Cum se spune „Ți-am spus-o” (ieri)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = „eu ție ți-l/o (la trecut)”. *Esan nizun* = „ți-am spus-o”.'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Mi-a dat o carte = Liburu bat eman ___ .
+  prompt: 'Mi-a dat o carte (ieri) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = „el/ea mie mi-l/o (la trecut)”.'
@@ -92,7 +92,7 @@ Trecutul NOR-NORI-NORK urmează aceeași logică ca prezentul, dar cu mărci de 
 
 ## Cele mai utile forme pentru A2
 
-Tabelul la trecut, NOR singular ("îl/o"):
+Tabelul la trecut, NOR singular („îl/o”):
 
 | NORI ↓ / NORK → | nik | zuk | hark | guk | zuek | haiek |
 |---|---|---|---|---|---|---|

@@ -5,7 +5,7 @@ code: 01-osasuna-eta-gaixotasunak
 unit: 01-egoerak
 level: a2
 order: 1
-title: Osasuna eta gaixotasunak — Gesundheit und Beschwerden
+title: Osasuna eta gaixotasunak – Gesundheit und Beschwerden
 estimatedMinutes: 12
 covers:
 - a2-health-vocab
@@ -30,7 +30,7 @@ exercises:
   - 'Wie heißt du?'
   - 'Wie alt bist du?'
   answer: 0
-  explanation: '*Zer duzu?* ist die klassische Frage des Arztes zu Beginn der Sprechstunde — wörtlich „was hast du“.'
+  explanation: '*Zer duzu?* ist die klassische Frage des Arztes zu Beginn der Sprechstunde – wörtlich „was hast du“.'
 - id: ex-a2-eg1-fb1
   type: fill-in-blank
   prompt: Ich habe Kopfschmerzen = Buruko ___ daukat.
@@ -103,14 +103,14 @@ A2 öffnet dir die Tür, um darüber zu sprechen, wie du dich körperlich fühls
 
 Im Baskischen gibt es mehrere gebräuchliche Formen:
 
-- **Gaixorik nago.** — Ich bin krank. (punktueller Zustand, mit *egon*)
-- **Ez nago ondo.** — Mir geht es nicht gut.
-- **Min hartu dut.** — Ich habe mich verletzt.
-- **Gaixotu egin naiz.** — Ich bin krank geworden (intransitives Verb, *naiz*).
+- **Gaixorik nago.** – Ich bin krank. (punktueller Zustand, mit *egon*)
+- **Ez nago ondo.** – Mir geht es nicht gut.
+- **Min hartu dut.** – Ich habe mich verletzt.
+- **Gaixotu egin naiz.** – Ich bin krank geworden (intransitives Verb, *naiz*).
 
 > **Grammatischer Hinweis:** *gaixorik* trägt das Suffix -**(r)ik** (Zustand), genau wie *pozik* (zufrieden). Auch *nekatuta* und *triste* stehen mit *egon*, aber ohne dieses Suffix. Denk daran: Zustand = *egon*.
 
-## Symptome — Universalformel X **daukat**
+## Symptome – Universalformel X **daukat**
 
 Wie in A1 werden Symptome mit *eduki* (haben) gebildet:
 
@@ -140,7 +140,7 @@ Der **Schmerz** ist im Baskischen ein Substantiv (*mina*) und wird mit dem Körp
 
 Eine andere sehr gebräuchliche Form, besonders wenn etwas „genau jetzt“ wehtut:
 
-- *Buruak min ematen dit.* — Der Kopf tut mir weh.
+- *Buruak min ematen dit.* – Der Kopf tut mir weh.
 
 ## In der Arztpraxis
 

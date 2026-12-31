@@ -35,7 +35,7 @@ exercises:
   prompt: ساكن فدونوستيا = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: للسكنى كنستعملو لاحقة المكان `-(e)n` ("ف"). Donostia + -n = Donostian (الـ"a" اللخرة كتبقى).
+  explanation: 'للسكنى كنستعملو لاحقة المكان `-(e)n` ("ف"). Donostia + -n = Donostian (الـ "a" اللخرة كتبقى).'
 - id: ex-05-nz-mc2
   type: multiple-choice
   prompt: كيفاش تقول "فين ساكن؟"
@@ -45,7 +45,7 @@ exercises:
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" هي "فين"، و"bizi zara" هي "ساكن" — حرفياً: "فين ساكن؟"'
+  explanation: '"Non" هي "فين"، و"bizi zara" هي "ساكن" — حرفيا: "فين ساكن؟"'
 - id: ex-05-nz-fc
   type: flashcards
   cards:

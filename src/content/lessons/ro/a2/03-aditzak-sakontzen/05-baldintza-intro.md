@@ -115,11 +115,11 @@ Pentru ipoteze despre **viitorul probabil** sau prezent, limba bască folosește
 | *du* | el/ea îl/o are | **badu** (dacă îl/o are) |
 | *dute* | ei/ele îl/o au | **badute** (dacă îl/o au) |
 
-> **Atenție!** *Ba-* are și o utilizare afirmativă: *bai, badator* = "da, vine". Contextul este cel care îl clarifică: dacă propoziția are o a doua parte ("...atunci..."), este condițional.
+> **Atenție!** *Ba-* are și o utilizare afirmativă: *bai, badator* = „da, vine”. Contextul este cel care îl clarifică: dacă propoziția are o a doua parte („...atunci...”), este condițional.
 
 ## Tipul 2: condiția ireală — *banintz / banu*
 
-Pentru ipoteze ireale sau foarte puțin probabile ("dacă aș fi...", "dacă aș avea..."), limba bască folosește forme dedicate:
+Pentru ipoteze ireale sau foarte puțin probabile („dacă aș fi...”, „dacă aș avea...”), limba bască folosește forme dedicate:
 
 ### Forme ale lui *izan* la condiționalul ireal
 
@@ -146,9 +146,9 @@ Pentru ipoteze ireale sau foarte puțin probabile ("dacă aș fi...", "dacă aș
 
 ## Consecința: *-ko/-go + nuke / nintzateke*
 
-Forma "aș cumpăra / aș merge / aș fi" se formează cu **-ko/-go** (același marcaj ca la viitor) + auxiliar special:
+Forma „aș cumpăra / aș merge / aș fi” se formează cu **-ko/-go** (același marcaj ca la viitor) + auxiliar special:
 
-### Condițional NOR-NORK ("eu l-aș...")
+### Condițional NOR-NORK („eu l-aș...”)
 
 | Pronume | Forma | Română |
 |---|---|---|
@@ -158,7 +158,7 @@ Forma "aș cumpăra / aș merge / aș fi" se formează cu **-ko/-go** (același 
 | guk | **genuke** | noi l-am... |
 | haiek | **lukete** | ei l-ar... |
 
-### Condițional NOR ("eu aș...", intranzitiv)
+### Condițional NOR („eu aș...”, intranzitiv)
 
 | Pronume | Forma | Română |
 |---|---|---|
@@ -182,7 +182,7 @@ Forma "aș cumpăra / aș merge / aș fi" se formează cu **-ko/-go** (același 
 
 ## Comparația celor două tipuri
 
-| Tip | "dacă" | "atunci" |
+| Tip | „dacă” | „atunci” |
 |---|---|---|
 | Real (viitor probabil) | *ba-* + prezent: *baduzu, bada* | viitor: *-ko/-go + naiz/dut* (joango naiz, erosiko dut) |
 | Ireal (ipoteză) | *ba-* + condițional: *banu, balitz* | condițional: *-ko/-go + nuke/nintzateke* |

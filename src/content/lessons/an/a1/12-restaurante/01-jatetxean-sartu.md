@@ -34,12 +34,12 @@ exercises:
   explanation: '*Erreserba egin* — "fer una reserva". *Nahi dut* — "quiero".'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 'O cambrero pregunta: "A nombre de qui?" = "___ izenean?"'
+  prompt: 'O cambrero pregunta: "A nombre de quí?" = "___ izenean?"'
   answers:
   - Noren
   - noren
   - Zeinen
-  explanation: '*Noren?* — chenitivo interrogativo: "de qui?". *Noren izenean?* ye a formula estandar.'
+  explanation: '*Noren?* — chenitivo interrogativo: "de quí?". *Noren izenean?* ye a formula estándar.'
 - id: ex-jat1-fb2
   type: fill-in-blank
   prompt: '"Pa manyana por a nueit" = Bihar ___'
@@ -51,34 +51,34 @@ exercises:
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: restaurant
-  - eu: erretegia
-    es: parrilla, asador
-  - eu: sagardotegia
-    es: sidrería
-  - eu: pizzeria
-    es: pizzería
-  - eu: hanburgeseria
-    es: hamburguesería
-  - eu: elkartea
-    es: sociedat gastronomica
-  - eu: mahaia
-    es: mesa
-  - eu: zerbitzaria
-    es: cambrero, cambrera
-  - eu: bezeroa
-    es: client
-  - eu: erreserba
-    es: reserva
-  - eu: Mahai bat, mesedez
-    es: Una mesa, por favor
-  - eu: Lau lagunentzat
-    es: Pa cuatro personas
-  - eu: Noren izenean?
-    es: A nombre de qui?
-  - eu: Bihar gauerako
-    es: Pa manyana por a nueit
+  - eu: "jatetxea"
+    es: "restaurant"
+  - eu: "erretegia"
+    es: "parrilla, asador"
+  - eu: "sagardotegia"
+    es: "sidrería"
+  - eu: "pizzeria"
+    es: "pizzería"
+  - eu: "hanburgeseria"
+    es: "hamburguesería"
+  - eu: "elkartea"
+    es: "sociedat gastronomica"
+  - eu: "mahaia"
+    es: "mesa"
+  - eu: "zerbitzaria"
+    es: "cambrero, cambrera"
+  - eu: "bezeroa"
+    es: "client"
+  - eu: "erreserba"
+    es: "reserva"
+  - eu: "Mahai bat, mesedez"
+    es: "Una mesa, por favor"
+  - eu: "Lau lagunentzat"
+    es: "Pa cuatro personas"
+  - eu: "Noren izenean?"
+    es: "A nombre de quí?"
+  - eu: "Bihar gauerako"
+    es: "Pa manyana por a nueit"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:

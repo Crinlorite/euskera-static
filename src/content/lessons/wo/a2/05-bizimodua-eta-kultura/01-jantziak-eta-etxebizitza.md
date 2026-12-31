@@ -41,28 +41,50 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-    - { eu: "jantziak", es: "yére yi" }
-    - { eu: "oinetakoak", es: "dàll yi" }
-    - { eu: "osagarriak", es: "aksesoar yi" }
-    - { eu: "gerrikoa", es: "sentuur" }
-    - { eu: "eskularruak", es: "gant yi" }
-    - { eu: "lepokoa", es: "kolye / fulaar" }
-    - { eu: "bufanda", es: "fulaar" }
-    - { eu: "txapela", es: "beree" }
-    - { eu: "kapela", es: "mbaxana" }
-    - { eu: "neurria", es: "taay / natt" }
-    - { eu: "probatu", es: "natt yére" }
-    - { eu: "probagela", es: "kabin" }
-    - { eu: "etxebizitza", es: "logamaa" }
-    - { eu: "pisua", es: "apartamaa" }
-    - { eu: "alokairuan", es: "ci luwaas" }
-    - { eu: "salgai", es: "ci jaay" }
-    - { eu: "jabea", es: "boroom" }
-    - { eu: "maizterra", es: "lokateer" }
-    - { eu: "auzoa", es: "gox" }
-    - { eu: "lorategia", es: "jardin" }
-    - { eu: "terraza", es: "teras" }
-    - { eu: "garajea", es: "garaas" }
+  - eu: "jantziak"
+    es: "yére yi"
+  - eu: "oinetakoak"
+    es: "dàll yi"
+  - eu: "osagarriak"
+    es: "aksesoar yi"
+  - eu: "gerrikoa"
+    es: "sentuur"
+  - eu: "eskularruak"
+    es: "gant yi"
+  - eu: "lepokoa"
+    es: "kolye / fulaar"
+  - eu: "bufanda"
+    es: "fulaar"
+  - eu: "txapela"
+    es: "beree"
+  - eu: "kapela"
+    es: "mbaxana"
+  - eu: "neurria"
+    es: "taay / natt"
+  - eu: "probatu"
+    es: "natt yére"
+  - eu: "probagela"
+    es: "kabin"
+  - eu: "etxebizitza"
+    es: "logamaa"
+  - eu: "pisua"
+    es: "apartamaa"
+  - eu: "alokairuan"
+    es: "ci luwaas"
+  - eu: "salgai"
+    es: "ci jaay"
+  - eu: "jabea"
+    es: "boroom"
+  - eu: "maizterra"
+    es: "lokateer"
+  - eu: "auzoa"
+    es: "gox"
+  - eu: "lorategia"
+    es: "jardin"
+  - eu: "terraza"
+    es: "teraas"
+  - eu: "garajea"
+    es: "garaas"
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:

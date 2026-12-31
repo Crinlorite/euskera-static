@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-09-05-mc1
   type: multiple-choice
-  prompt: Pa preguntar "Cuantas habitacions tiene?" dices…
+  prompt: 'Pa preguntar "Cuántas habitacions tiene?" dices…'
   options:
   - Non dago etxea?
   - Zenbat gela ditu?
   - Norekin bizi zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Zenbat" = cuanto/s, "gela" = habitación, "ditu" = tiene (varios obchectos).'
+  explanation: '"Zenbat" = cuánto/s, "gela" = habitación, "ditu" = tiene (varios obchectos).'
 - id: ex-09-05-fb1
   type: fill-in-blank
   prompt: "A mía casa ye luminosa = Nire etxea ___ da."
@@ -42,53 +42,53 @@ exercises:
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
-  - eu: argitsua
-    es: luminoso/a
-  - eu: handia
-    es: grande
-  - eu: txikia
-    es: chicot/a
-  - eu: lasaia
-    es: tranquilo/a
-  - eu: berria
-    es: nuevo/a
-  - eu: zaharra
-    es: viello/a
+  - eu: "argitsua"
+    es: "luminoso/a"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "chicot/a"
+  - eu: "lasaia"
+    es: "tranquilo/a"
+  - eu: "berria"
+    es: "nuevo/a"
+  - eu: "zaharra"
+    es: "viello/a"
 - id: ex-09-05-fc
   type: flashcards
   cards:
-  - eu: Nolakoa da zure etxea?
-    es: Cómo ye a tuya casa?
-  - eu: argitsua
-    es: luminoso/a
-  - eu: iluna
-    es: escuro/a
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: chico/a
-  - eu: lasaia
-    es: tranquilo/a
-  - eu: zaratatsua
-    es: rudioso/a
-  - eu: berria
-    es: nuevo/a
-  - eu: zaharra
-    es: viello/a
-  - eu: erosoa
-    es: comodo/a
-  - eu: Non dago zure etxea?
-    es: An ye a tuya casa?
-  - eu: erdigunean
-    es: en o centro
-  - eu: auzo lasai batean
-    es: en un barrio tranquilo
-  - eu: hirugarren solairuan
-    es: en a tercera planta
-  - eu: Etxeak badu igogailurik?
-    es: A casa tiene ascensor?
-  - eu: Norekin bizi zara?
-    es: Con qui vives?
+  - eu: "Nolakoa da zure etxea?"
+    es: "Cómo ye a tuya casa?"
+  - eu: "argitsua"
+    es: "luminoso/a"
+  - eu: "iluna"
+    es: "escuro/a"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "chicot/a"
+  - eu: "lasaia"
+    es: "tranquilo/a"
+  - eu: "zaratatsua"
+    es: "rudioso/a"
+  - eu: "berria"
+    es: "nuevo/a"
+  - eu: "zaharra"
+    es: "viello/a"
+  - eu: "erosoa"
+    es: "comodo/a"
+  - eu: "Non dago zure etxea?"
+    es: "An ye a tuya casa?"
+  - eu: "erdigunean"
+    es: "en o centro"
+  - eu: "auzo lasai batean"
+    es: "en un barrio tranquilo"
+  - eu: "hirugarren solairuan"
+    es: "en a tercera planta"
+  - eu: "Etxeak badu igogailurik?"
+    es: "A casa tiene ascensor?"
+  - eu: "Norekin bizi zara?"
+    es: "Con quí vives?"
 ---
 
 Ista lección integra tot o d'o tema 9: as habitacions, os muebles, as fainas y con quí vives. L'obchectivo ye que puedas **describir a tuya casa** en frases sencillas, como si te fuesen preguntando en clase u en una conversa informal.

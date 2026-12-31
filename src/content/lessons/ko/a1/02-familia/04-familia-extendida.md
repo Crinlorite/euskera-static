@@ -13,24 +13,24 @@ exercises:
 - id: ex-fe-mp
   type: match-pairs
   pairs:
-  - eu: osaba
-    es: 삼촌
-  - eu: izeba
-    es: 이모/고모
-  - eu: lehengusu
-    es: 사촌 (남)
-  - eu: lehengusina
-    es: 사촌 (여)
-  - eu: iloba
-    es: 조카
+  - eu: "osaba"
+    es: "삼촌"
+  - eu: "izeba"
+    es: "이모/고모"
+  - eu: "lehengusu"
+    es: "사촌 (남자)"
+  - eu: "lehengusina"
+    es: "사촌 (여자)"
+  - eu: "iloba"
+    es: "조카"
 - id: ex-fe-mc1
   type: multiple-choice
   prompt: '"Lehengusu"는...'
   options:
-  - 사촌 (남)
-  - 형제
-  - 할아버지
-  - 장인/시아버지
+  - '사촌 (남자)'
+  - '형제'
+  - '할아버지'
+  - '장인/시아버지'
   answer: 0
   explanation: '"Lehengusu" = "사촌 (남자)"; "lehengusina"는 "사촌 (여자)"입니다. "시아버지/장인"은 "aitaginarreba"라고 합니다.'
 - id: ex-fe-fc

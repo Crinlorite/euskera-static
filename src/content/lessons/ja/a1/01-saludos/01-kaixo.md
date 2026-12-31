@@ -73,18 +73,18 @@ exercises:
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: こんにちは
-  - eu: Agur
-    es: さようなら
-  - eu: Egun on
-    es: おはようございます
-  - eu: Gabon
-    es: おやすみなさい
-  - eu: Gero arte
-    es: またね
-  - eu: Eskerrik asko
-    es: どうもありがとう
+  - eu: "Kaixo"
+    es: "こんにちは"
+  - eu: "Agur"
+    es: "さようなら"
+  - eu: "Egun on"
+    es: "おはようございます"
+  - eu: "Gabon"
+    es: "こんばんは／おやすみなさい"
+  - eu: "Gero arte"
+    es: "またね"
+  - eu: "Eskerrik asko"
+    es: "どうもありがとう"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'こんにちは（午後） = Arratsalde ___.'

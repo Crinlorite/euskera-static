@@ -40,7 +40,7 @@ exercises:
   - izango
   - izanda
   answer: 2
-  explanation: '*Izango ditut* = 我将有 (我将满...岁)。*Izan* → *izango* 是表示“是/有”的动词的将来时形式。'
+  explanation: '*Izango ditut* = 我将有 (我将满……岁)。*Izan* → *izango* 是表示“是/有”的动词的将来时形式。'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
   prompt: 我将买面包 = ogia ___ dut. (erosi)

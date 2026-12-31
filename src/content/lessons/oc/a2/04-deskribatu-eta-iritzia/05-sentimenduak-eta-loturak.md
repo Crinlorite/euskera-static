@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hala ere* = totun. Ei un connector adversatiu fòrça util.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
-  prompt: Sò nerviós per er examen = Azterketagatik urduri ___ .
+  prompt: 'Sò nerviós per examen = Azterketagatik urduri ___ .'
   answers:
   - nago
   - nabil
@@ -42,51 +42,51 @@ exercises:
 - id: ex-a2-de5-fc
   type: flashcards
   cards:
-  - eu: pozik
-    es: content/a
-  - eu: triste
-    es: triste
-  - eu: haserre
-    es: enrabiat/ada
-  - eu: urduri
-    es: nerviós/a
-  - eu: lasai
-    es: tranquil/a
-  - eu: aspertuta
-    es: enuerat/ada
-  - eu: nekatuta
-    es: lassat/ada
-  - eu: beldur naiz
-    es: è pòur
-  - eu: lotsatuta
-    es: vergonhós/a
-  - eu: maitemindurik
-    es: enamorat/ada
-  - eu: beraz
-    es: per tant
-  - eu: hala ere
-    es: totun
-  - eu: gainera
-    es: ath delà
-  - eu: azkenik
-    es: fin finau
-  - eu: alde batetik / bestetik
-    es: d'un costat / de l'aute
+  - eu: "pozik"
+    es: "content/a"
+  - eu: "triste"
+    es: "trist"
+  - eu: "haserre"
+    es: "enrabiat/ada"
+  - eu: "urduri"
+    es: "nerviós/a"
+  - eu: "lasai"
+    es: "tranquil/tranquilla"
+  - eu: "aspertuta"
+    es: "engüejat/ada"
+  - eu: "nekatuta"
+    es: "cansat/ada"
+  - eu: "beldur naiz"
+    es: "è pòur"
+  - eu: "lotsatuta"
+    es: "vergonhós/a"
+  - eu: "maitemindurik"
+    es: "enamorat/ada"
+  - eu: "beraz"
+    es: "per tant"
+  - eu: "hala ere"
+    es: "totun"
+  - eu: "gainera"
+    es: "ath delà"
+  - eu: "azkenik"
+    es: "fin finau"
+  - eu: "alde batetik / bestetik"
+    es: "d'un costat / de l'aute"
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:
-  - eu: Pozik nago
-    es: Sò content
-  - eu: Triste dago
-    es: Ei triste
-  - eu: Beldur naiz
-    es: È pòur
-  - eu: Haserre dago
-    es: Ei enrabiat
-  - eu: Lotsa ematen dit
-    es: Me da vergonha
-  - eu: Urduri jartzen naiz
-    es: Me meti nerviós
+  - eu: "Pozik nago"
+    es: "Sò content"
+  - eu: "Triste dago"
+    es: "Ei trist"
+  - eu: "Beldur naiz"
+    es: "È pòur"
+  - eu: "Haserre dago"
+    es: "Ei enrabiat"
+  - eu: "Lotsa ematen dit"
+    es: "Me da vergonha"
+  - eu: "Urduri jartzen naiz"
+    es: "Me meti nerviós"
 ---
 
 Aguesta leçon intègre dus blòcs A2 fòrça productius:

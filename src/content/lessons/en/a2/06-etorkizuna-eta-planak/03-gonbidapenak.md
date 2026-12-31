@@ -5,7 +5,7 @@ code: 03-gonbidapenak
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 3
-title: Gonbidapenak — Inviting, Meeting Up, and Responding
+title: 'Gonbidapenak — inviting, meeting up, and responding'
 estimatedMinutes: 13
 covers:
 - a2-invitations

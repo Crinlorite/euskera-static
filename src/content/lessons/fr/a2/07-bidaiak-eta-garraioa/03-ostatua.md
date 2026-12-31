@@ -19,10 +19,10 @@ exercises:
   - Deux chambres simples
   - Une table pour deux avec petit-déjeuner
   answer: 1
-  explanation: '*Gela bikoitza* = chambre double ; *gosaria barne* = petit-déjeuner inclus. *Nahi nuke* = je voudrais (la forme polie que vous connaissez déjà).'
+  explanation: '*Gela bikoitza* = chambre double ; *gosaria barne* = petit-déjeuner inclus. *Nahi nuke* = je voudrais (la forme polie que tu connais déjà).'
 - id: ex-a2-bi3-mc2
   type: multiple-choice
-  prompt: Où récupérez-vous la clé en arrivant à l'hôtel ?
+  prompt: 'Où récupères-tu la clé en arrivant à l''hôtel ?'
   options:
   - Igerilekuan
   - Sukaldean

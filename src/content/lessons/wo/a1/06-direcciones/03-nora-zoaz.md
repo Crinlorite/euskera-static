@@ -67,40 +67,40 @@ exercises:
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: Jëm fan?
-  - eu: Nora zoaz?
-    es: Fan ngay dem?
-  - eu: Nora doa?
-    es: Fan la dem?
-  - eu: etxera
-    es: jëm kër
-  - eu: eskolara
-    es: jëm ekol
-  - eu: euskaltegira
-    es: jëm euskaltegi
-  - eu: tabernara
-    es: jëm bar
-  - eu: lanera
-    es: jëm liggéey
-  - eu: hondartzara
-    es: jëm tefes
-  - eu: mendira
-    es: jëm tund
-  - eu: Bilbora
-    es: jëm Bilbao
-  - eu: Iruñera
-    es: jëm Pamplona
-  - eu: Madrilera
-    es: jëm Madrid
-  - eu: Zertara?
-    es: Ngir lan?
-  - eu: erostera
-    es: ngir jënd
-  - eu: bazkaltzera
-    es: ngir lekk
-  - eu: ikastera
-    es: ngir jàng
+  - eu: "Nora?"
+    es: "Jëm fan?"
+  - eu: "Nora zoaz?"
+    es: "Fan ngay dem?"
+  - eu: "Nora doa?"
+    es: "Fan lay dem?"
+  - eu: "etxera"
+    es: "jëm kër"
+  - eu: "eskolara"
+    es: "jëm ekol"
+  - eu: "euskaltegira"
+    es: "jëm euskaltegi"
+  - eu: "tabernara"
+    es: "jëm bar"
+  - eu: "lanera"
+    es: "jëm liggéey"
+  - eu: "hondartzara"
+    es: "jëm tefes"
+  - eu: "mendira"
+    es: "jëm tund"
+  - eu: "Bilbora"
+    es: "jëm Bilbao"
+  - eu: "Iruñera"
+    es: "jëm Pamplona"
+  - eu: "Madrilera"
+    es: "jëm Madrid"
+  - eu: "Zertara?"
+    es: "Ngir lan?"
+  - eu: "erostera"
+    es: "ngir jënd"
+  - eu: "bazkaltzera"
+    es: "ngir lekk"
+  - eu: "ikastera"
+    es: "ngir jàng"
 - id: ex-nz-mp
   type: match-pairs
   pairs:

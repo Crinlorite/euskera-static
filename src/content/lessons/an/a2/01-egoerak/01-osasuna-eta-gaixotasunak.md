@@ -40,61 +40,61 @@ exercises:
 - id: ex-a2-eg1-fc
   type: flashcards
   cards:
-  - eu: osasuna
-    es: a salut
-  - eu: gaixotasuna
-    es: a malautía
-  - eu: gaixorik
-    es: malauto/a
-  - eu: sukarra
-    es: calentura
-  - eu: eztula
-    es: tos
-  - eu: doministikua
-    es: estornudo
-  - eu: marranta
-    es: ronquera / catarro
-  - eu: katarroa
-    es: catarro
-  - eu: gripea
-    es: a gripe
-  - eu: buruko mina
-    es: dolor de cabeza
-  - eu: eztarriko mina
-    es: dolor de garganchón
-  - eu: sabeleko mina
-    es: dolor de tripa
-  - eu: hortzeko mina
-    es: dolor de muelas
-  - eu: bizkarreko mina
-    es: dolor d'espalda
-  - eu: zauria
-    es: a ferida
-  - eu: hanka apurtu
-    es: crebar-se a garra
-  - eu: errezeta
-    es: a receta
-  - eu: sendagaia / botika
-    es: o medicamento
-  - eu: pilula
-    es: pastilla
-  - eu: txertoa
-    es: a vacuna
+  - eu: "osasuna"
+    es: "a salut"
+  - eu: "gaixotasuna"
+    es: "a malautía"
+  - eu: "gaixorik"
+    es: "malauto/a"
+  - eu: "sukarra"
+    es: "calentura"
+  - eu: "eztula"
+    es: "tos"
+  - eu: "doministikua"
+    es: "estarnuto"
+  - eu: "marranta"
+    es: "ronquera / catarro"
+  - eu: "katarroa"
+    es: "catarro"
+  - eu: "gripea"
+    es: "a gripe"
+  - eu: "buruko mina"
+    es: "dolor de cabeza"
+  - eu: "eztarriko mina"
+    es: "dolor de garganchón"
+  - eu: "sabeleko mina"
+    es: "dolor de tripa"
+  - eu: "hortzeko mina"
+    es: "dolor de muelas"
+  - eu: "bizkarreko mina"
+    es: "dolor d'espalda"
+  - eu: "zauria"
+    es: "a ferida"
+  - eu: "hanka apurtu"
+    es: "crebar-se a garra"
+  - eu: "errezeta"
+    es: "a receta"
+  - eu: "sendagaia / botika"
+    es: "o medicamento"
+  - eu: "pilula"
+    es: "pastilla"
+  - eu: "txertoa"
+    es: "a vacuna"
 - id: ex-a2-eg1-mp
   type: match-pairs
   pairs:
-  - eu: ospitalea
-    es: l'hespital
-  - eu: anbulatorioa
-    es: o centro de salut
-  - eu: medikua
-    es: medico/a
-  - eu: erizaina
-    es: infermero/a
-  - eu: botikaria
-    es: farmaceutico/a
-  - eu: botika / farmazia
-    es: a farmacia
+  - eu: "ospitalea"
+    es: "l'hespital"
+  - eu: "anbulatorioa"
+    es: "o centro de salut"
+  - eu: "medikua"
+    es: "medico/a"
+  - eu: "erizaina"
+    es: "enfermero/a"
+  - eu: "botikaria"
+    es: "farmaceutico/a"
+  - eu: "botika / farmazia"
+    es: "a farmacia"
 ---
 
 O ran A2 t'ubre a puerta a charrar de cómo te sientes fisicament: cuan yes malo, qué te fa mal y qué t'ha mandau o medico. A estructura basica que ya conoixes de l'A1 (*mina daukat*) s'amplía con vocabulario especifico, profesionals sanitarios y dialogos de consulta.

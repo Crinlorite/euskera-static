@@ -14,15 +14,15 @@ exercises:
   type: multiple-choice
   prompt: '"Nirekin afaldu nahi duzu?" ab anam la ngir…'
   options:
-  - Laaj ngànt
-  - Bañ plaa
-  - Jox jërejëf
-  - Woo kenn
+  - 'Laaj ngànt'
+  - 'Bañ plaan'
+  - 'Jox jërejëf'
+  - 'Woo kenn'
   answer: 3
   explanation: '*Nahi duzu…?* (bëgg nga…?) + jëf mooy woo bi gën a jub: bëgg nga reer ak man?'
 - id: ex-a2-et3-mc2
   type: multiple-choice
-  prompt: Ban ci tontu yii moo nangu plaa bi?
+  prompt: 'Ban ci tontu yii moo nangu plaan bi?'
   options:
   - Ezin dut, beste plan bat daukat
   - Ondo iruditzen zait!
@@ -32,17 +32,17 @@ exercises:
   explanation: '*Ondo iruditzen zait* = baax na ma. Yeneen yi dañuy bañ walla xaar: mënuma / beneen bés / neexuma dara.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Lutax ñu dul dem tund?" (di jox plaa) = …'
+  prompt: '"Lutax nu dul dem tund?" (di jox plaan) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
   - Nora joango gara?
   - Noiz etorriko zara menditik?
   answer: 0
-  explanation: '*Zergatik ez…?* + jëf ci prezan mooy jox plaa bu ñàkkar, ni ci wolof. Yeneen yi dañuy laaj pase, bérab, walla dellu.'
+  explanation: '*Zergatik ez…?* + jëf ci prezan mooy jox plaan bu ñàkkar, ni ci wolof. Yeneen yi dañuy laaj pase, barab, walla dellu.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
-  prompt: Ñu dajee ci juróom-benni waxtu? = seietan ___ gara?
+  prompt: 'Nu dajee ci juróom-benni waxtu? = seietan ___ gara?'
   answers:
   - geratuko
   - geldituko
@@ -50,59 +50,59 @@ exercises:
   - bilduko
   - batuko
   - juntatuko
-  explanation: '*Geratu* (walla *gelditu*) = dajee. Ci futir: ñu dajee ci juróom-benni waxtu? Ñaar yi baax nañu.'
+  explanation: '*Geratu* (walla *gelditu*) = dëppoo ngir dajee. Ci futir: nu dajee ci juróom-benni waxtu? Ñaar yi baax nañu.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank
-  prompt: Mënuma, am naa beneen plaa = ezin ___, beste plan bat daukat.
+  prompt: 'Mënuma, am naa beneen plaan = ezin ___, beste plan bat daukat.'
   answers:
   - dut
   explanation: '*Ezin dut* = mënuma. Kàddu bu yaru bu mat: *ezin dut, sentitzen dut* + ngànt (bu nga bëgg baax 😄).'
 - id: ex-a2-et3-fc
   type: flashcards
   cards:
-  - eu: nahi duzu…?
-    es: bëgg nga…?
-  - eu: zergatik ez…?
-    es: lutax ñu dul…?
-  - eu: geratuko gara?
-    es: ñu dajee?
-  - eu: ondo iruditzen zait
-    es: baax na ma
-  - eu: primeran!
-    es: baax na lool!
-  - eu: ados
-    es: baax na
-  - eu: ezin dut
-    es: mënuma
-  - eu: sentitzen dut
-    es: baal ma
-  - eu: beste plan bat daukat
-    es: am naa beneen plaa
-  - eu: beste egun batean
-    es: beneen bés
-  - eu: non geratuko gara?
-    es: fan la ñuy dajee?
-  - eu: zure zain egongo naiz
-    es: dinaa la xaar
-  - eu: gonbidatzen zaitut
-    es: maa lay woo
-  - eu: nire kontu
-    es: man maa koy fey
+  - eu: "nahi duzu…?"
+    es: "bëgg nga…?"
+  - eu: "zergatik ez…?"
+    es: "lutax nu dul…?"
+  - eu: "geratuko gara?"
+    es: "nu dajee?"
+  - eu: "ondo iruditzen zait"
+    es: "baax na ma"
+  - eu: "primeran!"
+    es: "baax na lool!"
+  - eu: "ados"
+    es: "baax na"
+  - eu: "ezin dut"
+    es: "mënuma"
+  - eu: "sentitzen dut"
+    es: "baal ma"
+  - eu: "beste plan bat daukat"
+    es: "am naa beneen plaan"
+  - eu: "beste egun batean"
+    es: "beneen bés"
+  - eu: "non geratuko gara?"
+    es: "fan lanuy dajee?"
+  - eu: "zure zain egongo naiz"
+    es: "dinaa la xaar"
+  - eu: "gonbidatzen zaitut"
+    es: "maa lay woo"
+  - eu: "nire kontu"
+    es: "man maa koy fey"
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:
-  - eu: Nahi duzu etorri?
-    es: Bëgg nga ñëw?
-  - eu: Ondo iruditzen zait
-    es: Baax na ma
-  - eu: Ezin dut, lana daukat
-    es: Mënuma, am naa liggéey
-  - eu: Non geratuko gara?
-    es: Fan la ñuy dajee?
-  - eu: Plaza Nagusian, zortzietan
-    es: Ci pénc bu mag, ci juróom-ñetti waxtu
-  - eu: Nire kontu afaria
-    es: Man maa koy fey reer bi
+  - eu: "Nahi duzu etorri?"
+    es: "Bëgg nga ñëw?"
+  - eu: "Ondo iruditzen zait"
+    es: "Baax na ma"
+  - eu: "Ezin dut, lana daukat"
+    es: "Mënuma, am naa liggéey"
+  - eu: "Non geratuko gara?"
+    es: "Fan lanuy dajee?"
+  - eu: "Plaza Nagusian, zortzietan"
+    es: "Ci pénc bu mag, ci juróom-ñetti waxtu"
+  - eu: "Nire kontu afaria"
+    es: "Man maa koy fey reer bi"
 ---
 
 Xam futir baax na, waaye dund bu nit soxla lu gën a dëgg: **woo, jox plaan, dajee, tontu** — waaw, déedéet, beneen bés. Njàng bii doole bu waxtaan la.

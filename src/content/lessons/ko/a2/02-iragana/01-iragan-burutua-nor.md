@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: 어제 집에 있었어요
-  - eu: Joan den astean Donostian
-    es: 지난주 산세바스티안에서
-  - eu: Ikasleak ginen
-    es: 우리는 학생이었다
-  - eu: Bart pozik nengoen
-    es: 어젯밤 기분이 좋았어요
-  - eu: Zergatik zineten han?
-    es: 왜 거기에 있었니?
-  - eu: Duela urtebete
-    es: 1년 전
+  - eu: "Atzo etxean nintzen"
+    es: "어제 집에 있었어요"
+  - eu: "Joan den astean Donostian"
+    es: "지난주 도노스티아에서"
+  - eu: "Ikasleak ginen"
+    es: "우리는 학생이었다"
+  - eu: "Bart pozik nengoen"
+    es: "어젯밤 기분이 좋았어요"
+  - eu: "Zergatik zineten han?"
+    es: "왜 거기에 있었니?"
+  - eu: "Duela urtebete"
+    es: "1년 전"
 ---
 
 A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니다. A2에서는 결정적인 단계인 **완료 과거**(*iragan burutua*)를 배웁니다. 이것은 종결되었거나 시간상으로 먼 사건을 서술할 때 사용하는 "~였다 / ~에 있었다 / 했다 / 말했다"와 같은 의미입니다.

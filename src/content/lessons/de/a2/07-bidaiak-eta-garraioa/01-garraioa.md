@@ -5,14 +5,14 @@ code: 01-garraioa
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 1
-title: Garraioa — sich in der Welt bewegen
+title: Garraioa – sich in der Welt bewegen
 estimatedMinutes: 12
 covers:
 - a2-transport-vocab
 exercises:
 - id: ex-a2-bi1-mc1
   type: multiple-choice
-  prompt: '"Trena galdu dut" bedeutet …'
+  prompt: '„Trena galdu dut“ bedeutet …'
   options:
   - Ich habe den Zug gekauft
   - Ich habe den Zug verpasst
@@ -97,7 +97,7 @@ Die Reise-Einheit beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, u
 | Das Schiff | *itsasontzia* | *itsasontziz* |
 | Das Auto | *autoa* (umgangssprachlich: *kotxea*) | *autoz* |
 | Das Fahrrad | *bizikleta* | *bizikletaz* |
-| Zu Fuß | — | *oinez* |
+| Zu Fuß | – | *oinez* |
 
 ## Die Orte
 
@@ -111,17 +111,17 @@ Die Reise-Einheit beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, u
 
 ## Die Verben des Reisens
 
-> *Trena **hartu** dut.* — Ich habe den Zug genommen.
+> *Trena **hartu** dut.* – Ich habe den Zug genommen.
 >
-> *Autobusa **galdu** dugu!* — Wir haben den Bus verpasst!
+> *Autobusa **galdu** dugu!* – Wir haben den Bus verpasst!
 >
-> *Hegazkina berandu **atera da**.* — Das Flugzeug ist verspätet abgeflogen.
+> *Hegazkina berandu **atera da**.* – Das Flugzeug ist verspätet abgeflogen.
 >
-> *Trena Gasteizen **gelditzen da**.* — Der Zug hält in Gasteiz.
+> *Trena Gasteizen **gelditzen da**.* – Der Zug hält in Gasteiz.
 >
-> *Bidaiariak trenera **igo dira**.* — Die Fahrgäste sind in den Zug eingestiegen.
+> *Bidaiariak trenera **igo dira**.* – Die Fahrgäste sind in den Zug eingestiegen.
 >
-> *Donostian **jaitsiko gara**.* — Wir werden in Donostia aussteigen.
+> *Donostian **jaitsiko gara**.* – Wir werden in Donostia aussteigen.
 
 *Igo* (einsteigen) und *jaitsi* (aussteigen) sind das Schlüsselpaar: *trenera igo* (in den Zug einsteigen), *trenetik jaitsi* (aus dem Zug aussteigen). Achte auf die Fälle: **-ra**, um IN etwas einzusteigen, **-tik**, um AUS etwas auszusteigen.
 

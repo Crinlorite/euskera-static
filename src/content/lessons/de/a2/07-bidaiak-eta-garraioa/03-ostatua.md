@@ -5,14 +5,14 @@ code: 03-ostatua
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 3
-title: Ostatua — Hotel, Reservierung und Aufenthalt
+title: Ostatua – Hotel, Reservierung und Aufenthalt
 estimatedMinutes: 12
 covers:
 - a2-accommodation
 exercises:
 - id: ex-a2-bi3-mc1
   type: multiple-choice
-  prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" ist die Bitte um…'
+  prompt: '„Gela bikoitz bat nahi nuke, gosaria barne“ ist die Bitte um…'
   options:
   - Ein Einzelzimmer ohne Frühstück
   - Ein Doppelzimmer mit Frühstück inbegriffen
@@ -42,7 +42,7 @@ exercises:
   - gela
   - logela
   - ganbera
-  explanation: '*Gela* = das Zimmer. *Utzi behar da* = man muss es verlassen — der übliche Check-out.'
+  explanation: '*Gela* = das Zimmer. *Utzi behar da* = man muss es verlassen – der übliche Check-out.'
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
@@ -91,7 +91,7 @@ exercises:
     es: Das WLAN ist kostenlos
 ---
 
-Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel bis zum Landhaus (*landetxea* — sehr typisch für das Baskenland) behandelt diese Lektion die Reservierung, den Check-in und Fragen während des Aufenthalts.
+Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel bis zum Landhaus (*landetxea* – sehr typisch für das Baskenland) behandelt diese Lektion die Reservierung, den Check-in und Fragen während des Aufenthalts.
 
 ## Wo man schlafen kann
 
@@ -105,13 +105,13 @@ Du weißt schon, wie man ankommt; jetzt ist es Zeit zu **schlafen**. Vom Hotel b
 
 ## Die Reservierung
 
-> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* — Hallo, ich möchte eine Reservierung für das nächste Wochenende machen.
+> *Kaixo, **erreserba bat egin nahi nuke** datorren asteburu**rako**.* – Hallo, ich möchte eine Reservierung für das nächste Wochenende machen.
 >
-> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* — Ein Doppelzimmer, für zwei Nächte, bitte.
+> ***Gela bikoitz bat**, bi gau**tarako**, mesedez.* – Ein Doppelzimmer, für zwei Nächte, bitte.
 >
-> ***Gosaria barne** da?* — Ist das Frühstück inbegriffen?
+> ***Gosaria barne** da?* – Ist das Frühstück inbegriffen?
 >
-> ***Zenbat da gaua**?* — Wie viel kostet eine Nacht?
+> ***Zenbat da gaua**?* – Wie viel kostet eine Nacht?
 
 Der grammatikalische Teil dieser Lektion ist der **Destinativ -rako / -(e)tarako** (für): *gau baterako* (für eine Nacht), *astebururako* (fürs Wochenende). Du hast ihn in A1 mit *norentzat* (für wen) kennengelernt; dies ist die Variante für Zeitangaben und Dinge.
 

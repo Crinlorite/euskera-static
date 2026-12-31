@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-laf-mc1
   type: multiple-choice
-  prompt: ¿Cómo li proposas a un amigo "quiers venir a cenar?"
+  prompt: '¿Cómo le proposas a un amigo "quiers venir a cenar?"'
   options:
   - 'Etorri nahi duzu afaltzera?'
   - 'Etorri zara bazkaltzera?'

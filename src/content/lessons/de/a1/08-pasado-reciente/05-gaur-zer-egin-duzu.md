@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Erzähle von deinem heutigen Tag (Zusammenfassende Lektion)
+title: 'Erzähle von deinem heutigen Tag (zusammenfassende Lektion)'
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -23,7 +23,7 @@ exercises:
   - Atzo goizean berandu esnatu naiz
   - Bihar goizean berandu esnatzen naiz
   answer: 1
-  explanation: '"Esnatu" ist intransitiv (steht mit izan); "ich" → naiz. "Heute Morgen" → gaur goizean.'
+  explanation: '„Esnatu“ ist intransitiv (steht mit izan); „ich“ → naiz. „Heute Morgen“ → gaur goizean.'
 - id: ex-05-gze-mc2
   type: multiple-choice
   prompt: Warum trägt „Mikelek“ im Satz „Mikelek egunkaria irakurri du“ die Endung -k?
@@ -36,15 +36,15 @@ exercises:
   explanation: 'Im Baskischen trägt das Subjekt transitiver Verben die Markierung NORK (-k): Mikel**ek** hat die Zeitung gelesen.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Ich habe Toasts und Kaffee gefrühstückt = Tostadak eta kafea ___ ___ (ergänze: Partizip + Hilfsverb für „ich“)."
+  prompt: 'Ich habe Toasts und Kaffee gefrühstückt (heute) = Tostadak eta kafea ___ ___ (ergänze: Partizip + Hilfsverb für „ich“).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Um auszudrücken, dass man „mehrere Dinge isst/trinkt“, verwendet man *ditut* (Plural-Hilfsverb von ukan): *hartu ditut*. Es geht auch *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Ich bin zu Fuß zum Euskaltegi gegangen = Euskaltegira oinez ___ ___ (ergänze: Partizip + Hilfsverb).'
+  prompt: 'Ich bin zu Fuß zum Euskaltegi gegangen (heute) = Euskaltegira oinez ___ ___ (ergänze: Partizip + Hilfsverb).'
   answers:
   - joan naiz
-  explanation: '"Joan" intransitiv + "naiz" für die 1. Person = "joan naiz".'
+  explanation: '„Joan“ intransitiv + „naiz“ für die 1. Person = „joan naiz“.'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
@@ -138,10 +138,10 @@ Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim 
 
 Das ist entscheidend: Die beiden Systeme existieren nebeneinander und werden oft im selben Gespräch gemischt.
 
-> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* — Jeden Tag wache ich um sieben auf, aber heute bin ich um halb acht aufgewacht.
+> *Egunero zazpietan esnatzen naiz, baina gaur zazpi eta erdietan esnatu naiz.* – Jeden Tag wache ich um sieben auf, aber heute bin ich um halb acht aufgewacht.
 >
-> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* — Normalerweise trinke ich Kaffee, aber heute habe ich Tee getrunken.
+> *Normalean kafea hartzen dut, baina gaur tea hartu dut.* – Normalerweise trinke ich Kaffee, aber heute habe ich Tee getrunken.
 
 Sicher zwischen beiden wechseln zu können, ist die Grundlage für das Niveau A1: Wenn du beide Formen und beide Hilfsverben beherrschst, hast du bereits das Rückgrat des alltäglichen mündlichen Baskisch.
 
-> **Zum Abschluss:** Der beste Weg, all dies zu verinnerlichen, ist, *eine Woche lang jeden Abend vor dem Schlafengehen deinen Tag laut zu erzählen*. Wenn dir ein Wort fehlt, schlage es nach — aber die mentale Übung, alles ins Baskische zu übersetzen, ist das, was das NOR/NOR-NORK-System automatisiert. Aurrera!
+> **Zum Abschluss:** Der beste Weg, all dies zu verinnerlichen, ist, *eine Woche lang jeden Abend vor dem Schlafengehen deinen Tag laut zu erzählen*. Wenn dir ein Wort fehlt, schlage es nach – aber die mentale Übung, alles ins Baskische zu übersetzen, ist das, was das NOR/NOR-NORK-System automatisiert. Aurrera!

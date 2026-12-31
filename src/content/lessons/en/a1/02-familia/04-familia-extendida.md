@@ -13,26 +13,26 @@ exercises:
 - id: ex-fe-mp
   type: match-pairs
   pairs:
-  - eu: osaba
-    es: uncle
-  - eu: izeba
-    es: aunt
-  - eu: lehengusu
-    es: cousin (male)
-  - eu: lehengusina
-    es: cousin (female)
-  - eu: iloba
-    es: nephew/niece
+  - eu: "osaba"
+    es: "uncle"
+  - eu: "izeba"
+    es: "aunt"
+  - eu: "lehengusu"
+    es: "male cousin"
+  - eu: "lehengusina"
+    es: "female cousin"
+  - eu: "iloba"
+    es: "nephew/niece"
 - id: ex-fe-mc1
   type: multiple-choice
   prompt: '"Lehengusu" is...'
   options:
-  - cousin (male)
-  - brother
-  - grandfather
-  - father-in-law
+  - 'male cousin'
+  - 'brother'
+  - 'grandfather'
+  - 'father-in-law'
   answer: 0
-  explanation: '"Lehengusu" = "cousin (male)"; a female cousin is "lehengusina". "Father-in-law" is "aitaginarreba".'
+  explanation: '"Lehengusu" = "male cousin"; a female cousin is "lehengusina". "Father-in-law" is "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:

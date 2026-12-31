@@ -40,19 +40,32 @@ exercises:
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:
-    - { eu: "hitzordua eskatu", es: "demandar cita" }
-    - { eu: "hartu", es: "prener / pillar" }
-    - { eu: "orduero", es: "cada hora" }
-    - { eu: "zortzi orduan behin", es: "cada ueito horas" }
-    - { eu: "egunero", es: "cada día" }
-    - { eu: "jan baino lehen", es: "antes de minchar" }
-    - { eu: "jan ondoren", es: "dimpués de minchar" }
-    - { eu: "hobeto", es: "millor (adv.)" }
-    - { eu: "okerrago", es: "pior (adv.)" }
-    - { eu: "berdin", es: "igual" }
-    - { eu: "errezeta", es: "receta" }
-    - { eu: "baja", es: "a baixa" }
-    - { eu: "kontsulta", es: "a consulta" }
+  - eu: "hitzordua eskatu"
+    es: "demandar cita"
+  - eu: "hartu"
+    es: "prener / pillar"
+  - eu: "orduero"
+    es: "cada hora"
+  - eu: "zortzi orduan behin"
+    es: "cada ueito horas"
+  - eu: "egunero"
+    es: "cada día"
+  - eu: "jan baino lehen"
+    es: "antis de minchar"
+  - eu: "jan ondoren"
+    es: "dimpués de minchar"
+  - eu: "hobeto"
+    es: "millor (adv.)"
+  - eu: "okerrago"
+    es: "pior (adv.)"
+  - eu: "berdin"
+    es: "igual"
+  - eu: "errezeta"
+    es: "receta"
+  - eu: "baja"
+    es: "a baixa"
+  - eu: "kontsulta"
+    es: "a consulta"
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:

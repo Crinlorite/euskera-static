@@ -49,25 +49,44 @@ exercises:
 - id: ex-edj-fc
   type: flashcards
   cards:
-    - { eu: "kafea", es: "커피" }
-    - { eu: "kafe hutsa", es: "블랙 커피" }
-    - { eu: "kafesnea", es: "카페라테" }
-    - { eu: "kafe ebakia", es: "코르타도 커피" }
-    - { eu: "kafe deskafeinatua", es: "디카페인 커피" }
-    - { eu: "infusioa", es: "허브차 (침출차 등)" }
-    - { eu: "tea", es: "차 (홍차, 녹차 등)" }
-    - { eu: "ura", es: "물" }
-    - { eu: "esnea", es: "우유" }
-    - { eu: "zukua", es: "주스" }
-    - { eu: "ardo beltza", es: "레드 와인" }
-    - { eu: "ardo zuria", es: "화이트 와인" }
-    - { eu: "garagardoa", es: "맥주" }
-    - { eu: "zuritoa", es: "작은 맥주 (작은 잔)" }
-    - { eu: "sagardoa", es: "사과주" }
-    - { eu: "ogia", es: "빵" }
-    - { eu: "gazta", es: "치즈" }
-    - { eu: "urdaiazpikoa", es: "하몽" }
-    - { eu: "tortilla", es: "토르티야" }
+  - eu: "kafea"
+    es: "커피"
+  - eu: "kafe hutsa"
+    es: "블랙 커피"
+  - eu: "kafesnea"
+    es: "카페라테"
+  - eu: "kafe ebakia"
+    es: "코르타도 커피"
+  - eu: "kafe deskafeinatua"
+    es: "디카페인 커피"
+  - eu: "infusioa"
+    es: "허브차 (침출차 등)"
+  - eu: "tea"
+    es: "차 (홍차, 녹차 등)"
+  - eu: "ura"
+    es: "물"
+  - eu: "esnea"
+    es: "우유"
+  - eu: "zukua"
+    es: "주스"
+  - eu: "ardo beltza"
+    es: "레드 와인"
+  - eu: "ardo zuria"
+    es: "화이트 와인"
+  - eu: "garagardoa"
+    es: "맥주"
+  - eu: "zuritoa"
+    es: "작은 맥주 (작은 잔)"
+  - eu: "sagardoa"
+    es: "사과주"
+  - eu: "ogia"
+    es: "빵"
+  - eu: "gazta"
+    es: "치즈"
+  - eu: "urdaiazpikoa"
+    es: "하몬"
+  - eu: "tortilla"
+    es: "토르티야"
 - id: ex-edj-mp
   type: match-pairs
   pairs:

@@ -117,7 +117,7 @@ Um auf Baskisch nach Preisen zu fragen und zu verstehen, was man dir beim Bezahl
 | *Zenbat dira denera?* | Wie viel macht das zusammen? |
 | *Paga daiteke?* | Kann man zahlen? |
 
-> **Zenbat** bedeutet „wie viel / wie viele“ — das hast du schon bei *Zenbat urte dituzu?* („Wie alt bist du?“) gesehen. **Balio du** = „wert sein / kosten“.
+> **Zenbat** bedeutet „wie viel / wie viele“ – das hast du schon bei *Zenbat urte dituzu?* („Wie alt bist du?“) gesehen. **Balio du** = „wert sein / kosten“.
 
 ## Zahlen bis 20 (Wiederholung)
 
@@ -172,17 +172,17 @@ Hier kommt die Überraschung im Baskischen. Die Zehner werden **in 20er-Gruppen*
 
 Wenn du mehr als einen Artikel bestellst, denk daran, **ditut** oder **ditugu** statt *dut*/*dugu* zu verwenden:
 
-- *Bi kafe hartuko ditut.* — Ich nehme zwei Kaffee.
-- *Hiru ogitarteko hartuko ditugu.* — Wir nehmen drei belegte Brote.
+- *Bi kafe hartuko ditut.* – Ich nehme zwei Kaffee.
+- *Hiru ogitarteko hartuko ditugu.* – Wir nehmen drei belegte Brote.
 
 ## Adjektive, um über Preise zu sprechen
 
-- **garesti** — teuer (auch *garestia* mit Artikel)
-- **merke** — billig (*merkea* mit Artikel)
-- **doan** — gratis / kostenlos
+- **garesti** – teuer (auch *garestia* mit Artikel)
+- **merke** – billig (*merkea* mit Artikel)
+- **doan** – gratis / kostenlos
 
-> *Hau oso garestia da!* — Das ist sehr teuer!
-> *Bilbon kafea merkea da.* — In Bilbao ist der Kaffee billig.
+> *Hau oso garestia da!* – Das ist sehr teuer!
+> *Bilbon kafea merkea da.* – In Bilbao ist der Kaffee billig.
 
 ## Mini-Dialog
 

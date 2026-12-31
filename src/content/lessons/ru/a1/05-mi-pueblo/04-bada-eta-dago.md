@@ -15,7 +15,7 @@ covers:
 exercises:
 - id: ex-bd-mc1
   type: multiple-choice
-  prompt: Как спросить "В районе есть бар?"
+  prompt: 'Как спросить «В районе есть бар?»'
   options:
   - Auzoan dago tabernarik?
   - Auzoan badago tabernarik?
@@ -32,7 +32,7 @@ exercises:
   - Нет супермаркета
   - Я иду в супермаркет
   answer: 2
-  explanation: '"Ez dago + X-rik" = "нет X". Партитив -rik используется с неопределёнными существительными в отрицании.'
+  explanation: '"Ez dago + X-rik" = «нет X». Партитив -rik используется с неопределёнными существительными в отрицании.'
 - id: ex-bd-fb1
   type: fill-in-blank
   prompt: "Да, есть = Bai, ___."
@@ -40,7 +40,7 @@ exercises:
   explanation: "\"Badago\" = слияние \"bai dago\": типичный утвердительный ответ на \"ba al dago…?\". Подходят также \"badaude\" (если их несколько) и \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Отрицание: Здесь нет пекарни = Hemen ez dago okindegi___.'
+  prompt: 'Отрицание: Здесь нет булочной = Hemen ez dago okindegi___.'
   answers:
   - rik
   explanation: 'С "ez dago" (нет) существительное получает "-rik", если оканчивается на гласную: "okindegi" + rik = "okindegirik". Если на согласную — "-ik".'
@@ -53,7 +53,7 @@ exercises:
   - 'dago — настоящее время, badago — прошедшее'
   - 'dago — единственное число, badago — множественное'
   answer: 0
-  explanation: "\"Dago\" — это нейтральная форма: \"находится\" или \"есть, имеется\" (Hemen taberna bat dago). \"Ba-\" — это «да», приклеенное к глаголу; поэтому оно появляется в вопросах «да или нет» (Ba al dago?) и в утвердительных ответах (Bai, badago), таких частых, когда говорят, есть ли что-то."
+  explanation: '"Dago" — это нейтральная форма: «находится» или «есть, имеется» (Hemen taberna bat dago). "Ba-" — это «да», приклеенное к глаголу; поэтому оно появляется в вопросах «да или нет» (Ba al dago?) и в утвердительных ответах (Bai, badago), таких частых, когда говорят, есть ли что-то.'
 - id: ex-bd-fc
   type: flashcards
   cards:

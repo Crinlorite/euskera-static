@@ -45,37 +45,43 @@ exercises:
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: trabayaba (yo)
-  - eu: ikusten zuen
-    es: vía (él/ella)
-  - eu: jaten genuen
-    es: comíamos
-  - eu: bizi nintzen
-    es: vivía (yo)
-  - eu: joaten ginen
-    es: díbamos (davezu)
-  - eu: irakasle nintzen
-    es: yera profesor
-  - eu: jaten ari nintzen
-    es: taba comiendo
-  - eu: lanean ari ginen
-    es: tábemos trabayando
-  - eu: txikitan
-    es: de pequeñu
-  - eu: garai hartan
-    es: n'aquella dómina
-  - eu: lehen
-    es: enantes
+  - eu: "lan egiten nuen"
+    es: "trabayaba (yo)"
+  - eu: "ikusten zuen"
+    es: "vía (él/ella)"
+  - eu: "jaten genuen"
+    es: "comíamos"
+  - eu: "bizi nintzen"
+    es: "vivía (yo)"
+  - eu: "joaten ginen"
+    es: "díbamos (davezu)"
+  - eu: "irakasle nintzen"
+    es: "yera profesor"
+  - eu: "jaten ari nintzen"
+    es: "taba comiendo"
+  - eu: "lanean ari ginen"
+    es: "tábemos trabayando"
+  - eu: "txikitan"
+    es: "de pequeñu"
+  - eu: "garai hartan"
+    es: "naquella dómina"
+  - eu: "lehen"
+    es: "enantes"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Fui (puntual)" }
-    - { eu: "Joaten nintzen", es: "Diba (vezu)" }
-    - { eu: "Joan naiz", es: "Tengo dío" }
-    - { eu: "Joaten ari nintzen", es: "Taba diendo" }
-    - { eu: "Bizi nintzen Bilbon", es: "Vivía en Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Fui a Bilbao ayeri" }
+  - eu: "Joan nintzen"
+    es: "Fui (puntual)"
+  - eu: "Joaten nintzen"
+    es: "Diba (vezu)"
+  - eu: "Joan naiz"
+    es: "Fui (güei)"
+  - eu: "Joaten ari nintzen"
+    es: "Taba diendo"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Vivía en Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Fui a Bilbao ayeri"
 ---
 
 L'**imperfeutu** del eusquera (*iragan ez-burutua*) correspuende, a grandes rasgos, al "comía / vivía / diba / trabayaba" del asturianu. Sirve pa cuntar:

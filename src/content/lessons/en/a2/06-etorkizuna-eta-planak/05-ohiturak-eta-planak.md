@@ -86,18 +86,18 @@ exercises:
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:
-  - eu: Joaten naiz / joan ohi naiz
-    es: 'HABIT: I go / I usually go'
-  - eu: Joango naiz
-    es: 'FUTURE: I will go'
-  - eu: Joan nintzen
-    es: 'ONE-OFF PAST: I went'
-  - eu: Joaten nintzen
-    es: 'PAST habit: I would go'
-  - eu: Joan ohi nintzen
-    es: 'PAST habit: I used to go'
-  - eu: Joaten ari naiz
-    es: 'NOW: I''m going'
+  - eu: "Joaten naiz / joan ohi naiz"
+    es: "HABIT: I go / I usually go"
+  - eu: "Joango naiz"
+    es: "FUTURE: I will go"
+  - eu: "Joan nintzen"
+    es: "ONE-OFF PAST: I went"
+  - eu: "Joaten nintzen"
+    es: "PAST habit: I used to go"
+  - eu: "Joan ohi nintzen"
+    es: "PAST habit: I usually went"
+  - eu: "Joaten ari naiz"
+    es: "NOW: I'm going"
 ---
 
 Last lesson of the unit — and the end of a huge cycle: with the future tense in the bag, **you master the three tenses**. This lesson adds the finishing touch (*ohi*, the Basque equivalent of "to usually do") and has you move the same idea through the past, present-habit, and future. This is exactly what an A2 panel wants to hear.
@@ -116,7 +116,7 @@ Last lesson of the unit — and the end of a huge cycle: with the future tense i
 Two notes:
 
 1. **In affirmative sentences, the position is fixed**: between the participle and the auxiliary. *Joan ohi naiz* ✓ — never *ohi joan naiz*. In negative sentences it goes right after *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (I don't usually go).
-2. With the **auxiliary in the past tense**, you get "used to": *joan ohi nintzen* (I used to go). It's a close cousin of the imperfect you already know (*joaten nintzen*) — *ohi* emphasizes the habit.
+2. With the **auxiliary in the past tense**, you get "used to": *joan ohi nintzen* (I used to go, I usually went). It's a close cousin of the imperfect you already know (*joaten nintzen*) — *ohi* emphasizes the habit.
 
 > **And without "ohi"?** The habitual present (*joaten naiz*) already expresses a habit. *Ohi* is an elegant reinforcement, common in written texts and exams. Use it when you want to sound polished: *Igandeetan hondartzara joan ohi gara.*
 

@@ -76,12 +76,18 @@ exercises:
 - id: ex-prec-mp
   type: match-pairs
   pairs:
-  - { eu: 'Botilak lau euro balio du', es: 'L''ampolla val 4 euros' }
-  - { eu: 'Hau garestia da!', es: 'Això és car!' }
-  - { eu: 'Merkeak ere ez!', es: 'Tampoc són barats!' }
-  - { eu: 'Zenbat da dena?', es: 'Quant és tot?' }
-  - { eu: 'Tori!', es: 'Tingui!' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí té el canvi' }
+  - eu: "Botilak lau euro balio du"
+    es: "L'ampolla val 4 euros"
+  - eu: "Hau garestia da!"
+    es: "Això és car!"
+  - eu: "Merkeak ere ez!"
+    es: "Tampoc són barats!"
+  - eu: "Zenbat da dena?"
+    es: "Quant és tot?"
+  - eu: "Tori!"
+    es: "Té!"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Aquí té el canvi"
 ---
 
 Per fer la compra cal saber demanar el preu i entendre la resposta. En basc hi ha dues preguntes bàsiques, segons si mires un producte al taulell o ja vols pagar.

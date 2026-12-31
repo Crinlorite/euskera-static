@@ -21,7 +21,7 @@ exercises:
   - Dohányoztam
   - Éppen dohányzom
   answer: 0
-  explanation: 'A tagadó felszólítás *ez* + partizipió: *ez erre* = ne dohányozz.'
+  explanation: 'A tagadó felszólítás *ez* + particípium: *ez erre* = ne dohányozz.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
   prompt: A "Hobe duzu deskantsatzea" jelentése…
@@ -39,7 +39,7 @@ exercises:
   - ez
   - ez ezazu
   - ez dezazula
-  explanation: 'Az egyszerű tagadó felszólítás *ez* + partizipió: *ez jan*.'
+  explanation: 'Az egyszerű tagadó felszólítás *ez* + particípium: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
   prompt: Jobb lenne többet gyalogolni = Hobe litzateke gehiago ___.

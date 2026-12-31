@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Morgen gehe ich ins Sportzentrum\" =…"
+  prompt: '„Morgen gehe ich ins Sportzentrum“ =…'
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
@@ -26,7 +26,7 @@ exercises:
   explanation: "Zukunft: *joan + go = joango* + *naiz* (ich). *Kiroldegira* = ins Sportzentrum (Suffix -ra für die Richtung)."
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"Am Samstag treffe ich mich mit Maialen auf einen Kaffee" =…'
+  prompt: '„Am Samstag treffe ich mich mit Maialen auf einen Kaffee“ =…'
   options:
   - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
   - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
@@ -36,15 +36,15 @@ exercises:
   explanation: '*Larunbatean* (am Samstag) + *Maialenekin* (mit Maialen) + *geratuko naiz* (ich werde mich treffen) + *kafea hartzeko* (um einen Kaffee zu trinken).'
 - id: ex-nast-fb1
   type: fill-in-blank
-  prompt: '"Nächste Woche habe ich Prüfungen" = ___ astean azterketak izango ditut.'
+  prompt: '„Nächste Woche habe ich Prüfungen“ = ___ astean azterketak izango ditut.'
   answers:
   - Datorren
   - hurrengo
   - heldu den
-  explanation: '*Datorren* — „nächste/kommende“. *Datorren astean* — „nächste Woche“.'
+  explanation: '*Datorren* – „nächste/kommende“. *Datorren astean* – „nächste Woche“.'
 - id: ex-nast-fb2
   type: fill-in-blank
-  prompt: '"Am Freitag gehe ich mit Freunden aus" = Ostiralean lagunekin atera___ naiz.'
+  prompt: '„Am Freitag gehe ich mit Freunden aus“ = Ostiralean lagunekin atera___ naiz.'
   answers:
   - ko
   explanation: '*Atera* + *ko* + *naiz* = *aterako naiz* (ich werde ausgehen). Verb auf -a → -ko.'
@@ -83,7 +83,7 @@ Abschlusslektion der Einheit: Wir werden **eine ganze Woche** zusammenstellen un
 
 ## Offene Frage
 
-> *Zer egingo duzu aste honetan?* — Was wirst du diese Woche machen?
+> *Zer egingo duzu aste honetan?* – Was wirst du diese Woche machen?
 
 Eine natürliche Antwort würde den Tag + die Zukunftsform verwenden:
 
@@ -143,16 +143,16 @@ Lies diesen erfundenen Terminkalender und achte auf die Zeitangaben:
 
 ## Schlüsselsätze, um die Woche zu koordinieren
 
-- **Libre zaude X-(e)an?** — Bist du am X frei?
-- **Hamarretan ondo?** — Passt es um zehn?
-- **Beste egun batean izan beharko du.** — Es muss ein andermal sein.
-- **Konforme, X-(e)an geratuko gara.** — Einverstanden, wir treffen uns am X.
+- **Libre zaude X-(e)an?** – Bist du am X frei?
+- **Hamarretan ondo?** – Passt es um zehn?
+- **Beste egun batean izan beharko du.** – Es muss ein andermal sein.
+- **Konforme, X-(e)an geratuko gara.** – Einverstanden, wir treffen uns am X.
 
 ## Visuelle Wiederholung
 
 ```
 Vergangenheit → Gegenwart → Zukunft
-atzo         gaur          bihar — etzi — datorren astean
+atzo         gaur          bihar – etzi – datorren astean
 joan zen     doa            joango da
 ikusi nuen   ikusten dut    ikusiko dut
 ```

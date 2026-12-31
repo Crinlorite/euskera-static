@@ -24,7 +24,7 @@ exercises:
   explanation: '*beltz* = noir ; avec l''article *beltza*. Le nom « ile » (cheveux) se place avant.'
 - id: ex-ileg-mc2
   type: multiple-choice
-  prompt: Vous voulez dire « J'ai les yeux bleus ». Quelle est la forme correcte ?
+  prompt: 'Tu veux dire « J''ai les yeux bleus ». Quelle est la forme correcte ?'
   options:
   - Begi urdina dut
   - Begi urdinak ditut
@@ -45,7 +45,7 @@ exercises:
   answers:
   - ditu
   - dauzka
-  explanation: « Yeux » au pluriel → 3ème personne = *ditu*.
+  explanation: '« Yeux » au pluriel → 3e personne = *ditu*.'
 - id: ex-ileg-fc
   type: flashcards
   cards:

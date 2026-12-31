@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "oni/one go" (l. poj.), czas przeszły. *Zituzten* byłoby dla liczby mnogiej.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Kupiłem/am bilety = Sarrerak erosi ___ .
+  prompt: 'Kupiłem/am bilety (wczoraj) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Ponieważ dopełnienie jest w liczbie mnogiej (*sarrerak*), czasownik posiłkowy jest w liczbie mnogiej: *nituen*.'

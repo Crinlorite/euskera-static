@@ -29,7 +29,7 @@ exercises:
   - anaia
   - ama
   answer: 1
-  explanation: Im Baskischen nennt eine Frau ihre Schwester "ahizpa"; ein Mann nennt sie "arreba".
+  explanation: 'Im Baskischen nennt eine Frau ihre Schwester „ahizpa“; ein Mann nennt sie „arreba“.'
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -55,7 +55,7 @@ exercises:
   type: fill-in-blank
   prompt: 'Egoitz ist ein Mann und sagt: „Meine Schwester ist Maialen“ = Nire ___ Maialen da.'
   answers: ['arreba']
-  explanation: 'Die Schwester eines Mannes ist "arreba", die einer Frau "ahizpa".'
+  explanation: 'Die Schwester eines Mannes ist „arreba“, die einer Frau „ahizpa“.'
 ---
 
 Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **Das Wort für „Schwester“ hängt davon ab, ob sie die Schwester eines Mannes oder einer Frau ist**.
@@ -73,9 +73,9 @@ Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **D
 
 ## Die Besonderheit bei „Bruder/Schwester“
 
-- **anaia** — Bruder (eines Mannes oder einer Frau)
-- **arreba** — Schwester **eines Mannes**
-- **ahizpa** — Schwester **einer Frau**
+- **anaia** – Bruder (eines Mannes oder einer Frau)
+- **arreba** – Schwester **eines Mannes**
+- **ahizpa** – Schwester **einer Frau**
 
 Daher:
 
@@ -87,10 +87,10 @@ Daher:
 >
 > Es kommt darauf an, wessen Schwester sie ist, nicht wer spricht: Von der Schwester von Egoitz sagen alle *arreba*; von der von Maialen *ahizpa*.
 
-Dies spiegelt eine sehr alte Unterscheidung im Baskischen wider. Es gibt keine direkte Entsprechung im Deutschen und man lernt es durch Anwendung. Wenn du am Anfang Fehler machst, ist das nicht schlimm — alle werden dich verstehen.
+Dies spiegelt eine sehr alte Unterscheidung im Baskischen wider. Es gibt keine direkte Entsprechung im Deutschen und man lernt es durch Anwendung. Wenn du am Anfang Fehler machst, ist das nicht schlimm – alle werden dich verstehen.
 
 ## Nützliche Pluralformen
 
-- **anai-arrebak** — Brüder und Schwestern (allgemeine Form, ohne Unterscheidung)
-- **gurasoak** — die Eltern
-- **seme-alabak** — Söhne und Töchter
+- **anai-arrebak** – Brüder und Schwestern (allgemeine Form, ohne Unterscheidung)
+- **gurasoak** – die Eltern
+- **seme-alabak** – Söhne und Töchter

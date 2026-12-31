@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (vir) é intransitivo: leva *izan*. "Ela" → *da*. Sem -k no sujeito. Resultado: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Acordei tarde = Berandu esnatu ___.
+  prompt: 'Acordei tarde (hoje) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (acordar) é intransitivo: leva izan; "eu" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Foram ao cinema = Zinera joan ___.
+  prompt: 'Foram ao cinema (hoje) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" leva izan; "eles" → *dira*. Resultado: *haiek zinera joan dira*.'

@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-ileg-mc1
   type: multiple-choice
-  prompt: كيف نقول "شعر أسود" بلغة الباسك؟
+  prompt: 'كيف نقول "شعر أسود" باللغة الباسكية؟'
   options:
   - ile beltza
   - ile zuria
   - ile horia
   - ile kizkurra
   answer: 0
-  explanation: '*beltz* = أسود؛ مع أداة التعريف تصبح *beltza*. الاسم "ile" (شعر) يأتي أولاً.'
+  explanation: '*beltz* = أسود؛ مع أداة التعريف تصبح *beltza*. الاسم "ile" (شعر) يأتي أولًا.'
 - id: ex-ileg-mc2
   type: multiple-choice
   prompt: تريد أن تقول "لدي عيون زرقاء". ما هي الصيغة الصحيحة؟

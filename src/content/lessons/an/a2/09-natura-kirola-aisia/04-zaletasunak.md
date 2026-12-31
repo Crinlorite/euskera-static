@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:
-  - eu: Irakurtzea gustatzen zait
-    es: Me cuaca leyer
-  - eu: Abestea gustatzen zaio
-    es: Le fa goi cantar
-  - eu: Bidaiatzea gustatzen zaigu
-    es: Nos fa goi viachar
-  - eu: Margotzen dakit
-    es: Sé pintar
-  - eu: Dantzatzera noa
-    es: Voi a bailar
-  - eu: Kozinatzen ari naiz
-    es: Estoi cocinando
+  - eu: "Irakurtzea gustatzen zait"
+    es: "Me cuaca leyer"
+  - eu: "Abestea gustatzen zaio"
+    es: "Le fa goyo cantar"
+  - eu: "Bidaiatzea gustatzen zaigu"
+    es: "Nos fa goyo viachar"
+  - eu: "Margotzen dakit"
+    es: "Sé pintar"
+  - eu: "Dantzatzera noa"
+    es: "Voi a bailar"
+  - eu: "Kozinatzen ari naiz"
+    es: "Estoi cocinando"
 ---
 
 Qué fas cuan no fas res? Ista lección va d'**aficions** — y d'a pieza de gramatica que las gubierna: o verbo convertiu en substantivo con **-tzea** (*irakurtzea* = "o leyer").

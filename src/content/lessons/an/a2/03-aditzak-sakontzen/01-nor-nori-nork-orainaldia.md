@@ -38,34 +38,34 @@ exercises:
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
-  - eu: dit
-    es: me lo (él/ella)
-  - eu: dizut
-    es: te lo (yo)
-  - eu: diozu
-    es: se lo (tú)
-  - eu: diot
-    es: se lo (yo)
-  - eu: dio
-    es: se lo (él/ella)
-  - eu: digute
-    es: nos lo (éls)
-  - eu: dizugu
-    es: te lo (nusatros)
-  - eu: diote
-    es: se lo (éls)
-  - eu: eman
-    es: dar
-  - eu: esan
-    es: decir
-  - eu: erakutsi
-    es: amostrar
-  - eu: oparitu
-    es: regalar
-  - eu: erosi
-    es: mercar
-  - eu: ekarri
-    es: trayer
+  - eu: "dit"
+    es: "me lo (él/ella)"
+  - eu: "dizut"
+    es: "te lo (yo)"
+  - eu: "diozu"
+    es: "se lo (tu)"
+  - eu: "diot"
+    es: "se lo (yo)"
+  - eu: "dio"
+    es: "se lo (él/ella)"
+  - eu: "digute"
+    es: "nos lo (éls)"
+  - eu: "dizugu"
+    es: "te lo (nusatros)"
+  - eu: "diote"
+    es: "se lo (éls)"
+  - eu: "eman"
+    es: "dar"
+  - eu: "esan"
+    es: "decir"
+  - eu: "erakutsi"
+    es: "amostrar"
+  - eu: "oparitu"
+    es: "regalar"
+  - eu: "erosi"
+    es: "mercar"
+  - eu: "ekarri"
+    es: "trayer"
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:

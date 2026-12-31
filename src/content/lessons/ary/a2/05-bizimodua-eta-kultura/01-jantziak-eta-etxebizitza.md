@@ -41,28 +41,50 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-    - { eu: "jantziak", es: "الحوايج" }
-    - { eu: "oinetakoak", es: "الصبابط" }
-    - { eu: "osagarriak", es: "الإكسسوارات" }
-    - { eu: "gerrikoa", es: "السمطة" }
-    - { eu: "eskularruak", es: "الليݣات" }
-    - { eu: "lepokoa", es: "الكولي / الشال" }
-    - { eu: "bufanda", es: "الشال" }
-    - { eu: "txapela", es: "البيري" }
-    - { eu: "kapela", es: "الطربوش / الشابو" }
-    - { eu: "neurria", es: "التاي / القياس" }
-    - { eu: "probatu", es: "تقيس (الحوايج)" }
-    - { eu: "probagela", es: "بلاصة القياس" }
-    - { eu: "etxebizitza", es: "السكن" }
-    - { eu: "pisua", es: "الشقة / البرطمة" }
-    - { eu: "alokairuan", es: "للكرا" }
-    - { eu: "salgai", es: "للبيع" }
-    - { eu: "jabea", es: "مول الدار" }
-    - { eu: "maizterra", es: "الكاري" }
-    - { eu: "auzoa", es: "الحومة" }
-    - { eu: "lorategia", es: "الجردة" }
-    - { eu: "terraza", es: "التيراس" }
-    - { eu: "garajea", es: "الكاراج" }
+  - eu: "jantziak"
+    es: "الحوايج"
+  - eu: "oinetakoak"
+    es: "الصبابط"
+  - eu: "osagarriak"
+    es: "الإكسسوارات"
+  - eu: "gerrikoa"
+    es: "السمطة"
+  - eu: "eskularruak"
+    es: "الليگات"
+  - eu: "lepokoa"
+    es: "الكولي / الشال"
+  - eu: "bufanda"
+    es: "الشال"
+  - eu: "txapela"
+    es: "البيري"
+  - eu: "kapela"
+    es: "الطربوش / الشابو"
+  - eu: "neurria"
+    es: "التاي / القياس"
+  - eu: "probatu"
+    es: "تقيس (الحوايج)"
+  - eu: "probagela"
+    es: "بلاصة القياس"
+  - eu: "etxebizitza"
+    es: "السكن"
+  - eu: "pisua"
+    es: "الشقة / البرطمة"
+  - eu: "alokairuan"
+    es: "للكرا"
+  - eu: "salgai"
+    es: "للبيع"
+  - eu: "jabea"
+    es: "مول الدار"
+  - eu: "maizterra"
+    es: "الكاري"
+  - eu: "auzoa"
+    es: "الحومة"
+  - eu: "lorategia"
+    es: "الجردة"
+  - eu: "terraza"
+    es: "التيراس"
+  - eu: "garajea"
+    es: "الكاراج"
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:

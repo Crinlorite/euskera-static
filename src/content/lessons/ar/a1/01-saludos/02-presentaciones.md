@@ -30,28 +30,35 @@ exercises:
 - id: ex-02-pres-fc
   type: flashcards
   cards:
-  - eu: Ni naiz
-    es: أنا أكون
-  - eu: Zu zara
-    es: أنت تكون
-  - eu: Hura da
-    es: هو/هي يكون
-  - eu: Zer moduz?
-    es: كيف حالك؟
-  - eu: Ondo, eskerrik asko
-    es: بخير، شكراً
-  - eu: Ni ere ondo
-    es: أنا أيضاً بخير
+  - eu: "Ni naiz"
+    es: "أنا أكون"
+  - eu: "Zu zara"
+    es: "أنت تكون"
+  - eu: "Hura da"
+    es: "هو/هي يكون"
+  - eu: "Zer moduz?"
+    es: "كيف حالك؟"
+  - eu: "Ondo, eskerrik asko"
+    es: "بخير، شكرًا"
+  - eu: "Ni ere ondo"
+    es: "أنا أيضًا بخير"
 - id: ex-02-pres-mp
   type: match-pairs
   pairs:
-  - { eu: 'Ni Hodei naiz', es: 'أنا Hodei' }
-  - { eu: 'Zu Hodei zara?', es: 'هل أنت Hodei؟' }
-  - { eu: 'Hura Hodei da', es: 'هو Hodei' }
-  - { eu: 'Ni Maialen naiz', es: 'أنا Maialen' }
-  - { eu: 'Hura Maialen da', es: 'هي Maialen' }
-  - { eu: 'Zer moduz?', es: 'كيف حالك؟' }
-  - { eu: 'Ni ere ondo', es: 'أنا أيضاً بخير' }
+  - eu: "Ni Hodei naiz"
+    es: "أنا Hodei"
+  - eu: "Zu Hodei zara?"
+    es: "هل أنت Hodei؟"
+  - eu: "Hura Hodei da"
+    es: "هو Hodei"
+  - eu: "Ni Maialen naiz"
+    es: "أنا Maialen"
+  - eu: "Hura Maialen da"
+    es: "هي Maialen"
+  - eu: "Zer moduz?"
+    es: "كيف حالك؟"
+  - eu: "Ni ere ondo"
+    es: "أنا أيضًا بخير"
 ---
 
 لتقديم نفسك باللغة الباسكية، تكفي صيغة بسيطة جدًا: **Ni** (أنا) + اسمك + **naiz** (أكون).

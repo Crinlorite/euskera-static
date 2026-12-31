@@ -14,18 +14,18 @@ exercises:
 - id: ex-dendak-mp
   type: match-pairs
   pairs:
-  - eu: harategia
-    es: محل جزارة
-  - eu: okindegia
-    es: مخبز
-  - eu: arrandegia
-    es: محل أسماك
-  - eu: fruta-denda
-    es: محل فواكه
-  - eu: supermerkatua
-    es: سوبرماركت
-  - eu: kutxazain automatikoa
-    es: صراف آلي
+  - eu: "harategia"
+    es: "محل جزارة"
+  - eu: "okindegia"
+    es: "مخبز"
+  - eu: "arrandegia"
+    es: "محل أسماك"
+  - eu: "fruta-denda"
+    es: "محل فواكه"
+  - eu: "supermerkatua"
+    es: "سوبر ماركت"
+  - eu: "kutxazain automatikoa"
+    es: "صراف آلي"
 - id: ex-dendak-mc1
   type: multiple-choice
   prompt: أين تشتري الخبز؟

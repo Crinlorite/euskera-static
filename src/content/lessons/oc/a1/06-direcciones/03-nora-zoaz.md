@@ -21,14 +21,14 @@ exercises:
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + sufix -ra (cas NORA) = "Bilbora", "tà Bilbao".'
+  explanation: '"Bilbo" + sufixe -ra (cas NORA) = "Bilbora", "tà Bilbao".'
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: Vau tà casa = Etxe___ noa.
   answers:
   - ra
   - rat
-  explanation: '"Etxe" + ra = "etxera" (tà casa). Eth sufix -ra ei eth cas NORA.'
+  explanation: '"Etxe" + ra = "etxera" (tà casa). Eth sufixe -ra ei eth cas NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
   prompt: Vau tà Madrid = Madril___ noa.
@@ -36,7 +36,7 @@ exercises:
   - era
   - a
   - erat
-  explanation: 'Darrèr de consonanta, eth sufix intercale -e-: "Madril" → "Madrilera". En nòms de lòc tanben vau "Madrila".'
+  explanation: 'Darrèr de consonanta, eth sufixe intercale -e-: "Madril" → "Madrilera". En nòms de lòc tanben vau "Madrila".'
 - id: ex-nz-mc2
   type: multiple-choice
   prompt: Qué signifique "Eskolara doa"?
@@ -49,71 +49,71 @@ exercises:
   explanation: '"Eskola" + ra (cas NORA) = "eskolara" (tara escòla); "doa" = "va".'
 - id: ex-nz-fb3
   type: fill-in-blank
-  prompt: Anam ath parc = Parke___ goaz.
+  prompt: 'Vam ath parc = Parke___ goaz.'
   answers:
   - ra
   - rat
-  explanation: '"Parke" + ra = "parkera" (tath parc): era destinacion pòrte "-ra" (cas NORA). Non ac confones damb "parkean", que ei "en parc".'
+  explanation: '"Parke" + ra = "parkera" (tath parc): era destinacion pòrte "-ra" (cas NORA). Non ac confones damb "parkean", qu''ei "en parc".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Qué vò díder "Zertara zoaz tabernara?"
   options:
-  - Qui va ath bar?
-  - De quin bar vens?
-  - Tà qué vas ath bar?
-  - A on ei eth bar?
+  - 'Qui va ath bar?'
+  - 'De quin bar vies?'
+  - 'Tà qué vas ath bar?'
+  - 'A on ei eth bar?'
   answer: 2
   explanation: '"Zertara" = tà qué (tà hèr qué); tipicament se respon damb un vèrb + -tzera: "kafe bat hartzera" (tà préner un cafè).'
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: Tà on?
-  - eu: Nora zoaz?
-    es: Tà on vas?
-  - eu: Nora doa?
-    es: Tà on va?
-  - eu: etxera
-    es: tà casa
-  - eu: eskolara
-    es: tara escòla
-  - eu: euskaltegira
-    es: ath euskaltegi
-  - eu: tabernara
-    es: ath bar
-  - eu: lanera
-    es: ath trabalh
-  - eu: hondartzara
-    es: tara platja
-  - eu: mendira
-    es: tara montanha
-  - eu: Bilbora
-    es: tà Bilbao
-  - eu: Iruñera
-    es: tà Pamplona
-  - eu: Madrilera
-    es: tà Madrid
-  - eu: Zertara?
-    es: Tà qué?
-  - eu: erostera
-    es: tà comprar
-  - eu: bazkaltzera
-    es: tà minjar
-  - eu: ikastera
-    es: tà estudiar
+  - eu: "Nora?"
+    es: "Tà on?"
+  - eu: "Nora zoaz?"
+    es: "Tà on vas?"
+  - eu: "Nora doa?"
+    es: "Tà on va?"
+  - eu: "etxera"
+    es: "tà casa"
+  - eu: "eskolara"
+    es: "tara escòla"
+  - eu: "euskaltegira"
+    es: "ar euskaltegi"
+  - eu: "tabernara"
+    es: "ath bar"
+  - eu: "lanera"
+    es: "ath trabalh"
+  - eu: "hondartzara"
+    es: "tara plaja"
+  - eu: "mendira"
+    es: "tara montanha"
+  - eu: "Bilbora"
+    es: "tà Bilbao"
+  - eu: "Iruñera"
+    es: "tà Pampalona"
+  - eu: "Madrilera"
+    es: "tà Madrid"
+  - eu: "Zertara?"
+    es: "Tà qué?"
+  - eu: "erostera"
+    es: "tà crompar"
+  - eu: "bazkaltzera"
+    es: "tà minjar"
+  - eu: "ikastera"
+    es: "tà estudiar"
 - id: ex-nz-mp
   type: match-pairs
   pairs:
-  - eu: Nora zoaz?
-    es: Tà on vas?
-  - eu: Etxera noa
-    es: Vau entà casa
-  - eu: Eskolara noa
-    es: Vau tara escòla
-  - eu: Zertara zoaz?
-    es: Tà qué vas?
-  - eu: Erostera
-    es: A crompar
+  - eu: "Nora zoaz?"
+    es: "Tà on vas?"
+  - eu: "Etxera noa"
+    es: "Vau entà casa"
+  - eu: "Eskolara noa"
+    es: "Vau tara escòla"
+  - eu: "Zertara zoaz?"
+    es: "Tà qué vas?"
+  - eu: "Erostera"
+    es: "Tà crompar"
 ---
 
 Eth **cas NORA** (tanben nomentat *adlatiu*) marque **era destinacion** d'un movement: tà on vas. En aranés se tradusís normaument damb era preposicion **"tà"** ("vau *tà* casa", "*tà* Bilbao", "*tath* parc").

@@ -30,7 +30,7 @@ exercises:
     - "Ni nekatuan nago"
     - "Ni nekatua dut"
   answer: 1
-  explanation: "لحالة مؤقتة (\"اليوم أنا عيانة\") ستعمل *egon* + *nekatuta*. مع *izan* كيتقال *nekatua naiz*؛ و*nekatuta naiz* غالطة."
+  explanation: 'لحالة مؤقتة ("اليوم أنا عيانة") استعمل *egon* + *nekatuta*. مع *izan* كيتقال *nekatua naiz*؛ و*nekatuta naiz* غالطة.'
 - id: ex-egon-fb1
   type: fill-in-blank
   prompt: Maialen pozik ___. (Maialen فرحانة)

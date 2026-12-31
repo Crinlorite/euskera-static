@@ -34,14 +34,14 @@ exercises:
   explanation: '*Lehen... orain...* ye la fórmula de comparanza temporal "antes... agora..." mui típica pa falar de cambios culturales.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: ¿Cómo se diz «tantu en branu como n'iviernu»?
+  prompt: '¿Cómo se diz «tanto en branu como n''iviernu»?'
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
   - ez udan, ez neguan
   - ala udan, ala neguan
   answer: 0
-  explanation: '*Bai... bai...* = "tantu... como..." en distributives. Con *edo/ala* sería "o... o...", y *ez... ez...* = "nin... nin...".'
+  explanation: '*Bai... bai...* = "tanto... como..." en distributives. Con *edo/ala* sería "o... o...", y *ez... ez...* = "nin... nin...".'
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:

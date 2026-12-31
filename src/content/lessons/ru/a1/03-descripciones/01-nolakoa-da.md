@@ -33,7 +33,7 @@ exercises:
   explanation: 'В этой конструкции прилагательное используется с артиклем `-a`: *altu* + *-a* = *altua*.'
 - id: ex-nlk-fb1
   type: fill-in-blank
-  prompt: Maialen очень симпатичная = Maialen oso atsegin___ da.
+  prompt: 'Майален очень симпатичная = Maialen oso atsegin___ da.'
   answers:
   - a
   explanation: 'Прилагательное + артикль `-a` при описании качества: *atsegina*.'
@@ -79,22 +79,22 @@ exercises:
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
-  - eu: altua
-    es: высокий
-  - eu: baxua
-    es: невысокий
-  - eu: handia
-    es: большой
-  - eu: txikia
-    es: маленький
-  - eu: lodia
-    es: полный
-  - eu: argala
-    es: худой
-  - eu: polita
-    es: красивый
-  - eu: itsusia
-    es: некрасивый
+  - eu: "altua"
+    es: "высокий"
+  - eu: "baxua"
+    es: "низкий"
+  - eu: "handia"
+    es: "большой"
+  - eu: "txikia"
+    es: "маленький"
+  - eu: "lodia"
+    es: "толстый"
+  - eu: "argala"
+    es: "худой"
+  - eu: "polita"
+    es: "красивый"
+  - eu: "itsusia"
+    es: "некрасивый"
 ---
 
 Когда вы хотите описать, каков человек или предмет с точки зрения **постоянного** признака (внешность, в целом), в баскском языке мы используем вопрос **Nolakoa da?** («какой/какая/какое он/она/оно?») и отвечаем, используя глагол **izan** + прилагательное с окончанием `-a`.

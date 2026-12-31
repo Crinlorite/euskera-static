@@ -20,7 +20,7 @@ exercises:
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 'Dla "i pół" używa się "eta erdiak" (dosłownie "i połówki"; to tutaj stoi liczba mnoga). Liczba oznaczająca godzinę występuje bez "-ak" przed "eta erdiak": "bost eta erdiak".'
+  explanation: 'Dla „i pół” używa się „eta erdiak” (dosłownie „i połówki”; to tutaj stoi liczba mnoga). Liczba oznaczająca godzinę występuje bez „-ak” przed „eta erdiak”: „bost eta erdiak”.'
 - id: ex-02-ee-mc2
   type: multiple-choice
   prompt: Jest trzecia i kwadrans. Jak to powiesz?
@@ -30,7 +30,7 @@ exercises:
   - Hirurak eta laurden dira
   - Laurden eta hirurak dira
   answer: 2
-  explanation: '"Eta laurden" oznacza "i kwadrans"; godzina jest w liczbie mnogiej, a *hiru* przyjmuje formę *hirurak* (nie *hiruak*): *Hirurak eta laurden dira*. Poprawne jest też *hiru eta laurdenak*, z liczbą mnogą tylko w *laurdenak*.'
+  explanation: '„Eta laurden” oznacza „i kwadrans”; godzina jest w liczbie mnogiej, a *hiru* przyjmuje formę *hirurak* (nie *hiruak*): *Hirurak eta laurden dira*. Poprawne jest też *hiru eta laurdenak*, z liczbą mnogą tylko w *laurdenak*.'
 - id: ex-02-ee-mc3
   type: multiple-choice
   prompt: Jest za kwadrans dziewiąta. Jak to powiesz?
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'W baskijskim "za" to "gutxi" i występuje na końcu. Dosłownie: "dziewiąta kwadrans mniej".'
+  explanation: 'W baskijskim „za” to „gutxi” i występuje na końcu. Dosłownie: „dziewiąta kwadrans mniej”.'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: Jest siódma i pięć = Zazpiak eta ___ dira.
@@ -48,7 +48,7 @@ exercises:
   - bost
   - bortz
   - bost minutu
-  explanation: Minuty po pełnej godzinie podaje się za pomocą "eta + liczba". Pięć = bost.
+  explanation: 'Minuty po pełnej godzinie podaje się za pomocą „eta + liczba”. Pięć = bost.'
 - id: ex-02-ee-fb2
   type: fill-in-blank
   prompt: Jest za dziesięć czwarta = Laurak hamar ___ dira.
@@ -59,7 +59,7 @@ exercises:
   - gutiago
   - minutu gutxi
   - minutu gutxiago
-  explanation: '"Gutxi" oznacza "za" w wyrażeniach dotyczących godziny; dopuszczalne jest też "gutxiago".'
+  explanation: '„Gutxi” oznacza „za” w wyrażeniach dotyczących godziny; dopuszczalne jest też „gutxiago”.'
 - id: ex-02-ee-fc
   type: flashcards
   cards:

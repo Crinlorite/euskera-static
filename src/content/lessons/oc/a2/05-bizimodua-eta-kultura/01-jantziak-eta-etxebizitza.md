@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Etxebizitza alokairuan dago" signifique…'
   options:
-  - Er abitatge ei vueit
-  - Er abitatge ei de loguèr
-  - Er abitatge se ven
-  - Er abitatge ei nau
+  - 'Er abitatge ei uet'
+  - 'Er abitatge ei de loguèr'
+  - 'Er abitatge ei en venda'
+  - 'Er abitatge ei nau'
   answer: 1
   explanation: '*Alokairua* = loguèr. *Alokairuan dago* = ei de loguèr.'
 - id: ex-a2-bz1-mc2
@@ -41,43 +41,65 @@ exercises:
 - id: ex-a2-bz1-fc
   type: flashcards
   cards:
-    - { eu: "jantziak", es: "es vestits" }
-    - { eu: "oinetakoak", es: "eth cauçat" }
-    - { eu: "osagarriak", es: "es complements" }
-    - { eu: "gerrikoa", es: "era centura" }
-    - { eu: "eskularruak", es: "es guants" }
-    - { eu: "lepokoa", es: "eth colar / era bufanda" }
-    - { eu: "bufanda", es: "era bufanda" }
-    - { eu: "txapela", es: "eth berret" }
-    - { eu: "kapela", es: "eth capèu" }
-    - { eu: "neurria", es: "era talha / mesura" }
-    - { eu: "probatu", es: "emprovar-se" }
-    - { eu: "probagela", es: "er emprovador" }
-    - { eu: "etxebizitza", es: "er abitatge" }
-    - { eu: "pisua", es: "eth pís" }
-    - { eu: "alokairuan", es: "de loguèr" }
-    - { eu: "salgai", es: "en venta" }
-    - { eu: "jabea", es: "eth proprietari" }
-    - { eu: "maizterra", es: "eth logatari" }
-    - { eu: "auzoa", es: "eth quartièr" }
-    - { eu: "lorategia", es: "eth jardin" }
-    - { eu: "terraza", es: "era terrassa" }
-    - { eu: "garajea", es: "eth garatge" }
+  - eu: "jantziak"
+    es: "es vestits"
+  - eu: "oinetakoak"
+    es: "eth cauçat"
+  - eu: "osagarriak"
+    es: "es complements"
+  - eu: "gerrikoa"
+    es: "era centura"
+  - eu: "eskularruak"
+    es: "es guants"
+  - eu: "lepokoa"
+    es: "eth colar / era bufanda"
+  - eu: "bufanda"
+    es: "era bufanda"
+  - eu: "txapela"
+    es: "era bòina"
+  - eu: "kapela"
+    es: "eth chapèu"
+  - eu: "neurria"
+    es: "era talha / mesura"
+  - eu: "probatu"
+    es: "emprovar-se"
+  - eu: "probagela"
+    es: "er emprovador"
+  - eu: "etxebizitza"
+    es: "er abitatge"
+  - eu: "pisua"
+    es: "eth pis"
+  - eu: "alokairuan"
+    es: "de loguèr"
+  - eu: "salgai"
+    es: "en venda"
+  - eu: "jabea"
+    es: "eth proprietari"
+  - eu: "maizterra"
+    es: "eth logatari"
+  - eu: "auzoa"
+    es: "eth quartièr"
+  - eu: "lorategia"
+    es: "eth jardin"
+  - eu: "terraza"
+    es: "era terrassa"
+  - eu: "garajea"
+    es: "eth garatge"
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
-  - eu: alkandora
-    es: camisa
-  - eu: galtzak
-    es: pantalons
-  - eu: soineko
-    es: vestit
-  - eu: jertsea
-    es: jersei
-  - eu: zapatak
-    es: sabates
-  - eu: beroki
-    es: abric
+  - eu: "alkandora"
+    es: "camisa"
+  - eu: "galtzak"
+    es: "pantalons"
+  - eu: "soineko"
+    es: "vestit"
+  - eu: "jertsea"
+    es: "tricòt"
+  - eu: "zapatak"
+    es: "sabates"
+  - eu: "beroki"
+    es: "abric"
 ---
 
 En A1 vederes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a registres mès concrèts: **talhes, emprovador, complements**, e ar **abitatge coma espaci sociau** (loguèr, proprietari, quartièr, jardin).

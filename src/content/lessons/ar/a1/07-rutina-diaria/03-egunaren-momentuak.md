@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Goizean" تعني…'
   options:
-  - في الليل
-  - في الصباح
-  - عند الظهيرة
-  - الآن حالاً
+  - 'في الليل'
+  - 'في الصباح'
+  - 'عند الظهيرة'
+  - 'الآن حالًا'
   answer: 1
   explanation: '"Goiz" = صباح؛ مع لاحقة المكان "-ean": "في الصباح".'
 - id: ex-03-em-mc2
@@ -76,38 +76,38 @@ exercises:
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: الصباح
-  - eu: eguerdia
-    es: الظهيرة
-  - eu: arratsaldea
-    es: فترة بعد الظهر
-  - eu: iluntzea
-    es: الغروب
-  - eu: gaua
-    es: الليل
-  - eu: goizean
-    es: في الصباح
-  - eu: eguerdian
-    es: عند الظهيرة
-  - eu: arratsaldean
-    es: بعد الظهر
-  - eu: iluntzean
-    es: عند الغروب
-  - eu: gauean
-    es: في الليل
-  - eu: goizeko zortziak
-    es: الساعة الثامنة صباحًا
-  - eu: arratsaldeko hirurak
-    es: الساعة الثالثة بعد الظهر
-  - eu: gaueko hamarrak
-    es: الساعة العاشرة ليلاً
-  - eu: gaur
-    es: اليوم
-  - eu: atzo
-    es: أمس
-  - eu: bihar
-    es: غدًا (اليوم التالي)
+  - eu: "goiza"
+    es: "الصباح"
+  - eu: "eguerdia"
+    es: "الظهيرة"
+  - eu: "arratsaldea"
+    es: "فترة بعد الظهر"
+  - eu: "iluntzea"
+    es: "الغروب"
+  - eu: "gaua"
+    es: "الليل"
+  - eu: "goizean"
+    es: "في الصباح"
+  - eu: "eguerdian"
+    es: "عند الظهيرة"
+  - eu: "arratsaldean"
+    es: "بعد الظهر"
+  - eu: "iluntzean"
+    es: "عند الغروب"
+  - eu: "gauean"
+    es: "في الليل"
+  - eu: "goizeko zortziak"
+    es: "الساعة الثامنة صباحًا"
+  - eu: "arratsaldeko hirurak"
+    es: "الساعة الثالثة بعد الظهر"
+  - eu: "gaueko hamarrak"
+    es: "الساعة العاشرة ليلًا"
+  - eu: "gaur"
+    es: "اليوم"
+  - eu: "atzo"
+    es: "أمس"
+  - eu: "bihar"
+    es: "غدًا (اليوم التالي)"
 ---
 
 أجزاء اليوم في اللغة الباسكية تعمل مع لاحقتين رئيسيتين: **`-(e)an`** ("في/خلال") و **`-(e)ko`** ("من") حسب الغرض من استخدامها. الجيد في الأمر هو أنها تتحد بشكل منتظم مع جميع الكلمات.

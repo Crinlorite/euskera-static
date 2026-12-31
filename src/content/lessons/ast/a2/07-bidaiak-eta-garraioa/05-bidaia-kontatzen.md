@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = dormí nel avión (pasáu). Les otres: futuru, vezu y una opinión en presente.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Perdimos el tren de vuelta = itzulerako trena galdu ___.
+  prompt: 'Perdimos el tren de vuelta (ayeri) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK en pasáu, nós: **genuen**. L''anécdota clásica de tolos viaxes que se precien.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Pasámoslo mui bien = oso ondo pasatu ___.
+  prompt: 'Pasámoslo mui bien (ayeri) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = pasalo bien. En pasáu, nós: oso ondo pasatu **genuen**. La frase que resume tolos bonos viaxes.'

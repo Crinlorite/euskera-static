@@ -45,7 +45,7 @@ exercises:
   explanation: '"Arratsalde" = следобед; с локатива "-(e)an": *arratsaldean* (следобед).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: През нощта = ___ (попълни цялата дума).
+  prompt: 'Вечерта / през нощта = ___ (попълни цялата дума).'
   answers:
   - gauean
   - Gauean
@@ -53,61 +53,61 @@ exercises:
   - gauaz
   - gauetan
   - arratsean
-  explanation: '"Gau" = нощ; с локатива "-ean": *gauean*.'
+  explanation: '"Gau" = вечер / нощ; с локатива "-ean": *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: сутринта
-  - eu: eguerdian
-    es: по обяд
-  - eu: arratsaldean
-    es: следобед
-  - eu: iluntzean
-    es: привечер
-  - eu: gauean
-    es: през нощта
-  - eu: gaur
-    es: днес
-  - eu: bihar
-    es: утре
-  - eu: atzo
-    es: вчера
+  - eu: "goizean"
+    es: "сутринта"
+  - eu: "eguerdian"
+    es: "по обяд"
+  - eu: "arratsaldean"
+    es: "следобед"
+  - eu: "iluntzean"
+    es: "привечер"
+  - eu: "gauean"
+    es: "вечерта / през нощта"
+  - eu: "gaur"
+    es: "днес"
+  - eu: "bihar"
+    es: "утре"
+  - eu: "atzo"
+    es: "вчера"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: сутринта (частта от деня)
-  - eu: eguerdia
-    es: обедът
-  - eu: arratsaldea
-    es: следобедът
-  - eu: iluntzea
-    es: здрачът
-  - eu: gaua
-    es: нощта
-  - eu: goizean
-    es: сутринта
-  - eu: eguerdian
-    es: по обяд
-  - eu: arratsaldean
-    es: следобед
-  - eu: iluntzean
-    es: привечер
-  - eu: gauean
-    es: през нощта
-  - eu: goizeko zortziak
-    es: осем часа сутринта
-  - eu: arratsaldeko hirurak
-    es: три часа следобед
-  - eu: gaueko hamarrak
-    es: десет часа вечерта
-  - eu: gaur
-    es: днес
-  - eu: atzo
-    es: вчера
-  - eu: bihar
-    es: утре
+  - eu: "goiza"
+    es: "сутринта (частта от деня)"
+  - eu: "eguerdia"
+    es: "обедът"
+  - eu: "arratsaldea"
+    es: "следобедът"
+  - eu: "iluntzea"
+    es: "здрачът"
+  - eu: "gaua"
+    es: "вечерта / нощта"
+  - eu: "goizean"
+    es: "сутринта"
+  - eu: "eguerdian"
+    es: "по обяд"
+  - eu: "arratsaldean"
+    es: "следобед"
+  - eu: "iluntzean"
+    es: "привечер"
+  - eu: "gauean"
+    es: "вечерта / през нощта"
+  - eu: "goizeko zortziak"
+    es: "осем часа сутринта"
+  - eu: "arratsaldeko hirurak"
+    es: "три часа следобед"
+  - eu: "gaueko hamarrak"
+    es: "десет часа вечерта"
+  - eu: "gaur"
+    es: "днес"
+  - eu: "atzo"
+    es: "вчера"
+  - eu: "bihar"
+    es: "утре"
 ---
 
 Частите на деня в баския работят с две ключови наставки: **`-(e)an`** ("в/през") и **`-(e)ko`** ("на"), според това за какво ги използваш. Хубавото е, че се съчетават по правилен начин с всички думи.

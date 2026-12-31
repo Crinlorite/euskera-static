@@ -5,7 +5,7 @@ code: 05-erosketak
 unit: 11-comprar
 level: a1
 order: 5
-title: Grocery Shopping (review lesson)
+title: 'Grocery shopping (review lesson)'
 estimatedMinutes: 12
 covers:
 - shopping-dialogue

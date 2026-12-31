@@ -5,21 +5,21 @@ code: 03-nor-nori-aditzak
 unit: 03-aditzak-sakontzen
 level: a2
 order: 3
-title: NOR-NORI-Verben — gefallen, scheinen, vergessen
+title: NOR-NORI-Verben – gefallen, scheinen, vergessen
 estimatedMinutes: 12
 covers:
 - a2-nor-nori
 exercises:
 - id: ex-a2-ad3-mc1
   type: multiple-choice
-  prompt: '"Filmak gustatzen zaizkit" bedeutet...'
+  prompt: '„Filmak gustatzen zaizkit“ bedeutet...'
   options:
   - Mir gefällt das Kino
   - Mir gefällt ein Film
   - Mir gefallen die Filme
   - Dir gefallen die Filme
   answer: 2
-  explanation: '*Zaizkit* = „sie gefallen mir“ — NOR-NORI mit NOR im Plural.'
+  explanation: '*Zaizkit* = „sie gefallen mir“ – NOR-NORI mit NOR im Plural.'
 - id: ex-a2-ad3-mc2
   type: multiple-choice
   prompt: Was bedeutet „Ahaztu zait“ wörtlich?
@@ -29,7 +29,7 @@ exercises:
   - Ich habe ihn/sie vergessen
   - Er/Sie hat mich vergessen
   answer: 1
-  explanation: '*Ahaztu zait* = „es ist mir entfallen“ (sinngemäß „ich habe es vergessen“) — das grammatikalische Subjekt ist die vergessene Sache, und mich (zait) „erreicht“ das Vergessen.'
+  explanation: '*Ahaztu zait* = „es ist mir entfallen“ (sinngemäß „ich habe es vergessen“) – das grammatikalische Subjekt ist die vergessene Sache, und mich (zait) „erreicht“ das Vergessen.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: Lander gefallen Hunde = Landerri txakurrak gustatzen ___ .
@@ -82,7 +82,7 @@ exercises:
     es: es ist mir passiert
 ---
 
-**NOR-NORI**-Verben sind solche, bei denen etwas (NOR) „jemandem passiert“ (NORI). Das grammatikalische Subjekt ist **die Sache**, nicht die Person — genau wie im Deutschen: *mir gefällt das Kino* — das Kino ist das Subjekt.
+**NOR-NORI**-Verben sind solche, bei denen etwas (NOR) „jemandem passiert“ (NORI). Das grammatikalische Subjekt ist **die Sache**, nicht die Person – genau wie im Deutschen: *mir gefällt das Kino* – das Kino ist das Subjekt.
 
 In A1 hast du bereits *gustatzen zait* gelernt. In A2 erweiterst du dieses Muster auf andere sehr nützliche Verben.
 
@@ -147,17 +147,17 @@ Für NOR **Plural**:
 
 > **Tipp:** Die betroffene Person steht im NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb richtet sich nach ihr.
 
-## *Gustatzen zait* in der Vergangenheit — *gustatu zitzaidan*
+## *Gustatzen zait* in der Vergangenheit – *gustatu zitzaidan*
 
 Um über Vorlieben in der Vergangenheit zu sprechen:
 
-> *Filma asko **gustatu zitzaidan**.* — Der Film hat mir sehr gut gefallen.
+> *Filma asko **gustatu zitzaidan**.* – Der Film hat mir sehr gut gefallen.
 >
-> *Ez zitzaion gustatu opari hori.* — Das Geschenk da hat ihm/ihr nicht gefallen.
+> *Ez zitzaion gustatu opari hori.* – Das Geschenk da hat ihm/ihr nicht gefallen.
 
 > Achtung: *gustatu zitzaidan* (= es hat mir gefallen, abgeschlossene Handlung) vs. *gustatzen zitzaidan* (= es gefiel mir, Gewohnheit).
 
-## *Iruditu* (scheinen) — persönliche Meinung
+## *Iruditu* (scheinen) – persönliche Meinung
 
 Eine der nützlichsten Formeln für A2:
 
@@ -169,7 +169,7 @@ Eine der nützlichsten Formeln für A2:
 | Ich finde es seltsam | *Bitxia iruditzen zait* |
 | Ich glaube schon | *Baietz iruditzen zait* |
 
-## *Ahaztu zait* — ich habe es vergessen
+## *Ahaztu zait* – ich habe es vergessen
 
 | Deutsch | Baskisch |
 |---|---|

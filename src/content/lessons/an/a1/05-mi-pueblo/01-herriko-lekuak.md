@@ -13,22 +13,22 @@ exercises:
 - id: ex-hl-mp
   type: match-pairs
   pairs:
-  - eu: taberna
-    es: bar
-  - eu: okindegia
-    es: forno
-  - eu: botika
-    es: farmacia
-  - eu: liburutegia
-    es: biblioteca
-  - eu: eliza
-    es: ilesia
-  - eu: merkatua
-    es: mercau
-  - eu: banketxea
-    es: banco
-  - eu: ospitalea
-    es: hospital
+  - eu: "taberna"
+    es: "bar"
+  - eu: "okindegia"
+    es: "forno"
+  - eu: "botika"
+    es: "farmacia"
+  - eu: "liburutegia"
+    es: "biblioteca"
+  - eu: "eliza"
+    es: "ilesia"
+  - eu: "merkatua"
+    es: "mercau"
+  - eu: "banketxea"
+    es: "banco"
+  - eu: "ospitalea"
+    es: "hespital"
 - id: ex-hl-mc1
   type: multiple-choice
   prompt: Precisas mercar pan. Ta qué tipo de botiga vas?
@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ye a panadería. "Oki(n)" se relaciona con "ogi" (pan) — o puesto d''o pan.'
+  explanation: '"Okindegia" ye a fornería. "Oki(n)" se relaciona con "ogi" (pan) — o puesto d''o pan.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" ye…'
@@ -51,7 +51,7 @@ exercises:
   explanation: '"Osasun" significa "salut" y "etxe(a)" ye "casa": literalment "casa d''a salut" = ambulatorio u centro de salut.'
 - id: ex-hl-fb1
   type: fill-in-blank
-  prompt: Voi a sacar diners, voi a o banco = ___ noa.
+  prompt: 'Voi a sacar diners, voi ta o banco = ___ noa.'
   answers:
   - Banketxera
   - banketxera

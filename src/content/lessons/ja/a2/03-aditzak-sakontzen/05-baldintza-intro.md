@@ -40,32 +40,32 @@ exercises:
 - id: ex-a2-ad5-fc
   type: flashcards
   cards:
-  - eu: banaiz
-    es: もし私が〜なら／〜いるなら
-  - eu: bazara
-    es: もし君が〜なら／〜いるなら
-  - eu: bada
-    es: もし〜なら／〜いるなら
-  - eu: badut
-    es: もし私がそれを持っているなら
-  - eu: baduzu
-    es: もし君がそれを持っているなら
-  - eu: badu
-    es: もし（彼が）それを持っているなら
-  - eu: banintz
-    es: もし私が〜だったら
-  - eu: banu
-    es: もし私が（それを）持っていたら
-  - eu: balitz
-    es: もし〜だったら
-  - eu: izango nintzateke
-    es: （私は）〜だろうに
-  - eu: erosiko nuke
-    es: （私は）買うだろうに
-  - eu: joango ginateke
-    es: （私たちは）行くだろうに
-  - eu: lukete
-    es: （彼らは）持つだろうに
+  - eu: "banaiz"
+    es: "もし私が〜なら／〜いるなら"
+  - eu: "bazara"
+    es: "もしあなたが〜なら／〜いるなら"
+  - eu: "bada"
+    es: "もし〜なら／〜いるなら"
+  - eu: "badut"
+    es: "もし私がそれを持っているなら"
+  - eu: "baduzu"
+    es: "もしあなたがそれを持っているなら"
+  - eu: "badu"
+    es: "もし（彼が）それを持っているなら"
+  - eu: "banintz"
+    es: "もし私が〜だったら"
+  - eu: "banu"
+    es: "もし私が（それを）持っていたら"
+  - eu: "balitz"
+    es: "もし〜だったら"
+  - eu: "izango nintzateke"
+    es: "（私は）〜だろうに"
+  - eu: "erosiko nuke"
+    es: "（私は）買うだろうに"
+  - eu: "joango ginateke"
+    es: "（私たちは）行くだろうに"
+  - eu: "lukete"
+    es: "（彼らは）持つだろうに"
 - id: ex-a2-ad5-mp
   type: match-pairs
   pairs:

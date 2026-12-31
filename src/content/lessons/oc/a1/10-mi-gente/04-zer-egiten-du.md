@@ -24,20 +24,20 @@ exercises:
   explanation: "\"Ospitalean\" = en espitau (ospitale + locatiu -an), \"lan egiten du\" = trabalhe (3au persona)."
 - id: ex-10-04-fb1
   type: fill-in-blank
-  prompt: Viu en Pamplona = Iruñean ___ da.
+  prompt: 'Viu en Pampalona = Iruñean ___ da.'
   answers:
   - bizi
-  explanation: '"Bizi da" = viu. Tàra 1a persona serie "bizi naiz".'
+  explanation: '"Bizi da" = viu. Entara 1a persona serie "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "\"Berak euskaltegian lan egiten du\" — en quina profession encaixe melhor?"
+  prompt: '"Berak euskaltegian lan egiten du" — en quina profession encaishe milhor?'
   options:
     - "sukaldaria"
     - "irakaslea"
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Se trabalhe en un euskaltegi, lo mès probable ei que sigue professor/a (irakaslea)."
+  explanation: 'Se trabalhe en un euskaltegi, çò de mès probable ei que sigue professor/a (irakaslea).'
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: A 40 ans = Berrogei urte ___.
@@ -50,36 +50,36 @@ exercises:
 - id: ex-10-04-fc
   type: flashcards
   cards:
-  - eu: Zer egiten du?
-    es: Qué hè?
-  - eu: Non bizi da?
-    es: On viu?
-  - eu: Non lan egiten du?
-    es: On trabalhe?
-  - eu: Bera medikua da
-    es: Eth/era ei mètge/metgessa
-  - eu: Ospitalean lan egiten du
-    es: Trabalhe en espitau
-  - eu: Eskolan lan egiten du
-    es: Trabalhe ena escòla
-  - eu: Tabernan lan egiten du
-    es: Trabalhe ena tauèrna
-  - eu: Bulegoan lan egiten du
-    es: Trabalhe ena oficina
-  - eu: Iruñean bizi da
-    es: Viu en Pamplona
-  - eu: Hogeita hamar urte ditu
-    es: A 30 ans
-  - eu: Ezkonduta dago
-    es: Ei maridat/ada
-  - eu: Ezkongabea da
-    es: Ei soltèr/èra
-  - eu: Bi seme-alaba ditu
-    es: A dus hilhs
-  - eu: Bakarrik bizi da
-    es: Viu solet/a
-  - eu: Lagunekin bizi da
-    es: Viu damb es sòns amics
+  - eu: "Zer egiten du?"
+    es: "Qué hè?"
+  - eu: "Non bizi da?"
+    es: "On viu?"
+  - eu: "Non lan egiten du?"
+    es: "On trabalhe?"
+  - eu: "Bera medikua da"
+    es: "Eth/era ei mètge/metgessa"
+  - eu: "Ospitalean lan egiten du"
+    es: "Trabalhe en espitau"
+  - eu: "Eskolan lan egiten du"
+    es: "Trabalhe ena escòla"
+  - eu: "Tabernan lan egiten du"
+    es: "Trabalhe en bar"
+  - eu: "Bulegoan lan egiten du"
+    es: "Trabalhe en burèu"
+  - eu: "Iruñean bizi da"
+    es: "Viu en Pampalona"
+  - eu: "Hogeita hamar urte ditu"
+    es: "A 30 ans"
+  - eu: "Ezkonduta dago"
+    es: "Ei maridat/ada"
+  - eu: "Ezkongabea da"
+    es: "Ei soltèr/èra"
+  - eu: "Bi seme-alaba ditu"
+    es: "A dus hilhs"
+  - eu: "Bakarrik bizi da"
+    es: "Viu solet/a"
+  - eu: "Lagunekin bizi da"
+    es: "Viu damb es sòns amics"
 - id: ex-10-04-mp
   type: match-pairs
   pairs:

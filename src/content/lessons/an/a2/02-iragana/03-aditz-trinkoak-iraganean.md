@@ -32,7 +32,7 @@ exercises:
   explanation: '*Nentorren* = yo veniba. A suya parella en present ye *nator* (viengo).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garazi andaba (paseaba) por o mont = Garazi mendian ___ .
+  prompt: 'Garazi andaba (paseyaba) por o mont = Garazi mendian ___ .'
   answers:
   - zebilen
   - ibiltzen zen
@@ -52,47 +52,47 @@ exercises:
 - id: ex-a2-ir3-fc
   type: flashcards
   cards:
-  - eu: nindoan
-    es: iba (yo)
-  - eu: zindoazen
-    es: ibas (tu)
-  - eu: zihoan
-    es: iba (él/ella)
-  - eu: gindoazen
-    es: ibanos
-  - eu: zihoazen
-    es: iban
-  - eu: nentorren
-    es: veniba (yo)
-  - eu: zentozen
-    es: venibas
-  - eu: zetorren
-    es: veniba (él/ella)
-  - eu: gentozen
-    es: venibanos
-  - eu: zetozen
-    es: veniban
-  - eu: nenbilen
-    es: andaba (yo)
-  - eu: zebilen
-    es: andaba (él/ella)
-  - eu: zebiltzan
-    es: andaban
+  - eu: "nindoan"
+    es: "iba (yo)"
+  - eu: "zindoazen"
+    es: "ibas (tu)"
+  - eu: "zihoan"
+    es: "iba (él/ella)"
+  - eu: "gindoazen"
+    es: "íbanos"
+  - eu: "zihoazen"
+    es: "iban"
+  - eu: "nentorren"
+    es: "veniba (yo)"
+  - eu: "zentozen"
+    es: "venibas"
+  - eu: "zetorren"
+    es: "veniba (él/ella)"
+  - eu: "gentozen"
+    es: "veníbanos"
+  - eu: "zetozen"
+    es: "veniban"
+  - eu: "nenbilen"
+    es: "andaba (yo)"
+  - eu: "zebilen"
+    es: "andaba (él/ella)"
+  - eu: "zebiltzan"
+    es: "andaban"
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: iba yo
-  - eu: nentorren
-    es: veniba yo
-  - eu: nenbilen
-    es: andaba yo
-  - eu: neukan
-    es: teneba yo
-  - eu: nekien
-    es: sabeba yo
-  - eu: nengoen
-    es: estaba yo
+  - eu: "nindoan"
+    es: "iba yo"
+  - eu: "nentorren"
+    es: "veniba yo"
+  - eu: "nenbilen"
+    es: "andaba yo"
+  - eu: "neukan"
+    es: "teneba yo"
+  - eu: "nekien"
+    es: "sapeba yo"
+  - eu: "nengoen"
+    es: "estaba yo"
 ---
 
 Os **verbos sinteticos** (*aditz trinkoak*) son os pocos verbos bascos que se conchugan **sin auxiliar**, en una sola parola. Ya conoixes as suyas formas en present: *noa, nator, nabil, daukat, dakit, nago*. En pasau tienen formas paralelas que cal reconoixer y, as más frecuents, fer servir.

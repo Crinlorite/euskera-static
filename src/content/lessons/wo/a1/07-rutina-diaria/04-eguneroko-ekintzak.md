@@ -27,7 +27,7 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" maanaam mooy…'
   options:
-  - 'Ndékki naa téy ci suba'
+  - 'Ndékki naa tey ci suba'
   - 'Damay ndékki bés bu ne'
   - 'Dinaa ndékki ëllëg'
   - 'Maa ngi ndékki léegi'

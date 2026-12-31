@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-esk-mc1
   type: multiple-choice
-  prompt: '"Na pierwsze danie wezmę sałatkę" mówi się…'
+  prompt: '„Na pierwsze danie wezmę sałatkę” mówi się…'
   options:
   - 'Hasteko, entsalada hartuko dut'
   - 'Hasteko, entsalada hartu dut'
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Hasteko* (na początek) + *entsalada hartuko dut* (wezmę sałatkę). Typowa struktura.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: "\"Dla mnie ryba\" mówi się…"
+  prompt: '„Dla mnie ryba” mówi się…'
   options:
   - 'Niretzat, arraina'
   - 'Zuretzat, arraina'
@@ -33,7 +33,7 @@ exercises:
   explanation: "*Niretzat* — „dla mnie” (odbiorca). To naturalny zwrot podczas zamawiania przy wspólnym stole."
 - id: ex-esk-fb1
   type: fill-in-blank
-  prompt: Aby zapytać "a dla ciebie?" swojego towarzysza = Eta ___?
+  prompt: 'Aby zapytać „a dla ciebie?” swojego towarzysza = Eta ___?'
   answers:
   - zuretzat
   - zuretzako
@@ -43,7 +43,7 @@ exercises:
   explanation: '*Zuretzat* — „dla ciebie” (używane zarówno w sytuacjach formalnych, jak i nieformalnych).'
 - id: ex-esk-fb2
   type: fill-in-blank
-  prompt: '"Na drugie mięso" = Bigarrenerako, ___'
+  prompt: '„Na drugie mięso” = Bigarrenerako, ___'
   answers:
   - haragia
   - okela

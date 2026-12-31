@@ -50,7 +50,7 @@ exercises:
   - oinez ibili
   - paseatzea
   - paseatu
-  explanation: 'من بعد *hobe litzateke* (كون كان حسن) كنستعملو الفعل بصيغة الاسم ب *-tzea*: *ibiltzea*.'
+  explanation: 'من بعد *hobe litzateke* (كون كان حسن) كنستعملو الفعل بصيغة الاسم بـ *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:

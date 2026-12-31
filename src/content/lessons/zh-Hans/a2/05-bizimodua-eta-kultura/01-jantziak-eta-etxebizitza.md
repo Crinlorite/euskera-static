@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-bz1-mc1
   type: multiple-choice
-  prompt: '"Etxebizitza alokairuan dago" 意思是…'
+  prompt: '"Etxebizitza alokairuan dago" 意思是……'
   options:
   - 住房是空的
   - 住房正在出租

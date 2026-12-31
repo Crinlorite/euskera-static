@@ -19,7 +19,7 @@ exercises:
   - كنعرف نقرا
   - راني كنقرا
   answer: 1
-  explanation: 'الفعل ب *-tzea* كيولّي "حاجة": irakur**tzea** = القراية → كتعجبني القراية. هادي هي القطعة الأساسية ديال الدرس.'
+  explanation: 'الفعل بـ *-tzea* كيولّي "حاجة": irakur**tzea** = القراية → كتعجبني القراية. هادي هي القطعة الأساسية ديال الدرس.'
 - id: ex-a2-na4-mc2
   type: multiple-choice
   prompt: شمن جملة مبنية مزيان باش تقول "كتعجبني الطيابة بزاف"؟
@@ -29,12 +29,12 @@ exercises:
   - Asko gustatzen zait kozinatzea
   - Sukaldea gustatzen naiz
   answer: 2
-  explanation: '*Gustatzen zait* + فعل ب *-tzea*: (asko) gustatzen zait kozina**tzea**. اللخرة كتخلط NOR-NORI (zait، ماشي naiz).'
+  explanation: '*Gustatzen zait* + فعل بـ *-tzea*: (asko) gustatzen zait kozina**tzea**. اللخرة كتخلط NOR-NORI (zait، ماشي naiz).'
 - id: ex-a2-na4-fb1
   type: fill-in-blank
   prompt: "كيعجبني نصوّر = argazkiak ___ gustatzen zait."
   answers: ["ateratzea", "egitea", hartzea]
-  explanation: "Atera → atera**tzea** (التصوير/الإخراج). مع gustatzen zait، الفعل كيولّي اسم ب -tzea."
+  explanation: 'Atera → atera**tzea** (التصوير/الإخراج). مع gustatzen zait، الفعل كيولّي اسم بـ -tzea.'
 - id: ex-a2-na4-fb2
   type: fill-in-blank
   prompt: الهواية المفضلة ديالي هي السفر = nire ___ gogokoena bidaiatzea da.
@@ -45,7 +45,7 @@ exercises:
   - afiziorik
   - hobby
   - hobbyrik
-  explanation: '*Zaletasuna* = الهواية. "Nire zaletasun gogokoena" ولا "nire zaletasunik gogokoena" — بجوج صحاح (التفضيل ب -ik، الوحدة 04).'
+  explanation: '*Zaletasuna* = الهواية. "Nire zaletasun gogokoena" ولا "nire zaletasunik gogokoena" — بجوج صحاح (التفضيل بـ -ik، الوحدة 04).'
 - id: ex-a2-na4-fc
   type: flashcards
   cards:

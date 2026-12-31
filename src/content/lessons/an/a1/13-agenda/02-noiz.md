@@ -40,7 +40,7 @@ exercises:
   - datorren
   - hurrengo
   - heldu den
-  explanation: '*Datorren* — "o/a que viene" (literal: "que viene"). *Datorren astean* ye a forma estándard.'
+  explanation: '*Datorren* — "o/a que viene" (literal: "que viene"). *Datorren astean* ye a forma estándar.'
 - id: ex-noiz-fb2
   type: fill-in-blank
   prompt: '"Cuan viens?" = ___ zatoz?'

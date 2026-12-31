@@ -15,18 +15,18 @@ exercises:
 - id: ex-04-pp-mp
   type: match-pairs
   pairs:
-  - eu: ni
-    es: yo
-  - eu: zu
-    es: tu/usté
-  - eu: hura
-    es: él/ella
-  - eu: gu
-    es: nós
-  - eu: zuek
-    es: vós
-  - eu: haiek
-    es: ellos/ellas
+  - eu: "ni"
+    es: "yo"
+  - eu: "zu"
+    es: "tu/usté"
+  - eu: "hura"
+    es: "él/ella"
+  - eu: "gu"
+    es: "nós"
+  - eu: "zuek"
+    es: "vós"
+  - eu: "haiek"
+    es: "ellos/elles"
 - id: ex-04-pp-fb1
   type: fill-in-blank
   prompt: Gu lagunak ___ (somos).

@@ -51,32 +51,32 @@ exercises:
 - id: ex-noiz-fc
   type: flashcards
   cards:
-  - eu: atzo
-    es: ontem
-  - eu: gaur
-    es: hoje
-  - eu: bihar
-    es: amanhã
-  - eu: etzi
-    es: depois de amanhã
-  - eu: datorren astean
-    es: a semana que vem
-  - eu: datorren astelehenean
-    es: a segunda-feira que vem
-  - eu: datorren urtean
-    es: o ano que vem
-  - eu: asteburuan
-    es: o fim de semana
-  - eu: aste honetan
-    es: esta semana
-  - eu: orain
-    es: agora
-  - eu: gero
-    es: logo, depois
-  - eu: lehen
-    es: antes
-  - eu: noiz?
-    es: quando?
+  - eu: "atzo"
+    es: "ontem"
+  - eu: "gaur"
+    es: "hoje"
+  - eu: "bihar"
+    es: "amanhã"
+  - eu: "etzi"
+    es: "depois de amanhã"
+  - eu: "datorren astean"
+    es: "a semana que vem"
+  - eu: "datorren astelehenean"
+    es: "a segunda-feira que vem"
+  - eu: "datorren urtean"
+    es: "o ano que vem"
+  - eu: "asteburuan"
+    es: "o fim de semana"
+  - eu: "aste honetan"
+    es: "esta semana"
+  - eu: "orain"
+    es: "agora"
+  - eu: "gero"
+    es: "depois, mais tarde"
+  - eu: "lehen"
+    es: "antes"
+  - eu: "noiz?"
+    es: "quando?"
 - id: ex-noiz-mp
   type: match-pairs
   pairs:

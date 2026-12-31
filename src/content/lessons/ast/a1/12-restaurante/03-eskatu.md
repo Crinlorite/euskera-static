@@ -40,7 +40,7 @@ exercises:
   - zuretako
   - zeuretzat
   - hiretzat
-  explanation: '*Zuretzat* — "pa ti" (cortés/vusté-tu).'
+  explanation: '*Zuretzat* — "pa ti" (cortés/usté-tu).'
 - id: ex-esk-fb2
   type: fill-in-blank
   prompt: '"De segundu, carne" = Bigarrenerako, ___'

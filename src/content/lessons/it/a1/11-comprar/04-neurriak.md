@@ -33,7 +33,7 @@ exercises:
   explanation: '"*Dozena bat*" segue lo stesso schema di *kilo bat*: quantità + prodotto senza articolo.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Mezzo chilo di pomodoro" = kilo ___ tomate.'
+  prompt: '"Mezzo chilo di pomodori" = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat

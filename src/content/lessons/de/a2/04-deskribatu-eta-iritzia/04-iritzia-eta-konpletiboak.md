@@ -5,7 +5,7 @@ code: 04-iritzia-eta-konpletiboak
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 4
-title: Iritzia eta konpletiboak — Meinung äußern und Kompletivsätze mit -ela
+title: Iritzia eta konpletiboak – Meinung äußern und Kompletivsätze mit -ela
 estimatedMinutes: 13
 covers:
 - a2-opinion
@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-de4-mc1
   type: multiple-choice
-  prompt: '"Uste dut ona dela" bedeutet...'
+  prompt: '„Uste dut ona dela“ bedeutet...'
   options:
   - Ich glaube, dass es gut ist
   - Ich denke, gut zu sein
   - Ist es gut?
   - Ich glaube nicht, dass es gut ist
   answer: 0
-  explanation: '*Uste dut + -ela* = "ich glaube, dass..." mit untergeordnetem Verb auf -ela. *Da → dela*.'
+  explanation: '*Uste dut + -ela* = „ich glaube, dass...“ mit untergeordnetem Verb auf -ela. *Da → dela*.'
 - id: ex-a2-de4-mc2
   type: multiple-choice
   prompt: Wie sagt man „weil“ als unterordnendes Suffix auf Baskisch?
@@ -31,7 +31,7 @@ exercises:
   - hala ere
   - -lako
   answer: 3
-  explanation: '*-lako* ist das kausale unterordnende Suffix: *etorri delako* = "weil er/sie gekommen ist". *Zeren* ist die alternative einleitende Konjunktion.'
+  explanation: '*-lako* ist das kausale unterordnende Suffix: *etorri delako* = „weil er/sie gekommen ist“. *Zeren* ist die alternative einleitende Konjunktion.'
 - id: ex-a2-de4-fb1
   type: fill-in-blank
   prompt: Ich weiß, dass er/sie kommen wird = Badakit etorriko ___ .
@@ -117,11 +117,11 @@ Wenn die Meinung einen weiteren Satz einleitet, trägt das untergeordnete Verb d
 | *nuen* | *nuela* | dass ich es hatte |
 | *etorriko da* | *etorriko **dela*** | dass er/sie/es kommen wird |
 
-> *Uste dut Anboto pozik **dagoela**.* — Ich glaube, dass Anboto glücklich ist.
+> *Uste dut Anboto pozik **dagoela**.* – Ich glaube, dass Anboto glücklich ist.
 >
-> *Badakit gauza zailak gertatu **direla**.* — Ich weiß, dass schwierige Dinge passiert sind.
+> *Badakit gauza zailak gertatu **direla**.* – Ich weiß, dass schwierige Dinge passiert sind.
 >
-> *Argi dago euskaraz hobeto hitz egiten **duela**.* — Es ist klar, dass er/sie besser Baskisch spricht.
+> *Argi dago euskaraz hobeto hitz egiten **duela**.* – Es ist klar, dass er/sie besser Baskisch spricht.
 
 ## Verneinung der Meinung: -**enik**
 
@@ -148,9 +148,9 @@ Diese Strukturen kombinieren *argi dago / egia da / garrantzitsua da…* + Satz 
 | Es ist logisch, dass… | *Logikoa da + -tzea* |
 | Es ist interessant, zu… | *Interesgarria da + -tzea* |
 
-> *Argi dago ikasten ari **zarela**.* — Es ist klar, dass du lernst.
+> *Argi dago ikasten ari **zarela**.* – Es ist klar, dass du lernst.
 >
-> *Garrantzitsua da euskaraz **hitz egitea**.* — Es ist wichtig, Baskisch zu sprechen.
+> *Garrantzitsua da euskaraz **hitz egitea**.* – Es ist wichtig, Baskisch zu sprechen.
 
 ## Kausalsätze: *-lako* und *zeren*
 
@@ -167,9 +167,9 @@ Um einen **Grund** auszudrücken („weil“), hast du zwei Möglichkeiten:
 | Weil es wichtig ist | *Garrantzitsua **delako*** |
 | Weil es mir nicht gefällt | *Ez zaidalako gustatzen* |
 
-> *Etxean nago **gaixorik nagoelako**.* — Ich bin zu Hause, weil ich krank bin.
+> *Etxean nago **gaixorik nagoelako**.* – Ich bin zu Hause, weil ich krank bin.
 >
-> *Bilbora joaten naiz lana **bertan dudalako**.* — Ich fahre nach Bilbao, weil meine Arbeit dort ist.
+> *Bilbora joaten naiz lana **bertan dudalako**.* – Ich fahre nach Bilbao, weil meine Arbeit dort ist.
 
 ### Konjunktion *zeren* (am Satzanfang)
 

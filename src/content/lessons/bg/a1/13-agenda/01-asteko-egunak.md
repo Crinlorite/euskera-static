@@ -33,7 +33,7 @@ exercises:
   explanation: '*Asteburua* — уикенд, буквално "краят на седмицата".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"В понеделник ходя в спортния комплекс\" = ___ kiroldegira noa."
+  prompt: '"В понеделник отивам в спортния комплекс" = ___ kiroldegira noa.'
   answers: ["Astelehenean", "astelehenean"]
   explanation: "*-(e)an* при дните = \"в\". *Astelehenean* — \"в понеделник\"."
 - id: ex-eg-fb2
@@ -141,7 +141,7 @@ exercises:
 
 | Баски | Български |
 |---|---|
-| *Astelehenean kiroldegira noa.* | В понеделник ходя в спортния комплекс. |
+| *Astelehenean kiroldegira noa.* | В понеделник отивам в спортния комплекс. |
 | *Asteartean euskara klasea dut.* | Във вторник имам урок по баски. |
 | *Ostiralean parranda egiten dugu.* | В петък излизаме да купонясваме. |
 | *Larunbatean familiaren etxera joango naiz.* | В събота ще отида при семейството. |

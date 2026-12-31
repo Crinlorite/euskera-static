@@ -22,7 +22,7 @@ exercises:
   explanation: '*Pasahitza* = كلمة المرور (pasa + hitza, "كلمة العبور"). المأساة الرقمية العالمية.'
 - id: ex-a2-ge4-mc2
   type: multiple-choice
-  prompt: كيف تطلب كلمة مرور الواي فاي في مقهى؟
+  prompt: 'كيف تطلب كلمة مرور الواي فاي في حانة؟'
   options:
   - Wifia hondatuta dago?
   - Zein da wifiaren pasahitza?

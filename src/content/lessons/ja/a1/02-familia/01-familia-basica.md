@@ -22,7 +22,7 @@ exercises:
     - { eu: "alaba", es: "娘" }
 - id: ex-fb-mc1
   type: multiple-choice
-  prompt: Maialenには姉妹が一人います。Maialenの視点から「姉妹」は何と言いますか？
+  prompt: 'マイアレンには姉妹が一人います。マイアレンの視点から「姉妹」は何と言いますか？'
   options:
   - arreba
   - ahizpa
@@ -53,7 +53,7 @@ exercises:
     es: 兄弟姉妹
 - id: ex-fb-fb1
   type: fill-in-blank
-  prompt: 'Egoitzは男性で、「私の姉妹はMaialenです」と言っています = Nire ___ Maialen da.'
+  prompt: 'エゴイツは男性で、「私の姉妹はマイアレンです」と言っています = Nire ___ Maialen da.'
   answers: ['arreba']
   explanation: '男性の姉妹は「arreba」、女性の姉妹は「ahizpa」です。'
 ---

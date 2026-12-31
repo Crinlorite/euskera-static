@@ -15,66 +15,66 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" 的意思是……'
   options:
-  - 我正在读书
-  - 我读过这本书
-  - 我读了这本书
-  - 我将要读这本书
+  - '我正在读书'
+  - '我今天读了这本书'
+  - '我读了这本书'
+  - '我将要读这本书'
   answer: 2
-  explanation: '*Nuen* 是 *dut* (我...它) 的过去时。*Irakurri nuen* = “我读了”（完成的过去动作）。'
+  explanation: '*Nuen* 是 *dut* (我……它) 的过去时。*Irakurri nuen* = “我读了”（完成的过去动作）。'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
-  prompt: “ukan” 的哪种过去时形式对应“他们...它”？
+  prompt: '“ukan” 的哪种过去时形式对应“他们……它”？'
   options:
   - zuten
   - zituen
   - zenuten
   - dute
   answer: 0
-  explanation: '*Zuten* = “他们...它”（单数宾语），过去时。*Zituzten* 用于复数宾语。'
+  explanation: '*Zuten* = “他们……它”（单数宾语），过去时。*Zituzten* 用于复数宾语。'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: 我买了门票 = Sarrerak erosi ___ .
+  prompt: '我当时买了门票 = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 因为宾语是复数 (sarrerak)，所以助动词要用复数形式：*nituen*。
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: "Lander 有一辆红色的车 = Landerrek auto gorri bat ___ ."
+  prompt: 'Lander 以前有一辆红色的车 = Landerrek auto gorri bat ___ .'
   answers: ["zeukan", "zuen"]
   explanation: "*Eduki* 的综合过去时，第三人称单数形式是 *zeukan*。*zuen*（来自 *ukan*）也是正确的。"
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
-  - eu: nuen
-    es: 我...它 (过去时)
-  - eu: zenuen
-    es: 你...它 (过去时)
-  - eu: zuen
-    es: 他/她...它 (过去时)
-  - eu: genuen
-    es: 我们...它 (过去时)
-  - eu: zenuten
-    es: 你们...它 (过去时)
-  - eu: zuten
-    es: 他们...它 (过去时)
-  - eu: nituen
-    es: 我...它们 (过去时, 复数宾语)
-  - eu: zenituen
-    es: 你...它们 (过去时)
-  - eu: zituen
-    es: 他/她...它们 (过去时)
-  - eu: genituen
-    es: 我们...它们 (过去时)
-  - eu: zituzten
-    es: 他们...它们 (过去时)
-  - eu: neukan
-    es: 我曾有 (综合动词, eduki)
-  - eu: zeukan
-    es: 他/她曾有
-  - eu: nekien
-    es: 我（当时）知道 (jakin)
-  - eu: zekien
-    es: 他/她（当时）知道
+  - eu: "nuen"
+    es: "我……它 (过去时)"
+  - eu: "zenuen"
+    es: "你……它 (过去时)"
+  - eu: "zuen"
+    es: "他/她……它 (过去时)"
+  - eu: "genuen"
+    es: "我们……它 (过去时)"
+  - eu: "zenuten"
+    es: "你们……它 (过去时)"
+  - eu: "zuten"
+    es: "他们……它 (过去时)"
+  - eu: "nituen"
+    es: "我……它们 (过去时, 复数宾语)"
+  - eu: "zenituen"
+    es: "你……它们 (过去时)"
+  - eu: "zituen"
+    es: "他/她……它们 (过去时)"
+  - eu: "genituen"
+    es: "我们……它们 (过去时)"
+  - eu: "zituzten"
+    es: "他们……它们 (过去时)"
+  - eu: "neukan"
+    es: "我曾有 (综合动词, eduki)"
+  - eu: "zeukan"
+    es: "他/她曾有"
+  - eu: "nekien"
+    es: "我（当时）知道 (jakin)"
+  - eu: "zekien"
+    es: "他/她（当时）知道"
 - id: ex-a2-ir2-mp
   type: match-pairs
   pairs:

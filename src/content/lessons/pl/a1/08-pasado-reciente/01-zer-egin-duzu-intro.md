@@ -34,45 +34,45 @@ exercises:
   explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen to czas przeszły niedawny. Z -tzen to czynność powtarzalna.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Zjadłem = jan ___ (czasownik posiłkowy dla "ja + dopełnienie").
+  prompt: 'Zjadłem/Zjadłam (dzisiaj) = jan ___ (czasownik posiłkowy dla "ja + dopełnienie").'
   answers:
   - dut
-  explanation: '"Jan" (jeść) jest przechodni: wymaga ukan. "Ja" → *dut*. Wynik: *jan dut* (zjadłem).'
+  explanation: '"Jan" (jeść) jest przechodni: wymaga ukan. "Ja" → *dut*. Wynik: *jan dut* (zjadłem/zjadłam).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Poszedłem = joan ___ (czasownik posiłkowy dla "ja" bez dopełnienia).
+  prompt: 'Poszedłem/Poszłam (dzisiaj) = joan ___ (czasownik posiłkowy dla "ja" bez dopełnienia).'
   answers:
   - naiz
-  explanation: '"Joan" (iść) jest nieprzechodni: wymaga izan. "Ja" → *naiz*. Wynik: *joan naiz* (poszedłem).'
+  explanation: '"Joan" (iść) jest nieprzechodni: wymaga izan. "Ja" → *naiz*. Wynik: *joan naiz* (poszedłem/poszłam).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: Co dzisiaj zrobiłeś?
-  - eu: Zer egin du Mikelek?
-    es: Co zrobił Mikel?
-  - eu: Zer egin duzue gaur?
-    es: Co dzisiaj zrobiliście?
-  - eu: gaur
-    es: dzisiaj
-  - eu: gaur goizean
-    es: dzisiaj rano
-  - eu: gaur arratsaldean
-    es: dzisiaj po południu
-  - eu: partizipioa
-    es: 'imiesłów (forma czasownika: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: zjadłem
-  - eu: joan naiz
-    es: poszedłem
-  - eu: ikusi dut
-    es: zobaczyłem
-  - eu: etorri naiz
-    es: przyszedłem
-  - eu: gosaldu dut
-    es: zjadłem śniadanie
-  - eu: esnatu naiz
-    es: obudziłem się
+  - eu: "Zer egin duzu gaur?"
+    es: "Co dzisiaj zrobiłeś?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Co zrobił Mikel?"
+  - eu: "Zer egin duzue gaur?"
+    es: "Co dzisiaj zrobiliście?"
+  - eu: "gaur"
+    es: "dzisiaj"
+  - eu: "gaur goizean"
+    es: "dzisiaj rano"
+  - eu: "gaur arratsaldean"
+    es: "dzisiaj po południu"
+  - eu: "partizipioa"
+    es: "imiesłów (forma czasownika: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "zjadłem/zjadłam"
+  - eu: "joan naiz"
+    es: "poszedłem/poszłam"
+  - eu: "ikusi dut"
+    es: "zobaczyłem/zobaczyłam"
+  - eu: "etorri naiz"
+    es: "przyszedłem/przyszłam"
+  - eu: "gosaldu dut"
+    es: "zjadłem/zjadłam śniadanie"
+  - eu: "esnatu naiz"
+    es: "obudziłem/obudziłam się"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

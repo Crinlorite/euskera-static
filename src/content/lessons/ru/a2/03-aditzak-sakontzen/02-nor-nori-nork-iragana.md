@@ -5,7 +5,7 @@ code: 02-nor-nori-nork-iragana
 unit: 03-aditzak-sakontzen
 level: a2
 order: 2
-title: NOR-NORI-NORK в прошедшем времени — я ему сказал, он мне дал
+title: 'NOR-NORI-NORK в прошедшем времени — я ему сказал(а), он/она мне дал(а)'
 estimatedMinutes: 13
 covers:
 - a2-nor-nori-nork-past
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK, прошедшее время: «он/она ему/ей это». Вся фраза в прошедшем времени: «дал(а) ему/ей».'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Как сказать «Я тебе это сказал(а)»?
+  prompt: 'Как сказать «Я тебе это сказал(а)» (вчера)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = «я тебе это (прошедшее время)». *Esan nizun* = «я тебе это сказал(а)».'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Он/она дал(а) мне книгу = Liburu bat eman ___ .
+  prompt: 'Он/она дал(а) мне книгу (вчера) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = «он/она мне это (прошедшее время)».'

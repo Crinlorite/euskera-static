@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — متى تكون القيلولة؟'
   options:
-  - قبل الغداء
-  - أثناء الغداء
-  - بعد الغداء
-  - بدلاً من الغداء
+  - 'قبل الغداء'
+  - 'أثناء الغداء'
+  - 'بعد الغداء'
+  - 'بدلًا من الغداء'
   answer: 2
   explanation: '*Ondoren* (أو *eta gero*) بعد partizipioa = بعد: bazkaldu ondoren = بعد الغداء. العكس: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3

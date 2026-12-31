@@ -32,7 +32,7 @@ exercises:
   explanation: '*Pilota* (pilota bu Bask) ci *frontoia* lañu ko fo. Yeneen yi: féey, sportu welo ak joow.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
-  prompt: "Damaa antreene ñaari yoon ci ayubés = astean bitan ___ naiz."
+  prompt: 'Damay antreene ñaari yoon ci ayubés = astean bitan ___ naiz.'
   answers: ["entrenatzen", trebatzen, prestatzen]
   explanation: "*Entrenatu* = antreene; ànd na ak NOR: entrenatzen naiz. *Astean bitan* = ñaari yoon ci ayubés."
 - id: ex-a2-na3-fb2

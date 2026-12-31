@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK past: "he/she... it to him/her". Completed past: "he/she gave him/her".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: How do you say "I told you"?
+  prompt: 'How do you say "I told you" (yesterday)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "I... it to you (past)". *Esan nizun* = "I told you".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: He/she gave me a book = Liburu bat eman ___ .
+  prompt: 'He/she gave me a book (yesterday) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "he/she... it to me (past)".'

@@ -49,44 +49,44 @@ exercises:
 - id: ex-ileg-fc
   type: flashcards
   cards:
-  - eu: ilea
-    es: eth peu
-  - eu: begiak
-    es: es uelhs
-  - eu: ile beltza
-    es: peu nere
-  - eu: ile horia
-    es: peu ros
-  - eu: ile zuria
-    es: peu blanc/canós
-  - eu: ile gorria
-    es: peu arrogent
-  - eu: ile motza
-    es: peu cuert
-  - eu: ile luzea
-    es: peu long
-  - eu: ile lisoa
-    es: peu lis
-  - eu: ile kizkurra
-    es: peu risat
-  - eu: begi urdinak
-    es: uelhs blus
-  - eu: begi marroiak
-    es: uelhs marrons
-  - eu: begi berdeak
-    es: uelhs verds
-  - eu: begi argiak
-    es: uelhs clars
-  - eu: begi ilunak
-    es: uelhs escurs
-  - eu: betaurrekoduna
-    es: que pòrte ulhères
-  - eu: bizarduna
-    es: damb barba
-  - eu: biboteduna
-    es: damb mostaisha
-  - eu: burusoila
-    es: cauv
+  - eu: "ilea"
+    es: "eth peu"
+  - eu: "begiak"
+    es: "es uelhs"
+  - eu: "ile beltza"
+    es: "peu nere"
+  - eu: "ile horia"
+    es: "peu ros"
+  - eu: "ile zuria"
+    es: "peu blanc/canós"
+  - eu: "ile gorria"
+    es: "peu ròi"
+  - eu: "ile motza"
+    es: "peu cuert"
+  - eu: "ile luzea"
+    es: "peu long"
+  - eu: "ile lisoa"
+    es: "peu lis"
+  - eu: "ile kizkurra"
+    es: "peu frisat"
+  - eu: "begi urdinak"
+    es: "uelhs blus"
+  - eu: "begi marroiak"
+    es: "uelhs marrons"
+  - eu: "begi berdeak"
+    es: "uelhs verds"
+  - eu: "begi argiak"
+    es: "uelhs clars"
+  - eu: "begi ilunak"
+    es: "uelhs escurs"
+  - eu: "betaurrekoduna"
+    es: "que pòrte ulhères"
+  - eu: "bizarduna"
+    es: "damb barba"
+  - eu: "biboteduna"
+    es: "damb mostacha"
+  - eu: "burusoila"
+    es: "calvet"
 - id: ex-ileg-mp
   type: match-pairs
   pairs:

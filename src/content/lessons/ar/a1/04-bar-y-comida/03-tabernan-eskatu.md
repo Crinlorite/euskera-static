@@ -52,30 +52,30 @@ exercises:
 - id: ex-tab-fc
   type: flashcards
   cards:
-  - eu: mesedez
-    es: من فضلك
-  - eu: eskerrik asko
-    es: شكرًا جزيلاً
-  - eu: ez horregatik
-    es: على الرحب والسعة
-  - eu: Zer nahi duzu?
-    es: ماذا تريد؟
-  - eu: Nahi duzu kafea?
-    es: هل تريد قهوة؟
-  - eu: Kafe bat mesedez
-    es: فنجان قهوة، من فضلك
-  - eu: Hartuko dut...
-    es: سآخذ...
-  - eu: Niretzat...
-    es: لي...
-  - eu: Beste bat mesedez
-    es: واحد آخر، من فضلك
-  - eu: Aizu!
-    es: لو سمحت! / اسمع! (لمناداة النادل)
-  - eu: ona dago
-    es: إنه لذيذ
-  - eu: goxoa da
-    es: إنه شهي/لذيذ
+  - eu: "mesedez"
+    es: "من فضلك"
+  - eu: "eskerrik asko"
+    es: "شكرًا جزيلًا"
+  - eu: "ez horregatik"
+    es: "على الرحب والسعة"
+  - eu: "Zer nahi duzu?"
+    es: "ماذا تريد؟"
+  - eu: "Nahi duzu kafea?"
+    es: "هل تريد قهوة؟"
+  - eu: "Kafe bat mesedez"
+    es: "فنجان قهوة، من فضلك"
+  - eu: "Hartuko dut..."
+    es: "سآخذ..."
+  - eu: "Niretzat..."
+    es: "لي..."
+  - eu: "Beste bat mesedez"
+    es: "واحد آخر، من فضلك"
+  - eu: "Aizu!"
+    es: "لو سمحت! / اسمع! (لمناداة النادل)"
+  - eu: "ona dago"
+    es: "إنه لذيذ"
+  - eu: "goxoa da"
+    es: "إنه شهي/لذيذ"
 - id: ex-tab-mp
   type: match-pairs
   pairs:

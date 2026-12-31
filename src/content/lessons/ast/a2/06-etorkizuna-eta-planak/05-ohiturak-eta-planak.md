@@ -55,34 +55,34 @@ exercises:
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
-  - eu: joan ohi naiz
-    es: suelo dir
-  - eu: egin ohi dut
-    es: suelo facer
-  - eu: bazkaldu ohi dugu
-    es: solemos comer
-  - eu: etorri ohi da
-    es: suel venir
-  - eu: erre ohi nuen
-    es: solía fumar
-  - eu: joan ohi ginen
-    es: solíemos dir
-  - eu: normalean
-    es: normalmente
-  - eu: gehienetan
-    es: les más de les vegaes
-  - eu: batzuetan
-    es: a vegaes
-  - eu: ia beti
-    es: casi siempre
-  - eu: ia inoiz ez
-    es: casi nunca
-  - eu: igandeetan
-    es: los domingos
-  - eu: goizero
-    es: cada mañana
-  - eu: urtero
-    es: cada añu
+  - eu: "joan ohi naiz"
+    es: "suelo dir"
+  - eu: "egin ohi dut"
+    es: "suelo facer"
+  - eu: "bazkaldu ohi dugu"
+    es: "solemos comer"
+  - eu: "etorri ohi da"
+    es: "suel venir"
+  - eu: "erre ohi nuen"
+    es: "solía fumar"
+  - eu: "joan ohi ginen"
+    es: "solíemos dir"
+  - eu: "normalean"
+    es: "normalmente"
+  - eu: "gehienetan"
+    es: "les más de les vegaes"
+  - eu: "batzuetan"
+    es: "a vegaes"
+  - eu: "ia beti"
+    es: "cuasi siempre"
+  - eu: "ia inoiz ez"
+    es: "cuasi nunca"
+  - eu: "igandeetan"
+    es: "los domingos"
+  - eu: "goizero"
+    es: "cada mañana"
+  - eu: "urtero"
+    es: "cada añu"
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:

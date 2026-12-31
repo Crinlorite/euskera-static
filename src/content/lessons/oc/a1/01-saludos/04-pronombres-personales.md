@@ -5,7 +5,7 @@ code: 04-pronombres-personales
 unit: 01-saludos
 level: a1
 order: 4
-title: Pronoms personaus
+title: 'Pronòms personaus'
 estimatedMinutes: 12
 covers:
 - personal-pronouns
@@ -29,7 +29,7 @@ exercises:
     es: eri/eres
 - id: ex-04-pp-fb1
   type: fill-in-blank
-  prompt: Gu lagunak ___ (sèm).
+  prompt: 'Gu lagunak ___ (èm).'
   answers:
   - gara
   explanation: Entà "nosati" era forma de "izan" ei "gara".

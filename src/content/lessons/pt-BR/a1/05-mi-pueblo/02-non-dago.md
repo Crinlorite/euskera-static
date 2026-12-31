@@ -27,7 +27,7 @@ exercises:
   prompt: Donostia + locativo (em Donostia) = Donostia___.
   answers:
   - n
-  explanation: 'As palavras terminadas em -a orgânica só acrescentam -n: Donostian.'
+  explanation: 'As palavras terminadas em -a orgânico só acrescentam -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
   prompt: Madril (Madri) + locativo = Madril___.
@@ -93,13 +93,20 @@ exercises:
 - id: ex-nd-mp
   type: match-pairs
   pairs:
-  - { eu: 'Botika kalean dago', es: 'A farmácia está na rua' }
-  - { eu: 'Liburuak mahaian daude', es: 'Os livros estão na mesa' }
-  - { eu: 'Ikaslea ikasgelan dago', es: 'O aluno está na sala de aula' }
-  - { eu: 'Aita tabernan dago', es: 'Papai está no bar' }
-  - { eu: 'Ni euskaltegian nago', es: 'Eu estou no euskaltegi' }
-  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao está em Bizkaia' }
-  - { eu: 'Non nago?', es: 'Onde estou?' }
+  - eu: "Botika kalean dago"
+    es: "A farmácia está na rua"
+  - eu: "Liburuak mahaian daude"
+    es: "Os livros estão na mesa"
+  - eu: "Ikaslea ikasgelan dago"
+    es: "O aluno está na sala de aula"
+  - eu: "Aita tabernan dago"
+    es: "O pai está no bar"
+  - eu: "Ni euskaltegian nago"
+    es: "Eu estou no euskaltegi"
+  - eu: "Bilbo Bizkaian dago"
+    es: "Bilbao está em Bizkaia"
+  - eu: "Non nago?"
+    es: "Onde estou?"
 ---
 
 Você já conhece o sufixo **`-(e)n`** da lição "Onde você mora" (*Bilbon bizi naiz*). Aqui o aplicamos ao bairro: onde está cada coisa.

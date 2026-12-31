@@ -81,18 +81,18 @@ exercises:
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: 나는 가고 있었다
-  - eu: nentorren
-    es: 오고 있었다 (나)
-  - eu: nenbilen
-    es: 나는 돌아다니고 있었다
-  - eu: neukan
-    es: 가지고 있었다 (나)
-  - eu: nekien
-    es: 알고 있었다 (나)
-  - eu: nengoen
-    es: 나는 (어딘가에) 있었다
+  - eu: "nindoan"
+    es: "나는 가고 있었다"
+  - eu: "nentorren"
+    es: "오고 있었다 (나)"
+  - eu: "nenbilen"
+    es: "나는 다니고 있었다"
+  - eu: "neukan"
+    es: "가지고 있었다 (나)"
+  - eu: "nekien"
+    es: "알고 있었다 (나)"
+  - eu: "nengoen"
+    es: "나는 (어딘가에) 있었다"
 ---
 
 **통합 동사**(*aditz trinkoak*)는 **조동사 없이** 한 단어로 활용되는 몇 안 되는 바스크어 동사입니다. 현재형은 이미 알고 계실 겁니다: *noa, nator, nabil, daukat, dakit, nago*. 과거형에는 이에 상응하는 형태가 있으며, 이를 알아보고 가장 자주 쓰이는 형태는 익숙해지는 것이 좋습니다.

@@ -90,22 +90,22 @@ exercises:
 - id: ex-ileg-mp
   type: match-pairs
   pairs:
-  - eu: ile beltza
-    es: pelo negro
-  - eu: ile horia
-    es: pelo loiro
-  - eu: ile motza
-    es: pelo curto
-  - eu: ile luzea
-    es: pelo longo
-  - eu: begi urdinak
-    es: ollos azuis
-  - eu: begi marroiak
-    es: ollos marróns
-  - eu: bizarduna
-    es: con barba
-  - eu: betaurrekoduna
-    es: con lentes
+  - eu: "ile beltza"
+    es: "pelo negro"
+  - eu: "ile horia"
+    es: "pelo louro"
+  - eu: "ile motza"
+    es: "pelo curto"
+  - eu: "ile luzea"
+    es: "pelo longo"
+  - eu: "begi urdinak"
+    es: "ollos azuis"
+  - eu: "begi marroiak"
+    es: "ollos marróns"
+  - eu: "bizarduna"
+    es: "con barba"
+  - eu: "betaurrekoduna"
+    es: "con lentes"
 ---
 
 Para describir o pelo e os ollos en éuscaro non se usa **izan** ("ser"), senón **ukan** ("ter"), coma en galego: *teño o pelo negro*, *teño os ollos azuis*.

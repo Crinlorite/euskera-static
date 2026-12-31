@@ -84,7 +84,7 @@ Variante:
 
 ## Frecvența cu -**ero** / -**ro**
 
-Pentru a indica "la fiecare + unitate de timp", limba bască adaugă la substantivul de timp sufixul **-ero** (**-ro** dacă se termină în *-a*, *-e* sau *-i*). Dacă există un număr în față, nu se folosește sufixul: se spune *X orduan behin* ("o dată la fiecare X ore"):
+Pentru a indica „la fiecare + unitate de timp”, limba bască adaugă la substantivul de timp sufixul **-ero** (**-ro** dacă se termină în *-a*, *-e* sau *-i*). Dacă există un număr în față, nu se folosește sufixul: se spune *X orduan behin* („o dată la fiecare X ore”):
 
 | Română | Bască |
 |---|---|
@@ -107,7 +107,7 @@ Indicațiile medicului conțin de obicei aceste formule:
 - *Goizean baraurik* — dimineața pe stomacul gol
 - *Lo egin baino lehen* — înainte de culcare
 
-## "Mai bine" / "mai rău"
+## „Mai bine” / „mai rău”
 
 Pentru a răspunde cum te simți:
 

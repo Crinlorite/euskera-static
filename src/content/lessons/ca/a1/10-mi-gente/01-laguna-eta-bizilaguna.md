@@ -13,12 +13,18 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "amic/amiga" }
-    - { eu: "bizilaguna", es: "veí/veïna" }
-    - { eu: "ikaskidea", es: "company/a de classe" }
-    - { eu: "lankidea", es: "company/a de feina" }
-    - { eu: "ezaguna", es: "conegut/da" }
-    - { eu: "kuadrilla", es: "quadrilla / grup d'amics" }
+  - eu: "laguna"
+    es: "amic/amiga"
+  - eu: "bizilaguna"
+    es: "veí/veïna"
+  - eu: "ikaskidea"
+    es: "company/a de classe"
+  - eu: "lankidea"
+    es: "company/a de feina"
+  - eu: "ezaguna"
+    es: "conegut/coneguda"
+  - eu: "kuadrilla"
+    es: "quadrilla / grup d'amics"
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Qui és el teu "bizilaguna"?

@@ -5,7 +5,7 @@ code: 04-agintera
 unit: 01-egoerak
 level: a2
 order: 4
-title: Agintera — der Imperativ
+title: Agintera – der Imperativ
 estimatedMinutes: 14
 covers:
 - a2-agintera-intro
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "Um \"komm\" zu einer Person (zu) auf Baskisch zu sagen, welche Form verwendest du?"
+  prompt: 'Um „komm“ zu einer Person (zu) auf Baskisch zu sagen, welche Form verwendest du?'
   options:
     - "Etorri zara"
     - "Etortzen zara"
@@ -23,19 +23,19 @@ exercises:
   explanation: "*Zatoz* ist die synthetische Imperativform von *etorri* (kommen) für *zu*. Es ist die natürliche Form bei Befehlen und Bitten."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
-  prompt: '"Eseri, mesedez" bedeutet...'
+  prompt: '„Eseri, mesedez“ bedeutet...'
   options:
   - Nimm Platz, bitte
   - Ich nahm Platz, bitte
   - Soll ich Platz nehmen?
   - Setz dich nicht
   answer: 0
-  explanation: 'Der gebräuchlichste bejahte Imperativ wird einfach mit dem Partizip gebildet: *hartu* (nimm), *eseri* (setz dich). Das "bitte" ist *mesedez*.'
+  explanation: 'Der gebräuchlichste bejahte Imperativ wird einfach mit dem Partizip gebildet: *hartu* (nimm), *eseri* (setz dich). Das „bitte“ ist *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Gib mir das Wasser, bitte = ___ ura, mesedez."
   answers: ["emadazu", "eman", "eman iezadazu", idazu, indazu, emadak, emadan, eman niri]
-  explanation: "*Emadazu* = \"gib mir\" (Form des NOR-NORI-NORK-Imperativs mit *eman*, gerichtet an *zu* und an *niri*). Es geht auch das Partizip allein: *Eman ura, mesedez*."
+  explanation: '*Emadazu* = „gib mir“ (Form des NOR-NORI-NORK-Imperativs mit *eman*, gerichtet an *zu* und an *niri*). Es geht auch das Partizip allein: *Eman ura, mesedez*.'
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
@@ -141,10 +141,10 @@ Diese Formen sind aufwendig zu lernen; auf A2-Niveau genügt es, **emadazu / esa
 
 Der Imperativ im Baskischen **klingt nicht unhöflich**, wenn du ein Höflichkeitswort hinzufügst:
 
-- *Mesedez* — bitte
-- *Ahal baduzu* — wenn du kannst
+- *Mesedez* – bitte
+- *Ahal baduzu* – wenn du kannst
 - *Faborez* (umgangssprachliche Variante)
-- *Eskerrik asko aldez aurretik* — danke im Voraus
+- *Eskerrik asko aldez aurretik* – danke im Voraus
 
 > *Emadazu ogia, **mesedez**.*
 > *Itxoin pixka bat, **ahal baduzu**.*

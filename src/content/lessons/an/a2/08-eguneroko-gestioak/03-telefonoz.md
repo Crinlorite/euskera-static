@@ -32,12 +32,12 @@ exercises:
   explanation: '*Okerra* = entivocau: okerreko zenbakia = numero entivocau. Ocupau sería *komunikatzen ari da*.'
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
-  prompt: "Puedo deixar un mensache? = mezu bat ___ dezaket?"
+  prompt: 'Puedo dixar un mensache? = mezu bat ___ dezaket?'
   answers: ["utz", utzi, laga, utz al, utzi al, laga al]
-  explanation: "*Mezua utzi* = deixar un mensache. Con o *dezaket* (puedo) de l'ahalera que ya conoixes, o verbo va en radiz: **utz** dezaket."
+  explanation: '*Mezua utzi* = dixar un mensache. Con o *dezaket* (puedo) de l''ahalera que ya conoixes, o verbo va en radiz: **utz** dezaket.'
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
-  prompt: Te clamaré mas tardi = geroago ___ dizut.
+  prompt: 'Te clamaré más tardi = geroago ___ dizut.'
   answers:
   - deituko
   - telefonatuko
@@ -48,49 +48,49 @@ exercises:
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
-  - eu: deitu
-    es: clamar
-  - eu: deia
-    es: a clamada
-  - eu: mezua
-    es: o mensache
-  - eu: mezua utzi
-    es: deixar un mensache
-  - eu: mezua bidali
-    es: ninviar un mensache
-  - eu: hartu
-    es: pillar (o telefono)
-  - eu: eseki
-    es: penchar
-  - eu: okerreko zenbakia
-    es: numero entivocau
-  - eu: komunikatzen ari da
-    es: comunica
-  - eu: estaldurarik ez
-    es: sin cobertura
-  - eu: bateria gabe geratu naiz
-    es: m'he quedau sin batería
-  - eu: gero deituko dizut
-    es: te clamo luego
-  - eu: nor da?
-    es: qui ye?
-  - eu: une batez
-    es: un momento
+  - eu: "deitu"
+    es: "clamar"
+  - eu: "deia"
+    es: "a clamada"
+  - eu: "mezua"
+    es: "o mensache"
+  - eu: "mezua utzi"
+    es: "dixar un mensache"
+  - eu: "mezua bidali"
+    es: "ninviar un mensache"
+  - eu: "hartu"
+    es: "pillar (o telefono)"
+  - eu: "eseki"
+    es: "penchar"
+  - eu: "okerreko zenbakia"
+    es: "numero entivocau"
+  - eu: "komunikatzen ari da"
+    es: "comunica"
+  - eu: "estaldurarik ez"
+    es: "sin cobertura"
+  - eu: "bateria gabe geratu naiz"
+    es: "m'he quedau sin batería"
+  - eu: "gero deituko dizut"
+    es: "te clamo luego"
+  - eu: "nor da?"
+    es: "quí ye?"
+  - eu: "une batez"
+    es: "un momento"
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:
-  - eu: Bai, esan?
-    es: Sí, diga-me?
-  - eu: Nor da?
-    es: Qui ye?
-  - eu: Ane dago?
-    es: Ye Ane?
-  - eu: Une batez, orain jarriko da
-    es: Un momento, agora se mete
-  - eu: Mezu bat utziko diot
-    es: Le deixaré un mensache
-  - eu: Gero deituko dizut
-    es: Te clamo luego
+  - eu: "Bai, esan?"
+    es: "Sí, diga-me?"
+  - eu: "Nor da?"
+    es: "Quí ye?"
+  - eu: "Ane dago?"
+    es: "Ye Ane?"
+  - eu: "Une batez, orain jarriko da"
+    es: "Un momento, agora se mete"
+  - eu: "Mezu bat utziko diot"
+    es: "Le dixaré un mensache"
+  - eu: "Gero deituko dizut"
+    es: "Te clamo luego"
 ---
 
 Charrar por telefono en un atro idioma imposa — no veyes a cara, no bi ha chestos. Por ixo ista lección ye **pura formula feita**: frases fixas que funcionan siempre, dende a clamada formal a l'audio de WhatsApp.

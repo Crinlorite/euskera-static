@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(أنا) له/لها إياه" — الحرف -o- في المنتصف يشير إلى NORI ضمير الغائب المفرد.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "لقد اشتريت هدية لأينارا = Ainarari opari bat erosi ___ ."
+  prompt: 'لقد اشتريت هدية لـ Ainara (اليوم) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK للمتكلم المفرد مع NORI=هو/هي. و *Ainarari* تحمل علامة NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

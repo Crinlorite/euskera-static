@@ -68,13 +68,20 @@ exercises:
 - id: ex-05-nz-mp
   type: match-pairs
   pairs:
-  - { eu: 'Donostiakoa naiz', es: 'Soc de Donostia' }
-  - { eu: 'Donostian bizi naiz', es: 'Visc a Donostia' }
-  - { eu: 'Iruñekoa naiz', es: 'Soc de Pamplona' }
-  - { eu: 'Iruñean bizi naiz', es: 'Visc a Pamplona' }
-  - { eu: 'Norekin bizi zara?', es: 'Amb qui vius?' }
-  - { eu: 'Bakarrik bizi naiz', es: 'Visc sol' }
-  - { eu: 'Gurasoekin bizi naiz', es: 'Visc amb els meus pares' }
+  - eu: "Donostiakoa naiz"
+    es: "Soc de Donostia"
+  - eu: "Donostian bizi naiz"
+    es: "Visc a Donostia"
+  - eu: "Iruñekoa naiz"
+    es: "Soc de Pamplona"
+  - eu: "Iruñean bizi naiz"
+    es: "Visc a Pamplona"
+  - eu: "Norekin bizi zara?"
+    es: "Amb qui vius?"
+  - eu: "Bakarrik bizi naiz"
+    es: "Visc sol/a"
+  - eu: "Gurasoekin bizi naiz"
+    es: "Visc amb els meus pares"
 ---
 
 Aquesta lliçó cobreix dues preguntes que es confonen sovint: **d'on ets** (origen) i **on vius** (residència actual). En basc es construeixen amb sufixos diferents.
@@ -111,9 +118,9 @@ Per preguntar on vius ara, fes servir **Non bizi zara?** ("on vius?") + lloc amb
 
 > — *Kaixo! Zein da zure izena?* — Hola, com et dius?
 >
-> — *Ni Maialen naiz. Eta zu?* — Soc la Maialen. I tu?
+> — *Ni Maialen naiz. Eta zu?* — Soc Maialen. I tu?
 >
-> — *Egoitz naiz. **Nongoa zara?*** — Soc l'Egoitz. D'on ets?
+> — *Egoitz naiz. **Nongoa zara?*** — Soc Egoitz. D'on ets?
 >
 > — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Soc de Pamplona, però ara visc a Bilbao.
 
@@ -123,4 +130,4 @@ Per preguntar on vius ara, fes servir **Non bizi zara?** ("on vius?") + lloc amb
 - **hiri** — ciutat
 - **herrialde** — territori / província
 - **estatu** — estat / país
-- **norekin bizi zara?** — amb qui vius? → *Bakarrik bizi naiz* (visc sol) / *Gurasoekin bizi naiz* (visc amb els meus pares)
+- **norekin bizi zara?** — amb qui vius? → *Bakarrik bizi naiz* (visc sol/a) / *Gurasoekin bizi naiz* (visc amb els meus pares)

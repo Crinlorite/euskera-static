@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ahaztu zait* = "لقد نسيت" — الفاعل النحوي هو الشيء المنسي، والنسيان "يصل" إليّ (zait).'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
-  prompt: لاندر يحب الكلاب = Landerri txakurrak gustatzen ___ .
+  prompt: 'Lander يحب الكلاب = Landerri txakurrak gustatzen ___ .'
   answers:
   - zaizkio
   explanation: '*Zaizkio* = "تعجبه/تعجبها". NOR جمع + NORI ضمير الغائب المفرد.'

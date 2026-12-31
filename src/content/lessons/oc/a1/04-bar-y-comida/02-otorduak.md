@@ -14,27 +14,27 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" signifique…'
   options:
-  - er esdejoar
-  - eth dinar
-  - eth berenar
-  - eth sopar
+  - 'er esdejoar'
+  - 'eth dinar'
+  - 'eth vrespalh'
+  - 'eth sopar'
   answer: 1
-  explanation: '*bazkaria* ei eth dinar principau de miegdia.'
+  explanation: '*bazkaria* ei eth dinar principau de meddia.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: Com se ditz "er esmorzar de mieg maitin"?
+  prompt: 'Com se ditz "er esmorzar de miei maitin"?'
   options:
   - gosaria
   - hamaiketakoa
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (literaument: "eth des onze") ei aguest esmorzar de mieg maitin, un costum fòrça basc.'
+  explanation: '*hamaiketakoa* (literaument: "eth des onze") ei aqueth esmorzar de miei maitin, un costum fòrça basc.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "Minjar (vèrb) = ___."
   answers: ["jan", "bazkaldu"]
-  explanation: "*jan* = minjar (en generau). Forma basica der infinitiu. Entà era minjada deth miei dia tanben vau *bazkaldu*."
+  explanation: '*jan* = minjar (en generau). Forma basica der infinitiu. Entà era minjada de meddia tanben vau *bazkaldu*.'
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: Béuer (vèrb) = ___.
@@ -44,49 +44,49 @@ exercises:
 - id: ex-otr-fc
   type: flashcards
   cards:
-  - eu: gosaria
-    es: er esdejoar
-  - eu: hamaiketakoa
-    es: er esmorzar de mieg maitin
-  - eu: bazkaria
-    es: eth dinar
-  - eu: askaria
-    es: eth berenar
-  - eu: afaria
-    es: eth sopar
-  - eu: otordua
-    es: eth repaish (generic)
-  - eu: jan
-    es: minjar
-  - eu: edan
-    es: béuer
-  - eu: gosaldu
-    es: esdejoar
-  - eu: bazkaldu
-    es: dinar
-  - eu: afaldu
-    es: sopar
-  - eu: gose naiz
-    es: èi hami
-  - eu: egarri naiz
-    es: èi set
+  - eu: "gosaria"
+    es: "er esdejoar"
+  - eu: "hamaiketakoa"
+    es: "er esmorzar de miei maitin"
+  - eu: "bazkaria"
+    es: "eth dinar"
+  - eu: "askaria"
+    es: "eth vrespalh"
+  - eu: "afaria"
+    es: "eth sopar"
+  - eu: "otordua"
+    es: "eth repaish (generic)"
+  - eu: "jan"
+    es: "minjar"
+  - eu: "edan"
+    es: "béuer"
+  - eu: "gosaldu"
+    es: "esdejoar"
+  - eu: "bazkaldu"
+    es: "dinar"
+  - eu: "afaldu"
+    es: "sopar"
+  - eu: "gose naiz"
+    es: "è hame"
+  - eu: "egarri naiz"
+    es: "è set"
 - id: ex-otr-mp
   type: match-pairs
   pairs:
-  - eu: gosaria
-    es: esdejoar
-  - eu: hamaiketakoa
-    es: esmorzar de mieg maitin
-  - eu: bazkaria
-    es: dinar
-  - eu: askaria
-    es: bèrena
-  - eu: afaria
-    es: sopar
-  - eu: jan
-    es: minjar
-  - eu: edan
-    es: béuer
+  - eu: "gosaria"
+    es: "esdejoar"
+  - eu: "hamaiketakoa"
+    es: "esmorzar de miei maitin"
+  - eu: "bazkaria"
+    es: "dinar"
+  - eu: "askaria"
+    es: "vrespalh"
+  - eu: "afaria"
+    es: "sopar"
+  - eu: "jan"
+    es: "minjar"
+  - eu: "edan"
+    es: "béuer"
 ---
 
 Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a parlar dera tua rotina quotidiana. I a ath delà un repaish especificament basc qu'en aranés non a un equivalent dirècte: eth **hamaiketako**.
@@ -101,7 +101,7 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 | *askaria* | vrespalh | vrèspe |
 | *afaria* | sopar | net |
 
-> **Hamaiketakoa** literaument ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a miei maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un esdejoar fòrt ne un dinar; ei quauquarren intermèdi que se hè ena carrèra, ena tavèrna, damb companhs de trabalh o de còlha.
+> **Hamaiketakoa** literaument ei "eth des onze" (*hamaika* = onze). Ei era pausa tipica basca a miei maitin: un *pintxo*, un cafè o un *zurito* damb quauquarren. Non ei un esdejoar fòrt ne un dinar; ei quauquarren intermèdi que se hè ena carrèra, ena tauèrna, damb companhs de trabalh o de còlha.
 
 ## Vèrbs: jan, edan e es especifics
 

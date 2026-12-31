@@ -22,19 +22,19 @@ exercises:
   explanation: '*bazkaria* هي الماكلة الرئيسية ديال الغدا.'
 - id: ex-otr-mc2
   type: multiple-choice
-  prompt: كيفاش كاتقول "الماكلة الخفيفة ديال نص الصباح"؟
+  prompt: 'كيفاش كتقول "الماكلة الخفيفة ديال نص الصباح"؟'
   options:
   - gosaria
   - hamaiketakoa
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (حرفياً: "ديال الحداش") هي ديك الماكلة الخفيفة ديال نص الصباح، عادة باسكية بزاف.'
+  explanation: '*hamaiketakoa* (حرفيا: "ديال الحداش") هي ديك الماكلة الخفيفة ديال نص الصباح، عادة باسكية بزاف.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "كلا (فعل) = ___."
   answers: ["jan", "bazkaldu"]
-  explanation: "*jan* = كلا (عموماً). الشكل الأساسي ديال المصدر. لوجبة الضهر حتى *bazkaldu* صالحة."
+  explanation: '*jan* = كلا (عموما). الشكل الأساسي ديال المصدر. لوجبة الظهر حتى *bazkaldu* صالحة.'
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: شرب (فعل) = ___.

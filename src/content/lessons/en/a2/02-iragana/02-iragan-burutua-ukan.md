@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "they it" (sing.), past. *Zituzten* would be plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: I bought the tickets = Sarrerak erosi ___ .
+  prompt: 'I bought the tickets (yesterday) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Since the object is plural (sarrerak), the auxiliary must be plural: *nituen*.'

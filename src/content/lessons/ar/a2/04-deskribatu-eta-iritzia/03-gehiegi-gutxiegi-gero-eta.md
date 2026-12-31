@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Gehiegi jan dut" تعني...'
   options:
-  - لقد أكلت كثيرًا
-  - لقد أكلت قليلاً
-  - لقد أكلت أكثر من اللازم
-  - لم آكل
+  - 'لقد أكلت كثيرًا'
+  - 'لقد أكلت قليلًا'
+  - 'لقد أكلت أكثر من اللازم'
+  - 'لم آكل'
   answer: 2
   explanation: '*Gehiegi* = "أكثر من اللازم" (كمية مفرطة). تختلف عن *asko* (كثير).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
   prompt: '"Gero eta hotzago" تعني...'
   options:
-  - بارد جدًا
-  - بارد مثل الأمس
-  - أبرد فأبرد
-  - بارد أكثر من اللازم
+  - 'بارد إلى حد ما'
+  - 'بارد مثل الأمس'
+  - 'أبرد فأبرد'
+  - 'بارد أكثر من اللازم'
   answer: 2
   explanation: '*Gero eta + صفة-ago* = "أكثر فأكثر X". إنها صيغة المقارنة التدريجية.'
 - id: ex-a2-de3-fb1
@@ -43,29 +43,49 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-    - { eu: "gehiegi", es: "أكثر من اللازم" }
-    - { eu: "gutxiegi", es: "أقل مما ينبغي / غير كافٍ" }
-    - { eu: "handiegia", es: "كبير أكثر من اللازم" }
-    - { eu: "txikiegia", es: "صغير أكثر من اللازم" }
-    - { eu: "garestiegia", es: "غالٍ أكثر من اللازم" }
-    - { eu: "beroegia", es: "ساخن أكثر من اللازم" }
-    - { eu: "goizegi", es: "مبكر أكثر من اللازم" }
-    - { eu: "beranduegi", es: "متأخر أكثر من اللازم" }
-    - { eu: "gero eta hobea", es: "أفضل فأفضل" }
-    - { eu: "gero eta okerragoa", es: "أسوأ فأسوأ" }
-    - { eu: "gero eta gehiago", es: "أكثر فأكثر" }
-    - { eu: "gero eta gutxiago", es: "أقل فأقل" }
-    - { eu: "pixka bat", es: "قليلاً" }
-    - { eu: "askoz", es: "كثيرًا (للتوكيد)" }
+  - eu: "gehiegi"
+    es: "أكثر من اللازم"
+  - eu: "gutxiegi"
+    es: "أقل مما ينبغي / غير كافٍ"
+  - eu: "handiegia"
+    es: "كبير أكثر من اللازم"
+  - eu: "txikiegia"
+    es: "صغير أكثر من اللازم"
+  - eu: "garestiegia"
+    es: "غالٍ أكثر من اللازم"
+  - eu: "beroegia"
+    es: "ساخن أكثر من اللازم"
+  - eu: "goizegi"
+    es: "مبكر أكثر من اللازم"
+  - eu: "beranduegi"
+    es: "متأخر أكثر من اللازم"
+  - eu: "gero eta hobea"
+    es: "أفضل فأفضل"
+  - eu: "gero eta okerragoa"
+    es: "أسوأ فأسوأ"
+  - eu: "gero eta gehiago"
+    es: "أكثر فأكثر"
+  - eu: "gero eta gutxiago"
+    es: "أقل فأقل"
+  - eu: "pixka bat"
+    es: "قليلًا"
+  - eu: "askoz"
+    es: "كثيرًا (للتوكيد)"
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "الإفراط في الأكل" }
-    - { eu: "gutxiegi lo egin", es: "النوم أقل مما ينبغي" }
-    - { eu: "gero eta hotzago", es: "أبرد فأبرد" }
-    - { eu: "gero eta gutxiago", es: "أقل فأقل" }
-    - { eu: "pixka bat berandu", es: "متأخر قليلاً" }
-    - { eu: "askoz hobeto", es: "أفضل بكثير" }
+  - eu: "gehiegi jan"
+    es: "الإفراط في الأكل"
+  - eu: "gutxiegi lo egin"
+    es: "النوم أقل مما ينبغي"
+  - eu: "gero eta hotzago"
+    es: "أبرد فأبرد"
+  - eu: "gero eta gutxiago"
+    es: "أقل فأقل"
+  - eu: "pixka bat berandu"
+    es: "متأخر قليلًا"
+  - eu: "askoz hobeto"
+    es: "أفضل بكثير"
 ---
 
 يكمل هذا الدرس المقارنات بجزأين إضافيين:

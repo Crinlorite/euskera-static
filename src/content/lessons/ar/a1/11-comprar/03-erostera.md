@@ -48,7 +48,7 @@ exercises:
   explanation: '*Azkena, mesedez?* هي الصيغة العامة للسؤال عمن هو الأخير في الطابور.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'البائع: "هل تريد شيئًا آخر؟" بلغة الباسك = "___؟"'
+  prompt: 'البائع: "هل تريد شيئًا آخر؟" باللغة الباسكية = "___؟"'
   answers:
   - Besterik
   - besterik

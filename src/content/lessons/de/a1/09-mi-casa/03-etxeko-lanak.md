@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-03-mp
   type: match-pairs
   pairs:
-  - eu: garbitu
-    es: putzen
-  - eu: prestatu
-    es: zubereiten
-  - eu: jaso
-    es: aufräumen
-  - eu: lisatu
-    es: bügeln
-  - eu: erosketak egin
-    es: einkaufen gehen
-  - eu: zaborra atera
-    es: den Müll rausbringen
+  - eu: "garbitu"
+    es: "putzen"
+  - eu: "prestatu"
+    es: "vorbereiten"
+  - eu: "jaso"
+    es: "aufräumen"
+  - eu: "lisatu"
+    es: "bügeln"
+  - eu: "erosketak egin"
+    es: "einkaufen gehen"
+  - eu: "zaborra atera"
+    es: "den Müll rausbringen"
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "Wie sagt man „das Geschirr spülen“?"
@@ -34,17 +34,17 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (wörtlich „das Geschirr putzen“) = spülen. Man sagt auch \"harrikoa egin\"."
+  explanation: '„Ontziak garbitu“ (wörtlich „das Geschirr putzen“) = spülen. Man sagt auch „harrikoa egin“.'
 - id: ex-09-03-mc2
   type: multiple-choice
-  prompt: '"Ohea jantzi" bedeutet ...'
+  prompt: '„Ohea jantzi“ bedeutet ...'
   options:
   - das Bett machen
   - das Bett abziehen
   - ein Bett kaufen
   - die Bettwäsche waschen
   answer: 0
-  explanation: '"Jantzi" bedeutet anziehen/anlegen; "ohea jantzi" = das Bett machen.'
+  explanation: '„Jantzi“ bedeutet anziehen/anlegen; „ohea jantzi“ = das Bett machen.'
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: Ich putze das Bad = Nik komuna ___.
@@ -124,18 +124,18 @@ Wenn eine Handlung regelmäßig wiederholt wird (jeden Tag, jede Woche…), wech
 
 Um zu sagen, wie oft du eine Aufgabe erledigst:
 
-- **egunero** — jeden Tag
-- **astean behin** — einmal pro Woche
-- **astean bitan / hirutan** — zwei- / dreimal pro Woche
-- **noizean behin** — ab und zu
-- **inoiz ez** — nie
+- **egunero** – jeden Tag
+- **astean behin** – einmal pro Woche
+- **astean bitan / hirutan** – zwei- / dreimal pro Woche
+- **noizean behin** – ab und zu
+- **inoiz ez** – nie
 
-> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* — Bei mir zu Hause bügle ich **einmal pro Woche**, aber die Küche putze ich **jeden Tag**.
+> *Nire etxean nik **astean behin** lisatzen dut, baina **egunero** garbitzen dut sukaldea.* – Bei mir zu Hause bügle ich **einmal pro Woche**, aber die Küche putze ich **jeden Tag**.
 
 ## Fragen, wer was macht
 
-- **Nork garbitzen ditu ontziak?** — Wer spült das Geschirr?
-- **Nor arduratzen da arropaz?** — Wer kümmert sich um die Wäsche?
-- **Zuri gustatzen zaizu kozinatzea?** — Kochst du gerne?
+- **Nork garbitzen ditu ontziak?** – Wer spült das Geschirr?
+- **Nor arduratzen da arropaz?** – Wer kümmert sich um die Wäsche?
+- **Zuri gustatzen zaizu kozinatzea?** – Kochst du gerne?
 
 > **Kultureller Hinweis:** Umfragen zur Aufgabenverteilung im Haushalt sind ein Klassiker in den Lehrbüchern der *euskaltegis* – und das aus gutem Grund. Es ist ein sehr nützlicher Wortschatz für echte Gespräche mit Freunden und Familie.

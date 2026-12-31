@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: contente
-  - eu: triste
-    es: triste
-  - eu: nekatuta
-    es: cansado
-  - eu: haserre
-    es: bravo
-  - eu: gaixorik
-    es: doente
-  - eu: ondo
-    es: bem
-  - eu: gaizki
-    es: mal
-  - eu: lasai
-    es: tranquilo (agora)
+  - eu: "pozik"
+    es: "contente"
+  - eu: "triste"
+    es: "triste"
+  - eu: "nekatuta"
+    es: "cansado"
+  - eu: "haserre"
+    es: "zangado"
+  - eu: "gaixorik"
+    es: "doente"
+  - eu: "ondo"
+    es: "bem"
+  - eu: "gaizki"
+    es: "mal"
+  - eu: "lasai"
+    es: "tranquilo (agora)"
 ---
 
 Em basco, há dois verbos que dividem de outro jeito o que em português dizemos com "ser" e "estar". Você já conhece o **izan** ("ser/estar" para qualidades). Agora é a vez do **egon**, que se traduz como "estar" quando falamos de **estados temporários**: como alguém está hoje, agora mesmo, neste momento.

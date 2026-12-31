@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bihar Bilbora joango naiz" signifique…'
   options:
-  - Ager anè a Bilbao
-  - Deman anarè a Bilbao
-  - Sòli anar a Bilbao
-  - Estau en tot anar a Bilbao
+  - 'Ager anè tà Bilbao'
+  - 'Deman anarè tà Bilbao'
+  - 'Sòli anar tà Bilbao'
+  - 'Sò en tot anar tà Bilbao'
   answer: 1
   explanation: '*Joango naiz* = anarè. Eth futur se forme damb eth participi + *-go* (joan → joango) e er auxiliar en present.'
 - id: ex-a2-et1-mc2
@@ -33,14 +33,14 @@ exercises:
   explanation: "Es participis acabadi en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, era forma de Navarra e Iparralde, tanben ei corrècta en batua; en aguest cors practiquam *egingo*, era mès estenuda.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
-  prompt: 'Complete: "Datorren urtean 30 urte ___ ditut."'
+  prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
   options:
   - izan
   - izaten
   - izango
   - izanda
   answer: 2
-  explanation: '*Izango ditut* = aurè (es harè). *Izan* → *izango* ei eth futur deth vèrb èster/auer.'
+  explanation: '*Izango ditut* = aurè (les harè). *Izan* → *izango* ei eth futur deth vèrb èster/auer.'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
   prompt: Cromparè pan = ogia ___ dut. (erosi)
@@ -57,34 +57,34 @@ exercises:
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: anarè
-  - eu: etorriko da
-    es: vierà
-  - eu: egingo dut
-    es: ac harè
-  - eu: ikusiko dugu
-    es: ac veiram
-  - eu: hartuko duzu
-    es: ac preneràs
-  - eu: jango dute
-    es: mengeràn
-  - eu: emango dizut
-    es: te'u darè
-  - eu: esango diot
-    es: li'u dirè
-  - eu: izango da
-    es: serà
-  - eu: izango dut
-    es: ac aurè
-  - eu: egongo gara
-    es: estaram
-  - eu: ikasiko dut
-    es: aprenerè / estudiarè
-  - eu: erosiko dugu
-    es: ac cromparam
-  - eu: helduko da
-    es: arribarà
+  - eu: "joango naiz"
+    es: "anarè"
+  - eu: "etorriko da"
+    es: "vierà"
+  - eu: "egingo dut"
+    es: "ac harè"
+  - eu: "ikusiko dugu"
+    es: "ac veiram"
+  - eu: "hartuko duzu"
+    es: "ac preneràs"
+  - eu: "jango dute"
+    es: "minjaràn"
+  - eu: "emango dizut"
+    es: "te'u darè"
+  - eu: "esango diot"
+    es: "li'u dirè"
+  - eu: "izango da"
+    es: "serà"
+  - eu: "izango dut"
+    es: "ac aurè"
+  - eu: "egongo gara"
+    es: "estaram"
+  - eu: "ikasiko dut"
+    es: "aprenerè / estudiarè"
+  - eu: "erosiko dugu"
+    es: "ac cromparam"
+  - eu: "helduko da"
+    es: "arribarà"
 - id: ex-a2-et1-mp
   type: match-pairs
   pairs:
@@ -133,7 +133,7 @@ Enquia ara sabies parlar deth present e deth passat. Aguesta unitat daurís era 
 |---|---|---|
 | naiz (sò) | **izango naiz** | *Irakasle izango naiz.* — Serè professor. |
 | dut (è / è [auxiliar]) | **izango dut** | *Denbora izango dut.* — Aurè temps. |
-| nago (estau) | **egongo naiz** | *Etxean egongo naiz.* — Estarè en casa. |
+| nago (sò) | **egongo naiz** | *Etxean egongo naiz.* — Estarè en casa. |
 
 Fixa-te: *izan* servís entà **èster** e entà **auer** — ac diferéncie er auxiliar (*izango naiz* / *izango dut*).
 

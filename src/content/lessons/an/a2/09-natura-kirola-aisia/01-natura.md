@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "O río pasa por a val = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
-  explanation: "*Harana* = a val; con -tik: haran**e**tik (dezaga de consonant, os nombres comuns meten una -e- d'enlace; compara con mendi → menditik)."
+  explanation: '*Harana* = a val; con -tik: haran**e**tik (dezaga de consonant, os nombres comuns meten una -e- d''enlaz; compara con mendi → menditik).'
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Hemos baixau d'a tuca = gailurretik ___ gara.
@@ -47,34 +47,34 @@ exercises:
 - id: ex-a2-na1-fc
   type: flashcards
   cards:
-  - eu: mendia
-    es: o mont
-  - eu: gailurra
-    es: a tuca
-  - eu: basoa
-    es: a selva
-  - eu: zuhaitza
-    es: l'árbol
-  - eu: ibaia
-    es: o río
-  - eu: harana
-    es: a val
-  - eu: itsasoa
-    es: a mar
-  - eu: hondartza
-    es: a placha
-  - eu: olatuak
-    es: as ondas
-  - eu: harkaitza
-    es: a roca / penya
-  - eu: belarra
-    es: a hierba
-  - eu: lorea
-    es: a flor
-  - eu: bidezidorra
-    es: o sendero
-  - eu: paisaia
-    es: o paisache
+  - eu: "mendia"
+    es: "o mont"
+  - eu: "gailurra"
+    es: "a tuca"
+  - eu: "basoa"
+    es: "a selva"
+  - eu: "zuhaitza"
+    es: "l'árbol"
+  - eu: "ibaia"
+    es: "o río"
+  - eu: "harana"
+    es: "a val"
+  - eu: "itsasoa"
+    es: "a mar"
+  - eu: "hondartza"
+    es: "a placha"
+  - eu: "olatuak"
+    es: "as ondas"
+  - eu: "harkaitza"
+    es: "a roca / penya"
+  - eu: "belarra"
+    es: "a yerba"
+  - eu: "lorea"
+    es: "a flor"
+  - eu: "bidezidorra"
+    es: "o sendero"
+  - eu: "paisaia"
+    es: "o paisache"
 - id: ex-a2-na1-mp
   type: match-pairs
   pairs:

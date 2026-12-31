@@ -20,7 +20,7 @@ exercises:
     - "Etorriko zara"
     - "Zatoz"
   answer: 3
-  explanation: "*Zatoz* は *etorri*（来る）の *zu* に対する命令形の総合形です。命令やお願いをするときの自然な言い方です。"
+  explanation: '*Zatoz* は *etorri*（来る）の *zu* に対する命令形の統合形です。命令やお願いをするときの自然な言い方です。'
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: 「Eseri, mesedez」は…という意味です。
@@ -39,36 +39,36 @@ exercises:
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
-  - eu: zatoz
-    es: 来て (君)
-  - eu: zatozte
-    es: 来て (君たち)
-  - eu: zoaz
-    es: 行って (君)
-  - eu: zoazte
-    es: 行って (君たち)
-  - eu: hartu
-    es: 取って / 持って
-  - eu: eseri
-    es: 座って
-  - eu: jaiki
-    es: 立って
-  - eu: itxoin
-    es: 待って
-  - eu: entzun
-    es: 聞いて
-  - eu: errepikatu
-    es: 繰り返して
-  - eu: idatzi
-    es: 書いて
-  - eu: irakurri
-    es: 読んで
-  - eu: emadazu
-    es: 私にちょうだい
-  - eu: esadazu
-    es: 私に言って
-  - eu: lasai
-    es: 落ち着いて
+  - eu: "zatoz"
+    es: "来て (あなた)"
+  - eu: "zatozte"
+    es: "来て (あなたたち)"
+  - eu: "zoaz"
+    es: "行って (あなた)"
+  - eu: "zoazte"
+    es: "行って (あなたたち)"
+  - eu: "hartu"
+    es: "取って / 持って"
+  - eu: "eseri"
+    es: "座って"
+  - eu: "jaiki"
+    es: "立って"
+  - eu: "itxoin"
+    es: "待って"
+  - eu: "entzun"
+    es: "聞いて"
+  - eu: "errepikatu"
+    es: "繰り返して"
+  - eu: "idatzi"
+    es: "書いて"
+  - eu: "irakurri"
+    es: "読んで"
+  - eu: "emadazu"
+    es: "私にちょうだい"
+  - eu: "esadazu"
+    es: "私に言って"
+  - eu: "lasai"
+    es: "落ち着いて"
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:

@@ -5,7 +5,7 @@ code: 03-tabernan-eskatu
 unit: 04-bar-y-comida
 level: a1
 order: 3
-title: Pedir nel chigre (Tabernan eskatu)
+title: 'Pidir nel chigre (Tabernan eskatu)'
 estimatedMinutes: 11
 covers:
 - bar-ordering
@@ -24,7 +24,7 @@ exercises:
   explanation: '*mesedez* ye "por favor". *Eskerrik asko* ye "gracies".'
 - id: ex-tab-mc2
   type: multiple-choice
-  prompt: Quies pedir un café. ¿Cuál ye la fórmula natural?
+  prompt: 'Quies pidir un café. ¿Cuál ye la fórmula natural?'
   options:
   - Kafea bat
   - Kafe bat mesedez
@@ -39,7 +39,7 @@ exercises:
   - hartuko dut
   - edango dut
   - edanen dut
-  explanation: '*hartuko dut* = "voi tomar". Ye una manera mui común de pedir.'
+  explanation: '*hartuko dut* = "voi tomar". Ye una manera mui común de pidir.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"¿Quies café?" = ___ ___ kafea?'

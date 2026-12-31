@@ -5,7 +5,7 @@ code: 05-errepasoa
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 5
-title: Errepasoa — l'examen final du A2
+title: 'Errepasoa — l''examen final du niveau A2'
 estimatedMinutes: 16
 covers:
 - a2-exam-review

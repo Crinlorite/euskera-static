@@ -33,11 +33,11 @@ exercises:
   explanation: '"*Dozena bat*" dafay topp modeel bu *kilo bat*: lim + njaay mu amul artikul.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Genn-wàll kilo tamaate" = kilo ___ tomate.'
+  prompt: '"Genn-wàllu kilo tamaate" = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat
-  explanation: '*Kilo erdi* — "genn-wàll kilo". *Erdi* (genn-wàll) dafay topp unite bi, du ko jiitu.'
+  explanation: '*Kilo erdi* — "genn-wàllu kilo". *Erdi* (genn-wàll) dafay topp unite bi, du ko jiitu.'
 - id: ex-neur-fb2
   type: fill-in-blank
   prompt: '"Lu ëpp" ci euskera (ngir laaj ñu yokkal la tuuti ci bitik) = ___.'
@@ -52,45 +52,53 @@ exercises:
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: benn kilo
-  - eu: kilo erdi
-    es: genn-wàll kilo
-  - eu: bi kilo
-    es: ñaari kilo
-  - eu: 200 g (berrehun gramo)
-    es: 200 gram
-  - eu: litro bat
-    es: benn litir
-  - eu: litro erdi
-    es: genn-wàll litir
-  - eu: dozena bat
-    es: fukk ak ñaar
-  - eu: pakete bat
-    es: benn paake
-  - eu: botila bat
-    es: benn butéel
-  - eu: lata bat
-    es: benn bwat
-  - eu: gehiago
-    es: lu ëpp
-  - eu: gutxiago
-    es: lu gën a néew
-  - eu: pixka bat
-    es: tuuti
-  - eu: nahikoa
-    es: doy na
+  - eu: "kilo bat"
+    es: "benn kilo"
+  - eu: "kilo erdi"
+    es: "genn-wàllu kilo"
+  - eu: "bi kilo"
+    es: "ñaari kilo"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 gram"
+  - eu: "litro bat"
+    es: "benn litir"
+  - eu: "litro erdi"
+    es: "genn-wàllu litir"
+  - eu: "dozena bat"
+    es: "fukk ak ñaar"
+  - eu: "pakete bat"
+    es: "benn paake"
+  - eu: "botila bat"
+    es: "benn butéel"
+  - eu: "lata bat"
+    es: "benn bwat"
+  - eu: "gehiago"
+    es: "lu ëpp"
+  - eu: "gutxiago"
+    es: "lu gën a néew"
+  - eu: "pixka bat"
+    es: "tuuti"
+  - eu: "nahikoa"
+    es: "doy na"
 - id: ex-neur-mp
   type: match-pairs
   pairs:
-  - { eu: 'kilo bat sagar', es: 'benn kilo pom' }
-  - { eu: 'bi kilo tomate', es: 'ñaari kilo tamaate' }
-  - { eu: 'kilo erdi piper', es: 'genn-wàllu kilo kaani-salaat' }
-  - { eu: 'litro bat ur', es: 'benn litir ndox' }
-  - { eu: 'litro erdi esne', es: 'genn-wàllu litir meew' }
-  - { eu: 'pakete bat makarroi', es: 'benn paake makaroni' }
-  - { eu: 'botila bat ardo', es: 'benn butéelu biiñ' }
-  - { eu: 'lata bat tomate', es: 'benn bwatu tamaate' }
+  - eu: "kilo bat sagar"
+    es: "benn kilo pom"
+  - eu: "bi kilo tomate"
+    es: "ñaari kilo tamaate"
+  - eu: "kilo erdi piper"
+    es: "genn-wàllu kilo pimaa"
+  - eu: "litro bat ur"
+    es: "benn litir ndox"
+  - eu: "litro erdi esne"
+    es: "genn-wàllu litir meew"
+  - eu: "pakete bat makarroi"
+    es: "benn paake makaroni"
+  - eu: "botila bat ardo"
+    es: "benn butéelu biiñ"
+  - eu: "lata bat tomate"
+    es: "benn bwatu tamaate"
 ---
 
 Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". Modeel bi ci euskera dafa dëpp, te benn rekk la.

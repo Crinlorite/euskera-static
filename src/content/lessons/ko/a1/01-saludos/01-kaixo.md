@@ -73,18 +73,18 @@ exercises:
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: 안녕
-  - eu: Agur
-    es: 안녕히 가세요
-  - eu: Egun on
-    es: 좋은 아침입니다
-  - eu: Gabon
-    es: 잘 자
-  - eu: Gero arte
-    es: 나중에 봐
-  - eu: Eskerrik asko
-    es: 정말 고마워요
+  - eu: "Kaixo"
+    es: "안녕하세요"
+  - eu: "Agur"
+    es: "안녕히 가세요"
+  - eu: "Egun on"
+    es: "좋은 아침입니다"
+  - eu: "Gabon"
+    es: "좋은 밤입니다"
+  - eu: "Gero arte"
+    es: "나중에 봐요"
+  - eu: "Eskerrik asko"
+    es: "정말 고맙습니다"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: '좋은 오후입니다 = Arratsalde ___.'

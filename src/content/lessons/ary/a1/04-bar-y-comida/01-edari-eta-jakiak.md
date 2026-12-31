@@ -45,29 +45,48 @@ exercises:
   - garagardo
   - zerbeza
   - biera
-  explanation: '*garagardoa* جاية من *garagar* ("الشعير") + *ardo*: حرفياً "نبيذ الشعير".'
+  explanation: '*garagardoa* جاية من *garagar* ("الشعير") + *ardo*: حرفيا "نبيذ الشعير".'
 - id: ex-edj-fc
   type: flashcards
   cards:
-    - { eu: "kafea", es: "القهوة" }
-    - { eu: "kafe hutsa", es: "قهوة كحلة" }
-    - { eu: "kafesnea", es: "قهوة بالحليب" }
-    - { eu: "kafe ebakia", es: "قهوة مهرسة" }
-    - { eu: "kafe deskafeinatua", es: "قهوة بلا كافيين" }
-    - { eu: "infusioa", es: "منقوع أعشاب (تيزان)" }
-    - { eu: "tea", es: "أتاي" }
-    - { eu: "ura", es: "الما" }
-    - { eu: "esnea", es: "الحليب" }
-    - { eu: "zukua", es: "عصير" }
-    - { eu: "ardo beltza", es: "نبيذ أحمر" }
-    - { eu: "ardo zuria", es: "نبيذ أبيض" }
-    - { eu: "garagardoa", es: "بيرة" }
-    - { eu: "zuritoa", es: "بيرة صغيرة (نص كاس)" }
-    - { eu: "sagardoa", es: "سيدر (نبيذ التفاح)" }
-    - { eu: "ogia", es: "الخبز" }
-    - { eu: "gazta", es: "فرماج" }
-    - { eu: "urdaiazpikoa", es: "جامبون" }
-    - { eu: "tortilla", es: "طورطية (أومليت)" }
+  - eu: "kafea"
+    es: "القهوة"
+  - eu: "kafe hutsa"
+    es: "قهوة كحلة"
+  - eu: "kafesnea"
+    es: "قهوة بالحليب"
+  - eu: "kafe ebakia"
+    es: "قهوة مهرسة"
+  - eu: "kafe deskafeinatua"
+    es: "قهوة بلا كافيين"
+  - eu: "infusioa"
+    es: "منقوع أعشاب (تيزان)"
+  - eu: "tea"
+    es: "أتاي"
+  - eu: "ura"
+    es: "الما"
+  - eu: "esnea"
+    es: "الحليب"
+  - eu: "zukua"
+    es: "عصير"
+  - eu: "ardo beltza"
+    es: "نبيذ أحمر"
+  - eu: "ardo zuria"
+    es: "نبيذ أبيض"
+  - eu: "garagardoa"
+    es: "بيرة"
+  - eu: "zuritoa"
+    es: "بيرة صغيرة (نص كاس)"
+  - eu: "sagardoa"
+    es: "سيدر (نبيذ التفاح)"
+  - eu: "ogia"
+    es: "الخبز"
+  - eu: "gazta"
+    es: "فرماج"
+  - eu: "urdaiazpikoa"
+    es: "جامبون"
+  - eu: "tortilla"
+    es: "تورتيا (أومليت)"
 - id: ex-edj-mp
   type: match-pairs
   pairs:

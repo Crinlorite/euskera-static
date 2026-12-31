@@ -93,7 +93,7 @@ exercises:
   - { eu: 'lata bat tomate', es: 'o conservă de roșii' }
 ---
 
-A ști să ceri cantități concrete este diferența dintre "un măr" și "un kilogram de mere". Tiparul în bască este foarte regulat și mereu același.
+A ști să ceri cantități concrete este diferența dintre „un măr” și „un kilogram de mere”. Tiparul în bască este foarte regulat și mereu același.
 
 ## Tiparul de bază
 
@@ -112,7 +112,7 @@ A ști să ceri cantități concrete este diferența dintre "un măr" și "un ki
 | *botila bat ardo* | o sticlă de vin |
 | *lata bat tomate* | o conservă de roșii |
 
-> **Atenție:** produsul este **fără articol** (*sagar*, nu *sagarra*). Spre deosebire de limba română, nu apare nici "de": se învață prin practică.
+> **Atenție:** produsul este **fără articol** (*sagar*, nu *sagarra*). Spre deosebire de limba română, nu apare nici „de”: se învață prin practică.
 
 ## Numărul înainte, produsul după
 
@@ -144,4 +144,4 @@ Exemple tipice la aprozar:
 - *Litro bat esne hartuko dut.* — O să iau un litru de lapte.
 - *Bi botila ur, mesedez.* — Două sticle de apă, vă rog.
 
-> **Notă culturală:** în piețe (*azoka*) și în piețele tradiționale se cântărește în continuare totul "din ochi": ceri *kilo bat sagar*, iar vânzătorul ajustează până dă greutatea exactă. Este obișnuit să auzi *pixka bat gehiago, mesedez* pe măsură ce se adaugă pe cântar.
+> **Notă culturală:** în piețe (*azoka*) și în piețele tradiționale se cântărește în continuare totul „din ochi”: ceri *kilo bat sagar*, iar vânzătorul ajustează până dă greutatea exactă. Este obișnuit să auzi *pixka bat gehiago, mesedez* pe măsură ce se adaugă pe cântar.

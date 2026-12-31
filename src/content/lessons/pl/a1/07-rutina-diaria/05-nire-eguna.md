@@ -44,7 +44,7 @@ exercises:
   explanation: 'Godzinę "o X" tworzy się za pomocą "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
-  prompt: Rano idę do pracy = Goizean ___ joaten naiz.
+  prompt: 'Rano chodzę do pracy = Goizean ___ joaten naiz.'
   answers:
   - lanera
   - Lanera

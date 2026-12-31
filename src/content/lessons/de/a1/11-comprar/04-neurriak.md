@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Ein Kilo Äpfel" heißt auf Baskisch…'
+  prompt: '„Ein Kilo Äpfel“ heißt auf Baskisch…'
   options:
   - Sagar bat
   - Kilo bat sagar
@@ -23,24 +23,24 @@ exercises:
   explanation: 'Im Baskischen steht die Menge **davor** und das Produkt ohne Artikel: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
-  prompt: '"Ein Dutzend Eier" sagt man…'
+  prompt: '„Ein Dutzend Eier“ sagt man…'
   options:
   - Arrautza dozena
   - Arrautza bat dozena
   - Dozena bat arrautza
   - Dozena arrautzak
   answer: 2
-  explanation: '"*Dozena bat*" folgt demselben Muster wie *kilo bat*: Menge + Produkt ohne Artikel.'
+  explanation: '„*Dozena bat*“ folgt demselben Muster wie *kilo bat*: Menge + Produkt ohne Artikel.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Ein halbes Kilo Tomaten" = kilo ___ tomate.'
+  prompt: '„Ein halbes Kilo Tomaten“ = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat
-  explanation: '*Kilo erdi* — "ein halbes Kilo". *Erdi* (halb) steht HINTER der Einheit, anders als im Deutschen.'
+  explanation: '*Kilo erdi* – „ein halbes Kilo“. *Erdi* (halb) steht HINTER der Einheit, anders als im Deutschen.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"Mehr" auf Baskisch (um im Geschäft um ein bisschen mehr zu bitten) = ___.'
+  prompt: '„Mehr“ auf Baskisch (um im Geschäft um ein bisschen mehr zu bitten) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -118,8 +118,8 @@ Konkrete Mengen bestellen zu können, macht den Unterschied zwischen „einem Ap
 
 Die Reihenfolge ist wichtig:
 
-- *Bi kilo sagar* — zwei Kilo Äpfel (RICHTIG)
-- ~~Sagar bi kilo~~ — nicht die übliche Reihenfolge
+- *Bi kilo sagar* – zwei Kilo Äpfel (RICHTIG)
+- ~~Sagar bi kilo~~ – nicht die übliche Reihenfolge
 
 ## Ungefähre Mengen
 
@@ -134,14 +134,14 @@ Die Reihenfolge ist wichtig:
 
 Typische Beispiele beim Obsthändler:
 
-- *Pixka bat gehiago, mesedez.* — Ein bisschen mehr, bitte.
-- *Hori da, nahikoa da.* — Genau, das ist genug.
-- *Gutxiago, mesedez.* — Weniger, bitte.
+- *Pixka bat gehiago, mesedez.* – Ein bisschen mehr, bitte.
+- *Hori da, nahikoa da.* – Genau, das ist genug.
+- *Gutxiago, mesedez.* – Weniger, bitte.
 
 ## Mustersätze
 
-- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* — Geben Sie mir ein Kilo Äpfel und ein Dutzend Eier, bitte.
-- *Litro bat esne hartuko dut.* — Ich nehme einen Liter Milch.
-- *Bi botila ur, mesedez.* — Zwei Flaschen Wasser, bitte.
+- *Eman kilo bat sagar eta dozena bat arrautza, mesedez.* – Geben Sie mir ein Kilo Äpfel und ein Dutzend Eier, bitte.
+- *Litro bat esne hartuko dut.* – Ich nehme einen Liter Milch.
+- *Bi botila ur, mesedez.* – Zwei Flaschen Wasser, bitte.
 
 > **Kultureller Hinweis:** Auf Märkten (azoka) und traditionellen Plätzen wird noch alles „nach Augenmaß“ gewogen: Du bittest um *kilo bat sagar* und der Verkäufer passt die Menge an, bis das genaue Gewicht erreicht ist. Häufig hört man *pixka bat gehiago, mesedez*, während das Gewicht auf der Waage steigt.

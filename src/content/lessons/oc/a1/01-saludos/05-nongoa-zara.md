@@ -5,7 +5,7 @@ code: 05-nongoa-zara
 unit: 01-saludos
 level: a1
 order: 5
-title: D'on ès e on vius
+title: 'D''on ès e on viues'
 estimatedMinutes: 12
 covers:
 - origin-koa
@@ -17,54 +17,54 @@ exercises:
   type: multiple-choice
   prompt: Qué vò díder "Nongoa zara?"
   options:
-  - Quin te nòmes?
-  - D'on ès?
-  - Quina edat as?
-  - On vius?
+  - 'Quin te dides?'
+  - 'D''on ès?'
+  - 'Quina edat as?'
+  - 'On viues?'
   answer: 1
-  explanation: '"Nongoa" combine "non" (on) + sufix de procedéncia.'
+  explanation: '"Nongoa" combine "non" (on) + sufixe de procedéncia.'
 - id: ex-05-nz-fb1
   type: fill-in-blank
   prompt: Bilbo + -koa = ___ (de Bilbao).
   answers:
   - Bilbokoa
   - bilbokoa
-  explanation: Eth sufix "-ko" indique procedéncia/apertenéncia; damb era "-a" der article demore "-koa".
+  explanation: 'Eth sufixe "-ko" indique procedéncia/apertenéncia; damb era "-a" der article demore "-koa".'
 - id: ex-05-nz-fb2
   type: fill-in-blank
-  prompt: Visqui en Donostia = Donostia___ bizi naiz.
+  prompt: 'Viui en Donostia = Donostia___ bizi naiz.'
   answers:
   - n
   explanation: Entara residéncia s'utilize eth locatiu `-(e)n` ("en"). Donostia + -n = Donostian (era "a" finau se manten).
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Com dides "On vius?"
+  prompt: 'Com dides "On viues?"'
   options:
   - Nongoa zara?
   - Non bizi zara?
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" ei "on", "bizi zara" ei "vius" — literaument: "On vius?"'
+  explanation: '"Non" ei "on", "bizi zara" ei "viues" — literaument: "On viues?"'
 - id: ex-05-nz-fc
   type: flashcards
   cards:
-  - eu: Nongoa zara?
-    es: D'on ès?
-  - eu: Bilbokoa naiz
-    es: Sò de Bilbao
-  - eu: Iruñekoa naiz
-    es: Sò de Pampalona
-  - eu: Espainiakoa naiz
-    es: Sò d'Espanha
-  - eu: Non bizi zara?
-    es: On vius?
-  - eu: Bilbon bizi naiz
-    es: Visqui en Bilbao
-  - eu: Donostian bizi naiz
-    es: Visqui en Donostia
-  - eu: Madrilen bizi naiz
-    es: Visqui en Madrid
+  - eu: "Nongoa zara?"
+    es: "D'on ès?"
+  - eu: "Bilbokoa naiz"
+    es: "Sò de Bilbao"
+  - eu: "Iruñekoa naiz"
+    es: "Sò de Pampalona"
+  - eu: "Espainiakoa naiz"
+    es: "Sò d'Espanha"
+  - eu: "Non bizi zara?"
+    es: "On viues?"
+  - eu: "Bilbon bizi naiz"
+    es: "Viui en Bilbao"
+  - eu: "Donostian bizi naiz"
+    es: "Viui en Donostia"
+  - eu: "Madrilen bizi naiz"
+    es: "Viui en Madrid"
 - id: ex-05-nz-mp
   type: match-pairs
   pairs:

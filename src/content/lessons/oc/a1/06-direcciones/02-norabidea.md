@@ -5,7 +5,7 @@ code: 02-norabidea
 unit: 06-direcciones
 level: a1
 order: 2
-title: Adreces en carrèr
+title: 'Direccions en carrèr'
 estimatedMinutes: 10
 covers:
 - route-instructions
@@ -15,20 +15,20 @@ exercises:
 - id: ex-no-mp
   type: match-pairs
   pairs:
-  - eu: jo ezkerrera
-    es: vira a man esquèrra
-  - eu: jo eskuinera
-    es: vira a man dreta
-  - eu: segi aurrera
-    es: contunha dret / entà dauant
-  - eu: zeharkatu
-    es: trauèssa
-  - eu: igo eskailerak
-    es: puja es escalèrs
-  - eu: jaitsi aldapa
-    es: baisha era còsta
-  - eu: egin atzera
-    es: torna entà darrèr
+  - eu: "jo ezkerrera"
+    es: "vira a man esquèrra"
+  - eu: "jo eskuinera"
+    es: "vira a man dreta"
+  - eu: "segi aurrera"
+    es: "contunha dret / entà deuant"
+  - eu: "zeharkatu"
+    es: "trauèssa"
+  - eu: "igo eskailerak"
+    es: "puja es escalèrs"
+  - eu: "jaitsi aldapa"
+    es: "baisha era còsta"
+  - eu: "egin atzera"
+    es: "torna entà darrèr"
 - id: ex-no-mc1
   type: multiple-choice
   prompt: Com diries "vira a man esquèrra en semafòr"?
@@ -79,30 +79,50 @@ exercises:
   - Nondik dator ospitalea?
   - Nongoa da ospitalea?
   answer: 0
-  explanation: '"Non dago…?" demande a on ei; ideau entà demanar indicacions.'
+  explanation: '"Non dago…?" demane a on ei; ideau entà demanar indicacions.'
 - id: ex-no-fc
   type: flashcards
   cards:
-    - { eu: "ezkerra", es: "man esquèrra" }
-    - { eu: "eskuina", es: "man dreta" }
-    - { eu: "aurrera", es: "entà dauant" }
-    - { eu: "atzera", es: "entà darrèr" }
-    - { eu: "jo ezkerrera", es: "vira a man esquèrra" }
-    - { eu: "jo eskuinera", es: "vira a man dreta" }
-    - { eu: "segi aurrera", es: "seguís tot dret" }
-    - { eu: "jarraitu zuzen", es: "contunhe tot dret" }
-    - { eu: "zeharkatu", es: "trauessar" }
-    - { eu: "zebra-bidea", es: "pas de pedons" }
-    - { eu: "semaforoa", es: "semafòr" }
-    - { eu: "bidegurutzea", es: "crotzament" }
-    - { eu: "errepidea", es: "carretèra" }
-    - { eu: "kalea", es: "carrèra" }
-    - { eu: "aldapa", es: "còsta" }
-    - { eu: "eskailerak", es: "escalèrs" }
-    - { eu: "igo", es: "pujar" }
-    - { eu: "jaitsi", es: "baishar" }
-    - { eu: "gertu", es: "apròp" }
-    - { eu: "urrun", es: "luenh" }
+  - eu: "ezkerra"
+    es: "man esquèrra"
+  - eu: "eskuina"
+    es: "man dreta"
+  - eu: "aurrera"
+    es: "entà deuant"
+  - eu: "atzera"
+    es: "entà darrèr"
+  - eu: "jo ezkerrera"
+    es: "vira a man esquèrra"
+  - eu: "jo eskuinera"
+    es: "vira a man dreta"
+  - eu: "segi aurrera"
+    es: "seguís tot dret"
+  - eu: "jarraitu zuzen"
+    es: "contunha tot dret"
+  - eu: "zeharkatu"
+    es: "trauessar"
+  - eu: "zebra-bidea"
+    es: "pas de pedons"
+  - eu: "semaforoa"
+    es: "semafòr"
+  - eu: "bidegurutzea"
+    es: "crotzament"
+  - eu: "errepidea"
+    es: "carretèra"
+  - eu: "kalea"
+    es: "carrèra"
+  - eu: "aldapa"
+    es: "còsta"
+  - eu: "eskailerak"
+    es: "escalèrs"
+  - eu: "igo"
+    es: "pujar"
+  - eu: "jaitsi"
+    es: "baishar"
+  - eu: "gertu"
+    es: "apròp"
+  - eu: "urrun"
+    es: "luenh"
 ---
 
 Quan bèth un te demane com arribar a un lòc — o quan te pèrdes e demanes tu — as de besonh ua bona grapada de vèrbs imperatius e d'advèrbis de direccion. En aguesta leçon amassam çò essenciau.

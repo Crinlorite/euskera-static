@@ -5,7 +5,7 @@ code: 04-nondik-zatoz
 unit: 06-direcciones
 level: a1
 order: 4
-title: Where do you come from? — the NONDIK case
+title: 'Where are you coming from? — the NONDIK case'
 estimatedMinutes: 12
 covers:
 - nondik-ablative
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-nzt-mc1
   type: multiple-choice
-  prompt: '"I come from Bilbao" is said:'
+  prompt: '"I''m coming from Bilbao" is said:'
   options:
   - Bilbon nator
   - Bilbora nator
@@ -24,13 +24,13 @@ exercises:
   explanation: '"Bilbo" + suffix -tik = "Bilbotik" (from Bilbao, origin of the movement).'
 - id: ex-nzt-fb1
   type: fill-in-blank
-  prompt: I come from home = Etxe___ nator.
+  prompt: 'I''m coming from home = Etxe___ nator.'
   answers:
   - tik
   explanation: '"Etxe" + tik = "etxetik" (from home, origin).'
 - id: ex-nzt-fb2
   type: fill-in-blank
-  prompt: They come from Madrid = Madril___ datoz.
+  prompt: 'They''re coming from Madrid = Madril___ datoz.'
   answers:
   - dik
   - etik
@@ -39,15 +39,15 @@ exercises:
   type: multiple-choice
   prompt: What does "Lanetik nator" mean?
   options:
-  - I am going to work
-  - I am at work
-  - I come from work
-  - The work is here
+  - 'I am going to work'
+  - 'I am at work'
+  - 'I am coming from work'
+  - 'The work is here'
   answer: 2
-  explanation: '"Lan" + etik = "lanetik" (from work, origin). "Nator" = I come (synthetic etorri).'
+  explanation: '"Lan" + etik = "lanetik" (from work, origin). "Nator" = I''m coming (synthetic etorri).'
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Combine origin and destination: "I come from the bank and I''m going to the supermarket":'
+  prompt: 'Combine origin and destination: "I''m coming from the bank and I''m going to the supermarket":'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
@@ -57,7 +57,7 @@ exercises:
   explanation: NONDIK = -tik (origin, with etorri); NORA = -ra (destination, with joan). Bankutik nator + supermerkatura noa.
 - id: ex-nzt-fb3
   type: fill-in-blank
-  prompt: 'Question: Where do you come from? = ___ zatoz?'
+  prompt: 'Question: Where are you coming from? = ___ zatoz?'
   answers:
   - Nondik
   - nondik
@@ -69,59 +69,59 @@ exercises:
 - id: ex-nzt-fc
   type: flashcards
   cards:
-  - eu: Nondik?
-    es: From where?
-  - eu: Nondik zatoz?
-    es: Where do you come from?
-  - eu: Nondik dator?
-    es: Where does he/she come from?
-  - eu: etxetik
-    es: from home
-  - eu: lanetik
-    es: from work
-  - eu: euskaltegitik
-    es: from the euskaltegi
-  - eu: eskolatik
-    es: from school
-  - eu: tabernatik
-    es: from the bar
-  - eu: dendatik
-    es: from the store
-  - eu: medikutik
-    es: 'from the doctor''s (office)'
-  - eu: Bilbotik
-    es: from Bilbao
-  - eu: Iruñetik
-    es: from Pamplona
-  - eu: Madriletik
-    es: from Madrid
-  - eu: Nondik nora?
-    es: From where to where?
+  - eu: "Nondik?"
+    es: "From where?"
+  - eu: "Nondik zatoz?"
+    es: "Where are you coming from?"
+  - eu: "Nondik dator?"
+    es: "Where is he/she coming from?"
+  - eu: "etxetik"
+    es: "from home"
+  - eu: "lanetik"
+    es: "from work"
+  - eu: "euskaltegitik"
+    es: "from the euskaltegi"
+  - eu: "eskolatik"
+    es: "from school"
+  - eu: "tabernatik"
+    es: "from the bar"
+  - eu: "dendatik"
+    es: "from the store"
+  - eu: "medikutik"
+    es: "from the doctor's (office)"
+  - eu: "Bilbotik"
+    es: "from Bilbao"
+  - eu: "Iruñetik"
+    es: "from Pamplona"
+  - eu: "Madriletik"
+    es: "from Madrid"
+  - eu: "Nondik nora?"
+    es: "From where to where?"
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
-  - eu: Nondik zatoz?
-    es: Where do you come from?
-  - eu: Lanetik nator
-    es: I come from work
-  - eu: Etxetik dator
-    es: He/She comes from home
-  - eu: Hemendik hara
-    es: From here to there
-  - eu: Bilbotik Donostiara
-    es: From Bilbao to Donostia
+  - eu: "Nondik zatoz?"
+    es: "Where are you coming from?"
+  - eu: "Lanetik nator"
+    es: "I'm coming from work"
+  - eu: "Etxetik dator"
+    es: "He/She is coming from home"
+  - eu: "Hemendik hara"
+    es: "From here to there"
+  - eu: "Bilbotik Donostiara"
+    es: "From Bilbao to Donostia"
 ---
 
-If in the previous lesson we learned **NORA** (where you are going), now comes its partner: **NONDIK** — *from where* you come. The suffix is **`-tik`**. By itself it's not difficult; the important thing is **not to mix it up** with NORA.
+If in the previous lesson we learned **NORA** (where you are going), now comes its partner: **NONDIK** — *where* you are coming *from*. The suffix is **`-tik`**. By itself it's not difficult; the important thing is **not to mix it up** with NORA.
 
 ## The question: Nondik?
 
 | Question | English |
 |---|---|
-| ***Nondik* zatoz?** | Where do you come from? |
-| ***Nondik* dator?** | Where does he/she come from? |
-| ***Nondik* gatoz?** | Where do we come from? |
-| ***Nondik* datoz?** | Where do they come from? |
+| ***Nondik* zatoz?** | Where are you coming from? |
+| ***Nondik* dator?** | Where is he/she coming from? |
+| ***Nondik* gatoz?** | Where are we coming from? |
+| ***Nondik* datoz?** | Where are they coming from? |
 
 > The natural verb with NONDIK is **etorri** (to come): *nator*, *zatoz*, *dator*, *gatoz*, *zatozte*, *datoz*. The basic question that will open up conversations all the time is **Nondik zatoz?**.
 
@@ -139,10 +139,10 @@ It's added to the place of origin. The pattern adapts according to the ending:
 
 ## Examples
 
-- **Etxetik nator.** — I come from home.
-- **Lanetik dator.** — He/She comes from work.
-- **Eskolatik gatoz.** — We come from school.
-- **Tabernatik datoz.** — They come from the bar.
+- **Etxetik nator.** — I'm coming from home.
+- **Lanetik dator.** — He/She is coming from work.
+- **Eskolatik gatoz.** — We're coming from school.
+- **Tabernatik datoz.** — They're coming from the bar.
 - **Bilbotik etorri da.** — He/She has come from Bilbao.
 - **Iruñetik Donostiara doa.** — He/She is going from Pamplona to Donostia.
 
@@ -164,7 +164,7 @@ The general question is **Nondik nora?**: "from where to where?".
 |---|---|---|---|
 | **Non?** (where?) | **-an** | egon (to be) | *Etxe**an** nago.* — I am at home. |
 | **Nora?** (where to?) | **-ra** | joan (to go) | *Etxe**ra** noa.* — I am going home. |
-| **Nondik?** (from where?) | **-tik** | etorri (to come) | *Etxe**tik** nator.* — I come from home. |
+| **Nondik?** (from where?) | **-tik** | etorri (to come) | *Etxe**tik** nator.* — I'm coming from home. |
 
 ## NONDIK adverbs and demonstratives
 
@@ -177,7 +177,7 @@ The three distances also have their NONDIK form:
 | han | hara | **handik** | from over there |
 
 - **Hemendik gertu dago.** — It's near here.
-- **Handik nator.** — I come from over there.
+- **Handik nator.** — I'm coming from over there.
 - **Hortik aurrera, jo eskuinera.** — From there on, turn right.
 
 ## Mini-conversation

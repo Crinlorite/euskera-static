@@ -56,24 +56,42 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-    - { eu: "etxeko lanak", es: "as fainas de casa" }
-    - { eu: "garbitu", es: "limpiar" }
-    - { eu: "prestatu", es: "preparar" }
-    - { eu: "jaso", es: "replegar" }
-    - { eu: "lisatu", es: "planchar" }
-    - { eu: "ohea jantzi", es: "fer o leito" }
-    - { eu: "ontziak garbitu", es: "fregar os platos" }
-    - { eu: "harrikoa egin", es: "fregar (expresión)" }
-    - { eu: "arropa lisatu", es: "planchar a ropa" }
-    - { eu: "arropa zabaldu", es: "estender a ropa" }
-    - { eu: "zaborra atera", es: "sacar a vasuera" }
-    - { eu: "erosketak egin", es: "fer a compra" }
-    - { eu: "xurgagailua pasatu", es: "pasar l'aspiradora" }
-    - { eu: "bazkaria prestatu", es: "preparar a comida" }
-    - { eu: "txakurra paseatu", es: "paseyar a o can" }
-    - { eu: "Nork egiten du?", es: "Qui lo fa?" }
-    - { eu: "egunero", es: "toz os días" }
-    - { eu: "astean behin", es: "una vegada por semana" }
+  - eu: "etxeko lanak"
+    es: "as fainas de casa"
+  - eu: "garbitu"
+    es: "limpiar"
+  - eu: "prestatu"
+    es: "preparar"
+  - eu: "jaso"
+    es: "replegar"
+  - eu: "lisatu"
+    es: "planchar"
+  - eu: "ohea jantzi"
+    es: "fer o leito"
+  - eu: "ontziak garbitu"
+    es: "fregar os platos"
+  - eu: "harrikoa egin"
+    es: "fregar (expresión)"
+  - eu: "arropa lisatu"
+    es: "planchar a ropa"
+  - eu: "arropa zabaldu"
+    es: "estender a ropa"
+  - eu: "zaborra atera"
+    es: "sacar a vasuera"
+  - eu: "erosketak egin"
+    es: "fer a compra"
+  - eu: "xurgagailua pasatu"
+    es: "pasar l'aspiradora"
+  - eu: "bazkaria prestatu"
+    es: "preparar a comida"
+  - eu: "txakurra paseatu"
+    es: "paseyar a o can"
+  - eu: "Nork egiten du?"
+    es: "Quí lo fa?"
+  - eu: "egunero"
+    es: "toz os días"
+  - eu: "astean behin"
+    es: "una vegada por semana"
 ---
 
 En ista lección aprenderás os verbos basicos pa charrar d'as **etxeko lanak** (fainas de casa). En basco, os verbos gosan dar-se en forma de **participio** (`-tu`, `-i`, `-n`, `-o`…), que ye a forma "de diccionario": *garbitu*, *prestatu*, *jaso*…

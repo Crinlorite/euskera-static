@@ -34,13 +34,13 @@ exercises:
   explanation: 'C''est la clé : le participe + auxiliaire SANS *-tzen* correspond au passé récent. Avec *-tzen*, il s''agit de l''aspect habituel.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: J'ai mangé = jan ___ (auxiliaire pour « je » + objet).
+  prompt: 'J''ai mangé (aujourd''hui) = jan ___ (auxiliaire pour « je » + objet).'
   answers:
   - dut
   explanation: '"Jan" (manger) est transitif : il se construit avec *ukan*. « Je » → *dut*. Résultat : *jan dut* (j''ai mangé).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Je suis allé = joan ___ (auxiliaire pour « je » sans objet).
+  prompt: 'Je suis allé (aujourd''hui) = joan ___ (auxiliaire pour « je » sans objet).'
   answers:
   - naiz
   explanation: '"Joan" (aller) est intransitif : il se construit avec *izan*. « Je » → *naiz*. Résultat : *joan naiz* (je suis allé).'

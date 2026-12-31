@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Nirekin afaldu nahi duzu?" ei ua forma de…'
   options:
-  - Demandar perdon
-  - Refusar un plan
-  - Dar es gràcies
-  - Convidar a bèthun
+  - 'Demanar perdon'
+  - 'Refusar un plan'
+  - 'Dar es gràcies'
+  - 'Convidar a bèth un'
   answer: 3
   explanation: '*Nahi duzu…?* (vòs…?) + vèrb ei era invitacion mès dirècta: vòs sopar damb jo?'
 - id: ex-a2-et3-mc2
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Ondo iruditzen zait* = m''està ben. Es autes refusen o ajornen: non pòdi / un aute dia / non m''agrade bric.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Perqué non anam ara montanha?" (en tot prepausar un plan) = …'
+  prompt: '"Perqué non vam tara montanha?" (en tot prepausar un plan) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
   - Nora joango gara?
   - Noiz etorriko zara menditik?
   answer: 0
-  explanation: '*Zergatik ez…?* + vèrb en present ei era prepausa suava classica, parièr qu''en aranés. Es autes pregunten peth passat, era destinacion o era tornada.'
+  explanation: '*Zergatik ez…?* + vèrb en present ei era prepausa suau classica, parièr qu''en aranés. Es autes pregunten peth passat, era destinacion o era tornada.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
   prompt: Quedam as sies? = seietan ___ gara?
@@ -50,7 +50,7 @@ exercises:
   - bilduko
   - batuko
   - juntatuko
-  explanation: '*Geratu* (o *gelditu*) = quedar(-se). En futur: quedaram as sies? Ambes formes valen.'
+  explanation: '*Geratu* (o *gelditu*) = quedar(-se). En futur: quedaram as sies? Es dues formes valen.'
 - id: ex-a2-et3-fb2
   type: fill-in-blank
   prompt: Non pòdi, è un aute plan = ezin ___, beste plan bat daukat.

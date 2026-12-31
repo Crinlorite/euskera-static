@@ -39,70 +39,70 @@ exercises:
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Os verbos remataus en -tu/-du cambian ixa terminación por "-tzen" pa l''aspecto habitual: esna**tu** → esna**tzen**.'
+  explanation: 'Os verbos remataus en -tu/-du cambean ixa terminación por "-tzen" pa l''aspecto habitual: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (minchar) → forma habitual ___ (con a terminación de l'aspecto habitual).
   answers:
   - jaten
   - jaten dut
-  explanation: 'Os verbos remataus en -n cambian: ja**n** → ja**ten** (no "janten"). A regla: -n final → "-ten".'
+  explanation: 'Os verbos remataus en -n cambean: ja**n** → ja**ten** (no "janten"). A regla: -n final → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs
   pairs:
-  - eu: esnatu
-    es: espertar-se
-  - eu: jaiki
-    es: devantar-se
-  - eu: dutxatu
-    es: duchar-se
-  - eu: gosaldu
-    es: almorzar
-  - eu: bazkaldu
-    es: minchar (a meyodía)
-  - eu: afaldu
-    es: cenar
-  - eu: lan egin
-    es: treballar
-  - eu: lo egin
-    es: dormir
-  - eu: oheratu
-    es: chitar-se
+  - eu: "esnatu"
+    es: "dispertar-se"
+  - eu: "jaiki"
+    es: "devantar-se"
+  - eu: "dutxatu"
+    es: "duchar-se"
+  - eu: "gosaldu"
+    es: "almorzar"
+  - eu: "bazkaldu"
+    es: "minchar (a meyodía)"
+  - eu: "afaldu"
+    es: "cenar"
+  - eu: "lan egin"
+    es: "treballar"
+  - eu: "lo egin"
+    es: "dormir"
+  - eu: "oheratu"
+    es: "chitar-se"
 - id: ex-04-ee-fc
   type: flashcards
   cards:
-  - eu: esnatu / esnatzen naiz
-    es: dispertar-se / me dispierto
-  - eu: jaiki / jaikitzen naiz
-    es: devantar-se / me devanto
-  - eu: dutxatu / dutxatzen naiz
-    es: duchar-se / me ducho
-  - eu: jantzi / janzten naiz
-    es: vestir-se / me visto
-  - eu: gosaldu / gosaltzen dut
-    es: almorzar / almuerzo
-  - eu: bazkaldu / bazkaltzen dut
-    es: minchar / mincho (a meyodía)
-  - eu: afaldu / afaltzen dut
-    es: cenar / ceno
-  - eu: lan egin / lan egiten dut
-    es: treballar / treballo
-  - eu: lo egin / lo egiten dut
-    es: dormir / dormo
-  - eu: oheratu / oheratzen naiz
-    es: chitar-se / me chito
-  - eu: lo-kuluxka egin
-    es: fer a siesta
-  - eu: egunero
-    es: cada día / toz os días
-  - eu: beti
-    es: siempre
-  - eu: askotan
-    es: a sobén
-  - eu: batzuetan
-    es: a vegadas
-  - eu: inoiz ez
-    es: nunca
+  - eu: "esnatu / esnatzen naiz"
+    es: "dispertar-se / me dispierto"
+  - eu: "jaiki / jaikitzen naiz"
+    es: "devantar-se / me devanto"
+  - eu: "dutxatu / dutxatzen naiz"
+    es: "duchar-se / me ducho"
+  - eu: "jantzi / janzten naiz"
+    es: "vestir-se / me visto"
+  - eu: "gosaldu / gosaltzen dut"
+    es: "almorzar / almuerzo"
+  - eu: "bazkaldu / bazkaltzen dut"
+    es: "minchar / mincho (a meyodía)"
+  - eu: "afaldu / afaltzen dut"
+    es: "cenar / ceno"
+  - eu: "lan egin / lan egiten dut"
+    es: "treballar / treballo"
+  - eu: "lo egin / lo egiten dut"
+    es: "dormir / duermo"
+  - eu: "oheratu / oheratzen naiz"
+    es: "chitar-se / me chito"
+  - eu: "lo-kuluxka egin"
+    es: "fer a siesta"
+  - eu: "egunero"
+    es: "cada día / toz os días"
+  - eu: "beti"
+    es: "siempre"
+  - eu: "askotan"
+    es: "a sobén"
+  - eu: "batzuetan"
+    es: "a vegadas"
+  - eu: "inoiz ez"
+    es: "nunca"
 ---
 
 Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas o verbo (participio) y le adhibes **-tzen** u **-ten**, dimpués combinas con o verbo auxiliar **izan** (naiz, zara, da…) u **ukan** (dut, duzu, du…).

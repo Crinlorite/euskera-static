@@ -5,7 +5,7 @@ code: 05-nire-eguna
 unit: 07-rutina-diaria
 level: a1
 order: 5
-title: El mio día (cuenta la to rutina)
+title: 'El mio día (cunta la to rutina)'
 estimatedMinutes: 12
 covers:
 - daily-routine
@@ -20,14 +20,14 @@ exercises:
   prompt: '"Zer ordutan esnatzen zara?" quier dicir…'
   options:
   - '¿Qué hora ye nesti momentu?'
-  - '¿A qué hora te despiertes?'
+  - '¿A qué hora t''espiertes?'
   - '¿A qué hora t''acuestes?'
   - '¿A qué hora almuerces?'
   answer: 1
   explanation: '"Zer ordutan…?" = "¿a qué hora…?". El sufixu "-tan" funciona como "a les (hores)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: ¿Cómo diríes "A les siete despiértome"?
+  prompt: '¿Cómo diríes "A les siete espiértome"?'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
@@ -56,32 +56,32 @@ exercises:
 - id: ex-05-ne-fc
   type: flashcards
   cards:
-  - eu: Zer ordutan esnatzen zara?
-    es: ¿A qué hora te despiertes?
-  - eu: Zer ordutan oheratzen zara?
-    es: ¿A qué hora te acuestes?
-  - eu: Zer egiten duzu goizean?
-    es: ¿Qué faes pela mañana?
-  - eu: zazpietan
-    es: a les siete
-  - eu: zortzietan
-    es: a les ocho
-  - eu: hamarretan
-    es: a les diez
-  - eu: hamabietan
-    es: a les doce
-  - eu: ordu bietan
+  - eu: "Zer ordutan esnatzen zara?"
+    es: "¿A qué hora t'espiertes?"
+  - eu: "Zer ordutan oheratzen zara?"
+    es: "¿A qué hora t'acuestes?"
+  - eu: "Zer egiten duzu goizean?"
+    es: "¿Qué faes pela mañana?"
+  - eu: "zazpietan"
+    es: "a les siete"
+  - eu: "zortzietan"
+    es: "a les ocho"
+  - eu: "hamarretan"
+    es: "a les diez"
+  - eu: "hamabietan"
+    es: "a les doce"
+  - eu: "ordu bietan"
     es: "a les dos"
-  - eu: bost eta erdietan
-    es: a les cinco y media
-  - eu: lanera
-    es: al trabayu
-  - eu: euskaltegira
-    es: al euskaltegi (escuela d'eusquera)
-  - eu: etxera
-    es: a casa
-  - eu: ohera
-    es: a la cama
+  - eu: "bost eta erdietan"
+    es: "a les cinco y media"
+  - eu: "lanera"
+    es: "al trabayu"
+  - eu: "euskaltegira"
+    es: "al euskaltegi (escuela d'eusquera)"
+  - eu: "etxera"
+    es: "a casa"
+  - eu: "ohera"
+    es: "a la cama"
 - id: ex-05-ne-mp
   type: match-pairs
   pairs:

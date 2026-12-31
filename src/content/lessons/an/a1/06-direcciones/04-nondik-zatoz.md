@@ -34,7 +34,7 @@ exercises:
   answers:
   - dik
   - etik
-  explanation: 'Dezaga de consonant, o sufixo s''adapta: "Madril" → "Madrildik" u "Madriletik" (as dos formas s''aceptan).'
+  explanation: 'Dezaga de consonant, o sufixo s''adapta: "Madril" → "Madrildik" u "Madriletik" (as dos formas s''acceptan).'
 - id: ex-nzt-mc2
   type: multiple-choice
   prompt: Qué significa "Lanetik nator"?

@@ -5,7 +5,7 @@ code: 04-deklinabidea-osatzen
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 4
-title: Deklinabidea osatzen — новые склонения A2
+title: 'Deklinabidea osatzen — новые падежи A2'
 estimatedMinutes: 15
 covers:
 - a2-norentzat

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ir3-mc1
   type: multiple-choice
-  prompt: '"Lanera nindoan goizeko zortzietan" vòu díder…'
+  prompt: '"Lanera nindoan goizeko zortzietan" vò díder…'
   options:
-  - Vau a trabalhar tàs ueit
-  - Vierè a trabalhar tàs ueit
-  - Anèri a trabalhar tàs ueit (pontuau)
-  - Anèue a trabalhar tàs ueit
+  - 'Vau a trabalhar as ueit'
+  - 'Vierè a trabalhar as ueit'
+  - 'Anè a trabalhar as ueit (puntuau)'
+  - 'Anaua a trabalhar as ueit'
   answer: 3
-  explanation: '*Nindoan* ei er imperfèit sintetic de *joan*: descriu ua accion en cors o abituau en passat, non un hèt pontuau e barrat.'
+  explanation: '*Nindoan* ei er imperfècte sintetic de *joan*: descriu ua accion en cors o abituau en passat, non un hèt puntuau e barrat.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
   prompt: Quina forma ei eth passat sintetic de "etorri" entà "jo"?
@@ -29,10 +29,10 @@ exercises:
   - nentorren
   - nintzen
   answer: 2
-  explanation: '*Nentorren* = jo via. Eth sòn parelh en present ei *nator* (vengi).'
+  explanation: '*Nentorren* = jo venguia. Eth sòn parelh en present ei *nator* (vengui).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garazi caminèue (se passetjaue) pera montanha = Garazi mendian ___ .
+  prompt: 'Garazi caminaue (se passejaue) pera montanha = Garazi mendian ___ .'
   answers:
   - zebilen
   - ibiltzen zen
@@ -52,47 +52,47 @@ exercises:
 - id: ex-a2-ir3-fc
   type: flashcards
   cards:
-  - eu: nindoan
-    es: anaua (jo)
-  - eu: zindoazen
-    es: anaues (tu)
-  - eu: zihoan
-    es: anaue (eth/era)
-  - eu: gindoazen
-    es: anàuem
-  - eu: zihoazen
-    es: anauen
-  - eu: nentorren
-    es: via (jo)
-  - eu: zentozen
-    es: vies
-  - eu: zetorren
-    es: vie (eth/era)
-  - eu: gentozen
-    es: víem
-  - eu: zetozen
-    es: vien
-  - eu: nenbilen
-    es: caminaua (jo)
-  - eu: zebilen
-    es: caminaue (eth/era)
-  - eu: zebiltzan
-    es: caminauen
+  - eu: "nindoan"
+    es: "anaua (jo)"
+  - eu: "zindoazen"
+    es: "anaues (tu)"
+  - eu: "zihoan"
+    es: "anaue (eth/era)"
+  - eu: "gindoazen"
+    es: "anàuem"
+  - eu: "zihoazen"
+    es: "anauen"
+  - eu: "nentorren"
+    es: "venguia (jo)"
+  - eu: "zentozen"
+    es: "venguies"
+  - eu: "zetorren"
+    es: "venguie (eth/era)"
+  - eu: "gentozen"
+    es: "venguíem"
+  - eu: "zetozen"
+    es: "venguien"
+  - eu: "nenbilen"
+    es: "caminaua (jo)"
+  - eu: "zebilen"
+    es: "caminaue (eth/era)"
+  - eu: "zebiltzan"
+    es: "caminauen"
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: jo anaua
-  - eu: nentorren
-    es: jo via
-  - eu: nenbilen
-    es: jo caminaua
-  - eu: neukan
-    es: auie jo
-  - eu: nekien
-    es: sabie jo
-  - eu: nengoen
-    es: jo èri (en un lòc)
+  - eu: "nindoan"
+    es: "jo anaua"
+  - eu: "nentorren"
+    es: "jo venguia"
+  - eu: "nenbilen"
+    es: "jo caminaua"
+  - eu: "neukan"
+    es: "jo auia"
+  - eu: "nekien"
+    es: "jo sabia"
+  - eu: "nengoen"
+    es: "jo èra (en un lòc)"
 ---
 
 Es **vèrbs sintetics** (*aditz trinkoak*) son es pòqui vèrbs deth basc que se conjuguen **sense auxiliar**, en un solet mot. Ja coneishes es sues formes en present: *noa, nator, nabil, daukat, dakit, nago*. En passat an formes parallèles que conven reconéisher e, es mès freqüentes, utilizar.

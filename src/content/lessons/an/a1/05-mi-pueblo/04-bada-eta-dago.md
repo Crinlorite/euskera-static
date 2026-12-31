@@ -40,7 +40,7 @@ exercises:
   explanation: "\"Badago\" = \"bai dago\" fusionaus: respuesta afirmativa tipica a \"ba al dago…?\". Tamién valen \"badaude\" (si en son cuantos) y \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Negación: Aquí no bi ha panadería = Hemen ez dago okindegi___.'
+  prompt: 'Negación: Aquí no bi ha fornería = Hemen ez dago okindegi___.'
   answers:
   - rik
   explanation: 'Con "ez dago" (no bi ha), o substantivo leva "-rik" dezaga de vocal: "okindegi" + rik = "okindegirik". Dezaga de consonant ye "-ik".'

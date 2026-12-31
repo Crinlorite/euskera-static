@@ -131,7 +131,7 @@ Engádese ao lugar de orixe. O patrón adáptase segundo a terminación:
 
 | Final do lugar | Patrón | Exemplo |
 |---|---|---|
-| -a (orgánica, *eskola*) | + tik | eskola → **eskolatik** |
+| -a (orgánico, *eskola*) | + tik | eskola → **eskolatik** |
 | Vogal sen -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Consoante (*Madril*, *lan*) | + etik; nos nomes de lugar tamén + tik (+ dik tras -n ou -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 

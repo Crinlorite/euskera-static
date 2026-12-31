@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "What time does the show start? = zer ordutan ___ da emanaldia?"
   answers: ["hasten", "hasiko", abiatzen, abiatuko]
-  explanation: "*Hasi* (to start) in the simple present: hasten da. *Emanaldia* = the show/the screening."
+  explanation: '*Hasi* (to start) in the habitual present: hasten da. *Emanaldia* = the show/the screening.'
 - id: ex-a2-na5-fc
   type: flashcards
   cards:

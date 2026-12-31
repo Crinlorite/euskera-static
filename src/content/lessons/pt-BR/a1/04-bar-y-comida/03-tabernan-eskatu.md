@@ -79,22 +79,22 @@ exercises:
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: por favor
-  - eu: eskerrik asko
-    es: muito obrigado
-  - eu: ez horregatik
-    es: de nada
-  - eu: Nahi duzu...?
-    es: Você quer...?
-  - eu: Hartuko dut
-    es: Vou tomar
-  - eu: Aizu!
-    es: Licença!
-  - eu: Niretzat
-    es: Para mim
-  - eu: ona
-    es: bom
+  - eu: "mesedez"
+    es: "por favor"
+  - eu: "eskerrik asko"
+    es: "muito obrigado"
+  - eu: "ez horregatik"
+    es: "de nada"
+  - eu: "Nahi duzu...?"
+    es: "Você quer...?"
+  - eu: "Hartuko dut"
+    es: "Vou tomar"
+  - eu: "Aizu!"
+    es: "Ei!"
+  - eu: "Niretzat"
+    es: "Para mim"
+  - eu: "ona"
+    es: "bom"
 ---
 
 Pedir no bar é uma das coisas mais úteis que você vai aprender a dizer em basco. A fórmula básica é bem direta: nome do que você quer + **bat** (um) + **mesedez** (por favor). E pronto.

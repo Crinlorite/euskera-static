@@ -115,7 +115,7 @@ exercises:
 
 Drei grundlegende Verben werden immer wieder auftauchen: **joan** (gehen), **etorri** (kommen) und **ibili** (umhergehen, „sich von einem Ort zum anderen bewegen“). Alle drei haben **synthetische** Formen (ohne Hilfsverb), die im Präsens sehr häufig verwendet werden – es ist ratsam, sie als Block zu lernen.
 
-## Joan — gehen
+## Joan – gehen
 
 | Person | Form | Deutsch |
 |---|---|---|
@@ -126,9 +126,9 @@ Drei grundlegende Verben werden immer wieder auftauchen: **joan** (gehen), **eto
 | zuek | **zoazte** | ihr geht |
 | haiek | **doaz** | sie gehen |
 
-> Die Schlüsselfrage: ***Nora zoaz?*** — Wohin gehst du? Damit werden wir uns in Lektion 03 beschäftigen.
+> Die Schlüsselfrage: ***Nora zoaz?*** – Wohin gehst du? Damit werden wir uns in Lektion 03 beschäftigen.
 
-## Etorri — kommen
+## Etorri – kommen
 
 | Person | Form | Deutsch |
 |---|---|---|
@@ -139,9 +139,9 @@ Drei grundlegende Verben werden immer wieder auftauchen: **joan** (gehen), **eto
 | zuek | **zatozte** | ihr kommt |
 | haiek | **datoz** | sie kommen |
 
-> Die Schlüsselfrage: ***Nondik zatoz?*** — Woher kommst du? Damit werden wir uns in Lektion 04 beschäftigen.
+> Die Schlüsselfrage: ***Nondik zatoz?*** – Woher kommst du? Damit werden wir uns in Lektion 04 beschäftigen.
 
-## Ibili — umhergehen, sich bewegen
+## Ibili – umhergehen, sich bewegen
 
 | Person | Form | Deutsch |
 |---|---|---|
@@ -152,17 +152,17 @@ Drei grundlegende Verben werden immer wieder auftauchen: **joan** (gehen), **eto
 | zuek | **zabiltzate** | ihr geht umher |
 | haiek | **dabiltza** | sie gehen umher |
 
-> *Ibili* wird auch verwendet, um zu fragen, „was du so machst“: **Zer zabiltza?** — Wie geht's? / Was treibst du so? Es ist eine sehr häufige Begrüßung unter Bekannten.
+> *Ibili* wird auch verwendet, um zu fragen, „was du so machst“: **Zer zabiltza?** – Wie geht's? / Was treibst du so? Es ist eine sehr häufige Begrüßung unter Bekannten.
 
 ## Andere nützliche Bewegungsverben
 
 | Baskisch | Deutsch | Beispiel |
 |---|---|---|
-| *sartu* | hineingehen, eintreten | *Tabernan sartu naiz.* — Ich bin in die Bar gegangen. |
-| *irten* | hinausgehen, verlassen | *Etxetik irten naiz.* — Ich habe das Haus verlassen. |
-| *igo* | hinaufgehen, steigen | *Eskailerak igo ditut.* — Ich bin die Treppe hinaufgegangen. |
-| *jaitsi* | hinuntergehen, absteigen | *Aldapa jaitsi dut.* — Ich bin den Hang hinuntergegangen. |
-| *iritsi / heldu* | ankommen | *Iruñera iritsi naiz.* — Ich bin in Pamplona angekommen. |
+| *sartu* | hineingehen, eintreten | *Tabernan sartu naiz.* – Ich bin in die Bar gegangen. |
+| *irten* | hinausgehen, verlassen | *Etxetik irten naiz.* – Ich habe das Haus verlassen. |
+| *igo* | hinaufgehen, steigen | *Eskailerak igo ditut.* – Ich bin die Treppe hinaufgegangen. |
+| *jaitsi* | hinuntergehen, absteigen | *Aldapa jaitsi dut.* – Ich bin den Hang hinuntergegangen. |
+| *iritsi / heldu* | ankommen | *Iruñera iritsi naiz.* – Ich bin in Pamplona angekommen. |
 
 ## Warum die synthetischen Formen wichtig sind
 
@@ -170,14 +170,14 @@ Im Baskischen werden die meisten Verben mit einem **Hilfsverb** konjugiert: *jan
 
 ## Mini-Dialog
 
-> — *Aupa, nora zoaz?* — Hallo! Wohin gehst du?
+> — *Aupa, nora zoaz?* – Hallo! Wohin gehst du?
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — Ich gehe zur Bank. Und du, woher kommst du?
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* – Ich gehe zur Bank. Und du, woher kommst du?
 >
-> — *Lanetik **nator**.* — Ich komme von der Arbeit.
+> — *Lanetik **nator**.* – Ich komme von der Arbeit.
 >
-> — *Eta Lide? Zer **dabil**?* — Und Lide? Was macht sie so?
+> — *Eta Lide? Zer **dabil**?* – Und Lide? Was macht sie so?
 >
-> — *Enkargutan **dabil**, batetik bestera.* — Sie erledigt Besorgungen, geht von einem Ort zum anderen.
+> — *Enkargutan **dabil**, batetik bestera.* – Sie erledigt Besorgungen, geht von einem Ort zum anderen.
 
 > **Hinweis:** Die synthetischen Formen sind ein zentraler Baustein von A1. Lerne sie in 2er- (ni/zu) oder 3er-Blöcken (gu/zuek/haiek) auswendig, indem du sie singst, schreibst und wiederholst. Die Verinnerlichung kommt mit der Übung von allein.

@@ -48,7 +48,7 @@ exercises:
   explanation: '«Нет» = «ez dago» + существительное с «-rik»: «ospitalerik». А чтобы сказать, что больница есть, используется «bat»: «ospitale bat dago».'
 - id: ex-na-mc3
   type: multiple-choice
-  prompt: Какой вопрос задаст тот, кто хочет узнать, где находится пекарня?
+  prompt: 'Какой вопрос задаст тот, кто хочет узнать, где находится булочная?'
   options:
   - Ba al dago okindegirik?
   - Non dago okindegia?

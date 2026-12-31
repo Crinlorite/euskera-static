@@ -34,13 +34,13 @@ exercises:
   explanation: 'Това е ключът: причастие + спомагателен глагол БЕЗ -tzen е близко минало. С -tzen е обичайно действие.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Ядох = jan ___ (спомагателен глагол за "аз + допълнение").
+  prompt: 'Ядох (днес) = jan ___ (спомагателен глагол за "аз + допълнение").'
   answers:
   - dut
   explanation: '"Jan" (ям) е преходен: използва ukan. "Аз" → *dut*. Резултат: *jan dut* (ядох).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Отидох = joan ___ (спомагателен глагол за "аз" без допълнение).
+  prompt: 'Отидох (днес) = joan ___ (спомагателен глагол за "аз" без допълнение).'
   answers:
   - naiz
   explanation: '"Joan" (отивам) е непреходен: използва izan. "Аз" → *naiz*. Резултат: *joan naiz* (отидох).'
@@ -76,14 +76,22 @@ exercises:
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:
-  - { eu: 'Joaten naiz', es: 'отивам' }
-  - { eu: 'Joan naiz', es: 'отидох' }
-  - { eu: 'Jaten dut', es: 'ям' }
-  - { eu: 'Jan dut', es: 'ядох' }
-  - { eu: 'Etortzen naiz', es: 'идвам' }
-  - { eu: 'Etorri naiz', es: 'дойдох' }
-  - { eu: 'Ikusten dut', es: 'виждам' }
-  - { eu: 'Ikusi dut', es: 'видях' }
+  - eu: "Joaten naiz"
+    es: "ходя"
+  - eu: "Joan naiz"
+    es: "отидох"
+  - eu: "Jaten dut"
+    es: "ям"
+  - eu: "Jan dut"
+    es: "ядох"
+  - eu: "Etortzen naiz"
+    es: "идвам"
+  - eu: "Etorri naiz"
+    es: "дойдох"
+  - eu: "Ikusten dut"
+    es: "виждам"
+  - eu: "Ikusi dut"
+    es: "видях"
 ---
 
 На баски, за да разкажеш какво направи наскоро — особено днес — се използва **orainaldi burutua** (буквално "свършено сегашно"), което съответства на българското минало време (*ядох / отидох*, *ял съм / ходил съм*). Това е така нареченото **близко минало**. За разлика от българското минало време, то обикновено не се използва за вчера: за това има друга форма (A2).

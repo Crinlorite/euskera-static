@@ -5,7 +5,7 @@ code: 01-geroaldia
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 1
-title: Geroaldia — das Futur im Baskischen
+title: Geroaldia – das Futur im Baskischen
 estimatedMinutes: 14
 covers:
 - a2-future-forms
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-et1-mc1
   type: multiple-choice
-  prompt: '"Bihar Bilbora joango naiz" bedeutet …'
+  prompt: '„Bihar Bilbora joango naiz“ bedeutet …'
   options:
   - Gestern war ich in Bilbao
   - Morgen werde ich nach Bilbao gehen
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Joango naiz* = ich werde gehen. Das Futur wird mit dem Partizip + *-go* (joan → joango) und dem Hilfsverb im Präsens gebildet.'
 - id: ex-a2-et1-mc2
   type: multiple-choice
-  prompt: "Was ist das korrekte Futur von \"egin\" (machen)?"
+  prompt: 'Was ist das korrekte Futur von „egin“ (machen)?'
   options:
     - "eginko"
     - "eginen bakarrik"
@@ -33,7 +33,7 @@ exercises:
   explanation: "Partizipien, die auf *-n* enden, erhalten *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, die Form aus Navarra und Iparralde, ist auch im Batua korrekt; in diesem Kurs üben wir *egingo*, die weiter verbreitete.)"
 - id: ex-a2-et1-mc3
   type: multiple-choice
-  prompt: 'Vervollständige: "Datorren urtean 30 urte ___ ditut."'
+  prompt: 'Vervollständige: „Datorren urtean 30 urte ___ ditut.“'
   options:
   - izan
   - izaten
@@ -131,21 +131,21 @@ Bisher konntest du über die Gegenwart und die Vergangenheit sprechen. Diese Ein
 
 | Präsens | Futur | Beispiel |
 |---|---|---|
-| naiz (ich bin) | **izango naiz** | *Irakasle izango naiz.* — Ich werde Lehrer sein. |
-| dut (ich habe) | **izango dut** | *Denbora izango dut.* — Ich werde Zeit haben. |
-| nago (ich bin/befinde mich) | **egongo naiz** | *Etxean egongo naiz.* — Ich werde zu Hause sein. |
+| naiz (ich bin) | **izango naiz** | *Irakasle izango naiz.* – Ich werde Lehrer sein. |
+| dut (ich habe) | **izango dut** | *Denbora izango dut.* – Ich werde Zeit haben. |
+| nago (ich bin/befinde mich) | **egongo naiz** | *Etxean egongo naiz.* – Ich werde zu Hause sein. |
 
 Beachte: *izan* wird für **sein** und für **haben** verwendet – das Hilfsverb macht den Unterschied (*izango naiz* / *izango dut*).
 
 ## Beispiele im Kontext
 
-> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* — Morgen früh werde ich Sport machen und danach mit Freunden zu Mittag essen.
+> *Bihar goizean kirola **egingo dut**, eta gero lagunekin **bazkalduko dut**.* – Morgen früh werde ich Sport machen und danach mit Freunden zu Mittag essen.
 >
-> *Datorren astean amona **ikusiko dugu**.* — Nächste Woche werden wir Oma sehen.
+> *Datorren astean amona **ikusiko dugu**.* – Nächste Woche werden wir Oma sehen.
 >
-> *Ez kezkatu, garaiz **helduko gara**.* — Keine Sorge, wir werden pünktlich ankommen.
+> *Ez kezkatu, garaiz **helduko gara**.* – Keine Sorge, wir werden pünktlich ankommen.
 >
-> *Noiz **esango diozu** egia?* — Wann wirst du ihm/ihr die Wahrheit sagen?
+> *Noiz **esango diozu** egia?* – Wann wirst du ihm/ihr die Wahrheit sagen?
 
 ## Dialog
 

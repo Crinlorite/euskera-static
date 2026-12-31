@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: A "Kobratuko al didazu?" jelentése…
   options:
-  - Mennyibe kerül?
-  - Fizethetek?
-  - Tudsz felváltani?
-  - Kérsz még?
+  - 'Mennyibe kerül?'
+  - 'Fizethetek?'
+  - 'Tud váltani?'
+  - 'Kér még?'
   answer: 1
   explanation: '*Kobratu* — fizetést elfogadni; *al* — kérdő partikula; *didazu* — "(te) nekem". Udvarias alak.'
 - id: ex-kont-fb1

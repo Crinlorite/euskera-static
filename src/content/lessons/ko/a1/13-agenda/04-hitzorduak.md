@@ -55,32 +55,32 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: 약속
-  - eu: bilera
-    es: 회의
-  - eu: Bilera dut
-    es: 회의가 있어요
-  - eu: Mikelekin geratu naiz
-    es: Mikel과 만났어요
-  - eu: Mikelekin geratuko naiz
-    es: Mikel과 만날 거예요
-  - eu: Zer ordutan geratuko gara?
-    es: 우리 몇 시에 만날까요?
-  - eu: Bederatziak aldera
-    es: 9시쯤
-  - eu: Libre nago
-    es: 시간 괜찮아요
-  - eu: Lanpetuta nago
-    es: 바빠요
-  - eu: Ezin dut, beste plan bat dut
-    es: 안 돼요, 다른 계획이 있어요
-  - eu: Ados!
-    es: 좋아요!
-  - eu: dentista
-    es: 치과 의사
-  - eu: medikua
-    es: 의사
+  - eu: "hitzordua"
+    es: "약속"
+  - eu: "bilera"
+    es: "회의"
+  - eu: "Bilera dut"
+    es: "회의가 있어요"
+  - eu: "Mikelekin geratu naiz"
+    es: "Mikel과 만나기로 했어요"
+  - eu: "Mikelekin geratuko naiz"
+    es: "Mikel과 만날 거예요"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "우리 몇 시에 만날까요?"
+  - eu: "Bederatziak aldera"
+    es: "9시쯤"
+  - eu: "Libre nago"
+    es: "시간 괜찮아요"
+  - eu: "Lanpetuta nago"
+    es: "바빠요"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "안 돼요, 다른 계획이 있어요"
+  - eu: "Ados!"
+    es: "좋아요!"
+  - eu: "dentista"
+    es: "치과 의사"
+  - eu: "medikua"
+    es: "의사"
 - id: ex-hit-mp
   type: match-pairs
   pairs:

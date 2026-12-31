@@ -5,7 +5,7 @@ code: 03-denborazkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 3
-title: Denborazkoak — ملي، قبل و من بعد
+title: 'Denborazkoak — ملي، قبل ومن بعد'
 estimatedMinutes: 14
 covers:
 - a2-time-clauses
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondoren* (ولا *eta gero*) من بعد partizipioa = من بعد: bazkaldu ondoren = من بعد الغدا. العكس: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'ختار الجملة الصحيحة ل "قبل ما تخرج من الدار، طفي الضو":'
+  prompt: 'ختار الجملة الصحيحة لـ "قبل ما تخرج من الدار، طفي الضو":'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
@@ -50,7 +50,7 @@ exercises:
   - duen bakoitzean
   - duen aldiro
   - duen guztietan
-  explanation: 'الحاضر + -nean: egiten du → egiten du**enean** (ملي كطيح الشتا). الـ-n ديال البارح + -ean ديال اليوم: القطع كيتركبو.'
+  explanation: 'الحاضر + -nean: egiten du → egiten du**enean** (ملي كطيح الشتا). الـ -n ديال البارح + -ean ديال اليوم: القطع كيتركبو.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "من بعد العشا، كنخرجو نتساراو = afaldu ___, paseatzera ateratzen gara."

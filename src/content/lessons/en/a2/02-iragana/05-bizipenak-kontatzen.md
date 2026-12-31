@@ -74,18 +74,18 @@ exercises:
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:
-  - eu: jaio nintzen
-    es: I was born
-  - eu: ezkondu zen
-    es: he/she got married
-  - eu: bidaiatu zuten
-    es: they travelled
-  - eu: ezagutu nuen
-    es: I met
-  - eu: maitemindu nintzen
-    es: I fell in love
-  - eu: utzi zuen lana
-    es: he/she left the job
+  - eu: "jaio nintzen"
+    es: "I was born"
+  - eu: "ezkondu zen"
+    es: "he/she got married"
+  - eu: "bidaiatu zuten"
+    es: "they traveled"
+  - eu: "ezagutu nuen"
+    es: "I met"
+  - eu: "maitemindu nintzen"
+    es: "I fell in love"
+  - eu: "utzi zuen lana"
+    es: "he/she left the job"
 ---
 
 This is an **integrative** lesson: it combines the completed past, imperfect, and progressive aspect so you can learn to **narrate an experience** with the tense choreography used in Basque.

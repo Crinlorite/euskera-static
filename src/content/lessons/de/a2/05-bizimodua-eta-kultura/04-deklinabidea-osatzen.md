@@ -5,7 +5,7 @@ code: 04-deklinabidea-osatzen
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 4
-title: Deklinabidea osatzen — neue Deklinationen A2
+title: Deklinabidea osatzen – neue Deklinationen A2
 estimatedMinutes: 15
 covers:
 - a2-norentzat
@@ -15,24 +15,24 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: "\"Lagunarentzat opari bat erosi dut\" bedeutet…"
+  prompt: '„Lagunarentzat opari bat erosi dut“ bedeutet…'
   options:
     - "Ich habe ein Geschenk von dem Freund gekauft"
     - "Ich habe ein Geschenk für den Freund gekauft"
     - "Ich habe ein Geschenk mit dem Freund gekauft"
     - "Ich habe ein Geschenk wegen des Freundes gekauft"
   answer: 1
-  explanation: "Das Suffix *-rentzat* ist der Destinativ-Fall: \"für X\". *Lagunarentzat* = für den Freund."
+  explanation: 'Das Suffix *-rentzat* ist der Destinativ-Fall: „für X“. *Lagunarentzat* = für den Freund.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
-  prompt: Was bedeutet "Bilboraino joan zen"?
+  prompt: 'Was bedeutet „Bilboraino joan zen“?'
   options:
   - Er/Sie kam aus Bilbao zurück
   - Er/Sie kam an Bilbao vorbei
   - Er/Sie ging bis nach Bilbao
   - Er/Sie lebt in Bilbao
   answer: 2
-  explanation: '*-raino* = "bis" (Grenze der Bewegung). *Bilboraino* = bis nach Bilbao.'
+  explanation: '*-raino* = „bis“ (Grenze der Bewegung). *Bilboraino* = bis nach Bilbao.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
   prompt: In Richtung Berg = mendi___ .
@@ -40,7 +40,7 @@ exercises:
   - rantz
   - aldera
   - mendi aldera
-  explanation: '*-rantz* zeigt eine ungefähre Richtung an ("in Richtung"). *Mendirantz* = in Richtung Berg.'
+  explanation: '*-rantz* zeigt eine ungefähre Richtung an („in Richtung“). *Mendirantz* = in Richtung Berg.'
 - id: ex-a2-bz4-fb2
   type: fill-in-blank
   prompt: "Wegen des Freundes = lagun___ ."
@@ -49,39 +49,52 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "für (Empfänger, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "bis (NORAINO)" }
-    - { eu: "-(r)antz", es: "in Richtung (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "wegen (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "von/aus (Ort/Zeit, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "für mich" }
-    - { eu: "guretzat", es: "für uns" }
-    - { eu: "mendiraino", es: "bis zum Berg" }
-    - { eu: "etxerantz", es: "in Richtung nach Hause" }
-    - { eu: "zergatik", es: "warum? (Grund)" }
-    - { eu: "Bilboko", es: "aus Bilbao (attributiv)" }
-    - { eu: "gaurko", es: "von heute" }
-    - { eu: "atzoko", es: "von gestern" }
+  - eu: "-(r)entzat"
+    es: "für (Empfänger, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "bis (NORAINO)"
+  - eu: "-(r)antz"
+    es: "in Richtung (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "wegen (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "von/aus (Ort/Zeit, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "für mich"
+  - eu: "guretzat"
+    es: "für uns"
+  - eu: "mendiraino"
+    es: "bis zum Berg"
+  - eu: "etxerantz"
+    es: "in Richtung Zuhause"
+  - eu: "zergatik"
+    es: "warum? (Grund)"
+  - eu: "Bilboko"
+    es: "aus Bilbao (attributiv)"
+  - eu: "gaurko"
+    es: "von heute"
+  - eu: "atzoko"
+    es: "von gestern"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: für den Freund
-  - eu: mendiraino
-    es: bis zum Berg
-  - eu: etxerantz
-    es: in Richtung nach Hause
-  - eu: lagunarengatik
-    es: wegen des Freundes
-  - eu: Bilboko jendea
-    es: die Leute aus Bilbao
-  - eu: gaurko egunkaria
-    es: die Zeitung von heute
+  - eu: "lagunarentzat"
+    es: "für den Freund"
+  - eu: "mendiraino"
+    es: "bis zum Berg"
+  - eu: "etxerantz"
+    es: "in Richtung Zuhause"
+  - eu: "lagunarengatik"
+    es: "wegen des Freundes"
+  - eu: "Bilboko jendea"
+    es: "die Leute aus Bilbao"
+  - eu: "gaurko egunkaria"
+    es: "die Zeitung von heute"
 ---
 
 Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zum Repertoire von A1 hinzufügt (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Es sind diejenigen, die in jeder A2-Prüfung vorkommen und die „Rose“ des Baskischen vervollständigen.
 
-## NORENTZAT — für wen (Destinativ)
+## NORENTZAT – für wen (Destinativ)
 
 > **-(r)entzat** am bestimmten Substantiv
 
@@ -97,15 +110,15 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 | die Mutter | *amarentzat* | für die Mutter |
 | die Freunde | *lagunentzat* | für die Freunde |
 
-> *Hau **zuretzat** da.* — Das ist für dich.
+> *Hau **zuretzat** da.* – Das ist für dich.
 >
-> *Opari bat erosi dut **Garazirentzat**.* — Ich habe ein Geschenk für Garazi gekauft.
+> *Opari bat erosi dut **Garazirentzat**.* – Ich habe ein Geschenk für Garazi gekauft.
 >
-> *Liburu hau **ikasle gazteentzat** da.* — Dieses Buch ist für die jungen Studenten.
+> *Liburu hau **ikasle gazteentzat** da.* – Dieses Buch ist für die jungen Studenten.
 
 > **Variante:** Es gibt auch die Form **-(r)endako**, die gleichbedeutend und genauso korrekt ist: *Garazirendako, niretako*.
 
-## NORAINO — bis (Grenze)
+## NORAINO – bis (Grenze)
 
 > **-(r)aino** am Substantiv (folgt der Regel von NORA: Vokal → +raino, Konsonant → +eraino)
 
@@ -117,11 +130,11 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 | Bis wohin | *nora**ino*** |
 | Bis zum Gipfel | *tontorr**eraino*** |
 
-> *Korrika egin dugu **plazaraino**.* — Wir sind bis zum Platz gerannt.
+> *Korrika egin dugu **plazaraino**.* – Wir sind bis zum Platz gerannt.
 >
-> *Bilbo**raino** etorri zen eta gero itzuli.* — Er/Sie kam bis nach Bilbao und kehrte dann zurück.
+> *Bilbo**raino** etorri zen eta gero itzuli.* – Er/Sie kam bis nach Bilbao und kehrte dann zurück.
 
-## NORANTZ — in Richtung (Richtung)
+## NORANTZ – in Richtung (Richtung)
 
 > **-(r)antz** am Substantiv (gleiches Muster wie NORA)
 
@@ -132,13 +145,13 @@ Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zu
 | In Richtung Süden | *hego**rantz*** |
 | In deine Richtung | *zu**ganantz*** (bei Personen steht *-ntz* hinter *-gana*, wie in *zugana*) |
 
-> *Etxe**rantz** abiatu nintzen.* — Ich machte mich auf den Weg nach Hause.
+> *Etxe**rantz** abiatu nintzen.* – Ich machte mich auf den Weg nach Hause.
 >
-> *Itsaso**rantz** dago etxea.* — Das Haus ist in Richtung Meer ausgerichtet.
+> *Itsaso**rantz** dago etxea.* – Das Haus ist in Richtung Meer ausgerichtet.
 
 > **Unterschied zu NORA (-ra):** *NORA* bezeichnet ein konkretes Ziel („ich fahre nach Bilbao“); *NORANTZ* bezeichnet eine ungefähre Richtung („ich fahre in Richtung Bilbao“, ohne Garantie anzukommen).
 
-## ZERGATIK / NORENGATIK — wegen (Motivativ)
+## ZERGATIK / NORENGATIK – wegen (Motivativ)
 
 Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu antworten: **-a(ren)gatik** (*laguna → lagunarengatik / lagunagatik*), **-engatik** (*lagunak → lagunengatik*).
 
@@ -152,15 +165,15 @@ Um nach dem Grund zu fragen: **zergatik?** (warum?). Um mit einem Substantiv zu 
 | die Liebe | *maitasunarengatik* | wegen der Liebe |
 | der Regen | *euriagatik* | wegen des Regens |
 
-> *Eskerrik asko **etorri zarelako, niregatik**!* — Danke, dass du meinetwegen gekommen bist!
+> *Eskerrik asko **etorri zarelako, niregatik**!* – Danke, dass du meinetwegen gekommen bist!
 >
-> *Berandu iritsi nintzen **trafikoarengatik**.* — Ich kam wegen des Verkehrs zu spät.
+> *Berandu iritsi nintzen **trafikoarengatik**.* – Ich kam wegen des Verkehrs zu spät.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — Warum hast du das getan? — Wegen dir.
+> *Zergatik egin duzu hori? – **Zugatik**.* – Warum hast du das getan? – Wegen dir.
 
 > **Hinweis:** Unterscheide *-gatik* (Grund: „wegen“) von *-rentzat* (Empfänger: „für“). *zuregatik egin dut* = ich habe es **deinetwegen** getan; *zuretzat egin dut* = ich habe es **für** dich getan.
 
-## NONGO / NOIZKO — von welchem Ort / Zeitpunkt
+## NONGO / NOIZKO – von welchem Ort / Zeitpunkt
 
 Du hast *NON* (-an: in) bereits in A1 gesehen. **NONGO** und **NOIZKO** wandeln einen Ort oder eine Zeit in einen **Modifikator** (Attribut) um:
 
@@ -179,11 +192,11 @@ Du hast *NON* (-an: in) bereits in A1 gesehen. **NONGO** und **NOIZKO** wandeln 
 | **-ko** Singular | *Bilboko, etxeko, gaurko* |
 | **-etako** Plural | *etxe**etako**, mendi**etako**, urte**etako*** |
 
-> *Atzo**ko** afari**a** ona zen.* — Das Abendessen von gestern war gut.
+> *Atzo**ko** afari**a** ona zen.* – Das Abendessen von gestern war gut.
 >
-> *Bilbo**ko** etxebizitzak garestiak dira.* — Die Wohnungen in Bilbao sind teuer.
+> *Bilbo**ko** etxebizitzak garestiak dira.* – Die Wohnungen in Bilbao sind teuer.
 >
-> *Mendi**etako** loreak ederrak dira.* — Die Blumen der Berge sind schön.
+> *Mendi**etako** loreak ederrak dira.* – Die Blumen der Berge sind schön.
 
 ## Mini-Zusammenfassungstabelle
 

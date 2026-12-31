@@ -28,7 +28,7 @@ exercises:
   options:
   - 'Iragan burutua (joan nintzen)'
   - 'Prezan bu faral (joaten naiz)'
-  - 'Pase bu jege, bu bésu téy (joan naiz)'
+  - 'Pase bu jege, bu bésu tey (joan naiz)'
   - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Nataal bi, nettali bi ak lu doon dañuy nekk ci pase bu jeexul. Jëf yu benn yoon yu di yóbbaale nettali bi dañuy nekk ci burutua."

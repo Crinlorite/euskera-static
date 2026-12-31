@@ -50,41 +50,49 @@ exercises:
 - id: ex-fut-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: diré
-  - eu: etorriko zara?
-    es: ¿vendrás?
-  - eu: ikusiko dut
-    es: verélo
-  - eu: eskatuko dugu
-    es: pediremos
-  - eu: jango dut
-    es: comeré
-  - eu: edango dugu
-    es: beberemos
-  - eu: lan egingo dut
-    es: trabayaré
-  - eu: erosiko dut
-    es: comprarélo
-  - eu: esango diot
-    es: diréyelo
-  - eu: egongo gara
-    es: taremos
-  - eu: izango da
-    es: será
-  - eu: ekarriko dut
-    es: traerélo
+  - eu: "joango naiz"
+    es: "diré"
+  - eu: "etorriko zara?"
+    es: "¿vendrás?"
+  - eu: "ikusiko dut"
+    es: "verélo"
+  - eu: "eskatuko dugu"
+    es: "pidiremos"
+  - eu: "jango dut"
+    es: "comeré"
+  - eu: "edango dugu"
+    es: "beberemos"
+  - eu: "lan egingo dut"
+    es: "trabayaré"
+  - eu: "erosiko dut"
+    es: "comprarélo"
+  - eu: "esango diot"
+    es: "diré-ylo"
+  - eu: "egongo gara"
+    es: "taremos"
+  - eu: "izango da"
+    es: "será"
+  - eu: "ekarriko dut"
+    es: "traerélo"
 - id: ex-fut-mp
   type: match-pairs
   pairs:
-  - { eu: 'Bilbora joango naiz', es: 'Diré a Bilbao' }
-  - { eu: 'Bihar etorriko da', es: 'Vendrá mañana' }
-  - { eu: 'Pizza jango dugu', es: 'Comeremos pizza' }
-  - { eu: 'Kafea eskatuko dut', es: 'Pediré café' }
-  - { eu: 'Filma ikusiko dut', es: 'Veré la película' }
-  - { eu: 'Filma ez dut ikusiko', es: 'Nun veré la película' }
-  - { eu: 'Joango al gara mendira?', es: '¿Diremos al monte?' }
-  - { eu: 'Larunbatean lan egingo dut', es: 'El sábadu trabayaré' }
+  - eu: "Bilbora joango naiz"
+    es: "Diré a Bilbao"
+  - eu: "Bihar etorriko da"
+    es: "Vendrá mañana"
+  - eu: "Pizza jango dugu"
+    es: "Comeremos pizza"
+  - eu: "Kafea eskatuko dut"
+    es: "Pidiré café"
+  - eu: "Filma ikusiko dut"
+    es: "Veré la película"
+  - eu: "Filma ez dut ikusiko"
+    es: "Nun veré la película"
+  - eu: "Joango al gara mendira?"
+    es: "¿Diremos al monte?"
+  - eu: "Larunbatean lan egingo dut"
+    es: "El sábadu trabayaré"
 ---
 
 El **futuru** n'eusquera ye perregular: añades una partícula al verbu na so forma base y caltienes l'auxiliar conxugáu en presente. Con esta lleición desbloquies cuasi cualquier "faré, diré, veré...".

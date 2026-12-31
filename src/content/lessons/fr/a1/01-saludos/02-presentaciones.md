@@ -30,18 +30,18 @@ exercises:
 - id: ex-02-pres-fc
   type: flashcards
   cards:
-  - eu: Ni naiz
-    es: Je suis
-  - eu: Zu zara
-    es: Tu es
-  - eu: Hura da
-    es: Il/elle est
-  - eu: Zer moduz?
-    es: Comment ça va ?
-  - eu: Ondo, eskerrik asko
-    es: Bien, merci
-  - eu: Ni ere ondo
-    es: Moi aussi, ça va bien
+  - eu: "Ni naiz"
+    es: "Je suis"
+  - eu: "Zu zara"
+    es: "Tu es"
+  - eu: "Hura da"
+    es: "Il/elle est"
+  - eu: "Zer moduz?"
+    es: "Comment ça va ?"
+  - eu: "Ondo, eskerrik asko"
+    es: "Bien, merci"
+  - eu: "Ni ere ondo"
+    es: "Moi aussi, bien"
 - id: ex-02-pres-mp
   type: match-pairs
   pairs:

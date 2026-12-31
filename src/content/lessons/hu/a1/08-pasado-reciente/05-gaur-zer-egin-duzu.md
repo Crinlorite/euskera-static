@@ -36,12 +36,12 @@ exercises:
   explanation: 'Baszkul a tárgyas igék alanya NORK (-k) jelet kap: Mikel**ek** elolvasta az újságot.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Pirítóst és kávét reggeliztem = Tostadak eta kafea ___ ___ (írd be: particípium + segédige az \"én\" személyhez)."
+  prompt: 'Pirítóst és kávét reggeliztem (ma) = Tostadak eta kafea ___ ___ (írd be: particípium + segédige az "én" személyhez).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "\"Több dolog elfogyasztásához\" a *ditut* alakot használjuk (az ukan többes számú segédigéje): *hartu ditut*. A *gosaldu ditut* is jó."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Gyalog mentem az euskaltegibe = Euskaltegira oinez ___ ___ (írd be: particípium + segédige).'
+  prompt: 'Gyalog mentem az euskaltegibe (ma) = Euskaltegira oinez ___ ___ (írd be: particípium + segédige).'
   answers:
   - joan naiz
   explanation: A tárgyatlan "Joan" + "naiz" az első személyhez = "joan naiz".

@@ -24,7 +24,7 @@ exercises:
   explanation: '"Goiz" = matin ; avec le locatif "-ean" : « le matin ».'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: "Vous voulez dire « huit heures du matin ». Comment le dites-vous ?"
+  prompt: 'Tu veux dire « huit heures du matin ». Comment le dis-tu ?'
   options:
     - "zortziak goizean"
     - "goizeko zortziak"
@@ -34,7 +34,7 @@ exercises:
   explanation: "Pour préciser matin/après-midi, on place la partie de la journée avec le suffixe \"-(e)ko\" avant l'heure : *goizeko zortziak* (huit heures du matin)."
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Dans l'après-midi = ___ (complétez le mot).
+  prompt: 'Dans l''après-midi = ___ (complète le mot).'
   answers:
   - arratsaldean
   - Arratsaldean
@@ -45,7 +45,7 @@ exercises:
   explanation: '"Arratsalde" = après-midi ; avec le locatif "-(e)an" : *arratsaldean* (dans l''après-midi).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Pendant la nuit = ___ (complétez le mot).
+  prompt: 'Pendant la nuit = ___ (complète le mot).'
   answers:
   - gauean
   - Gauean
@@ -57,57 +57,57 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: le matin
-  - eu: eguerdian
-    es: à midi
-  - eu: arratsaldean
-    es: l'après-midi
-  - eu: iluntzean
-    es: au crépuscule
-  - eu: gauean
-    es: la nuit
-  - eu: gaur
-    es: aujourd'hui
-  - eu: bihar
-    es: demain (jour suivant)
-  - eu: atzo
-    es: hier
+  - eu: "goizean"
+    es: "le matin"
+  - eu: "eguerdian"
+    es: "à midi"
+  - eu: "arratsaldean"
+    es: "l'après-midi"
+  - eu: "iluntzean"
+    es: "au crépuscule"
+  - eu: "gauean"
+    es: "la nuit / le soir"
+  - eu: "gaur"
+    es: "aujourd'hui"
+  - eu: "bihar"
+    es: "demain (jour suivant)"
+  - eu: "atzo"
+    es: "hier"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: le matin
-  - eu: eguerdia
-    es: le midi
-  - eu: arratsaldea
-    es: l'après-midi
-  - eu: iluntzea
-    es: le crépuscule
-  - eu: gaua
-    es: la nuit
-  - eu: goizean
-    es: le matin (dans la matinée)
-  - eu: eguerdian
-    es: à midi
-  - eu: arratsaldean
-    es: l'après-midi (dans l'après-midi)
-  - eu: iluntzean
-    es: au crépuscule
-  - eu: gauean
-    es: la nuit (pendant la nuit)
-  - eu: goizeko zortziak
-    es: huit heures du matin
-  - eu: arratsaldeko hirurak
-    es: trois heures de l'après-midi
-  - eu: gaueko hamarrak
-    es: dix heures du soir
-  - eu: gaur
-    es: aujourd'hui
-  - eu: atzo
-    es: hier
-  - eu: bihar
-    es: demain (jour suivant)
+  - eu: "goiza"
+    es: "le matin"
+  - eu: "eguerdia"
+    es: "le midi"
+  - eu: "arratsaldea"
+    es: "l'après-midi"
+  - eu: "iluntzea"
+    es: "le crépuscule"
+  - eu: "gaua"
+    es: "la nuit / le soir"
+  - eu: "goizean"
+    es: "le matin (dans la matinée)"
+  - eu: "eguerdian"
+    es: "à midi"
+  - eu: "arratsaldean"
+    es: "l'après-midi (dans l'après-midi)"
+  - eu: "iluntzean"
+    es: "au crépuscule"
+  - eu: "gauean"
+    es: "la nuit / le soir (pendant la nuit, dans la soirée)"
+  - eu: "goizeko zortziak"
+    es: "huit heures du matin"
+  - eu: "arratsaldeko hirurak"
+    es: "trois heures de l'après-midi"
+  - eu: "gaueko hamarrak"
+    es: "dix heures du soir"
+  - eu: "gaur"
+    es: "aujourd'hui"
+  - eu: "atzo"
+    es: "hier"
+  - eu: "bihar"
+    es: "demain (jour suivant)"
 ---
 
 Les parties de la journée en basque fonctionnent avec deux suffixes clés : **`-(e)an`** (« en/à ») et **`-(e)ko`** (« de ») selon la façon dont tu les utilises. L'avantage, c'est qu'ils se combinent de manière régulière avec tous les mots.

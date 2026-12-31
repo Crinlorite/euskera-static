@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Alaia" تعني...'
   options:
-  - مملّ
-  - مرح
-  - عصبي
-  - قليل الكلام
+  - 'مملّ'
+  - 'مرح'
+  - 'متوتر'
+  - 'قليل الكلام'
   answer: 1
   explanation: '*alaia* تعني "سعيد" أو "مَرِح". هي واحدة من أكثر صفات الشخصية شيوعًا.'
 - id: ex-iza-mc2
@@ -64,61 +64,61 @@ exercises:
 - id: ex-iza-fc
   type: flashcards
   cards:
-  - eu: alaia
-    es: سعيد، مَرِح
-  - eu: jatorra
-    es: ودودة، ظريفة
-  - eu: atsegina
-    es: لطيف، دمث
-  - eu: ona
-    es: جيد/جيدة
-  - eu: txarra
-    es: سيء/سيئة
-  - eu: isila
-    es: قليل الكلام/صامت
-  - eu: berritsua
-    es: ثرثار
-  - eu: lasaia
-    es: هادئ
-  - eu: urduria
-    es: متوتر
-  - eu: langilea
-    es: مجتهد
-  - eu: alferra
-    es: كسول
-  - eu: ausarta
-    es: شجاع
-  - eu: beldurtia
-    es: جبان
-  - eu: bihurria
-    es: مشاغب
-  - eu: zintzoa
-    es: مهذّب، أمين
-  - eu: serioa
-    es: جاد
-  - eu: lotsatia
-    es: خجول
-  - eu: bikaina
-    es: ممتاز، رائع
+  - eu: "alaia"
+    es: "سعيد، مَرِح"
+  - eu: "jatorra"
+    es: "ودود، ظريف"
+  - eu: "atsegina"
+    es: "لطيف، دمث"
+  - eu: "ona"
+    es: "جيد/جيدة"
+  - eu: "txarra"
+    es: "سيئ/سيئة"
+  - eu: "isila"
+    es: "قليل الكلام/صامت"
+  - eu: "berritsua"
+    es: "ثرثار"
+  - eu: "lasaia"
+    es: "هادئ"
+  - eu: "urduria"
+    es: "متوتر"
+  - eu: "langilea"
+    es: "مجتهد"
+  - eu: "alferra"
+    es: "كسول"
+  - eu: "ausarta"
+    es: "شجاع"
+  - eu: "beldurtia"
+    es: "جبان"
+  - eu: "bihurria"
+    es: "مشاغب"
+  - eu: "zintzoa"
+    es: "مهذّب، أمين"
+  - eu: "serioa"
+    es: "جاد"
+  - eu: "lotsatia"
+    es: "خجول"
+  - eu: "bikaina"
+    es: "ممتاز، رائع"
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: مرح
-  - eu: isila
-    es: قليل الكلام
-  - eu: berritsua
-    es: ثرثار
-  - eu: lasaia
-    es: هادئ
-  - eu: urduria
-    es: عصبي
-  - eu: langilea
-    es: مجتهد
-  - eu: alferra
-    es: كسول
-  - eu: jatorra
-    es: لطيف
+  - eu: "alaia"
+    es: "مرح"
+  - eu: "isila"
+    es: "قليل الكلام"
+  - eu: "berritsua"
+    es: "ثرثار"
+  - eu: "lasaia"
+    es: "هادئ"
+  - eu: "urduria"
+    es: "متوتر"
+  - eu: "langilea"
+    es: "مجتهد"
+  - eu: "alferra"
+    es: "كسول"
+  - eu: "jatorra"
+    es: "ودود"
 ---
 
 بعد وصف شكل شخص ما من الخارج، من الطبيعي أن نصف **كيف هو من الداخل**: شخصيته، طباعه. في اللغة الباسكية، تُبنى هذه الصفات أيضًا باستخدام **izan** + صفة + `-a`، تمامًا مثل الصفات الجسدية.

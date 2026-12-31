@@ -34,7 +34,7 @@ exercises:
   explanation: 目的語を取らない動詞（行く、来る、目が覚める…）は *izan* (*naiz*/*zara*/*da*) を使います。目的語を取る動詞は *ukan* (*dut*/*duzu*/*du*) を使います。
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: 「Maialen は遅く来ました」と言いたい場合、どう言いますか？
+  prompt: '「マイアレンは遅く来ました」と言いたい場合、どう言いますか？'
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (来る) は自動詞なので、*izan* を使います。「彼女」→ *da*。主語に *-k* は付きません。したがって、*Maialen berandu etorri da* となります。'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: 私は遅く目が覚めました = Berandu esnatu ___。
+  prompt: '私は遅く目が覚めました（今日） = Berandu esnatu ___。'
   answers:
   - naiz
   explanation: 「*Esnatu*」(目が覚める) は自動詞なので、*izan* を使います。「私」→ *naiz*。
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: 彼らは映画館に行きました = Zinera joan ___。
+  prompt: '彼らは映画館に行きました（今日） = Zinera joan ___。'
   answers:
   - dira
   explanation: 「*Joan*」は *izan* を使います。「彼ら」→ *dira*。したがって、*haiek zinera joan dira* となります。

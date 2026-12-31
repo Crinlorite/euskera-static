@@ -34,7 +34,7 @@ exercises:
   explanation: "Scenę, opisy i zwyczaje wyraża się w czasie niedokonanym (*ez-burutua*). Jednorazowe czynności, które posuwają akcję do przodu, wyraża się w czasie dokonanym (*burutua*)."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Miesiąc temu pojechałem/am do Donosti = *Duela hilabete Donostiara joan* ___ .
+  prompt: 'Miesiąc temu pojechałem/am do Donostii = *Duela hilabete Donostiara joan* ___ .'
   answers:
   - nintzen
   explanation: 'Jednorazowe wydarzenie z przeszłości: *imiesłów + nintzen*.'

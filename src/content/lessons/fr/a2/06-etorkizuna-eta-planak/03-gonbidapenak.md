@@ -56,7 +56,7 @@ exercises:
   prompt: Je ne peux pas, j'ai un autre programme = ezin ___, beste plan bat daukat.
   answers:
   - dut
-  explanation: '*Ezin dut* = je ne peux pas. La formule de politesse complète : *ezin dut, sentitzen dut* + l''excuse (si vous voulez faire bonne impression 😄).'
+  explanation: '*Ezin dut* = je ne peux pas. La formule de politesse complète : *ezin dut, sentitzen dut* + l''excuse (si tu veux faire bonne impression 😄).'
 - id: ex-a2-et3-fc
   type: flashcards
   cards:
@@ -91,18 +91,18 @@ exercises:
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:
-  - eu: Nahi duzu etorri?
-    es: Tu veux venir ?
-  - eu: Ondo iruditzen zait
-    es: Ça me va
-  - eu: Ezin dut, lana daukat
-    es: Je ne peux pas, j'ai du travail
-  - eu: Non geratuko gara?
-    es: Où est-ce qu'on se retrouve ?
-  - eu: Plaza Nagusian, zortzietan
-    es: Sur la Plaza Mayor, à huit heures
-  - eu: Nire kontu afaria
-    es: Le dîner, c'est moi qui invite
+  - eu: "Nahi duzu etorri?"
+    es: "Tu veux venir ?"
+  - eu: "Ondo iruditzen zait"
+    es: "Ça me va"
+  - eu: "Ezin dut, lana daukat"
+    es: "Je ne peux pas, j'ai du travail"
+  - eu: "Non geratuko gara?"
+    es: "Où est-ce qu'on se retrouve ?"
+  - eu: "Plaza Nagusian, zortzietan"
+    es: "Sur la place principale, à huit heures"
+  - eu: "Nire kontu afaria"
+    es: "Le dîner, c'est moi qui invite"
 ---
 
 Connaître le futur, c'est très bien, mais la vie sociale exige quelque chose de plus concret : **inviter, proposer des sorties, se donner rendez-vous et répondre** — oui, non, un autre jour. Cette leçon est un pur concentré de conversation.

@@ -74,26 +74,26 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: 마지막 분이 누구세요? (줄에서)
-  - eu: Zer nahi duzu?
-    es: 무엇을 원하세요?
-  - eu: Jarriko al didazu...?
-    es: '...주시겠어요?'
-  - eu: Hartuko dut
-    es: 가져갈게요 / 살게요
-  - eu: 'Eman ogia, mesedez'
-    es: '빵 주세요'
-  - eu: Besterik?
-    es: 더 필요한 거 있으세요?
-  - eu: Ez, besterik ez
-    es: 아니요, 더 없습니다
-  - eu: Tori!
-    es: 여기요!
-  - eu: Eskerrik asko!
-    es: 정말 감사합니다!
-  - eu: Zuri!
-    es: 천만에요! (감사에 대한 답)
+  - eu: "Azkena, mesedez?"
+    es: "마지막 분이 누구세요? (줄에서)"
+  - eu: "Zer nahi duzu?"
+    es: "무엇을 원하세요?"
+  - eu: "Jarriko al didazu...?"
+    es: "...주시겠어요?"
+  - eu: "Hartuko dut"
+    es: "가져갈게요 / 살게요"
+  - eu: "Eman ogia, mesedez"
+    es: "빵 주세요"
+  - eu: "Besterik?"
+    es: "더 필요한 거 있으세요?"
+  - eu: "Ez, besterik ez"
+    es: "아니요, 더 없습니다"
+  - eu: "Tori!"
+    es: "여기요!"
+  - eu: "Eskerrik asko!"
+    es: "정말 감사합니다!"
+  - eu: "Zuri!"
+    es: "저야말로 감사합니다! (감사에 대한 답)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

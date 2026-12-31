@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: 기쁜
-  - eu: triste
-    es: 슬픈
-  - eu: nekatuta
-    es: 피곤한
-  - eu: haserre
-    es: 화난
-  - eu: gaixorik
-    es: 아픈
-  - eu: ondo
-    es: 잘
-  - eu: gaizki
-    es: 나쁘게
-  - eu: lasai
-    es: 차분하다 (지금)
+  - eu: "pozik"
+    es: "기쁜"
+  - eu: "triste"
+    es: "슬픈"
+  - eu: "nekatuta"
+    es: "피곤한"
+  - eu: "haserre"
+    es: "화난"
+  - eu: "gaixorik"
+    es: "아픈"
+  - eu: "ondo"
+    es: "좋은, 잘"
+  - eu: "gaizki"
+    es: "나쁜, 안 좋게"
+  - eu: "lasai"
+    es: "차분하다 (지금)"
 ---
 
 바스크어에는 '이다/있다'를 의미하는 동사가 두 개 있습니다. 여러분은 이미 **izan**('자질'을 나타내는 '이다/있다')을 배웠습니다. 이제 **egon**을 배울 차례입니다. 이 동사는 **일시적인 상태**에 대해 말할 때 '있다'라는 뜻으로 쓰입니다. 즉, 누군가가 오늘, 지금 이 순간 어떤 상태인지를 나타낼 때 사용합니다.
@@ -134,7 +134,7 @@ exercises:
 | *urduri* | 긴장한, 불안한 (지금) |
 | *gaixorik* | 아픈 |
 | *ondo* | 좋은, 잘 |
-| *gaizki* | 나쁜, 잘못 |
+| *gaizki* | 나쁜, 안 좋게 |
 
 > 이 단어들 중 일부는 `-ik`(*pozik*, *gaixorik*)나 `-ta`(*nekatuta*, *ezkonduta*)로 끝나고, 일부는 부사(*ondo*, *gaizki*)이며, 또 다른 일부는 부사처럼 관사 없이 쓰는 형용사(*haserre*, *triste*, *lasai*, *urduri*)입니다. 어느 것도 *izan*과 함께 쓰이는 형용사의 특징인 어미 `-a`를 붙이지 않습니다. 이것은 *egon*의 일반 규칙이 아닙니다. 다른 형용사에는 `-a`를 붙여 말하는 것도 듣게 됩니다. 특히 Hegoalde에서 그렇습니다(*Gazia dago zopa* — "수프가 짜다", *Oso ona dago* — "아주 맛있다").
 

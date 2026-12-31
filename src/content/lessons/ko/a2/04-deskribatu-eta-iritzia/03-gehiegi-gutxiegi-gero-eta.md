@@ -74,12 +74,18 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "너무 많이 먹다" }
-    - { eu: "gutxiegi lo egin", es: "잠을 너무 적게 자다" }
-    - { eu: "gero eta hotzago", es: "점점 더 추운" }
-    - { eu: "gero eta gutxiago", es: "점점 덜" }
-    - { eu: "pixka bat berandu", es: "조금 늦은" }
-    - { eu: "askoz hobeto", es: "훨씬 더 잘" }
+  - eu: "gehiegi jan"
+    es: "너무 많이 먹다"
+  - eu: "gutxiegi lo egin"
+    es: "잠을 너무 적게 자다"
+  - eu: "gero eta hotzago"
+    es: "점점 더 추운"
+  - eu: "gero eta gutxiago"
+    es: "점점 더 적게"
+  - eu: "pixka bat berandu"
+    es: "조금 늦은"
+  - eu: "askoz hobeto"
+    es: "훨씬 더 잘"
 ---
 
 이번 과에서는 비교급에 두 가지 요소를 더해 완성해 보겠습니다:

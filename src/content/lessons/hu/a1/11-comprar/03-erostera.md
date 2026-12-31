@@ -70,30 +70,30 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* vagy *Besterik nahi duzu?* — "még valamit?" / "kérsz még valamit?"'
+  explanation: '*Besterik?* vagy *Besterik nahi duzu?* — "még valamit?" / "kér még valamit?"'
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Ki az utolsó? (a sorban)
-  - eu: Zer nahi duzu?
-    es: Mit kérsz?
-  - eu: Jarriko al didazu...?
-    es: Adna nekem...?
-  - eu: Hartuko dut
-    es: Elviszem / Megveszem
-  - eu: 'Eman ogia, mesedez'
-    es: 'Add ide a kenyeret, kérlek'
-  - eu: Besterik?
-    es: Még valamit?
-  - eu: Ez, besterik ez
-    es: Nem, mást nem
-  - eu: Tori!
-    es: Tessék!
-  - eu: Eskerrik asko!
-    es: Köszönöm szépen!
-  - eu: Zuri!
-    es: Én köszönöm! (válasz a köszönetre)
+  - eu: "Azkena, mesedez?"
+    es: "Ki az utolsó? (a sorban)"
+  - eu: "Zer nahi duzu?"
+    es: "Mit kér?"
+  - eu: "Jarriko al didazu...?"
+    es: "Adna nekem...?"
+  - eu: "Hartuko dut"
+    es: "Elviszem / Megveszem"
+  - eu: "Eman ogia, mesedez"
+    es: "Adja ide a kenyeret, kérem"
+  - eu: "Besterik?"
+    es: "Még valamit?"
+  - eu: "Ez, besterik ez"
+    es: "Nem, mást nem"
+  - eu: "Tori!"
+    es: "Tessék!"
+  - eu: "Eskerrik asko!"
+    es: "Köszönöm szépen!"
+  - eu: "Zuri!"
+    es: "Én köszönöm! (válasz a köszönetre)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

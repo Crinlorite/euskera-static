@@ -15,18 +15,18 @@ exercises:
 - id: ex-04-pp-mp
   type: match-pairs
   pairs:
-  - eu: ni
-    es: 私
-  - eu: zu
-    es: あなた
-  - eu: hura
-    es: 彼/彼女
-  - eu: gu
-    es: 私たち
-  - eu: zuek
-    es: あなたたち
-  - eu: haiek
-    es: 彼ら／彼女ら
+  - eu: "ni"
+    es: "私"
+  - eu: "zu"
+    es: "あなた"
+  - eu: "hura"
+    es: "彼/彼女"
+  - eu: "gu"
+    es: "私たち"
+  - eu: "zuek"
+    es: "あなたたち"
+  - eu: "haiek"
+    es: "彼ら/彼女ら"
 - id: ex-04-pp-fb1
   type: fill-in-blank
   prompt: Gu lagunak ___ (私たちは〜です)。
@@ -57,15 +57,24 @@ exercises:
 - id: ex-04-pp-fc
   type: flashcards
   cards:
-  - { eu: 'Ni ikaslea naiz', es: '私は学生です' }
-  - { eu: 'Zu irakaslea zara', es: 'あなたは先生です' }
-  - { eu: 'Hura medikua da', es: '彼/彼女は医者です' }
-  - { eu: 'Gu lagunak gara', es: '私たちは友達です' }
-  - { eu: 'Zuek anaiak zarete', es: 'あなたたちは兄弟です' }
-  - { eu: 'Haiek umeak dira', es: '彼らは子供です' }
-  - { eu: 'Ni ez naiz Egoitz', es: '私はEgoitzではありません' }
-  - { eu: 'Hau ez da nire kalea', es: 'これは私の通りではありません' }
-  - { eu: 'Gu ez gara ikasleak', es: '私たちは学生ではありません' }
+  - eu: "Ni ikaslea naiz"
+    es: "私は学生です"
+  - eu: "Zu irakaslea zara"
+    es: "あなたは先生です"
+  - eu: "Hura medikua da"
+    es: "彼/彼女は医者です"
+  - eu: "Gu lagunak gara"
+    es: "私たちは友達です"
+  - eu: "Zuek anaiak zarete"
+    es: "あなたたちは兄弟です"
+  - eu: "Haiek umeak dira"
+    es: "彼らは子供です"
+  - eu: "Ni ez naiz Egoitz"
+    es: "私はエゴイツではありません"
+  - eu: "Hau ez da nire kalea"
+    es: "これは私の通りではありません"
+  - eu: "Gu ez gara ikasleak"
+    es: "私たちは学生ではありません"
 ---
 
 標準バスク語（*euskara batua*）には7つの人称代名詞があります：

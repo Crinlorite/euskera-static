@@ -38,7 +38,7 @@ exercises:
   explanation: '"Okindegia" происходит от *okin* (пекарь); суффикс *-degi* означает «место, где есть...».'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Вы хотите купить *legatza* (хек). В какой магазин вы пойдёте?
+  prompt: 'Вы хотите купить *legatza* (мерлуза). В какой магазин вы пойдёте?'
   options:
   - Harategira
   - Okindegira

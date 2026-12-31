@@ -42,18 +42,18 @@ exercises:
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
-  - eu: argitsua
-    es: 밝은
-  - eu: handia
-    es: 큰
-  - eu: txikia
-    es: 작은
-  - eu: lasaia
-    es: 조용한
-  - eu: berria
-    es: 새로운
-  - eu: zaharra
-    es: 오래된
+  - eu: "argitsua"
+    es: "밝은"
+  - eu: "handia"
+    es: "큰"
+  - eu: "txikia"
+    es: "작은"
+  - eu: "lasaia"
+    es: "조용한"
+  - eu: "berria"
+    es: "새"
+  - eu: "zaharra"
+    es: "오래된"
 - id: ex-09-05-fc
   type: flashcards
   cards:

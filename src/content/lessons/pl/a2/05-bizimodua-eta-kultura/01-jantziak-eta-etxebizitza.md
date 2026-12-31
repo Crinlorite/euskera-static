@@ -5,7 +5,7 @@ code: 01-jantziak-eta-etxebizitza
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 1
-title: Jantziak eta etxebizitza — ubrania i mieszkania – słownictwo rozszerzone
+title: 'Jantziak eta etxebizitza — ubrania i mieszkania: słownictwo rozszerzone'
 estimatedMinutes: 13
 covers:
 - a2-clothes-extended

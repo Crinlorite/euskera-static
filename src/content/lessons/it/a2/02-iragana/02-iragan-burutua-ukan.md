@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "loro lo" (sing.), passato. *Zituzten* sarebbe plurale.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Ho comprato i biglietti = Sarrerak erosi ___ .
+  prompt: 'Ho comprato i biglietti (ieri) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Dato che l''oggetto è plurale (sarrerak), l''ausiliare va al plurale: *nituen*.'

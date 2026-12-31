@@ -62,18 +62,18 @@ exercises:
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
-  - eu: irakasle
-    es: أستاذ/أستاذة
-  - eu: erizain
-    es: فرملي/فرملية
-  - eu: sukaldari
-    es: طباخ/طباخة
-  - eu: kazetari
-    es: صحفي
-  - eu: mekanikari
-    es: ميكانيسيان
-  - eu: arkitekto
-    es: مهندس معماري
+  - eu: "irakasle"
+    es: "أستاذ/أستاذة"
+  - eu: "erizain"
+    es: "فرملي/فرملية"
+  - eu: "sukaldari"
+    es: "طباخ/طباخة"
+  - eu: "kazetari"
+    es: "صحافي"
+  - eu: "mekanikari"
+    es: "ميكانيسيان"
+  - eu: "arkitekto"
+    es: "مهندس معماري"
 ---
 
 A2 كيحل ليك عالم **الخدمة** كثر من "أنا طالب / أنا أستاذ". دابا غادي تهضر على:

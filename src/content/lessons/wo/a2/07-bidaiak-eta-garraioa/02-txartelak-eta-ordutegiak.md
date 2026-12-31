@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" di laaj…'
   options:
-  - Ca ban waxtu tren bi jëm Bilbao génn
-  - Ñaata waxtu la jëm Bilbao
-  - Ñaata la tike bi jëm Bilbao
-  - Ci ban ke tren bi jëm Bilbao génn
+  - 'Ca ban waxtu la tren bi jëm Bilbao di génn'
+  - 'Ñaata waxtu la jëm Bilbao'
+  - 'Ñaata la tike bi jëm Bilbao'
+  - 'Ci ban ke la tren bi jëm Bilbao di génn'
   answer: 2
   explanation: '*Zenbat balio du?* = ñaata la njëg? — laaj bu njëg bi nga faral a jëfandikoo ci jënd, léegi ci gise bi.'
 - id: ex-a2-bi2-mc3
@@ -42,7 +42,7 @@ exercises:
   explanation: '*Nasa* = ke bi. Baatu gaar bu Euskotren ak Renfe dañu koy waxaat bés bu ne: *2. nasatik aterako da* (dina génn ci ke 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
-  prompt: "Ca ban waxtu tren bi ci topp génn? = zer ordutan ___ da hurrengo trena?"
+  prompt: 'Ca ban waxtu la tren bi ci topp di génn? = zer ordutan ___ da hurrengo trena?'
   answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
   explanation: "*Atera* (génn) ci prezan bu doon: zer ordutan **ateratzen** da? Ngir àgg bi: *iristen da*."
 - id: ex-a2-bi2-fb2

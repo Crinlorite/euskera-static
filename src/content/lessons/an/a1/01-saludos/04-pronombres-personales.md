@@ -15,27 +15,27 @@ exercises:
 - id: ex-04-pp-mp
   type: match-pairs
   pairs:
-  - eu: ni
-    es: yo
-  - eu: zu
-    es: tú/vusté
-  - eu: hura
-    es: él/ella
-  - eu: gu
-    es: nusatros
-  - eu: zuek
-    es: vusatros
-  - eu: haiek
-    es: éls/ellas
+  - eu: "ni"
+    es: "yo"
+  - eu: "zu"
+    es: "tu/vusté"
+  - eu: "hura"
+    es: "él/ella"
+  - eu: "gu"
+    es: "nusatros"
+  - eu: "zuek"
+    es: "vusatros"
+  - eu: "haiek"
+    es: "éls/ellas"
 - id: ex-04-pp-fb1
   type: fill-in-blank
   prompt: Gu lagunak ___ (somos).
   answers:
   - gara
-  explanation: Pa "nusatros" la forma de "izan" ye "gara".
+  explanation: 'Pa "nusatros" a forma de "izan" ye "gara".'
 - id: ex-04-pp-mc1
   type: multiple-choice
-  prompt: ¿Cuál ye la forma de "ser/estar" pa "vusatros"?
+  prompt: '¿Cuál ye a forma de "ser/estar" pa "vusatros"?'
   options:
   - naiz
   - zara
@@ -43,7 +43,7 @@ exercises:
   - zarete
   - dira
   answer: 3
-  explanation: Vusatros = zuek; la forma d'o verbo ye "zarete".
+  explanation: 'Vusatros = zuek; a forma d''o verbo ye "zarete".'
 - id: ex-04-pp-mc2
   type: multiple-choice
   prompt: "¿Cómo se diz \"Yo no soi estudiant\"?"
@@ -53,19 +53,28 @@ exercises:
     - "Ez ni ikaslea naiz"
     - "Ni ez ikaslea naiz"
   answer: 1
-  explanation: "En basco la negación va: SUBCHECTO + ez + VERBO + atributo."
+  explanation: 'En basco a negación va: SUBCHECTO + ez + VERBO + atributo.'
 - id: ex-04-pp-fc
   type: flashcards
   cards:
-  - { eu: 'Ni ikaslea naiz', es: 'Yo soi estudiant' }
-  - { eu: 'Zu irakaslea zara', es: 'Tu yes mayestro/a' }
-  - { eu: 'Hura medikua da', es: 'Él/ella ye medico' }
-  - { eu: 'Gu lagunak gara', es: 'Nusatros somos amigos' }
-  - { eu: 'Zuek anaiak zarete', es: 'Vusatros soz chirmans' }
-  - { eu: 'Haiek umeak dira', es: 'Éls son ninos' }
-  - { eu: 'Ni ez naiz Egoitz', es: 'Yo no soi Egoitz' }
-  - { eu: 'Hau ez da nire kalea', es: 'Ista no ye la mía carrera' }
-  - { eu: 'Gu ez gara ikasleak', es: 'Nusatros no somos estudiants' }
+  - eu: "Ni ikaslea naiz"
+    es: "Yo soi estudiant"
+  - eu: "Zu irakaslea zara"
+    es: "Tu yes mayestro/a"
+  - eu: "Hura medikua da"
+    es: "Él/ella ye medico"
+  - eu: "Gu lagunak gara"
+    es: "Nusatros somos amigos"
+  - eu: "Zuek anaiak zarete"
+    es: "Vusatros soz chirmans"
+  - eu: "Haiek umeak dira"
+    es: "Éls son ninos"
+  - eu: "Ni ez naiz Egoitz"
+    es: "Yo no soi Egoitz"
+  - eu: "Hau ez da nire kalea"
+    es: "Ista no ye a mía carrera"
+  - eu: "Gu ez gara ikasleak"
+    es: "Nusatros no somos estudiants"
 ---
 
 En basco estándar (*euskara batua*) bi ha siet pronombres personals:

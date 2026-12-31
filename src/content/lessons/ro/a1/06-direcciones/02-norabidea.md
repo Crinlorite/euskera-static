@@ -121,9 +121,9 @@ Când cineva te întreabă cum să ajungi într-un loc — sau când te rătăce
 | **Sartu** | sartu | intră |
 | **Irten** | irten | ieși |
 | **Zeharkatu** | zeharkatu | traversează |
-| **Iritsi** / **heldu** | iritsi / heldu | ajungi (…-raino = "până la…") |
+| **Iritsi** / **heldu** | iritsi / heldu | ajungi (…-raino = „până la…”) |
 
-> *Jo* înseamnă literal "a lovi", dar se folosește metaforic ca "a te îndrepta spre": **jo ezkerrera** = "fă la stânga".
+> *Jo* înseamnă literal „a lovi”, dar se folosește metaforic ca „a te îndrepta spre”: **jo ezkerrera** = „fă la stânga”.
 
 ## Adverbe și referințe direcționale
 

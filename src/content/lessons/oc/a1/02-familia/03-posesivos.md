@@ -27,7 +27,7 @@ exercises:
     es: eth sòn / era sua (d'eri)
 - id: ex-pos-fb1
   type: fill-in-blank
-  prompt: Era mia maire = ___ ama.
+  prompt: 'Era mia mair = ___ ama.'
   answers:
   - nire
   - Nire

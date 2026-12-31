@@ -22,14 +22,14 @@ exercises:
     - { eu: "alaba", es: "córka" }
 - id: ex-fb-mc1
   type: multiple-choice
-  prompt: Maialen ma siostrę. Jak z perspektywy Maialen nazywa się "siostra"?
+  prompt: 'Maialen ma siostrę. Jak z perspektywy Maialen nazywa się „siostra”?'
   options:
   - arreba
   - ahizpa
   - anaia
   - ama
   answer: 1
-  explanation: W języku baskijskim kobieta nazywa swoją siostrę "ahizpa", a mężczyzna "arreba".
+  explanation: 'W języku baskijskim kobieta nazywa swoją siostrę „ahizpa”, a mężczyzna „arreba”.'
 - id: ex-fb-fc
   type: flashcards
   cards:
@@ -53,9 +53,9 @@ exercises:
     es: bracia i siostry
 - id: ex-fb-fb1
   type: fill-in-blank
-  prompt: 'Egoitz jest mężczyzną i mówi: "Moją siostrą jest Maialen" = Nire ___ Maialen da.'
+  prompt: 'Egoitz jest mężczyzną i mówi: „Moją siostrą jest Maialen” = Nire ___ Maialen da.'
   answers: ['arreba']
-  explanation: 'Siostra mężczyzny to "arreba", a siostra kobiety to "ahizpa".'
+  explanation: 'Siostra mężczyzny to „arreba”, a siostra kobiety to „ahizpa”.'
 ---
 
 Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające „siostrę” zależy od tego, czy jest to siostra mężczyzny, czy kobiety**.

@@ -32,7 +32,7 @@ exercises:
   explanation: '*Hitzordua* = la cita (hitz + ordu: «hora de pallabra») + *eskatu* = pidir. La frase del nuesu tiempu.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: ¿Qué documentu te van pidir cuasi seguro en cualquier ventanilla?
+  prompt: '¿Qué documentu te van pidir cuasi seguro en cualquier ventaniella?'
   options:
   - Aterkia
   - Bainujantzia
@@ -62,49 +62,49 @@ exercises:
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:
-  - eu: udaletxea
-    es: el conceyu
-  - eu: errolda
-    es: el padrón
-  - eu: errolda-agiria
-    es: volante d'empadronamientu
-  - eu: NANa
-    es: el DNI
-  - eu: agiria
-    es: el documentu / certificáu
-  - eu: hitzordua
-    es: la cita
-  - eu: txanda
-    es: la vez
-  - eu: eskabidea
-    es: la solicitú
-  - eu: bete
-    es: rellenar
-  - eu: epea
-    es: el plazu
-  - eu: leihatila
-    es: la ventanilla
-  - eu: fotokopia
-    es: la fotocopia
-  - eu: gidabaimena
-    es: el carné de conducir
-  - eu: doan
-    es: de baldre
+  - eu: "udaletxea"
+    es: "el conceyu"
+  - eu: "errolda"
+    es: "el padrón"
+  - eu: "errolda-agiria"
+    es: "volante d'empadronamientu"
+  - eu: "NANa"
+    es: "el DNI"
+  - eu: "agiria"
+    es: "el documentu / certificáu"
+  - eu: "hitzordua"
+    es: "la cita"
+  - eu: "txanda"
+    es: "la vez"
+  - eu: "eskabidea"
+    es: "la solicitú"
+  - eu: "bete"
+    es: "rellenar"
+  - eu: "epea"
+    es: "el plazu"
+  - eu: "leihatila"
+    es: "la ventaniella"
+  - eu: "fotokopia"
+    es: "la fotocopia"
+  - eu: "gidabaimena"
+    es: "el carné de conducir"
+  - eu: "doan"
+    es: "de baldre"
 - id: ex-a2-ge2-mp
   type: match-pairs
   pairs:
-  - eu: Hitzordua eskatu
-    es: Pedir cita
-  - eu: Eskabidea bete
-    es: Rellenar la solicitú
-  - eu: NANaren fotokopia
-    es: Fotocopia del DNI
-  - eu: Zein leihatilatan?
-    es: ¿En qué ventanilla?
-  - eu: Epea bukatu da
-    es: El plazu terminó
-  - eu: Doan da
-    es: Ye de baldre
+  - eu: "Hitzordua eskatu"
+    es: "Pidir cita"
+  - eu: "Eskabidea bete"
+    es: "Rellenar la solicitú"
+  - eu: "NANaren fotokopia"
+    es: "Fotocopia del DNI"
+  - eu: "Zein leihatilatan?"
+    es: "¿En qué ventaniella?"
+  - eu: "Epea bukatu da"
+    es: "El plazu terminó"
+  - eu: "Doan da"
+    es: "Ye de baldre"
 ---
 
 El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventaniella — n'eusquera, amás, con una sorrisa del funcionariu de regalu.

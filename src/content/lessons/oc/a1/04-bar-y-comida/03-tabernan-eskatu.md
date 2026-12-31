@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Mesedez" signifique…'
   options:
-  - gràcies
-  - per favor
-  - perdon
-  - adiu
+  - 'gràcies'
+  - 'se vos platz'
+  - 'perdon'
+  - 'òla'
   answer: 1
-  explanation: '*mesedez* ei "per favor". *Eskerrik asko* ei "gràcies".'
+  explanation: '*mesedez* ei "se vos platz". *Eskerrik asko* ei "gràcies".'
 - id: ex-tab-mc2
   type: multiple-choice
   prompt: Vòs comandar un cafè. Quina ei era formula naturau?
@@ -31,7 +31,7 @@ exercises:
   - Kafe nahi dut
   - Kafea da mesedez
   answer: 1
-  explanation: '*Kafe bat, mesedez* — "Un cafè, per favor". Eth substantiu pèrd era `-a` en anar damb *bat*.'
+  explanation: '*Kafe bat, mesedez* — "Un cafè, se vos platz". Eth substantiu pèrd era `-a` en anar damb *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
   prompt: '"Prenerè un talhat" = Ebakia ___ ___.'
@@ -48,53 +48,53 @@ exercises:
   - Nahi al duzu
   - Gura duzu
   - Gura al duzu
-  explanation: '*nahi duzu* = "vòs". Patron basic d''aufèrta.'
+  explanation: '*nahi duzu* = "vòs". Patron basic d''ofèrta.'
 - id: ex-tab-fc
   type: flashcards
   cards:
-  - eu: mesedez
-    es: per favor
-  - eu: eskerrik asko
-    es: fòrça gràcies
-  - eu: ez horregatik
-    es: d'arren
-  - eu: Zer nahi duzu?
-    es: Qué vòs?
-  - eu: Nahi duzu kafea?
-    es: Vòs cafè?
-  - eu: Kafe bat mesedez
-    es: Un cafè, per favor
-  - eu: Hartuko dut...
-    es: Prenerè...
-  - eu: Niretzat...
-    es: Tà jo...
-  - eu: Beste bat mesedez
-    es: Un aute, per favor
-  - eu: Aizu!
-    es: Escota! (cridar eth cambrèr)
-  - eu: ona dago
-    es: ei bon
-  - eu: goxoa da
-    es: ei gostós/saborós
+  - eu: "mesedez"
+    es: "se vos platz"
+  - eu: "eskerrik asko"
+    es: "fòrça gràcies"
+  - eu: "ez horregatik"
+    es: "d'arren"
+  - eu: "Zer nahi duzu?"
+    es: "Qué vòs?"
+  - eu: "Nahi duzu kafea?"
+    es: "Vòs cafè?"
+  - eu: "Kafe bat mesedez"
+    es: "Un cafè, se vos platz"
+  - eu: "Hartuko dut..."
+    es: "Prenerè..."
+  - eu: "Niretzat..."
+    es: "Tà jo..."
+  - eu: "Beste bat mesedez"
+    es: "Un aute, se vos platz"
+  - eu: "Aizu!"
+    es: "Escota! (cridar eth crambèr)"
+  - eu: "ona dago"
+    es: "ei bon"
+  - eu: "goxoa da"
+    es: "ei gustós/saborós"
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: per favor
-  - eu: eskerrik asko
-    es: fòrça gràcies
-  - eu: ez horregatik
-    es: d'arren
-  - eu: Nahi duzu...?
-    es: Vòs...?
-  - eu: Hartuko dut
-    es: Prenerè
-  - eu: Aizu!
-    es: Escotatz!
-  - eu: Niretzat
-    es: Tà jo
-  - eu: ona
-    es: bon
+  - eu: "mesedez"
+    es: "se vos platz"
+  - eu: "eskerrik asko"
+    es: "fòrça gràcies"
+  - eu: "ez horregatik"
+    es: "d'arren"
+  - eu: "Nahi duzu...?"
+    es: "Vòs...?"
+  - eu: "Hartuko dut"
+    es: "Prenerè"
+  - eu: "Aizu!"
+    es: "Escotatz!"
+  - eu: "Niretzat"
+    es: "Tà jo"
+  - eu: "ona"
+    es: "bon"
 ---
 
 Comandar en bar ei ua des causes mès utiles que saberàs díder en basc. Era formula basica ei fòrça dirècta: nòm d'aquerò que vòs + **bat** (un) + **mesedez** (se vos platz). E ja està.
@@ -162,4 +162,4 @@ En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (inf
 >
 > — *Ederki!* — Super!
 
-> **Nòta culturau:** en ua tavèrna basca, çò normau ei comandar ena barra, béuer depès e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maueducat un "*ebakia*" sec, tostemp qu'eth ton sigue cordiau.
+> **Nòta culturau:** en ua tauèrna basca, çò normau ei comandar ena barra, béuer depès e parlar fòrt. *Mesedez* e *eskerrik asko* son basics mès non obligatòris en cada frasa — ath contrari de çò que poderies pensar, non se considère maueducat un "*ebakia*" sec, tostemp qu'eth ton sigue cordiau.

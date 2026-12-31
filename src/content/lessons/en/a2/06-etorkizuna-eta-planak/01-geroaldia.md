@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Participles ending in *-n* take *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, the form of Navarre and Iparralde, is also correct in *batua*; in this course we practise *egingo*, the more widespread one.)"
+  explanation: 'Participles ending in *-n* take *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, the form of Navarre and Iparralde, is also correct in *batua*; in this course we practice *egingo*, the more widespread one.)'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Complete: "Datorren urtean 30 urte ___ ditut."'

@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "واش نقدر نخلي ميساج؟ = mezu bat ___ dezaket?"
   answers: ["utz", utzi, laga, utz al, utzi al, laga al]
-  explanation: "*Mezua utzi* = خلّى ميساج. مع *dezaket* (نقدر) ديال ahalera اللي كتعرف من قبل، الفعل كيجي فالجدر: **utz** dezaket."
+  explanation: '*Mezua utzi* = خلّى ميساج. مع *dezaket* (نقدر) ديال ahalera اللي كتعرف من قبل، الفعل كيجي فالجذر: **utz** dezaket.'
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: غادي نعيط ليك من بعد = geroago ___ dizut.

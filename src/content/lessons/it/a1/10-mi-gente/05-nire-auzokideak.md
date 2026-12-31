@@ -42,18 +42,18 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: simpatico/a (alla mano)
-  - eu: atsegina
-    es: piacevole
-  - eu: alaia
-    es: allegro/a
-  - eu: lasaia
-    es: tranquillo/a
-  - eu: berritsua
-    es: chiacchierone/a
-  - eu: zaratatsua
-    es: rumoroso/a
+  - eu: "jatorra"
+    es: "simpatico/a (alla mano)"
+  - eu: "atsegina"
+    es: "gradevole"
+  - eu: "alaia"
+    es: "allegro/a"
+  - eu: "lasaia"
+    es: "tranquillo/a"
+  - eu: "berritsua"
+    es: "chiacchierone/a"
+  - eu: "zaratatsua"
+    es: "rumoroso/a"
 - id: ex-10-05-fc
   type: flashcards
   cards:

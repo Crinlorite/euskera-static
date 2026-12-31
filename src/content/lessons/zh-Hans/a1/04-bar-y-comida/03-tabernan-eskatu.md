@@ -52,49 +52,49 @@ exercises:
 - id: ex-tab-fc
   type: flashcards
   cards:
-  - eu: mesedez
-    es: 请
-  - eu: eskerrik asko
-    es: 非常感谢
-  - eu: ez horregatik
-    es: 不客气
-  - eu: Zer nahi duzu?
-    es: 你想要什么？
-  - eu: Nahi duzu kafea?
-    es: 你想要咖啡吗？
-  - eu: Kafe bat mesedez
-    es: 一杯咖啡，请
-  - eu: Hartuko dut...
-    es: 我要（点/拿）...
-  - eu: Niretzat...
-    es: 给我的...
-  - eu: Beste bat mesedez
-    es: 再来一杯，请
-  - eu: Aizu!
-    es: 嘿！（呼叫服务员）
-  - eu: ona dago
-    es: 很好喝/好吃
-  - eu: goxoa da
-    es: 很美味/可口
+  - eu: "mesedez"
+    es: "请"
+  - eu: "eskerrik asko"
+    es: "非常感谢"
+  - eu: "ez horregatik"
+    es: "不客气"
+  - eu: "Zer nahi duzu?"
+    es: "你想要什么？"
+  - eu: "Nahi duzu kafea?"
+    es: "你想要咖啡吗？"
+  - eu: "Kafe bat mesedez"
+    es: "一杯咖啡，请"
+  - eu: "Hartuko dut..."
+    es: "我要（点/拿）……"
+  - eu: "Niretzat..."
+    es: "给我的……"
+  - eu: "Beste bat mesedez"
+    es: "再来一杯，请"
+  - eu: "Aizu!"
+    es: "嘿！（呼叫服务员）"
+  - eu: "ona dago"
+    es: "很好喝/好吃"
+  - eu: "goxoa da"
+    es: "很美味/可口"
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: 请
-  - eu: eskerrik asko
-    es: 非常感谢
-  - eu: ez horregatik
-    es: 不客气
-  - eu: Nahi duzu...?
-    es: 你想要...吗？
-  - eu: Hartuko dut
-    es: 我要喝/拿
-  - eu: Aizu!
-    es: 请问！/嘿！
-  - eu: Niretzat
-    es: 给我的
-  - eu: ona
-    es: 好
+  - eu: "mesedez"
+    es: "请"
+  - eu: "eskerrik asko"
+    es: "非常感谢"
+  - eu: "ez horregatik"
+    es: "不客气"
+  - eu: "Nahi duzu...?"
+    es: "你想要……吗？"
+  - eu: "Hartuko dut"
+    es: "我要（点/拿）"
+  - eu: "Aizu!"
+    es: "请问！/嘿！"
+  - eu: "Niretzat"
+    es: "给我的"
+  - eu: "ona"
+    es: "好"
 ---
 
 在酒吧点单是你能用巴斯克语说的最有用的事情之一。基本句式非常直接：你想要的东西的名称 + **bat** (一) + **mesedez** (请)。就这样。

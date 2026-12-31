@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-02-jed-mc1
   type: multiple-choice
-  prompt: '"Egunkaria irakurri dut" bedeutet…'
+  prompt: '„Egunkaria irakurri dut“ bedeutet…'
   options:
   - Ich lese jeden Tag die Zeitung
   - Ich habe die Zeitung gelesen
   - Ich werde die Zeitung lesen
   - Die Zeitung liest
   answer: 1
-  explanation: '"Irakurri" (lesen) + "dut" (ich + Objekt) = „ich habe gelesen“. Ohne *-tzen* markiert es die nahe Vergangenheit.'
+  explanation: '„Irakurri“ (lesen) + „dut“ (ich + Objekt) = „ich habe gelesen“. Ohne *-tzen* markiert es die nahe Vergangenheit.'
 - id: ex-02-jed-mc2
   type: multiple-choice
   prompt: "Wie würdest du sagen: „Mikel hat zu Hause gefrühstückt“?"
@@ -34,16 +34,16 @@ exercises:
   explanation: "In Hegoalde ist *gosaldu* transitiv (hat ein implizites Objekt: das Frühstück). Das Subjekt steht im NORK-Fall (-k): *Mikelek*; das Hilfsverb ist *du*. In Iparralde steht es mit *da* und ohne -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Wir haben Brot gekauft = Ogia erosi ___.
+  prompt: 'Wir haben Brot gekauft (heute) = Ogia erosi ___.'
   answers:
   - dugu
-  explanation: '"Erosi" wird mit *ukan* konjugiert; „wir“ → *dugu*. Subjekt: *guk*. Ergebnis: *guk ogia erosi dugu*.'
+  explanation: '„Erosi“ wird mit *ukan* konjugiert; „wir“ → *dugu*. Subjekt: *guk*. Ergebnis: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Sie haben Wein getrunken = Ardoa edan ___.
+  prompt: 'Sie haben Wein getrunken (heute) = Ardoa edan ___.'
   answers:
   - dute
-  explanation: '"Edan" wird mit *ukan* konjugiert; „sie“ → *dute*. Subjekt: *haiek*. Ergebnis: *haiek ardoa edan dute*.'
+  explanation: '„Edan“ wird mit *ukan* konjugiert; „sie“ → *dute*. Subjekt: *haiek*. Ergebnis: *haiek ardoa edan dute*.'
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
@@ -146,22 +146,22 @@ Nehmen wir *ikusi* (sehen) als Beispiel:
 
 ## Typische Sätze
 
-- *Gaur goizean egunkaria irakurri dut.* — Heute Morgen habe ich die Zeitung gelesen.
-- *Bazkaltzeko arraina jan dut.* — Zum Mittagessen habe ich Fisch gegessen.
-- *Lagunekin kafea hartu dut.* — Ich habe mit Freunden Kaffee getrunken.
-- *Mikelek ardoa erosi du.* — Mikel hat Wein gekauft.
-- *Guk pelikula bat ikusi dugu.* — Wir haben einen Film gesehen.
-- *Haiek euskara ikasi dute gaur.* — Sie haben heute Baskisch gelernt.
+- *Gaur goizean egunkaria irakurri dut.* – Heute Morgen habe ich die Zeitung gelesen.
+- *Bazkaltzeko arraina jan dut.* – Zum Mittagessen habe ich Fisch gegessen.
+- *Lagunekin kafea hartu dut.* – Ich habe mit Freunden Kaffee getrunken.
+- *Mikelek ardoa erosi du.* – Mikel hat Wein gekauft.
+- *Guk pelikula bat ikusi dugu.* – Wir haben einen Film gesehen.
+- *Haiek euskara ikasi dute gaur.* – Sie haben heute Baskisch gelernt.
 
 ## Verneinung
 
 Um „ich habe X nicht getan“ zu sagen, steht **ez** vor dem Hilfsverb:
 
-> *Ez dut bazkaldu.* — Ich habe nicht zu Mittag gegessen.
+> *Ez dut bazkaldu.* – Ich habe nicht zu Mittag gegessen.
 >
-> *Ez du egunkaria irakurri.* — Er/Sie hat die Zeitung nicht gelesen.
+> *Ez du egunkaria irakurri.* – Er/Sie hat die Zeitung nicht gelesen.
 >
-> *Ez dugu ardorik edan.* — Wir haben keinen Wein getrunken. (Beachte *ardorik*: Bei der Verneinung trägt das Objekt oft die partitive Endung **-rik**.)
+> *Ez dugu ardorik edan.* – Wir haben keinen Wein getrunken. (Beachte *ardorik*: Bei der Verneinung trägt das Objekt oft die partitive Endung **-rik**.)
 
 ## Mini-Dialog
 

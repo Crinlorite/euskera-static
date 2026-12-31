@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: لماذا يستخدم الفعل "joan" المساعد naiz وليس dut؟
   options:
-  - 'لأن الـ partizipio منه ينتهي بـ -n'
+  - 'لأن الـ partizipioa منه ينتهي بـ -n'
   - 'لأنه فعل لازم'
   - 'لأنه فعل شاذ'
   - 'لأنه فعل من المجموعة الأولى للتصريف'
   answer: 1
-  explanation: الأفعال التي لا تأخذ مفعولاً به (يذهب، يأتي، يستيقظ...) تأخذ الفعل المساعد izan (naiz/zara/da). أما الأفعال التي تأخذ مفعولاً به فتأخذ ukan (dut/duzu/du).
+  explanation: 'الأفعال التي لا تأخذ مفعولًا به (يذهب، يأتي، يستيقظ...) تأخذ الفعل المساعد izan (naiz/zara/da). أما الأفعال التي تأخذ مفعولًا به فتأخذ ukan (dut/duzu/du).'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: تريد أن تقول "Maialen قد أتت متأخرة". كيف تقولها؟
@@ -44,53 +44,53 @@ exercises:
   explanation: 'الفعل *Etorri* (يأتي) هو فعل لازم: يأخذ *izan*. "هي" → *da*. بدون -k في الفاعل. النتيجة: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: لقد استيقظتُ متأخرًا = Berandu esnatu ___.
+  prompt: 'لقد استيقظتُ متأخرًا (اليوم) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: 'الفعل "Esnatu" (يستيقظ) هو فعل لازم: يأخذ izan؛ "أنا" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: لقد ذهبوا إلى السينما = Zinera joan ___.
+  prompt: 'لقد ذهبوا إلى السينما (اليوم) = Zinera joan ___.'
   answers:
   - dira
   explanation: 'الفعل "Joan" يأخذ izan؛ "هم" → *dira*. النتيجة: *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
-  - eu: joan naiz
-    es: لقد ذهبتُ
-  - eu: etorri naiz
-    es: لقد أتيتُ
-  - eu: ibili naiz
-    es: لقد مشيتُ / لقد كنتُ أتجول
-  - eu: esnatu naiz
-    es: لقد استيقظتُ
-  - eu: jaiki naiz
-    es: لقد نهضتُ
-  - eu: dutxatu naiz
-    es: لقد استحممتُ
-  - eu: jantzi naiz
-    es: لقد ارتديتُ ملابسي
-  - eu: oheratu naiz
-    es: لقد ذهبتُ إلى الفراش
-  - eu: lokartu naiz
-    es: لقد نمتُ
-  - eu: erori naiz
-    es: لقد سقطتُ
-  - eu: eseri naiz
-    es: لقد جلستُ
-  - eu: igo naiz
-    es: لقد صعدتُ
-  - eu: jaitsi naiz
-    es: لقد نزلتُ
-  - eu: sartu naiz
-    es: لقد دخلتُ
-  - eu: atera naiz
-    es: لقد خرجتُ
-  - eu: gaixotu naiz
-    es: لقد مرضتُ
-  - eu: egon naiz
-    es: لقد كنتُ
+  - eu: "joan naiz"
+    es: "لقد ذهبتُ"
+  - eu: "etorri naiz"
+    es: "لقد أتيتُ"
+  - eu: "ibili naiz"
+    es: "لقد مشيتُ / لقد كنتُ أتجول"
+  - eu: "esnatu naiz"
+    es: "لقد استيقظتُ"
+  - eu: "jaiki naiz"
+    es: "لقد نهضتُ"
+  - eu: "dutxatu naiz"
+    es: "لقد استحممتُ"
+  - eu: "jantzi naiz"
+    es: "لقد ارتديتُ ملابسي"
+  - eu: "oheratu naiz"
+    es: "لقد ذهبتُ إلى الفراش"
+  - eu: "lokartu naiz"
+    es: "لقد غفوتُ"
+  - eu: "erori naiz"
+    es: "لقد سقطتُ"
+  - eu: "eseri naiz"
+    es: "لقد جلستُ"
+  - eu: "igo naiz"
+    es: "لقد صعدتُ"
+  - eu: "jaitsi naiz"
+    es: "لقد نزلتُ"
+  - eu: "sartu naiz"
+    es: "لقد دخلتُ"
+  - eu: "atera naiz"
+    es: "لقد خرجتُ"
+  - eu: "gaixotu naiz"
+    es: "لقد مرضتُ"
+  - eu: "egon naiz"
+    es: "لقد كنتُ"
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:

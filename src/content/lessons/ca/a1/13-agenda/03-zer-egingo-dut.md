@@ -50,30 +50,30 @@ exercises:
 - id: ex-fut-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: aniré
-  - eu: etorriko zara?
-    es: vindràs?
-  - eu: ikusiko dut
-    es: ho veuré
-  - eu: eskatuko dugu
-    es: demanarem
-  - eu: jango dut
-    es: menjaré
-  - eu: edango dugu
-    es: beurem
-  - eu: lan egingo dut
-    es: treballaré
-  - eu: erosiko dut
-    es: ho compraré
-  - eu: esango diot
-    es: li ho diré
-  - eu: egongo gara
-    es: estarem
-  - eu: izango da
-    es: serà
-  - eu: ekarriko dut
-    es: ho portaré
+  - eu: "joango naiz"
+    es: "aniré"
+  - eu: "etorriko zara?"
+    es: "vindràs?"
+  - eu: "ikusiko dut"
+    es: "ho veuré"
+  - eu: "eskatuko dugu"
+    es: "demanarem"
+  - eu: "jango dut"
+    es: "menjaré"
+  - eu: "edango dugu"
+    es: "beurem"
+  - eu: "lan egingo dut"
+    es: "treballaré"
+  - eu: "erosiko dut"
+    es: "ho compraré"
+  - eu: "esango diot"
+    es: "l'hi diré"
+  - eu: "egongo gara"
+    es: "estarem"
+  - eu: "izango da"
+    es: "serà"
+  - eu: "ekarriko dut"
+    es: "ho portaré"
 - id: ex-fut-mp
   type: match-pairs
   pairs:

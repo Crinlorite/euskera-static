@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Nettalil sa bésu téy (njàng bu boole)
+title: 'Nettalil sa bésu tey (njàng bu boole)'
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: Ban tekki moo baax ci "Téy ci suba dama yeexa yewwu"?
+  prompt: 'Ban tekki moo baax ci "Tey ci suba dama yeex a yewwu"?'
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
   - Atzo goizean berandu esnatu naiz
   - Bihar goizean berandu esnatzen naiz
   answer: 1
-  explanation: '"Esnatu" jëf bu amul obje la (ànd na ak izan); "man" → naiz. "Téy ci suba" → gaur goizean.'
+  explanation: '"Esnatu" jëf bu amul obje la (ànd na ak izan); "man" → naiz. "Tey ci suba" → gaur goizean.'
 - id: ex-05-gze-mc2
   type: multiple-choice
   prompt: Ci kàddu "Mikelek egunkaria irakurri du", lutax "Mikelek" am -k?
@@ -36,52 +36,59 @@ exercises:
   explanation: 'Ci euskera sije bu jëf yu am obje am na marku NORK (-k): Mikel**ek** jàng na jurnaal bi.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Ndékki naa mburu bu lakk ak kafe = Tostadak eta kafea ___ ___ (fatale: partisip + jëf ju taxaw bu \"man\")."
+  prompt: 'Ndékki naa mburu mu ñu lakk ak kafe (tey) = Tostadak eta kafea ___ ___ (fatale: partisip + jëf ju taxaw bu "man").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Ngir \"jël/lekk ay mbir yu bare\" dees na jëfandikoo *ditut* (jëf ju taxaw bu plireer bu ukan): *hartu ditut*. *gosaldu ditut* itam mën na."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Dem naa euskaltegi ci tànk = Euskaltegira oinez ___ ___ (fatale: partisip + jëf ju taxaw).'
+  prompt: 'Dem naa euskaltegi ci tànk (tey) = Euskaltegira oinez ___ ___ (fatale: partisip + jëf ju taxaw).'
   answers:
   - joan naiz
   explanation: '"Joan" amul obje + "naiz" ngir persona bu njëkk = "joan naiz".'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
-  - eu: Gaur zer egin duzu?
-    es: Lan nga def téy?
-  - eu: Gaur goizean lanera joan naiz
-    es: Téy ci suba dem naa liggéey
-  - eu: Etxean gosaldu dut
-    es: Ndékki naa ci kër
-  - eu: Eguerdian lagunekin bazkaldu dut
-    es: Ci njolloor añ naa ak ay xarit
-  - eu: Arratsaldean kafea hartu dut
-    es: Ci ngoon naan naa kafe
-  - eu: Buelta bat eman dut
-    es: Doxantu naa
-  - eu: Erosketak egin ditut
-    es: Jëndi naa
-  - eu: Etxera bueltatu naiz
-    es: Dellu naa kër
-  - eu: Telebista ikusi dut
-    es: Gis naa tele bi
-  - eu: Hamaiketan oheratu naiz
-    es: Tëdd naa ci fukk ak benn waxtu
-  - eu: Lasai egon naiz
-    es: Dal naa
-  - eu: Asko ikasi dut
-    es: Jàng naa lu bare
+  - eu: "Gaur zer egin duzu?"
+    es: "Lan nga def tey?"
+  - eu: "Gaur goizean lanera joan naiz"
+    es: "Tey ci suba dem naa liggéey"
+  - eu: "Etxean gosaldu dut"
+    es: "Ndékki naa ci kër"
+  - eu: "Eguerdian lagunekin bazkaldu dut"
+    es: "Ci njolloor añ naa ak ay xarit"
+  - eu: "Arratsaldean kafea hartu dut"
+    es: "Ci ngoon naan naa kafe"
+  - eu: "Buelta bat eman dut"
+    es: "Doxantu naa"
+  - eu: "Erosketak egin ditut"
+    es: "Jëndi naa"
+  - eu: "Etxera bueltatu naiz"
+    es: "Dellu naa kër"
+  - eu: "Telebista ikusi dut"
+    es: "Gis naa tele bi"
+  - eu: "Hamaiketan oheratu naiz"
+    es: "Tëdd naa ci fukk ak benn waxtu"
+  - eu: "Lasai egon naiz"
+    es: "Dal naa"
+  - eu: "Asko ikasi dut"
+    es: "Jàng naa lu bare"
 - id: ex-05-gze-mp
   type: match-pairs
   pairs:
-  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Bés bu ne damay yewwu ci juróom-ñaari waxtu' }
-  - { eu: 'Normalean kafea hartzen dut', es: 'Damay faral di naan kafe' }
-  - { eu: 'Gaur tea hartu dut', es: 'Téy naan naa àttaaya' }
-  - { eu: 'Etxetik atera naiz', es: 'Génn naa kër gi' }
-  - { eu: 'Tostadak jan ditut', es: 'Lekk naa mburu mu ñu lakk' }
-  - { eu: 'Lagunekin hitz egin dut', es: 'Wax naa ak ay xarit' }
-  - { eu: 'Lo-kuluxka egin dut', es: 'Nelaw naa tuuti ci njolloor' }
+  - eu: "Egunero zazpietan esnatzen naiz"
+    es: "Bés bu ne damay yewwu ci juróom-ñaari waxtu"
+  - eu: "Normalean kafea hartzen dut"
+    es: "Damay faral di naan kafe"
+  - eu: "Gaur tea hartu dut"
+    es: "Tey naan naa te"
+  - eu: "Etxetik atera naiz"
+    es: "Génn naa kër gi"
+  - eu: "Tostadak jan ditut"
+    es: "Lekk naa mburu mu ñu lakk"
+  - eu: "Lagunekin hitz egin dut"
+    es: "Wax naa ak ay xarit"
+  - eu: "Lo-kuluxka egin dut"
+    es: "Nelaw naa tuuti ci njolloor"
 ---
 
 Njàng bii dafay dajale lépp ci unite bi: pase bu jege (passé récent) ak ñaari jëf yu taxaw (auxiliaire), marku yu waxtu, jamonoy bés bi ak jëf yu bés bi. Li ñuy wut mooy nga mën nettali sa bés bu mat.

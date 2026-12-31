@@ -47,7 +47,7 @@ exercises:
   - edango dut
   - edanen ditut
   - edanen dut
-  explanation: 'لـ "عدة أشياء" الأكثر استعمالاً هو *ditut*، و*dut* صحيح أيضاً.'
+  explanation: 'لـ "عدة أشياء" الأكثر استعمالًا هو *ditut*، و*dut* صحيح أيضًا.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

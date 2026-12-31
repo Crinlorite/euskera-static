@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
-  - eu: txakurra
-    es: 짖고 산책해요
-  - eu: katua
-    es: 16시간 잔다
-  - eu: behia
-    es: 우유를 준다
-  - eu: ardia
-    es: 양모와 치즈를 줘요
-  - eu: txoria
-    es: 새벽에 운다
-  - eu: basurdea
-    es: 옥수수밭을 망쳐요
+  - eu: "txakurra"
+    es: "짖고 산책한다"
+  - eu: "katua"
+    es: "16시간 잔다"
+  - eu: "behia"
+    es: "우유를 준다"
+  - eu: "ardia"
+    es: "양모와 치즈를 준다"
+  - eu: "txoria"
+    es: "새벽에 운다"
+  - eu: "basurdea"
+    es: "옥수수밭을 망친다"
 ---
 
 풍경에서 그곳의 주민들까지: **동물들** — 집 동물, 농가 동물, 그리고 숲 동물들. 이야기를 담고 있는 합성어가 많아 배우기 좋은 어휘입니다 (*basurdea* = "숲의 돼지").

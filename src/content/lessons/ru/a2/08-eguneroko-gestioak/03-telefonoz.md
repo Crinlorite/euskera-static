@@ -19,7 +19,7 @@ exercises:
   - Ez dago inor
   - Barkatu, banoa
   answer: 1
-  explanation: '*Bai, esan?* ("да, слушаю?") — это классический ответ на звонок. *Agur* используется для прощания — плохое начало 😄.'
+  explanation: '*Bai, esan?* («да, слушаю?») — это классический ответ на звонок. *Agur* используется для прощания — плохое начало 😄.'
 - id: ex-a2-ge3-mc2
   type: multiple-choice
   prompt: '"Okerreko zenbakia da" означает…'
@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Могу я оставить сообщение? = mezu bat ___ dezaket?"
   answers: ["utz", utzi, laga, utz al, utzi al, laga al]
-  explanation: "*Mezua utzi* = оставить сообщение. С *dezaket* (могу) из ahalera, которую ты уже знаешь, глагол стоит в форме основы: **utz** dezaket."
+  explanation: '*Mezua utzi* = оставить сообщение. С *dezaket* (могу) из ahalera, которую вы уже знаете, глагол стоит в форме основы: **utz** dezaket.'
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Я позвоню тебе позже = geroago ___ dizut.
@@ -79,18 +79,18 @@ exercises:
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:
-  - eu: Bai, esan?
-    es: Алло? Слушаю?
-  - eu: Nor da?
-    es: Кто это?
-  - eu: Ane dago?
-    es: Можно Ane?
-  - eu: Une batez, orain jarriko da
-    es: Минутку, сейчас подойдёт
-  - eu: Mezu bat utziko diot
-    es: Я оставлю ей/ему сообщение
-  - eu: Gero deituko dizut
-    es: Позвоню тебе позже
+  - eu: "Bai, esan?"
+    es: "Алло? Слушаю?"
+  - eu: "Nor da?"
+    es: "Кто это?"
+  - eu: "Ane dago?"
+    es: "Можно позвать Ане?"
+  - eu: "Une batez, orain jarriko da"
+    es: "Минутку, сейчас подойдёт"
+  - eu: "Mezu bat utziko diot"
+    es: "Я оставлю ей/ему сообщение"
+  - eu: "Gero deituko dizut"
+    es: "Позвоню тебе позже"
 ---
 
 Разговаривать по телефону на другом языке бывает непросто — не видишь лица, нет жестов. Поэтому этот урок — **чистые готовые формулы**: устойчивые фразы, которые работают всегда, от формального звонка до аудиосообщения в WhatsApp.

@@ -28,10 +28,10 @@ exercises:
   options:
   - 'Iragan burutua (joan nintzen)'
   - '习惯性现在时 (joaten naiz)'
-  - '近过去时，用于讲今天发生的事 (joan naiz)'
+  - '最近过去时，用于讲今天发生的事 (joan naiz)'
   - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
-  explanation: "场景、描述和习惯用未完成时。推动故事情节发展的一次性动作则用burutua。"
+  explanation: '场景、描述和习惯用未完成过去时。推动故事情节发展的一次性动作则用burutua。'
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
   prompt: 一个月前我去了多诺斯蒂亚 = Duela hilabete Donostiara joan ___ .
@@ -41,36 +41,36 @@ exercises:
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: 首先 / 一开始
-  - eu: ondoren
-    es: 接下来
-  - eu: gero
-    es: 然后
-  - eu: azkenean
-    es: 最后 / 最终
-  - eu: bat-batean
-    es: 突然
-  - eu: bitartean
-    es: 与此同时
-  - eu: geroago
-    es: 稍后
-  - eu: orduan
-    es: 那时
-  - eu: 'duela bost urte'
-    es: '五年前'
-  - eu: '1990ean jaio nintzen'
-    es: '我出生于1990年'
-  - eu: '2010ean hasi nintzen'
-    es: '我从2010年开始'
-  - eu: ezagutu
-    es: 认识（某人）
-  - eu: oroitzapen
-    es: 回忆
-  - eu: bidaiatu
-    es: 旅行
-  - eu: ezkondu
-    es: 结婚
+  - eu: "lehenengo"
+    es: "首先 / 一开始"
+  - eu: "ondoren"
+    es: "接下来"
+  - eu: "gero"
+    es: "然后"
+  - eu: "azkenean"
+    es: "最后 / 最终"
+  - eu: "bat-batean"
+    es: "突然"
+  - eu: "bitartean"
+    es: "与此同时"
+  - eu: "geroago"
+    es: "稍后"
+  - eu: "orduan"
+    es: "那时"
+  - eu: "duela bost urte"
+    es: "五年前"
+  - eu: "1990ean jaio nintzen"
+    es: "我出生于1990年"
+  - eu: "2010ean hasi nintzen"
+    es: "我是2010年开始的"
+  - eu: "ezagutu"
+    es: "认识（某人）"
+  - eu: "oroitzapen"
+    es: "回忆"
+  - eu: "bidaiatu"
+    es: "旅行"
+  - eu: "ezkondu"
+    es: "结婚"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:

@@ -47,7 +47,7 @@ exercises:
   - прикроватная тумбочка
   - журнальный столик
   answer: 2
-  explanation: '"Gau" = ночь, "mahaia" = стол. Буквально "ночной столик".'
+  explanation: '"Gau" = ночь, "mahaia" = стол. Буквально «ночной столик».'
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: У меня дома две кровати = Bi ohe ___ etxean.
@@ -60,7 +60,7 @@ exercises:
   - dauzkat nire
   - dut nire
   - daukat nire
-  explanation: '"Ditut" = "у меня есть (несколько предметов)" — глагол "ukan" с объектом во множественном числе.'
+  explanation: '"Ditut" = «у меня есть (несколько предметов)» — глагол "ukan" с объектом во множественном числе.'
 - id: ex-09-02-fc
   type: flashcards
   cards:

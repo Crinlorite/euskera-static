@@ -35,7 +35,7 @@ exercises:
   prompt: Donostiában élek = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: A lakóhelyhez a `-(e)n` ("-ban/-ben") helyhatározó esetet használjuk. Donostia + -n = Donostian (a végső "a" megmarad).
+  explanation: 'A lakóhelyhez az `-(e)n` ("-ban/-ben") helyhatározó esetet használjuk. Donostia + -n = Donostian (a végső "a" megmarad).'
 - id: ex-05-nz-mc2
   type: multiple-choice
   prompt: 'Hogyan mondod: "Hol élsz?"'

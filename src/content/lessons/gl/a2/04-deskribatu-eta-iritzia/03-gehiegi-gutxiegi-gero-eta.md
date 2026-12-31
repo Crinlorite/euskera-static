@@ -60,12 +60,18 @@ exercises:
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "comer demasiado" }
-    - { eu: "gutxiegi lo egin", es: "dormir demasiado pouco" }
-    - { eu: "gero eta hotzago", es: "cada vez máis frío" }
-    - { eu: "gero eta gutxiago", es: "cada vez menos" }
-    - { eu: "pixka bat berandu", es: "un pouco tarde" }
-    - { eu: "askoz hobeto", es: "moito mellor" }
+  - eu: "gehiegi jan"
+    es: "comer demasiado"
+  - eu: "gutxiegi lo egin"
+    es: "durmir demasiado pouco"
+  - eu: "gero eta hotzago"
+    es: "cada vez máis frío"
+  - eu: "gero eta gutxiago"
+    es: "cada vez menos"
+  - eu: "pixka bat berandu"
+    es: "un pouco tarde"
+  - eu: "askoz hobeto"
+    es: "moito mellor"
 ---
 
 Esta lección completa as comparacións con dúas pezas máis:

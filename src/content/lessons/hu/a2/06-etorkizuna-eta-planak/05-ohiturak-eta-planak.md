@@ -39,7 +39,7 @@ exercises:
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = csinálni szoktam (régen) (ohi + múlt idejű segédige). A többi: csinálni fogom / csinálom / ma megcsináltam.'
+  explanation: '*Egin ohi nuen* = régen rendszeresen csináltam (ohi + múlt idejű segédige). A többi: csinálni fogom / csinálom / ma megcsináltam.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
   prompt: A nagymamánál szoktunk ebédelni = amonaren etxean bazkaldu ___ dugu.
@@ -48,56 +48,56 @@ exercises:
   explanation: 'A szokás varázsszócskája a particípium és a segédige között: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
-  prompt: 'Régen dohányozni szoktam, most nem dohányzom, és holnap sem fogok: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
+  prompt: 'Régen dohányoztam, most nem dohányzom, és holnap sem fogok: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
-  explanation: 'Múltbeli szokás = ohi + MÚLT idejű segédige: erre ohi **nuen** (dohányozni szoktam). A három igeidő egy mondatban — már mindet uralod.'
+  explanation: 'Múltbeli szokás = ohi + MÚLT idejű segédige: erre ohi **nuen** (régen dohányoztam). A három igeidő egy mondatban — már mindet uralod.'
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
-  - eu: joan ohi naiz
-    es: járni szoktam
-  - eu: egin ohi dut
-    es: csinálni szoktam
-  - eu: bazkaldu ohi dugu
-    es: ebédelni szoktunk
-  - eu: etorri ohi da
-    es: jönni szokott
-  - eu: erre ohi nuen
-    es: dohányozni szoktam (régen)
-  - eu: joan ohi ginen
-    es: járni szoktunk (régen)
-  - eu: normalean
-    es: általában
-  - eu: gehienetan
-    es: legtöbbször
-  - eu: batzuetan
-    es: néha
-  - eu: ia beti
-    es: szinte mindig
-  - eu: ia inoiz ez
-    es: szinte soha
-  - eu: igandeetan
-    es: vasárnaponként
-  - eu: goizero
-    es: minden reggel
-  - eu: urtero
-    es: minden évben
+  - eu: "joan ohi naiz"
+    es: "járni szoktam"
+  - eu: "egin ohi dut"
+    es: "csinálni szoktam"
+  - eu: "bazkaldu ohi dugu"
+    es: "ebédelni szoktunk"
+  - eu: "etorri ohi da"
+    es: "jönni szokott"
+  - eu: "erre ohi nuen"
+    es: "dohányoztam (régen, rendszeresen)"
+  - eu: "joan ohi ginen"
+    es: "jártunk (régen, rendszeresen)"
+  - eu: "normalean"
+    es: "általában"
+  - eu: "gehienetan"
+    es: "legtöbbször"
+  - eu: "batzuetan"
+    es: "néha"
+  - eu: "ia beti"
+    es: "szinte mindig"
+  - eu: "ia inoiz ez"
+    es: "szinte soha"
+  - eu: "igandeetan"
+    es: "vasárnaponként"
+  - eu: "goizero"
+    es: "minden reggel"
+  - eu: "urtero"
+    es: "minden évben"
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:
-  - eu: Joaten naiz / joan ohi naiz
-    es: 'SZOKÁS: járok / járni szoktam'
-  - eu: Joango naiz
-    es: 'JÖVŐ: menni fogok'
-  - eu: Joan nintzen
-    es: 'EGYSZERI MÚLT: elmentem'
-  - eu: Joaten nintzen
-    es: 'SZOKÁSOS MÚLT: jártam'
-  - eu: Joan ohi nintzen
-    es: 'SZOKÁSOS MÚLT: járni szoktam'
-  - eu: Joaten ari naiz
-    es: 'MOST: éppen megyek'
+  - eu: "Joaten naiz / joan ohi naiz"
+    es: "SZOKÁS: járok / járni szoktam"
+  - eu: "Joango naiz"
+    es: "JÖVŐ: menni fogok"
+  - eu: "Joan nintzen"
+    es: "EGYSZERI MÚLT: elmentem"
+  - eu: "Joaten nintzen"
+    es: "SZOKÁSOS MÚLT: jártam"
+  - eu: "Joan ohi nintzen"
+    es: "SZOKÁSOS MÚLT: rendszeresen jártam"
+  - eu: "Joaten ari naiz"
+    es: "MOST: éppen megyek"
 ---
 
 Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jövő idő már a zsebedben van, **mindhárom igeidőt uralod**. Ez a lecke felteszi a habot a tortára (*ohi*, a baszk "szokni"), és arra késztet, hogy ugyanazt a gondolatot végigvidd múlton, jelen-szokáson és jövőn. Pontosan ezt akarja hallani egy A2-es vizsgabizottság.

@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Purpose — what for and to do what
+title: 'Helburuzkoak — what for and to do what'
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses

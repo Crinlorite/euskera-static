@@ -14,38 +14,38 @@ exercises:
 - id: ex-10-02-mp
   type: match-pairs
   pairs:
-  - eu: irakaslea
-    es: professor/a
-  - eu: ikaslea
-    es: estudiant
-  - eu: medikua
-    es: mètge/ssa
-  - eu: erizaina
-    es: infermèr/a
-  - eu: sukaldaria
-    es: codinèr/a
-  - eu: kazetaria
-    es: periodista
+  - eu: "irakaslea"
+    es: "professor/a"
+  - eu: "ikaslea"
+    es: "estudiant"
+  - eu: "medikua"
+    es: "mètge/metgessa"
+  - eu: "erizaina"
+    es: "infermèr/a"
+  - eu: "sukaldaria"
+    es: "codinèr/a"
+  - eu: "kazetaria"
+    es: "jornalista"
 - id: ex-10-02-mc1
   type: multiple-choice
   prompt: Qui ei un "polizia"?
   options:
-  - Un mètge
-  - Un policièr
-  - Un jornalista
-  - Un codinèr
+  - 'Un mètge'
+  - 'Un policia'
+  - 'Un jornalista'
+  - 'Un codinèr'
   answer: 1
-  explanation: '"Polizia" = policièr/a. Ei un manlèu, mès era forma basca damb article ei "polizia" (sense -a finau addicionau).'
+  explanation: '"Polizia" = policia. Ei un malhèu, mès era forma basca damb article ei "polizia" (sense -a finau addicionau).'
 - id: ex-10-02-mc2
   type: multiple-choice
   prompt: '"Mekanikaria" trabalhe damb...'
   options:
-  - malauts
-  - libres
-  - veitures
-  - mainatges
+  - 'malauts'
+  - 'libres'
+  - 'coches'
+  - 'mainatges'
   answer: 2
-  explanation: '"Mekanikaria" ei eth mecanic, trabalhe soent en talhèrs damb veitures.'
+  explanation: '"Mekanikaria" ei eth mecanic, trabalhe soent en talhèrs damb coches.'
 - id: ex-10-02-fb1
   type: fill-in-blank
   prompt: "Sò estudiant = Ni ___ naiz."
@@ -54,50 +54,50 @@ exercises:
 - id: ex-10-02-fc
   type: flashcards
   cards:
-  - eu: lanbidea
-    es: profession
-  - eu: ikaslea
-    es: estudiant/a
-  - eu: irakaslea
-    es: professor/a
-  - eu: medikua
-    es: mètge/ssa
-  - eu: erizaina
-    es: infirmèr/a
-  - eu: sukaldaria
-    es: codinèr/a
-  - eu: kazetaria
-    es: jornalista
-  - eu: polizia
-    es: policièr/a
-  - eu: dendaria
-    es: dependent/a
-  - eu: zerbitzaria
-    es: servidor/a
-  - eu: mekanikaria
-    es: mecanic/a
-  - eu: idazlea
-    es: escrivan/a
-  - eu: abokatua
-    es: avocat/a
-  - eu: arkitektoa
-    es: arquitecte/a
-  - eu: igeltseroa
-    es: maçon
-  - eu: nekazaria
-    es: agricultor/a
-  - eu: arrantzalea
-    es: pescaire/a
-  - eu: langilea
-    es: trabalhador/a
-  - eu: jubilatua
-    es: jubilat/ada
-  - eu: langabea
-    es: en caumatge / desocupat/ada
-  - eu: Zer da zure lanbidea?
-    es: Quina ei era tua profession?
-  - eu: Zertan egiten duzu lan?
-    es: De qué trabalhes?
+  - eu: "lanbidea"
+    es: "profession"
+  - eu: "ikaslea"
+    es: "estudiant/a"
+  - eu: "irakaslea"
+    es: "professor/a"
+  - eu: "medikua"
+    es: "mètge/metgessa"
+  - eu: "erizaina"
+    es: "infermèr/a"
+  - eu: "sukaldaria"
+    es: "codinèr/a"
+  - eu: "kazetaria"
+    es: "jornalista"
+  - eu: "polizia"
+    es: "policia"
+  - eu: "dendaria"
+    es: "dependent/a"
+  - eu: "zerbitzaria"
+    es: "crambèr/a"
+  - eu: "mekanikaria"
+    es: "mecanic/a"
+  - eu: "idazlea"
+    es: "escrivan/a"
+  - eu: "abokatua"
+    es: "avocat/a"
+  - eu: "arkitektoa"
+    es: "arquitècte/a"
+  - eu: "igeltseroa"
+    es: "paleta"
+  - eu: "nekazaria"
+    es: "agricultor/a"
+  - eu: "arrantzalea"
+    es: "pescaire/a"
+  - eu: "langilea"
+    es: "trabalhador/a"
+  - eu: "jubilatua"
+    es: "jubilat/ada"
+  - eu: "langabea"
+    es: "en caumatge / desocupat/ada"
+  - eu: "Zer da zure lanbidea?"
+    es: "Quina ei era tua profession?"
+  - eu: "Zertan egiten duzu lan?"
+    es: "De qué trabalhes?"
 ---
 
 Aguesta leçon **amplie** es professions que ja vederes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es qu'apareishen en istòries e conversacions quotidianes sus vesins.

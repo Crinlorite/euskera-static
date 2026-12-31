@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: 打开
-  - eu: itzali
-    es: 关闭
-  - eu: gorde
-    es: 保存
-  - eu: ezabatu
-    es: 删除
-  - eu: deskargatu
-    es: 下载
-  - eu: partekatu
-    es: 分享
+  - eu: "piztu"
+    es: "开机"
+  - eu: "itzali"
+    es: "关机"
+  - eu: "gorde"
+    es: "保存"
+  - eu: "ezabatu"
+    es: "删除"
+  - eu: "deskargatu"
+    es: "下载"
+  - eu: "partekatu"
+    es: "分享"
 ---
 
 从纸张到像素：**日常科技**课程。你每天使用一百次的词汇 — 现在用巴斯克语来学习，巴斯克语还以其结构清晰、易于理解的词汇而自豪 (*pasahitza* = 通行词；*sakelakoa* = “口袋里的东西”)。

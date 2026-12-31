@@ -14,17 +14,17 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: "¿Cómo dices \"Treballa en l'hospital\"?"
+  prompt: '¿Cómo dices "Treballa en l''hespital"?'
   options:
     - "Ospitalean lan egiten du"
     - "Ospitalean lan egiten dut"
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "\"Ospitalean\" = en l'hospital (ospitale + locativo -an), \"lan egiten du\" = treballa (3ª persona)."
+  explanation: '"Ospitalean" = en l''hespital (ospitale + locativo -an), "lan egiten du" = treballa (3ª persona).'
 - id: ex-10-04-fb1
   type: fill-in-blank
-  prompt: Vive en Irunya = Iruñean ___ da.
+  prompt: 'Vive en Pamplona = Iruñean ___ da.'
   answers:
   - bizi
   explanation: '"Bizi da" = vive. Pa la 1ª persona sería "bizi naiz".'
@@ -37,7 +37,7 @@ exercises:
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "Si treballa en un euskaltegi, lo mas probable ye que siga profesor/a (irakaslea)."
+  explanation: 'Si treballa en un euskaltegi, lo más probable ye que siga profesor/a (irakaslea).'
 - id: ex-10-04-fb2
   type: fill-in-blank
   prompt: Tien 40 anyos = Berrogei urte ___.
@@ -50,36 +50,36 @@ exercises:
 - id: ex-10-04-fc
   type: flashcards
   cards:
-  - eu: Zer egiten du?
-    es: ¿Qué fa?
-  - eu: Non bizi da?
-    es: ¿An vive?
-  - eu: Non lan egiten du?
-    es: ¿An treballa?
-  - eu: Bera medikua da
-    es: Él/ella ye medico/a
-  - eu: Ospitalean lan egiten du
-    es: Treballa en l'hospital
-  - eu: Eskolan lan egiten du
-    es: Treballa en a escuela
-  - eu: Tabernan lan egiten du
-    es: Treballa en o bar
-  - eu: Bulegoan lan egiten du
-    es: Treballa en a oficina
-  - eu: Iruñean bizi da
-    es: Vive en Irunya
-  - eu: Hogeita hamar urte ditu
-    es: Tien 30 anyos
-  - eu: Ezkonduta dago
-    es: Ye casau/ada
-  - eu: Ezkongabea da
-    es: Ye solter/a
-  - eu: Bi seme-alaba ditu
-    es: Tien dos fillos
-  - eu: Bakarrik bizi da
-    es: Vive solo/a
-  - eu: Lagunekin bizi da
-    es: Vive con os suyos amigos
+  - eu: "Zer egiten du?"
+    es: "¿Qué fa?"
+  - eu: "Non bizi da?"
+    es: "¿An vive?"
+  - eu: "Non lan egiten du?"
+    es: "¿An treballa?"
+  - eu: "Bera medikua da"
+    es: "Él/ella ye medico/a"
+  - eu: "Ospitalean lan egiten du"
+    es: "Treballa en l'hespital"
+  - eu: "Eskolan lan egiten du"
+    es: "Treballa en a escuela"
+  - eu: "Tabernan lan egiten du"
+    es: "Treballa en o bar"
+  - eu: "Bulegoan lan egiten du"
+    es: "Treballa en a oficina"
+  - eu: "Iruñean bizi da"
+    es: "Vive en Pamplona"
+  - eu: "Hogeita hamar urte ditu"
+    es: "Tien 30 anyos"
+  - eu: "Ezkonduta dago"
+    es: "Ye casau/ada"
+  - eu: "Ezkongabea da"
+    es: "Ye solter/a"
+  - eu: "Bi seme-alaba ditu"
+    es: "Tien dos fillos"
+  - eu: "Bakarrik bizi da"
+    es: "Vive solo/a"
+  - eu: "Lagunekin bizi da"
+    es: "Vive con os suyos amigos"
 - id: ex-10-04-mp
   type: match-pairs
   pairs:

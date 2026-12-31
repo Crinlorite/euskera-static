@@ -20,7 +20,7 @@ exercises:
   - Я прочитал(а) книгу (в другой день)
   - Я собираюсь прочитать книгу
   answer: 2
-  explanation: '*Nuen* — это прошедшее время от *dut* (я его). *Irakurri nuen* = «я прочитал(а)» (завершённое прошедшее).'
+  explanation: '*Nuen* — это прошедшее время от *dut* (я его). *Irakurri nuen* = «я прочитал(а)» (полное прошедшее).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
   prompt: Какая форма "ukan" в прошедшем времени соответствует «они его»?
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = «они его» (ед. ч.), прошедшее время. *Zituzten* было бы для множественного числа.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Я купил(а) билеты = Sarrerak erosi ___ .
+  prompt: 'Я купил(а) билеты (вчера) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Поскольку объект во множественном числе (*sarrerak*), вспомогательный глагол тоже стоит во множественном числе: *nituen*.'

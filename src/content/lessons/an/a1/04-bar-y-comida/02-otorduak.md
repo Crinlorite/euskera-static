@@ -16,7 +16,7 @@ exercises:
   options:
   - 'l''almuerzo d''o maitín'
   - 'a minchada d''o meyodía'
-  - 'a brendiella d''a tarde'
+  - 'a brendiella d''a tardi'
   - 'a cena d''a nueit'
   answer: 1
   explanation: '*bazkaria* ye a minchada prencipal d''o meyodía.'
@@ -29,7 +29,7 @@ exercises:
   - bazkaria
   - afaria
   answer: 1
-  explanation: '*hamaiketakoa* (literal: "o d''as once") ye ixe almuerzo de meyo maitín, una costumbre muito vasca.'
+  explanation: '*hamaiketakoa* (literal: "o d''as once") ye ixe almuerzo de meyo maitín, una costumbre muito basca.'
 - id: ex-otr-fb1
   type: fill-in-blank
   prompt: "Minchar (verbo) = ___."
@@ -73,20 +73,20 @@ exercises:
 - id: ex-otr-mp
   type: match-pairs
   pairs:
-  - eu: gosaria
-    es: almuerzo
-  - eu: hamaiketakoa
-    es: almuerzo de meyo maitín
-  - eu: bazkaria
-    es: minchada d'o meyodía
-  - eu: askaria
-    es: brenda
-  - eu: afaria
-    es: cena
-  - eu: jan
-    es: minchar
-  - eu: edan
-    es: beber
+  - eu: "gosaria"
+    es: "almuerzo"
+  - eu: "hamaiketakoa"
+    es: "almuerzo de meyo maitín"
+  - eu: "bazkaria"
+    es: "minchada d'o meyodía"
+  - eu: "askaria"
+    es: "brendiella"
+  - eu: "afaria"
+    es: "cena"
+  - eu: "jan"
+    es: "minchar"
+  - eu: "edan"
+    es: "beber"
 ---
 
 Cada minchada d'o día tien o suyo nombre en basco, y conoixer-los t'aduyará a charrar d'a tuya rutina diaria. Bi ha amás una minchada especificament basca que en aragonés no tien equivalent dreito: o **hamaiketako**.

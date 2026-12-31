@@ -5,14 +5,14 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — Sport, vom Frontoia zur Flussmündung
+title: Kirolak – Sport, vom Frontoia zur Flussmündung
 estimatedMinutes: 13
 covers:
 - a2-sports
 exercises:
 - id: ex-a2-na3-mc1
   type: multiple-choice
-  prompt: '"Partida irabazi dugu!" — Wie ist es gelaufen?'
+  prompt: '„Partida irabazi dugu!“ – Wie ist es gelaufen?'
   options:
   - Ihr habt verloren
   - Ihr habt unentschieden gespielt
@@ -29,7 +29,7 @@ exercises:
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota* (baskisches Pelota) wird im *frontoia* gespielt. Die anderen sind: Schwimmen, Radsport und Rudern.'
+  explanation: '*Pilota* (baskische Pelota) wird im *frontoia* gespielt. Die anderen sind: Schwimmen, Radsport und Rudern.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Ich trainiere zweimal pro Woche = astean bitan ___ naiz."
@@ -39,38 +39,38 @@ exercises:
   type: fill-in-blank
   prompt: "Ich kann ziemlich gut schwimmen = nahiko ondo ___ dakit."
   answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
-  explanation: "*Igeri egin* = schwimmen; mit *jakin*: igeri dakit (ich kann schwimmen); auch *igerian dakit*. Wie *hitz egiten dakit* — Fähigkeiten mit JAKIN."
+  explanation: "*Igeri egin* = schwimmen; mit *jakin*: igeri dakit (ich kann schwimmen); auch *igerian dakit*. Wie *hitz egiten dakit* – Fähigkeiten mit JAKIN."
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
-  - eu: kirola
-    es: der Sport
-  - eu: futbola
-    es: der Fußball
-  - eu: saskibaloia
-    es: der Basketball
-  - eu: igeriketa
-    es: das Schwimmen
-  - eu: txirrindularitza
-    es: der Radsport
-  - eu: korrika egin
-    es: laufen
-  - eu: pilota
-    es: das baskische Pelota
-  - eu: arrauna
-    es: das Rudern
-  - eu: mendi-ibilia
-    es: das Wandern
-  - eu: taldea
-    es: die Mannschaft
-  - eu: partida
-    es: das Spiel
-  - eu: irabazi
-    es: gewinnen
-  - eu: galdu
-    es: verlieren
-  - eu: entrenatu
-    es: trainieren
+  - eu: "kirola"
+    es: "der Sport"
+  - eu: "futbola"
+    es: "der Fußball"
+  - eu: "saskibaloia"
+    es: "der Basketball"
+  - eu: "igeriketa"
+    es: "das Schwimmen"
+  - eu: "txirrindularitza"
+    es: "der Radsport"
+  - eu: "korrika egin"
+    es: "laufen"
+  - eu: "pilota"
+    es: "die baskische Pelota"
+  - eu: "arrauna"
+    es: "das Rudern"
+  - eu: "mendi-ibilia"
+    es: "das Wandern"
+  - eu: "taldea"
+    es: "die Mannschaft"
+  - eu: "partida"
+    es: "das Spiel"
+  - eu: "irabazi"
+    es: "gewinnen"
+  - eu: "galdu"
+    es: "verlieren"
+  - eu: "entrenatu"
+    es: "trainieren"
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:
@@ -108,20 +108,20 @@ Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen
 | Sportart | Was es ist |
 |---|---|
 | *pilota* | die baskische Pelota, im *frontoia* |
-| *arrauna* | das Rudern — die traditionellen Ruderboote (*traineruak*) und die Flagge von La Concha |
+| *arrauna* | das Rudern – die traditionellen Ruderboote (*traineruak*) und die Flagge von La Concha |
 | *herri kirolak* | ländlicher Sport: *aizkora* (Axt), *harri-jasotzea* (Stein), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — Am Samstag ist ein Pelota-Spiel im *frontoia* des Dorfes.
+> *Herriko frontoian **pilota partida** dago larunbatean.* – Am Samstag ist ein Pelota-Spiel im *frontoia* des Dorfes.
 >
-> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — Im September schauen wir uns die Regatten an: um das Ruderboot (*trainerua*) unseres Dorfes anzufeuern!
+> *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* – Im September schauen wir uns die Regatten an: um das Ruderboot (*trainerua*) unseres Dorfes anzufeuern!
 
 ## Sport treiben: die Verben
 
-> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* — Ich mache Sport: Ich trainiere zweimal pro Woche und sonntags laufe ich.
+> *Kirola **egiten dut**: astean bitan **entrenatzen naiz** eta igandeetan **korrika egiten dut**.* – Ich mache Sport: Ich trainiere zweimal pro Woche und sonntags laufe ich.
 >
-> ***Igeri badakizu**?* — Kannst du schwimmen? (Fähigkeiten mit *jakin*: *igeri dakit*, *dantzan dakit*…)
+> ***Igeri badakizu**?* – Kannst du schwimmen? (Fähigkeiten mit *jakin*: *igeri dakit*, *dantzan dakit*…)
 >
-> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 — Als ich jung war, habe ich Fußball gespielt; jetzt schaue ich nur noch zu.
+> *Gaztetan futbolean **jokatzen nuen**; orain **ikusi** bakarrik.* 😄 – Als ich jung war, habe ich Fußball gespielt; jetzt schaue ich nur noch zu.
 
 ## Das Spiel
 

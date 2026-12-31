@@ -36,12 +36,12 @@ exercises:
   explanation: 'W języku baskijskim podmiot czasowników przechodnich przyjmuje znacznik NORK (-k): Mikel**ek** przeczytał gazetę.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Zjadłem/am na śniadanie tosty i kawę = *Tostadak eta kafea* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy dla „ja”)."
+  prompt: 'Zjadłem/am na śniadanie tosty i kawę (dzisiaj) = *Tostadak eta kafea* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy dla „ja”).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Aby powiedzieć „zjeść/wypić kilka rzeczy”, używa się *ditut* (czasownik posiłkowy w liczbie mnogiej od *ukan*): *hartu ditut*. Pasuje też *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Poszedłem/poszłam pieszo do euskaltegi = *Euskaltegira oinez* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy).'
+  prompt: 'Poszedłem/poszłam pieszo do euskaltegi (dzisiaj) = *Euskaltegira oinez* ___ ___ (uzupełnij: imiesłów + czasownik posiłkowy).'
   answers:
   - joan naiz
   explanation: '"Joan" (nieprzechodni) + "naiz" dla 1. osoby = "joan naiz".'

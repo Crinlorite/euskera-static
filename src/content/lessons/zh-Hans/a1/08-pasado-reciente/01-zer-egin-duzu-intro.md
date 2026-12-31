@@ -34,45 +34,45 @@ exercises:
   explanation: 这是关键：分词 + 助动词，不带 -tzen 是最近过去时。带 -tzen 是习惯体。
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: 我吃过了 = jan ___ （用于“我 + 宾语”的助动词）。
+  prompt: '我吃过了（今天） = jan ___ （用于“我 + 宾语”的助动词）。'
   answers:
   - dut
   explanation: '"Jan"（吃）是及物动词：使用 ukan。“我” → *dut*。结果：*jan dut*（我吃过了）。'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: 我去过了 = joan ___ （用于“我”且无宾语的助动词）。
+  prompt: '我去了（今天） = joan ___ （用于“我”且无宾语的助动词）。'
   answers:
   - naiz
-  explanation: '"Joan"（去）是不及物动词：使用 izan。“我” → *naiz*。结果：*joan naiz*（我去过了）。'
+  explanation: '"Joan"（去）是不及物动词：使用 izan。“我” → *naiz*。结果：*joan naiz*（我去了）。'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: 你今天做了什么？
-  - eu: Zer egin du Mikelek?
-    es: Mikel 做了什么？
-  - eu: Zer egin duzue gaur?
-    es: 你们今天做了什么？
-  - eu: gaur
-    es: 今天
-  - eu: gaur goizean
-    es: 今天早上
-  - eu: gaur arratsaldean
-    es: 今天下午
-  - eu: partizipioa
-    es: 分词（动词形式：jan, edan, joan, ikusi）
-  - eu: jan dut
-    es: 我吃过了
-  - eu: joan naiz
-    es: 我去过了
-  - eu: ikusi dut
-    es: 我看过了
-  - eu: etorri naiz
-    es: 我来过了
-  - eu: gosaldu dut
-    es: 我吃过早餐了
-  - eu: esnatu naiz
-    es: 我醒了
+  - eu: "Zer egin duzu gaur?"
+    es: "你今天做了什么？"
+  - eu: "Zer egin du Mikelek?"
+    es: "Mikel 做了什么？"
+  - eu: "Zer egin duzue gaur?"
+    es: "你们今天做了什么？"
+  - eu: "gaur"
+    es: "今天"
+  - eu: "gaur goizean"
+    es: "今天早上"
+  - eu: "gaur arratsaldean"
+    es: "今天下午"
+  - eu: "partizipioa"
+    es: "分词（动词形式：jan, edan, joan, ikusi）"
+  - eu: "jan dut"
+    es: "我吃过了"
+  - eu: "joan naiz"
+    es: "我去了"
+  - eu: "ikusi dut"
+    es: "我看过了"
+  - eu: "etorri naiz"
+    es: "我来了"
+  - eu: "gosaldu dut"
+    es: "我吃过早餐了"
+  - eu: "esnatu naiz"
+    es: "我醒了"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

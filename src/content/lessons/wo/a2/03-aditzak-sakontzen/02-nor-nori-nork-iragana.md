@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Eman zion liburua" maanaam mooy…'
   options:
-  - Mu ngi ko jox téere bi
-  - Jox na ko téere bi
-  - Jox na ko woon téere bi
-  - Jox na la woon téere bi
+  - 'Mu ngi ko jox téere bi'
+  - 'Jox na ko téere bi (tey)'
+  - 'Jox na ko woon téere bi'
+  - 'Jox na la woon téere bi'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK pase: "moom, ko ci moom". Pase bu jeex: "jox na ko woon".'
 - id: ex-a2-ad2-mc2

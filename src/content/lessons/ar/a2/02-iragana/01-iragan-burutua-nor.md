@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: أمس كنتُ في البيت
-  - eu: Joan den astean Donostian
-    es: الأسبوع الماضي في دونوستيا
-  - eu: Ikasleak ginen
-    es: كنا طلاباً
-  - eu: Bart pozik nengoen
-    es: ليلة أمس كنتُ سعيدًا
-  - eu: Zergatik zineten han?
-    es: لماذا كنتم هناك؟
-  - eu: Duela urtebete
-    es: قبل عام
+  - eu: "Atzo etxean nintzen"
+    es: "أمس كنتُ في البيت"
+  - eu: "Joan den astean Donostian"
+    es: "الأسبوع الماضي في دونوستيا"
+  - eu: "Ikasleak ginen"
+    es: "كنا طلابًا"
+  - eu: "Bart pozik nengoen"
+    es: "الليلة الماضية كنتُ سعيدًا"
+  - eu: "Zergatik zineten han?"
+    es: "لماذا كنتم هناك؟"
+  - eu: "Duela urtebete"
+    es: "قبل عام"
 ---
 
 أنت تعرف بالفعل **الماضي القريب** (*joan naiz*، *jan dut*) من المستوى A1. في المستوى A2، ستخطو خطوة حاسمة: **الماضي التام** (*iragan burutua*). إنه يعادل "كنت / فعلت / قلت" الذي تستخدمه لسرد أحداث منتهية، بعيدة أو مضى عليها وقت طويل.

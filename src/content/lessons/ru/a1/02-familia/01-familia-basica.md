@@ -22,7 +22,7 @@ exercises:
     - { eu: "alaba", es: "дочь" }
 - id: ex-fb-mc1
   type: multiple-choice
-  prompt: У Maialen есть сестра. Как будет «сестра» с точки зрения Maialen?
+  prompt: 'У Майален есть сестра. Как будет «сестра» с точки зрения Майален?'
   options:
   - arreba
   - ahizpa
@@ -53,7 +53,7 @@ exercises:
     es: братья и сёстры
 - id: ex-fb-fb1
   type: fill-in-blank
-  prompt: 'Egoitz — мужчина, и он говорит: «Моя сестра — Maialen» = Nire ___ Maialen da.'
+  prompt: 'Эгойц — мужчина, и он говорит: «Моя сестра — Майален» = Nire ___ Maialen da.'
   answers: ['arreba']
   explanation: 'Сестра мужчины — "arreba", а сестра женщины — "ahizpa".'
 ---

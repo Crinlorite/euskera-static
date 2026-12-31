@@ -5,7 +5,7 @@ code: 03-bizimodu-osasuntsua
 unit: 01-egoerak
 level: a2
 order: 3
-title: Bizimodu osasuntsua eta ingurumena — gesundes Leben und Umwelt
+title: Bizimodu osasuntsua eta ingurumena – gesundes Leben und Umwelt
 estimatedMinutes: 12
 covers:
 - a2-healthy-habits
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-eg3-mc1
   type: multiple-choice
-  prompt: "Was bedeutet \"Birziklatu behar dugu\"?"
+  prompt: 'Was bedeutet „Birziklatu behar dugu“?'
   options:
     - "Wir müssen recyceln"
     - "Wir müssen kochen"
@@ -24,7 +24,7 @@ exercises:
   explanation: "*Birziklatu* = recyceln. *Behar dugu* = wir müssen."
 - id: ex-a2-eg3-mc2
   type: multiple-choice
-  prompt: '"Kirola egiten dut astean hiru aldiz" bedeutet …'
+  prompt: '„Kirola egiten dut astean hiru aldiz“ bedeutet …'
   options:
   - Ich treibe drei Stunden pro Woche Sport
   - Ich mache drei Sportarten
@@ -117,9 +117,9 @@ exercises:
 
 > Typische Sätze:
 >
-> - *Kirola egiten dut astean hiru aldiz.* — Ich treibe dreimal pro Woche Sport.
-> - *Erretzeari utzi diot.* — Ich habe mit dem Rauchen aufgehört.
-> - *Ez dut alkoholik edaten astegunetan.* — Unter der Woche trinke ich keinen Alkohol.
+> - *Kirola egiten dut astean hiru aldiz.* – Ich treibe dreimal pro Woche Sport.
+> - *Erretzeari utzi diot.* – Ich habe mit dem Rauchen aufgehört.
+> - *Ez dut alkoholik edaten astegunetan.* – Unter der Woche trinke ich keinen Alkohol.
 
 ## Häufigkeit: *X aldiz*
 
@@ -135,7 +135,7 @@ Um „X Mal“ zu sagen, verwendest du die Formel **Zahl + aldiz**:
 | Selten | *Gutxitan* |
 | Nie | *Inoiz ez* |
 
-## Umwelt — *ingurumena*
+## Umwelt – *ingurumena*
 
 | Deutsch | Baskisch |
 |---|---|
@@ -162,10 +162,10 @@ Um „X Mal“ zu sagen, verwendest du die Formel **Zahl + aldiz**:
 
 ## Nützliche Sätze, um seine Meinung zu äußern
 
-- *Garrantzitsua da birziklatzea.* — Es ist wichtig zu recyceln.
-- *Komeni da kirola egitea.* — Es ist ratsam, Sport zu treiben.
-- *Beharrezkoa da kutsadura gutxitzea.* — Es ist notwendig, die Umweltverschmutzung zu reduzieren.
-- *Ez dut uste plastikoa ona denik.* — Ich glaube nicht, dass Plastik gut ist.
+- *Garrantzitsua da birziklatzea.* – Es ist wichtig zu recyceln.
+- *Komeni da kirola egitea.* – Es ist ratsam, Sport zu treiben.
+- *Beharrezkoa da kutsadura gutxitzea.* – Es ist notwendig, die Umweltverschmutzung zu reduzieren.
+- *Ez dut uste plastikoa ona denik.* – Ich glaube nicht, dass Plastik gut ist.
 
 > Diese Strukturen (*-tzea + Adjektiv + da*) sind die A2-Formel für „es ist wichtig / ratsam / notwendig, X zu tun“. Wir werden sie in Einheit 4 ausführlich behandeln.
 

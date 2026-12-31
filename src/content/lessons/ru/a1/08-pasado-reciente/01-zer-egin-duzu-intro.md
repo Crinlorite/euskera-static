@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: Что ты сегодня делал? — ближайшее прошедшее время
+title: 'Что ты сегодня сделал(а)? — недавнее прошлое'
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -31,48 +31,48 @@ exercises:
   - 'Первое — недавнее прошлое, второе — обычное действие'
   - 'Оба предложения значат одно и то же и взаимозаменяемы'
   answer: 1
-  explanation: 'Это ключевой момент: причастие (partizipio) + вспомогательный глагол БЕЗ *-tzen* — это ближайшее прошедшее время. С *-tzen* — это обычное, повторяющееся действие.'
+  explanation: 'Это ключевой момент: причастие (partizipio) + вспомогательный глагол БЕЗ *-tzen* — это недавнее прошлое. С *-tzen* — это обычное, повторяющееся действие.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Я поел(а) = jan ___ (вспомогательный глагол для «я + объект»).
+  prompt: 'Я поел(а) (сегодня) = jan ___ (вспомогательный глагол для «я + объект»).'
   answers:
   - dut
   explanation: 'Глагол "Jan" (есть) — переходный: требует *ukan*. «Я» → *dut*. Результат: *jan dut* (я поел(а)).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Я сходил(а) = joan ___ (вспомогательный глагол для «я» без объекта).
+  prompt: 'Я сходил(а) (сегодня) = joan ___ (вспомогательный глагол для «я» без объекта).'
   answers:
   - naiz
   explanation: 'Глагол "Joan" (идти) — непереходный: требует *izan*. «Я» → *naiz*. Результат: *joan naiz* (я сходил(а)).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: Что ты сегодня сделал(а)?
-  - eu: Zer egin du Mikelek?
-    es: Что сделал Микель?
-  - eu: Zer egin duzue gaur?
-    es: Что вы сегодня сделали?
-  - eu: gaur
-    es: сегодня
-  - eu: gaur goizean
-    es: сегодня утром
-  - eu: gaur arratsaldean
-    es: сегодня днём
-  - eu: partizipioa
-    es: 'причастие (форма глагола: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: я поел(а)
-  - eu: joan naiz
-    es: я сходил(а)
-  - eu: ikusi dut
-    es: я увидел(а)
-  - eu: etorri naiz
-    es: я пришёл(а)
-  - eu: gosaldu dut
-    es: я позавтракал(а)
-  - eu: esnatu naiz
-    es: я проснулся(ась)
+  - eu: "Zer egin duzu gaur?"
+    es: "Что ты сегодня сделал(а)?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Что сделал Микель?"
+  - eu: "Zer egin duzue gaur?"
+    es: "Что вы сегодня сделали?"
+  - eu: "gaur"
+    es: "сегодня"
+  - eu: "gaur goizean"
+    es: "сегодня утром"
+  - eu: "gaur arratsaldean"
+    es: "сегодня днём"
+  - eu: "partizipioa"
+    es: "причастие (форма глагола: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "я поел(а)"
+  - eu: "joan naiz"
+    es: "я сходил(а)"
+  - eu: "ikusi dut"
+    es: "я увидел(а)"
+  - eu: "etorri naiz"
+    es: "я пришёл/пришла"
+  - eu: "gosaldu dut"
+    es: "я позавтракал(а)"
+  - eu: "esnatu naiz"
+    es: "я проснулся/проснулась"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:
@@ -109,7 +109,7 @@ exercises:
 
 ## Самый естественный вопрос
 
-> *— **Zer egin duzu gaur?*** — Что ты сегодня делал(а)?
+> *— **Zer egin duzu gaur?*** — Что ты сегодня сделал(а)?
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Я работал(а), а потом ходил(а) в кино.
 

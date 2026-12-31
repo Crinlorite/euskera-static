@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-kont-mc1
   type: multiple-choice
-  prompt: Cossí demanes era nòta?
+  prompt: 'Com demanes era nòta?'
   options:
   - 'Menua, mesedez'
   - 'Kontua, mesedez'
@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kobratuko al didazu?" vò díder…'
   options:
-  - Quant còste?
-  - Me còbres?
-  - As cambi?
-  - Ne vòs mès?
+  - 'Quant còste?'
+  - 'Me cobraràs?'
+  - 'As cambi?'
+  - 'Ne vòs mès?'
   answer: 1
   explanation: '*Kobratu* — cobrar; *al* — particula de qüestion; *didazu* — "(tu) me/a jo". Forma cortesa.'
 - id: ex-kont-fb1
@@ -44,38 +44,43 @@ exercises:
 - id: ex-kont-fc
   type: flashcards
   cards:
-  - eu: kontua
-    es: era nòta
-  - eu: Kontua, mesedez
-    es: Era nòta, se vos platz
-  - eu: Atera kontua, mesedez
-    es: Trè-me era nòta, se vos platz
-  - eu: Kobratuko al didazu?
-    es: Me cobraràs?
-  - eu: Zenbat da dena?
-    es: Quant ei tot?
-  - eu: Txartelaz ordain dezaket?
-    es: Pòdi pagar damb targeta?
-  - eu: dirua
-    es: sòs
-  - eu: txartela
-    es: targeta
-  - eu: kanbioa
-    es: cambi (tornada)
-  - eu: Ez daukat kanbiorik
-    es: Non è cambi
-  - eu: Tori!
-    es: Tè!
-  - eu: Eskerrik asko, oso goxo zegoen
-    es: Fòrça gràcies, ère fòrça bon
+  - eu: "kontua"
+    es: "era nòta"
+  - eu: "Kontua, mesedez"
+    es: "Era nòta, se vos platz"
+  - eu: "Atera kontua, mesedez"
+    es: "Trè-me era nòta, se vos platz"
+  - eu: "Kobratuko al didazu?"
+    es: "Me cobraràs?"
+  - eu: "Zenbat da dena?"
+    es: "Quant ei tot?"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "Pòdi pagar damb targeta?"
+  - eu: "dirua"
+    es: "sòs"
+  - eu: "txartela"
+    es: "targeta"
+  - eu: "kanbioa"
+    es: "cambi"
+  - eu: "Ez daukat kanbiorik"
+    es: "Non è cambi"
+  - eu: "Tori!"
+    es: "Tè!"
+  - eu: "Eskerrik asko, oso goxo zegoen"
+    es: "Fòrça gràcies, ère fòrça bon"
 - id: ex-kont-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quinze èuros damb vint centims' }
-  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagarè en efectiu' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Ací auetz eth cambi' }
-  - { eu: 'Zuri! Agur!', es: 'A tu! Adiu!' }
-  - { eu: 'Hurrengora arte!', es: 'Enquiara pròplèu!' }
+  - eu: "Hamabost euro eta hogei zentimo"
+    es: "Quinze èuros damb vint cèntims"
+  - eu: "Eskudirutan ordainduko dut"
+    es: "Pagarè en efectiu"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Ací auetz eth cambi"
+  - eu: "Zuri! Agur!"
+    es: "A tu! Adiu!"
+  - eu: "Hurrengora arte!"
+    es: "Enquiara pròplèu!"
 ---
 
 Era fin deth minjar a eth sòn petit guion: demanar era nòta, pagar e díder-se adiu.

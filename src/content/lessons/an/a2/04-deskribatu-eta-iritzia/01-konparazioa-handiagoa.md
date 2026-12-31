@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Lander Olatz baino altuagoa da" quiere decir…'
   options:
-  - Lander ye tan alto como Olatz
-  - Lander ye mas alto que Olatz
-  - Olatz ye mas alta que Lander
-  - Lander ye alto
+  - 'Lander ye tan alto como Olatz'
+  - 'Lander ye más alto que Olatz'
+  - 'Olatz ye más alta que Lander'
+  - 'Lander ye alto'
   answer: 1
-  explanation: 'Estructura de comparativo: *X baino + adchectivo + -agoa*. *Olatz baino altuagoa* = mas alto que Olatz.'
+  explanation: 'Estructura de comparativo: *X baino + adchectivo + -agoa*. *Olatz baino altuagoa* = más alto que Olatz.'
 - id: ex-a2-de1-mc2
   type: multiple-choice
   prompt: Cómo se forma o comparativo de "txikia"?
@@ -29,56 +29,56 @@ exercises:
   - txikiagoa
   - txikitxoa
   answer: 2
-  explanation: 'Adchectivo + -agoa: *txikia → txikiagoa* (mas chicot/a).'
+  explanation: 'Adchectivo + -agoa: *txikia → txikiagoa* (más chicot/a).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
-  prompt: "Ista casa ye mas gran que aquella = Etxe hau hura ___ handiagoa da."
+  prompt: 'Ista casa ye más gran que aquella = Etxe hau hura ___ handiagoa da.'
   answers: ["baino"]
-  explanation: "A particla *baino* va chusto **dezaga** d'o segundo termin d'a comparanza (o que en aragonés sigue a \"que\"): *hura baino handiagoa* = mas gran que aquella."
+  explanation: 'A particla *baino* va chusto **dezaga** d''o segundo termin d''a comparanza (o que en aragonés sigue a "que"): *hura baino handiagoa* = más gran que aquella.'
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
-  - eu: handiagoa
-    es: mas gran
-  - eu: txikiagoa
-    es: mas chicot/a
-  - eu: altuagoa
-    es: mas alto/a
-  - eu: baxuagoa
-    es: mas baixo/a
-  - eu: merkeagoa
-    es: mas barato/a
-  - eu: garestiagoa
-    es: mas caro/a
-  - eu: politagoa
-    es: mas poliu/da
-  - eu: azkarragoa
-    es: mas rapido/a
-  - eu: motelagoa
-    es: mas lento/a
-  - eu: hobea
-    es: millor
-  - eu: okerragoa
-    es: pior
-  - eu: gehiago
-    es: mas
-  - eu: gutxiago
-    es: menos
+  - eu: "handiagoa"
+    es: "más gran"
+  - eu: "txikiagoa"
+    es: "más chicot/a"
+  - eu: "altuagoa"
+    es: "más alto/a"
+  - eu: "baxuagoa"
+    es: "más baixo/a"
+  - eu: "merkeagoa"
+    es: "más barato/a"
+  - eu: "garestiagoa"
+    es: "más caro/a"
+  - eu: "politagoa"
+    es: "más poliu/da"
+  - eu: "azkarragoa"
+    es: "más rapido/a"
+  - eu: "motelagoa"
+    es: "más lento/a"
+  - eu: "hobea"
+    es: "millor"
+  - eu: "okerragoa"
+    es: "pior"
+  - eu: "gehiago"
+    es: "más"
+  - eu: "gutxiago"
+    es: "menos"
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: 'baino handiagoa'
-    es: 'mas gran que'
-  - eu: gehiago
-    es: mas (cantidat)
-  - eu: gutxiago
-    es: menos
-  - eu: hobea
-    es: millor
-  - eu: okerragoa
-    es: pior
-  - eu: azkarragoa
-    es: mas rapido
+  - eu: "baino handiagoa"
+    es: "más gran que"
+  - eu: "gehiago"
+    es: "más (cantidat)"
+  - eu: "gutxiago"
+    es: "menos"
+  - eu: "hobea"
+    es: "millor"
+  - eu: "okerragoa"
+    es: "pior"
+  - eu: "azkarragoa"
+    es: "más rapido"
 ---
 
 Comparar ye un d'os actos más cutianos d'o lenguache: *iste ye más gran que aquel*, *yo soi más baixo que tu*, *a tortilla ye millor que ahiere*. En basco a formula ye bien regular y, una vegada la dominas, ubre un pilón de frases nuevas.

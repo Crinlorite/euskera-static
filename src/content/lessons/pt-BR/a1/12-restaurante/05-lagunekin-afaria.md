@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — "às nove" (caso inesivo plural em horas).'
+  explanation: '*Bederatzietan* — "às nove" (caso inessivo plural em horas).'
 - id: ex-laf-fc
   type: flashcards
   cards:

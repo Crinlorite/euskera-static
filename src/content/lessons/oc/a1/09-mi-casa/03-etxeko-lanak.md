@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-03-mp
   type: match-pairs
   pairs:
-  - eu: garbitu
-    es: netear
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: recuélher
-  - eu: lisatu
-    es: lissar
-  - eu: erosketak egin
-    es: hèr es crompes
-  - eu: zaborra atera
-    es: trèir es escobilhes
+  - eu: "garbitu"
+    es: "netejar"
+  - eu: "prestatu"
+    es: "preparar"
+  - eu: "jaso"
+    es: "amassar"
+  - eu: "lisatu"
+    es: "lissar"
+  - eu: "erosketak egin"
+    es: "hèr es crompes"
+  - eu: "zaborra atera"
+    es: "trèir es escobilhes"
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "Com dides \"lauar es plats\"?"
@@ -34,17 +34,17 @@ exercises:
     - "ontziak garbitu"
     - "lurra eskobatu"
   answer: 2
-  explanation: "\"Ontziak garbitu\" (literaument \"netear es plats\") = lauar es plats. Tanben se ditz \"harrikoa egin\"."
+  explanation: '"Ontziak garbitu" (literaument "netejar es plats") = lauar es plats. Tanben se ditz "harrikoa egin".'
 - id: ex-09-03-mc2
   type: multiple-choice
   prompt: '"Ohea jantzi" ei...'
   options:
-  - hèr eth lheit
-  - deshèr eth lheit
-  - crompar un lheit
-  - lauar es linçòs
+  - 'hèr eth lhet'
+  - 'deshèr eth lhet'
+  - 'crompar un lhet'
+  - 'lauar es linçòs'
   answer: 0
-  explanation: '"Jantzi" signifique vestir/méter; "ohea jantzi" = méter/hèr eth lheit.'
+  explanation: '"Jantzi" signifique vestir/méter; "ohea jantzi" = méter/hèr eth lhet.'
 - id: ex-09-03-fb1
   type: fill-in-blank
   prompt: Jo netegi eth banh = Nik komuna ___.
@@ -56,24 +56,42 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-    - { eu: "etxeko lanak", es: "es trabalhs de casa" }
-    - { eu: "garbitu", es: "netear" }
-    - { eu: "prestatu", es: "preparar" }
-    - { eu: "jaso", es: "amassar" }
-    - { eu: "lisatu", es: "lissar" }
-    - { eu: "ohea jantzi", es: "hèr eth lheit" }
-    - { eu: "ontziak garbitu", es: "lauar es plats" }
-    - { eu: "harrikoa egin", es: "lauar es plats (expression)" }
-    - { eu: "arropa lisatu", es: "lissar era ròba" }
-    - { eu: "arropa zabaldu", es: "esténer era ròba" }
-    - { eu: "zaborra atera", es: "trèir es escobilhes" }
-    - { eu: "erosketak egin", es: "hèr es crompes" }
-    - { eu: "xurgagailua pasatu", es: "passar er aspirador" }
-    - { eu: "bazkaria prestatu", es: "preparar eth dinar" }
-    - { eu: "txakurra paseatu", es: "passejar eth can" }
-    - { eu: "Nork egiten du?", es: "Qui ac hè?" }
-    - { eu: "egunero", es: "cada dia" }
-    - { eu: "astean behin", es: "un còp per setmana" }
+  - eu: "etxeko lanak"
+    es: "es trabalhs de casa"
+  - eu: "garbitu"
+    es: "netejar"
+  - eu: "prestatu"
+    es: "preparar"
+  - eu: "jaso"
+    es: "amassar"
+  - eu: "lisatu"
+    es: "lissar"
+  - eu: "ohea jantzi"
+    es: "hèr eth lhet"
+  - eu: "ontziak garbitu"
+    es: "lauar es plats"
+  - eu: "harrikoa egin"
+    es: "lauar es plats (expression)"
+  - eu: "arropa lisatu"
+    es: "lissar era ròba"
+  - eu: "arropa zabaldu"
+    es: "esténer era ròba"
+  - eu: "zaborra atera"
+    es: "trèir es escobilhes"
+  - eu: "erosketak egin"
+    es: "hèr es crompes"
+  - eu: "xurgagailua pasatu"
+    es: "passar er aspirador"
+  - eu: "bazkaria prestatu"
+    es: "preparar eth dinar"
+  - eu: "txakurra paseatu"
+    es: "passejar eth can"
+  - eu: "Nork egiten du?"
+    es: "Qui ac hè?"
+  - eu: "egunero"
+    es: "cada dia"
+  - eu: "astean behin"
+    es: "un còp per setmana"
 ---
 
 En aguesta leçon aprenes es vèrbs basics entà parlar des **etxeko lanak** (trabalhs de casa). En basc, es vèrbs se sòlen dar en forma de **participi** (`-tu`, `-i`, `-n`, `-o`…), qu'ei era forma "de diccionari": *garbitu*, *prestatu*, *jaso*…

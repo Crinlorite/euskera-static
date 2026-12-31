@@ -22,7 +22,7 @@ exercises:
   explanation: '*Prestatuko dut* = المستقبل (prestatu + -ko). البارح فالليل غادي تكون *prestatu nuen*؛ دابا بالضبط، *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
-  prompt: شنو هي الوثيقة اللي خاصاك باش تسافر للخارج؟
+  prompt: 'شنو هي الوثيقة اللي خاصك باش تسافر للخارج؟'
   options:
   - Errolda-agiria
   - Pasaportea
@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: أدوات الترتيب اللي كتعرف (*lehenengo, gero, azkenik*) + المستقبل = البرنامج المثالي. الأخرين كيخلطو أزمنة ماممكنينش (atzo/bihar مع الزمن الغالط).
+  explanation: 'أدوات الترتيب اللي كتعرف (*lehenengo, gero, azkenik*) + المستقبل = البرنامج المثالي. الأخرين كيخلطو أزمنة ما ممكنينش (atzo/bihar مع الزمن الغالط).'
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: غادي ندخل المايو فالفاليزا = bainujantzia maletan ___ dut.
@@ -50,7 +50,7 @@ exercises:
   explanation: '*Sartu* (دخّل) + -ko = sartuko. العكس ديالو: *atera* (خرّج) → aterako.'
 - id: ex-a2-bi4-fb2
   type: fill-in-blank
-  prompt: عندي النية نزور تلاتة د المتاحف = hiru museo bisitatzeko ___ dut.
+  prompt: 'عندي النية نزور تلاتة ديال المتاحف = hiru museo bisitatzeko ___ dut.'
   answers:
   - asmoa
   - intentzioa
@@ -60,34 +60,34 @@ exercises:
 - id: ex-a2-bi4-fc
   type: flashcards
   cards:
-  - eu: maleta
-    es: الفاليزا
-  - eu: motxila
-    es: الصاك ديال الضهر
-  - eu: pasaportea
-    es: الباسبور
-  - eu: agiriak
-    es: الوثائق
-  - eu: bainujantzia
-    es: المايو
-  - eu: eguzkitako krema
-    es: كريمة الشمس
-  - eu: kargagailua
-    es: الشارجور
-  - eu: asegurua
-    es: التأمين
-  - eu: prestatu
-    es: وجّد
-  - eu: sartu
-    es: دخّل
-  - eu: ahaztu
-    es: نسى
-  - eu: bidaia-plana
-    es: برنامج السفر
-  - eu: helmuga
-    es: البلاصة اللي غادي ليها
-  - eu: aurrekontua
-    es: الميزانية
+  - eu: "maleta"
+    es: "الفاليزا"
+  - eu: "motxila"
+    es: "الصاك ديال الظهر"
+  - eu: "pasaportea"
+    es: "الباسبور"
+  - eu: "agiriak"
+    es: "الوثائق"
+  - eu: "bainujantzia"
+    es: "المايو"
+  - eu: "eguzkitako krema"
+    es: "كريمة الشمس"
+  - eu: "kargagailua"
+    es: "الشارجور"
+  - eu: "asegurua"
+    es: "التأمين"
+  - eu: "prestatu"
+    es: "وجّد"
+  - eu: "sartu"
+    es: "دخّل"
+  - eu: "ahaztu"
+    es: "نسى"
+  - eu: "bidaia-plana"
+    es: "برنامج السفر"
+  - eu: "helmuga"
+    es: "البلاصة اللي غادي ليها"
+  - eu: "aurrekontua"
+    es: "الميزانية"
 - id: ex-a2-bi4-mp
   type: match-pairs
   pairs:

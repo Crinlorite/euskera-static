@@ -16,10 +16,10 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: '"Naiz" ye la forma d''"izan" (ser/estar) pa "yo".'
+  explanation: '"Naiz" ye a forma d''"izan" (ser/estar) pa "yo".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Quiers dir "Soi Maialen". ¿Cómo lo dices?
+  prompt: 'Quiers decir "Soi Maialen". ¿Cómo lo dices?'
   options:
   - Ni Maialen naiz
   - Ni Maialen da

@@ -84,18 +84,18 @@ exercises:
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: среща, час
-  - eu: bilera
-    es: събрание
-  - eu: libre
-    es: свободен
-  - eu: lanpetuta
-    es: зает
-  - eu: geratu
-    es: уговарям среща
-  - eu: geratuko gara
-    es: ще се видим
+  - eu: "hitzordua"
+    es: "среща, час"
+  - eu: "bilera"
+    es: "събрание"
+  - eu: "libre"
+    es: "свободен/свободна"
+  - eu: "lanpetuta"
+    es: "зает/заета"
+  - eu: "geratu"
+    es: "уговарям среща"
+  - eu: "geratuko gara"
+    es: "ще се видим"
 ---
 
 Един жив график е пълен със срещи и ангажименти. Този урок те учи да говориш за тях: да имаш час, да се уговориш с някого, да кажеш дали имаш време.

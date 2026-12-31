@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kiloa zortzi eurotan dago" quier dicir…'
   options:
-  - El quilu cuesta ocho euros
-  - El quilu ta escosu
-  - Pesa ocho quilos
-  - Tengo ocho euros
+  - 'El quilo cuesta ocho euros'
+  - 'El quilo ta escosu'
+  - 'Pesa ocho quilos'
+  - 'Tengo ocho euros'
   answer: 0
   explanation: '"X eurotan dago" — "ta a X euros" (preciu activu na tienda).'
 - id: ex-prec-fb1
@@ -41,38 +41,38 @@ exercises:
   explanation: '*Zenbat da?* ye la fórmula curtia y mui frecuente pa "¿cuánto ye?" a la fin de la compra.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: "\"El quilu ta a 5 euros\" = Kiloa bost ___ dago."
+  prompt: '"El quilo ta a 5 euros" = Kiloa bost ___ dago.'
   answers: ["eurotan", "euroan"]
   explanation: "Pa precios \"a X euros\" úsase l'inesivu: *eurotan* o *euroan*. Les dos formes valen."
 - id: ex-prec-fc
   type: flashcards
   cards:
-  - eu: Zenbat balio du?
-    es: ¿Cuánto val?
-  - eu: Zenbat da?
-    es: ¿Cuánto ye? (al pagar)
-  - eu: Zenbatean dago kiloa?
-    es: ¿A cuánto ta'l quilu?
-  - eu: Kiloa hamar eurotan dago
-    es: El quilu ta a 10 euros
-  - eu: 'Hiru euro balio du'
-    es: 'Val tres euros'
-  - eu: garestia
-    es: caru
-  - eu: merkea
-    es: baratu
-  - eu: Garestia da
-    es: Ye caro
-  - eu: Merkea da
-    es: Ye barato
-  - eu: txartela
-    es: tarxeta
-  - eu: Txartelaz ordain dezaket?
-    es: ¿Puedo pagar con tarxeta?
-  - eu: dirua
-    es: dineru
-  - eu: kanbioa
-    es: cambiu (vuelta)
+  - eu: "Zenbat balio du?"
+    es: "¿Cuánto val?"
+  - eu: "Zenbat da?"
+    es: "¿Cuánto ye? (al pagar)"
+  - eu: "Zenbatean dago kiloa?"
+    es: "¿A cuánto ta'l quilo?"
+  - eu: "Kiloa hamar eurotan dago"
+    es: "El quilo ta a 10 euros"
+  - eu: "Hiru euro balio du"
+    es: "Val tres euros"
+  - eu: "garestia"
+    es: "caru"
+  - eu: "merkea"
+    es: "baratu"
+  - eu: "Garestia da"
+    es: "Ye caro"
+  - eu: "Merkea da"
+    es: "Ye barato"
+  - eu: "txartela"
+    es: "tarxeta"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "¿Puedo pagar con tarxeta?"
+  - eu: "dirua"
+    es: "dineru"
+  - eu: "kanbioa"
+    es: "cambiu (vuelta)"
 - id: ex-prec-mp
   type: match-pairs
   pairs:

@@ -15,22 +15,22 @@ exercises:
   type: multiple-choice
   prompt: '"Lan-elkarrizketa" signifique…'
   options:
-  - Conferéncia
-  - Entrevista de trabalh
-  - Trucada telefonica
-  - Cita medica
+  - 'Conferéncia'
+  - 'Entrevista de trabalh'
+  - 'Aperada telefonica'
+  - 'Cita medica'
   answer: 1
   explanation: '*Elkarrizketa* = entrevista. *Lan-elkarrizketa* = entrevista de trabalh.'
 - id: ex-a2-bz2-mc2
   type: multiple-choice
   prompt: '"Soldata" signifique…'
   options:
-  - Trabalh
-  - Salari
-  - Cap
-  - Emplegat
+  - 'Trabalh'
+  - 'Sòu'
+  - 'Cap'
+  - 'Emplegat'
   answer: 1
-  explanation: '*Soldata* = sòlde. *Lansari* ei un sinonim formau.'
+  explanation: '*Soldata* = sòu. *Lansari* ei un sinonim formau.'
 - id: ex-a2-bz2-fb1
   type: fill-in-blank
   prompt: Trabalh a mieja jornada = ___ erdiko lana daukat.
@@ -42,38 +42,55 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-    - { eu: "lana", es: "eth trabalh" }
-    - { eu: "lanbidea", es: "eth mestièr / era profession" }
-    - { eu: "soldata / lansaria", es: "sòlde" }
-    - { eu: "lanaldia", es: "jornada laborau" }
-    - { eu: "lanaldi osoa", es: "jornada completa" }
-    - { eu: "lanaldi erdia", es: "mieja jornada" }
-    - { eu: "lankidea", es: "companh/a de trabalh" }
-    - { eu: "nagusia", es: "eth cap / era cap" }
-    - { eu: "langilea", es: "trabalhador/a" }
-    - { eu: "enpresa", es: "empresa" }
-    - { eu: "kontratua", es: "contracte" }
-    - { eu: "oporrak", es: "vacances" }
-    - { eu: "lan-elkarrizketa", es: "entrevista de trabalh" }
-    - { eu: "curriculuma", es: "CV" }
-    - { eu: "esperientzia", es: "experiéncia" }
-    - { eu: "lanpostua", es: "lòc de trabalh" }
-    - { eu: "lanbide elkargoa", es: "collègi professionau" }
+  - eu: "lana"
+    es: "eth trabalh"
+  - eu: "lanbidea"
+    es: "eth mestièr / era profession"
+  - eu: "soldata / lansaria"
+    es: "sòu"
+  - eu: "lanaldia"
+    es: "jornada laborau"
+  - eu: "lanaldi osoa"
+    es: "jornada complèta"
+  - eu: "lanaldi erdia"
+    es: "mieja jornada"
+  - eu: "lankidea"
+    es: "companh/companha de trabalh"
+  - eu: "nagusia"
+    es: "eth cap / era cap"
+  - eu: "langilea"
+    es: "trabalhador/a"
+  - eu: "enpresa"
+    es: "empresa"
+  - eu: "kontratua"
+    es: "contracte"
+  - eu: "oporrak"
+    es: "vacances"
+  - eu: "lan-elkarrizketa"
+    es: "entrevista de trabalh"
+  - eu: "curriculuma"
+    es: "CV"
+  - eu: "esperientzia"
+    es: "experiéncia"
+  - eu: "lanpostua"
+    es: "lòc de trabalh"
+  - eu: "lanbide elkargoa"
+    es: "collègi professionau"
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
-  - eu: irakasle
-    es: professor/a
-  - eu: erizain
-    es: infermèr/a
-  - eu: sukaldari
-    es: codinèr/a
-  - eu: kazetari
-    es: periodista
-  - eu: mekanikari
-    es: mecanic/a
-  - eu: arkitekto
-    es: arquitècte/a
+  - eu: "irakasle"
+    es: "professor/a"
+  - eu: "erizain"
+    es: "infermèr/a"
+  - eu: "sukaldari"
+    es: "codinèr/a"
+  - eu: "kazetari"
+    es: "jornalista"
+  - eu: "mekanikari"
+    es: "mecanic/a"
+  - eu: "arkitekto"
+    es: "arquitècte/a"
 ---
 
 A2 te daurís eth mon deth **trabalh** ath delà de "sò estudiant / sò professor". Ara entres a parlar de:

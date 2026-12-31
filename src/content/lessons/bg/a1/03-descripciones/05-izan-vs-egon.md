@@ -54,26 +54,26 @@ exercises:
 - id: ex-ive-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: Какъв си? (качество)
-  - eu: Nola zaude?
-    es: Как си? (състояние)
-  - eu: alaia naiz
-    es: весела съм (винаги)
-  - eu: pozik nago
-    es: доволна съм (сега)
-  - eu: lasaia da
-    es: спокоен е (характер)
-  - eu: lasai dago
-    es: спокоен е (в този момент)
-  - eu: urduria naiz
-    es: нервна съм (характер)
-  - eu: urduri nago
-    es: нервна съм (сега)
-  - eu: gaztea da
-    es: млад е
-  - eu: nekatuta dago
-    es: уморен е
+  - eu: "Nolakoa zara?"
+    es: "Какъв/каква си? (качество)"
+  - eu: "Nola zaude?"
+    es: "Как си? (състояние)"
+  - eu: "alaia naiz"
+    es: "весела съм (винаги)"
+  - eu: "pozik nago"
+    es: "доволна съм (сега)"
+  - eu: "lasaia da"
+    es: "спокоен е (характер)"
+  - eu: "lasai dago"
+    es: "спокоен е (в този момент)"
+  - eu: "urduria naiz"
+    es: "нервна съм (характер)"
+  - eu: "urduri nago"
+    es: "нервна съм (сега)"
+  - eu: "gaztea da"
+    es: "млад е"
+  - eu: "nekatuta dago"
+    es: "уморен е"
 - id: ex-ive-mp
   type: match-pairs
   pairs:

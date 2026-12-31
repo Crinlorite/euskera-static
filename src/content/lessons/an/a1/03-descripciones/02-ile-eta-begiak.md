@@ -21,7 +21,7 @@ exercises:
   - ile horia
   - ile kizkurra
   answer: 0
-  explanation: '*beltz* = negro; con articlo *beltza*. O substantivo "ile" (pelo) va antes.'
+  explanation: '*beltz* = negro; con articlo *beltza*. O substantivo "ile" (pelo) va antis.'
 - id: ex-ileg-mc2
   type: multiple-choice
   prompt: Quiers decir "Tiengo os uellos azuls". ¿Cuál ye a forma correcta?

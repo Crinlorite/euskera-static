@@ -33,13 +33,13 @@ exercises:
   explanation: '*Zuten* = "그들이 그것을" (단수), 과거형. *Zituzten*은 복수형입니다.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: 나는 티켓들을 샀다 = Sarrerak erosi ___ .
+  prompt: '나는 티켓들을 샀다 (어제) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 목적어가 복수(sarrerak)이므로, 조동사도 복수형인 *nituen*을 씁니다.
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: "란데르는 빨간 차를 가지고 있었다 = Landerrek auto gorri bat ___ ."
+  prompt: 'Lander는 빨간 차를 가지고 있었다 = Landerrek auto gorri bat ___ .'
   answers: ["zeukan", "zuen"]
   explanation: "*Eduki*의 통합 과거형, 3인칭 단수는 *zeukan*입니다. *zuen*(*ukan*에서)도 맞습니다."
 - id: ex-a2-ir2-fc

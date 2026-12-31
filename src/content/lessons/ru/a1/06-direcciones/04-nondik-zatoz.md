@@ -5,7 +5,7 @@ code: 04-nondik-zatoz
 unit: 06-direcciones
 level: a1
 order: 4
-title: Откуда ты? — падеж NONDIK
+title: 'Откуда ты идёшь? — падеж NONDIK'
 estimatedMinutes: 12
 covers:
 - nondik-ablative

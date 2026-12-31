@@ -25,15 +25,15 @@ exercises:
   type: multiple-choice
   prompt: Qué significa "neurri txikiagoa daukat"?
   options:
-  - Tiengo una mida mas gran
-  - Tiengo una talla mas chicota
-  - Necesito una talla
-  - Soi mas chicot
+  - 'Tiengo una mida más gran'
+  - 'Tiengo una talla más chicota'
+  - 'Necesito una talla'
+  - 'Soi más chicot'
   answer: 1
-  explanation: '*Neurri* = talla / mida. *Neurri txikiagoa* = una talla mas chicota.'
+  explanation: '*Neurri* = talla / mida. *Neurri txikiagoa* = una talla más chicota.'
 - id: ex-a2-bz1-fb1
   type: fill-in-blank
-  prompt: Necesito una talla mas gran = ___ handiagoa behar dut.
+  prompt: 'Necesito una talla más gran = ___ handiagoa behar dut.'
   answers:
   - Neurri
   - Tamaina
@@ -66,18 +66,18 @@ exercises:
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
-  - eu: alkandora
-    es: camisa
-  - eu: galtzak
-    es: pantalons
-  - eu: soineko
-    es: vestiu
-  - eu: jertsea
-    es: jersey
-  - eu: zapatak
-    es: zapatos
-  - eu: beroki
-    es: abrigo
+  - eu: "alkandora"
+    es: "camisa"
+  - eu: "galtzak"
+    es: "pantalons"
+  - eu: "soineko"
+    es: "vestiu"
+  - eu: "jertsea"
+    es: "cherset"
+  - eu: "zapatak"
+    es: "zapatos"
+  - eu: "beroki"
+    es: "abrigo"
 ---
 
 En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechistros más concretos: **tallas, prebador, complementos**, y a la **vivienda como espacio social** (loguero, propietario, barrio, chardín).

@@ -21,7 +21,7 @@ exercises:
   - Vindré a casa
   - Estic a casa
   answer: 1
-  explanation: '"Joan" + "naiz" sense -tzen marca el passat recent: "he anat". El destí porta -ra: *etxera* (a casa).'
+  explanation: '"Joan" + "naiz" sense -tzen marca el passat recent: "he anat". La destinació porta -ra: *etxera* (a casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Per què "joan" fa servir l'auxiliar naiz i no dut?

@@ -46,7 +46,7 @@ exercises:
   explanation: Ihr = zuek; die Verbform ist „zarete“.
 - id: ex-04-pp-mc2
   type: multiple-choice
-  prompt: "Wie sagst du „Ich bin kein Student“?"
+  prompt: 'Wie sagst du „Ich bin kein/e Student/in“?'
   options:
     - "Ni ikaslea naiz"
     - "Ni ez naiz ikaslea"
@@ -95,15 +95,15 @@ Im Zweifelsfall **verwende `zu`** – das funktioniert immer.
 
 Um zu verneinen, stellt man **ez** vor das Verb:
 
-- *Ni ez naiz Egoitz.* — Ich bin nicht Egoitz.
-- *Hau ez da nire kalea.* — Das ist nicht meine Straße.
-- *Gu ez gara ikasleak.* — Wir sind keine Studenten.
+- *Ni ez naiz Egoitz.* – Ich bin nicht Egoitz.
+- *Hau ez da nire kalea.* – Das ist nicht meine Straße.
+- *Gu ez gara ikasleak.* – Wir sind keine Studenten.
 
 ## Vollständiges Muster
 
-- **Ni** ikaslea **naiz**. — Ich bin Student/in.
-- **Zu** irakaslea **zara**. — Du bist Lehrer/in.
-- **Hura** medikua **da**. — Er/Sie ist Arzt/Ärztin.
-- **Gu** lagunak **gara**. — Wir sind Freunde.
-- **Zuek** anaiak **zarete**. — Ihr seid Brüder.
-- **Haiek** umeak **dira**. — Sie sind Kinder.
+- **Ni** ikaslea **naiz**. – Ich bin Student/in.
+- **Zu** irakaslea **zara**. – Du bist Lehrer/in.
+- **Hura** medikua **da**. – Er/Sie ist Arzt/Ärztin.
+- **Gu** lagunak **gara**. – Wir sind Freunde.
+- **Zuek** anaiak **zarete**. – Ihr seid Brüder.
+- **Haiek** umeak **dira**. – Sie sind Kinder.

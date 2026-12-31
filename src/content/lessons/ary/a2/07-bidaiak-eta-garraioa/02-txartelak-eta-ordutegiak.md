@@ -19,25 +19,25 @@ exercises:
   - 'Joaneko bi txartel'
   - 'Bihar goizeko txartel bat'
   answer: 1
-  explanation: '*Joan-etorria* = ذهاب وإياب (حرفياً "مشي-جي"). *Joaneko txartela* غادي تكون غير ذهاب.'
+  explanation: '*Joan-etorria* = ذهاب وإياب (حرفيا "مشي-جي"). *Joaneko txartela* غادي تكون غير ذهاب.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" كيسول…'
   options:
-  - فوقاش كيخرج التران لبيلباو
-  - شحال كتاخد الطريق لبيلباو
-  - بشحال البيّي لبيلباو
-  - من أنهي رصيف كيخرج التران لبيلباو
+  - 'فوقاش كيخرج التران لبلباو'
+  - 'شحال كتاخد الطريق لبلباو'
+  - 'بشحال البيّي لبلباو'
+  - 'من أنهي رصيف كيخرج التران لبلباو'
   answer: 2
   explanation: '*Zenbat balio du?* = بشحال؟ — نفس السؤال ديال الثمن اللي كنتي كتستعمل فالتقضية، دابا فالگيشي.'
 - id: ex-a2-bi2-mc3
   type: multiple-choice
   prompt: '"Trena nasatik aterako da" — شنو هي "nasa"؟'
   options:
-  - الگيشي
-  - السكة
-  - الباليزة
-  - الرصيف
+  - 'الگيشي'
+  - 'السكة'
+  - 'الفاليزا'
+  - 'الرصيف'
   answer: 3
   explanation: '*Nasa* = الرصيف (القاي). الإعلانات ديال Euskotren و Renfe كتعاودها طول النهار: *2. nasatik aterako da* (غادي يخرج من الرصيف 2).'
 - id: ex-a2-bi2-fb1

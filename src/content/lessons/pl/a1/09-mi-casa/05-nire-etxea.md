@@ -42,18 +42,18 @@ exercises:
 - id: ex-09-05-mp
   type: match-pairs
   pairs:
-  - eu: argitsua
-    es: jasny
-  - eu: handia
-    es: duży
-  - eu: txikia
-    es: mały
-  - eu: lasaia
-    es: cichy
-  - eu: berria
-    es: nowy
-  - eu: zaharra
-    es: stary
+  - eu: "argitsua"
+    es: "jasny"
+  - eu: "handia"
+    es: "duży"
+  - eu: "txikia"
+    es: "mały"
+  - eu: "lasaia"
+    es: "spokojny"
+  - eu: "berria"
+    es: "nowy"
+  - eu: "zaharra"
+    es: "stary"
 - id: ex-09-05-fc
   type: flashcards
   cards:

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "لقول \"تعال\" لشخص (zu) في لغة الباسك، أي صيغة تستخدم؟"
+  prompt: 'لقول "تعال" لشخص (zu) في اللغة الباسكية، أي صيغة تستخدم؟'
   options:
     - "Etorri zara"
     - "Etortzen zara"
@@ -72,18 +72,18 @@ exercises:
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
-  - eu: Zatoz hona
-    es: تعال إلى هنا
-  - eu: Hartu hau
-    es: خذ هذا
-  - eu: Eseri hemen
-    es: اجلس هنا
-  - eu: Esadazu egia
-    es: قل لي الحقيقة
-  - eu: Itxoin pixka bat
-    es: انتظر قليلاً
-  - eu: Errepikatu mesedez
-    es: كرر من فضلك
+  - eu: "Zatoz hona"
+    es: "تعال إلى هنا"
+  - eu: "Hartu hau"
+    es: "خذ هذا"
+  - eu: "Eseri hemen"
+    es: "اجلس هنا"
+  - eu: "Esadazu egia"
+    es: "قل لي الحقيقة"
+  - eu: "Itxoin pixka bat"
+    es: "انتظر قليلًا"
+  - eu: "Errepikatu mesedez"
+    es: "كرر من فضلك"
 ---
 
 تُستخدم **صيغة الأمر** (*agintera*) لإعطاء التعليمات وتقديم الطلبات والنصائح. في اللغة الباسكية، الأمر **أبسط بكثير مما يبدو**: فالصيغة الأكثر استخدامًا تتطابق دائمًا تقريبًا مع صيغة **partizipioa** للفعل.

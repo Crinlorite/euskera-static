@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-01-mp
   type: match-pairs
   pairs:
-  - eu: sukaldea
-    es: cuisine
-  - eu: logela
-    es: chambre
-  - eu: komuna
-    es: salle de bains
-  - eu: egongela
-    es: salon
-  - eu: sarrera
-    es: entrée
-  - eu: korridorea
-    es: couloir
+  - eu: "sukaldea"
+    es: "cuisine"
+  - eu: "logela"
+    es: "chambre"
+  - eu: "komuna"
+    es: "salle de bain"
+  - eu: "egongela"
+    es: "salon"
+  - eu: "sarrera"
+    es: "entrée"
+  - eu: "korridorea"
+    es: "couloir"
 - id: ex-09-01-mc1
   type: multiple-choice
   prompt: Tu veux prendre une douche. Dans quelle pièce vas-tu ?

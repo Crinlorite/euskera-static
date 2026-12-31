@@ -121,7 +121,7 @@ Expresii pentru a te scuza când nu poți:
 
 ## 2. Efectuarea rezervării
 
-> — *Egun on! "Kutixi" jatetxea al da?*
+> — *Egun on! „Kutixi” jatetxea al da?*
 >
 > — *Bai, esan.*
 >

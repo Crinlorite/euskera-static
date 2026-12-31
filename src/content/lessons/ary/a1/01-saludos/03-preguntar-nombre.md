@@ -19,7 +19,7 @@ exercises:
   - 'Zer moduz zaude?'
   - 'Zenbat urte dituzu?'
   answer: 0
-  explanation: '"Zein" معناها "شمن واحد"؛ "izena" معناها "السمية"؛ حرفياً "شنو هي سميتك؟".'
+  explanation: '"Zein" معناها "شمن واحد"؛ "izena" معناها "السمية"؛ حرفيا "شنو هي سميتك؟".'
 - id: ex-03-pn-fb1
   type: fill-in-blank
   prompt: Nire izena Maialen ___.

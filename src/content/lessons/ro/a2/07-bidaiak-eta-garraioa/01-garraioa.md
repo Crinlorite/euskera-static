@@ -46,34 +46,34 @@ exercises:
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:
-  - eu: trena
-    es: trenul
-  - eu: autobusa
-    es: autobuzul
-  - eu: hegazkina
-    es: avionul
-  - eu: itsasontzia
-    es: vaporul / barca
-  - eu: bizikleta
-    es: bicicleta
-  - eu: oinez
-    es: pe jos
-  - eu: geltokia
-    es: gara / stația
-  - eu: aireportua
-    es: aeroportul
-  - eu: portua
-    es: portul
-  - eu: bidaiaria
-    es: călătorul / pasagerul
-  - eu: gidaria
-    es: șoferul / conductorul
-  - eu: trena hartu
-    es: a lua trenul
-  - eu: trena galdu
-    es: a pierde trenul
-  - eu: norabidea
-    es: direcția / cursul
+  - eu: "trena"
+    es: "trenul"
+  - eu: "autobusa"
+    es: "autobuzul"
+  - eu: "hegazkina"
+    es: "avionul"
+  - eu: "itsasontzia"
+    es: "vaporul / barca"
+  - eu: "bizikleta"
+    es: "bicicleta"
+  - eu: "oinez"
+    es: "pe jos"
+  - eu: "geltokia"
+    es: "gara / stația"
+  - eu: "aireportua"
+    es: "aeroportul"
+  - eu: "portua"
+    es: "portul"
+  - eu: "bidaiaria"
+    es: "călătorul / pasagerul"
+  - eu: "gidaria"
+    es: "șoferul / conducătorul"
+  - eu: "trena hartu"
+    es: "a lua trenul"
+  - eu: "trena galdu"
+    es: "a pierde trenul"
+  - eu: "norabidea"
+    es: "direcția / cursul"
 - id: ex-a2-bi1-mp
   type: match-pairs
   pairs:

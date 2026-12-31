@@ -34,7 +34,7 @@ exercises:
   explanation: "La escena, la descripción y los vezos van n'imperfeutu. Les aiciones puntuales que faen avanzar la historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Fai un mes fui a Donosti = Duela hilabete Donostiara joan ___ .
+  prompt: 'Fai un mes fui a Donostia = Duela hilabete Donostiara joan ___ .'
   answers:
   - nintzen
   explanation: 'Fechu puntual del pasáu: *partizipioa + nintzen*.'

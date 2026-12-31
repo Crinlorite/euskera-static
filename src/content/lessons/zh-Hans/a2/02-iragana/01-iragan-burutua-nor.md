@@ -20,7 +20,7 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* 是 *izan* 对应“我”的过去时形式，意思是“我曾是 / 我曾在”。'
+  explanation: '*Nintzen* 是 *izan* 对应“我”的过去时形式，意思是“我曾是”。'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" 的意思是……'
@@ -30,7 +30,7 @@ exercises:
   - 昨天我在毕尔巴鄂
   - 我（最近）去过毕尔巴鄂
   answer: 2
-  explanation: Atzo = 昨天。Egon nintzen = 我曾在。完成过去时：表示一个具体且已经结束的事件。
+  explanation: 'Atzo = 昨天。Egon nintzen = 我待过。完成过去时：表示一个具体且已经结束的事件。'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
   prompt: 两年前我们是邻居 = Duela bi urte bizilagunak ___ .
@@ -43,53 +43,53 @@ exercises:
   answers:
   - ginen
   - gara
-  explanation: '*Egon ginen* = 我们曾在。'
+  explanation: '*Egon ginen* = 我们待过。'
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
-  - eu: nintzen
-    es: 我曾是/我曾在
-  - eu: zinen
-    es: 你曾是/你曾在
-  - eu: zen
-    es: 他/她曾是/他/她曾在
-  - eu: ginen
-    es: 我们曾是/我们曾在
-  - eu: zineten
-    es: 你们曾是/你们曾在
-  - eu: ziren
-    es: 他们曾是/他们曾在
-  - eu: nengoen
-    es: 我当时在 (综合形式, egon)
-  - eu: zegoen
-    es: 他/她当时在 (综合形式)
-  - eu: zeuden
-    es: 他们当时在 (综合形式)
-  - eu: atzo
-    es: 昨天
-  - eu: bart
-    es: 昨晚
-  - eu: joan den astean
-    es: 上周
-  - eu: duela bi urte
-    es: 两年前
-  - eu: orduan
-    es: 那时
+  - eu: "nintzen"
+    es: "我曾是"
+  - eu: "zinen"
+    es: "你曾是"
+  - eu: "zen"
+    es: "他/她曾是"
+  - eu: "ginen"
+    es: "我们曾是"
+  - eu: "zineten"
+    es: "你们曾是"
+  - eu: "ziren"
+    es: "他们曾是"
+  - eu: "nengoen"
+    es: "我当时在 (综合形式, egon)"
+  - eu: "zegoen"
+    es: "他/她当时在 (综合形式)"
+  - eu: "zeuden"
+    es: "他们当时在 (综合形式)"
+  - eu: "atzo"
+    es: "昨天"
+  - eu: "bart"
+    es: "昨晚"
+  - eu: "joan den astean"
+    es: "上周"
+  - eu: "duela bi urte"
+    es: "两年前"
+  - eu: "orduan"
+    es: "那时"
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: 昨天我在家
-  - eu: Joan den astean Donostian
-    es: 上周在圣塞瓦斯蒂安
-  - eu: Ikasleak ginen
-    es: 我们曾是学生
-  - eu: Bart pozik nengoen
-    es: 昨晚我很高兴
-  - eu: Zergatik zineten han?
-    es: 你们为什么当时在那里？
-  - eu: Duela urtebete
-    es: 一年前
+  - eu: "Atzo etxean nintzen"
+    es: "昨天我在家"
+  - eu: "Joan den astean Donostian"
+    es: "上周在多诺斯蒂亚"
+  - eu: "Ikasleak ginen"
+    es: "我们曾是学生"
+  - eu: "Bart pozik nengoen"
+    es: "昨晚我很高兴"
+  - eu: "Zergatik zineten han?"
+    es: "你们为什么当时在那里？"
+  - eu: "Duela urtebete"
+    es: "一年前"
 ---
 
 你已经在A1级别学过**最近过去时** (*joan naiz*, *jan dut*)。在A2级别，你将迈出决定性的一步：学习**完成过去时** (*iragan burutua*)。它相当于中文里的“曾是/曾在/做了/说了”等，用于叙述已经结束、遥远或久远的事情。

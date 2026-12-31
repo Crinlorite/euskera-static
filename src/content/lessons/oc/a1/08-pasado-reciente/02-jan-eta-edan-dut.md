@@ -16,15 +16,15 @@ exercises:
   type: multiple-choice
   prompt: '"Egunkaria irakurri dut" vò díder…'
   options:
-  - Ligi eth jornau cada dia
-  - È legit eth jornau
-  - Vau a léger eth jornau
-  - Eth jornau lieg
+  - 'Liegi eth jornau cada dia'
+  - 'È liejut eth jornau'
+  - 'Vau a liéger eth jornau'
+  - 'Eth jornau ei en tot liéger'
   answer: 1
-  explanation: '"Irakurri" (léger) + "dut" (jo + objècte) = "è legit". Sense eth -tzen marque eth passat recent.'
+  explanation: '"Irakurri" (liéger) + "dut" (jo + objècte) = "è liejut". Sense eth -tzen marque eth passat recent.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "Quin diries \"Mikel a esdejoat en casa\"?"
+  prompt: 'Com diries "Mikel a esdejoat en casa"?'
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
@@ -47,57 +47,57 @@ exercises:
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
-  - eu: jan dut
-    es: è minjat
-  - eu: edan dut
-    es: è begut
-  - eu: ikusi dut
-    es: è vist
-  - eu: irakurri dut
-    es: è legit
-  - eu: erosi dut
-    es: è crompat
-  - eu: egin dut
-    es: è hèt
-  - eu: hartu dut
-    es: è prenut / è agafat
-  - eu: ikasi dut
-    es: è aprenut / è estudiat
+  - eu: "jan dut"
+    es: "è minjat"
+  - eu: "edan dut"
+    es: "è begut"
+  - eu: "ikusi dut"
+    es: "è vist"
+  - eu: "irakurri dut"
+    es: "è liejut"
+  - eu: "erosi dut"
+    es: "è crompat"
+  - eu: "egin dut"
+    es: "è hèt"
+  - eu: "hartu dut"
+    es: "è pres / è gahat"
+  - eu: "ikasi dut"
+    es: "è aprenut / è estudiat"
 - id: ex-02-jed-fc
   type: flashcards
   cards:
-  - eu: jan dut
-    es: è manjat
-  - eu: edan dut
-    es: è begut
-  - eu: ikusi dut
-    es: è vist
-  - eu: irakurri dut
-    es: è legit
-  - eu: erosi dut
-    es: è crompat
-  - eu: egin dut
-    es: è hèit
-  - eu: ekarri dut
-    es: è portat
-  - eu: eraman dut
-    es: è emportat
-  - eu: hartu dut
-    es: è pres / agafat
-  - eu: eskatu dut
-    es: è demanat
-  - eu: ikasi dut
-    es: è aprés
-  - eu: gosaldu dut
-    es: è esdejoat
-  - eu: bazkaldu dut
-    es: è dinat
-  - eu: afaldu dut
-    es: è sopat
-  - eu: lan egin dut
-    es: è trabalhat
-  - eu: lo egin dut
-    es: è dromit
+  - eu: "jan dut"
+    es: "è minjat"
+  - eu: "edan dut"
+    es: "è begut"
+  - eu: "ikusi dut"
+    es: "è vist"
+  - eu: "irakurri dut"
+    es: "è liejut"
+  - eu: "erosi dut"
+    es: "è crompat"
+  - eu: "egin dut"
+    es: "è hèt"
+  - eu: "ekarri dut"
+    es: "è portat"
+  - eu: "eraman dut"
+    es: "è emportat"
+  - eu: "hartu dut"
+    es: "è pres / gahat"
+  - eu: "eskatu dut"
+    es: "è demanat"
+  - eu: "ikasi dut"
+    es: "è aprenut"
+  - eu: "gosaldu dut"
+    es: "è esdejoat"
+  - eu: "bazkaldu dut"
+    es: "è dinat"
+  - eu: "afaldu dut"
+    es: "è sopat"
+  - eu: "lan egin dut"
+    es: "è trabalhat"
+  - eu: "lo egin dut"
+    es: "è dromit"
 ---
 
 Es **vèrbs transitius** son aqueri que pòrten un objècte: quauquarrés minge *quauquarren*, ve *quauquarren*, lieg *quauquarren*. En basc, aguesti vèrbs empleguen er auxiliar **ukan** (dut, duzu, du…). En passat recent, era formula ei:

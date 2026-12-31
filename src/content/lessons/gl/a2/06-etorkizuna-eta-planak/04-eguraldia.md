@@ -58,38 +58,38 @@ exercises:
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
-  - eu: eguraldia
-    es: o tempo (meteorolóxico)
-  - eu: eguzkia
-    es: o sol
-  - eu: euria
-    es: a chuvia
-  - eu: elurra
-    es: a neve
-  - eu: haizea
-    es: o vento
-  - eu: lainoa
-    es: a néboa
-  - eu: hodeiak
-    es: as nubes
-  - eu: hodeitsu
-    es: anubrado
-  - eu: eguzkitsu
-    es: solleiro
-  - eu: euritsu
-    es: chuvioso
-  - eu: beroa
-    es: a calor
-  - eu: hotza
-    es: o frío
-  - eu: tenperatura
-    es: a temperatura
-  - eu: graduak
-    es: os graos
-  - eu: iragarpena
-    es: a previsión / o prognóstico
-  - eu: zaparrada
-    es: o chaparrón
+  - eu: "eguraldia"
+    es: "o tempo (meteorolóxico)"
+  - eu: "eguzkia"
+    es: "o sol"
+  - eu: "euria"
+    es: "a chuvia"
+  - eu: "elurra"
+    es: "a neve"
+  - eu: "haizea"
+    es: "o vento"
+  - eu: "lainoa"
+    es: "a néboa"
+  - eu: "hodeiak"
+    es: "as nubes"
+  - eu: "hodeitsu"
+    es: "anubrado"
+  - eu: "eguzkitsu"
+    es: "solleiro"
+  - eu: "euritsu"
+    es: "chuvioso"
+  - eu: "beroa"
+    es: "a calor"
+  - eu: "hotza"
+    es: "o frío"
+  - eu: "tenperatura"
+    es: "a temperatura"
+  - eu: "graduak"
+    es: "os graos"
+  - eu: "iragarpena"
+    es: "a previsión / o prognóstico"
+  - eu: "zaparrada"
+    es: "o ballón"
 - id: ex-a2-et4-mp
   type: match-pairs
   pairs:

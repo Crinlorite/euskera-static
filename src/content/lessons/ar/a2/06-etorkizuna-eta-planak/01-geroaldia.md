@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bihar Bilbora joango naiz" تعني...'
   options:
-  - أمس ذهبت إلى بلباو
-  - غداً سأذهب إلى بلباو
-  - عادةً ما أذهب إلى بلباو
-  - أنا ذاهب إلى بلباو الآن
+  - 'أمس ذهبت إلى بلباو'
+  - 'غدًا سأذهب إلى بلباو'
+  - 'عادةً ما أذهب إلى بلباو'
+  - 'أنا ذاهب إلى بلباو الآن'
   answer: 1
   explanation: '*Joango naiz* = سأذهب. يُصاغ المستقبل باستخدام partizipioa + *-go* (joan → joango) والفعل المساعد في صيغة الحاضر.'
 - id: ex-a2-et1-mc2
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "صيغ partizipioa المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (صيغة *Eginen*، صيغة نافارا وإيبارالدي، صحيحة أيضًا في batua؛ وفي هذا المساق نتدرّب على *egingo*، الأكثر انتشارًا.)"
+  explanation: 'صيغ partizipioa المنتهية بـ *-n* تأخذ اللاحقة *-go*: egin → e**gingo**، joan → joa**ngo**، esan → esa**ngo**. (صيغة *Eginen*، صيغة نافارا و Iparralde، صحيحة أيضًا في batua؛ وفي هذا المساق نتدرّب على *egingo*، الأكثر انتشارًا.)'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'أكمل: "Datorren urtean 30 urte ___ ditut."'
@@ -43,13 +43,13 @@ exercises:
   explanation: '*Izango ditut* = سيكون لدي (سأبلغها). *Izan* → *izango* هي صيغة المستقبل للفعل الذي يعني "يكون/يملك".'
 - id: ex-a2-et1-fb1
   type: fill-in-blank
-  prompt: سأشتري خبزاً = ogia ___ dut. (erosi)
+  prompt: 'سأشتري خبزًا = ogia ___ dut. (erosi)'
   answers:
   - erosiko
   explanation: 'صيغة partizipioa المنتهية بـ *-i* → *-iko*: erosi → eros**iko**. الدليل بين القوسين يعطيك الفعل في صيغة partizipioa.'
 - id: ex-a2-et1-fb2
   type: fill-in-blank
-  prompt: غداً سأكون في المنزل = bihar etxean ___ naiz. (egon)
+  prompt: 'غدًا سأكون في المنزل = bihar etxean ___ naiz. (egon)'
   answers:
   - egongo
   - egonen

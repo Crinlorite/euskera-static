@@ -49,22 +49,22 @@ exercises:
 - id: ex-05-nz-fc
   type: flashcards
   cards:
-  - eu: Nongoa zara?
-    es: Di dove sei?
-  - eu: Bilbokoa naiz
-    es: Sono di Bilbao
-  - eu: Iruñekoa naiz
-    es: Sono di Pamplona
-  - eu: Espainiakoa naiz
-    es: Sono della Spagna
-  - eu: Non bizi zara?
-    es: Dove vivi?
-  - eu: Bilbon bizi naiz
-    es: Vivo a Bilbao
-  - eu: Donostian bizi naiz
-    es: Vivo a Donostia
-  - eu: Madrilen bizi naiz
-    es: Vivo a Madrid
+  - eu: "Nongoa zara?"
+    es: "Di dove sei?"
+  - eu: "Bilbokoa naiz"
+    es: "Sono di Bilbao"
+  - eu: "Iruñekoa naiz"
+    es: "Sono di Pamplona"
+  - eu: "Espainiakoa naiz"
+    es: "Sono spagnolo/a"
+  - eu: "Non bizi zara?"
+    es: "Dove vivi?"
+  - eu: "Bilbon bizi naiz"
+    es: "Vivo a Bilbao"
+  - eu: "Donostian bizi naiz"
+    es: "Vivo a Donostia"
+  - eu: "Madrilen bizi naiz"
+    es: "Vivo a Madrid"
 - id: ex-05-nz-mp
   type: match-pairs
   pairs:

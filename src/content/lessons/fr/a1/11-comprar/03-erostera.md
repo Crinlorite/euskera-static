@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-erostera-mc1
   type: multiple-choice
-  prompt: Que dites-vous pour demander quelque chose poliment dans un magasin ?
+  prompt: 'Que dis-tu pour demander quelque chose poliment dans un magasin ?'
   options:
   - 'Ez dut ezer nahi, eskerrik asko'
   - 'Jarriko al didazu ogi bat, mesedez?'

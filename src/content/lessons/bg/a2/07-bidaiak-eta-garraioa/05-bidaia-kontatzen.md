@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = спах в самолета (минало). Останалите: бъдеще, навик и мнение в сегашно време.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Изпуснахме влака на връщане = itzulerako trena galdu ___.
+  prompt: 'Изпуснахме влака на връщане (вчера) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK в минало време, ние: **genuen**. Класическата случка от всяко уважаващо себе си пътуване.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Прекарахме много добре = oso ondo pasatu ___.
+  prompt: 'Прекарахме много добре (вчера) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = прекарвам добре. В минало време, ние: oso ondo pasatu **genuen**. Изречението, което обобщава всяко хубаво пътуване.'

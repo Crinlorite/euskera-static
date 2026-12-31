@@ -5,7 +5,7 @@ code: 04-iritzia-eta-konpletiboak
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 4
-title: Iritzia eta konpletiboak — التعبير على الرأي والجمل التكميلية ب -ela
+title: 'Iritzia eta konpletiboak — التعبير على الرأي والجمل التكميلية بـ -ela'
 estimatedMinutes: 13
 covers:
 - a2-opinion

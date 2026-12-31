@@ -54,26 +54,26 @@ exercises:
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
-  - eu: ez erre
-    es: non fumes
-  - eu: ez edan alkoholik
-    es: non bebas alcol
-  - eu: ez gehiegi jan
-    es: non comas demasiado
-  - eu: ez geratu ohean
-    es: non quedes na cama
-  - eu: ez hartu hotzik
-    es: non collas frío
-  - eu: hobe duzu...
-    es: é mellor que ti...
-  - eu: komeni zaizu
-    es: convénche
-  - eu: aholkua ematea
-    es: dar un consello
-  - eu: garrantzitsua da
-    es: é importante
-  - eu: saiatu
-    es: tentar
+  - eu: "ez erre"
+    es: "non fumes"
+  - eu: "ez edan alkoholik"
+    es: "non bebas alcol"
+  - eu: "ez gehiegi jan"
+    es: "non comas demasiado"
+  - eu: "ez geratu ohean"
+    es: "non quedes na cama"
+  - eu: "ez hartu hotzik"
+    es: "non collas frío"
+  - eu: "hobe duzu..."
+    es: "é mellor que ti..."
+  - eu: "komeni zaizu"
+    es: "convenche"
+  - eu: "aholkua ematea"
+    es: "dar un consello"
+  - eu: "garrantzitsua da"
+    es: "é importante"
+  - eu: "saiatu"
+    es: "tentar"
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:

@@ -5,14 +5,14 @@ code: 05-baldintza-intro
 unit: 03-aditzak-sakontzen
 level: a2
 order: 5
-title: Baldintza — Einführung in den Konditional
+title: Baldintza – Einführung in den Konditional
 estimatedMinutes: 14
 covers:
 - a2-baldintza-intro
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\" hier bedeutet \"banaiz\"..."
+  prompt: '„Aberatsa banaiz, etxe bat erosiko dut“ hier bedeutet „banaiz“...'
   options:
     - "Ich bin (irgendwo / in einem Zustand)"
     - "Ich bin"
@@ -22,7 +22,7 @@ exercises:
   explanation: "Das Präfix *ba-* vor dem Verb führt im richtigen Kontext eine Bedingung ein: *banaiz* = „wenn ich bin“. Die andere Verwendung von *ba-* (als bekräftigende Bejahung „ja, ich bin“) kommt in anderen Kontexten vor."
 - id: ex-a2-ad5-mc2
   type: multiple-choice
-  prompt: '"Diru asko banu, etxe bat erosiko nuke" bedeutet...'
+  prompt: '„Diru asko banu, etxe bat erosiko nuke“ bedeutet...'
   options:
   - Ich habe viel Geld, ich kaufe ein Haus
   - Ich werde viel Geld haben, ich werde ein Haus kaufen
@@ -90,7 +90,7 @@ Der **Konditional** (*baldintza*) im Baskischen hat mehrere Formen. Auf A2-Nivea
 
 Diese Lektion ist eine **Einführung**: Es genügt, wenn du die Formen erkennst und einfache Sätze bilden kannst. Die Stufe B1 vertieft dieses Thema.
 
-## Typ 1: Reale Bedingung — *ba-* + Präsens
+## Typ 1: Reale Bedingung – *ba-* + Präsens
 
 Für Hypothesen über die **wahrscheinliche Zukunft** oder die Gegenwart verwendet das Baskische das Präfix **ba-** am Hilfsverb im Präsens.
 
@@ -117,7 +117,7 @@ Für Hypothesen über die **wahrscheinliche Zukunft** oder die Gegenwart verwend
 
 > **Achtung!** *Ba-* hat auch eine bejahende Funktion: *bai, badator* = „ja, er/sie/es kommt“. Der Kontext entscheidet über die Bedeutung: Wenn der Satz einen zweiten Teil hat („...dann...“), ist es ein Konditionalsatz.
 
-## Typ 2: Irreale Bedingung — *banintz / banu*
+## Typ 2: Irreale Bedingung – *banintz / banu*
 
 Für irreale oder sehr unwahrscheinliche Hypothesen („wenn ich wäre...“, „wenn ich hätte...“) verwendet das Baskische spezielle Formen:
 
@@ -172,13 +172,13 @@ Das deutsche „kaufen **würde** / gehen würde / wäre“ wird mit **-ko/-go**
 
 > **baldintza + ondorioa**
 
-> *Diru asko **banu**, etxe bat **erosiko nuke**.* — Wenn ich viel Geld hätte, würde ich ein Haus kaufen.
+> *Diru asko **banu**, etxe bat **erosiko nuke**.* – Wenn ich viel Geld hätte, würde ich ein Haus kaufen.
 >
-> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* — Wenn ich in einem neuen Land leben würde, würde ich eine andere Sprache lernen.
+> *Lurralde berri batean **bizi banintz**, beste hizkuntza bat **ikasiko nuke**.* – Wenn ich in einem neuen Land leben würde, würde ich eine andere Sprache lernen.
 >
-> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* — Wenn Anboto hier wäre, wären wir ruhiger.
+> *Anboto hemen **balitz**, lasaiago **egongo ginateke**.* – Wenn Anboto hier wäre, wären wir ruhiger.
 >
-> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* — Wenn sie reich wären, würden sie die ganze Welt bereisen.
+> *Aberatsak **balira**, mundu osoa **bisitatuko lukete**.* – Wenn sie reich wären, würden sie die ganze Welt bereisen.
 
 ## Vergleich der beiden Typen
 
@@ -189,8 +189,8 @@ Das deutsche „kaufen **würde** / gehen würde / wäre“ wird mit **-ko/-go**
 
 ## Gegenüberstellende Beispiele
 
-- **Real:** *Astia **baduzu**, lagunduko **dizut**.* — Wenn du Zeit hast, werde ich dir helfen.
-- **Irreal:** *Astia **bazenu**, lagunduko **zenidake**.* — Wenn du Zeit hättest, würdest du mir helfen.
+- **Real:** *Astia **baduzu**, lagunduko **dizut**.* – Wenn du Zeit hast, werde ich dir helfen.
+- **Irreal:** *Astia **bazenu**, lagunduko **zenidake**.* – Wenn du Zeit hättest, würdest du mir helfen.
 
 ## Sehr nützliche Redewendungen
 

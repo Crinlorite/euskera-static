@@ -15,22 +15,22 @@ exercises:
 - id: ex-aatz-mp
   type: match-pairs
   pairs:
-  - eu: aurrean
-    es: devant
-  - eu: atzean
-    es: dezaga
-  - eu: ondoan
-    es: a o canto
-  - eu: gainean
-    es: encima
-  - eu: azpian
-    es: debaixo
-  - eu: artean
-    es: entre
-  - eu: ezkerrean
-    es: a la cucha
-  - eu: eskuinean
-    es: a la dreita
+  - eu: "aurrean"
+    es: "debán"
+  - eu: "atzean"
+    es: "dezaga"
+  - eu: "ondoan"
+    es: "a o canto"
+  - eu: "gainean"
+    es: "encima"
+  - eu: "azpian"
+    es: "debaixo"
+  - eu: "artean"
+    es: "entre"
+  - eu: "ezkerrean"
+    es: "a la cucha"
+  - eu: "eskuinean"
+    es: "a la dreita"
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '"O gato ye debaixo d''a mesa" — a parola correcta ye:'

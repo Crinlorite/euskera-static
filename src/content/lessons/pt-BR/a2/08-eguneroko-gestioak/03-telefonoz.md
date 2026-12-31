@@ -44,7 +44,7 @@ exercises:
   - telefonoz deituko
   - dei egingo
   - hots egingo
-  explanation: '*Deitu* + -ko = deituko. Atenção ao NOR-NORI-NORK: deituko **dizut** (ligarei para você — a ti).'
+  explanation: '*Deitu* + -ko = deituko. Atenção ao NOR-NORI-NORK: deituko **dizut** (ligarei para você).'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:

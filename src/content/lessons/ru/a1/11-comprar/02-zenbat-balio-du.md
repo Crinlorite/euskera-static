@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "«Килограмм по 5 евро» = Kiloa bost ___ dago."
   answers: ["eurotan", "euroan"]
-  explanation: "Для цен в формате «по X евро» используется инессив: *eurotan* или *euroan*. Обе формы правильны."
+  explanation: 'Для цен в формате «по X евро» используется местный падеж: *eurotan* или *euroan*. Обе формы правильны.'
 - id: ex-prec-fc
   type: flashcards
   cards:

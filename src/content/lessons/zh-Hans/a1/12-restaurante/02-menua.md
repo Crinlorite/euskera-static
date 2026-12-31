@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen platera" 的意思是……'
   options:
-  - 甜点
-  - 第一道菜
-  - 第二道菜
-  - 饮料
+  - '甜点'
+  - '头盘'
+  - '主菜'
+  - '饮料'
   answer: 1
   explanation: '*Lehen platera* — 头盘。*Lehen* 的意思是“第一”。'
 - id: ex-menu-mc2
@@ -44,7 +44,7 @@ exercises:
   answers:
   - arraina
   - arrainkia
-  explanation: '*Arraina* — 鱼。*Bigarrenerako* — “作为第二道菜”。'
+  explanation: '*Arraina* — 鱼。*Bigarrenerako* — “作为主菜”。'
 - id: ex-menu-fc
   type: flashcards
   cards:
@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: 第一道菜
-  - eu: bigarren platera
-    es: 第二道菜
-  - eu: postrea
-    es: 甜点
-  - eu: edaria
-    es: 饮料
-  - eu: eguneko menua
-    es: 每日套餐
-  - eu: karta
-    es: 菜单
+  - eu: "lehen platera"
+    es: "头盘"
+  - eu: "bigarren platera"
+    es: "主菜"
+  - eu: "postrea"
+    es: "甜点"
+  - eu: "edaria"
+    es: "饮料"
+  - eu: "eguneko menua"
+    es: "每日套餐"
+  - eu: "karta"
+    es: "菜单"
 ---
 
 能看懂菜单会为你打开新世界的大门。在大多数 *jatetxeak*，你会看到经典的三段式结构：头盘、主菜和甜点。

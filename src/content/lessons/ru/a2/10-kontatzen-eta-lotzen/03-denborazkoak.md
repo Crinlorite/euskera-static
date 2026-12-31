@@ -19,7 +19,7 @@ exercises:
   - Я позвоню тебе, когда приду домой
   - Пока я шёл домой, позвонил ты
   answer: 1
-  explanation: 'Прошедшее время + **-nean** = "когда…": iritsi nintzen + -ean → iritsi nintzen**ean** (когда я пришёл).'
+  explanation: 'Прошедшее время + **-nean** = «когда…»: iritsi nintzen + -ean → iritsi nintzen**ean** (когда я пришёл/пришла).'
 - id: ex-a2-ko3-mc2
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — когда сиеста?'
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Ondoren* (или *eta gero*) после причастия = после: bazkaldu ondoren = после обеда. Противоположное значение: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Выберите правильную фразу для "перед выходом из дома выключи свет":'
+  prompt: 'Выберите правильную фразу для «перед выходом из дома выключи свет»:'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
   - Etxetik atera aurretik, itzali argiak
   - Argiak itzali eta gero atera zinen
   answer: 2
-  explanation: '*Atera aurretik* = перед выходом. В первом варианте говорится "после", а в остальных изменены время или смысл.'
+  explanation: '*Atera aurretik* = перед выходом. В первом варианте говорится «после», а в остальных изменены время или смысл.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
   prompt: Когда идёт дождь, я читаю дома = euria egiten ___, etxean irakurtzen dut.
@@ -59,30 +59,30 @@ exercises:
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
-  - eu: iristen naizenean
-    es: когда я прихожу / приду
-  - eu: iritsi nintzenean
-    es: когда я пришёл
-  - eu: euria egiten duenean
-    es: когда идёт дождь
-  - eu: txikia nintzenean
-    es: когда я был(а) маленьким(ой)
-  - eu: bazkaldu aurretik
-    es: до обеда
-  - eu: bazkaldu ondoren
-    es: после обеда
-  - eu: lanera joan baino lehen
-    es: перед тем как идти на работу
-  - eu: afaldu eta gero
-    es: после ужина
-  - eu: bitartean
-    es: тем временем
-  - eu: lo egiten duen bitartean
-    es: пока он/она спит
-  - eu: ordurako
-    es: к тому времени
-  - eu: harrezkero
-    es: с тех пор
+  - eu: "iristen naizenean"
+    es: "когда я прихожу / приду"
+  - eu: "iritsi nintzenean"
+    es: "когда я пришёл/пришла"
+  - eu: "euria egiten duenean"
+    es: "когда идёт дождь"
+  - eu: "txikia nintzenean"
+    es: "когда я был маленьким / была маленькой"
+  - eu: "bazkaldu aurretik"
+    es: "до обеда"
+  - eu: "bazkaldu ondoren"
+    es: "после обеда"
+  - eu: "lanera joan baino lehen"
+    es: "перед тем как идти на работу"
+  - eu: "afaldu eta gero"
+    es: "после ужина"
+  - eu: "bitartean"
+    es: "тем временем"
+  - eu: "lo egiten duen bitartean"
+    es: "пока он/она спит"
+  - eu: "ordurako"
+    es: "к тому времени"
+  - eu: "harrezkero"
+    es: "с тех пор"
 - id: ex-a2-ko3-mp
   type: match-pairs
   pairs:

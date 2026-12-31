@@ -15,20 +15,20 @@ exercises:
 - id: ex-no-mp
   type: match-pairs
   pairs:
-  - eu: jo ezkerrera
-    es: xira á esquerda
-  - eu: jo eskuinera
-    es: xira á dereita
-  - eu: segi aurrera
-    es: segue recto / cara adiante
-  - eu: zeharkatu
-    es: cruza
-  - eu: igo eskailerak
-    es: sobe as escaleiras
-  - eu: jaitsi aldapa
-    es: baixa a costa
-  - eu: egin atzera
-    es: volve atrás
+  - eu: "jo ezkerrera"
+    es: "xira á esquerda"
+  - eu: "jo eskuinera"
+    es: "xira á dereita"
+  - eu: "segi aurrera"
+    es: "segue recto / cara a adiante"
+  - eu: "zeharkatu"
+    es: "cruza"
+  - eu: "igo eskailerak"
+    es: "sobe as escaleiras"
+  - eu: "jaitsi aldapa"
+    es: "baixa a costa"
+  - eu: "egin atzera"
+    es: "volve atrás"
 - id: ex-no-mc1
   type: multiple-choice
   prompt: Como dirías "xira á esquerda no semáforo"?

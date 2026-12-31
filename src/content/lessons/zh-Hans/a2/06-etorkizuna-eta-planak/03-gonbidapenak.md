@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = 我觉得很好。其他的选项是拒绝或推迟：我不能去 / 改天 / 我一点也不喜欢。'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"我们为什么不去爬山呢？"（提议计划）= …'
+  prompt: '"我们为什么不去爬山呢？"（提议计划）= ……'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?

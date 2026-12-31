@@ -5,24 +5,24 @@ code: 03-denborazkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 3
-title: Denborazkoak — wenn, bevor und nachdem
+title: Denborazkoak – wenn, bevor und nachdem
 estimatedMinutes: 14
 covers:
 - a2-time-clauses
 exercises:
 - id: ex-a2-ko3-mc1
   type: multiple-choice
-  prompt: '"*Etxera iritsi nintzenean, deitu nizun*" bedeutet …'
+  prompt: '„*Etxera iritsi nintzenean, deitu nizun*“ bedeutet …'
   options:
   - Bevor ich nach Hause kam, habe ich dich angerufen
   - Als ich nach Hause kam, habe ich dich angerufen
   - Ich werde dich anrufen, wenn ich nach Hause komme
   - Während ich ankam, hast du angerufen
   answer: 1
-  explanation: 'Vergangenheit + **-nean** = "als …": *iritsi nintzen* + *-ean* → *iritsi nintzen**ean*** (als ich ankam).'
+  explanation: 'Vergangenheit + **-nean** = „als …“: *iritsi nintzen* + *-ean* → *iritsi nintzen**ean*** (als ich ankam).'
 - id: ex-a2-ko3-mc2
   type: multiple-choice
-  prompt: '"*Bazkaldu ondoren, siesta*" — wann ist die Siesta?'
+  prompt: '„*Bazkaldu ondoren, siesta*“ – wann ist die Siesta?'
   options:
   - Vor dem Essen
   - Während des Essens
@@ -108,38 +108,38 @@ Es wird an das **-n** angehängt, das du gestern bei den *zehar-galderak* gelern
 
 | Direkt | Mit „wenn/als“ |
 |---|---|
-| *iristen naiz* | *iristen naiz**enean*** — wenn ich ankomme |
-| *iritsi nintzen* | *iritsi nintzen**ean*** — als ich ankam |
-| *euria egiten du* | *euria egiten du**enean*** — wenn es regnet |
-| *txikia nintzen* | *txikia nintzen**ean*** — als ich klein war |
+| *iristen naiz* | *iristen naiz**enean*** – wenn ich ankomme |
+| *iritsi nintzen* | *iritsi nintzen**ean*** – als ich ankam |
+| *euria egiten du* | *euria egiten du**enean*** – wenn es regnet |
+| *txikia nintzen* | *txikia nintzen**ean*** – als ich klein war |
 
-> *Etxera **iristen naizenean**, kafe bat hartzen dut.* — Wenn ich nach Hause komme, trinke ich einen Kaffee.
+> *Etxera **iristen naizenean**, kafe bat hartzen dut.* – Wenn ich nach Hause komme, trinke ich einen Kaffee.
 >
-> ***Txikia nintzenean**, herrian bizi ginen.* — Als ich klein war, lebten wir im Dorf.
+> ***Txikia nintzenean**, herrian bizi ginen.* – Als ich klein war, lebten wir im Dorf.
 >
-> *Deitu **duzunean**, bileran nengoen.* — Als du angerufen hast, war ich in einer Besprechung.
+> *Deitu **duzunean**, bileran nengoen.* – Als du angerufen hast, war ich in einer Besprechung.
 
 ## Baustein 2: AURRETIK / BAINO LEHEN (bevor)
 
 **Partizip + aurretik** (oder *baino lehen*, gleichbedeutend):
 
-> *Lanera joan **aurretik**, kirola egiten dut.* — Bevor ich zur Arbeit gehe, mache ich Sport.
+> *Lanera joan **aurretik**, kirola egiten dut.* – Bevor ich zur Arbeit gehe, mache ich Sport.
 >
-> *Atera **baino lehen**, leihoak itxi.* — Bevor du gehst, schließ die Fenster.
+> *Atera **baino lehen**, leihoak itxi.* – Bevor du gehst, schließ die Fenster.
 
 ## Baustein 3: ONDOREN / ETA GERO (nach)
 
 **Partizip + ondoren** (oder *eta gero*):
 
-> *Bazkaldu **ondoren**, siesta txiki bat.* — Nach dem Mittagessen ein kleines Nickerchen.
+> *Bazkaldu **ondoren**, siesta txiki bat.* – Nach dem Mittagessen ein kleines Nickerchen.
 >
-> *Lana bukatu **eta gero**, poteo bat?* — Nach der Arbeit einen *poteo*?
+> *Lana bukatu **eta gero**, poteo bat?* – Nach der Arbeit einen *poteo*?
 
 ## Der Bonus: BITARTEAN (während)
 
-> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* — Während das Kind schläft, trinken die Großeltern Kaffee.
+> *Umeak **lo egiten duen bitartean**, aitona-amonek kafea hartzen dute.* – Während das Kind schläft, trinken die Großeltern Kaffee.
 >
-> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* — Während du dich fertig machst, hole ich schon mal das Auto.
+> *Zu prestatzen zaren **bitartean**, ni autoa ateratzen ari naiz.* – Während du dich fertig machst, hole ich schon mal das Auto.
 
 ## Die Routine, jetzt mit Verbindungen
 
@@ -149,7 +149,7 @@ Es wird an das **-n** angehängt, das du gestern bei den *zehar-galderak* gelern
 
 > *— **Noiz deituko dizut**? Lanean zaudenean ezin duzu hartu, ezta?*
 >
-> *— Ez. Deitu **lana bukatzen dudanean** — seien **ondoren**.*
+> *— Ez. Deitu **lana bukatzen dudanean** – seien **ondoren**.*
 >
 > *— Ados. Eta **afaldu aurretik** ala **ondoren** geratuko gara?*
 >

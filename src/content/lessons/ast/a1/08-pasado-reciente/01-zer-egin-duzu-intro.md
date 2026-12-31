@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: ¿Qué tienes fecho güei? — el pasáu recién
+title: '¿Qué fixisti güei? — el pasáu recién'
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: «Zer egin duzu gaur?» significa…
   options:
-  - ¿Qué faes tolos díes?
-  - ¿Qué tienes fecho güei?
-  - ¿Qué vas facer mañana?
-  - ¿Qué hora ye?
+  - '¿Qué faes tolos díes?'
+  - '¿Qué fixisti güei?'
+  - '¿Qué vas facer mañana?'
+  - '¿Qué hora ye?'
   answer: 1
-  explanation: «Egin» ye'l participiu de «facer»; «duzu» ye la forma d'ukan pa «tú». Xunto = «tienes fecho».
+  explanation: '«Egin» ye''l participiu de «facer»; «duzu» ye la forma d''ukan pa «tu». Xunto = «fixisti».'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'Compara: «egunero gosaltzen dut» vs «gaur gosaldu dut». ¿Cuál ye la diferencia?'
@@ -34,45 +34,45 @@ exercises:
   explanation: 'Esa ye la clave: el participiu + auxiliar ensin *-tzen* ye pasáu recién. Con *-tzen* ye habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Tengo comío = jan ___ (auxiliar pa «yo + oxetu»).
+  prompt: 'Comí (güei) = jan ___ (auxiliar pa «yo + oxetu»).'
   answers:
   - dut
-  explanation: '«Jan» (comer) ye transitivu: lleva *ukan*. «Yo» → *dut*. Resultáu: *jan dut* (tengo comío).'
+  explanation: '«Jan» (comer) ye transitivu: lleva *ukan*. «Yo» → *dut*. Resultáu: *jan dut* (comí).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Tengo dío = joan ___ (auxiliar pa «yo» ensin oxetu).
+  prompt: 'Fui (güei) = joan ___ (auxiliar pa «yo» ensin oxetu).'
   answers:
   - naiz
-  explanation: '«Joan» (dir) ye intransitivu: lleva *izan*. «Yo» → *naiz*. Resultáu: *joan naiz* (tengo dío).'
+  explanation: '«Joan» (dir) ye intransitivu: lleva *izan*. «Yo» → *naiz*. Resultáu: *joan naiz* (fui).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: ¿Qué tienes fecho güei?
-  - eu: Zer egin du Mikelek?
-    es: ¿Qué tien fecho Mikel?
-  - eu: Zer egin duzue gaur?
-    es: ¿Qué tenéis fecho güei?
-  - eu: gaur
-    es: güei
-  - eu: gaur goizean
-    es: güei pela mañana
-  - eu: gaur arratsaldean
-    es: güei pela tarde
-  - eu: partizipioa
-    es: 'participiu (forma del verbu: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: tengo comío
-  - eu: joan naiz
-    es: tengo dío
-  - eu: ikusi dut
-    es: tengo visto
-  - eu: etorri naiz
-    es: tengo venío
-  - eu: gosaldu dut
-    es: tengo almorzao
-  - eu: esnatu naiz
-    es: esperté
+  - eu: "Zer egin duzu gaur?"
+    es: "¿Qué fixisti güei?"
+  - eu: "Zer egin du Mikelek?"
+    es: "¿Qué fixo Mikel?"
+  - eu: "Zer egin duzue gaur?"
+    es: "¿Qué fixistis güei?"
+  - eu: "gaur"
+    es: "güei"
+  - eu: "gaur goizean"
+    es: "güei pela mañana"
+  - eu: "gaur arratsaldean"
+    es: "güei pela tarde"
+  - eu: "partizipioa"
+    es: "participiu (forma del verbu: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "comí"
+  - eu: "joan naiz"
+    es: "fui"
+  - eu: "ikusi dut"
+    es: "vi"
+  - eu: "etorri naiz"
+    es: "vini"
+  - eu: "gosaldu dut"
+    es: "almorcé"
+  - eu: "esnatu naiz"
+    es: "esperté"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

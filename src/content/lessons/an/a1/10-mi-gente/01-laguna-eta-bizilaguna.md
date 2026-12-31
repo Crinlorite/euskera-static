@@ -13,20 +13,26 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "amigo/a" }
-    - { eu: "bizilaguna", es: "vecino/a" }
-    - { eu: "ikaskidea", es: "companyero/a de clase" }
-    - { eu: "lankidea", es: "companyero/a de treballo" }
-    - { eu: "ezaguna", es: "conoixiu/a" }
-    - { eu: "kuadrilla", es: "cuadrilla / grupo d'amigos" }
+  - eu: "laguna"
+    es: "amigo/a"
+  - eu: "bizilaguna"
+    es: "vecín/vecina"
+  - eu: "ikaskidea"
+    es: "companyero/a de clase"
+  - eu: "lankidea"
+    es: "companyero/a de treballo"
+  - eu: "ezaguna"
+    es: "conoixiu/a"
+  - eu: "kuadrilla"
+    es: "cuadrilla / grupo d'amigos"
 - id: ex-10-01-mc1
   type: multiple-choice
-  prompt: Qui ye o tuyo "bizilaguna"?
+  prompt: 'Quí ye o tuyo "bizilaguna"?'
   options:
-  - O tuyo chirmán
-  - O tuyo chefe
-  - O tuyo vecino
-  - O tuyo profesor
+  - 'O tuyo chirmán'
+  - 'O tuyo chefe'
+  - 'O tuyo vecín'
+  - 'O tuyo profesor'
   answer: 2
   explanation: '"Bizi" (vivir) + "laguna" (companyero/a) = "companyero/a de vivienda" → vecín/vecina (d''o tuyo portal u barrio).'
 - id: ex-10-01-mc2

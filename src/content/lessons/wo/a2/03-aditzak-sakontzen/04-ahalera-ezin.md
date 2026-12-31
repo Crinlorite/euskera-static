@@ -30,7 +30,7 @@ exercises:
     - "Duma dem"
     - "Demuma woon"
   answer: 1
-  explanation: "*Ezin* + jëf ju taxaw + jëf = mënut. Jëf ju taxaw ji mooy bu jëf bi: *joan* ànd na ak *naiz* → *Ezin naiz joan* = mënuma dem."
+  explanation: '*Ezin* + jëf ju taxaw + jëf = mënut. Jëf ju taxaw bi mooy bu jëf bi: *joan* ànd na ak *naiz* → *Ezin naiz joan* = mënuma dem.'
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "Mën naa def lii = Hau egin ___ ."

@@ -64,12 +64,18 @@ exercises:
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-    - { eu: "San Joan", es: "23 czerwca: ogniska" }
-    - { eu: "Olentzero", es: "24 grudnia: węglarz" }
-    - { eu: "Korrika", es: "bieg na rzecz języka baskijskiego" }
-    - { eu: "Aste Nagusia", es: "Wielki Tydzień w Bilbao" }
-    - { eu: "Aratusteak", es: "karnawał" }
-    - { eu: "Santa Agata", es: "śpiewy po domach" }
+  - eu: "San Joan"
+    es: "23 czerwca: ogniska"
+  - eu: "Olentzero"
+    es: "24 grudnia: węglarz"
+  - eu: "Korrika"
+    es: "bieg na rzecz języka baskijskiego"
+  - eu: "Aste Nagusia"
+    es: "Tydzień fiesty w Bilbao"
+  - eu: "Aratusteak"
+    es: "karnawał"
+  - eu: "Santa Agata"
+    es: "śpiewy po domach"
 - id: ex-a2-bz3-fb1
   type: fill-in-blank
   prompt: 'Nie tylko w Donostii, ale również w Bilbao = Ez bakarrik Donostian, baita Bilbon ___.'

@@ -16,10 +16,10 @@ exercises:
   options:
   - 'المستقبل'
   - 'الحاضر ديال العادة'
-  - 'الماضي التام'
+  - 'الماضي الكامل'
   - 'الأمر'
   answer: 2
-  explanation: '*Joan ginen* (مشينا) + *ikusi genuen* (شفنا): الماضي التام، ديال حدث واحد — هادا هو الزمن ديال الحكي على السفر. *Iaz* = العام اللي فات.'
+  explanation: '*Joan ginen* (مشينا) + *ikusi genuen* (شفنا): الماضي الكامل، ديال حدث واحد — هادا هو الزمن ديال الحكي على السفر. *Iaz* = العام اللي فات.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: شنو هي الجملة اللي كتعبر على شنو وقع فوقت الرحلة فالطيارة؟
@@ -29,20 +29,20 @@ exercises:
   - Hegazkinez joaten naiz beti
   - Hegazkina garestia da
   answer: 1
-  explanation: '*Hegazkinean lo egin nuen* = نعست ف الطيارة (الماضي). الأخرين: مستقبل، عادة، ورأي ف الحاضر.'
+  explanation: '*Hegazkinean lo egin nuen* = نعست فالطيارة (الماضي). الأخرين: مستقبل، عادة، ورأي فالحاضر.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: فاتنا التران ديال الرجوع = itzulerako trena galdu ___.
+  prompt: 'فاتنا التران ديال الرجوع (البارح) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
-  explanation: 'NOR-NORK ف الماضي، حنا: **genuen**. الحكاية المعروفة ف أي سفر كيستاهل.'
+  explanation: 'NOR-NORK فالماضي، حنا: **genuen**. الحكاية المعروفة فأي سفر كيستاهل.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: دوزناها مزيان بزاف = oso ondo pasatu ___.
+  prompt: 'دوزناها مزيان بزاف (البارح) = oso ondo pasatu ___.'
   answers:
   - genuen
-  explanation: '*Ondo pasatu* = تدوزها مزيان. ف الماضي، حنا: oso ondo pasatu **genuen**. الجملة اللي كتلخص كل سفر مزيان.'
+  explanation: '*Ondo pasatu* = تدوزها مزيان. فالماضي، حنا: oso ondo pasatu **genuen**. الجملة اللي كتلخص كل سفر مزيان.'
 - id: ex-a2-bi5-fc
   type: flashcards
   cards:

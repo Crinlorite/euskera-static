@@ -46,59 +46,59 @@ exercises:
 - id: ex-egon-fc
   type: flashcards
   cards:
-  - eu: nago
-    es: (я) есть / нахожусь
-  - eu: zaude
-    es: (ты) есть / находишься
-  - eu: dago
-    es: (он/она/оно) есть / находится
-  - eu: gaude
-    es: (мы) есть / находимся
-  - eu: zaudete
-    es: (вы) есть / находитесь
-  - eu: daude
-    es: (они) есть / находятся
-  - eu: pozik
-    es: радостный, довольный
-  - eu: triste
-    es: грустный
-  - eu: nekatuta
-    es: уставший
-  - eu: haserre
-    es: рассерженный
-  - eu: lasai
-    es: спокойный (состояние)
-  - eu: urduri
-    es: нервный (состояние)
-  - eu: gaixorik
-    es: больной
-  - eu: ondo
-    es: хорошо
-  - eu: gaizki
-    es: плохо
-  - eu: Nola zaude?
-    es: Как вы?
-  - eu: Zer moduz zaude?
-    es: Как дела?
+  - eu: "nago"
+    es: "(я) есть / нахожусь"
+  - eu: "zaude"
+    es: "(ты) есть / находишься"
+  - eu: "dago"
+    es: "(он/она/оно) есть / находится"
+  - eu: "gaude"
+    es: "(мы) есть / находимся"
+  - eu: "zaudete"
+    es: "(вы) есть / находитесь"
+  - eu: "daude"
+    es: "(они) есть / находятся"
+  - eu: "pozik"
+    es: "радостный, довольный"
+  - eu: "triste"
+    es: "грустный"
+  - eu: "nekatuta"
+    es: "уставший"
+  - eu: "haserre"
+    es: "рассерженный"
+  - eu: "lasai"
+    es: "спокойный (состояние)"
+  - eu: "urduri"
+    es: "нервный (состояние)"
+  - eu: "gaixorik"
+    es: "больной"
+  - eu: "ondo"
+    es: "хорошо"
+  - eu: "gaizki"
+    es: "плохо"
+  - eu: "Nola zaude?"
+    es: "Как ты?"
+  - eu: "Zer moduz zaude?"
+    es: "Как дела?"
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: довольный
-  - eu: triste
-    es: грустный
-  - eu: nekatuta
-    es: уставший
-  - eu: haserre
-    es: сердитый
-  - eu: gaixorik
-    es: больной
-  - eu: ondo
-    es: хорошо
-  - eu: gaizki
-    es: плохо
-  - eu: lasai
-    es: спокоен (сейчас)
+  - eu: "pozik"
+    es: "радостный, довольный"
+  - eu: "triste"
+    es: "грустный"
+  - eu: "nekatuta"
+    es: "уставший"
+  - eu: "haserre"
+    es: "рассерженный"
+  - eu: "gaixorik"
+    es: "больной"
+  - eu: "ondo"
+    es: "хорошо"
+  - eu: "gaizki"
+    es: "плохо"
+  - eu: "lasai"
+    es: "спокоен (сейчас)"
 ---
 
 В баскском языке есть два глагола «быть», в то время как в русском мы чаще всего обходимся одним. Вы уже знаете **izan** («быть» для постоянных качеств). Теперь познакомимся с **egon**, который тоже переводится как «быть» или «находиться» и используется для **временных состояний**: как кто-то себя чувствует сегодня, прямо сейчас, в данный момент.

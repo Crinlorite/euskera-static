@@ -55,32 +55,32 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: موعد
-  - eu: bilera
-    es: اجتماع
-  - eu: Bilera dut
-    es: لدي اجتماع
-  - eu: Mikelekin geratu naiz
-    es: التقيت بـ Mikel
-  - eu: Mikelekin geratuko naiz
-    es: سألتقي بـ Mikel
-  - eu: Zer ordutan geratuko gara?
-    es: في أي ساعة نلتقي؟
-  - eu: Bederatziak aldera
-    es: حوالي التاسعة
-  - eu: Libre nago
-    es: أنا متفرغ
-  - eu: Lanpetuta nago
-    es: أنا مشغول/ة
-  - eu: Ezin dut, beste plan bat dut
-    es: لا أستطيع، لدي خطة أخرى
-  - eu: Ados!
-    es: موافق!
-  - eu: dentista
-    es: طبيب الأسنان
-  - eu: medikua
-    es: الطبيب
+  - eu: "hitzordua"
+    es: "موعد"
+  - eu: "bilera"
+    es: "اجتماع"
+  - eu: "Bilera dut"
+    es: "لدي اجتماع"
+  - eu: "Mikelekin geratu naiz"
+    es: "اتفقت على اللقاء مع Mikel"
+  - eu: "Mikelekin geratuko naiz"
+    es: "سألتقي بـ Mikel"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "في أي ساعة نلتقي؟"
+  - eu: "Bederatziak aldera"
+    es: "حوالي التاسعة"
+  - eu: "Libre nago"
+    es: "أنا متفرغ"
+  - eu: "Lanpetuta nago"
+    es: "أنا مشغول/ة"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "لا أستطيع، لدي خطة أخرى"
+  - eu: "Ados!"
+    es: "موافق!"
+  - eu: "dentista"
+    es: "طبيب الأسنان"
+  - eu: "medikua"
+    es: "الطبيب"
 - id: ex-hit-mp
   type: match-pairs
   pairs:

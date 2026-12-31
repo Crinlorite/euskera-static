@@ -71,12 +71,18 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Отидох (еднократно)" }
-    - { eu: "Joaten nintzen", es: "Ходех (навик)" }
-    - { eu: "Joan naiz", es: "Отишъл съм" }
-    - { eu: "Joaten ari nintzen", es: "Тъкмо отивах" }
-    - { eu: "Bizi nintzen Bilbon", es: "Живеех в Билбао" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Вчера отидох в Билбао" }
+  - eu: "Joan nintzen"
+    es: "Отидох (еднократно)"
+  - eu: "Joaten nintzen"
+    es: "Ходех (навик)"
+  - eu: "Joan naiz"
+    es: "Отидох (днес)"
+  - eu: "Joaten ari nintzen"
+    es: "Тъкмо отивах"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Живеех в Билбао"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Вчера отидох в Билбао"
 ---
 
 **Минало несвършено време** в баския (*iragan ez-burutua*) съответства в общи линии на българското минало несвършено "ядях / живеех / отивах / работех". Служи, за да разказваш за:

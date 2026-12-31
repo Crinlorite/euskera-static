@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen platera" signifie…'
   options:
-  - Dessert
-  - Entrée
-  - Plat
-  - Boisson
+  - 'Dessert'
+  - 'Premier plat'
+  - 'Deuxième plat'
+  - 'Boisson'
   answer: 1
   explanation: '*Lehen platera* — premier plat. *Lehen* signifie « premier ».'
 - id: ex-menu-mc2
@@ -31,7 +31,7 @@ exercises:
   - Dessert
   - Plat principal
   answer: 2
-  explanation: '*Postrea* — dessert. La traduction est directe.'
+  explanation: '*Postrea* — dessert. Le mot vient de l''espagnol « postre ».'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menu du jour" = Eguneko ___'
@@ -40,7 +40,7 @@ exercises:
   explanation: '*Eguneko menua* — littéralement « le menu du jour » (*eguneko* = du jour).'
 - id: ex-menu-fb2
   type: fill-in-blank
-  prompt: 'Vous commandez « salade et poisson ». Le serveur confirme : "Hasteko, entsalada eta bigarrenerako, ___."'
+  prompt: 'Tu commandes « salade et poisson ». Le serveur confirme : "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
   - arrainkia
@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: entrée
-  - eu: bigarren platera
-    es: plat
-  - eu: postrea
-    es: dessert
-  - eu: edaria
-    es: boisson
-  - eu: eguneko menua
-    es: menu du jour
-  - eu: karta
-    es: carte
+  - eu: "lehen platera"
+    es: "premier plat"
+  - eu: "bigarren platera"
+    es: "deuxième plat"
+  - eu: "postrea"
+    es: "dessert"
+  - eu: "edaria"
+    es: "boisson"
+  - eu: "eguneko menua"
+    es: "menu du jour"
+  - eu: "karta"
+    es: "carte"
 ---
 
 Savoir lire le menu t'ouvre des portes. Dans la plupart des jatetxeak, tu verras la structure classique en trois parties : entrée, plat principal et dessert.

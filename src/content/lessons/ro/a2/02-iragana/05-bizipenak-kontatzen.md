@@ -27,7 +27,7 @@ exercises:
   prompt: "Pentru a vorbi despre scena de fundal (cum era ziua, unde se aflau) într-o poveste, ce timp trecut folosesc?"
   options:
   - 'Iragan burutua (joan nintzen)'
-  - 'Prezent obișnuit (joaten naiz)'
+  - 'Prezent habitual (joaten naiz)'
   - 'Trecut apropiat, cel de azi (joan naiz)'
   - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3

@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "Sama dëkkandoo yi neex nañu deret = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" walla \"jatorrak\" ñooy ñaari melokaan yu gën a bari ngir \"ku neex deret\" ci plireer. \"sinpatikoak\" itam mën na."
+  explanation: '"Atseginak" walla "jatorrak" ñooy ñaari melokaan yu gën a bare ngir "ku neex deret" ci plireer. "sinpatikoak" itam mën na.'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:

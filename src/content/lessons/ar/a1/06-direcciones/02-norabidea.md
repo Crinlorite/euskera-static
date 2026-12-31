@@ -15,20 +15,20 @@ exercises:
 - id: ex-no-mp
   type: match-pairs
   pairs:
-  - eu: jo ezkerrera
-    es: انعطف يسارًا
-  - eu: jo eskuinera
-    es: انعطف يمينًا
-  - eu: segi aurrera
-    es: امشِ مباشرة / إلى الأمام
-  - eu: zeharkatu
-    es: اعبر
-  - eu: igo eskailerak
-    es: اصعد السلالم
-  - eu: jaitsi aldapa
-    es: انزل المنحدر
-  - eu: egin atzera
-    es: ارجع للخلف
+  - eu: "jo ezkerrera"
+    es: "انعطف يسارًا"
+  - eu: "jo eskuinera"
+    es: "انعطف يمينًا"
+  - eu: "segi aurrera"
+    es: "استمر مباشرة / إلى الأمام"
+  - eu: "zeharkatu"
+    es: "اعبر"
+  - eu: "igo eskailerak"
+    es: "اصعد السلالم"
+  - eu: "jaitsi aldapa"
+    es: "انزل المنحدر"
+  - eu: "egin atzera"
+    es: "ارجع للخلف"
 - id: ex-no-mc1
   type: multiple-choice
   prompt: كيف تقول "انعطف يسارًا عند إشارة المرور"؟

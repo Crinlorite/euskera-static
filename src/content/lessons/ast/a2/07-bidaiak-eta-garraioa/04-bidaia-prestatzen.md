@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Maleta prestatuko dut gaur gauean" quier dicir…'
   options:
-  - Voi preparar la maleta esta nueche
-  - Preparé la maleta anuechi
-  - Toi preparando la maleta
-  - Suelo preparar la maleta de nueche
+  - 'Voi preparar la maleta esta nueche'
+  - 'Preparé la maleta anueche'
+  - 'Toi preparando la maleta'
+  - 'Suelo preparar la maleta de nueche'
   answer: 0
-  explanation: '*Prestatuko dut* = futuru (prestatu + -ko). Anuechi sería *prestatu nuen*; agora mesmo, *prestatzen ari naiz*.'
+  explanation: '*Prestatuko dut* = futuru (prestatu + -ko). Anueche sería *prestatu nuen*; agora mesmo, *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
   prompt: ¿Qué documentu precises pa viaxar al estranxeru?

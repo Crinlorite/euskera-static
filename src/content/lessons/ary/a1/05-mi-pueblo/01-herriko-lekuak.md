@@ -13,22 +13,22 @@ exercises:
 - id: ex-hl-mp
   type: match-pairs
   pairs:
-  - eu: taberna
-    es: بار
-  - eu: okindegia
-    es: الفران / المخبزة
-  - eu: botika
-    es: الفرمسيان
-  - eu: liburutegia
-    es: الخزانة
-  - eu: eliza
-    es: الكنيسة
-  - eu: merkatua
-    es: السوق
-  - eu: banketxea
-    es: البنكة
-  - eu: ospitalea
-    es: السبيطار
+  - eu: "taberna"
+    es: "بار"
+  - eu: "okindegia"
+    es: "المخبزة"
+  - eu: "botika"
+    es: "الفارماسيان"
+  - eu: "liburutegia"
+    es: "الخزانة"
+  - eu: "eliza"
+    es: "الكنيسة"
+  - eu: "merkatua"
+    es: "السوق"
+  - eu: "banketxea"
+    es: "البنكة"
+  - eu: "ospitalea"
+    es: "السبيطار"
 - id: ex-hl-mc1
   type: multiple-choice
   prompt: خاصك تشري الخبز. فين غادي تمشي؟
@@ -63,60 +63,60 @@ exercises:
 - id: ex-hl-fc
   type: flashcards
   cards:
-  - eu: taberna
-    es: بار
-  - eu: kafetegia
-    es: مقهى
-  - eu: jatetxea
-    es: ريسطورة
-  - eu: okindegia
-    es: المخبزة
-  - eu: harategia
-    es: الگزارة
-  - eu: arrandegia
-    es: الحوات
-  - eu: fruta-denda
-    es: مول الفواكه
-  - eu: botika
-    es: الفرمسيان
-  - eu: merkatua
-    es: السوق
-  - eu: supermerkatua
-    es: السوبرمارشي
-  - eu: banketxea
-    es: البنكة
-  - eu: kutxazain automatikoa
-    es: الگيشي
-  - eu: liburutegia
-    es: الخزانة
-  - eu: liburu-denda
-    es: المكتبة (ديال بيع الكتب)
-  - eu: ile-apaindegia
-    es: الكوافور
-  - eu: postetxea
-    es: البوسطة
-  - eu: udaletxea
-    es: البلدية
-  - eu: osasun-etxea
-    es: المركز الصحي
-  - eu: ospitalea
-    es: السبيطار
-  - eu: eliza
-    es: الكنيسة
-  - eu: eskola
-    es: المدرسة
-  - eu: euskaltegia
-    es: مدرسة الباسكية
-  - eu: kiroldegia
-    es: القاعة الرياضية
-  - eu: parkea
-    es: الجردة
-  - eu: autobus-geltokia
-    es: لاريت ديال الطوبيس
-  - eu: tren-geltokia
-    es: لاگار
-  - eu: gasolindegia
-    es: بومبة ديال ليصانص
+  - eu: "taberna"
+    es: "بار"
+  - eu: "kafetegia"
+    es: "مقهى"
+  - eu: "jatetxea"
+    es: "ريسطوران"
+  - eu: "okindegia"
+    es: "المخبزة"
+  - eu: "harategia"
+    es: "الگزارة"
+  - eu: "arrandegia"
+    es: "الحوات"
+  - eu: "fruta-denda"
+    es: "مول الفواكه"
+  - eu: "botika"
+    es: "الفارماسيان"
+  - eu: "merkatua"
+    es: "السوق"
+  - eu: "supermerkatua"
+    es: "السوبرمارشي"
+  - eu: "banketxea"
+    es: "البنكة"
+  - eu: "kutxazain automatikoa"
+    es: "الگيشي"
+  - eu: "liburutegia"
+    es: "الخزانة"
+  - eu: "liburu-denda"
+    es: "المكتبة (ديال بيع الكتب)"
+  - eu: "ile-apaindegia"
+    es: "الكوافور"
+  - eu: "postetxea"
+    es: "البوسطة"
+  - eu: "udaletxea"
+    es: "البلدية"
+  - eu: "osasun-etxea"
+    es: "المركز الصحي"
+  - eu: "ospitalea"
+    es: "السبيطار"
+  - eu: "eliza"
+    es: "الكنيسة"
+  - eu: "eskola"
+    es: "المدرسة"
+  - eu: "euskaltegia"
+    es: "مدرسة الباسكية"
+  - eu: "kiroldegia"
+    es: "القاعة الرياضية"
+  - eu: "parkea"
+    es: "الجردة"
+  - eu: "autobus-geltokia"
+    es: "لاريت ديال الطوبيس"
+  - eu: "tren-geltokia"
+    es: "لاگار"
+  - eu: "gasolindegia"
+    es: "بومبة ديال ليصانص"
 ---
 
 قبل ما تعرف توصف الطريق، خاصك المفردات الأساسية باش تهضر على الحومة (**auzoa**) والقرية (**herria**). فهاد الدرس جمعنا البلايص والخدمات اللي كاينين بزاف.

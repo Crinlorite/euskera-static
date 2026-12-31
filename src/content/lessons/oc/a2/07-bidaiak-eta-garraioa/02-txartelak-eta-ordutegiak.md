@@ -24,27 +24,27 @@ exercises:
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" demane…'
   options:
-  - A quina ora ges eth tren a Bilbao
-  - Quant de temps se met entà anar a Bilbao
-  - Quant còste eth bilhet a Bilbao
-  - De quina andana ges eth tren a Bilbao
+  - 'A quina ora ges eth tren tà Bilbao'
+  - 'Quant de temps se met entà anar tà Bilbao'
+  - 'Quant còste eth bilhet tà Bilbao'
+  - 'De quina andana ges eth tren tà Bilbao'
   answer: 2
-  explanation: '*Zenbat balio du?* = quant vau/còste? — era qüestion de prètzi que ja emplegues enes crompes, ara ena bilheteria.'
+  explanation: '*Zenbat balio du?* = quant vau/còste? — era qüestion de prètzi que ja emplegues enes crompes, ara ena taquilha.'
 - id: ex-a2-bi2-mc3
   type: multiple-choice
   prompt: '"Trena nasatik aterako da" — qué ei era "nasa"?'
   options:
-  - Era bilheteria
-  - Era via
-  - Era maleta
-  - Era andana
+  - 'Era taquilha'
+  - 'Era via'
+  - 'Era maleta'
+  - 'Era andana'
   answer: 3
   explanation: '*Nasa* = era andana. Era megafonia d''Euskotren e Renfe ac repetís tot eth dia: *2. nasatik aterako da* (gesserà dera andana 2).'
 - id: ex-a2-bi2-fb1
   type: fill-in-blank
   prompt: "A quina ora ges eth pròplèu tren? = zer ordutan ___ da hurrengo trena?"
   answers: ["ateratzen", "irteten", "abiatzen", aterako, irtengo, irtenen, abiatuko, partitzen, partituko]
-  explanation: "*Atera* (gèsser) en present abituau: zer ordutan **ateratzen** da? Entar arribar: *iristen da*."
+  explanation: '*Atera* (gésser) en present abituau: zer ordutan **ateratzen** da? Entà arribar: *iristen da*.'
 - id: ex-a2-bi2-fb2
   type: fill-in-blank
   prompt: Er autobús va damb retard = autobusa berandu ___.
@@ -56,34 +56,34 @@ exercises:
 - id: ex-a2-bi2-fc
   type: flashcards
   cards:
-  - eu: txartela
-    es: eth bilhet
-  - eu: joan-etorria
-    es: anar e tornar
-  - eu: joaneko txartela
-    es: bilhet sonque d'anar
-  - eu: ordutegia
-    es: er orari
-  - eu: nasa
-    es: era andana
-  - eu: leihatila
-    es: era bilheteria / finestrèla
-  - eu: makina
-    es: era maquina (expenedora)
-  - eu: zenbat balio du?
-    es: quant còste?
-  - eu: noiz ateratzen da?
-    es: quan ges?
-  - eu: noiz iritsiko gara?
-    es: quan arribaram?
-  - eu: berandu dabil
-    es: va damb retard
-  - eu: garaiz
-    es: a temps / pontuau
-  - eu: hurrengo trena
-    es: eth pròplèu tren
-  - eu: azken autobusa
-    es: eth darrèr autobús
+  - eu: "txartela"
+    es: "eth bilhet"
+  - eu: "joan-etorria"
+    es: "anar e tornar"
+  - eu: "joaneko txartela"
+    es: "bilhet sonque d'anar"
+  - eu: "ordutegia"
+    es: "er orari"
+  - eu: "nasa"
+    es: "era andana"
+  - eu: "leihatila"
+    es: "era taquilha / hiestron"
+  - eu: "makina"
+    es: "era maquina (expenedora)"
+  - eu: "zenbat balio du?"
+    es: "quant còste?"
+  - eu: "noiz ateratzen da?"
+    es: "quan ges?"
+  - eu: "noiz iritsiko gara?"
+    es: "quan arribaram?"
+  - eu: "berandu dabil"
+    es: "va damb retard"
+  - eu: "garaiz"
+    es: "a temps / puntuau"
+  - eu: "hurrengo trena"
+    es: "eth pròplèu tren"
+  - eu: "azken autobusa"
+    es: "eth darrèr autobús"
 - id: ex-a2-bi2-mp
   type: match-pairs
   pairs:

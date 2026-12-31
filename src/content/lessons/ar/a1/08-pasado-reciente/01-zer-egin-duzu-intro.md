@@ -21,7 +21,7 @@ exercises:
   - ماذا ستفعل غدًا؟
   - كم الساعة؟
   answer: 1
-  explanation: '"Egin" هو الـ partizipio للفعل "يفعل"؛ "duzu" هي صيغة ukan لـ "أنت". معًا = "لقد فعلت".'
+  explanation: '"Egin" هو الـ partizipioa للفعل "يفعل"؛ "duzu" هي صيغة ukan لـ "أنت". معًا = "لقد فعلت".'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 'قارن: "egunero gosaltzen dut" مقابل "gaur gosaldu dut". ما هو الفرق؟'
@@ -31,48 +31,48 @@ exercises:
   - 'الأولى ماضٍ قريب، والثانية اعتيادية'
   - 'الاثنتان تعنيان نفس الشيء ويمكن تبادلهما'
   answer: 1
-  explanation: 'هذا هو المفتاح: الـ partizipio + الفعل المساعد بدون -tzen هو الماضي القريب. مع -tzen هو الاعتيادي.'
+  explanation: 'هذا هو المفتاح: الـ partizipioa + الفعل المساعد بدون -tzen هو الماضي القريب. مع -tzen هو الاعتيادي.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: لقد أكلت = jan ___ (الفعل المساعد لـ "أنا + مفعول به").
+  prompt: 'لقد أكلت (اليوم) = jan ___ (الفعل المساعد لـ "أنا + مفعول به").'
   answers:
   - dut
   explanation: '"Jan" (يأكل) هو فعل متعدٍ: يأخذ ukan. "أنا" → *dut*. النتيجة: *jan dut* (لقد أكلت).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: لقد ذهبت = joan ___ (الفعل المساعد لـ "أنا" بدون مفعول به).
+  prompt: 'لقد ذهبت (اليوم) = joan ___ (الفعل المساعد لـ "أنا" بدون مفعول به).'
   answers:
   - naiz
   explanation: '"Joan" (يذهب) هو فعل لازم: يأخذ izan. "أنا" → *naiz*. النتيجة: *joan naiz* (لقد ذهبت).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: ماذا فعلت اليوم؟
-  - eu: Zer egin du Mikelek?
-    es: ماذا فعل Mikel؟
-  - eu: Zer egin duzue gaur?
-    es: ماذا فعلتم اليوم؟
-  - eu: gaur
-    es: اليوم
-  - eu: gaur goizean
-    es: اليوم صباحًا
-  - eu: gaur arratsaldean
-    es: اليوم بعد الظهر
-  - eu: partizipioa
-    es: 'partizipio (صيغة الفعل: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: لقد أكلت
-  - eu: joan naiz
-    es: لقد ذهبت
-  - eu: ikusi dut
-    es: لقد رأيت
-  - eu: etorri naiz
-    es: لقد أتيت
-  - eu: gosaldu dut
-    es: لقد أفطرت
-  - eu: esnatu naiz
-    es: لقد استيقظت
+  - eu: "Zer egin duzu gaur?"
+    es: "ماذا فعلت اليوم؟"
+  - eu: "Zer egin du Mikelek?"
+    es: "ماذا فعل Mikel؟"
+  - eu: "Zer egin duzue gaur?"
+    es: "ماذا فعلتم اليوم؟"
+  - eu: "gaur"
+    es: "اليوم"
+  - eu: "gaur goizean"
+    es: "اليوم صباحًا"
+  - eu: "gaur arratsaldean"
+    es: "اليوم بعد الظهر"
+  - eu: "partizipioa"
+    es: "partizipioa (صيغة الفعل: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "لقد أكلت"
+  - eu: "joan naiz"
+    es: "لقد ذهبت"
+  - eu: "ikusi dut"
+    es: "لقد رأيت"
+  - eu: "etorri naiz"
+    es: "لقد أتيت"
+  - eu: "gosaldu dut"
+    es: "لقد أفطرت"
+  - eu: "esnatu naiz"
+    es: "لقد استيقظت"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

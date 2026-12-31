@@ -54,8 +54,8 @@ exercises:
 
 Es gibt zwei gleichermaßen korrekte Arten, nach dem Namen zu fragen:
 
-- **Zein da zure izena?** — „Wie ist dein Name?“
-- **Zure izena zein da?** — die Wortstellung kann variieren; beides ist natürlich.
+- **Zein da zure izena?** – „Wie ist dein Name?“
+- **Zure izena zein da?** – die Wortstellung kann variieren; beides ist natürlich.
 
 ## Struktur
 
@@ -68,7 +68,7 @@ Es gibt zwei gleichermaßen korrekte Arten, nach dem Namen zu fragen:
 
 Du hast zwei gleichermaßen gültige Möglichkeiten:
 
-1. **Nire izena Egoitz da.** — „Mein Name ist Egoitz.“
-2. **Egoitz naiz.** — „Ich bin Egoitz.“ (das Muster aus der vorherigen Lektion)
+1. **Nire izena Egoitz da.** – „Mein Name ist Egoitz.“
+2. **Egoitz naiz.** – „Ich bin Egoitz.“ (das Muster aus der vorherigen Lektion)
 
 > Die grundlegenden Possessivpronomen sind *nire* (mein), *zure* (dein), *bere* (sein/ihr). Du wirst sie später noch oft sehen – fange schon jetzt an, dich mit ihnen vertraut zu machen.

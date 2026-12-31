@@ -5,21 +5,21 @@ code: 01-banketxean-eta-postetxean
 unit: 08-eguneroko-gestioak
 level: a2
 order: 1
-title: Banketxean eta postetxean — Bank und Post
+title: Banketxean eta postetxean – Bank und Post
 estimatedMinutes: 12
 covers:
 - a2-bank-post
 exercises:
 - id: ex-a2-ge1-mc1
   type: multiple-choice
-  prompt: '"Dirua atera nahi dut" — was möchtest du tun?'
+  prompt: '„Dirua atera nahi dut“ – was möchtest du tun?'
   options:
   - Geld einzahlen
   - Einen Kredit beantragen
   - Ein Konto eröffnen
   - Geld abheben
   answer: 3
-  explanation: '*Dirua atera* = Geld abheben (atera = herausnehmen/hinausgehen). Einzahlen ist *dirua sartu* — das übliche Paar.'
+  explanation: '*Dirua atera* = Geld abheben (atera = herausnehmen/hinausgehen). Einzahlen ist *dirua sartu* – das übliche Paar.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
   prompt: Wo kaufst du Briefmarken, um einen Brief zu verschicken?
@@ -94,7 +94,7 @@ exercises:
     es: Unterschreiben Sie bitte hier
 ---
 
-Neue Einheit: **das praktische Leben**. Niemand reist jeden Tag, aber alle landen irgendwann bei der Bank oder der Post. Fangen wir damit an — und du wirst sehen, wie viel A1 du wiederholst: Zahlen, Preise, *nahi dut*, *behar dut*…
+Neue Einheit: **das praktische Leben**. Niemand reist jeden Tag, aber alle landen irgendwann bei der Bank oder der Post. Fangen wir damit an – und du wirst sehen, wie viel A1 du wiederholst: Zahlen, Preise, *nahi dut*, *behar dut*…
 
 ## Bei der Bank (banketxea)
 
@@ -109,11 +109,11 @@ Neue Einheit: **das praktische Leben**. Niemand reist jeden Tag, aber alle lande
 | Der Geldautomat | *kutxazaina* |
 | Die Gebühr | *komisioa* |
 
-> *Egun on, **kontu bat ireki nahi nuke**.* — Guten Tag, ich möchte ein Konto eröffnen.
+> *Egun on, **kontu bat ireki nahi nuke**.* – Guten Tag, ich möchte ein Konto eröffnen.
 >
-> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* — Ich muss eine Überweisung nach Deutschland machen. Gibt es eine Gebühr?
+> ***Transferentzia bat egin behar dut** Alemaniara. **Komisiorik badago**?* – Ich muss eine Überweisung nach Deutschland machen. Gibt es eine Gebühr?
 >
-> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* — Der Geldautomat ist kaputt; Sie können drinnen Geld abheben.
+> *Kutxazaina **hondatuta dago**; barruan atera dezakezu dirua.* – Der Geldautomat ist kaputt; Sie können drinnen Geld abheben.
 
 *Hondatuta dago* = ist kaputt. Ein nützliches Wort für Geldautomaten, Fahrkartenautomaten und Regenschirme in Bilbao.
 
@@ -128,17 +128,17 @@ Neue Einheit: **das praktische Leben**. Niemand reist jeden Tag, aber alle lande
 | Per Einschreiben | *ziurtatua* |
 | Der Briefkasten | *postontzia* |
 
-> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* — Ich möchte dieses Paket nach Pamplona schicken. Wie viel kostet das?
+> *Pakete hau **bidali nahi dut** Iruñera. **Zenbat balio du**?* – Ich möchte dieses Paket nach Pamplona schicken. Wie viel kostet das?
 >
-> *— **Arrunta ala ziurtatua**?* — Normal oder per Einschreiben?
+> *— **Arrunta ala ziurtatua**?* – Normal oder per Einschreiben?
 >
 > *— Ziurtatua, mesedez. Garrantzitsua da.*
 >
-> *— Ederki. **Hemen sinatu**, mesedez.* — Perfekt. Unterschreiben Sie bitte hier.
+> *— Ederki. **Hemen sinatu**, mesedez.* – Perfekt. Unterschreiben Sie bitte hier.
 
 ## Paketbenachrichtigung (der Zettel des Anstoßes)
 
-> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* — Sie können Ihr Paket bei der Post abholen, von Montag bis Freitag, von 8:30 bis 14:30 Uhr. Bringen Sie bitte Ihren Ausweis mit.
+> *«Zure paketea **postetxean jaso dezakezu**, astelehenetik ostiralera, 08:30etik 14:30era. **NANa ekarri**, mesedez.»* – Sie können Ihr Paket bei der Post abholen, von Montag bis Freitag, von 8:30 bis 14:30 Uhr. Bringen Sie bitte Ihren Ausweis mit.
 
 Ja: nur vormittags geöffnet. Manche Dinge sind in allen Sprachen gleich. 😄
 

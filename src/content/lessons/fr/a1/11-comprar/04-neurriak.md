@@ -52,34 +52,34 @@ exercises:
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: un kilo
-  - eu: kilo erdi
-    es: un demi-kilo
-  - eu: bi kilo
-    es: deux kilos
-  - eu: 200 g (berrehun gramo)
-    es: 200 grammes
-  - eu: litro bat
-    es: un litre
-  - eu: litro erdi
-    es: un demi-litre
-  - eu: dozena bat
-    es: une douzaine
-  - eu: pakete bat
-    es: un paquet
-  - eu: botila bat
-    es: une bouteille
-  - eu: lata bat
-    es: une conserve
-  - eu: gehiago
-    es: plus
-  - eu: gutxiago
-    es: moins
-  - eu: pixka bat
-    es: un peu
-  - eu: nahikoa
-    es: assez / suffisant
+  - eu: "kilo bat"
+    es: "un kilo"
+  - eu: "kilo erdi"
+    es: "un demi-kilo"
+  - eu: "bi kilo"
+    es: "deux kilos"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 grammes"
+  - eu: "litro bat"
+    es: "un litre"
+  - eu: "litro erdi"
+    es: "un demi-litre"
+  - eu: "dozena bat"
+    es: "une douzaine"
+  - eu: "pakete bat"
+    es: "un paquet"
+  - eu: "botila bat"
+    es: "une bouteille"
+  - eu: "lata bat"
+    es: "une boîte"
+  - eu: "gehiago"
+    es: "plus"
+  - eu: "gutxiago"
+    es: "moins"
+  - eu: "pixka bat"
+    es: "un peu"
+  - eu: "nahikoa"
+    es: "assez / suffisant"
 - id: ex-neur-mp
   type: match-pairs
   pairs:

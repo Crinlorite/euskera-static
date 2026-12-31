@@ -19,7 +19,7 @@ exercises:
     - "انتقلت إلى فيتوريا عام 1990"
     - "عملت في فيتوريا حتى عام 1990"
   answer: 1
-  explanation: "*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في صيغة ظرف المكان: 1990**ean** (في 1990؛ *hamar* ينتهي بحرف ساكن: قارن مع 1982**an**)."
+  explanation: '*Jaio* = يولد: jaio nintzen = ولدتُ. مع السنة في حالة المكان: 1990**ean** (في 1990؛ *hamar* ينتهي بحرف ساكن: قارن مع 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: ما هو الترتيب الطبيعي للسيرة الذاتية؟
@@ -38,41 +38,41 @@ exercises:
   explanation: 'هما الاثنان، NOR جمع في الماضي: **ziren**. *Ezkondu* = يتزوج.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: درس الطب في بلباو = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'درس الطب في بلباو (قبل سنوات) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (جمع) + هو/هي في الماضي → NOR-NORK جمع: egin **zituen**.'
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
-  - eu: jaio
-    es: يولد
-  - eu: hazi
-    es: يكبر / يترعرع
-  - eu: ikasketak egin
-    es: يدرس (يتابع دراسة)
-  - eu: lanean hasi
-    es: يبدأ العمل
-  - eu: ezkondu
-    es: يتزوج
-  - eu: seme-alabak izan
-    es: ينجب أطفالاً
-  - eu: bizi izan
-    es: يعيش (في حقبة)
-  - eu: erretiroa hartu
-    es: يتقاعد
-  - eu: hil
-    es: يموت
-  - eu: gaztaroa
-    es: الشباب
-  - eu: ezaguna egin zen
-    es: أصبح معروفاً / أصبحت معروفة
-  - eu: sari bat irabazi zuen
-    es: فاز بجائزة
-  - eu: garai hartan
-    es: في تلك الحقبة
-  - eu: urte askoan
-    es: لسنوات عديدة
+  - eu: "jaio"
+    es: "يولد"
+  - eu: "hazi"
+    es: "يكبر / يترعرع"
+  - eu: "ikasketak egin"
+    es: "يدرس (يتابع دراسة)"
+  - eu: "lanean hasi"
+    es: "يبدأ العمل"
+  - eu: "ezkondu"
+    es: "يتزوج"
+  - eu: "seme-alabak izan"
+    es: "ينجب أطفالًا"
+  - eu: "bizi izan"
+    es: "يعيش (في حقبة)"
+  - eu: "erretiroa hartu"
+    es: "يتقاعد"
+  - eu: "hil"
+    es: "يموت"
+  - eu: "gaztaroa"
+    es: "الشباب"
+  - eu: "ezaguna egin zen"
+    es: "أصبح معروفًا / أصبحت معروفة"
+  - eu: "sari bat irabazi zuen"
+    es: "فاز بجائزة"
+  - eu: "garai hartan"
+    es: "في تلك الحقبة"
+  - eu: "urte askoan"
+    es: "لسنوات عديدة"
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:

@@ -39,7 +39,7 @@ exercises:
     - "Zuri lagundu nizun"
     - "Niri laguntzen ari zara"
   answer: 0
-  explanation: "Etorri (movimiento) + laguntz**era** = he veniu a aduyar(-te). As atras: \"ye pa aduyar-te\", \"t'aduyé\" y \"m'estas aduyando tu a yo\"."
+  explanation: 'Etorri (movimiento) + laguntz**era** = he veniu a aduyar(-te). As atras: "ye pa aduyar-te", "t''aduyé" y "m''estás aduyando tu a yo".'
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
   prompt: Necesito gafas pa leyer = betaurrekoak behar ditut ___.

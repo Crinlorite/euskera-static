@@ -30,7 +30,7 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" u "hura" significan él/ella en basco. "Bera" ye a forma mas usada en a fabla cotidiana.'
+  explanation: '"Bera" u "hura" significan él/ella en basco. "Bera" ye a forma más usada en a fabla cutiana.'
 - id: ex-10-03-mc2
   type: multiple-choice
   prompt: '"Bera nire lankidea da" significa...'
@@ -44,39 +44,39 @@ exercises:
 - id: ex-10-03-mp
   type: match-pairs
   pairs:
-  - eu: hau
-    es: iste/a (amán)
-  - eu: hori
-    es: ixe/a (a meya distancia)
-  - eu: hura
-    es: aquel/aquella
-  - eu: bera
-    es: él/ella
-  - eu: haiek
-    es: éls/ellas
-  - eu: Nor da hau?
-    es: Qui ye iste/a?
+  - eu: "hau"
+    es: "iste/a (amán)"
+  - eu: "hori"
+    es: "ixe/a (a meya distancia)"
+  - eu: "hura"
+    es: "aquel/aquella"
+  - eu: "bera"
+    es: "él/ella"
+  - eu: "haiek"
+    es: "éls/ellas"
+  - eu: "Nor da hau?"
+    es: "Quí ye iste/a?"
 - id: ex-10-03-fc
   type: flashcards
   cards:
-  - eu: Nor da hau?
-    es: Qui ye iste/a?
-  - eu: Hau nire laguna da.
-    es: Ista ye a mía amiga.
-  - eu: Hau Egoitz da.
-    es: Iste ye Egoitz.
-  - eu: Bera nire bizilaguna da.
-    es: Él/ella ye o mío/a vecín/a.
-  - eu: Bera erizaina da.
-    es: Él/ella ye enfermero/a.
-  - eu: Hauek nire lankideak dira.
-    es: Istos son os míos companyers de treballo.
-  - eu: Pozten naiz zu ezagutzeaz
-    es: Encantau/ada de conoixer-te.
-  - eu: Aspaldiko!
-    es: Cuánto tiempo!
-  - eu: Ezagutzen al duzu?
-    es: La/lo conoixes?
+  - eu: "Nor da hau?"
+    es: "Quí ye iste/a?"
+  - eu: "Hau nire laguna da."
+    es: "Ista ye a mía amiga."
+  - eu: "Hau Egoitz da."
+    es: "Iste ye Egoitz."
+  - eu: "Bera nire bizilaguna da."
+    es: "Él/ella ye o mío/a vecín/a."
+  - eu: "Bera erizaina da."
+    es: "Él/ella ye enfermero/a."
+  - eu: "Hauek nire lankideak dira."
+    es: "Istos son os míos companyers de treballo."
+  - eu: "Pozten naiz zu ezagutzeaz"
+    es: "Encantau/ada de conoixer-te."
+  - eu: "Aspaldiko!"
+    es: "Cuánto tiempo!"
+  - eu: "Ezagutzen al duzu?"
+    es: "La/lo conoixes?"
 ---
 
 Dica agora has aprendiu a charrar de tu (*Ni X naiz*) y d'o tuyo interlocutor (*Zu X zara*). En ista lección adhibes a pieza que falta: **charrar d'una atra persona**, presentar-la, decir quí ye y qué fa.

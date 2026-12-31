@@ -31,7 +31,7 @@ exercises:
     es: върни се назад
 - id: ex-no-mc1
   type: multiple-choice
-  prompt: Как би казал "завий наляво на светофара"?
+  prompt: 'Как се казва "завий наляво на светофара"?'
   options:
   - Jo ezkerrera semaforora
   - Jo ezkerrera semaforoan

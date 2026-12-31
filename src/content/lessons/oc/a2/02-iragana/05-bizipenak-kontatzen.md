@@ -24,7 +24,7 @@ exercises:
   explanation: '*Lehenengo* = prumèr; *gero* = dempús; *azkenean* = finaument. Ei era cadena estandard entà encadenar accions.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
-  prompt: "Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilize?"
+  prompt: 'Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilizi?'
   options:
   - 'Iragan burutua (joan nintzen)'
   - 'Present abituau (joaten naiz)'
@@ -34,58 +34,58 @@ exercises:
   explanation: "Era scèna, era descripcion e es abituds van en imperfècte. Es accions puntuaus que hèn avançar era istòria van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Hè un mes anèri a Donosti = Duela hilabete Donostiara joan ___ .
+  prompt: 'Hè un mes anè tà Donostia = Duela hilabete Donostiara joan ___ .'
   answers:
   - nintzen
   explanation: 'Hèt puntuau deth passat: *partizipioa + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: prumèr / ath començament
-  - eu: ondoren
-    es: a continuacion
-  - eu: gero
-    es: dempús
-  - eu: azkenean
-    es: finaument / ara fin
-  - eu: bat-batean
-    es: de còp
-  - eu: bitartean
-    es: mentretant
-  - eu: geroago
-    es: mès tard
-  - eu: orduan
-    es: alavetz
-  - eu: 'duela bost urte'
-    es: 'hè cinc ans'
-  - eu: '1990ean jaio nintzen'
-    es: 'neishegui en 1990'
-  - eu: '2010ean hasi nintzen'
-    es: 'comencèri en 2010'
-  - eu: ezagutu
-    es: coneisher (a bèth un)
-  - eu: oroitzapen
-    es: brembe
-  - eu: bidaiatu
-    es: viatjar
-  - eu: ezkondu
-    es: maridar-se
+  - eu: "lehenengo"
+    es: "prumèr / ath començament"
+  - eu: "ondoren"
+    es: "a continuacion"
+  - eu: "gero"
+    es: "dempús"
+  - eu: "azkenean"
+    es: "finaument / ara fin"
+  - eu: "bat-batean"
+    es: "de còp"
+  - eu: "bitartean"
+    es: "mentretant"
+  - eu: "geroago"
+    es: "mès tard"
+  - eu: "orduan"
+    es: "alavetz"
+  - eu: "duela bost urte"
+    es: "hè cinc ans"
+  - eu: "1990ean jaio nintzen"
+    es: "neishí en 1990"
+  - eu: "2010ean hasi nintzen"
+    es: "comencè en 2010"
+  - eu: "ezagutu"
+    es: "conéisher (a bèth un)"
+  - eu: "oroitzapen"
+    es: "rebrembe"
+  - eu: "bidaiatu"
+    es: "viatjar"
+  - eu: "ezkondu"
+    es: "maridar-se"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:
-  - eu: jaio nintzen
-    es: neishegui
-  - eu: ezkondu zen
-    es: se maridèc
-  - eu: bidaiatu zuten
-    es: viatgèren
-  - eu: ezagutu nuen
-    es: coneishí
-  - eu: maitemindu nintzen
-    es: m'enamorèri
-  - eu: utzi zuen lana
-    es: deishèc eth trabalh
+  - eu: "jaio nintzen"
+    es: "neishí"
+  - eu: "ezkondu zen"
+    es: "se maridèc"
+  - eu: "bidaiatu zuten"
+    es: "viatgèren"
+  - eu: "ezagutu nuen"
+    es: "coneishí"
+  - eu: "maitemindu nintzen"
+    es: "m'enamorè"
+  - eu: "utzi zuen lana"
+    es: "deishèc eth trabalh"
 ---
 
 Aguesta leçon ei **integradora**: combine eth passat complèt, imperfècte e aspècte progressiu entà qu'aprengues a **condar ua experiéncia** damb era coreografia de temps verbaus qu'utilize eth basc.

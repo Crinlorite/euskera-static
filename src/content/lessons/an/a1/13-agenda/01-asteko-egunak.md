@@ -5,7 +5,7 @@ code: 01-asteko-egunak
 unit: 13-agenda
 level: a1
 order: 1
-title: Días d'a semana y actividatz
+title: 'Días d''a semana y actividaz'
 estimatedMinutes: 9
 covers:
 - days-of-week

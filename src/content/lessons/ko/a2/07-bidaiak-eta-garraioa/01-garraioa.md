@@ -29,20 +29,20 @@ exercises:
   - Aireportuan
   - Errepidean
   answer: 2
-  explanation: '*Aireportua* = 공항. *geltokia*는 기차·버스용, *portua*는 배, *errepidea*는 도로예요.'
+  explanation: '*Aireportua* = 공항. *geltokia*는 기차·버스용, *portua*는 배, *errepidea*는 도로입니다.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
   prompt: 나는 걸어서 출근해요 = lanera ___ joaten naiz.
   answers:
   - oinez
-  explanation: '*Oinez* = 걸어서. *oin*(발)의 굳어진 도구격 형태예요.'
+  explanation: '*Oinez* = 걸어서. *oin*(발)의 굳어진 도구격 형태입니다.'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
   prompt: 기차역은 어디에 있나요? = non dago tren-___?
   answers:
   - geltokia
   - estazioa
-  explanation: '*Geltokia* = 역/정류장 (*gelditu*, 멈추다에서 왔어요). Tren-geltokia, autobus-geltokia.'
+  explanation: '*Geltokia* = 역/정류장 (*gelditu*, 멈추다에서 왔습니다). Tren-geltokia, autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:

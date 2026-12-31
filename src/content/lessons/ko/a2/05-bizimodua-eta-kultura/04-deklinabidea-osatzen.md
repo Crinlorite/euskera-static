@@ -65,18 +65,18 @@ exercises:
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: 친구를 위해
-  - eu: mendiraino
-    es: 산까지
-  - eu: etxerantz
-    es: 집 쪽으로
-  - eu: lagunarengatik
-    es: 친구 때문에
-  - eu: Bilboko jendea
-    es: 빌바오의 사람들
-  - eu: gaurko egunkaria
-    es: 오늘의 신문
+  - eu: "lagunarentzat"
+    es: "친구를 위해"
+  - eu: "mendiraino"
+    es: "산까지"
+  - eu: "etxerantz"
+    es: "집을 향해"
+  - eu: "lagunarengatik"
+    es: "친구 때문에"
+  - eu: "Bilboko jendea"
+    es: "빌바오의 사람들"
+  - eu: "gaurko egunkaria"
+    es: "오늘의 신문"
 ---
 
 이 통합 과에서는 A1에서 배운 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN)에 더해 A2에서 추가되는 **네 가지 새로운 격변화**를 복습합니다. 이 격변화들은 모든 A2 시험에 나오며 바스크어의 "장미"를 완성합니다.

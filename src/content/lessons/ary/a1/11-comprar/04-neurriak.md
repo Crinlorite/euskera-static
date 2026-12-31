@@ -20,24 +20,24 @@ exercises:
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'فالباسكية الكمية كاتجي **قبل** والسلعة كاتجي بلا أداة التعريف: *kilo bat sagar*.'
+  explanation: 'فالباسكية الكمية كتجي **قبل** والسلعة كتجي بلا أداة التعريف: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
-  prompt: '"دزينة ديال البيض" كاتقال…'
+  prompt: '"دزينة ديال البيض" كتقال…'
   options:
   - Arrautza dozena
   - Arrautza bat dozena
   - Dozena bat arrautza
   - Dozena arrautzak
   answer: 2
-  explanation: '"*Dozena bat*" كاتبع نفس القاعدة ديال *kilo bat*: الكمية + السلعة بلا أداة التعريف.'
+  explanation: '"*Dozena bat*" كتبع نفس القاعدة ديال *kilo bat*: الكمية + السلعة بلا أداة التعريف.'
 - id: ex-neur-fb1
   type: fill-in-blank
   prompt: '"نص كيلو ديال الطماطم" = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat
-  explanation: '*Kilo erdi* — "نص كيلو". *Erdi* (نص) كاتجي من مور الوحدة، بالمقلوب على الدارجة.'
+  explanation: '*Kilo erdi* — "نص كيلو". *Erdi* (نص) كتجي من مور الوحدة، بالمقلوب على الدارجة.'
 - id: ex-neur-fb2
   type: fill-in-blank
   prompt: '"كثر/زيد" بالباسكية (باش تطلب شوية زيادة فالحانوت) = ___.'

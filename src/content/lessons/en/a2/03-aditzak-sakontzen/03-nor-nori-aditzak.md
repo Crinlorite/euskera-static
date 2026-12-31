@@ -39,32 +39,32 @@ exercises:
 - id: ex-a2-ad3-fc
   type: flashcards
   cards:
-  - eu: zait
-    es: to me (singular)
-  - eu: zaizu
-    es: to you (singular)
-  - eu: zaio
-    es: to him/her (singular)
-  - eu: zaigu
-    es: to us (singular)
-  - eu: zaizue
-    es: to you all (singular)
-  - eu: zaie
-    es: to them (singular)
-  - eu: zaizkit
-    es: to me (plural)
-  - eu: zaizkio
-    es: to him/her (plural)
-  - eu: gustatu zait
-    es: I liked it
-  - eu: iruditzen zait
-    es: it seems to me
-  - eu: ahaztu zait
-    es: I've forgotten
-  - eu: erori zaio
-    es: he/she dropped it
-  - eu: gertatu zait
-    es: it happened to me
+  - eu: "zait"
+    es: "to me (singular)"
+  - eu: "zaizu"
+    es: "to you (singular)"
+  - eu: "zaio"
+    es: "to him/her (singular)"
+  - eu: "zaigu"
+    es: "to us (singular)"
+  - eu: "zaizue"
+    es: "to you (pl.) (singular)"
+  - eu: "zaie"
+    es: "to them (singular)"
+  - eu: "zaizkit"
+    es: "to me (plural)"
+  - eu: "zaizkio"
+    es: "to him/her (plural)"
+  - eu: "gustatu zait"
+    es: "I liked it"
+  - eu: "iruditzen zait"
+    es: "it seems to me"
+  - eu: "ahaztu zait"
+    es: "I've forgotten"
+  - eu: "erori zaio"
+    es: "he/she dropped it"
+  - eu: "gertatu zait"
+    es: "it happened to me"
 - id: ex-a2-ad3-mp
   type: match-pairs
   pairs:

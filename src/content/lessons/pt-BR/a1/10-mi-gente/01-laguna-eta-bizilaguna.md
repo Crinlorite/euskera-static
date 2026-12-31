@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "Minha turma = nire ___."
   answers: ["kuadrilla", koadrila, lagunartea, lagun-taldea, lagun taldea, lagunak]
-  explanation: "\"Kuadrilla\" é um empréstimo do castelhano \"cuadrilla\", e em Euskal Herria é central na vida social."
+  explanation: '"Kuadrilla" é um empréstimo do espanhol "cuadrilla", e em Euskal Herria é central na vida social.'
 - id: ex-10-01-fc
   type: flashcards
   cards:

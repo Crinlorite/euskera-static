@@ -38,7 +38,7 @@ exercises:
   explanation: 'Ők ketten, többes számú NOR múlt időben: **ziren**. *Ezkondu* = összeházasodni.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Bilbaóban tanult orvosnak = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Bilbaóban tanult orvosnak (évekkel ezelőtt) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (többes szám) + ő múlt időben → többes számú NOR-NORK: egin **zituen**.'

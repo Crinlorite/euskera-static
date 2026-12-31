@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: Qué vò díder "Kaixo"?
   options:
-  - Hola (salutacion)
-  - Adiu (comiat)
-  - Se vos platz
-  - Gràcies
+  - 'Òla (salutacion)'
+  - 'Adiu (comiat)'
+  - 'Se vos platz'
+  - 'Gràcies'
   answer: 0
-  explanation: '"Kaixo" ei era salutacion mès comuna en basc, equivalenta a "hola".'
+  explanation: '"Kaixo" ei era salutacion mès comuna en basc, equivalenta a "òla".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: Ei de net e te tròbes un amic. Com lo saludes?
@@ -44,32 +44,32 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Hola
-  - eu: Hepa / Aupa
-    es: Hola! (informau)
-  - eu: Egun on
-    es: Bon dia
-  - eu: Eguerdi on
-    es: Bon meddia
-  - eu: Arratsalde on
-    es: Bon vrèspe
-  - eu: Gabon
-    es: Bona net
-  - eu: Aspaldiko
-    es: Quant de temps!
-  - eu: Agur
-    es: Adiu
-  - eu: Gero arte
-    es: A lèu
-  - eu: Bihar arte
-    es: A deman
-  - eu: Ondo ibili
-    es: Que vage ben
-  - eu: Eskerrik asko
-    es: Fòrça gràcies
-  - eu: Ez horregatik
-    es: D'arren
+  - eu: "Kaixo"
+    es: "Òla"
+  - eu: "Hepa / Aupa"
+    es: "Òla! (informau)"
+  - eu: "Egun on"
+    es: "Bon dia"
+  - eu: "Eguerdi on"
+    es: "Bon meddia"
+  - eu: "Arratsalde on"
+    es: "Bona tarde"
+  - eu: "Gabon"
+    es: "Bona net"
+  - eu: "Aspaldiko"
+    es: "Quant de temps!"
+  - eu: "Agur"
+    es: "Adiu"
+  - eu: "Gero arte"
+    es: "A lèu"
+  - eu: "Bihar arte"
+    es: "A deman"
+  - eu: "Ondo ibili"
+    es: "Que vage ben"
+  - eu: "Eskerrik asko"
+    es: "Fòrça gràcies"
+  - eu: "Ez horregatik"
+    es: "D'arren"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:

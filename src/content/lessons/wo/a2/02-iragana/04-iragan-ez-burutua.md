@@ -17,7 +17,7 @@ exercises:
   prompt: '"Lan egiten nuen Bilbon" maanaam mooy…'
   options:
   - 'Bu njëkk daan naa liggéey ci Bilbao'
-  - 'Téy liggéey naa ci Bilbao'
+  - 'Tey liggéey naa ci Bilbao'
   - 'Ëllëg dinaa liggéey ci Bilbao'
   - 'Benn bés rekk laa liggéey ci Bilbao'
   answer: 0

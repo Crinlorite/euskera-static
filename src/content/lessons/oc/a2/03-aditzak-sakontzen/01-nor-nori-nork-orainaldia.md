@@ -38,49 +38,49 @@ exercises:
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
-  - eu: dit
-    es: me'u (eth/era)
-  - eu: dizut
-    es: te'u (jo)
-  - eu: diozu
-    es: li ac (tu)
-  - eu: diot
-    es: li ac (jo)
-  - eu: dio
-    es: li ac (eth/era)
-  - eu: digute
-    es: nos ac (eri)
-  - eu: dizugu
-    es: te'u (nosati)
-  - eu: diote
-    es: li ac (eri)
-  - eu: eman
-    es: dar
-  - eu: esan
-    es: díder
-  - eu: erakutsi
-    es: ensenhar / mostrar
-  - eu: oparitu
-    es: regalar
-  - eu: erosi
-    es: crompar
-  - eu: ekarri
-    es: portar
+  - eu: "dit"
+    es: "me'u (eth/era)"
+  - eu: "dizut"
+    es: "te'u (jo)"
+  - eu: "diozu"
+    es: "li ac (tu)"
+  - eu: "diot"
+    es: "li ac (jo)"
+  - eu: "dio"
+    es: "li ac (eth/era)"
+  - eu: "digute"
+    es: "mos ac (eri)"
+  - eu: "dizugu"
+    es: "te'u (nosati)"
+  - eu: "diote"
+    es: "li ac (eri)"
+  - eu: "eman"
+    es: "dar"
+  - eu: "esan"
+    es: "díder"
+  - eu: "erakutsi"
+    es: "ensenhar / mostrar"
+  - eu: "oparitu"
+    es: "regalar"
+  - eu: "erosi"
+    es: "crompar"
+  - eu: "ekarri"
+    es: "portar"
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:
-  - eu: eman dizut
-    es: te l'è dat
-  - eu: eman diot
-    es: le l'è dat
-  - eu: eman digute
-    es: nos ac an dat
-  - eu: esan dizut
-    es: te l'è dit
-  - eu: esan diot
-    es: le l'è dit
-  - eu: erakutsi dit
-    es: me l'a ensenhat
+  - eu: "eman dizut"
+    es: "te l'è dat"
+  - eu: "eman diot"
+    es: "li ac è dat"
+  - eu: "eman digute"
+    es: "mos ac an dat"
+  - eu: "esan dizut"
+    es: "te l'è dit"
+  - eu: "esan diot"
+    es: "li ac è dit"
+  - eu: "erakutsi dit"
+    es: "me l'a ensenhat"
 ---
 
 Eth **NOR-NORI-NORK** ei eth vèrb de **tres arguments**: quauquarrés (NORK) hè quauquarren (NOR) **a quauquarrés** (NORI). En aranés correspon as construccions damb doble pronòm — *te'u dongui*, *li ac diguí*, *me'u ensenhèc*.

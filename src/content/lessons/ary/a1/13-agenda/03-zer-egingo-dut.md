@@ -31,14 +31,14 @@ exercises:
   - ikusten dut
   - ikuste
   answer: 1
-  explanation: 'الأفعال اللي كاتسالي ب *-i* كايزيدو *-ko*: *ikusi → ikusiko*.'
+  explanation: 'الأفعال اللي كتسالي بـ *-i* كيزيدو *-ko*: *ikusi → ikusiko*.'
 - id: ex-fut-fb1
   type: fill-in-blank
   prompt: '"غدا غادي نشوفو" = Bihar ikusi___ dut.'
   answers:
   - ko
   - KO
-  explanation: '*Ikusi* + *-ko* = *ikusiko*. الأداة -ko كاتبين المستقبل.'
+  explanation: '*Ikusi* + *-ko* = *ikusiko*. الأداة -ko كتبين المستقبل.'
 - id: ex-fut-fb2
   type: fill-in-blank
   prompt: '"غادي نمشي معاكم" = Zuekin joan___ naiz.'
@@ -46,7 +46,7 @@ exercises:
   - go
   - GO
   - en
-  explanation: '*Joan* + *-go* (حيت كايسالي ب -n) = *joango*. الأداة كاتولي *-go* من بعد حرف أنفي.'
+  explanation: '*Joan* + *-go* (حيت كيسالي بـ -n) = *joango*. الأداة كتولي *-go* من بعد حرف أنفي.'
 - id: ex-fut-fc
   type: flashcards
   cards:

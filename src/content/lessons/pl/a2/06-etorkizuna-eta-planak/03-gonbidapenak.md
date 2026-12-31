@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = pasuje mi. Pozostałe odrzucają lub odkładają plan: nie mogę / innego dnia / w ogóle mi się nie podoba.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Dlaczego nie pójdziemy w góry?" (proponowanie planu) = …'
+  prompt: '"Może pójdziemy w góry?" (proponowanie planu) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
@@ -60,34 +60,34 @@ exercises:
 - id: ex-a2-et3-fc
   type: flashcards
   cards:
-  - eu: nahi duzu…?
-    es: chcesz…?
-  - eu: zergatik ez…?
-    es: dlaczego nie…?
-  - eu: geratuko gara?
-    es: umawiamy się?
-  - eu: ondo iruditzen zait
-    es: pasuje mi
-  - eu: primeran!
-    es: świetnie!
-  - eu: ados
-    es: zgoda
-  - eu: ezin dut
-    es: nie mogę
-  - eu: sentitzen dut
-    es: przykro mi
-  - eu: beste plan bat daukat
-    es: mam inny plan
-  - eu: beste egun batean
-    es: innego dnia
-  - eu: non geratuko gara?
-    es: gdzie się umawiamy?
-  - eu: zure zain egongo naiz
-    es: będę na ciebie czekać
-  - eu: gonbidatzen zaitut
-    es: zapraszam cię
-  - eu: nire kontu
-    es: ja stawiam / na mój rachunek
+  - eu: "nahi duzu…?"
+    es: "chcesz…?"
+  - eu: "zergatik ez…?"
+    es: "może…? (dosł. dlaczego nie…?)"
+  - eu: "geratuko gara?"
+    es: "umawiamy się?"
+  - eu: "ondo iruditzen zait"
+    es: "pasuje mi"
+  - eu: "primeran!"
+    es: "świetnie!"
+  - eu: "ados"
+    es: "zgoda"
+  - eu: "ezin dut"
+    es: "nie mogę"
+  - eu: "sentitzen dut"
+    es: "przykro mi"
+  - eu: "beste plan bat daukat"
+    es: "mam inny plan"
+  - eu: "beste egun batean"
+    es: "innego dnia"
+  - eu: "non geratuko gara?"
+    es: "gdzie się umawiamy?"
+  - eu: "zure zain egongo naiz"
+    es: "będę na ciebie czekać"
+  - eu: "gonbidatzen zaitut"
+    es: "zapraszam cię"
+  - eu: "nire kontu"
+    es: "ja stawiam / na mój rachunek"
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:

@@ -20,10 +20,10 @@ exercises:
   - Даде му книгата
   - Даде ти книгата
   answer: 2
-  explanation: '*Zion* = NOR-NORI-NORK минало: "той/тя му го". Завършено минало: "даде му".'
+  explanation: '*Zion* = NOR-NORI-NORK минало: "той/тя му го". Минало свършено: "даде му".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Как се казва "Казах ти го"?
+  prompt: 'Как се казва "Казах ти го" (вчера)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "аз ти го (минало)". *Esan nizun* = "казах ти го".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Даде ми една книга = Liburu bat eman ___ .
+  prompt: 'Даде ми една книга (вчера) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "той/тя ми го (минало)".'

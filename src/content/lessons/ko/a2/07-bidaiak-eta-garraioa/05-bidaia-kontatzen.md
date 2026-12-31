@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = 비행기에서 잤다 (과거). 나머지는 미래, 습관, 그리고 현재 시제의 의견입니다.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: 돌아오는 기차를 놓쳤다 = itzulerako trena galdu ___.
+  prompt: '돌아오는 기차를 놓쳤다 (어제) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: '과거 시제 NOR-NORK 동사, ''우리'' 주어: **genuen**. 그럴듯한 여행이라면 빠지지 않는 단골 일화죠.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: 우리는 아주 잘 보냈다 = oso ondo pasatu ___.
+  prompt: '우리는 아주 잘 보냈다 (어제) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = 잘 보내다. 과거 시제, ''우리'' 주어: oso ondo pasatu **genuen**. 좋은 여행을 한마디로 요약하는 문장입니다.'

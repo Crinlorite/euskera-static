@@ -29,7 +29,7 @@ exercises:
   - Harreran
   - Igogailuan
   answer: 2
-  explanation: '*Harrera* = era recepcion (de *hartu*, arrecéber). Es autes: piscina, cosina e ascensor.'
+  explanation: '*Harrera* = era recepcion (de *hartu*, recéber). Es autes: piscina, codina e ascensor.'
 - id: ex-a2-bi3-fb1
   type: fill-in-blank
   prompt: "È hèt ua resèrva entà dues nets = bi gautarako ___ egin dut."
@@ -46,49 +46,49 @@ exercises:
 - id: ex-a2-bi3-fc
   type: flashcards
   cards:
-  - eu: hotela
-    es: er otèl
-  - eu: landetxea
-    es: era casa rurau
-  - eu: aterpetxea
-    es: er albèrgue
-  - eu: gela
-    es: era cramba
-  - eu: gela bikoitza
-    es: cramba doble
-  - eu: banakako gela
-    es: cramba individuau
-  - eu: erreserba
-    es: era resèrva
-  - eu: harrera
-    es: era recepcion
-  - eu: giltza
-    es: era clau
-  - eu: gosaria barne
-    es: esdejoar includit
-  - eu: gau baterako
-    es: entà ua net
-  - eu: bista ederra
-    es: bones vistes
-  - eu: igogailua
-    es: er ascensor
-  - eu: ohea
-    es: eth lieit
+  - eu: "hotela"
+    es: "er otèl"
+  - eu: "landetxea"
+    es: "era casa rurau"
+  - eu: "aterpetxea"
+    es: "era aubèrja"
+  - eu: "gela"
+    es: "era cramba"
+  - eu: "gela bikoitza"
+    es: "cramba doble"
+  - eu: "banakako gela"
+    es: "cramba individuau"
+  - eu: "erreserba"
+    es: "era resèrva"
+  - eu: "harrera"
+    es: "era recepcion"
+  - eu: "giltza"
+    es: "era clau"
+  - eu: "gosaria barne"
+    es: "esdejoar includit"
+  - eu: "gau baterako"
+    es: "entà ua net"
+  - eu: "bista ederra"
+    es: "bones vistes"
+  - eu: "igogailua"
+    es: "er ascensor"
+  - eu: "ohea"
+    es: "eth lhet"
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: È ua resèrva
-  - eu: Zure izena, mesedez?
-    es: Eth vòste nòm, se vos platz?
-  - eu: Hemen duzu giltza
-    es: Ací a era clau
-  - eu: Zer ordutan da gosaria?
-    es: A quina ora ei er esdejoar?
-  - eu: Bista ederra du gelak
-    es: Era cramba a bones vistes
-  - eu: Wifia doan da
-    es: Eth wifi ei de franc
+  - eu: "Erreserba bat daukat"
+    es: "È ua resèrva"
+  - eu: "Zure izena, mesedez?"
+    es: "Eth vòste nòm, se vos platz?"
+  - eu: "Hemen duzu giltza"
+    es: "Ací auetz era clau"
+  - eu: "Zer ordutan da gosaria?"
+    es: "A quina ora ei er esdejoar?"
+  - eu: "Bista ederra du gelak"
+    es: "Era cramba a bones vistes"
+  - eu: "Wifia doan da"
+    es: "Eth wifi ei de franc"
 ---
 
 Ja sabes arribar; ara tòque **dromir**. Der otèl ara casa rurau (*landetxea* — fòrça tipic d'Euskal Herria), aguesta leçon tracte era resèrva, eth check-in e es qüestions dera estada.

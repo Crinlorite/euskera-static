@@ -53,7 +53,7 @@ exercises:
   - gauaz
   - gauetan
   - arratsean
-  explanation: '"Gau" = éjszaka; az "-ean" helyhatározóval: *gauean*.'
+  explanation: '"Gau" = este / éjszaka; az "-ean" helyhatározóval: *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
@@ -76,38 +76,38 @@ exercises:
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: a reggel, a délelőtt
-  - eu: eguerdia
-    es: a dél
-  - eu: arratsaldea
-    es: a délután
-  - eu: iluntzea
-    es: az alkonyat
-  - eu: gaua
-    es: az éjszaka
-  - eu: goizean
-    es: reggel
-  - eu: eguerdian
-    es: délben
-  - eu: arratsaldean
-    es: délután
-  - eu: iluntzean
-    es: alkonyatkor
-  - eu: gauean
-    es: éjjel, este
-  - eu: goizeko zortziak
-    es: reggel nyolc óra
-  - eu: arratsaldeko hirurak
-    es: délután három óra
-  - eu: gaueko hamarrak
-    es: este tíz óra
-  - eu: gaur
-    es: ma
-  - eu: atzo
-    es: tegnap
-  - eu: bihar
-    es: holnap
+  - eu: "goiza"
+    es: "a reggel, a délelőtt"
+  - eu: "eguerdia"
+    es: "a dél"
+  - eu: "arratsaldea"
+    es: "a délután"
+  - eu: "iluntzea"
+    es: "az alkonyat"
+  - eu: "gaua"
+    es: "az este / az éjszaka"
+  - eu: "goizean"
+    es: "reggel"
+  - eu: "eguerdian"
+    es: "délben"
+  - eu: "arratsaldean"
+    es: "délután"
+  - eu: "iluntzean"
+    es: "alkonyatkor"
+  - eu: "gauean"
+    es: "éjjel, este"
+  - eu: "goizeko zortziak"
+    es: "reggel nyolc óra"
+  - eu: "arratsaldeko hirurak"
+    es: "délután három óra"
+  - eu: "gaueko hamarrak"
+    es: "este tíz óra"
+  - eu: "gaur"
+    es: "ma"
+  - eu: "atzo"
+    es: "tegnap"
+  - eu: "bihar"
+    es: "holnap"
 ---
 
 A baszkban a napszakok két kulcstoldalékkal működnek: **`-(e)an`** ("-ban/-ben, -kor") és **`-(e)ko`** ("-i, valamikori"), attól függően, mire használod őket. A jó hír, hogy minden szóval szabályosan kapcsolódnak.

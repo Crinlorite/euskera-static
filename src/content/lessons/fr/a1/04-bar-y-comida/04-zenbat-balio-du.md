@@ -5,7 +5,7 @@ code: 04-zenbat-balio-du
 unit: 04-bar-y-comida
 level: a1
 order: 4
-title: Zenbat balio du ? Prix et quantités
+title: 'Zenbat balio du? Prix et quantités'
 estimatedMinutes: 11
 covers:
 - prices

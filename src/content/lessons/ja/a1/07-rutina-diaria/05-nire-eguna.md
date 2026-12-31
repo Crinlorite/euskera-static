@@ -20,14 +20,14 @@ exercises:
   prompt: 「Zer ordutan esnatzen zara?」の意味は…
   options:
   - '今は何時ですか？'
-  - '何時に起きますか？'
+  - '何時に目が覚めますか？'
   - '何時に寝ますか？'
   - '何時に朝食をとりますか？'
   answer: 1
   explanation: 「Zer ordutan…?」は「何時に…？」という意味です。接尾辞の「-tan」は「〜時に」という役割を果たします。
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: 「7時に起きます」はバスク語でどう言いますか？
+  prompt: '「7時に目が覚めます」はバスク語でどう言いますか？'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
@@ -56,32 +56,32 @@ exercises:
 - id: ex-05-ne-fc
   type: flashcards
   cards:
-  - eu: Zer ordutan esnatzen zara?
-    es: 何時に起きますか？
-  - eu: Zer ordutan oheratzen zara?
-    es: 何時に寝ますか？
-  - eu: Zer egiten duzu goizean?
-    es: 朝は何をしますか？
-  - eu: zazpietan
-    es: 7時に
-  - eu: zortzietan
-    es: 8時に
-  - eu: hamarretan
-    es: 10時に
-  - eu: hamabietan
-    es: 12時に
-  - eu: ordu bietan
+  - eu: "Zer ordutan esnatzen zara?"
+    es: "何時に目が覚めますか？"
+  - eu: "Zer ordutan oheratzen zara?"
+    es: "何時に寝ますか？"
+  - eu: "Zer egiten duzu goizean?"
+    es: "朝は何をしますか？"
+  - eu: "zazpietan"
+    es: "7時に"
+  - eu: "zortzietan"
+    es: "8時に"
+  - eu: "hamarretan"
+    es: "10時に"
+  - eu: "hamabietan"
+    es: "12時に"
+  - eu: "ordu bietan"
     es: "2時に"
-  - eu: bost eta erdietan
-    es: 5時半に
-  - eu: lanera
-    es: 仕事へ
-  - eu: euskaltegira
-    es: エウスカルテギ（バスク語学校）へ
-  - eu: etxera
-    es: 家へ
-  - eu: ohera
-    es: ベッドへ
+  - eu: "bost eta erdietan"
+    es: "5時半に"
+  - eu: "lanera"
+    es: "仕事へ"
+  - eu: "euskaltegira"
+    es: "エウスカルテギ（バスク語学校）へ"
+  - eu: "etxera"
+    es: "家へ"
+  - eu: "ohera"
+    es: "ベッドへ"
 - id: ex-05-ne-mp
   type: match-pairs
   pairs:

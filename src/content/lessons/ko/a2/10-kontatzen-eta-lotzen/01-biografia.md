@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: 전기 — 한 사람의 인생 이야기하기
+title: 'Biografia — 한 사람의 인생 이야기하기'
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -38,7 +38,7 @@ exercises:
   explanation: '그들 두 명, 과거형 NOR 복수: **ziren**. *Ezkondu* = 결혼하다.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: 그는 빌바오에서 의학을 공부했다 = medikuntza-ikasketak Bilbon egin ___.
+  prompt: '그는 빌바오에서 의학을 공부했다 (오래전에) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (복수) + 그/그녀 과거형 → NOR-NORK 복수: egin **zituen**.'

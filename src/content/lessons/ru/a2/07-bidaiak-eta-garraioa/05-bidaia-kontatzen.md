@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = я спал(а) в самолёте (прошедшее время). Остальные: будущее время, привычное действие и мнение в настоящем времени.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Мы опоздали на обратный поезд = itzulerako trena galdu ___.
+  prompt: 'Мы опоздали на обратный поезд (вчера) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK в прошедшем времени, форма «мы»: **genuen**. Классический случай из любой уважающей себя поездки.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Мы очень хорошо провели время = oso ondo pasatu ___.
+  prompt: 'Мы очень хорошо провели время (вчера) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = хорошо проводить время. В прошедшем времени, форма «мы»: oso ondo pasatu **genuen**. Фраза, которая подводит итог любой хорошей поездке.'

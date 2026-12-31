@@ -29,7 +29,7 @@ exercises:
   - txikiagoa
   - txikitxoa
   answer: 2
-  explanation: 'Adjectif + -agoa: *txikia → txikiagoa* (plus petit/e).'
+  explanation: 'Adjectif + -agoa : *txikia → txikiagoa* (plus petit/e).'
 - id: ex-a2-de1-fb1
   type: fill-in-blank
   prompt: "Cette maison est plus grande que celle-là = Etxe hau hura ___ handiagoa da."

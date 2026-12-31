@@ -39,7 +39,7 @@ exercises:
   - sarrera-txartel
   - sarrera txartel
   - tiket
-  explanation: '*Sarrera* = 门票（也指一个地方的物理“入口”）。Kontzertu**rako** = 为了音乐会（表目的）。'
+  explanation: '*Sarrera* = 门票（也指一个地方的物理“入口”）。Kontzertu**rako** = 用于音乐会（表用途）。'
 - id: ex-a2-na5-fb2
   type: fill-in-blank
   prompt: "表演几点开始？= zer ordutan ___ da emanaldia?"

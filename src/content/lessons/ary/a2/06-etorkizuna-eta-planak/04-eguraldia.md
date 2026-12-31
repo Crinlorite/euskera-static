@@ -20,10 +20,10 @@ exercises:
   - طاحت الشتا البارح
   - حبسات الشتا
   answer: 0
-  explanation: '*Ari du* مع ظواهر الجو = كاتوقع دابا: euria ari du (كطيح الشتا)، elurra ari du (كاطيح الثلج).'
+  explanation: '*Ari du* مع ظواهر الجو = كتوقع دابا: euria ari du (كطيح الشتا)، elurra ari du (كطيح الثلج).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
-  prompt: 'النشرة الجوية كاتقول: "Bihar eguzkia aterako da". شنو كايتسناك غدا؟'
+  prompt: 'النشرة الجوية كتقول: "Bihar eguzkia aterako da". شنو كيتسناك غدا؟'
   options:
   - الشتا
   - ريح قوي
@@ -33,14 +33,14 @@ exercises:
   explanation: '*Eguzkia atera* = تخرج الشمس؛ فالمستقبل، *aterako da* — غدا غادي تكون الشمس.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
-  prompt: كيفاش كاتسول على درجة الحرارة؟
+  prompt: 'كيفاش كتسول على درجة الحرارة؟'
   options:
   - Zenbat balio du?
   - Zer ordu da?
   - Zenbat urte dituzu?
   - Zenbat gradu daude?
   answer: 3
-  explanation: '*Zenbat gradu daude?* = شحال من درجة كاينة؟ الأخرين كايسولو على الثمن، الساعة والعمر.'
+  explanation: '*Zenbat gradu daude?* = شحال من درجة كاينة؟ الأخرين كيسولو على الثمن، الساعة والعمر.'
 - id: ex-a2-et4-fb1
   type: fill-in-blank
   prompt: غدا غادي طيح الشتا = bihar euria ___ du.
@@ -49,7 +49,7 @@ exercises:
   - ariko
   - eginen
   - botako
-  explanation: 'النشرة كاتستعمل *egin* فالمستقبل: euria/elurra **egingo du**. رد البال: فالباسكية الجو "كايدير" الشتا.'
+  explanation: 'النشرة كتستعمل *egin* فالمستقبل: euria/elurra **egingo du**. رد البال: فالباسكية الجو "كيدير" الشتا.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
   prompt: "كاين برد بزاف = hotz handia ___ du."

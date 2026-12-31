@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — Scopo e destinazione
+title: 'Helburuzkoak — scopo e destinazione'
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses

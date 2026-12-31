@@ -5,14 +5,14 @@ code: 03-preguntar-nombre
 unit: 01-saludos
 level: a1
 order: 3
-title: Demandar eth nòm
+title: 'Demanar eth nòm'
 estimatedMinutes: 10
 covers:
 - introductions
 exercises:
 - id: ex-03-pn-mc1
   type: multiple-choice
-  prompt: Com demandes "Com te clames?" en basc?
+  prompt: 'Com demanes "Com te dides?" en basc?'
   options:
   - 'Zein da zure izena?'
   - 'Nongoa zara zu?'
@@ -29,18 +29,18 @@ exercises:
 - id: ex-03-pn-fc
   type: flashcards
   cards:
-  - eu: izen
-    es: nòm
-  - eu: nire
-    es: mèn
-  - eu: zure
-    es: tòn (de tu)
-  - eu: bere
-    es: sòn (d'eth/era)
-  - eu: Zein da zure izena?
-    es: Com te clames?
-  - eu: Nire izena Egoitz da
-    es: Eth mèn nòm ei Egoitz
+  - eu: "izen"
+    es: "nòm"
+  - eu: "nire"
+    es: "mèn"
+  - eu: "zure"
+    es: "tòn (de tu)"
+  - eu: "bere"
+    es: "sòn (d'eth/era)"
+  - eu: "Zein da zure izena?"
+    es: "Com te dides?"
+  - eu: "Nire izena Egoitz da"
+    es: "Eth mèn nòm ei Egoitz"
 - id: ex-03-pn-mp
   type: match-pairs
   pairs:

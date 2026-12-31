@@ -138,7 +138,7 @@ exercises:
 | *liburu-denda* | librărie |
 | *loradenda* | florărie |
 
-> Multe cuvinte urmează modelul **produs + denda** ("magazin de…"): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Dacă știi produsul, știi și locul.
+> Multe cuvinte urmează modelul **produs + denda** („magazin de…”): *fruta-denda*, *liburu-denda*, *jantzi-denda*. Dacă știi produsul, știi și locul.
 
 ## Servicii
 
@@ -175,6 +175,6 @@ Observă aceste sufixe productive: apar în mod repetat.
 
 - **-tegi** → loc unde se află ceva: *euskal·tegi* (locul limbii basce), *ile-apain·degi* (locul de aranjat părul), *liburu·tegi* (locul cărților).
 - **-degi / -tegi** → variantă cu aceeași idee: *gasolin·degi*, *okin·degi*.
-- **-etxe** ("casă") → *udal·etxe* (casa consiliului), *osasun·etxe* (casa sănătății), *jatetxe* (loc de mâncat).
+- **-etxe** („casă”) → *udal·etxe* (casa consiliului), *osasun·etxe* (casa sănătății), *jatetxe* (loc de mâncat).
 
 > **Notă culturală:** în multe cartiere și localități basce, **taberna** și **plaza** (piața) sunt principalele puncte de întâlnire, iar **frontoia** (terenul de fronton) se află de obicei lângă biserică. Un *euskaltegi* este exact școala unde înveți această limbă.

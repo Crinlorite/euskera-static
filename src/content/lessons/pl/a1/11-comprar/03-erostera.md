@@ -21,7 +21,7 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Czy poda mi Pan/Pani..., proszę?". Uprzejma i często używana konstrukcja.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Czy poda mi pan/pani..., proszę?". Uprzejma i często używana konstrukcja.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" oznacza…'
@@ -74,36 +74,43 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Kto jest ostatni? (w kolejce)
-  - eu: Zer nahi duzu?
-    es: Czego sobie życzysz?
-  - eu: Jarriko al didazu...?
-    es: Czy poda mi Pan/Pani...?
-  - eu: Hartuko dut
-    es: Wezmę to
-  - eu: 'Eman ogia, mesedez'
-    es: 'Poproszę chleb'
-  - eu: Besterik?
-    es: Coś jeszcze?
-  - eu: Ez, besterik ez
-    es: Nie, to wszystko
-  - eu: Tori!
-    es: Proszę! (podając coś)
-  - eu: Eskerrik asko!
-    es: Dziękuję bardzo!
-  - eu: Zuri!
-    es: Proszę! (w odpowiedzi na podziękowanie)
+  - eu: "Azkena, mesedez?"
+    es: "Kto jest ostatni? (w kolejce)"
+  - eu: "Zer nahi duzu?"
+    es: "Czego sobie życzysz?"
+  - eu: "Jarriko al didazu...?"
+    es: "Czy poda mi pan/pani...?"
+  - eu: "Hartuko dut"
+    es: "Wezmę to"
+  - eu: "Eman ogia, mesedez"
+    es: "Poproszę chleb"
+  - eu: "Besterik?"
+    es: "Coś jeszcze?"
+  - eu: "Ez, besterik ez"
+    es: "Nie, to wszystko"
+  - eu: "Tori!"
+    es: "Proszę! (podając coś)"
+  - eu: "Eskerrik asko!"
+    es: "Dziękuję bardzo!"
+  - eu: "Zuri!"
+    es: "Proszę! (w odpowiedzi na podziękowanie)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
-  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Poproszę kilogram jabłek' }
-  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Czy poda mi Pan/Pani kilogram jabłek?' }
-  - { eu: 'Hartuko dut kilo bat sagar', es: 'Wezmę kilogram jabłek' }
-  - { eu: 'Nolakoa nahi duzu?', es: 'Jakie Pan/Pani chce?' }
-  - { eu: 'Zenbat nahi duzu?', es: 'Ile Pan/Pani chce?' }
-  - { eu: 'Pentsatu duzu?', es: 'Zdecydował/a się Pan/Pani?' }
-  - { eu: 'Zenbat da dena?', es: 'Ile za wszystko?' }
+  - eu: "Eman kilo bat sagar, mesedez"
+    es: "Poproszę kilogram jabłek"
+  - eu: "Jarriko al didazu kilo bat sagar?"
+    es: "Czy poda mi pan/pani kilogram jabłek?"
+  - eu: "Hartuko dut kilo bat sagar"
+    es: "Wezmę kilogram jabłek"
+  - eu: "Nolakoa nahi duzu?"
+    es: "Jakie pan/pani chce?"
+  - eu: "Zenbat nahi duzu?"
+    es: "Ile pan/pani chce?"
+  - eu: "Pentsatu duzu?"
+    es: "Już wybrane?"
+  - eu: "Zenbat da dena?"
+    es: "Ile za wszystko?"
 ---
 
 Ta lekcja uczy zwrotów, które powtarzają się w sklepie. Za pomocą czterech lub pięciu formułek poradzisz sobie w prawie każdej sytuacji.

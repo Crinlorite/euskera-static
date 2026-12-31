@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: 켜다
-  - eu: itzali
-    es: 끄다
-  - eu: gorde
-    es: 저장하다
-  - eu: ezabatu
-    es: 지우다
-  - eu: deskargatu
-    es: 내려받다
-  - eu: partekatu
-    es: 공유하다
+  - eu: "piztu"
+    es: "켜다"
+  - eu: "itzali"
+    es: "끄다"
+  - eu: "gorde"
+    es: "저장하다"
+  - eu: "ezabatu"
+    es: "지우다"
+  - eu: "deskargatu"
+    es: "다운로드하다"
+  - eu: "partekatu"
+    es: "공유하다"
 ---
 
 종이에서 픽셀까지: **일상 기술**에 대한 과입니다. 하루에 백 번은 사용하는 어휘를 이제 바스크어로 배워보세요. 바스크어는 투명하고 잘 만들어진 단어들을 자랑합니다(*pasahitza* = 통과 단어; *sakelakoa* = '주머니 속의 것').

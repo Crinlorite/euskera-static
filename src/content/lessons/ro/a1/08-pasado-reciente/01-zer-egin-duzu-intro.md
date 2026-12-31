@@ -31,48 +31,48 @@ exercises:
   - 'Prima exprimă un trecut recent, a doua un obicei'
   - 'Ambele înseamnă același lucru și sunt interschimbabile'
   answer: 1
-  explanation: 'Aceasta este cheia: participiul + auxiliar FĂRĂ -tzen este trecutul recent. Cu -tzen este obișnuit.'
+  explanation: 'Aceasta este cheia: participiul + auxiliar FĂRĂ -tzen este trecutul recent. Cu -tzen este habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Am mâncat = jan ___ (auxiliar pentru „eu + complement direct”).
+  prompt: 'Am mâncat (azi) = jan ___ (auxiliar pentru „eu + complement direct”).'
   answers:
   - dut
   explanation: '"Jan" (a mânca) este tranzitiv: folosește ukan. „Eu” → *dut*. Rezultat: *jan dut* (am mâncat).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Am mers = joan ___ (auxiliar pentru „eu” fără complement direct).
+  prompt: 'Am mers (azi) = joan ___ (auxiliar pentru „eu” fără complement direct).'
   answers:
   - naiz
   explanation: '"Joan" (a merge) este intranzitiv: folosește izan. „Eu” → *naiz*. Rezultat: *joan naiz* (am mers).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: Ce ai făcut azi?
-  - eu: Zer egin du Mikelek?
-    es: Ce a făcut Mikel?
-  - eu: Zer egin duzue gaur?
-    es: Ce ați făcut azi?
-  - eu: gaur
-    es: azi
-  - eu: gaur goizean
-    es: azi dimineață
-  - eu: gaur arratsaldean
-    es: azi după-amiază
-  - eu: partizipioa
-    es: 'participiu (forma verbului: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: am mâncat
-  - eu: joan naiz
-    es: am mers
-  - eu: ikusi dut
-    es: am văzut
-  - eu: etorri naiz
-    es: am venit
-  - eu: gosaldu dut
-    es: am luat micul dejun
-  - eu: esnatu naiz
-    es: m-am trezit
+  - eu: "Zer egin duzu gaur?"
+    es: "Ce ai făcut azi?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Ce a făcut Mikel?"
+  - eu: "Zer egin duzue gaur?"
+    es: "Ce ați făcut azi?"
+  - eu: "gaur"
+    es: "azi"
+  - eu: "gaur goizean"
+    es: "azi-dimineață"
+  - eu: "gaur arratsaldean"
+    es: "azi după-amiază"
+  - eu: "partizipioa"
+    es: "participiu (forma verbului: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "am mâncat"
+  - eu: "joan naiz"
+    es: "am mers"
+  - eu: "ikusi dut"
+    es: "am văzut"
+  - eu: "etorri naiz"
+    es: "am venit"
+  - eu: "gosaldu dut"
+    es: "am luat micul dejun"
+  - eu: "esnatu naiz"
+    es: "m-am trezit"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

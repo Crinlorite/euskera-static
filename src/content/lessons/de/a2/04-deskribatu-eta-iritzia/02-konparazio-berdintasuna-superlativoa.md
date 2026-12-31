@@ -5,7 +5,7 @@ code: 02-konparazio-berdintasuna-superlativoa
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 2
-title: Berdintasuna eta superlatiboa — Gleichheit und Superlativ
+title: Berdintasuna eta superlatiboa – Gleichheit und Superlativ
 estimatedMinutes: 12
 covers:
 - a2-comp-equality
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-de2-mc1
   type: multiple-choice
-  prompt: '"Hura zu bezain altua da" bedeutet …'
+  prompt: '„Hura zu bezain altua da“ bedeutet …'
   options:
   - Er ist größer als du
   - Er ist so groß wie du
@@ -102,7 +102,7 @@ Für „so ... wie“ mit Adjektiv oder Adverb:
 | So gut wie sein Vater | *Aita **bezain** ona* |
 | Nicht so schnell, wie ich dachte | *Uste nuen **bezain** azkarra ez da* |
 
-> Vollständiger Satz: *Lander **zu bezain altua** da.* — Lander ist so groß wie du.
+> Vollständiger Satz: *Lander **zu bezain altua** da.* – Lander ist so groß wie du.
 
 ## Gleichheit der Menge: *adina / beste*
 
@@ -114,9 +114,9 @@ Für „genauso viel/viele wie“ mit Substantiv oder Menge:
 | Genauso viel Geld wie ich | *Nik **adina** diru* |
 | Genauso viele Jahre wie Anboto | *Anbotok **adina** urte* |
 
-> *Zuk adina urte ditut.* — Ich bin genauso alt wie du (wörtl.: Ich habe genauso viele Jahre wie du).
+> *Zuk adina urte ditut.* – Ich bin genauso alt wie du (wörtl.: Ich habe genauso viele Jahre wie du).
 >
-> *Garazik nik beste irakurtzen du.* — Garazi liest genauso viel wie ich.
+> *Garazik nik beste irakurtzen du.* – Garazi liest genauso viel wie ich.
 
 > **Unterschied:** *bezain* wird bei Eigenschaften (Adjektive/Adverbien) verwendet. *Adina/beste* wird bei Mengen (zählbare oder unzählbare Substantive) verwendet. Manchmal wird das verwechselt – die Faustregel: Wenn das folgende Wort ein **Adjektiv** ist → *bezain*; wenn es ein **Substantiv oder eine Zahl** ist → *adina/beste*.
 
@@ -133,9 +133,9 @@ Eine andere Form der Gleichheit, diesmal für die **Art** oder **Weise**:
 
 > Vergleiche:
 >
-> - *Zu **bezain** altua* — so groß wie du (Eigenschaft)
-> - *Zuk **bezala** hitz egiten du* — spricht wie du (Art und Weise)
-> - *Zuk **adina** ikasten du* — lernt genauso viel wie du (Menge)
+> - *Zu **bezain** altua* – so groß wie du (Eigenschaft)
+> - *Zuk **bezala** hitz egiten du* – spricht wie du (Art und Weise)
+> - *Zuk **adina** ikasten du* – lernt genauso viel wie du (Menge)
 
 ## Superlativ: *-en + a*
 
@@ -152,9 +152,9 @@ Für „der/die/das ...-ste“ fügst du **-en** an das Adjektiv oder Adverb + d
 | *ona* (gut) | **onena** (unregelmäßig: **hoberena**) |
 | *txarra* (schlecht) | **txarrena** / **okerrena** |
 
-> *Liburu hau **politena** da.* — Dieses Buch ist das schönste.
+> *Liburu hau **politena** da.* – Dieses Buch ist das schönste.
 >
-> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* — Donostia ist nach Meinung vieler die schönste Stadt des Baskenlandes.
+> *Donostia Euskal Herriko hiri **politena** da, askoren ustez.* – Donostia ist nach Meinung vieler die schönste Stadt des Baskenlandes.
 
 ## Superlativ + Gruppe: *-etan / -etako*
 
@@ -167,11 +167,11 @@ Wenn du angibst, **innerhalb welcher Gruppe**, verwendest du den Lokativ- oder G
 | Der/Die/Das Beste von allen | *Denetan **onena*** / *Guztietan **onena*** |
 | Der schlimmste der Tage | *Egunetan **txarrena*** |
 
-> *Klaseko ikasle **azkarrena** da.* — Er/Sie ist der/die schnellste Schüler/in der Klasse.
+> *Klaseko ikasle **azkarrena** da.* – Er/Sie ist der/die schnellste Schüler/in der Klasse.
 >
-> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* — Der höchste Berg des Baskenlandes ist Hiru Erregeen Mahaia (der Tisch der drei Könige).
+> *Euskal Herriko mendi **altuena** Hiru Erregeen Mahaia da.* – Der höchste Berg des Baskenlandes ist Hiru Erregeen Mahaia (der Tisch der drei Könige).
 
-## *Gehien / gutxien* — am meisten / am wenigsten
+## *Gehien / gutxien* – am meisten / am wenigsten
 
 Superlativ-Äquivalente für Menge oder Häufigkeit:
 
@@ -185,9 +185,9 @@ Superlativ-Äquivalente für Menge oder Häufigkeit:
 
 Typische Sätze:
 
-- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* — Hiru Erregeen Mahaia (der Tisch der drei Könige) ist der höchste Berg des Baskenlandes.
-- *Korrika euskararen aldeko ekintza **handiena** da.* — Korrika ist die größte Aktion zur Förderung der baskischen Sprache.
-- *Sanferminak festa famatuenak dira.* — San Fermín ist das berühmteste Fest.
+- *Hiru Erregeen Mahaia Euskal Herriko mendi **altuena** da.* – Hiru Erregeen Mahaia (der Tisch der drei Könige) ist der höchste Berg des Baskenlandes.
+- *Korrika euskararen aldeko ekintza **handiena** da.* – Korrika ist die größte Aktion zur Förderung der baskischen Sprache.
+- *Sanferminak festa famatuenak dira.* – San Fermín ist das berühmteste Fest.
 
 ## Eselsbrücke
 

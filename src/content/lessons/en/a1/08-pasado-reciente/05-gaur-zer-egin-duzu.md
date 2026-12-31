@@ -36,12 +36,12 @@ exercises:
   explanation: 'In Basque, the subject of transitive verbs takes the NORK marker (-k): *Mikel**ek*** has read the newspaper.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "I had toast and coffee for breakfast = *Tostadak eta kafea* ___ ___ (fill in: participle + auxiliary for 'I')."
+  prompt: 'I had toast and coffee for breakfast (today) = *Tostadak eta kafea* ___ ___ (fill in: participle + auxiliary for ''I'').'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "For 'to have/eat several things', *ditut* is used (plural auxiliary of *ukan*): *hartu ditut*. *gosaldu ditut* also works."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'I walked to the euskaltegi = *Euskaltegira oinez* ___ ___ (fill in: participle + auxiliary).'
+  prompt: 'I walked to the euskaltegi (today) = *Euskaltegira oinez* ___ ___ (fill in: participle + auxiliary).'
   answers:
   - joan naiz
   explanation: '*Joan* (intransitive) + *naiz* for 1st person = *joan naiz*.'

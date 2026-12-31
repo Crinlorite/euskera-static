@@ -21,20 +21,20 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Könntest du mir… geben, bitte?". Eine höfliche und gebräuchliche Struktur.'
+  explanation: '„Jarriko al didazu… mesedez?“ = „Könntest du mir… geben, bitte?“. Eine höfliche und gebräuchliche Struktur.'
 - id: ex-erostera-mc2
   type: multiple-choice
-  prompt: '"Hartuko dut" bedeutet …'
+  prompt: '„Hartuko dut“ bedeutet …'
   options:
   - 'Ich nehme es'
   - 'Ich möchte es nicht'
   - 'Hast du es?'
   - 'Es ist teuer'
   answer: 0
-  explanation: '*Hartuko dut* — Futur von *hartu* (nehmen). Wird verwendet, um den Kauf zu bestätigen.'
+  explanation: '*Hartuko dut* – Futur von *hartu* (nehmen). Wird verwendet, um den Kauf zu bestätigen.'
 - id: ex-erostera-fb1
   type: fill-in-blank
-  prompt: 'Um nach der Reihe zu fragen: "Wer ist der Letzte, bitte?" → ___, mesedez?'
+  prompt: 'Um nach der Reihe zu fragen: „Wer ist der Letzte, bitte?“ → ___, mesedez?'
   answers:
   - Azkena
   - azkena
@@ -48,7 +48,7 @@ exercises:
   explanation: '*Azkena, mesedez?* ist die universelle Formel, um zu fragen, wer der Letzte in einer Schlange ist.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Verkäufer: "Sonst noch etwas?" auf Baskisch = "___?"'
+  prompt: 'Verkäufer: „Sonst noch etwas?“ auf Baskisch = „___?“'
   answers:
   - Besterik
   - besterik
@@ -70,30 +70,30 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* oder *Besterik nahi duzu?* — "Sonst noch etwas?" / "Möchtest du sonst noch etwas?"'
+  explanation: '*Besterik?* oder *Besterik nahi duzu?* – „Sonst noch etwas?“ / „Möchtest du sonst noch etwas?“'
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Wer ist der Letzte, bitte? (in der Schlange)
-  - eu: Zer nahi duzu?
-    es: Was möchtest du?
-  - eu: Jarriko al didazu...?
-    es: Könntest du mir... geben?
-  - eu: Hartuko dut
-    es: Ich nehme es
-  - eu: 'Eman ogia, mesedez'
-    es: 'Gib mir das Brot, bitte'
-  - eu: Besterik?
-    es: Sonst noch etwas?
-  - eu: Ez, besterik ez
-    es: Nein, sonst nichts.
-  - eu: Tori!
-    es: Hier, bitte!
-  - eu: Eskerrik asko!
-    es: Vielen Dank!
-  - eu: Zuri!
-    es: Danke ebenfalls! (Antwort auf Danke)
+  - eu: "Azkena, mesedez?"
+    es: "Wer ist der Letzte, bitte? (in der Schlange)"
+  - eu: "Zer nahi duzu?"
+    es: "Was möchtest du?"
+  - eu: "Jarriko al didazu...?"
+    es: "Könntest du mir... geben?"
+  - eu: "Hartuko dut"
+    es: "Ich nehme es"
+  - eu: "Eman ogia, mesedez"
+    es: "Gib mir das Brot, bitte"
+  - eu: "Besterik?"
+    es: "Sonst noch etwas?"
+  - eu: "Ez, besterik ez"
+    es: "Nein, sonst nichts."
+  - eu: "Tori!"
+    es: "Hier, bitte!"
+  - eu: "Eskerrik asko!"
+    es: "Vielen Dank!"
+  - eu: "Zuri!"
+    es: "Ich habe zu danken! (Antwort auf Danke)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
@@ -112,12 +112,12 @@ In dieser Lektion lernst du die Sätze, die im Laden immer wieder vorkommen. Mit
 
 In kleinen Läden stellt man sich an. Die grundlegende Formulierung beim Eintreten ist:
 
-- **Azkena, mesedez?** — Wer ist der Letzte, bitte?
+- **Azkena, mesedez?** – Wer ist der Letzte, bitte?
 
 Wenn du an der Reihe bist, wird man dich fragen:
 
-- **Zer nahi duzu?** — Was möchtest du?
-- **Esan!** — Ja, bitte? (wörtlich „Sag!“)
+- **Zer nahi duzu?** – Was möchtest du?
+- **Esan!** – Ja, bitte? (wörtlich „Sag!“)
 
 ## Sagen, was du möchtest
 
@@ -133,20 +133,20 @@ Drei gängige Arten, von umgangssprachlicher zu höflicher:
 
 ## Fragen des Verkäufers
 
-- **Nolakoa nahi duzu?** — Wie möchtest du es? (welche Qualität / Sorte)
-- **Zenbat nahi duzu?** — Wie viel möchtest du?
-- **Besterik?** / **Besterik nahi duzu?** — Sonst noch etwas?
-- **Pentsatu duzu?** — Hast du dich schon entschieden?
+- **Nolakoa nahi duzu?** – Wie möchtest du es? (welche Qualität / Sorte)
+- **Zenbat nahi duzu?** – Wie viel möchtest du?
+- **Besterik?** / **Besterik nahi duzu?** – Sonst noch etwas?
+- **Pentsatu duzu?** – Hast du dich schon entschieden?
 
 Und zum Abschluss:
 
-- **Ez, besterik ez. Eskerrik asko.** — Nein, sonst nichts. Vielen Dank.
+- **Ez, besterik ez. Eskerrik asko.** – Nein, sonst nichts. Vielen Dank.
 
 ## Den Einkauf abschließen
 
-- **Zenbat da dena?** — Wie viel macht das zusammen?
-- **Tori!** — Hier, bitte! (beim Übergeben des Geldes)
-- **Eskerrik asko! Agur!** — Danke! Tschüss!
-- **Zuri! Agur!** — Ich habe zu danken! Tschüss! (Antwort des Verkäufers)
+- **Zenbat da dena?** – Wie viel macht das zusammen?
+- **Tori!** – Hier, bitte! (beim Übergeben des Geldes)
+- **Eskerrik asko! Agur!** – Danke! Tschüss!
+- **Zuri! Agur!** – Ich habe zu danken! Tschüss! (Antwort des Verkäufers)
 
 > **Kultureller Hinweis:** *Tori* ist ein kurzes Wort, das sehr häufig verwendet wird, wenn man etwas von Hand zu Hand weitergibt: Geld, eine Tasche, einen Schlüssel. Es ist sehr nützlich, es früh zu lernen.

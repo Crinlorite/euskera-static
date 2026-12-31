@@ -42,7 +42,7 @@ exercises:
   - Lana
   - beharra
   - lan egin behar
-  explanation: '*Lana dut / lan egin behar dut* — «у меня есть работа / я должен работать».'
+  explanation: '*Lana dut / lan egin behar dut* — «у меня есть работа / мне нужно работать».'
 - id: ex-laf-fb2
   type: fill-in-blank
   prompt: «Встречаемся в девять» = ___ geratuko gara.
@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — «в девять часов» (инессив, множественное число для времени).'
+  explanation: '*Bederatzietan* — «в девять часов» (местный падеж, множественное число для времени).'
 - id: ex-laf-fc
   type: flashcards
   cards:

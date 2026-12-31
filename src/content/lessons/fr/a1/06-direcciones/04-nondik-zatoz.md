@@ -47,7 +47,7 @@ exercises:
   explanation: « Lan » + etik = « lanetik » (du travail, origine). « Nator » = je viens (forme synthétique de etorri).
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Combinez origine et destination : « Je viens de la banque et je vais au supermarché » :'
+  prompt: 'Combine origine et destination : « Je viens de la banque et je vais au supermarché » :'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa

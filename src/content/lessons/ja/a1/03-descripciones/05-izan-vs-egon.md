@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: 「Maialenは陽気だ（一般的に、彼女はそういう人だ）」と言うには…を使います。
+  prompt: '「マイアレンは陽気だ（一般的に、彼女はそういう人だ）」と言うには…を使います。'
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -24,7 +24,7 @@ exercises:
   explanation: 恒常的な性質 → *izan* + `-a` が付いた形容詞。
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "「今日、Maialenは嬉しい/喜んでいる（これは状態だ）」と言うには…を使います。"
+  prompt: '「今日、マイアレンは嬉しい/喜んでいる（これは状態だ）」と言うには…を使います。'
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"

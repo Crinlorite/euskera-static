@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" معناها…'
   options:
-  - pintxo
-  - ساندويتش
-  - طبسيل مخلط (plato combinado)
-  - ديسير
+  - 'pintxo'
+  - 'ساندويتش'
+  - 'طبسيل مخلط'
+  - 'ديسير'
   answer: 1
   explanation: '*ogitartekoa* جاية من *ogi* (الخبز) + *arte* (بين): "داكشي اللي بين جوج طرفات ديال الخبز" — يعني الساندويتش.'
 - id: ex-pin-mc2
@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat" كتطيح ليه `-a` ملي كيجي مع *bat*؛ الوصف (*tortilla*) كيجي اللول.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Plato combinado" (طبسيل مخلط) بالباسكية = ___ ___.'
+  prompt: '"طبسيل مخلط" بالباسكية = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu

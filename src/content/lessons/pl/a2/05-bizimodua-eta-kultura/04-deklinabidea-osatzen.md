@@ -15,17 +15,17 @@ covers:
 exercises:
 - id: ex-a2-bz4-mc1
   type: multiple-choice
-  prompt: '"Lagunarentzat opari bat erosi dut" oznacza…'
+  prompt: '„Lagunarentzat opari bat erosi dut” oznacza…'
   options:
   - Kupiłem prezent od przyjaciela
   - Kupiłem prezent dla przyjaciela
   - Kupiłem prezent z przyjacielem
   - Kupiłem prezent z powodu przyjaciela
   answer: 1
-  explanation: 'Sufiks *-rentzat* to destynatyw (przypadek przeznaczeniowy): „dla X”. *Lagunarentzat* = dla przyjaciela.'
+  explanation: 'Przyrostek *-rentzat* to destynatyw (przypadek przeznaczeniowy): „dla X”. *Lagunarentzat* = dla przyjaciela.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
-  prompt: Co oznacza "Bilboraino joan zen"?
+  prompt: 'Co oznacza „Bilboraino joan zen”?'
   options:
   - Wrócił z Bilbao
   - Przejechał przez Bilbao

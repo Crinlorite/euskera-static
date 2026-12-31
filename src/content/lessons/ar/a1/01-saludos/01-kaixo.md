@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: ماذا تعني "Kaixo"؟
   options:
-  - مرحباً
-  - وداعاً
-  - من فضلك
-  - شكراً
+  - 'مرحبًا'
+  - 'وداعًا'
+  - 'من فضلك'
+  - 'شكرًا'
   answer: 0
-  explanation: '"Kaixo" هي التحية الأكثر شيوعًا في اللغة الباسكية، وتعادل "مرحباً".'
+  explanation: '"Kaixo" هي التحية الأكثر شيوعًا في اللغة الباسكية، وتعادل "مرحبًا".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: الوقت ليل وأنت تقابل صديقًا. كيف تحييه؟
@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: مرحباً
-  - eu: Hepa / Aupa
-    es: مرحباً! (غير رسمي)
-  - eu: Egun on
-    es: صباح الخير
-  - eu: Eguerdi on
-    es: ظهيرة سعيدة
-  - eu: Arratsalde on
-    es: مساء الخير
-  - eu: Gabon
-    es: تصبح على خير / ليلة سعيدة
-  - eu: Aspaldiko
-    es: كم مضى من الوقت!
-  - eu: Agur
-    es: وداعاً
-  - eu: Gero arte
-    es: إلى اللقاء
-  - eu: Bihar arte
-    es: إلى الغد
-  - eu: Ondo ibili
-    es: بالتوفيق
-  - eu: Eskerrik asko
-    es: شكراً جزيلاً
-  - eu: Ez horregatik
-    es: على الرحب والسعة
+  - eu: "Kaixo"
+    es: "مرحبًا"
+  - eu: "Hepa / Aupa"
+    es: "مرحبًا! (غير رسمي)"
+  - eu: "Egun on"
+    es: "صباح الخير"
+  - eu: "Eguerdi on"
+    es: "ظهيرة سعيدة"
+  - eu: "Arratsalde on"
+    es: "مساء الخير"
+  - eu: "Gabon"
+    es: "مساء الخير / تصبح على خير"
+  - eu: "Aspaldiko"
+    es: "كم مضى من الوقت!"
+  - eu: "Agur"
+    es: "وداعًا"
+  - eu: "Gero arte"
+    es: "إلى اللقاء"
+  - eu: "Bihar arte"
+    es: "إلى الغد"
+  - eu: "Ondo ibili"
+    es: "بالتوفيق"
+  - eu: "Eskerrik asko"
+    es: "شكرًا جزيلًا"
+  - eu: "Ez horregatik"
+    es: "على الرحب والسعة"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: مرحبًا
-  - eu: Agur
-    es: وداعاً
-  - eu: Egun on
-    es: صباح الخير
-  - eu: Gabon
-    es: تصبح على خير
-  - eu: Gero arte
-    es: إلى اللقاء
-  - eu: Eskerrik asko
-    es: شكرًا جزيلًا
+  - eu: "Kaixo"
+    es: "مرحبًا"
+  - eu: "Agur"
+    es: "وداعًا"
+  - eu: "Egun on"
+    es: "صباح الخير"
+  - eu: "Gabon"
+    es: "مساء الخير / تصبح على خير"
+  - eu: "Gero arte"
+    es: "إلى اللقاء"
+  - eu: "Eskerrik asko"
+    es: "شكرًا جزيلًا"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'مساء الخير = Arratsalde ___.'

@@ -23,7 +23,7 @@ exercises:
     - "Hark ... egiten du → hau ... naiz → bera ... zara"
     - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: "أولاً تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيراً تحكي ماذا تفعل (Berak Z egiten du)."
+  explanation: 'أولًا تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيرًا تحكي ماذا تفعل (Berak Z egiten du).'
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" تعني...'
@@ -57,40 +57,40 @@ exercises:
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: جاري/جارتي
-  - eu: nire bizilagunak
-    es: جيراني
-  - eu: nire ondoko bizilaguna
-    es: جاري/جارتي المجاور/ة
-  - eu: lehenengo solairukoa
-    es: من الطابق الأول
-  - eu: bigarren solairukoa
-    es: من الطابق الثاني
-  - eu: jatorra
-    es: ودود/ة
-  - eu: atsegina
-    es: لطيف/ة
-  - eu: alaia
-    es: مرح/ة
-  - eu: lasaia
-    es: هادئ/ة
-  - eu: berritsua
-    es: ثرثار/ة
-  - eu: zaratatsua
-    es: صاخب/ة
-  - eu: jubilatua
-    es: متقاعد/ة
-  - eu: gaztea
-    es: شاب/ة
-  - eu: zaharra
-    es: كبير/ة في السن
-  - eu: Asko hitz egiten du
-    es: يتحدث/تتحدث كثيراً
-  - eu: Ez dut askotan ikusten
-    es: لا أراه/أراها غالبًا
-  - eu: Beti pozik dago
-    es: دائماً سعيد/ة
+  - eu: "nire bizilaguna"
+    es: "جاري/جارتي"
+  - eu: "nire bizilagunak"
+    es: "جيراني"
+  - eu: "nire ondoko bizilaguna"
+    es: "جاري/جارتي المجاور/ة"
+  - eu: "lehenengo solairukoa"
+    es: "من الطابق الأول"
+  - eu: "bigarren solairukoa"
+    es: "من الطابق الثاني"
+  - eu: "jatorra"
+    es: "ودود/ة"
+  - eu: "atsegina"
+    es: "لطيف/ة"
+  - eu: "alaia"
+    es: "مرح/ة"
+  - eu: "lasaia"
+    es: "هادئ/ة"
+  - eu: "berritsua"
+    es: "ثرثار/ة"
+  - eu: "zaratatsua"
+    es: "صاخب/ة"
+  - eu: "jubilatua"
+    es: "متقاعد/ة"
+  - eu: "gaztea"
+    es: "شاب/ة"
+  - eu: "zaharra"
+    es: "كبير/ة في السن"
+  - eu: "Asko hitz egiten du"
+    es: "يتحدث/تتحدث كثيرًا"
+  - eu: "Ez dut askotan ikusten"
+    es: "لا أراه/أراها غالبًا"
+  - eu: "Beti pozik dago"
+    es: "دائمًا سعيد/ة"
 ---
 
 يدمج هذا الدرس كل ما ورد في الوحدة 10. هنا ستتدرب على شيء ملموس ومفيد: **وصف ثلاثة من جيرانك** بجمل بسيطة ولكن مترابطة. إنه الاختبار الحقيقي للمستوى A1 — وهو بالضبط ما يتم التدرب عليه في العروض التقديمية الأولى في الفصل.

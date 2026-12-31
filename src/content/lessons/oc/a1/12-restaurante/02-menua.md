@@ -16,22 +16,22 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen platera" vò díder…'
   options:
-  - Pòstres
-  - Prumèr plat
-  - Dusau plat
-  - Beguda
+  - 'Pòstre'
+  - 'Prumèr plat'
+  - 'Dusau plat'
+  - 'Beguda'
   answer: 1
   explanation: '*Lehen platera* — prumèr plat. *Lehen* vò díder "prumèr".'
 - id: ex-menu-mc2
   type: multiple-choice
   prompt: '"Postrea" en aranés ei…'
   options:
-  - Beguda
-  - Aperitiu
-  - Pòstres
-  - Plat principau
+  - 'Beguda'
+  - 'Aperitiu'
+  - 'Pòstre'
+  - 'Plat principau'
   answer: 2
-  explanation: '*Postrea* — pòstres. Era traduccion ei dirècta.'
+  explanation: '*Postrea* — pòstre. Era traduccion ei dirècta.'
 - id: ex-menu-fb1
   type: fill-in-blank
   prompt: '"Menú deth dia" = Eguneko ___'
@@ -40,7 +40,7 @@ exercises:
   explanation: '*Eguneko menua* — literaument "eth menú deth dia" (eguneko = deth dia).'
 - id: ex-menu-fb2
   type: fill-in-blank
-  prompt: 'Demanes "ensalada e peish". Eth cambrèr confirme: "Hasteko, entsalada eta bigarrenerako, ___."'
+  prompt: 'Demanes "enciam e peish". Eth crambèr confirme: "Hasteko, entsalada eta bigarrenerako, ___."'
   answers:
   - arraina
   - arrainkia
@@ -48,57 +48,57 @@ exercises:
 - id: ex-menu-fc
   type: flashcards
   cards:
-  - eu: menua
-    es: menú
-  - eu: karta
-    es: carta
-  - eu: eguneko menua
-    es: menú deth dia
-  - eu: lehen platera
-    es: prumèr plat
-  - eu: bigarren platera
-    es: dusau plat
-  - eu: postrea
-    es: pòstre
-  - eu: edaria
-    es: beguda
-  - eu: entsalada
-    es: ensalada
-  - eu: zopa
-    es: sopa
-  - eu: arraina
-    es: peish
-  - eu: haragia
-    es: carn
-  - eu: legatza
-    es: lui
-  - eu: bakailaoa
-    es: bacalhau
-  - eu: oilaskoa
-    es: poth
-  - eu: txuleta
-    es: costèla
-  - eu: izozkia
-    es: gelat
-  - eu: sagar tarta
-    es: tarta de poma
-  - eu: flana
-    es: flam
+  - eu: "menua"
+    es: "menú"
+  - eu: "karta"
+    es: "carta"
+  - eu: "eguneko menua"
+    es: "menú deth dia"
+  - eu: "lehen platera"
+    es: "prumèr plat"
+  - eu: "bigarren platera"
+    es: "dusau plat"
+  - eu: "postrea"
+    es: "pòstre"
+  - eu: "edaria"
+    es: "beguda"
+  - eu: "entsalada"
+    es: "enciam"
+  - eu: "zopa"
+    es: "sopa"
+  - eu: "arraina"
+    es: "peish"
+  - eu: "haragia"
+    es: "carn"
+  - eu: "legatza"
+    es: "merluç"
+  - eu: "bakailaoa"
+    es: "bacalhà"
+  - eu: "oilaskoa"
+    es: "poth"
+  - eu: "txuleta"
+    es: "costelha"
+  - eu: "izozkia"
+    es: "gelat"
+  - eu: "sagar tarta"
+    es: "tarta de poma"
+  - eu: "flana"
+    es: "flan"
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: prumèr plat
-  - eu: bigarren platera
-    es: dusau plat
-  - eu: postrea
-    es: pòstres
-  - eu: edaria
-    es: beguda
-  - eu: eguneko menua
-    es: menú deth dia
-  - eu: karta
-    es: carta
+  - eu: "lehen platera"
+    es: "prumèr plat"
+  - eu: "bigarren platera"
+    es: "dusau plat"
+  - eu: "postrea"
+    es: "pòstre"
+  - eu: "edaria"
+    es: "beguda"
+  - eu: "eguneko menua"
+    es: "menú deth dia"
+  - eu: "karta"
+    es: "carta"
 ---
 
 Saber liéger eth menú te daurís pòrtes. Ena màger part des jatetxeak veiràs era estructura classica de tres parts: prumèr, dusau e pòstre.

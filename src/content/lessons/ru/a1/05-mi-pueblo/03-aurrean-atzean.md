@@ -15,22 +15,22 @@ exercises:
 - id: ex-aatz-mp
   type: match-pairs
   pairs:
-  - eu: aurrean
-    es: перед
-  - eu: atzean
-    es: сзади
-  - eu: ondoan
-    es: рядом
-  - eu: gainean
-    es: на / сверху
-  - eu: azpian
-    es: под
-  - eu: artean
-    es: между
-  - eu: ezkerrean
-    es: слева
-  - eu: eskuinean
-    es: справа
+  - eu: "aurrean"
+    es: "спереди"
+  - eu: "atzean"
+    es: "сзади"
+  - eu: "ondoan"
+    es: "рядом"
+  - eu: "gainean"
+    es: "на, над"
+  - eu: "azpian"
+    es: "под"
+  - eu: "artean"
+    es: "между"
+  - eu: "ezkerrean"
+    es: "слева"
+  - eu: "eskuinean"
+    es: "справа"
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '«Кошка под столом» — правильное слово:'

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-bi3-mc1
   type: multiple-choice
-  prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" 的意思是…'
+  prompt: '"Gela bikoitz bat nahi nuke, gosaria barne" 的意思是……'
   options:
   - 一间不含早餐的单人房
   - 一间含早餐的双人房

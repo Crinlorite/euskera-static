@@ -26,7 +26,7 @@ exercises:
   explanation: 'Muster: Menge + Produkt ohne Artikel: **kilo erdi sagar** (ein halbes Kilo Äpfel).'
 - id: ex-eros-mc2
   type: multiple-choice
-  prompt: '"Es gibt kein Brot" sagt man...'
+  prompt: '„Es gibt kein Brot“ sagt man...'
   options:
   - Ez dago ogia
   - Ez dago ogirik
@@ -36,12 +36,12 @@ exercises:
   explanation: 'Bei Verneinung + unbestimmtem Objekt verwendet man den Partitiv *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
-  prompt: "\"Wie viel macht das zusammen?\" = Zenbat da ___?"
+  prompt: '„Wie viel macht das zusammen?“ = Zenbat da ___?'
   answers: ["dena", "denera", guztia, guztira, denetara, orotara, guzia, den-dena]
   explanation: "*Dena* bedeutet „alles“."
 - id: ex-eros-fb2
   type: fill-in-blank
-  prompt: "Um zu fragen, ob sie ein Produkt haben: \"Haben Sie Milch?\" = Esne___ badaukazue?"
+  prompt: 'Um zu fragen, ob sie ein Produkt haben: „Haben Sie Milch?“ = Esne___ badaukazue?'
   answers: ["rik", a]
   explanation: "Existenzfrage mit unbestimmtem Objekt = Partitiv **-rik** (esne**rik**)."
 - id: ex-eros-fc
@@ -97,32 +97,32 @@ Bevor wir losgehen, schauen wir in den Kühlschrank (*hozkailua*) und den Schran
 
 Um zu fragen, ob ein Geschäft ein Produkt hat, verwende den **Partitiv `-(r)ik`**:
 
-- *Ogi**rik** baduzu?* — Hast du Brot?
-- *Sagar**rik** ba al duzue?* — Habt ihr Äpfel?
-- *Esne**rik** behar al dugu?* — Brauchen wir Milch?
+- *Ogi**rik** baduzu?* – Hast du Brot?
+- *Sagar**rik** ba al duzue?* – Habt ihr Äpfel?
+- *Esne**rik** behar al dugu?* – Brauchen wir Milch?
 
 Und um zu sagen, dass es etwas NICHT gibt:
 
-- *Ez dago ogi**rik**.* — Es gibt kein Brot.
-- *Ez daukat sagar**rik**.* — Ich habe keine Äpfel.
+- *Ez dago ogi**rik**.* – Es gibt kein Brot.
+- *Ez daukat sagar**rik**.* – Ich habe keine Äpfel.
 
-> Der Partitiv `-(r)ik` wird bei unbestimmten Dingen in Fragen und in Verneinungen verwendet; bei der Aussage kehrt man zum Artikel zurück (*Esnea behar dugu* — „wir brauchen Milch“). Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
+> Der Partitiv `-(r)ik` wird bei unbestimmten Dingen in Fragen und in Verneinungen verwendet; bei der Aussage kehrt man zum Artikel zurück (*Esnea behar dugu* – „wir brauchen Milch“). Die Form des Produkts steht ohne Artikel (*ogi**rik***, nicht *ogiarik*).
 
 ## Den Einkauf auf Geschäfte aufteilen
 
 Ein typisches Gespräch bei der Planung:
 
-> — *Non erosiko dugu ogia?* — Wo kaufen wir das Brot?
+> — *Non erosiko dugu ogia?* – Wo kaufen wir das Brot?
 >
-> — *Okindegian, jakina!* — In der Bäckerei, natürlich.
+> — *Okindegian, jakina!* – In der Bäckerei, natürlich.
 >
-> — *Eta arraina?* — Und den Fisch?
+> — *Eta arraina?* – Und den Fisch?
 >
-> — *Auzoko arrandegian.* — Im Fischgeschäft im Viertel.
+> — *Auzoko arrandegian.* – Im Fischgeschäft im Viertel.
 >
-> — *Frutak eta barazkiak?* — Und das Obst und Gemüse?
+> — *Frutak eta barazkiak?* – Und das Obst und Gemüse?
 >
-> — *Plazan, beti bezala.* — Auf dem Marktplatz, wie immer.
+> — *Plazan, beti bezala.* – Auf dem Marktplatz, wie immer.
 
 ## Mini-Dialog im Obstladen
 
@@ -148,7 +148,7 @@ Ein typisches Gespräch bei der Planung:
 
 1. **Menge + Produkt:** *kilo bat sagar*, *litro erdi esne*, *dozena bat arrautza*.
 2. **Höflich bitten:** *Jarriko al didazu...?* / *Eman..., mesedez*.
-3. **Den Einkauf abschließen:** *Zenbat da dena? — X euro. — Tori! — Eskerrik asko!*
+3. **Den Einkauf abschließen:** *Zenbat da dena? – X euro. – Tori! – Eskerrik asko!*
 4. **Verneinung mit einem Produkt:** *Ez dago ...rik* (mit Partitiv).
 
 > **Kultureller Hinweis:** Viele Familien erledigen die Einkäufe „für den Tag“ in den Läden im Viertel (fruta-denda, harategia) und gehen nur für abgepackte Produkte in den Supermarkt. Es ist eine sehr verbreitete Mischung von Einkaufsmöglichkeiten, die man besonders samstagmorgens in jedem Dorf bemerkt.

@@ -36,12 +36,12 @@ exercises:
   explanation: 'În bască, subiectul verbelor tranzitive poartă marca NORK (-k): Mikel**ek** a citit ziarul.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Am luat la micul dejun pâine prăjită și cafea = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu\")."
+  prompt: 'Am luat la micul dejun pâine prăjită și cafea (azi) = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu ditut*. Merge și *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Am mers pe jos la euskaltegi = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar pentru „eu”).'
+  prompt: 'Am mers pe jos la euskaltegi (azi) = Euskaltegira oinez ___ ___ (completează: participiu + auxiliar pentru „eu”).'
   answers:
   - joan naiz
   explanation: „Joan" intranzitiv + „naiz" pentru persoana I = „joan naiz".

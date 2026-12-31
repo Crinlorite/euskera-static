@@ -70,30 +70,30 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* или *Besterik nahi duzu?* — "нещо друго?" / "искаш ли нещо друго?"'
+  explanation: '*Besterik?* или *Besterik nahi duzu?* — "нещо друго?" / "искате ли нещо друго?"'
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Кой е последен? (на опашката)
-  - eu: Zer nahi duzu?
-    es: Какво искаш?
-  - eu: Jarriko al didazu...?
-    es: Ще ми сложите ли...?
-  - eu: Hartuko dut
-    es: Ще го взема
-  - eu: 'Eman ogia, mesedez'
-    es: 'Дайте ми хляба, моля'
-  - eu: Besterik?
-    es: Нещо друго?
-  - eu: Ez, besterik ez
-    es: Не, нищо друго
-  - eu: Tori!
-    es: Заповядай!
-  - eu: Eskerrik asko!
-    es: Много благодаря!
-  - eu: Zuri!
-    es: И аз на теб! (отговор на благодарността)
+  - eu: "Azkena, mesedez?"
+    es: "Кой е последен? (на опашката)"
+  - eu: "Zer nahi duzu?"
+    es: "Какво искате?"
+  - eu: "Jarriko al didazu...?"
+    es: "Ще ми сложите ли...?"
+  - eu: "Hartuko dut"
+    es: "Ще го взема"
+  - eu: "Eman ogia, mesedez"
+    es: "Дайте ми хляба, моля"
+  - eu: "Besterik?"
+    es: "Нещо друго?"
+  - eu: "Ez, besterik ez"
+    es: "Не, нищо друго"
+  - eu: "Tori!"
+    es: "Заповядай!"
+  - eu: "Eskerrik asko!"
+    es: "Много благодаря!"
+  - eu: "Zuri!"
+    es: "И аз на Вас! (отговор на благодарността)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

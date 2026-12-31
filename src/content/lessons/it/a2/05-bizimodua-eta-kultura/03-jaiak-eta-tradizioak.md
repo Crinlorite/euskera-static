@@ -34,7 +34,7 @@ exercises:
   explanation: '*Lehen... orain...* è la formula di comparazione temporale "prima... adesso..." molto tipica per parlare di cambiamenti culturali.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: Come si dice «sia in estate che in inverno»?
+  prompt: 'Come si dice "sia in estate che in inverno"?'
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan

@@ -20,7 +20,7 @@ exercises:
   - dut
   - daude
   answer: 1
-  explanation: '*nago* = "sò". Eth vèrb *egon* a era sua pròpia conjugacion, distinta de *izan*.'
+  explanation: '*nago* = "sò". Eth vèrb *egon* a era sua pròpria conjugason, distinta de *izan*.'
 - id: ex-egon-mc2
   type: multiple-choice
   prompt: "Vòs díder \"Sò cansada\". Quina ei era forma naturau?"
@@ -46,59 +46,59 @@ exercises:
 - id: ex-egon-fc
   type: flashcards
   cards:
-  - eu: nago
-    es: sò
-  - eu: zaude
-    es: ès
-  - eu: dago
-    es: ei
-  - eu: gaude
-    es: èm
-  - eu: zaudete
-    es: ètz
-  - eu: daude
-    es: son
-  - eu: pozik
-    es: content
-  - eu: triste
-    es: triste
-  - eu: nekatuta
-    es: cansat
-  - eu: haserre
-    es: enrabiat
-  - eu: lasai
-    es: tranquil (estat)
-  - eu: urduri
-    es: nerviós (estat)
-  - eu: gaixorik
-    es: malaut
-  - eu: ondo
-    es: ben
-  - eu: gaizki
-    es: mau
-  - eu: Nola zaude?
-    es: Com vas?
-  - eu: Zer moduz zaude?
-    es: Quin tau?
+  - eu: "nago"
+    es: "sò"
+  - eu: "zaude"
+    es: "ès"
+  - eu: "dago"
+    es: "ei"
+  - eu: "gaude"
+    es: "èm"
+  - eu: "zaudete"
+    es: "ètz"
+  - eu: "daude"
+    es: "son"
+  - eu: "pozik"
+    es: "content"
+  - eu: "triste"
+    es: "trist"
+  - eu: "nekatuta"
+    es: "cansat"
+  - eu: "haserre"
+    es: "enrabiat"
+  - eu: "lasai"
+    es: "tranquil (estat)"
+  - eu: "urduri"
+    es: "nerviós (estat)"
+  - eu: "gaixorik"
+    es: "malaut"
+  - eu: "ondo"
+    es: "ben"
+  - eu: "gaizki"
+    es: "mau"
+  - eu: "Nola zaude?"
+    es: "Com vas?"
+  - eu: "Zer moduz zaude?"
+    es: "Quin va?"
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: content
-  - eu: triste
-    es: triste
-  - eu: nekatuta
-    es: cansat
-  - eu: haserre
-    es: enfadat
-  - eu: gaixorik
-    es: malaut
-  - eu: ondo
-    es: ben
-  - eu: gaizki
-    es: mau
-  - eu: lasai
-    es: tranquil (ara)
+  - eu: "pozik"
+    es: "content"
+  - eu: "triste"
+    es: "trist"
+  - eu: "nekatuta"
+    es: "cansat"
+  - eu: "haserre"
+    es: "enrabiat"
+  - eu: "gaixorik"
+    es: "malaut"
+  - eu: "ondo"
+    es: "ben"
+  - eu: "gaizki"
+    es: "mau"
+  - eu: "lasai"
+    es: "tranquil (ara)"
 ---
 
 En basc i a dus vèrbs diferents entà çò qu'en castelhan se ditz damb "ser" e "estar" (en aranés s'emplegue "èster"). Ja coneishes **izan** ("èster" entàs qualitats). Ara vedem **egon**, que se tradusís coma "èster" quan parlam d'**estats passatgèrs**: com ei quauquarrés aué, ara madeish, en aguest moment.

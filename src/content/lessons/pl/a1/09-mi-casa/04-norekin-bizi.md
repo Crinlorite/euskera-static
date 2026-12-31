@@ -28,7 +28,7 @@ exercises:
     es: ze współlokatorami
 - id: ex-09-04-mc1
   type: multiple-choice
-  prompt: Sufiks -rekin (sociativus) oznacza…
+  prompt: 'Przyrostek -rekin (socjatyw) oznacza…'
   options:
   - do
   - od
@@ -42,7 +42,7 @@ exercises:
   answers:
   - kin
   - ekin
-  explanation: 'W liczbie mnogiej sufiks to „-ekin”: guraso + -ekin = gurasoekin (z rodzicami).'
+  explanation: 'W liczbie mnogiej przyrostek to „-ekin”: guraso + -ekin = gurasoekin (z rodzicami).'
 - id: ex-09-04-mc2
   type: multiple-choice
   prompt: „Bikotekidearekin bizi naiz” oznacza...

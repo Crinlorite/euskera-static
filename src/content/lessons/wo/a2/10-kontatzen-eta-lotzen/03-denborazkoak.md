@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etxera iritsi nintzenean, deitu nizun" maanaam mooy…'
   options:
-  - Balaa àgg kër, woo naa la
-  - Bi ma àggee kër, woo naa la
-  - Dinaa la woo bu àggee kër
-  - Bu ma àggee, yow nga ma woo
+  - 'Balaa àgg kër, woo naa la'
+  - 'Bi ma àggee kër, woo naa la'
+  - 'Dinaa la woo bu àggee kër'
+  - 'Bi ma doon àgg, yow nga ma woo'
   answer: 1
-  explanation: 'Pase + **-nean** = «bu…»: iritsi nintzen + -ean → iritsi nintzen**ean** (bu àgg).'
+  explanation: 'Pase + **-nean** = «bi…»: iritsi nintzen + -ean → iritsi nintzen**ean** (bi ma àggee).'
 - id: ex-a2-ko3-mc2
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — kañ la nelaw bu digg daanu?'
@@ -42,7 +42,7 @@ exercises:
   explanation: '*Atera aurretik* = balaa génn. Bu njëkk naan «gannaaw», yeneen yi di soppi jamono walla maanaa.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
-  prompt: Bu taw, damaa jàng ci kër = euria egiten ___, etxean irakurtzen dut.
+  prompt: 'Bu taw, damay jàng ci kër = euria egiten ___, etxean irakurtzen dut.'
   answers:
   - duenean
   - duenetan
@@ -50,7 +50,7 @@ exercises:
   - duen bakoitzean
   - duen aldiro
   - duen guztietan
-  explanation: 'Prezan + -nean: egiten du → egiten du**enean** (bu taw). -n bu démb + -ean bu téy: mbir yi dajee.'
+  explanation: 'Prezan + -nean: egiten du → egiten du**enean** (bu taw). -n bu démb + -ean bu tey: mbir yi dajee.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
   prompt: "Gannaaw reer, danuy génn doxantu = afaldu ___, paseatzera ateratzen gara."
@@ -59,30 +59,30 @@ exercises:
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
-  - eu: iristen naizenean
-    es: bu ma àgg / bu ma àggee
-  - eu: iritsi nintzenean
-    es: bi ma àggee
-  - eu: euria egiten duenean
-    es: bu taw
-  - eu: txikia nintzenean
-    es: bu ma doonoon ndaw
-  - eu: bazkaldu aurretik
-    es: balaa lekk
-  - eu: bazkaldu ondoren
-    es: gannaaw lekk
-  - eu: lanera joan baino lehen
-    es: balaa dem liggéey
-  - eu: afaldu eta gero
-    es: gannaaw reer
-  - eu: bitartean
-    es: ci digg loolu
-  - eu: lo egiten duen bitartean
-    es: bu mu nelaw
-  - eu: ordurako
-    es: ci booba
-  - eu: harrezkero
-    es: booba ba léegi
+  - eu: "iristen naizenean"
+    es: "bu ma àgg / bu ma àggee"
+  - eu: "iritsi nintzenean"
+    es: "bi ma àggee"
+  - eu: "euria egiten duenean"
+    es: "bu taw"
+  - eu: "txikia nintzenean"
+    es: "bi ma nekkee ndaw"
+  - eu: "bazkaldu aurretik"
+    es: "balaa lekk"
+  - eu: "bazkaldu ondoren"
+    es: "gannaaw lekk"
+  - eu: "lanera joan baino lehen"
+    es: "balaa dem liggéey"
+  - eu: "afaldu eta gero"
+    es: "gannaaw reer"
+  - eu: "bitartean"
+    es: "ci digg loolu"
+  - eu: "lo egiten duen bitartean"
+    es: "bu mu nelaw"
+  - eu: "ordurako"
+    es: "ci booba"
+  - eu: "harrezkero"
+    es: "booba ba léegi"
 - id: ex-a2-ko3-mp
   type: match-pairs
   pairs:

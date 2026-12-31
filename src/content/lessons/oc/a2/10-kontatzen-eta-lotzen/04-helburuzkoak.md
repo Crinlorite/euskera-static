@@ -29,20 +29,20 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Movement + **-tzera**: ikastera etorri naiz (èi viengut A apréner), bazkaltzera noa (vau A dinar).'
+  explanation: 'Movement + **-tzera**: ikastera etorri naiz (è vengut A apréner), bazkaltzera noa (vau A dinar).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
-  prompt: "\"Èi viengut a ajudar-te\" = …"
+  prompt: '"È vengut a ajudar-te" = …'
   options:
     - "Zuri laguntzera etorri naiz"
     - "Zuri laguntzeko da"
     - "Zuri lagundu nizun"
     - "Niri laguntzen ari zara"
   answer: 0
-  explanation: "Etorri (movement) + laguntz**era** = èi viengut a ajudar(-te). Es autes: \"ei entà ajudar-te\", \"t'ajudèri\" e \"m'estàs ajudant tu a jo\"."
+  explanation: 'Etorri (movement) + laguntz**era** = è vengut a ajudar(-te). Es autes: "ei entà ajudar-te", "t''ajudè" e "m''ès en tot ajudar tu a jo".'
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: Èi besonh ulhères entà liéger = betaurrekoak behar ditut ___.
+  prompt: 'È besonh ulhères entà liéger = betaurrekoak behar ditut ___.'
   answers:
   - irakurtzeko
   - leitzeko
@@ -58,45 +58,45 @@ exercises:
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:
-  - eu: ikasteko
-    es: entà apréner
-  - eu: irakurtzeko
-    es: entà liéger
-  - eu: lo egiteko
-    es: entà dormir
-  - eu: ordaintzeko
-    es: entà pagar
-  - eu: ikastera
-    es: a apréner (movement)
-  - eu: bazkaltzera
-    es: a dinar (movement)
-  - eu: erostera noa
-    es: vau a crompar
-  - eu: bisitatzera etorri dira
-    es: an viengut a visitar
-  - eu: zertarako?
-    es: entà qué?
-  - eu: horretarako
-    es: entad açò
-  - eu: laguntzeko prest
-    es: disposat/ada a ajudar
-  - eu: denbora aurrezteko
-    es: entà estauviar temps
+  - eu: "ikasteko"
+    es: "entà apréner"
+  - eu: "irakurtzeko"
+    es: "entà liéger"
+  - eu: "lo egiteko"
+    es: "entà dormir"
+  - eu: "ordaintzeko"
+    es: "entà pagar"
+  - eu: "ikastera"
+    es: "a apréner (movement)"
+  - eu: "bazkaltzera"
+    es: "a dinar (movement)"
+  - eu: "erostera noa"
+    es: "vau a crompar"
+  - eu: "bisitatzera etorri dira"
+    es: "an vengut a visitar"
+  - eu: "zertarako?"
+    es: "entà qué?"
+  - eu: "horretarako"
+    es: "entad aquerò"
+  - eu: "laguntzeko prest"
+    es: "disposat/ada a ajudar"
+  - eu: "denbora aurrezteko"
+    es: "entà estauviar temps"
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:
-  - eu: Zertarako da hau?
-    es: Entà qué ei açò?
-  - eu: Idazteko da
-    es: Ei entà escríuer
-  - eu: Nora zoaz?
-    es: Ent'a on vas?
-  - eu: Ogia erostera
-    es: A crompar pan
-  - eu: Zertara etorri da?
-    es: A qué a viengut?
-  - eu: Agur esatera
-    es: A díder adiu
+  - eu: "Zertarako da hau?"
+    es: "Entà qué ei açò?"
+  - eu: "Idazteko da"
+    es: "Ei entà escríuer"
+  - eu: "Nora zoaz?"
+    es: "Tà on vas?"
+  - eu: "Ogia erostera"
+    es: "A crompar pan"
+  - eu: "Zertara etorri da?"
+    es: "A qué a vengut?"
+  - eu: "Agur esatera"
+    es: "A díder adiu"
 ---
 
 Penultima leçon deth nivèu: exprimir **eth propòsit** — entà qué servís quauquarren e a qué vas. Dus sufixes frairs, ua règla de repartiment plan clara.

@@ -79,22 +79,22 @@ exercises:
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: 부탁합니다
-  - eu: eskerrik asko
-    es: 정말 고마워요
-  - eu: ez horregatik
-    es: 천만에요
-  - eu: Nahi duzu...?
-    es: 원하니...?
-  - eu: Hartuko dut
-    es: 마실게요
-  - eu: Aizu!
-    es: 저기요!
-  - eu: Niretzat
-    es: 저에게는 (나를 위해)
-  - eu: ona
-    es: 좋은
+  - eu: "mesedez"
+    es: "부탁합니다"
+  - eu: "eskerrik asko"
+    es: "정말 감사합니다"
+  - eu: "ez horregatik"
+    es: "천만에요"
+  - eu: "Nahi duzu...?"
+    es: "원하니...?"
+  - eu: "Hartuko dut"
+    es: "마실게요"
+  - eu: "Aizu!"
+    es: "저기요!"
+  - eu: "Niretzat"
+    es: "저는..."
+  - eu: "ona"
+    es: "좋은"
 ---
 
 바에서 주문하는 것은 바스크어로 말할 줄 알게 될 가장 유용한 것 중 하나입니다. 기본 공식은 매우 간단합니다: 원하는 것의 이름 + **bat** (하나) + **mesedez** (부탁합니다). 이게 다입니다.

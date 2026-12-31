@@ -35,17 +35,17 @@ exercises:
   prompt: Я живу в Доностии = Donostia___ bizi naiz.
   answers:
   - n
-  explanation: Для обозначения места жительства используется местный падеж (локатив) `-(e)n` ("в"). Donostia + -n = Donostian (конечная "a" сохраняется).
+  explanation: 'Для обозначения места жительства используется местный падеж `-(e)n` («в»). Donostia + -n = Donostian (конечная "a" сохраняется).'
 - id: ex-05-nz-mc2
   type: multiple-choice
-  prompt: Как сказать "Где ты живёшь?"
+  prompt: 'Как сказать «Где ты живёшь?»'
   options:
   - Nongoa zara?
   - Non bizi zara?
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '"Non" — это "где", "bizi zara" — это "ты живёшь" — дословно: "Где ты живёшь?"'
+  explanation: '"Non" — это «где», "bizi zara" — это «ты живёшь» — дословно: «Где ты живёшь?»'
 - id: ex-05-nz-fc
   type: flashcards
   cards:

@@ -38,44 +38,49 @@ exercises:
   explanation: "*Ordaindu* — fey. *Ordain dezaket?* — \"ndax mën naa fey?\"."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: "\"Amu ma weccit\" = Ez ___ kanbiorik."
+  prompt: '"Amuma weccit" = Ez ___ kanbiorik.'
   answers: ["daukat", "dut"]
   explanation: "*Daukat* — \"am naa\" (ci *eduki*); *dut* itam mën na. Ak negasooŋ + obje bu ñu ràññeewul → *kanbio**rik***."
 - id: ex-kont-fc
   type: flashcards
   cards:
-  - eu: kontua
-    es: kont bi
-  - eu: Kontua, mesedez
-    es: Kont bi, ngir Yàlla
-  - eu: Atera kontua, mesedez
-    es: Indil ma kont bi, ngir Yàlla
-  - eu: Kobratuko al didazu?
-    es: Ndax mën naa la fey?
-  - eu: Zenbat da dena?
-    es: Ñaata la lépp?
-  - eu: Txartelaz ordain dezaket?
-    es: Ndax mën naa fey ak kart?
-  - eu: dirua
-    es: xaalis
-  - eu: txartela
-    es: kart
-  - eu: kanbioa
-    es: weccit
-  - eu: Ez daukat kanbiorik
-    es: Amu ma weccit
-  - eu: Tori!
-    es: Jëlal!
-  - eu: Eskerrik asko, oso goxo zegoen
-    es: Jërejëf bu bare, neexoon na lool
+  - eu: "kontua"
+    es: "kont bi"
+  - eu: "Kontua, mesedez"
+    es: "Kont bi, ngir Yàlla"
+  - eu: "Atera kontua, mesedez"
+    es: "Indil ma kont bi, ngir Yàlla"
+  - eu: "Kobratuko al didazu?"
+    es: "Ndax mën naa la fey?"
+  - eu: "Zenbat da dena?"
+    es: "Ñaata la lépp?"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "Ndax mën naa fey ak kart?"
+  - eu: "dirua"
+    es: "xaalis"
+  - eu: "txartela"
+    es: "kart"
+  - eu: "kanbioa"
+    es: "weccit"
+  - eu: "Ez daukat kanbiorik"
+    es: "Amuma weccit"
+  - eu: "Tori!"
+    es: "Jëlal!"
+  - eu: "Eskerrik asko, oso goxo zegoen"
+    es: "Jërejëf bu bare, neexoon na lool"
 - id: ex-kont-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Fukk ak juróomi euro ak ñaar-fukki santiim' }
-  - { eu: 'Eskudirutan ordainduko dut', es: 'Dinaa fey ak xaalis bu loxo' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Sa weccit a ngii' }
-  - { eu: 'Zuri! Agur!', es: 'Yow itam, jërëjëf! Ba beneen!' }
-  - { eu: 'Hurrengora arte!', es: 'Ba beneen yoon!' }
+  - eu: "Hamabost euro eta hogei zentimo"
+    es: "Fukk ak juróomi euro ak ñaar-fukki santiim"
+  - eu: "Eskudirutan ordainduko dut"
+    es: "Dinaa fey ak xaalis bu loxo"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Sa weccit a ngii"
+  - eu: "Zuri! Agur!"
+    es: "Yow itam! Ba beneen!"
+  - eu: "Hurrengora arte!"
+    es: "Ba beneen yoon!"
 ---
 
 Jeexitalu lekk bi am na anamam bu tuuti: laaj kont bi, fey, te tàggu.

@@ -44,7 +44,7 @@ exercises:
   - 仕事場から来ます
   - 仕事場はここにあります
   answer: 2
-  explanation: '"Lan" + etik = "lanetik"（仕事場から、起点）。"Nator" = 私は来る（etorriの総合形）。'
+  explanation: '"Lan" + etik = "lanetik"（仕事場から、起点）。"Nator" = 私は来る（etorriの統合形）。'
 - id: ex-nzt-mc3
   type: multiple-choice
   prompt: 起点と終点を組み合わせて：「銀行から来て、スーパーへ行きます」：
@@ -184,7 +184,7 @@ exercises:
 
 > — *Aupa, **nondik zatoz**?* — やあ！どこから来たの？
 >
-> — *Lanetik nator. Eta zu, **nora zoaz**?* — 仕事場からだよ。君はどこへ行くの？
+> — *Lanetik nator. Eta zu, **nora zoaz**?* — 仕事場からだよ。あなたはどこへ行くの？
 >
 > — *Supermerkatura noa, afaria erostera.* — スーパーへ行くんだ、夕食を買いにね。
 >

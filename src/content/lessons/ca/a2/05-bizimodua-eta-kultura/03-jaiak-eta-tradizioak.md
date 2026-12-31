@@ -34,7 +34,7 @@ exercises:
   explanation: '*Lehen... orain...* és la fórmula de comparació temporal "abans... ara..." molt típica per parlar de canvis culturals.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: Com es diu «tant a l'estiu com a l'hivern»?
+  prompt: 'Com es diu "tant a l''estiu com a l''hivern"?'
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan

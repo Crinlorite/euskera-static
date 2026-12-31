@@ -21,7 +21,7 @@ exercises:
   - 明日、何をしますか？
   - 今、何時ですか？
   answer: 1
-  explanation: 「Egin」は「する」の分詞です。「duzu」は「ukan」の「君」に対する形です。合わせて「君はした」となります。
+  explanation: '「Egin」は「する」の分詞です。「duzu」は「ukan」の「あなた」に対する形です。合わせて「あなたはした」となります。'
 - id: ex-01-zedi-mc2
   type: multiple-choice
   prompt: 「egunero gosaltzen dut」と「gaur gosaldu dut」を比べてみましょう。違いは何ですか？
@@ -34,45 +34,45 @@ exercises:
   explanation: これがポイントです。分詞 + 助動詞で *-tzen* がない形は最近の過去を表します。*-tzen* が付くと習慣を表します。
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: 私は食べました = jan ___ （「私 + 目的語」の助動詞）。
+  prompt: '私は食べました（今日） = jan ___ （「私 + 目的語」の助動詞）。'
   answers:
   - dut
   explanation: 「Jan」（食べる）は他動詞なので、「ukan」を使います。「私」→ *dut*。結果：*jan dut*（私は食べました）。
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: 私は行きました = joan ___ （目的語なしの「私」の助動詞）。
+  prompt: '私は行きました（今日） = joan ___ （目的語なしの「私」の助動詞）。'
   answers:
   - naiz
   explanation: 「Joan」（行く）は自動詞なので、「izan」を使います。「私」→ *naiz*。結果：*joan naiz*（私は行きました）。
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: 今日、何をしましたか？
-  - eu: Zer egin du Mikelek?
-    es: ミケルは何をしましたか？
-  - eu: Zer egin duzue gaur?
-    es: 君たちは今日、何をしましたか？
-  - eu: gaur
-    es: 今日
-  - eu: gaur goizean
-    es: 今日の朝
-  - eu: gaur arratsaldean
-    es: 今日の午後
-  - eu: partizipioa
-    es: 分詞（動詞の形：jan, edan, joan, ikusi）
-  - eu: jan dut
-    es: 私は食べました
-  - eu: joan naiz
-    es: 私は行きました
-  - eu: ikusi dut
-    es: 私は見ました
-  - eu: etorri naiz
-    es: 私は来ました
-  - eu: gosaldu dut
-    es: 私は朝食をとりました
-  - eu: esnatu naiz
-    es: 私は目が覚めました
+  - eu: "Zer egin duzu gaur?"
+    es: "今日、何をしましたか？"
+  - eu: "Zer egin du Mikelek?"
+    es: "ミケルは何をしましたか？"
+  - eu: "Zer egin duzue gaur?"
+    es: "あなたたちは今日、何をしましたか？"
+  - eu: "gaur"
+    es: "今日"
+  - eu: "gaur goizean"
+    es: "今日の朝"
+  - eu: "gaur arratsaldean"
+    es: "今日の午後"
+  - eu: "partizipioa"
+    es: "分詞（動詞の形：jan, edan, joan, ikusi）"
+  - eu: "jan dut"
+    es: "私は食べました"
+  - eu: "joan naiz"
+    es: "私は行きました"
+  - eu: "ikusi dut"
+    es: "私は見ました"
+  - eu: "etorri naiz"
+    es: "私は来ました"
+  - eu: "gosaldu dut"
+    es: "私は朝食をとりました"
+  - eu: "esnatu naiz"
+    es: "私は目が覚めました"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

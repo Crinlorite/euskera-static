@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-esk-mc1
   type: multiple-choice
-  prompt: 「前菜にはサラダにします」は…
+  prompt: '「一皿目はサラダにします」は…'
   options:
   - 'Hasteko, entsalada hartuko dut'
   - 'Hasteko, entsalada hartu dut'
@@ -67,13 +67,20 @@ exercises:
 - id: ex-esk-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hasteko, entsalada', es: 'まず、サラダを' }
-  - { eu: 'Bigarrenerako, legatza', es: 'メインにはメルルーサを' }
-  - { eu: 'Postrerako, izozkia', es: 'デザートにはアイスクリームを' }
-  - { eu: 'Edateko, ardo zuria', es: '飲み物には白ワインを' }
-  - { eu: 'Niretzat legatza, eta zuretzat?', es: '私にはメルルーサ、では、あなたには？' }
-  - { eu: 'Niretzat legatza eta beretzat haragia', es: '私にはメルルーサ、彼／彼女には肉を' }
-  - { eu: 'Nahiago dut arraina haragia baino', es: '肉より魚のほうが好きです' }
+  - eu: "Hasteko, entsalada"
+    es: "まず、サラダを"
+  - eu: "Bigarrenerako, legatza"
+    es: "メインにはメルルーサを"
+  - eu: "Postrerako, izozkia"
+    es: "デザートにはアイスクリームを"
+  - eu: "Edateko, ardo zuria"
+    es: "飲み物には白ワインを"
+  - eu: "Niretzat legatza, eta zuretzat?"
+    es: "私にはメルルーサ、では、あなたには？"
+  - eu: "Niretzat legatza eta beretzat haragia"
+    es: "私にはメルルーサ、彼/彼女には肉を"
+  - eu: "Nahiago dut arraina haragia baino"
+    es: "肉より魚のほうが好きです"
 ---
 
 このレッスンでは、テーブルで注文するための表現をまとめます。lehen/bigarren/postrea（一皿目・二皿目・デザート）の組み立て方、「私には」の言い方、そして好みの伝え方です。

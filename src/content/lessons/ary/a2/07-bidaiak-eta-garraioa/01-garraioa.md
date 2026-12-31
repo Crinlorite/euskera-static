@@ -22,7 +22,7 @@ exercises:
   explanation: '*Galdu* = ضيّع / فاتو. أحزن جملة فأي لاكار: فاتني التران.'
 - id: ex-a2-bi1-mc2
   type: multiple-choice
-  prompt: فين كاتسنى الطيارة؟
+  prompt: 'فين كتسنى الطيارة؟'
   options:
   - Geltokian
   - Portuan
@@ -32,17 +32,17 @@ exercises:
   explanation: '*Aireportua* = المطار. *geltokia* ديال التران/الطوبيس، *portua* ديال البابورات، و *errepidea* هي الطريق.'
 - id: ex-a2-bi1-fb1
   type: fill-in-blank
-  prompt: كانمشي للخدمة على رجلي = lanera ___ joaten naiz.
+  prompt: 'كنمشي للخدمة على رجلي = lanera ___ joaten naiz.'
   answers:
   - oinez
-  explanation: '*Oinez* = على رجلك، غادي. هي حالة instrumental قديمة ديال *oin* (رجل).'
+  explanation: '*Oinez* = على رجلك، غادي. هي صيغة قديمة ديال حالة الوسيلة من *oin* (رجل).'
 - id: ex-a2-bi1-fb2
   type: fill-in-blank
   prompt: فين كاينة لاكار ديال التران؟ = non dago tren-___?
   answers:
   - geltokia
   - estazioa
-  explanation: '*Geltokia* = لاكار/البلاصة فين كايوقف (من *gelditu*، وقف). Tren-geltokia، autobus-geltokia.'
+  explanation: '*Geltokia* = لاكار/البلاصة فين كيوقف (من *gelditu*، وقف). Tren-geltokia، autobus-geltokia.'
 - id: ex-a2-bi1-fc
   type: flashcards
   cards:

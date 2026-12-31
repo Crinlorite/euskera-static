@@ -19,12 +19,12 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = o padrón; *errolda-agiria* = o volant d''empadronamiento. O paper mas demandau d''o concello.'
+  explanation: '*Errolda* = o padrón; *errolda-agiria* = o volant d''empadronamiento. O paper más demandau d''o concello.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
   options:
-  - 'Puedes ir-ie sin cita previa'
+  - 'Puez ir-ie sin cita previa'
   - 'Cal demandar cita en a web'
   - 'A web de citas no funciona'
   - 'Te clamarán pa dar-te cita'

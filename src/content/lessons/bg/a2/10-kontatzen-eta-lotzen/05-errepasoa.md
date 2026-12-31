@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Непряк въпрос в бъдеще време: egongo da → egongo de**n**. С -la би било твърдение («че е»), не съмнение.'
+  explanation: 'Непряк въпрос в бъдеще време: egongo da → egongo de**n**. С -la би било твърдение ("че е"), не съмнение.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: ПРЕГОВОР · Когато бях малка, ходех на плаж = txikia ___, hondartzara joan ohi nintzen.

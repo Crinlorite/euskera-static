@@ -25,31 +25,37 @@ exercises:
   prompt: Nire izena Maialen ___.
   answers:
   - da
-  explanation: '"Da" は "izan"（～である）の三人称の形です。ここでの主語は "izena" です。'
+  explanation: '"Da" は "izan"（〜である）の三人称の形です。ここでの主語は "izena" です。'
 - id: ex-03-pn-fc
   type: flashcards
   cards:
-  - eu: izen
-    es: 名前
-  - eu: nire
-    es: 私の
-  - eu: zure
-    es: あなたの
-  - eu: bere
-    es: 彼／彼女の
-  - eu: Zein da zure izena?
-    es: お名前は何ですか？
-  - eu: Nire izena Egoitz da
-    es: 私の名前はEgoitzです
+  - eu: "izen"
+    es: "名前"
+  - eu: "nire"
+    es: "私の"
+  - eu: "zure"
+    es: "あなたの"
+  - eu: "bere"
+    es: "彼/彼女の"
+  - eu: "Zein da zure izena?"
+    es: "お名前は何ですか？"
+  - eu: "Nire izena Egoitz da"
+    es: "私の名前はエゴイツです"
 - id: ex-03-pn-mp
   type: match-pairs
   pairs:
-  - { eu: 'Zein da zure izena?', es: 'お名前は何ですか？' }
-  - { eu: 'Zein da bere izena?', es: '彼/彼女の名前は何ですか？' }
-  - { eu: 'Nire izena Egoitz da', es: '私の名前はEgoitzです' }
-  - { eu: 'Zure izena Egoitz da?', es: 'あなたの名前はEgoitzですか？' }
-  - { eu: 'Bere izena Egoitz da', es: '彼/彼女の名前はEgoitzです' }
-  - { eu: 'Egoitz naiz', es: '私はEgoitzです' }
+  - eu: "Zein da zure izena?"
+    es: "お名前は何ですか？"
+  - eu: "Zein da bere izena?"
+    es: "彼/彼女の名前は何ですか？"
+  - eu: "Nire izena Egoitz da"
+    es: "私の名前はエゴイツです"
+  - eu: "Zure izena Egoitz da?"
+    es: "あなたの名前はエゴイツですか？"
+  - eu: "Bere izena Egoitz da"
+    es: "彼/彼女の名前はエゴイツです"
+  - eu: "Egoitz naiz"
+    es: "私はエゴイツです"
 ---
 
 名前をたずねるには、同じくらい正しい言い方が二つあります。

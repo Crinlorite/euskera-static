@@ -5,7 +5,7 @@ code: 03-joan-naiz
 unit: 08-pasado-reciente
 level: a1
 order: 3
-title: Verbe intranzitive la perfect compus (joan naiz, etorri naiz)
+title: 'Verbe intranzitive la trecutul recent (joan naiz, etorri naiz)'
 estimatedMinutes: 12
 covers:
 - recent-past-naiz
@@ -21,7 +21,7 @@ exercises:
   - Voi veni acasă
   - Sunt acasă
   answer: 1
-  explanation: '"Joan" + "naiz" fără -tzen marchează perfectul compus: „am mers”. Destinația primește sufixul -ra: *etxera* (spre casă / acasă).'
+  explanation: '"Joan" + "naiz" fără -tzen marchează trecutul recent: „am mers”. Destinația primește sufixul -ra: *etxera* (spre casă / acasă).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: De ce „joan” folosește auxiliarul naiz și nu dut?
@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (a veni) este intranzitiv: folosește *izan*. „Ea” → *da*. Fără -k la subiect. Rezultat: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: M-am trezit târziu = Berandu esnatu ___.
+  prompt: 'M-am trezit târziu (azi) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '„Esnatu” (a se trezi) este intranzitiv: folosește *izan*; „eu” → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Au mers la cinema = Zinera joan ___.
+  prompt: 'Au mers la cinema (azi) = Zinera joan ___.'
   answers:
   - dira
   explanation: '„Joan” folosește *izan*; „ei” → *dira*. Rezultat: *haiek zinera joan dira*.'

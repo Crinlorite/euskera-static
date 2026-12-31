@@ -66,18 +66,18 @@ exercises:
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
-  - eu: alkandora
-    es: shirt
-  - eu: galtzak
-    es: trousers
-  - eu: soineko
-    es: dress
-  - eu: jertsea
-    es: jumper
-  - eu: zapatak
-    es: shoes
-  - eu: beroki
-    es: coat
+  - eu: "alkandora"
+    es: "shirt"
+  - eu: "galtzak"
+    es: "pants"
+  - eu: "soineko"
+    es: "dress"
+  - eu: "jertsea"
+    es: "sweater"
+  - eu: "zapatak"
+    es: "shoes"
+  - eu: "beroki"
+    es: "coat"
 ---
 
 In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'll expand to more specific areas: **sizes, fitting room, accessories**, and **housing as a social space** (rent, owner, neighborhood, garden).

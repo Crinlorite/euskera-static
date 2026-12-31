@@ -36,12 +36,18 @@ exercises:
 - id: ex-aa-mp
   type: match-pairs
   pairs:
-  - { eu: 'anai-arrebak', es: 'germans i germanes' }
-  - { eu: 'aitona-amonak', es: 'avis' }
-  - { eu: 'seme-alabak', es: 'fills i filles' }
-  - { eu: 'Nire aitona Ekaitz da', es: 'El meu avi és l''Ekaitz' }
-  - { eu: 'Amona oso atsegina da', es: 'L''àvia és molt amable' }
-  - { eu: 'Bi biloba ditu', es: 'Té dos nets' }
+  - eu: "anai-arrebak"
+    es: "germans i germanes"
+  - eu: "aitona-amonak"
+    es: "avis"
+  - eu: "seme-alabak"
+    es: "fills i filles"
+  - eu: "Nire aitona Ekaitz da"
+    es: "El meu avi és Ekaitz"
+  - eu: "Amona oso atsegina da"
+    es: "L'àvia és molt amable"
+  - eu: "Bi biloba ditu"
+    es: "Té dos nets"
 ---
 
 Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefereix la forma combinada **aitona-amonak**, que significa "avis" (tots dos junts). També veuràs *aiton-amonak*, la forma tradicional; el diccionari d'Euskaltzaindia dona *aitona-amonak*.
@@ -68,6 +74,6 @@ El basc té una manera elegant de parlar de parelles o grups del mateix tipus co
 
 ## Frases útils
 
-- *Nire aitona Ekaitz da.* — El meu avi és l'Ekaitz.
+- *Nire aitona Ekaitz da.* — El meu avi és Ekaitz.
 - *Amona oso atsegina da.* — L'àvia és molt amable.
 - *Bi biloba ditu.* — Té dos nets.

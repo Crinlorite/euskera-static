@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK 과거형: "그/그녀가 그/그녀에게 그것을". 완료 과거: "그에게 주었다".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: '"너에게 그것을 말했다"는 어떻게 말하나요?'
+  prompt: '"너에게 그것을 말했다" (어제)는 어떻게 말하나요?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "내가 너에게 그것을 (과거)". *Esan nizun* = "너에게 그것을 말했다".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: '"나에게 책 한 권을 주었다" = Liburu bat eman ___ .'
+  prompt: '"나에게 책 한 권을 주었다" (어제) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "그/그녀가 나에게 그것을 (과거)".'

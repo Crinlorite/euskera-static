@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"Un quilu de mazanes" n''eusquera ye…'
+  prompt: '"Un quilo de mazanes" n''eusquera ye…'
   options:
   - Sagar bat
   - Kilo bat sagar
@@ -33,11 +33,11 @@ exercises:
   explanation: '"*Dozena bat*" sigue''l mesmu patrón que *kilo bat*: cantidá + productu ensin artículu.'
 - id: ex-neur-fb1
   type: fill-in-blank
-  prompt: '"Mediu quilu de tomate" = kilo ___ tomate.'
+  prompt: '"Mediu quilo de tomate" = kilo ___ tomate.'
   answers:
   - erdi
   - erdi bat
-  explanation: '*Kilo erdi* — "mediu quilu". *Erdi* (mediu) va DETRÁS de la unidá, al revés que n''asturianu.'
+  explanation: '*Kilo erdi* — "mediu quilo". *Erdi* (mediu) va DETRÁS de la unidá, al revés que n''asturianu.'
 - id: ex-neur-fb2
   type: fill-in-blank
   prompt: '"Más" n''eusquera (pa pidir un poco más na tienda) = ___.'
@@ -52,45 +52,53 @@ exercises:
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: un quilu
-  - eu: kilo erdi
-    es: mediu quilu
-  - eu: bi kilo
-    es: dos quilos
-  - eu: 200 g (berrehun gramo)
-    es: 200 gramos
-  - eu: litro bat
-    es: un litru
-  - eu: litro erdi
-    es: mediu litru
-  - eu: dozena bat
-    es: una docena
-  - eu: pakete bat
-    es: un paquete
-  - eu: botila bat
-    es: una botella
-  - eu: lata bat
-    es: una llata
-  - eu: gehiago
-    es: más
-  - eu: gutxiago
-    es: menos
-  - eu: pixka bat
-    es: un poco
-  - eu: nahikoa
-    es: abondo
+  - eu: "kilo bat"
+    es: "un quilo"
+  - eu: "kilo erdi"
+    es: "mediu quilo"
+  - eu: "bi kilo"
+    es: "dos quilos"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 gramos"
+  - eu: "litro bat"
+    es: "un litru"
+  - eu: "litro erdi"
+    es: "mediu litru"
+  - eu: "dozena bat"
+    es: "una docena"
+  - eu: "pakete bat"
+    es: "un paquete"
+  - eu: "botila bat"
+    es: "una botella"
+  - eu: "lata bat"
+    es: "una llata"
+  - eu: "gehiago"
+    es: "más"
+  - eu: "gutxiago"
+    es: "menos"
+  - eu: "pixka bat"
+    es: "un poco"
+  - eu: "nahikoa"
+    es: "abondo"
 - id: ex-neur-mp
   type: match-pairs
   pairs:
-  - { eu: 'kilo bat sagar', es: 'un quilu de mazanes' }
-  - { eu: 'bi kilo tomate', es: 'dos quilos de tomate' }
-  - { eu: 'kilo erdi piper', es: 'mediu quilu de pimientos' }
-  - { eu: 'litro bat ur', es: 'un litru d''agua' }
-  - { eu: 'litro erdi esne', es: 'mediu litru de lleche' }
-  - { eu: 'pakete bat makarroi', es: 'un paquete de macarrones' }
-  - { eu: 'botila bat ardo', es: 'una botella de vinu' }
-  - { eu: 'lata bat tomate', es: 'una llata de tomate' }
+  - eu: "kilo bat sagar"
+    es: "un quilo de mazanes"
+  - eu: "bi kilo tomate"
+    es: "dos quilos de tomate"
+  - eu: "kilo erdi piper"
+    es: "mediu quilo de pimientos"
+  - eu: "litro bat ur"
+    es: "un litru d'agua"
+  - eu: "litro erdi esne"
+    es: "mediu litru de lleche"
+  - eu: "pakete bat makarroi"
+    es: "un paquete de macarrones"
+  - eu: "botila bat ardo"
+    es: "una botella de vinu"
+  - eu: "lata bat tomate"
+    es: "una llata de tomate"
 ---
 
 Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilo de mazanes". El patrón n'eusquera ye perregular y siempre'l mesmu.

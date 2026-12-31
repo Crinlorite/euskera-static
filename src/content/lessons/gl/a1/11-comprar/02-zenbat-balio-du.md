@@ -47,41 +47,47 @@ exercises:
 - id: ex-prec-fc
   type: flashcards
   cards:
-  - eu: Zenbat balio du?
-    es: Canto vale?
-  - eu: Zenbat da?
-    es: Canto é? (ao pagar)
-  - eu: Zenbatean dago kiloa?
-    es: A canto está o quilo?
-  - eu: Kiloa hamar eurotan dago
-    es: O quilo está a 10 euros
-  - eu: 'Hiru euro balio du'
-    es: 'Vale tres euros'
-  - eu: garestia
-    es: caro
-  - eu: merkea
-    es: barato
-  - eu: Garestia da
-    es: É caro
-  - eu: Merkea da
-    es: É barato
-  - eu: txartela
-    es: tarxeta
-  - eu: Txartelaz ordain dezaket?
-    es: Podo pagar con tarxeta?
-  - eu: dirua
-    es: cartos
-  - eu: kanbioa
-    es: troco (volta)
+  - eu: "Zenbat balio du?"
+    es: "Canto vale?"
+  - eu: "Zenbat da?"
+    es: "Canto é? (ao pagar)"
+  - eu: "Zenbatean dago kiloa?"
+    es: "A canto está o quilo?"
+  - eu: "Kiloa hamar eurotan dago"
+    es: "O quilo está a 10 euros"
+  - eu: "Hiru euro balio du"
+    es: "Vale tres euros"
+  - eu: "garestia"
+    es: "caro"
+  - eu: "merkea"
+    es: "barato"
+  - eu: "Garestia da"
+    es: "É caro"
+  - eu: "Merkea da"
+    es: "É barato"
+  - eu: "txartela"
+    es: "tarxeta"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "Podo pagar con tarxeta?"
+  - eu: "dirua"
+    es: "cartos"
+  - eu: "kanbioa"
+    es: "cambio (volta)"
 - id: ex-prec-mp
   type: match-pairs
   pairs:
-  - { eu: 'Botilak lau euro balio du', es: 'A botella vale 4 euros' }
-  - { eu: 'Hau garestia da!', es: 'Isto é caro!' }
-  - { eu: 'Merkeak ere ez!', es: 'Tampouco son baratos!' }
-  - { eu: 'Zenbat da dena?', es: 'Canto é todo?' }
-  - { eu: 'Tori!', es: 'Toma!' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí ten o troco' }
+  - eu: "Botilak lau euro balio du"
+    es: "A botella vale 4 euros"
+  - eu: "Hau garestia da!"
+    es: "Isto é caro!"
+  - eu: "Merkeak ere ez!"
+    es: "Tampouco son baratos!"
+  - eu: "Zenbat da dena?"
+    es: "Canto é todo?"
+  - eu: "Tori!"
+    es: "Toma!"
+  - eu: "Hemen daukazu kanbioa"
+    es: "Aquí ten o cambio"
 ---
 
 Para facer a compra cómpre saber preguntar o prezo e entender a resposta. En éuscaro hai dúas preguntas básicas, segundo se miras un produto no mostrador ou xa queres pagar.
@@ -114,11 +120,11 @@ Hai dúas estruturas frecuentes:
 - **Hau garestia da!** — Isto é caro!
 - **Merkeak ere ez!** — Tampouco son baratos! (literal: "nin baratos sequera")
 
-## Pagar e o troco
+## Pagar e o cambio
 
 - **Zenbat da dena?** — Canto é todo?
 - **Tori!** — Toma! (ao dar os cartos, moi común)
 - **Txartelaz ordain dezaket?** — Podo pagar con tarxeta?
-- **Hemen daukazu kanbioa.** — Aquí ten o troco.
+- **Hemen daukazu kanbioa.** — Aquí ten o cambio.
 
 > **Nota cultural:** en moitas tendas pequenas de barrio o pago en efectivo segue a ser o habitual, así que *txartelaz ordain dezaket?* é unha pregunta útil cando entras por primeira vez.

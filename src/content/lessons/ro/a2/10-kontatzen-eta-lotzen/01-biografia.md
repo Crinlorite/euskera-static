@@ -38,7 +38,7 @@ exercises:
   explanation: 'Ei doi, NOR plural la trecut: **ziren**. *Ezkondu* = a se căsători.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: A studiat medicina în Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'A studiat medicina în Bilbao (cu ani în urmă) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (plural) + el/ea la trecut → NOR-NORK plural: egin **zituen**.'

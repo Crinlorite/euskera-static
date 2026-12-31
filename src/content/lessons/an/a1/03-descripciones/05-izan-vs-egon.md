@@ -34,13 +34,13 @@ exercises:
   explanation: "Estau pasachero → *egon* + parola sin `-a`. *pozik* ye l'opción natural."
 - id: ex-ive-fb1
   type: fill-in-blank
-  prompt: Mio pai ye nervioso (ye asinas) = Nire aita urduria ___.
+  prompt: 'Mi pai ye nervioso (ye asinas) = Nire aita urduria ___.'
   answers:
   - da
   explanation: 'Cualidat → *izan*: *da*.'
 - id: ex-ive-fb2
   type: fill-in-blank
-  prompt: Hue mio pai ye nervioso (estau de hue) = Gaur nire aita urduri ___.
+  prompt: 'Hue mi pai ye nervioso (estau de hue) = Gaur nire aita urduri ___.'
   answers:
   - dago
   - dabil

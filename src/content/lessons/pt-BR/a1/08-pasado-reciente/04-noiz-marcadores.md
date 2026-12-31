@@ -73,42 +73,42 @@ exercises:
 - id: ex-04-nm-fc
   type: flashcards
   cards:
-  - eu: gaur
-    es: hoje
-  - eu: atzo
-    es: ontem
-  - eu: bihar
-    es: amanhã
-  - eu: etzi
-    es: depois de amanhã
-  - eu: orain
-    es: agora
-  - eu: lehen
-    es: antes
-  - eu: gero
-    es: logo, depois
-  - eu: gaur goizean
-    es: esta manhã / hoje de manhã
-  - eu: gaur eguerdian
-    es: hoje ao meio-dia
-  - eu: gaur arratsaldean
-    es: esta tarde / hoje à tarde
-  - eu: gaur gauean
-    es: esta noite / hoje à noite
-  - eu: atzo goizean
-    es: ontem de manhã
-  - eu: atzo arratsaldean
-    es: ontem à tarde
-  - eu: atzo gauean
-    es: ontem à noite
-  - eu: aste honetan
-    es: esta semana
-  - eu: behin
-    es: uma vez
-  - eu: bi aldiz
-    es: duas vezes
-  - eu: oraintxe
-    es: agora mesmo
+  - eu: "gaur"
+    es: "hoje"
+  - eu: "atzo"
+    es: "ontem"
+  - eu: "bihar"
+    es: "amanhã"
+  - eu: "etzi"
+    es: "depois de amanhã"
+  - eu: "orain"
+    es: "agora"
+  - eu: "lehen"
+    es: "antes"
+  - eu: "gero"
+    es: "depois, mais tarde"
+  - eu: "gaur goizean"
+    es: "esta manhã / hoje de manhã"
+  - eu: "gaur eguerdian"
+    es: "hoje ao meio-dia"
+  - eu: "gaur arratsaldean"
+    es: "esta tarde / hoje à tarde"
+  - eu: "gaur gauean"
+    es: "esta noite / hoje à noite"
+  - eu: "atzo goizean"
+    es: "ontem de manhã"
+  - eu: "atzo arratsaldean"
+    es: "ontem à tarde"
+  - eu: "atzo gauean"
+    es: "ontem à noite"
+  - eu: "aste honetan"
+    es: "esta semana"
+  - eu: "behin"
+    es: "uma vez"
+  - eu: "bi aldiz"
+    es: "duas vezes"
+  - eu: "oraintxe"
+    es: "agora mesmo"
 ---
 
 Para contar bem o que aconteceu, você precisa dizer **quando**. Esta lição te dá os marcadores que se combinam com o passado recente para situar as ações no tempo.

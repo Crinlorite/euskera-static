@@ -17,10 +17,10 @@ exercises:
   type: multiple-choice
   prompt: "\"Lagunarentzat opari bat erosi dut\" maanaam mooy…"
   options:
-    - "Jënd naa kadóo bu jóge ci xarit bi"
-    - "Jënd naa kadóo ngir xarit bi"
-    - "Jënd naa kadóo ak xarit bi"
-    - "Jënd naa kadóo ndax xarit bi"
+  - 'Jënd naa kado bu jóge ci xarit bi'
+  - 'Jënd naa kado ngir xarit bi'
+  - 'Jënd naa kado ak xarit bi'
+  - 'Jënd naa kado ndax xarit bi'
   answer: 1
   explanation: "Sufiks *-rentzat* mooy kas bi: \"ngir X\". *Lagunarentzat* = ngir xarit bi."
 - id: ex-a2-bz4-mc2
@@ -49,34 +49,47 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "ngir (ku ko jot, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "ba (NORAINO)" }
-    - { eu: "-(r)antz", es: "jëm (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "ndax (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "bu (bérab/jamono, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "ngir man" }
-    - { eu: "guretzat", es: "ngir nun" }
-    - { eu: "mendiraino", es: "ba tund" }
-    - { eu: "etxerantz", es: "jëm kër" }
-    - { eu: "zergatik", es: "lutax? (sabab)" }
-    - { eu: "Bilboko", es: "bu Bilbao (melokaan)" }
-    - { eu: "gaurko", es: "bu téy" }
-    - { eu: "atzoko", es: "bu démb" }
+  - eu: "-(r)entzat"
+    es: "ngir (ku ko jot, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "ba (NORAINO)"
+  - eu: "-(r)antz"
+    es: "jëm (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "ndax (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "bu (barab/jamono, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "ngir man"
+  - eu: "guretzat"
+    es: "ngir nun"
+  - eu: "mendiraino"
+    es: "ba tund"
+  - eu: "etxerantz"
+    es: "jëm kër"
+  - eu: "zergatik"
+    es: "lutax? (sabab)"
+  - eu: "Bilboko"
+    es: "bu Bilbao (melokaan)"
+  - eu: "gaurko"
+    es: "bu tey"
+  - eu: "atzoko"
+    es: "bu démb"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: ngir xarit bi
-  - eu: mendiraino
-    es: ba tund
-  - eu: etxerantz
-    es: jëm kër
-  - eu: lagunarengatik
-    es: ndax xarit bi
-  - eu: Bilboko jendea
-    es: nit ñi bu Bilbao
-  - eu: gaurko egunkaria
-    es: jurnal bu téy
+  - eu: "lagunarentzat"
+    es: "ngir xarit bi"
+  - eu: "mendiraino"
+    es: "ba tund"
+  - eu: "etxerantz"
+    es: "jëm kër"
+  - eu: "lagunarengatik"
+    es: "ndax xarit bi"
+  - eu: "Bilboko jendea"
+    es: "nit ñi bu Bilbao"
+  - eu: "gaurko egunkaria"
+    es: "jurnaal bu tey"
 ---
 
 Njàng bii bu boole dafay seetati **ñeenti deklinasooŋ** (déclinaison) **yu bees** yi A2 yokk ci kos bu A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ñoom lañuy feeñ ci bépp egzame A2, te mottali nañu "róos" bu euskera.

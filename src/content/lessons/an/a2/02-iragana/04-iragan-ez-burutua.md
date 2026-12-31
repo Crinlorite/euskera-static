@@ -45,37 +45,43 @@ exercises:
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: treballaba (yo)
-  - eu: ikusten zuen
-    es: veyeba (él/ella)
-  - eu: jaten genuen
-    es: minchabanos
-  - eu: bizi nintzen
-    es: viviba (yo)
-  - eu: joaten ginen
-    es: dibanos (habitualment)
-  - eu: irakasle nintzen
-    es: yera profesor
-  - eu: jaten ari nintzen
-    es: estaba minchando
-  - eu: lanean ari ginen
-    es: estabanos treballando
-  - eu: txikitan
-    es: de chicot
-  - eu: garai hartan
-    es: en ixos tiempos
-  - eu: lehen
-    es: antes
+  - eu: "lan egiten nuen"
+    es: "treballaba (yo)"
+  - eu: "ikusten zuen"
+    es: "veyeba (él/ella)"
+  - eu: "jaten genuen"
+    es: "minchábanos"
+  - eu: "bizi nintzen"
+    es: "viviba (yo)"
+  - eu: "joaten ginen"
+    es: "díbanos (habitualment)"
+  - eu: "irakasle nintzen"
+    es: "yera profesor"
+  - eu: "jaten ari nintzen"
+    es: "estaba minchando"
+  - eu: "lanean ari ginen"
+    es: "estábanos treballando"
+  - eu: "txikitan"
+    es: "de chicot"
+  - eu: "garai hartan"
+    es: "en ixos tiempos"
+  - eu: "lehen"
+    es: "antes"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Fui (puntual)" }
-    - { eu: "Joaten nintzen", es: "Diba (habito)" }
-    - { eu: "Joan naiz", es: "He iu" }
-    - { eu: "Joaten ari nintzen", es: "Estaba indo" }
-    - { eu: "Bizi nintzen Bilbon", es: "Viviba en Bilbau" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Fui a Bilbao ahiere" }
+  - eu: "Joan nintzen"
+    es: "Fui (puntual)"
+  - eu: "Joaten nintzen"
+    es: "Diba (habito)"
+  - eu: "Joan naiz"
+    es: "He iu"
+  - eu: "Joaten ari nintzen"
+    es: "Estaba indo"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Viviba en Bilbau"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Fui a Bilbau ahiere"
 ---
 
 O **imperfecto** d'o basco (*iragan ez-burutua*) corresponde, en cheneral, a o "minchaba / viviba / diba / treballaba" de l'aragonés. S'emplega pa contar:

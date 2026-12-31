@@ -49,34 +49,47 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "pa (destinatariu, NORENTZAT)" }
-    - { eu: "-(r)aino", es: "hasta (NORAINO)" }
-    - { eu: "-(r)antz", es: "escontra (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "por causa de (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "de (llugar/tiempu, NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "pa min" }
-    - { eu: "guretzat", es: "pa nós" }
-    - { eu: "mendiraino", es: "hasta'l monte" }
-    - { eu: "etxerantz", es: "escontra casa" }
-    - { eu: "zergatik", es: "¿por qué? (motivu)" }
-    - { eu: "Bilboko", es: "de Bilbao (atributivu)" }
-    - { eu: "gaurko", es: "d'hoi" }
-    - { eu: "atzoko", es: "d'ayeri" }
+  - eu: "-(r)entzat"
+    es: "pa (destinatariu, NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "hasta (NORAINO)"
+  - eu: "-(r)antz"
+    es: "escontra (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "por causa de (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "de (llugar/tiempu, NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "pa min"
+  - eu: "guretzat"
+    es: "pa nós"
+  - eu: "mendiraino"
+    es: "hasta'l monte"
+  - eu: "etxerantz"
+    es: "escontra casa"
+  - eu: "zergatik"
+    es: "¿por qué? (motivu)"
+  - eu: "Bilboko"
+    es: "de Bilbao (atributivu)"
+  - eu: "gaurko"
+    es: "de güei"
+  - eu: "atzoko"
+    es: "d'ayeri"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: pal amigu
-  - eu: mendiraino
-    es: hasta'l monte
-  - eu: etxerantz
-    es: escontra casa
-  - eu: lagunarengatik
-    es: por (culpa del) amigu
-  - eu: Bilboko jendea
-    es: la xente de Bilbao
-  - eu: gaurko egunkaria
-    es: el periódicu d'hoi
+  - eu: "lagunarentzat"
+    es: "pal amigu"
+  - eu: "mendiraino"
+    es: "hasta'l monte"
+  - eu: "etxerantz"
+    es: "escontra casa"
+  - eu: "lagunarengatik"
+    es: "por (culpa del) amigu"
+  - eu: "Bilboko jendea"
+    es: "la xente de Bilbao"
+  - eu: "gaurko egunkaria"
+    es: "el periódicu de güei"
 ---
 
 Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta al repertoriu d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son les qu'apaecen en cualquier esame A2 y completen la "rosa" del eusquera.

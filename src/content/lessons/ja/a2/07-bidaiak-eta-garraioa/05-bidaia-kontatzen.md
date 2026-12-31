@@ -16,10 +16,10 @@ exercises:
   options:
   - '未来形'
   - '習慣の現在形'
-  - '単純過去形'
+  - '完了過去形'
   - '命令形'
   answer: 2
-  explanation: '*Joan ginen* (私たちは行きました) + *ikusi genuen* (私たちは見ました)：一点の過去 — 旅行について話すときに使う時制です。*Iaz* = 昨年。'
+  explanation: '*Joan ginen* (私たちは行きました) + *ikusi genuen* (私たちは見ました)：完了過去 — 旅行について話すときに使う時制です。*Iaz* = 昨年。'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: フライト中に起こったことを表しているのはどれですか？
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = 飛行機で寝ました（過去形）。その他は、未来形、習慣、そして現在形での意見です。'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: 「帰りの電車に乗り遅れた」= itzulerako trena galdu ___。
+  prompt: '「帰りの電車に乗り遅れた」（昨日） = itzulerako trena galdu ___。'
   answers:
   - genuen
   - egin genuen
   explanation: NOR-NORKの過去形、私たちの場合：**genuen**。どんな旅行にもありがちな定番のエピソードです。
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: 「とても楽しかった」= oso ondo pasatu ___。
+  prompt: '「とても楽しかった」（昨日） = oso ondo pasatu ___。'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = 楽しむ。過去形、私たちの場合：oso ondo pasatu **genuen**。良い旅行を要約する一言です。'

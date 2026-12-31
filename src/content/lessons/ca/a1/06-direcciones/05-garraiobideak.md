@@ -48,10 +48,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" vol dir…'
   options:
-  - Venen de Bilbao en avió
-  - Van a Bilbao en avió
-  - Està a l'avió cap a Bilbao
-  - Bilbao té aeroport
+  - 'Venen de Bilbao en avió'
+  - 'Van a Bilbao en avió'
+  - 'És a l''avió cap a Bilbao'
+  - 'Bilbao té aeroport'
   answer: 1
   explanation: Bilbo + ra = a Bilbao; hegazkin + ez = en avió; doaz = van.
 - id: ex-ga-mc3

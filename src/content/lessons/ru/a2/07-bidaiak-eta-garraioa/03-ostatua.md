@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Я забронировал(а) на две ночи = bi gautarako ___ egin dut."
   answers: ["erreserba", erreserba bat]
-  explanation: "*Erreserba egin* = сделать бронирование. *Bi gautarako* = на две ночи (падеж предназначения: с *bi* слово *gau* стоит в неопределённой форме, *gau-tarako*)."
+  explanation: '*Erreserba egin* = сделать бронирование. *Bi gautarako* = на две ночи (падеж назначения: с *bi* слово *gau* стоит в неопределённой форме, *gau-tarako*).'
 - id: ex-a2-bi3-fb2
   type: fill-in-blank
   prompt: Во сколько нужно освободить номер? = zer ordutan utzi behar da ___?
@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: У меня есть бронь
-  - eu: Zure izena, mesedez?
-    es: Ваше имя, пожалуйста?
-  - eu: Hemen duzu giltza
-    es: Вот ваш ключ
-  - eu: Zer ordutan da gosaria?
-    es: Во сколько завтрак?
-  - eu: Bista ederra du gelak
-    es: У номера хороший вид
-  - eu: Wifia doan da
-    es: Wi-Fi бесплатный
+  - eu: "Erreserba bat daukat"
+    es: "У меня есть бронь"
+  - eu: "Zure izena, mesedez?"
+    es: "Ваше имя, пожалуйста?"
+  - eu: "Hemen duzu giltza"
+    es: "Вот ваш ключ"
+  - eu: "Zer ordutan da gosaria?"
+    es: "Во сколько завтрак?"
+  - eu: "Bista ederra du gelak"
+    es: "Из номера хороший вид"
+  - eu: "Wifia doan da"
+    es: "Wi-Fi бесплатный"
 ---
 
 Вы уже знаете, как добраться; теперь пора **спать**. От отеля до сельского дома (*landetxea* — очень типично для Страны Басков), этот урок охватывает бронирование, регистрацию и вопросы во время пребывания.

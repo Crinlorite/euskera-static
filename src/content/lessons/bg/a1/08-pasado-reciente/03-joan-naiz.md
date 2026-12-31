@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (идвам) е непреходен: използва *izan*. "Тя" → *da*. Подлогът е без -k. Резултат: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Събудих се късно = Berandu esnatu ___.
+  prompt: 'Събудих се късно (днес) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (събуждам се) е непреходен: използва izan; "аз" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Отидоха на кино = Zinera joan ___.
+  prompt: 'Отидоха на кино (днес) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" е с izan; "те" → *dira*. Резултат: *haiek zinera joan dira*.'

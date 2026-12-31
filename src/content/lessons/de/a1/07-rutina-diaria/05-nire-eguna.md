@@ -17,31 +17,31 @@ covers:
 exercises:
 - id: ex-05-ne-mc1
   type: multiple-choice
-  prompt: '"Zer ordutan esnatzen zara?" bedeutet …'
+  prompt: '„Zer ordutan esnatzen zara?“ bedeutet …'
   options:
   - 'Wie viel Uhr ist es gerade?'
   - 'Um wie viel Uhr wachst du auf?'
   - 'Um wie viel Uhr gehst du ins Bett?'
   - 'Um wie viel Uhr frühstückst du?'
   answer: 1
-  explanation: '"Zer ordutan…?" = "um wie viel Uhr…?". Das Suffix "-tan" entspricht dem deutschen "um" bei Uhrzeiten.'
+  explanation: '„Zer ordutan…?“ = „um wie viel Uhr…?“. Das Suffix „-tan“ entspricht dem deutschen „um“ bei Uhrzeiten.'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: 'Wie würdest du sagen: "Ich wache um sieben auf"?'
+  prompt: 'Wie würdest du sagen: „Ich wache um sieben auf“?'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
   - Zazpiak dira esnatzen
   - Zazpiko esnatu naiz
   answer: 1
-  explanation: 'Um "um (Uhrzeit)" auszudrücken, hängst du "-etan" an die Pluralform der Stunde an: zazpi**etan** = um sieben.'
+  explanation: 'Um „um (Uhrzeit)“ auszudrücken, hängst du „-etan“ an die Pluralform der Stunde an: zazpi**etan** = um sieben.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
   prompt: Um neun = ___ (ergänze das vollständige Wort).
   answers:
   - bederatzietan
   - Bederatzietan
-  explanation: 'Die Uhrzeit "um X" wird mit "-etan" gebildet: *bederatzi* + *-etan* = *bederatzietan*.'
+  explanation: 'Die Uhrzeit „um X“ wird mit „-etan“ gebildet: *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
   prompt: Morgens gehe ich zur Arbeit = Goizean ___ joaten naiz.
@@ -52,36 +52,36 @@ exercises:
   - lantegira
   - beharrera
   - lanlekura
-  explanation: '"Lan" = Arbeit. Mit dem Kasus NORA (-ra, Richtung): *lanera* = "zur Arbeit".'
+  explanation: '„Lan“ = Arbeit. Mit dem Fall NORA (-ra, Richtung): *lanera* = „zur Arbeit“.'
 - id: ex-05-ne-fc
   type: flashcards
   cards:
-  - eu: Zer ordutan esnatzen zara?
-    es: Um wie viel Uhr wachst du auf?
-  - eu: Zer ordutan oheratzen zara?
-    es: Um wie viel Uhr gehst du ins Bett?
-  - eu: Zer egiten duzu goizean?
-    es: Was machst du morgens?
-  - eu: zazpietan
-    es: um sieben
-  - eu: zortzietan
-    es: um acht
-  - eu: hamarretan
-    es: um zehn
-  - eu: hamabietan
-    es: um zwölf
-  - eu: ordu bietan
+  - eu: "Zer ordutan esnatzen zara?"
+    es: "Um wie viel Uhr wachst du auf?"
+  - eu: "Zer ordutan oheratzen zara?"
+    es: "Um wie viel Uhr gehst du ins Bett?"
+  - eu: "Zer egiten duzu goizean?"
+    es: "Was machst du morgens?"
+  - eu: "zazpietan"
+    es: "um sieben"
+  - eu: "zortzietan"
+    es: "um acht"
+  - eu: "hamarretan"
+    es: "um zehn"
+  - eu: "hamabietan"
+    es: "um zwölf"
+  - eu: "ordu bietan"
     es: "um zwei Uhr"
-  - eu: bost eta erdietan
-    es: um halb sechs
-  - eu: lanera
-    es: zur Arbeit
-  - eu: euskaltegira
-    es: zum Euskaltegi (Baskischschule)
-  - eu: etxera
-    es: nach Hause
-  - eu: ohera
-    es: ins Bett
+  - eu: "bost eta erdietan"
+    es: "um halb sechs"
+  - eu: "lanera"
+    es: "zur Arbeit"
+  - eu: "euskaltegira"
+    es: "zum Euskaltegi (Baskisch-Schule)"
+  - eu: "etxera"
+    es: "nach Hause"
+  - eu: "ohera"
+    es: "ins Bett"
 - id: ex-05-ne-mp
   type: match-pairs
   pairs:
@@ -108,7 +108,7 @@ Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben f
 
 > Achte auf den Wechsel des Hilfsverbs: *esnatzen **zara*** (NOR), aber *gosaltzen **duzu*** (NOR-NORK). Achte auf die jeweilige Kombination aus Verb und Hilfsverb.
 
-## „Um X“ — wie man es sagt
+## „Um X“ – wie man es sagt
 
 Um „um (Uhrzeit)“ zu antworten, nimm die Uhrzeit im Plural und ersetze *-ak* durch **-etan** (*hiru* und *lau* behalten ihr -r-: *hiruretan*, *lauretan*):
 
@@ -147,13 +147,13 @@ Folge dieser Vorlage mit deinen eigenen Angaben. Das ist der beste Weg, das Gele
 
 ## Nützliche Ausdrücke zur Verknüpfung
 
-- *Lehenengo* — zuerst
-- *Gero / Ondoren* — dann, danach
-- *Eta gero* — und dann
-- *Azkenik* — schließlich
-- *Egunero* — jeden Tag
-- *Batzuetan / Beste batzuetan* — manchmal / ein andermal
-- *Beti* — immer
-- *Inoiz ez* — nie
+- *Lehenengo* – zuerst
+- *Gero / Ondoren* – dann, danach
+- *Eta gero* – und dann
+- *Azkenik* – schließlich
+- *Egunero* – jeden Tag
+- *Batzuetan / Beste batzuetan* – manchmal / ein andermal
+- *Beti* – immer
+- *Inoiz ez* – nie
 
-> **Kultureller Hinweis:** Im Baskenland essen viele Menschen zwischen 14:00 und 15:00 Uhr zu Mittag (*bazkaldu*) und ziemlich spät, gegen 21:00–22:00 Uhr, zu Abend (*afaldu*). Das *Hamaiketakoa* — der Imbiss um elf Uhr morgens, meist ein Pintxo oder ein belegtes Brot — ist eine Institution. Wenn du mit einer *kuadrilla* (Freundesgruppe) unterwegs bist und um 11 Uhr jemand *hamaiketakoa egitera goaz* sagt, dann weißt du, was ansteht.
+> **Kultureller Hinweis:** Im Baskenland essen viele Menschen zwischen 14:00 und 15:00 Uhr zu Mittag (*bazkaldu*) und ziemlich spät, gegen 21:00–22:00 Uhr, zu Abend (*afaldu*). Das *Hamaiketakoa* – der Imbiss um elf Uhr morgens, meist ein Pintxo oder ein belegtes Brot – ist eine Institution. Wenn du mit einer *kuadrilla* (Freundesgruppe) unterwegs bist und um 11 Uhr jemand *hamaiketakoa egitera goaz* sagt, dann weißt du, was ansteht.

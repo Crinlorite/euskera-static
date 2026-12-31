@@ -5,14 +5,14 @@ code: 05-bidaia-kontatzen
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 5
-title: Bidaia kontatzen — 讲述归来的旅程
+title: 'Bidaia kontatzen — 归来后讲述旅行'
 estimatedMinutes: 14
 covers:
 - a2-travel-narrative
 exercises:
 - id: ex-a2-bi5-mc1
   type: multiple-choice
-  prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" 是…时态'
+  prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" 是……时态'
   options:
   - '将来时'
   - '习惯性现在时'
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = 我在飞机上睡着了（过去时）。其他选项分别是：将来时、习惯和用现在时表达的观点。'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: 我们错过了返程的火车 = itzulerako trena galdu ___.
+  prompt: '我们错过了返程的火车（昨天） = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 过去时的NOR-NORK，“我们”对应的是：**genuen**。任何像样的旅行中都会有的经典趣闻。
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: 我们玩得很开心 = oso ondo pasatu ___.
+  prompt: '我们玩得很开心（昨天） = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = 玩得开心。过去时，“我们”对应的是：oso ondo pasatu **genuen**。这是总结一次愉快旅行的句子。'

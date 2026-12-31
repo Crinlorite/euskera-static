@@ -14,15 +14,15 @@ exercises:
   type: multiple-choice
   prompt: '"Lanera nindoan goizeko zortzietan" означает…'
   options:
-  - Я иду на работу в восемь
-  - Я приду на работу в восемь
-  - Я пошёл на работу в восемь (разовое действие)
-  - Я шёл на работу в восемь
+  - 'Я иду на работу в восемь'
+  - 'Я приду на работу в восемь'
+  - 'Я пошёл/пошла на работу в восемь (разовое действие)'
+  - 'Я шёл/шла на работу в восемь'
   answer: 3
   explanation: '*Nindoan* — это синтетическая форма имперфекта (прошедшего несовершенного времени) от *joan*: она описывает длительное или привычное действие в прошлом, а не разовое, завершённое событие.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
-  prompt: Какая форма является синтетическим прошедшим временем от "etorri" для "я"?
+  prompt: 'Какая форма является синтетическим прошедшим временем от "etorri" для «я»?'
   options:
   - nator
   - etorri nintzen
@@ -81,18 +81,18 @@ exercises:
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: я шёл (шла)
-  - eu: nentorren
-    es: я приходил(а)
-  - eu: nenbilen
-    es: я ходил(а)
-  - eu: neukan
-    es: у меня был(о/а)
-  - eu: nekien
-    es: я знал(а)
-  - eu: nengoen
-    es: я находился(-ась)
+  - eu: "nindoan"
+    es: "я шёл/шла"
+  - eu: "nentorren"
+    es: "я приходил(а)"
+  - eu: "nenbilen"
+    es: "я ходил(а)"
+  - eu: "neukan"
+    es: "у меня был(о/а)"
+  - eu: "nekien"
+    es: "я знал(а)"
+  - eu: "nengoen"
+    es: "я находился/находилась"
 ---
 
 **Синтетические глаголы** (*aditz trinkoak*) — это те немногие глаголы баскского языка, которые спрягаются **без вспомогательного глагола**, одним словом. Вы уже знаете их формы в настоящем времени: *noa, nator, nabil, daukat, dakit, nago*. В прошедшем времени у них есть параллельные формы, которые стоит научиться узнавать, а наиболее частые из них — и использовать.
@@ -168,10 +168,10 @@ exercises:
 >
 > *Inork ez **zekien** zergatik etorri zen.* — Никто не знал, почему он пришёл.
 
-Другие синтетические глаголы NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) реже встречаются на уровне А2 в повседневной речи; достаточно уметь их узнавать.
+Другие синтетические глаголы NOR-NORK (*ekarri/zekarren*, *eraman/zeraman*) реже встречаются на уровне A2 в повседневной речи; достаточно уметь их узнавать.
 
 ## Мини-текст
 
 > *Umea nintzenean, oporretan beti aitona-amonen baserrira **nindoan**. Han **nengoen** astebete edo bi. Goizean, lehengusuak **etorri ohi ziren** eta egun osoa elkarrekin **igarotzen genuen**: txakurrarekin mendi inguruan **genbiltzan**, sagastian sagarrak **biltzen genituen** eta amonak gosari ederra **prestatzen zigun**. Pozik **nengoen** beti.*
 
-> **Педагогическое примечание:** на уровне А2 не нужно в совершенстве владеть всеми синтетическими формами. Важно **узнавать** их, когда они встречаются, и уметь использовать хотя бы *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Остальные закрепятся по мере чтения.
+> **Педагогическое примечание:** на уровне A2 не нужно в совершенстве владеть всеми синтетическими формами. Важно **узнавать** их, когда они встречаются, и уметь использовать хотя бы *nengoen, zegoen, neukan, zeukan, nekien, zekien, nindoan, zihoan, nenbilen, zebilen*. Остальные закрепятся по мере чтения.

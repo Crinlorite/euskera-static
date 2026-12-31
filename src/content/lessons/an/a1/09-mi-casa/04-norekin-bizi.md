@@ -29,7 +29,7 @@ exercises:
   - con
   - sin de
   answer: 2
-  explanation: '"-rekin" indica compañía: "lagunarekin" = "con o/a amigo/a".'
+  explanation: '"-rekin" indica companyía: "lagunarekin" = "con o/a amigo/a".'
 - id: ex-09-04-fb1
   type: fill-in-blank
   prompt: Vivo con os míos pais = Gurasoe___ bizi naiz.

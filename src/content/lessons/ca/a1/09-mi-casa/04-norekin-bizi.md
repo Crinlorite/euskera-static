@@ -29,24 +29,24 @@ exercises:
   - amb
   - sense
   answer: 2
-  explanation: '«-rekin» indica companyia: «lagunarekin» = «amb l''amic/amiga».'
+  explanation: '"-rekin" indica companyia: "lagunarekin" = "amb l''amic/amiga".'
 - id: ex-09-04-fb1
   type: fill-in-blank
   prompt: Visc amb els meus pares = Gurasoe___ bizi naiz.
   answers:
   - kin
   - ekin
-  explanation: 'En plural el sufix és «-ekin»: guraso + -ekin = gurasoekin (amb els pares).'
+  explanation: 'En plural el sufix és "-ekin": guraso + -ekin = gurasoekin (amb els pares).'
 - id: ex-09-04-mc2
   type: multiple-choice
-  prompt: «Bikotekidearekin bizi naiz» significa...
+  prompt: '"Bikotekidearekin bizi naiz" significa...'
   options:
-  - Visc sol
-  - Visc amb la meva parella
-  - Visc amb un company
-  - Visc amb el meu germà
+  - 'Visc sol/a'
+  - 'Visc amb la meva parella'
+  - 'Visc amb un company'
+  - 'Visc amb el meu germà'
   answer: 1
-  explanation: '«Bikotekide» = parella (literalment: «membre de la parella»). Amb -arekin = «amb la parella».'
+  explanation: '"Bikotekide" = parella (literalment: "membre de la parella"). Amb -arekin = "amb la parella".'
 - id: ex-09-04-fc
   type: flashcards
   cards:
@@ -96,7 +96,7 @@ S'afegeix al substantiu, ja amb el seu article:
 Si vius sense companyia, no cal fer servir `-rekin`:
 
 - **Bakarrik bizi naiz.** — Visc sol/a.
-- **Bakarrik bizi naiz, baina katu batekin.** — Visc sol, però amb un gat.
+- **Bakarrik bizi naiz, baina katu batekin.** — Visc sol/a, però amb un gat.
 
 ## Tipus de convivència més comuns
 

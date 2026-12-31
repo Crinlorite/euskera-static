@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = dormi no avião (passado). As outras: futuro, hábito e uma opinião no presente.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Perdemos o trem de volta = itzulerako trena galdu ___.
+  prompt: 'Perdemos o trem de volta (ontem) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK no passado, nós: **genuen**. A história clássica de toda viagem que se preze.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Nós nos divertimos muito = oso ondo pasatu ___.
+  prompt: 'Nós nos divertimos muito (ontem) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = se divertir. No passado, nós: oso ondo pasatu **genuen**. A frase que resume toda boa viagem.'

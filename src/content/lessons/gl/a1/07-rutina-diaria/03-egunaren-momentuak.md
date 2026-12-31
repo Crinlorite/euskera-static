@@ -57,22 +57,22 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: pola mañá
-  - eu: eguerdian
-    es: ao mediodía
-  - eu: arratsaldean
-    es: pola tarde
-  - eu: iluntzean
-    es: ao serán
-  - eu: gauean
-    es: pola noite
-  - eu: gaur
-    es: hoxe
-  - eu: bihar
-    es: mañá (día seguinte)
-  - eu: atzo
-    es: onte
+  - eu: "goizean"
+    es: "pola mañá"
+  - eu: "eguerdian"
+    es: "ao mediodía"
+  - eu: "arratsaldean"
+    es: "pola tarde"
+  - eu: "iluntzean"
+    es: "ao solpor"
+  - eu: "gauean"
+    es: "pola noite"
+  - eu: "gaur"
+    es: "hoxe"
+  - eu: "bihar"
+    es: "mañá (día seguinte)"
+  - eu: "atzo"
+    es: "onte"
 - id: ex-03-em-fc
   type: flashcards
   cards:

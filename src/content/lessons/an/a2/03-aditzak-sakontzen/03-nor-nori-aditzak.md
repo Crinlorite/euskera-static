@@ -5,7 +5,7 @@ code: 03-nor-nori-aditzak
 unit: 03-aditzak-sakontzen
 level: a2
 order: 3
-title: Verbos NOR-NORI — gustar, pareixer, ixuplidar-se
+title: 'Verbos NOR-NORI — fer goyo, pareixer, ixuplidar-se'
 estimatedMinutes: 12
 covers:
 - a2-nor-nori
@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Filmak gustatzen zaizkit" significa…'
   options:
-  - Me fa goyo o cine
-  - Me fa goyo una pelicula
-  - Me fan goyo as peliculas
-  - Te fan goyo as peliculas
+  - 'Me fa goyo o cine'
+  - 'Me fa goyo una cinta'
+  - 'Me fan goyo as cintas'
+  - 'Te fan goyo as cintas'
   answer: 2
   explanation: '*Zaizkit* = "me fan goyo (a yo)" — NOR-NORI con NOR plural.'
 - id: ex-a2-ad3-mc2

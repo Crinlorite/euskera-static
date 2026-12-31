@@ -54,26 +54,26 @@ exercises:
 - id: ex-ive-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: Cum ești? (calitate)
-  - eu: Nola zaude?
-    es: Cum ești? (stare)
-  - eu: alaia naiz
-    es: sunt vesel (mereu)
-  - eu: pozik nago
-    es: sunt bucuroasă (acum)
-  - eu: lasaia da
-    es: este liniștit (caracter)
-  - eu: lasai dago
-    es: este liniștit (în acest moment)
-  - eu: urduria naiz
-    es: sunt agitată (caracter)
-  - eu: urduri nago
-    es: sunt agitată (acum)
-  - eu: gaztea da
-    es: este tânăr(ă)
-  - eu: nekatuta dago
-    es: este obosit
+  - eu: "Nolakoa zara?"
+    es: "Cum ești? (calitate)"
+  - eu: "Nola zaude?"
+    es: "Cum ești? (stare)"
+  - eu: "alaia naiz"
+    es: "sunt vesel (mereu)"
+  - eu: "pozik nago"
+    es: "sunt bucuroasă (acum)"
+  - eu: "lasaia da"
+    es: "este liniștit (caracter)"
+  - eu: "lasai dago"
+    es: "este liniștit (în acest moment)"
+  - eu: "urduria naiz"
+    es: "sunt agitată (caracter)"
+  - eu: "urduri nago"
+    es: "sunt agitată (acum)"
+  - eu: "gaztea da"
+    es: "este tânăr/ă"
+  - eu: "nekatuta dago"
+    es: "este obosit"
 - id: ex-ive-mp
   type: match-pairs
   pairs:
@@ -112,7 +112,7 @@ Uite cum se schimbă cuvântul ales după cum vorbești despre o calitate sau de
 | *Ona da.* (Este o persoană bună) | *Ondo dago.* (Este bine) |
 | *Gaixotia da.* (Este bolnăvicios) | *Gaixorik dago.* (Este bolnav) |
 
-> Atenție: **alaia** și **pozik** se traduc ambele prin "vesel/bucuros", dar nu sunt interschimbabile. *Alaia* descrie caracterul; *pozik* starea de spirit de moment.
+> Atenție: **alaia** și **pozik** se traduc ambele prin „vesel/bucuros”, dar nu sunt interschimbabile. *Alaia* descrie caracterul; *pozik* starea de spirit de moment.
 
 ## Trucuri pentru a nimeri corect
 

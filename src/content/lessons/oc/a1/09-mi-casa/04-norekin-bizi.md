@@ -22,7 +22,7 @@ exercises:
     - { eu: "pisukideekin", es: "damb companhs de pis" }
 - id: ex-09-04-mc1
   type: multiple-choice
-  prompt: Eth sufix -rekin (sociatiu) signifique…
+  prompt: 'Eth sufixe -rekin (sociatiu) signifique…'
   options:
   - cap a
   - de
@@ -36,7 +36,7 @@ exercises:
   answers:
   - kin
   - ekin
-  explanation: 'En plurau eth sufix ei "-ekin": guraso + -ekin = gurasoekin (damb es pairs).'
+  explanation: 'En plurau eth sufixe ei "-ekin": guraso + -ekin = gurasoekin (damb es pairs).'
 - id: ex-09-04-mc2
   type: multiple-choice
   prompt: '"Bikotekidearekin bizi naiz" signifique...'
@@ -50,20 +50,34 @@ exercises:
 - id: ex-09-04-fc
   type: flashcards
   cards:
-    - { eu: "Norekin bizi zara?", es: "Damb qui viues?" }
-    - { eu: "bakarrik bizi naiz", es: "viui solet/soleta" }
-    - { eu: "gurasoekin bizi naiz", es: "viui damb es mèns pairs" }
-    - { eu: "lagunarekin bizi naiz", es: "viui damb eth mèn amic/era mia amiga" }
-    - { eu: "lagunekin bizi naiz", es: "viui damb es mèns amics" }
-    - { eu: "bikotekidearekin", es: "damb era mia parelha" }
-    - { eu: "senarrarekin", es: "damb eth mèn òme" }
-    - { eu: "emaztearekin", es: "damb era mia hemna" }
-    - { eu: "anaiarekin / arrebarekin", es: "damb eth mèn frair / era mia sòr (dit per un òme)" }
-    - { eu: "pisukidea", es: "companh/companha de pis" }
-    - { eu: "txakurrarekin", es: "damb eth can" }
-    - { eu: "katuarekin", es: "damb eth gat" }
-    - { eu: "alokairuan bizi naiz", es: "viui de loguèr" }
-    - { eu: "nire pisua da", es: "ei eth mèn pis (en proprietat)" }
+  - eu: "Norekin bizi zara?"
+    es: "Damb qui viues?"
+  - eu: "bakarrik bizi naiz"
+    es: "viui solet/soleta"
+  - eu: "gurasoekin bizi naiz"
+    es: "viui damb es mèns pairs"
+  - eu: "lagunarekin bizi naiz"
+    es: "viui damb eth mèn amic/era mia amiga"
+  - eu: "lagunekin bizi naiz"
+    es: "viui damb es mèns amics"
+  - eu: "bikotekidearekin"
+    es: "damb era mia parelha"
+  - eu: "senarrarekin"
+    es: "damb eth mèn òme"
+  - eu: "emaztearekin"
+    es: "damb era mia hemna"
+  - eu: "anaiarekin / arrebarekin"
+    es: "damb eth mèn frair / era mia fraia (dit per un òme)"
+  - eu: "pisukidea"
+    es: "companh/companha de pis"
+  - eu: "txakurrarekin"
+    es: "damb eth can"
+  - eu: "katuarekin"
+    es: "damb eth gat"
+  - eu: "alokairuan bizi naiz"
+    es: "viui de loguèr"
+  - eu: "nire pisua da"
+    es: "ei eth mèn pis (en proprietat)"
 ---
 
 Ua des qüestions basiques entà conéisher a quauquarrés ei **Norekin bizi zara?** — "Damb qui viues?". Era responsa emplegue eth sufixe **`-(r)ekin`**, nomentat **sociatiu**, qu'ei eth "damb" de companhia en basc.

@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lan-elkarrizketa" maanaam mooy…'
   options:
-  - Konferaas
-  - Waxtaanu liggéey
-  - Wooteb telefon
-  - Ràndewu doktoor
+  - 'Konferaas'
+  - 'Waxtaanu liggéey'
+  - 'Wooteb telefon'
+  - 'Randewu doktoor'
   answer: 1
   explanation: '*Elkarrizketa* = waxtaan. *Lan-elkarrizketa* = waxtaanu liggéey.'
 - id: ex-a2-bz2-mc2
@@ -42,23 +42,40 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-    - { eu: "lana", es: "liggéey" }
-    - { eu: "lanbidea", es: "metiye" }
-    - { eu: "soldata / lansaria", es: "peyoor" }
-    - { eu: "lanaldia", es: "bésu liggéey" }
-    - { eu: "lanaldi osoa", es: "bés bu mat" }
-    - { eu: "lanaldi erdia", es: "genn-wàllu bés" }
-    - { eu: "lankidea", es: "moroomu liggéey" }
-    - { eu: "nagusia", es: "kilifa" }
-    - { eu: "langilea", es: "liggéeykat" }
-    - { eu: "enpresa", es: "sosete" }
-    - { eu: "kontratua", es: "kontra" }
-    - { eu: "oporrak", es: "wakaas" }
-    - { eu: "lan-elkarrizketa", es: "waxtaanu liggéey" }
-    - { eu: "curriculuma", es: "kurikulum" }
-    - { eu: "esperientzia", es: "esperiyaas" }
-    - { eu: "lanpostua", es: "palaasu liggéey" }
-    - { eu: "lanbide elkargoa", es: "mbooloom metiye" }
+  - eu: "lana"
+    es: "liggéey"
+  - eu: "lanbidea"
+    es: "métiye"
+  - eu: "soldata / lansaria"
+    es: "peyoor"
+  - eu: "lanaldia"
+    es: "bésu liggéey"
+  - eu: "lanaldi osoa"
+    es: "bés bu mat"
+  - eu: "lanaldi erdia"
+    es: "genn-wàllu bés"
+  - eu: "lankidea"
+    es: "moroomu liggéey"
+  - eu: "nagusia"
+    es: "kilifa"
+  - eu: "langilea"
+    es: "liggéeykat"
+  - eu: "enpresa"
+    es: "sosete"
+  - eu: "kontratua"
+    es: "kontra"
+  - eu: "oporrak"
+    es: "wakaas"
+  - eu: "lan-elkarrizketa"
+    es: "waxtaanu liggéey"
+  - eu: "curriculuma"
+    es: "kurikulum"
+  - eu: "esperientzia"
+    es: "esperiyaas"
+  - eu: "lanpostua"
+    es: "palaasu liggéey"
+  - eu: "lanbide elkargoa"
+    es: "mbooloom métiye"
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:

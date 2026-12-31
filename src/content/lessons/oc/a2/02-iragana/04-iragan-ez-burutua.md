@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = liegia; "irakurtzen nuen" = è liejut'
   - '"Irakurri nuen" = liegi; "irakurtzen nuen" = liegí'
   answer: 0
-  explanation: 'Ei era oposicion clau de A2: participi = hèt pontuau; -tzen + auxiliar passat = abitud o accion en cors.'
+  explanation: 'Ei era oposicion clau d''A2: participi = hèt puntuau; -tzen + auxiliar passat = abitud o accion en cors.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "De petit jogaua ath fotbòl = Txikitan futbolean ___ nuen."
@@ -39,43 +39,49 @@ exercises:
   explanation: "Entà ua abitud en passat: vèrb en *-tzen* + auxiliar passat. *Jokatu* = jogar (a un espòrt): *futbolean jokatzen nuen*. Tanben vau *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
   type: fill-in-blank
-  prompt: "Jo èri en tot minjar quan arribèc = Jaten ari ___ etorri zenean."
+  prompt: 'Jo èra en tot minjar quan arribèc = Jaten ari ___ etorri zenean.'
   answers: ["nintzen"]
-  explanation: "*Ari + nintzen* = \"èri (en tot hèr)\". Aspècte progressiu en passat."
+  explanation: '*Ari + nintzen* = "èra (en tot hèr)". Aspècte progressiu en passat.'
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: trabalhaue (jo)
-  - eu: ikusten zuen
-    es: vedia (eth/era)
-  - eu: jaten genuen
-    es: menjàuem
-  - eu: bizi nintzen
-    es: viuia (jo)
-  - eu: joaten ginen
-    es: anàuem (abitualment)
-  - eu: irakasle nintzen
-    es: èri professor
-  - eu: jaten ari nintzen
-    es: èri en tot manjar
-  - eu: lanean ari ginen
-    es: èrem en tot trabalhar
-  - eu: txikitan
-    es: de petit
-  - eu: garai hartan
-    es: en aquera epòca
-  - eu: lehen
-    es: abantes
+  - eu: "lan egiten nuen"
+    es: "trabalhaua (jo)"
+  - eu: "ikusten zuen"
+    es: "vedie (eth/era)"
+  - eu: "jaten genuen"
+    es: "minjàuem"
+  - eu: "bizi nintzen"
+    es: "viuia (jo)"
+  - eu: "joaten ginen"
+    es: "anàuem (abituaument)"
+  - eu: "irakasle nintzen"
+    es: "èra professor"
+  - eu: "jaten ari nintzen"
+    es: "èra en tot minjar"
+  - eu: "lanean ari ginen"
+    es: "èrem en tot trabalhar"
+  - eu: "txikitan"
+    es: "de petit"
+  - eu: "garai hartan"
+    es: "en aquera epòca"
+  - eu: "lehen"
+    es: "abans"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Anèri (un còp)" }
-    - { eu: "Joaten nintzen", es: "Anaua (abitud)" }
-    - { eu: "Joan naiz", es: "Èi anat" }
-    - { eu: "Joaten ari nintzen", es: "Èri en tot anar" }
-    - { eu: "Bizi nintzen Bilbon", es: "Viuia en Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Ager anèri a Bilbao" }
+  - eu: "Joan nintzen"
+    es: "Anè (un còp)"
+  - eu: "Joaten nintzen"
+    es: "Anaua (abitud)"
+  - eu: "Joan naiz"
+    es: "È anat"
+  - eu: "Joaten ari nintzen"
+    es: "Èra en tot anar"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Viuia en Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Ager anè tà Bilbao"
 ---
 
 Er **imperfècte** deth basc (*iragan ez-burutua*) correspon, en grani trèts, ar "minjaua / viuia / anaua / trabalhaua" der aranés. Servís entà explicar:

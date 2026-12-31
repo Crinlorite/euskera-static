@@ -42,7 +42,7 @@ exercises:
   explanation: '*Noren?* — genitiv interogativ: "al/a/ai/ale cui?". *Noren izenean?* este formula standard.'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: '"Pentru mâine seară" = Bihar ___'
+  prompt: '"Pentru mâine-seară" = Bihar ___'
   answers:
   - gauerako
   - Gauerako
@@ -51,34 +51,34 @@ exercises:
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: restaurant
-  - eu: erretegia
-    es: grătar, rotiserie
-  - eu: sagardotegia
-    es: cidrerie
-  - eu: pizzeria
-    es: pizzerie
-  - eu: hanburgeseria
-    es: hamburgerie
-  - eu: elkartea
-    es: societate gastronomică
-  - eu: mahaia
-    es: masă
-  - eu: zerbitzaria
-    es: ospătar, ospătăriță
-  - eu: bezeroa
-    es: client
-  - eu: erreserba
-    es: rezervare
-  - eu: Mahai bat, mesedez
-    es: O masă, vă rog
-  - eu: Lau lagunentzat
-    es: Pentru patru persoane
-  - eu: Noren izenean?
-    es: Pe ce nume?
-  - eu: Bihar gauerako
-    es: Pentru mâine seară
+  - eu: "jatetxea"
+    es: "restaurant"
+  - eu: "erretegia"
+    es: "grătar, rotiserie"
+  - eu: "sagardotegia"
+    es: "cidrerie"
+  - eu: "pizzeria"
+    es: "pizzerie"
+  - eu: "hanburgeseria"
+    es: "hamburgerie"
+  - eu: "elkartea"
+    es: "societate gastronomică"
+  - eu: "mahaia"
+    es: "masă"
+  - eu: "zerbitzaria"
+    es: "ospătar, ospătăriță"
+  - eu: "bezeroa"
+    es: "client"
+  - eu: "erreserba"
+    es: "rezervare"
+  - eu: "Mahai bat, mesedez"
+    es: "O masă, vă rog"
+  - eu: "Lau lagunentzat"
+    es: "Pentru patru persoane"
+  - eu: "Noren izenean?"
+    es: "Pe ce nume?"
+  - eu: "Bihar gauerako"
+    es: "Pentru mâine-seară"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:
@@ -125,7 +125,7 @@ Expresii utile:
 
 La telefon sau la fața locului, scenariul este aproape fix:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Este restaurantul "Kutixi"?
+> — *Egun on! „Kutixi” jatetxea al da?* — Este restaurantul „Kutixi”?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Da. Ce doriți?
 >

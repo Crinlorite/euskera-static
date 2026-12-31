@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-03-mp
   type: match-pairs
   pairs:
-  - eu: garbitu
-    es: to clean
-  - eu: prestatu
-    es: to prepare
-  - eu: jaso
-    es: to tidy up
-  - eu: lisatu
-    es: to iron
-  - eu: erosketak egin
-    es: to do the shopping
-  - eu: zaborra atera
-    es: to take out the trash
+  - eu: "garbitu"
+    es: "to clean"
+  - eu: "prestatu"
+    es: "to prepare"
+  - eu: "jaso"
+    es: "to pick up / tidy up"
+  - eu: "lisatu"
+    es: "to iron"
+  - eu: "erosketak egin"
+    es: "to do the shopping"
+  - eu: "zaborra atera"
+    es: "to take out the trash"
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "How do you say \"to do the dishes\"?"

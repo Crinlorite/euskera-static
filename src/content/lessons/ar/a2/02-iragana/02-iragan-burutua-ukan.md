@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" تعني...'
   options:
-  - أنا أقرأ الكتاب
-  - لقد قرأتُ الكتاب
-  - قرأتُ الكتاب
-  - سأقرأ الكتاب
+  - 'أنا أقرأ الكتاب'
+  - 'لقد قرأتُ الكتاب (اليوم)'
+  - 'قرأتُ الكتاب'
+  - 'سأقرأ الكتاب'
   answer: 2
   explanation: '*Nuen* هي صيغة الماضي من *dut* (أنا ـه). *Irakurri nuen* = "قرأتُ" (ماضٍ تام).'
 - id: ex-a2-ir2-mc2
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "هم ـه" (مفرد)، ماضٍ. *Zituzten* تكون للجمع.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: اشتريتُ التذاكر = Sarrerak erosi ___ .
+  prompt: 'اشتريتُ التذاكر (أمس) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'بما أن المفعول به جمع (sarrerak)، يأتي الفعل المساعد في صيغة الجمع: *nituen*.'

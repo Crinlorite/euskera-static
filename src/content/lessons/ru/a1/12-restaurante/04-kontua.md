@@ -33,12 +33,12 @@ exercises:
   explanation: '*Kobratu* — рассчитывать (брать плату); *al* — вопросительная частица; *didazu* — «(ты) меня/мне». Вежливая форма.'
 - id: ex-kont-fb1
   type: fill-in-blank
-  prompt: "\"Могу я заплатить картой?\" = Txartelaz ___ dezaket?"
+  prompt: '«Могу я заплатить картой?» = Txartelaz ___ dezaket?'
   answers: ["ordain", "ordaindu", paga, pagatu]
   explanation: "*Ordaindu* — платить. *Ordain dezaket?* — «могу я заплатить?»."
 - id: ex-kont-fb2
   type: fill-in-blank
-  prompt: "\"У меня нет сдачи\" = Ez ___ kanbiorik."
+  prompt: '«У меня нет сдачи» = Ez ___ kanbiorik.'
   answers: ["daukat", "dut"]
   explanation: "*Daukat* — «у меня есть» (от *eduki*); подходит и *dut*. С отрицанием + неопределённый объект → *kanbio**rik***."
 - id: ex-kont-fc

@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etxera joan naiz" означает…'
   options:
-  - Я иду домой
-  - Я пошёл / сходил домой
-  - Я приду домой
-  - Я дома
+  - 'Я иду домой'
+  - 'Я пошёл домой'
+  - 'Я приду домой'
+  - 'Я дома'
   answer: 1
-  explanation: '"Joan" + "naiz" без -tzen обозначает недавнее прошлое: «я пошёл / сходил». Место назначения имеет окончание -ra: *etxera* (домой).'
+  explanation: '"Joan" + "naiz" без -tzen обозначает недавнее прошлое: «я пошёл/пошла, сходил(а)». Место назначения имеет окончание -ra: *etxera* (домой).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Почему "joan" используется со вспомогательным глаголом naiz, а не dut?
@@ -34,7 +34,7 @@ exercises:
   explanation: Глаголы без объекта (идти, приходить, просыпаться...) требуют *izan* (naiz/zara/da). Глаголы с объектом требуют *ukan* (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
-  prompt: Вы хотите сказать «Maialen пришла поздно». Как вы это скажете?
+  prompt: 'Вы хотите сказать «Майален пришла поздно». Как вы это скажете?'
   options:
   - Maialenek berandu etorri du
   - Maialen berandu etorri da
@@ -44,53 +44,53 @@ exercises:
   explanation: '*Etorri* (приходить) — непереходный: требует *izan*. «Она» → *da*. Без -k у подлежащего. Результат: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Я проснулся поздно = Berandu esnatu ___.
+  prompt: 'Я проснулся поздно (сегодня) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (просыпаться) — непереходный: требует *izan*; «я» → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Они сходили в кино = Zinera joan ___.
+  prompt: 'Они сходили в кино (сегодня) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" требует *izan*; «они» → *dira*. Результат: *haiek zinera joan dira*.'
 - id: ex-03-jn-fc
   type: flashcards
   cards:
-  - eu: joan naiz
-    es: я пошёл / сходил
-  - eu: etorri naiz
-    es: я пришёл
-  - eu: ibili naiz
-    es: я ходил / гулял
-  - eu: esnatu naiz
-    es: я проснулся
-  - eu: jaiki naiz
-    es: я встал / поднялся
-  - eu: dutxatu naiz
-    es: я принял душ
-  - eu: jantzi naiz
-    es: я оделся
-  - eu: oheratu naiz
-    es: я лёг спать
-  - eu: lokartu naiz
-    es: я заснул
-  - eu: erori naiz
-    es: я упал
-  - eu: eseri naiz
-    es: я сел
-  - eu: igo naiz
-    es: я поднялся
-  - eu: jaitsi naiz
-    es: я спустился
-  - eu: sartu naiz
-    es: я вошёл
-  - eu: atera naiz
-    es: я вышел
-  - eu: gaixotu naiz
-    es: я заболел
-  - eu: egon naiz
-    es: я был / находился
+  - eu: "joan naiz"
+    es: "я пошёл/пошла, сходил(а)"
+  - eu: "etorri naiz"
+    es: "я пришёл/пришла"
+  - eu: "ibili naiz"
+    es: "я ходил(а) / гулял(а)"
+  - eu: "esnatu naiz"
+    es: "я проснулся/проснулась"
+  - eu: "jaiki naiz"
+    es: "я встал(а), поднялся/поднялась"
+  - eu: "dutxatu naiz"
+    es: "я принял(а) душ"
+  - eu: "jantzi naiz"
+    es: "я оделся/оделась"
+  - eu: "oheratu naiz"
+    es: "я лёг/легла спать"
+  - eu: "lokartu naiz"
+    es: "я заснул(а)"
+  - eu: "erori naiz"
+    es: "я упал(а)"
+  - eu: "eseri naiz"
+    es: "я сел(а)"
+  - eu: "igo naiz"
+    es: "я поднялся/поднялась"
+  - eu: "jaitsi naiz"
+    es: "я спустился/спустилась"
+  - eu: "sartu naiz"
+    es: "я вошёл/вошла"
+  - eu: "atera naiz"
+    es: "я вышел/вышла"
+  - eu: "gaixotu naiz"
+    es: "я заболел(а)"
+  - eu: "egon naiz"
+    es: "я был(а), находился/находилась"
 - id: ex-03-jn-mp
   type: match-pairs
   pairs:
@@ -167,7 +167,7 @@ exercises:
 | *esnatu naiz* (я проснулся/проснулась) | *esnatu dut umea* (я разбудил(а) ребёнка) |
 | *jaiki naiz* (я встал(а)) | *jaso dut* (я поднял(а) / забрал(а)) |
 
-> Некоторые глаголы могут быть непереходными **или** переходными в зависимости от контекста: *esnatzen naiz* = я просыпаюсь; *umea esnatu dut* = я разбудил(а) ребёнка. На уровне А1 сосредоточьтесь на самых распространённых парах.
+> Некоторые глаголы могут быть непереходными **или** переходными в зависимости от контекста: *esnatzen naiz* = я просыпаюсь; *umea esnatu dut* = я разбудил(а) ребёнка. На уровне A1 сосредоточьтесь на самых распространённых парах.
 
 ## Типичные фразы
 

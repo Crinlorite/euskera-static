@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "« Le kilo est à 5 euros » = Kiloa bost ___ dago."
   answers: ["eurotan", "euroan"]
-  explanation: "Pour les prix « à X euros », on utilise l'inessif : *eurotan* ou *euroan*. Les deux formes sont correctes."
+  explanation: 'Pour les prix « à X euros », on utilise le locatif : *eurotan* ou *euroan*. Les deux formes sont correctes.'
 - id: ex-prec-fc
   type: flashcards
   cards:

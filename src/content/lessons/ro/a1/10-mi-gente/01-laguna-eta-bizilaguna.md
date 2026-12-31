@@ -13,12 +13,18 @@ exercises:
 - id: ex-10-01-mp
   type: match-pairs
   pairs:
-    - { eu: "laguna", es: "prieten/ă" }
-    - { eu: "bizilaguna", es: "vecin/ă" }
-    - { eu: "ikaskidea", es: "coleg/ă de clasă" }
-    - { eu: "lankidea", es: "coleg/ă de muncă" }
-    - { eu: "ezaguna", es: "cunoștință" }
-    - { eu: "kuadrilla", es: "gașcă / grup de prieteni" }
+  - eu: "laguna"
+    es: "prieten/ă"
+  - eu: "bizilaguna"
+    es: "vecin/ă"
+  - eu: "ikaskidea"
+    es: "coleg/ă de clasă"
+  - eu: "lankidea"
+    es: "coleg/ă de muncă"
+  - eu: "ezaguna"
+    es: "cunoscut/ă"
+  - eu: "kuadrilla"
+    es: "gașcă / grup de prieteni"
 - id: ex-10-01-mc1
   type: multiple-choice
   prompt: Cine este "bizilaguna" tău?
@@ -63,7 +69,7 @@ exercises:
     - { eu: "gazteen kuadrilla", es: "gașca tinerilor" }
 ---
 
-În această unitate ne concentrăm pe oamenii care te înconjoară: **bizilagunak** (vecinii), **lagunak** (prietenii), cei de la muncă și cei de la clasă. Limba bască are cuvinte precise pentru a distinge aceste tipuri de relație, iar multe dintre ele au în comun sufixul **`-kide`** ("coleg/membru").
+În această unitate ne concentrăm pe oamenii care te înconjoară: **bizilagunak** (vecinii), **lagunak** (prietenii), cei de la muncă și cei de la clasă. Limba bască are cuvinte precise pentru a distinge aceste tipuri de relație, iar multe dintre ele au în comun sufixul **`-kide`** („coleg/membru”).
 
 ## Cuvintele-cheie
 
@@ -80,7 +86,7 @@ exercises:
 
 ## Sufixul -kide
 
-Foarte productiv în bască. Înseamnă "membru / coleg":
+Foarte productiv în bască. Înseamnă „membru / coleg”:
 
 - **ikaskidea** = *ikas-* (a studia) + *kide* → coleg de studii
 - **lankidea** = *lan* (muncă) + *kide* → coleg de muncă
@@ -88,11 +94,11 @@ Foarte productiv în bască. Înseamnă "membru / coleg":
 - **bizikide** = *bizi* (a locui) + *kide* → conlocuitor
 - **pisukidea** = *pisu* (apartament) + *kide* → coleg de apartament
 
-> Dacă vreodată nu îți amintești cuvântul concret, *X-kidea* funcționează ca soluție de urgență: "membru/coleg al grupului X".
+> Dacă vreodată nu îți amintești cuvântul concret, *X-kidea* funcționează ca soluție de urgență: „membru/coleg al grupului X”.
 
 ## Bizilaguna vs auzokidea
 
-Ambele se traduc prin "vecin", dar există o nuanță:
+Ambele se traduc prin „vecin”, dar există o nuanță:
 
 - **bizilaguna** → cel care locuiește în aceeași clădire / scară ca tine. Îl vezi în lift, pe scară.
 - **auzokidea** → vecin din cartier, în sens mai larg.
@@ -106,4 +112,4 @@ Ambele se traduc prin "vecin", dar există o nuanță:
 - **Nire kuadrillarekin afaltzera noa.** — Mă duc la cină cu gașca mea.
 - **Bera nire kuadrillakidea da.** — Este din gașca mea.
 
-> **Notă culturală:** diferența dintre "prieteni" și "kuadrilla" este că gașca se întâlnește **regulat** (săptămână de săptămână), are propriile ei ritualuri (prânzul de duminică, sărbătorile satului, turul prin anumite baruri) și adesea se moștenește: fiii și fiicele se cunosc și își formează propria gașcă urmând-o pe cea a părinților.
+> **Notă culturală:** diferența dintre „prieteni” și „kuadrilla” este că gașca se întâlnește **regulat** (săptămână de săptămână), are propriile ei ritualuri (prânzul de duminică, sărbătorile satului, turul prin anumite baruri) și adesea se moștenește: fiii și fiicele se cunosc și își formează propria gașcă urmând-o pe cea a părinților.

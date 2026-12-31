@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — « à neuf heures » (cas inessif pluriel pour les heures).'
+  explanation: '*Bederatzietan* — « à neuf heures » (cas locatif pluriel pour les heures).'
 - id: ex-laf-fc
   type: flashcards
   cards:

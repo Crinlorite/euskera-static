@@ -32,7 +32,7 @@ exercises:
   explanation: '*Nentorren* = yo venía. La so pareya en presente ye *nator* (vengo).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garazi andaba (paseaba) pel monte = Garazi mendian ___ .
+  prompt: 'Garazi andaba (pasiaba) pel monte = Garazi mendian ___ .'
   answers:
   - zebilen
   - ibiltzen zen

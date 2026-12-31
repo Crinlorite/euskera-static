@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Lander Olatz baino altuagoa da" の意味は…'
   options:
-  - LanderはOlatzと同じくらいの背の高さだ
-  - LanderはOlatzより背が高い
-  - OlatzはLanderより背が高い
-  - Landerは背が高い
+  - 'ランデルはオラツと同じくらいの背の高さだ'
+  - 'ランデルはオラツより背が高い'
+  - 'オラツはランデルより背が高い'
+  - 'ランデルは背が高い'
   answer: 1
-  explanation: 比較の構造：*X baino + 形容詞 + -agoa*。*Olatz baino altuagoa* = Olatzより背が高い。
+  explanation: '比較の構造：*X baino + 形容詞 + -agoa*。*Olatz baino altuagoa* = オラツより背が高い。'
 - id: ex-a2-de1-mc2
   type: multiple-choice
   prompt: '"txikia" の比較級はどう作りますか？'

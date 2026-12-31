@@ -5,7 +5,7 @@ code: 02-animaliak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 2
-title: Animaliak — vom Bauernhof in den Wald
+title: Animaliak – vom Bauernhof in den Wald
 estimatedMinutes: 12
 covers:
 - a2-animals
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Basurdea* = das Wildschwein (basa + urde, „Schwein des Waldes“). Kuh, Schaf und Hund sind Haus- und Nutztiere.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
-  prompt: '"Txakurra kalera atera behar dut" bedeutet …'
+  prompt: '„Txakurra kalera atera behar dut“ bedeutet …'
   options:
   - Ich muss den Hund baden
   - Ich muss mit dem Hund Gassi gehen
@@ -45,7 +45,7 @@ exercises:
   - txio
   - kantatu
   - abestu
-  explanation: '*Kantu egin* (oder *kanta egin*) = singen. *Txoriek… dute*: Ergativ Plural — die Vögel machen Gesang.'
+  explanation: '*Kantu egin* (oder *kanta egin*) = singen. *Txoriek… dute*: Ergativ Plural – die Vögel machen Gesang.'
 - id: ex-a2-na2-fc
   type: flashcards
   cards:
@@ -94,7 +94,7 @@ exercises:
     es: zerstört das Maisfeld
 ---
 
-Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tiere vom Bauernhof und die Waldtiere. Ein dankbarer Wortschatz, voller zusammengesetzter Wörter, die Geschichten erzählen (*basurdea* = „Schwein des Waldes“).
+Von der Landschaft zu ihren Bewohnern: **die Tiere** – die Haustiere, die Tiere vom Bauernhof und die Waldtiere. Ein dankbarer Wortschatz, voller zusammengesetzter Wörter, die Geschichten erzählen (*basurdea* = „Schwein des Waldes“).
 
 ## Zu Hause
 
@@ -105,7 +105,7 @@ Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tier
 | Der Vogel | *txoria* |
 | Der Fisch | *arraina* |
 
-> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua — noski.* — Unser Hund ist drei Jahre alt und die Katze elf. Der Chef ist die Katze – natürlich.
+> *Gure **txakurrak** hiru urte ditu eta **katuak** hamaika. Nagusia, katua – noski.* – Unser Hund ist drei Jahre alt und die Katze elf. Der Chef ist die Katze – natürlich.
 
 ## Auf dem Bauernhof (baserria)
 
@@ -118,7 +118,7 @@ Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tier
 | Das Huhn / der Hahn | *oiloa / oilarra* |
 | Der Esel | *astoa* |
 
-> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* — Auf dem Bauernhof haben sie Kühe, Schafe und Hühner. Jeden Morgen holen sie Milch und Eier.
+> *Baserrian **behiak, ardiak eta oiloak** dituzte. Goizero **esnea eta arrautzak** hartzen dituzte.* – Auf dem Bauernhof haben sie Kühe, Schafe und Hühner. Jeden Morgen holen sie Milch und Eier.
 
 ## Im Wald und am Himmel
 
@@ -132,16 +132,16 @@ Von der Landschaft zu ihren Bewohnern: **die Tiere** — die Haustiere, die Tier
 | Der Geier | *putrea* |
 | Das Eichhörnchen | *urtxintxa* |
 
-> *Mendian **basurde bat ikusi genuen** — eta basurdea guri begira. Denok geldi-geldi!* — Am Berg sahen wir ein Wildschwein – und das Wildschwein schaute uns an. Alle ganz still!
+> *Mendian **basurde bat ikusi genuen** – eta basurdea guri begira. Denok geldi-geldi!* – Am Berg sahen wir ein Wildschwein – und das Wildschwein schaute uns an. Alle ganz still!
 >
-> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* — In den Pyrenäen gibt es wieder Bären: wenige, aber es gibt sie.
+> *Pirinioetan **hartzak** daude berriro, gutxi baina badaude.* – In den Pyrenäen gibt es wieder Bären: wenige, aber es gibt sie.
 
 ## Über dein Tier sprechen
 
-> ***Animaliarik baduzu**?* — Hast du Tiere?
+> ***Animaliarik baduzu**?* – Hast du Tiere?
 >
-> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* — Ja, ich habe einen Hund. Ich nehme ihn täglich mit auf den Berg.
+> *Bai, **txakur bat daukat**. Mendira eramaten dut **egunero**.* – Ja, ich habe einen Hund. Ich nehme ihn täglich mit auf den Berg.
 >
-> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* — Die Katze tut nichts … und trotzdem gehört ihr alles. 😄
+> *Katuak **ez du ezer egiten**… eta hala ere, **dena da berea**.* – Die Katze tut nichts … und trotzdem gehört ihr alles. 😄
 
 > **Hinweis:** Tiere bevölkern das gesamte Baskische: *Otsoa aipatu eta otsoa atarian* (Wenn man vom Wolf spricht, steht der Wolf vor der Tür = Wenn man vom Teufel spricht), *azeria baino azkarragoa* (schlauer als ein Fuchs)… Und Nachnamen wie Otxoa (Wolf). Die Tiere sind seit Jahrhunderten hier, auch in den Namen.

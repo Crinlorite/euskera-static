@@ -14,23 +14,23 @@ covers:
 exercises:
 - id: ex-10-04-mc1
   type: multiple-choice
-  prompt: "Com dius «Treballa a l'hospital»?"
+  prompt: 'Com dius "Treballa a l''hospital"?'
   options:
     - "Ospitalean lan egiten du"
     - "Ospitalean lan egiten dut"
     - "Ospitalea lan egiten du"
     - "Ospitalean lan egin du"
   answer: 0
-  explanation: "«Ospitalean» = a l'hospital (ospitale + locatiu -an), «lan egiten du» = treballa (3a persona)."
+  explanation: '"Ospitalean" = a l''hospital (ospitale + locatiu -an), "lan egiten du" = treballa (3a persona).'
 - id: ex-10-04-fb1
   type: fill-in-blank
   prompt: Viu a Pamplona = Iruñean ___ da.
   answers:
   - bizi
-  explanation: '«Bizi da» = viu. Per a la 1a persona seria «bizi naiz».'
+  explanation: '"Bizi da" = viu. Per a la 1a persona seria "bizi naiz".'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "«Berak euskaltegian lan egiten du». En quina professió encaixa millor?"
+  prompt: '"Berak euskaltegian lan egiten du". En quina professió encaixa millor?'
   options:
     - "sukaldaria"
     - "irakaslea"
@@ -46,40 +46,40 @@ exercises:
   - dauzka
   - du
   - dauka
-  explanation: '«Ditu» = té (3a persona, objecte plural: els anys es compten en plural).'
+  explanation: '"Ditu" = té (3a persona, objecte plural: els anys es compten en plural).'
 - id: ex-10-04-fc
   type: flashcards
   cards:
-  - eu: Zer egiten du?
-    es: Què fa?
-  - eu: Non bizi da?
-    es: On viu?
-  - eu: Non lan egiten du?
-    es: On treballa?
-  - eu: Bera medikua da
-    es: És metge/metgessa
-  - eu: Ospitalean lan egiten du
-    es: Treballa a l'hospital
-  - eu: Eskolan lan egiten du
-    es: Treballa a l'escola
-  - eu: Tabernan lan egiten du
-    es: Treballa al bar
-  - eu: Bulegoan lan egiten du
-    es: Treballa a l'oficina
-  - eu: Iruñean bizi da
-    es: Viu a Pamplona
-  - eu: Hogeita hamar urte ditu
-    es: Té 30 anys
-  - eu: Ezkonduta dago
-    es: Està casat/da
-  - eu: Ezkongabea da
-    es: És solter/a
-  - eu: Bi seme-alaba ditu
-    es: Té dos fills
-  - eu: Bakarrik bizi da
-    es: Viu sol/a
-  - eu: Lagunekin bizi da
-    es: Viu amb els amics
+  - eu: "Zer egiten du?"
+    es: "Què fa?"
+  - eu: "Non bizi da?"
+    es: "On viu?"
+  - eu: "Non lan egiten du?"
+    es: "On treballa?"
+  - eu: "Bera medikua da"
+    es: "És metge/metgessa"
+  - eu: "Ospitalean lan egiten du"
+    es: "Treballa a l'hospital"
+  - eu: "Eskolan lan egiten du"
+    es: "Treballa a l'escola"
+  - eu: "Tabernan lan egiten du"
+    es: "Treballa al bar"
+  - eu: "Bulegoan lan egiten du"
+    es: "Treballa a l'oficina"
+  - eu: "Iruñean bizi da"
+    es: "Viu a Pamplona"
+  - eu: "Hogeita hamar urte ditu"
+    es: "Té 30 anys"
+  - eu: "Ezkonduta dago"
+    es: "Està casat/ada"
+  - eu: "Ezkongabea da"
+    es: "És solter/a"
+  - eu: "Bi seme-alaba ditu"
+    es: "Té dos fills"
+  - eu: "Bakarrik bizi da"
+    es: "Viu sol/a"
+  - eu: "Lagunekin bizi da"
+    es: "Viu amb els amics"
 - id: ex-10-04-mp
   type: match-pairs
   pairs:

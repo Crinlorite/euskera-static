@@ -50,36 +50,36 @@ exercises:
 - id: ex-10-04-fc
   type: flashcards
   cards:
-  - eu: Zer egiten du?
-    es: 何をしていますか？
-  - eu: Non bizi da?
-    es: どこに住んでいますか？
-  - eu: Non lan egiten du?
-    es: どこで働いていますか？
-  - eu: Bera medikua da
-    es: 彼／彼女は医者です
-  - eu: Ospitalean lan egiten du
-    es: 病院で働いています
-  - eu: Eskolan lan egiten du
-    es: 学校で働いています
-  - eu: Tabernan lan egiten du
-    es: バルで働いています
-  - eu: Bulegoan lan egiten du
-    es: オフィスで働いています
-  - eu: Iruñean bizi da
-    es: パンプローナに住んでいます
-  - eu: Hogeita hamar urte ditu
-    es: 30歳です
-  - eu: Ezkonduta dago
-    es: 結婚しています
-  - eu: Ezkongabea da
-    es: 独身です
-  - eu: Bi seme-alaba ditu
-    es: 子どもが二人います
-  - eu: Bakarrik bizi da
-    es: 一人で暮らしています
-  - eu: Lagunekin bizi da
-    es: 友人たちと暮らしています
+  - eu: "Zer egiten du?"
+    es: "何をしていますか？"
+  - eu: "Non bizi da?"
+    es: "どこに住んでいますか？"
+  - eu: "Non lan egiten du?"
+    es: "どこで働いていますか？"
+  - eu: "Bera medikua da"
+    es: "彼/彼女は医者です"
+  - eu: "Ospitalean lan egiten du"
+    es: "病院で働いています"
+  - eu: "Eskolan lan egiten du"
+    es: "学校で働いています"
+  - eu: "Tabernan lan egiten du"
+    es: "バルで働いています"
+  - eu: "Bulegoan lan egiten du"
+    es: "オフィスで働いています"
+  - eu: "Iruñean bizi da"
+    es: "パンプローナに住んでいます"
+  - eu: "Hogeita hamar urte ditu"
+    es: "30歳です"
+  - eu: "Ezkonduta dago"
+    es: "結婚しています"
+  - eu: "Ezkongabea da"
+    es: "独身です"
+  - eu: "Bi seme-alaba ditu"
+    es: "子どもが二人います"
+  - eu: "Bakarrik bizi da"
+    es: "一人で暮らしています"
+  - eu: "Lagunekin bizi da"
+    es: "友人たちと暮らしています"
 - id: ex-10-04-mp
   type: match-pairs
   pairs:

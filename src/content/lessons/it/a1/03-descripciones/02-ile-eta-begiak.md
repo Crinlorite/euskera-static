@@ -90,22 +90,22 @@ exercises:
 - id: ex-ileg-mp
   type: match-pairs
   pairs:
-  - eu: ile beltza
-    es: capelli neri
-  - eu: ile horia
-    es: capelli biondi
-  - eu: ile motza
-    es: capelli corti
-  - eu: ile luzea
-    es: capelli lunghi
-  - eu: begi urdinak
-    es: occhi azzurri
-  - eu: begi marroiak
-    es: occhi castani
-  - eu: bizarduna
-    es: con la barba
-  - eu: betaurrekoduna
-    es: con gli occhiali
+  - eu: "ile beltza"
+    es: "capelli neri"
+  - eu: "ile horia"
+    es: "capelli biondi"
+  - eu: "ile motza"
+    es: "capelli corti"
+  - eu: "ile luzea"
+    es: "capelli lunghi"
+  - eu: "begi urdinak"
+    es: "occhi azzurri"
+  - eu: "begi marroiak"
+    es: "occhi marroni"
+  - eu: "bizarduna"
+    es: "con la barba"
+  - eu: "betaurrekoduna"
+    es: "con gli occhiali"
 ---
 
 Per descrivere i capelli e gli occhi in basco non si usa **izan** ("essere") come in italiano ("sono moro"), ma **ukan** ("avere"): *ho i capelli neri*, *ho gli occhi azzurri*.

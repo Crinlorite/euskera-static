@@ -20,7 +20,7 @@ exercises:
   - فوقاش كتفيق؟
   - منين نتا؟
   answer: 1
-  explanation: '"Zer" = شنو؛ "ordu" = ساعة؛ "da" = هي. حرفياً: "شنو الساعة هي؟" يعني "شحال فالساعة؟".'
+  explanation: '"Zer" = شنو؛ "ordu" = ساعة؛ "da" = هي. حرفيا: "شنو الساعة هي؟" يعني "شحال فالساعة؟".'
 - id: ex-01-zod-mc2
   type: multiple-choice
   prompt: الساعة هي الوحدة نيشان. كيفاش تقولها؟
@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: 'من الجوج وطالع، الساعات فالباسكية كيجيو فالجمع: "bostak dira" (حرفياً: "هوما الخمسات").'
+  explanation: 'من الجوج وطالع، الساعات فالباسكية كيجيو فالجمع: "bostak dira" (حرفيا: "هوما الخمسات").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: الساعة هي التمنية = Zortziak ___.

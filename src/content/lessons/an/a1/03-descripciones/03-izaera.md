@@ -20,7 +20,7 @@ exercises:
   - nervioso
   - callau
   answer: 1
-  explanation: '*alaia* ye "alegre". Ye un d''os adchectivos de caracter mas comuns.'
+  explanation: '*alaia* ye "alegre". Ye un d''os adchectivos de carácter más comuns.'
 - id: ex-iza-mc2
   type: multiple-choice
   prompt: Quiers decir "O mío pai ye treballador". Cuál ye a forma correcta?

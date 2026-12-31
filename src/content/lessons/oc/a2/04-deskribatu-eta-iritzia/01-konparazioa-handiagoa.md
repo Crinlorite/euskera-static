@@ -34,51 +34,51 @@ exercises:
   type: fill-in-blank
   prompt: "Aguesta casa ei mès grana qu'aquera = Etxe hau hura ___ handiagoa da."
   answers: ["baino"]
-  explanation: "Era particula *baino* va just **darrèr** deth dusau tèrme dera comparason (eth que en aranés seguís a \"que\"): *hura baino handiagoa* = mès gran qu'aquera."
+  explanation: 'Era particula *baino* va just **darrèr** deth dusau tèrme dera comparason (eth qu''en aranés seguís a "que"): *hura baino handiagoa* = mès grana qu''aquera.'
 - id: ex-a2-de1-fc
   type: flashcards
   cards:
-  - eu: handiagoa
-    es: mès gran/grana
-  - eu: txikiagoa
-    es: mès petit/a
-  - eu: altuagoa
-    es: mès naut/a
-  - eu: baxuagoa
-    es: mès baish/a
-  - eu: merkeagoa
-    es: mès bon mercat
-  - eu: garestiagoa
-    es: mès car/a
-  - eu: politagoa
-    es: mès polit/a
-  - eu: azkarragoa
-    es: mès rapid/a
-  - eu: motelagoa
-    es: mès lent/a
-  - eu: hobea
-    es: melhor
-  - eu: okerragoa
-    es: pièger
-  - eu: gehiago
-    es: mès
-  - eu: gutxiago
-    es: mens
+  - eu: "handiagoa"
+    es: "mès gran/grana"
+  - eu: "txikiagoa"
+    es: "mès petit/a"
+  - eu: "altuagoa"
+    es: "mès naut/a"
+  - eu: "baxuagoa"
+    es: "mès baish/a"
+  - eu: "merkeagoa"
+    es: "mès barat/a"
+  - eu: "garestiagoa"
+    es: "mès car/a"
+  - eu: "politagoa"
+    es: "mès polit/polida"
+  - eu: "azkarragoa"
+    es: "mès rapid/a"
+  - eu: "motelagoa"
+    es: "mès lent/a"
+  - eu: "hobea"
+    es: "milhor"
+  - eu: "okerragoa"
+    es: "pitjor"
+  - eu: "gehiago"
+    es: "mès"
+  - eu: "gutxiago"
+    es: "mens"
 - id: ex-a2-de1-mp
   type: match-pairs
   pairs:
-  - eu: 'baino handiagoa'
-    es: 'mès gran que'
-  - eu: gehiago
-    es: mès (quantitat)
-  - eu: gutxiago
-    es: mens
-  - eu: hobea
-    es: melhor
-  - eu: okerragoa
-    es: pièger
-  - eu: azkarragoa
-    es: mès rapid
+  - eu: "baino handiagoa"
+    es: "mès gran que"
+  - eu: "gehiago"
+    es: "mès (quantitat)"
+  - eu: "gutxiago"
+    es: "mens"
+  - eu: "hobea"
+    es: "milhor"
+  - eu: "okerragoa"
+    es: "pitjor"
+  - eu: "azkarragoa"
+    es: "mès rapid"
 ---
 
 Comparar ei un des actes mès quotidians deth lenguatge: *aguest ei mès gran qu'aqueth*, *jo sò mès baish que tu*, *era truita ei milhor qu'ager*. En basc era formula ei fòrça regulara e, un còp la mestreges, da accès a un sarròt de frases naues.

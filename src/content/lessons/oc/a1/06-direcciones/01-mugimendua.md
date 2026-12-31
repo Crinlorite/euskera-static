@@ -14,20 +14,20 @@ exercises:
 - id: ex-mu-mp
   type: match-pairs
   pairs:
-  - eu: joan
-    es: anar
-  - eu: etorri
-    es: vier
-  - eu: ibili
-    es: caminar / mòuer-se
-  - eu: sartu
-    es: entrar
-  - eu: irten
-    es: gésser
-  - eu: igo
-    es: pujar
-  - eu: jaitsi
-    es: baishar
+  - eu: "joan"
+    es: "anar"
+  - eu: "etorri"
+    es: "vier"
+  - eu: "ibili"
+    es: "caminar / botjar-se"
+  - eu: "sartu"
+    es: "entrar"
+  - eu: "irten"
+    es: "gésser"
+  - eu: "igo"
+    es: "pujar"
+  - eu: "jaitsi"
+    es: "baishar"
 - id: ex-mu-fb1
   type: fill-in-blank
   prompt: Jo vau = Ni ___.
@@ -35,7 +35,7 @@ exercises:
   - noa
   - banoa
   - joaten naiz
-  explanation: Era forma sintetica de "joan" entà "jo" ei "noa". Frequenta en qüestions coma "Nora noa?" → "On vau?".
+  explanation: 'Era forma sintetica de "joan" entà "jo" ei "noa". Freqüenta en qüestions coma "Nora noa?" → "Tà on vau?".'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Tu vies = Zu ___.
@@ -48,12 +48,12 @@ exercises:
   type: multiple-choice
   prompt: '"Nora zoaz?" signifique…'
   options:
-  - D'on vies?
-  - On vas?
-  - On ès?
-  - Per on camines?
+  - 'D''on vies?'
+  - 'Tà on vas?'
+  - 'On ès?'
+  - 'Per on camines?'
   answer: 1
-  explanation: '"Nora" = on; "zoaz" = vas (forma sintetica de "joan" entà "zu").'
+  explanation: '"Nora" = tà on; "zoaz" = vas (forma sintetica de "joan" entà "zu").'
 - id: ex-mu-mc2
   type: multiple-choice
   prompt: '"Sartu" e eth sòn opausat "irten" signifiquen, respectivament:'
@@ -67,50 +67,50 @@ exercises:
 - id: ex-mu-fc
   type: flashcards
   cards:
-  - eu: joan
-    es: anar
-  - eu: noa
-    es: vau
-  - eu: zoaz
-    es: vas
-  - eu: doa
-    es: va
-  - eu: goaz
-    es: anam
-  - eu: zoazte
-    es: anatz
-  - eu: doaz
-    es: van
-  - eu: etorri
-    es: vier
-  - eu: nator
-    es: vengui
-  - eu: zatoz
-    es: vies
-  - eu: dator
-    es: ven
-  - eu: gatoz
-    es: venim
-  - eu: zatozte
-    es: venitz
-  - eu: datoz
-    es: vien
-  - eu: ibili
-    es: caminar / estar (en tot anar d'un costat a un aute)
-  - eu: nabil
-    es: camini
-  - eu: zabiltza
-    es: camines
-  - eu: dabil
-    es: camina
-  - eu: sartu
-    es: entrar
-  - eu: irten
-    es: sortir
-  - eu: igo
-    es: pujar
-  - eu: jaitsi
-    es: baishar
+  - eu: "joan"
+    es: "anar"
+  - eu: "noa"
+    es: "vau"
+  - eu: "zoaz"
+    es: "vas"
+  - eu: "doa"
+    es: "va"
+  - eu: "goaz"
+    es: "vam"
+  - eu: "zoazte"
+    es: "vatz"
+  - eu: "doaz"
+    es: "van"
+  - eu: "etorri"
+    es: "vier"
+  - eu: "nator"
+    es: "vengui"
+  - eu: "zatoz"
+    es: "vies"
+  - eu: "dator"
+    es: "ven"
+  - eu: "gatoz"
+    es: "viem"
+  - eu: "zatozte"
+    es: "vietz"
+  - eu: "datoz"
+    es: "vien"
+  - eu: "ibili"
+    es: "caminar / estar (en tot anar d'un costat a un aute)"
+  - eu: "nabil"
+    es: "camini"
+  - eu: "zabiltza"
+    es: "camines"
+  - eu: "dabil"
+    es: "camine"
+  - eu: "sartu"
+    es: "entrar"
+  - eu: "irten"
+    es: "gésser"
+  - eu: "igo"
+    es: "pujar"
+  - eu: "jaitsi"
+    es: "baishar"
 ---
 
 Tres vèrbs basics apareisheràn tostemp: **joan** (anar), **etorri** (vier) e **ibili** (caminar, "botjar-se d'un costat a un aute"). Es tres an formes **sintetiques** (sense auxiliar) que s'utilizen fòrça en present — e conven apréner-les coma un blòc.

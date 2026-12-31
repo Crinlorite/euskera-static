@@ -24,7 +24,7 @@ exercises:
   explanation: Mel bu sax → *izan* + melokaan ak `-a`.
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "Ngir wax \"Téy Maialen kontaan na (taxawaay la)\" danuy jëfandikoo…"
+  prompt: 'Ngir wax "Tey Maialen kontaan na (taxawaay la)" danuy jëfandikoo…'
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"
@@ -40,7 +40,7 @@ exercises:
   explanation: 'Mel bu sax → *izan*: *da*.'
 - id: ex-ive-fb2
   type: fill-in-blank
-  prompt: Téy sama baay jaaxle na (taxawaayu téy) = Gaur nire aita urduri ___.
+  prompt: 'Tey sama baay jaaxle na (taxawaayu tey) = Gaur nire aita urduri ___.'
   answers:
   - dago
   - dabil

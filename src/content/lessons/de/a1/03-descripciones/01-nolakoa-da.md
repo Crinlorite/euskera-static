@@ -39,7 +39,7 @@ exercises:
   explanation: 'Adjektiv + Artikel `-a`, wenn du eine Eigenschaft beschreibst: *atsegina*.'
 - id: ex-nlk-fb2
   type: fill-in-blank
-  prompt: Hura ___ da. (Er ist klein) — verwende „baxu“ + Artikel.
+  prompt: Hura ___ da. (Er ist klein) – verwende „baxu“ + Artikel.
   answers:
   - baxua
   explanation: 'Standardform: das Adjektiv immer mit der Endung `-a`.'
@@ -113,11 +113,11 @@ Wenn du beschreiben möchtest, wie eine Person oder eine Sache **dauerhaft** ist
 
 Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer das `-a` des Artikels:
 
-- *Ni **altua** naiz.* — Ich bin groß.
-- *Zu **txikia** zara.* — Du bist klein.
-- *Hura **polita** da.* — Er/Sie ist hübsch.
-- *Gu **gazteak** gara.* — Wir sind jung. (Plural: `-ak`)
-- *Haiek **lodiak** dira.* — Sie sind dick.
+- *Ni **altua** naiz.* – Ich bin groß.
+- *Zu **txikia** zara.* – Du bist klein.
+- *Hura **polita** da.* – Er/Sie ist hübsch.
+- *Gu **gazteak** gara.* – Wir sind jung. (Plural: `-ak`)
+- *Haiek **lodiak** dira.* – Sie sind dick.
 
 > Im Baskischen gibt es kein grammatikalisches Geschlecht. *Altua* wird sowohl für „groß“ (männlich) als auch für „groß“ (weiblich) verwendet.
 
@@ -130,19 +130,19 @@ Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer das `-a` des Artikel
 | *lodia* | dick | *argala* (dünn/schlank) |
 | *gaztea* | jung | *zaharra* / *heldua* (alt/erwachsen) |
 | *polita* | hübsch, schön | *itsusia* (hässlich) |
-| *ederra* | wunderschön | — |
-| *dotorea* | elegant | — |
+| *ederra* | wunderschön | – |
+| *dotorea* | elegant | – |
 
 ## Anwendungsbeispiele
 
-- *Nire ama altua eta argala da.* — Meine Mutter ist groß und schlank.
-- *Mikelen anaia gaztea da, baina ni heldua naiz.* — Mikels Bruder ist jung, aber ich bin erwachsen.
-- *Etxe hau handia da; nire etxea txikia da.* — Dieses Haus ist groß; mein Haus ist klein.
+- *Nire ama altua eta argala da.* – Meine Mutter ist groß und schlank.
+- *Mikelen anaia gaztea da, baina ni heldua naiz.* – Mikels Bruder ist jung, aber ich bin erwachsen.
+- *Etxe hau handia da; nire etxea txikia da.* – Dieses Haus ist groß; mein Haus ist klein.
 
 ## Verneinung und Intensität
 
-- **Ni ez naiz altua.** — Ich bin nicht groß.
-- **Hura oso polita da.** — Er/Sie ist sehr hübsch. (*oso* = sehr)
-- **Ez naiz oso lodia.** — Ich bin nicht sehr dick.
+- **Ni ez naiz altua.** – Ich bin nicht groß.
+- **Hura oso polita da.** – Er/Sie ist sehr hübsch. (*oso* = sehr)
+- **Ez naiz oso lodia.** – Ich bin nicht sehr dick.
 
 > Um die Stärke anzupassen, verwende **oso** (sehr) oder **nahiko** (ziemlich): *nahiko altua naiz* („ich bin ziemlich groß“). Um zu verneinen, setzt du **ez** vor das Verb, wie du es bereits bei *izan* gesehen hast.

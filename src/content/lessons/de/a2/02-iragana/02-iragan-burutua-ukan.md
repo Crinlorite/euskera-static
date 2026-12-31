@@ -5,7 +5,7 @@ code: 02-iragan-burutua-ukan
 unit: 02-iragana
 level: a2
 order: 2
-title: Iragan burutua NOR-NORK — ukan in der Vergangenheit
+title: Iragan burutua NOR-NORK – ukan in der Vergangenheit
 estimatedMinutes: 13
 covers:
 - a2-past-nor-nork
@@ -13,17 +13,17 @@ covers:
 exercises:
 - id: ex-a2-ir2-mc1
   type: multiple-choice
-  prompt: '"Liburua irakurri nuen" bedeutet...'
+  prompt: '„Liburua irakurri nuen“ bedeutet...'
   options:
-  - Ich lese gerade das Buch
-  - Ich habe das Buch gelesen
-  - Ich las das Buch
-  - Ich werde das Buch lesen
+  - 'Ich lese gerade das Buch'
+  - 'Ich habe das Buch gelesen (heute)'
+  - 'Ich las das Buch'
+  - 'Ich werde das Buch lesen'
   answer: 2
   explanation: '*Nuen* ist die Vergangenheitsform von *dut* (ich es). *Irakurri nuen* = „ich las“ (abgeschlossene Vergangenheit).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
-  prompt: Welche Vergangenheitsform von "ukan" entspricht „sie es“?
+  prompt: 'Welche Vergangenheitsform von „ukan“ entspricht „sie es“?'
   options:
   - zuten
   - zituen
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = „sie es“ (Sing.), Vergangenheit. *Zituzten* wäre Plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Ich kaufte die Eintrittskarten = Sarrerak erosi ___ .
+  prompt: 'Ich kaufte die Eintrittskarten (gestern) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Da das Objekt im Plural steht (sarrerak), steht das Hilfsverb im Plural: *nituen*.'
@@ -109,7 +109,7 @@ Diese Lektion erweitert die Vergangenheit auf die **NOR-NORK**-Verben (transitiv
 
 > Die Formen enden **immer auf -n**, und der erste Buchstabe ist die Personenmarkierung: **n-** (ich), **z-** (du, er/sie, ihr, sie), **g-** (wir).
 
-## Pluralobjekt — *nituen*
+## Pluralobjekt – *nituen*
 
 Wenn das Objekt im **Plural** steht (die Bücher, die Eintrittskarten, die Biere), wechselt das Hilfsverb zur Reihe auf **-itu-**:
 
@@ -159,27 +159,27 @@ Zwei sehr häufige Verben behalten in der Vergangenheit eine **synthetische** Fo
 | zuek | **zenekiten** | ihr wusstet |
 | haiek | **zekiten** | sie wussten |
 
-> *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto hatte als Kind ein rotes Fahrrad.
+> *Anbotok bizikleta gorri bat **zeukan** umetan.* – Anboto hatte als Kind ein rotes Fahrrad.
 >
-> *Ez **zekien** non bizi ginen.* — Er/Sie wusste nicht, wo wir wohnten.
+> *Ez **zekien** non bizi ginen.* – Er/Sie wusste nicht, wo wir wohnten.
 
 ## Zwei wichtige Details zum NOR-NORK in der Vergangenheit
 
 **1. Die Markierung -k am Subjekt.** Wie im Präsens trägt das handelnde Subjekt den Ergativ-Fall:
 
-> *Garazi**k** afaria egin **zuen**.* — Garazi machte das Abendessen.
+> *Garazi**k** afaria egin **zuen**.* – Garazi machte das Abendessen.
 >
-> *Lander**rek** sarrerak erosi **zituen**.* — Lander kaufte die Eintrittskarten.
+> *Lander**rek** sarrerak erosi **zituen**.* – Lander kaufte die Eintrittskarten.
 
 **2. Kongruenz mit dem Objekt.** Wenn das Objekt im Singular steht → *nuen / zuen*; wenn es im Plural steht → *nituen / zituen*. Es ist dieselbe Regel wie im Präsens.
 
 ## Verneinung
 
-> *Atzo ez nuen filmik ikusi.* — Gestern habe ich keinen Film gesehen.
+> *Atzo ez nuen filmik ikusi.* – Gestern habe ich keinen Film gesehen.
 >
-> *Ainarak ez zuen ezer esan.* — Ainara hat nichts gesagt.
+> *Ainarak ez zuen ezer esan.* – Ainara hat nichts gesagt.
 >
-> *Ez genituen sarrerak erosi.* — Wir haben die Eintrittskarten nicht gekauft.
+> *Ez genituen sarrerak erosi.* – Wir haben die Eintrittskarten nicht gekauft.
 
 > Wenn das Objekt eines verneinten Satzes unbestimmt ist, erscheint es oft im Partitiv (**-ik** nach Konsonant, **-rik** nach Vokal): *filmik*, *ogirik*. *Ezer* („nichts“) bekommt kein Suffix: Es ist ein eigenes Pronomen für Verneinungen und Fragen. Das ist derselbe Partitiv, den du in A1 gesehen hast.
 

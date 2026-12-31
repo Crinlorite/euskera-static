@@ -13,24 +13,24 @@ covers:
 exercises:
 - id: ex-iza-mc1
   type: multiple-choice
-  prompt: '"Alaia" bedeutet…'
+  prompt: '„Alaia“ bedeutet…'
   options:
   - langweilig
   - fröhlich
   - nervös
   - still
   answer: 1
-  explanation: '*alaia* bedeutet "fröhlich". Es ist eines der gebräuchlichsten Charakteradjektive.'
+  explanation: '*alaia* bedeutet „fröhlich“. Es ist eines der gebräuchlichsten Charakteradjektive.'
 - id: ex-iza-mc2
   type: multiple-choice
-  prompt: 'Du möchtest sagen: "Mein Vater ist fleißig". Welche Form ist richtig?'
+  prompt: 'Du möchtest sagen: „Mein Vater ist fleißig“. Welche Form ist richtig?'
   options:
   - Nire aita lan da
   - Nire aita langilea da
   - Nire aita lana du
   - Nire aita langilea du
   answer: 1
-  explanation: '*langilea* (von *lan*, "Arbeit") = fleißig. Es wird mit *izan* verwendet.'
+  explanation: '*langilea* (von *lan*, „Arbeit“) = fleißig. Es wird mit *izan* verwendet.'
 - id: ex-iza-fb1
   type: fill-in-blank
   prompt: Maialen oso ___ da. (Maialen ist sehr sympathisch)
@@ -40,7 +40,7 @@ exercises:
   - sinpatikoa
   - maitagarria
   - begikoa
-  explanation: '*atsegina* oder *jatorra* können für "sympathisch" / "nett" verwendet werden.'
+  explanation: '*atsegina* oder *jatorra* können für „sympathisch“ / „nett“ verwendet werden.'
 - id: ex-iza-fb2
   type: fill-in-blank
   prompt: Hura isila da, baina ni ___ naiz. (Er ist still, aber ich bin gesprächig)
@@ -60,7 +60,7 @@ exercises:
   - berbalduna
   - solasturia
   - mihiluzea
-  explanation: '*berritsua* = gesprächig, schwatzhaft — das Gegenteil von *isila*.'
+  explanation: '*berritsua* = gesprächig, schwatzhaft – das Gegenteil von *isila*.'
 - id: ex-iza-fc
   type: flashcards
   cards:
@@ -130,27 +130,27 @@ Die Adjektive kommen fast immer in gegensätzlichen Paaren vor:
 | Baskisch | Deutsch | Gegenteil |
 |---|---|---|
 | *alaia* | fröhlich | *tristea* (traurig; als Zustand ohne Artikel: *triste nago*) |
-| *jatorra* | nett, sympathisch | — |
-| *atsegina* | freundlich, angenehm | — |
+| *jatorra* | nett, sympathisch | – |
+| *atsegina* | freundlich, angenehm | – |
 | *ona* | gut | *txarra* (schlecht) |
 | *isila* | still, schweigsam | *berritsua* (gesprächig, schwatzhaft) |
 | *lasaia* | ruhig | *urduria* (nervös) |
 | *langilea* | fleißig | *alferra* (faul) |
 | *ausarta* | mutig | *beldurtia* (ängstlich) |
 | *zintzoa* | brav, anständig | *bihurria* (frech, unartig) |
-| *serioa* | ernst | — |
-| *lotsatia* | schüchtern | — |
-| *bikaina* | ausgezeichnet, hervorragend | — |
+| *serioa* | ernst | – |
+| *lotsatia* | schüchtern | – |
+| *bikaina* | ausgezeichnet, hervorragend | – |
 
 > Viele dieser Adjektive stammen von einem Substantiv + Suffix ab. Zum Beispiel kommt *langile* von *lan* („Arbeit“); *beldurti* kommt von *beldur* („Angst“). Du musst die interne Logik auf A1-Niveau nicht lernen, aber sie wird dir beim Auswendiglernen helfen.
 
 ## Struktur: genau wie bei den körperlichen Eigenschaften
 
-- *Maialen oso **alaia** da.* — Maialen ist sehr fröhlich.
-- *Egoitz **isila eta serioa** da.* — Egoitz ist still und ernst.
-- *Gu **langileak** gara.* — Wir sind fleißig.
-- *Haiek **bihurriak** dira.* — Sie sind frech.
-- *Ni ez naiz oso **lotsatia**.* — Ich bin nicht sehr schüchtern.
+- *Maialen oso **alaia** da.* – Maialen ist sehr fröhlich.
+- *Egoitz **isila eta serioa** da.* – Egoitz ist still und ernst.
+- *Gu **langileak** gara.* – Wir sind fleißig.
+- *Haiek **bihurriak** dira.* – Sie sind frech.
+- *Ni ez naiz oso **lotsatia**.* – Ich bin nicht sehr schüchtern.
 
 ## Mehrere Adjektive aneinanderreihen
 

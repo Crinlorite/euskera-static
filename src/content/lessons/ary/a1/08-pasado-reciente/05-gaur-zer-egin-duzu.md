@@ -36,42 +36,42 @@ exercises:
   explanation: 'فالباسكية، الفاعل ديال الأفعال المتعدية كياخد العلامة NORK (-k): Mikel**ek** قرا الجريدة.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "فطرت بالخبز المحمص والقهوة = Tostadak eta kafea ___ ___ (عمّر: partizipio + الفعل المساعد ديال \"أنا\")."
+  prompt: 'فطرت بالخبز المحمص والقهوة (اليوم) = Tostadak eta kafea ___ ___ (عمّر: partizipio + الفعل المساعد ديال "أنا").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "باش تقول \"كليت/شربت بزاف ديال الحوايج\" كنستعملو *ditut* (المساعد ديال ukan فالجمع): *hartu ditut*. وحتى *gosaldu ditut* صالحة."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'مشيت للـeuskaltegi على رجلي = Euskaltegira oinez ___ ___ (عمّر: partizipio + الفعل المساعد).'
+  prompt: 'مشيت للـ euskaltegi على رجلي (اليوم) = Euskaltegira oinez ___ ___ (عمّر: partizipio + الفعل المساعد).'
   answers:
   - joan naiz
   explanation: '"Joan" لازم + "naiz" للمتكلم = "joan naiz".'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
-  - eu: Gaur zer egin duzu?
-    es: شنو درتي اليوم؟
-  - eu: Gaur goizean lanera joan naiz
-    es: هاد الصباح مشيت للخدمة
-  - eu: Etxean gosaldu dut
-    es: فطرت فالدار
-  - eu: Eguerdian lagunekin bazkaldu dut
-    es: فنص النهار تغديت مع صحابي
-  - eu: Arratsaldean kafea hartu dut
-    es: فالعشية شربت قهوة
-  - eu: Buelta bat eman dut
-    es: درت دورة
-  - eu: Erosketak egin ditut
-    es: تقديت
-  - eu: Etxera bueltatu naiz
-    es: رجعت للدار
-  - eu: Telebista ikusi dut
-    es: تفرجت فالتلفازة
-  - eu: Hamaiketan oheratu naiz
-    es: نعست مع الحداش
-  - eu: Lasai egon naiz
-    es: كنت مرتاح/مرتاحة
-  - eu: Asko ikasi dut
-    es: تعلمت بزاف
+  - eu: "Gaur zer egin duzu?"
+    es: "شنو درتي اليوم؟"
+  - eu: "Gaur goizean lanera joan naiz"
+    es: "هاد الصباح مشيت للخدمة"
+  - eu: "Etxean gosaldu dut"
+    es: "فطرت فالدار"
+  - eu: "Eguerdian lagunekin bazkaldu dut"
+    es: "فنص النهار تغديت مع صحابي"
+  - eu: "Arratsaldean kafea hartu dut"
+    es: "فالعشية شربت قهوة"
+  - eu: "Buelta bat eman dut"
+    es: "درت دورة"
+  - eu: "Erosketak egin ditut"
+    es: "تقضيت"
+  - eu: "Etxera bueltatu naiz"
+    es: "رجعت للدار"
+  - eu: "Telebista ikusi dut"
+    es: "تفرجت فالتلفازة"
+  - eu: "Hamaiketan oheratu naiz"
+    es: "نعست مع الحداش"
+  - eu: "Lasai egon naiz"
+    es: "كنت مرتاح/مرتاحة"
+  - eu: "Asko ikasi dut"
+    es: "تعلمت بزاف"
 - id: ex-05-gze-mp
   type: match-pairs
   pairs:

@@ -23,7 +23,7 @@ exercises:
   explanation: '*Zion* = NOR-NORI-NORK w czasie przeszłym: „on/ona jemu/jej to”. Pełna forma w czasie przeszłym: „dał/a mu/jej”.'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Jak się mówi „Powiedziałem ci to”?
+  prompt: 'Jak się mówi „Powiedziałem ci to” (wczoraj)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = „ja tobie to (czas przeszły)”. *Esan nizun* = „powiedziałem ci to”.'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Dał mi książkę = Liburu bat eman ___ .
+  prompt: 'Dał mi książkę (wczoraj) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = „on/ona mi to (czas przeszły)”.'

@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"明天我会去体育中心\" =…"
+  prompt: '"明天我会去体育中心" =……'
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
@@ -26,7 +26,7 @@ exercises:
   explanation: "将来时：*joan + go = joango* + *naiz* (我)。*Kiroldegira* = 去体育中心（后缀 -ra 表示目的地）。"
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"周六我将和 Maialen 见面喝咖啡" =…'
+  prompt: '"周六我将和 Maialen 见面喝咖啡" =……'
   options:
   - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
   - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'

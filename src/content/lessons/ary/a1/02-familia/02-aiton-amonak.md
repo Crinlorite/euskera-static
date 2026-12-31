@@ -22,17 +22,17 @@ exercises:
   type: fill-in-blank
   prompt: "جدودي = nire ___."
   answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
-  explanation: "\"Aitona-amonak\" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على جوج د الناس اللي كيجيو مع بعض."
+  explanation: '"Aitona-amonak" كتجمع aitona + amona فالجمع — هادي طريقة معروفة فالباسكية باش تهضر على جوج ديال الناس اللي كيجيو مع بعض.'
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" هي...'
   options:
-  - ولد الخو/ولد الأخت
-  - الحفيد
-  - ولد العم
-  - الحمو (با الراجل/المرا)
+  - 'ولد الخو/ولد الخت'
+  - 'الحفيد'
+  - 'ولد العم'
+  - 'الحمو (با الراجل/المرا)'
   answer: 1
-  explanation: '"Biloba" معناها الحفيد ولا الحفيدة. ماعندهاش علامة ديال المذكر ولا المؤنث.'
+  explanation: '"Biloba" معناها الحفيد ولا الحفيدة. ما عندهاش علامة ديال المذكر ولا المؤنث.'
 - id: ex-aa-mp
   type: match-pairs
   pairs:

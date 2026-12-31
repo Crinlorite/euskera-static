@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: Wczoraj byłem/byłam w domu
-  - eu: Joan den astean Donostian
-    es: W zeszłym tygodniu w San Sebastián
-  - eu: Ikasleak ginen
-    es: Byliśmy studentami
-  - eu: Bart pozik nengoen
-    es: Wczoraj wieczorem byłem zadowolony
-  - eu: Zergatik zineten han?
-    es: Dlaczego tam byliście?
-  - eu: Duela urtebete
-    es: Rok temu
+  - eu: "Atzo etxean nintzen"
+    es: "Wczoraj byłem/byłam w domu"
+  - eu: "Joan den astean Donostian"
+    es: "W zeszłym tygodniu w Donostii"
+  - eu: "Ikasleak ginen"
+    es: "Byliśmy studentami"
+  - eu: "Bart pozik nengoen"
+    es: "Wczoraj wieczorem byłem zadowolony"
+  - eu: "Zergatik zineten han?"
+    es: "Dlaczego tam byliście?"
+  - eu: "Duela urtebete"
+    es: "Rok temu"
 ---
 
 Znasz już **czas przeszły niedawny** (*joan naiz*, *jan dut*) z poziomu A1. Na poziomie A2 robisz decydujący krok: poznajesz **czas przeszły dokonany** (*iragan burutua*). Jest to odpowiednik polskiego „byłem / byłam / zrobiłem / powiedziałem”, którego używasz do opowiadania o wydarzeniach zakończonych, odległych lub dawnych.

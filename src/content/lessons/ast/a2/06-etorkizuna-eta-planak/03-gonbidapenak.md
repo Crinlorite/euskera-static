@@ -29,7 +29,7 @@ exercises:
   - Beste egun batean, mesedez
   - Ez zait batere gustatzen
   answer: 1
-  explanation: '*Ondo iruditzen zait* = paréceme bien. Les otres refuguen o aplacen: nun puedo / otru día / nun me presta nada.'
+  explanation: '*Ondo iruditzen zait* = paezme bien. Les otres refuguen o aplacen: nun puedo / otru día / nun me presta nada.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
   prompt: '"¿Por qué nun vamos al monte?" (proponiendo un plan) = …'
@@ -60,49 +60,49 @@ exercises:
 - id: ex-a2-et3-fc
   type: flashcards
   cards:
-  - eu: nahi duzu…?
-    es: ¿quies…?
-  - eu: zergatik ez…?
-    es: ¿por qué non…?
-  - eu: geratuko gara?
-    es: ¿quedamos?
-  - eu: ondo iruditzen zait
-    es: paréceme bien
-  - eu: primeran!
-    es: ¡xenial!
-  - eu: ados
-    es: d'acuerdu
-  - eu: ezin dut
-    es: nun puedo
-  - eu: sentitzen dut
-    es: siéntolo
-  - eu: beste plan bat daukat
-    es: tengo otru plan
-  - eu: beste egun batean
-    es: otru día
-  - eu: non geratuko gara?
-    es: ¿ónde quedamos?
-  - eu: zure zain egongo naiz
-    es: voi tar esperándote
-  - eu: gonbidatzen zaitut
-    es: convídote
-  - eu: nire kontu
-    es: convido yo / pela mi cuenta
+  - eu: "nahi duzu…?"
+    es: "¿quies…?"
+  - eu: "zergatik ez…?"
+    es: "¿por qué non…?"
+  - eu: "geratuko gara?"
+    es: "¿quedamos?"
+  - eu: "ondo iruditzen zait"
+    es: "paezme bien"
+  - eu: "primeran!"
+    es: "¡xenial!"
+  - eu: "ados"
+    es: "d'acuerdu"
+  - eu: "ezin dut"
+    es: "nun puedo"
+  - eu: "sentitzen dut"
+    es: "siéntolo"
+  - eu: "beste plan bat daukat"
+    es: "tengo otru plan"
+  - eu: "beste egun batean"
+    es: "otru día"
+  - eu: "non geratuko gara?"
+    es: "¿ónde quedamos?"
+  - eu: "zure zain egongo naiz"
+    es: "voi tar esperándote"
+  - eu: "gonbidatzen zaitut"
+    es: "convídote"
+  - eu: "nire kontu"
+    es: "convido yo / pela mio cuenta"
 - id: ex-a2-et3-mp
   type: match-pairs
   pairs:
-  - eu: Nahi duzu etorri?
-    es: ¿Quies venir?
-  - eu: Ondo iruditzen zait
-    es: Paréceme bien
-  - eu: Ezin dut, lana daukat
-    es: Nun puedo, tengo trabayu
-  - eu: Non geratuko gara?
-    es: ¿Ónde quedamos?
-  - eu: Plaza Nagusian, zortzietan
-    es: Na Plaza Mayor, a les ocho
-  - eu: Nire kontu afaria
-    es: A la cena convido yo
+  - eu: "Nahi duzu etorri?"
+    es: "¿Quies venir?"
+  - eu: "Ondo iruditzen zait"
+    es: "Paezme bien"
+  - eu: "Ezin dut, lana daukat"
+    es: "Nun puedo, tengo trabayu"
+  - eu: "Non geratuko gara?"
+    es: "¿Ónde quedamos?"
+  - eu: "Plaza Nagusian, zortzietan"
+    es: "Na Plaza Mayor, a les ocho"
+  - eu: "Nire kontu afaria"
+    es: "A la cena convido yo"
 ---
 
 Saber el futuru ta perbién, pero la vida social pide daqué más concreto: **convidar, proponer planes, quedar y responder** — que sí, que non, qu'otru día. Esta lleición ye puru músculu conversacional.

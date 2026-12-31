@@ -22,17 +22,17 @@ exercises:
   type: fill-in-blank
   prompt: "Meine Großeltern = nire ___."
   answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
-  explanation: "\"Aitona-amonak\" kombiniert aitona + amona im Plural – eine gängige Konvention im Baskischen für Paare."
+  explanation: '„Aitona-amonak“ kombiniert aitona + amona im Plural – eine gängige Konvention im Baskischen für Paare.'
 - id: ex-aa-mc1
   type: multiple-choice
-  prompt: '"Biloba" ist...'
+  prompt: '„Biloba“ ist...'
   options:
   - der Neffe
   - der Enkel
   - der Cousin
   - der Schwiegervater
   answer: 1
-  explanation: '"Biloba" ist Enkel/Enkelin. Es hat keine Geschlechtskennzeichnung.'
+  explanation: '„Biloba“ ist Enkel/Enkelin. Es hat keine Geschlechtskennzeichnung.'
 - id: ex-aa-mp
   type: match-pairs
   pairs:
@@ -60,14 +60,14 @@ Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmu
 
 Das Baskische hat eine elegante Art, über Paare/Gruppen der gleichen Art zu sprechen, indem beide Begriffe im Plural kombiniert werden:
 
-- **anai-arrebak** — Brüder und Schwestern
-- **aitona-amonak** — Großeltern
-- **seme-alabak** — Söhne und Töchter
+- **anai-arrebak** – Brüder und Schwestern
+- **aitona-amonak** – Großeltern
+- **seme-alabak** – Söhne und Töchter
 
 > Wenn du „meine Großeltern kamen nach Hause“ sagen möchtest, reicht es, **Nire aitona-amonak etxera etorri ziren** zu sagen – ohne „Großvater und Großmutter“ sagen zu müssen.
 
 ## Nützliche Sätze
 
-- *Nire aitona Ekaitz da.* — Mein Großvater ist Ekaitz.
-- *Amona oso atsegina da.* — Die Großmutter ist sehr nett.
-- *Bi biloba ditu.* — Er/Sie hat zwei Enkelkinder.
+- *Nire aitona Ekaitz da.* – Mein Großvater ist Ekaitz.
+- *Amona oso atsegina da.* – Die Großmutter ist sehr nett.
+- *Bi biloba ditu.* – Er/Sie hat zwei Enkelkinder.

@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-kont-mc1
   type: multiple-choice
-  prompt: كيفاش كاتطلب الحساب؟
+  prompt: 'كيفاش كتطلب الحساب؟'
   options:
   - 'Menua, mesedez'
   - 'Kontua, mesedez'
@@ -23,12 +23,12 @@ exercises:
   explanation: '*Kontua, mesedez* هي الطريقة العامة باش تطلب الحساب.'
 - id: ex-kont-mc2
   type: multiple-choice
-  prompt: '"Kobratuko al didazu?" كاتعني…'
+  prompt: '"Kobratuko al didazu?" كتعني…'
   options:
-  - بشحال؟
-  - واش تحسب ليا؟
-  - واش عندك الصرف؟
-  - واش بغيتي كتر؟
+  - 'بشحال؟'
+  - 'واش تحسب ليا؟'
+  - 'واش عندك الصرف؟'
+  - 'واش بغيتي كثر؟'
   answer: 1
   explanation: '*Kobratu* — حسب وشدّ الفلوس؛ *al* — أداة ديال السؤال؛ *didazu* — "(نتا) ليا". صيغة مؤدبة.'
 - id: ex-kont-fb1
@@ -71,11 +71,16 @@ exercises:
 - id: ex-kont-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hamabost euro eta hogei zentimo', es: 'خمسطاش أورو و عشرين سنتيم' }
-  - { eu: 'Eskudirutan ordainduko dut', es: 'غادي نخلّص كاش' }
-  - { eu: 'Hemen daukazu kanbioa', es: 'هاهو الصرف ديالك' }
-  - { eu: 'Zuri! Agur!', es: 'الشكر ليك! بسلامة!' }
-  - { eu: 'Hurrengora arte!', es: 'حتى لمرة جاية!' }
+  - eu: "Hamabost euro eta hogei zentimo"
+    es: "خمسطاش أورو وعشرين سنتيم"
+  - eu: "Eskudirutan ordainduko dut"
+    es: "غادي نخلّص كاش"
+  - eu: "Hemen daukazu kanbioa"
+    es: "هاهو الصرف ديالك"
+  - eu: "Zuri! Agur!"
+    es: "الشكر ليك! بسلامة!"
+  - eu: "Hurrengora arte!"
+    es: "حتى لمرة جاية!"
 ---
 
 التسالية ديال الماكلة عندها واحد السيناريو صغير: تطلب الحساب، تخلّص وتسلّم.

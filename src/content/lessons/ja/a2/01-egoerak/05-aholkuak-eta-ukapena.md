@@ -31,7 +31,7 @@ exercises:
   - '休まない方が良いです'
   - '休んだ方が良いです'
   answer: 3
-  explanation: '*Hobe duzu + -tzea* = 「（君が）～する方が良い」 — アドバイスをするための重要な表現です。'
+  explanation: '*Hobe duzu + -tzea* = 「（あなたが）〜する方が良い」 — アドバイスをするための重要な表現です。'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
   prompt: そんなに食べないでください = ___ jan hainbeste.
@@ -50,30 +50,30 @@ exercises:
   - oinez ibili
   - paseatzea
   - paseatu
-  explanation: '*hobe litzateke*（～する方が良いでしょう）の後には、*-tzea* で名詞化された動詞を使います：*ibiltzea*。'
+  explanation: '*hobe litzateke*（〜する方が良いでしょう）の後には、*-tzea* で名詞化された動詞を使います：*ibiltzea*。'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
-  - eu: ez erre
-    es: 喫煙しないでください
-  - eu: ez edan alkoholik
-    es: アルコールを飲まないでください
-  - eu: ez gehiegi jan
-    es: 食べ過ぎないでください
-  - eu: ez geratu ohean
-    es: ベッドにいないでください
-  - eu: ez hartu hotzik
-    es: 風邪をひかないでください
-  - eu: hobe duzu...
-    es: （君が）～する方が良い…
-  - eu: komeni zaizu
-    es: 君のためになる
-  - eu: aholkua ematea
-    es: アドバイスをする
-  - eu: garrantzitsua da
-    es: 重要です
-  - eu: saiatu
-    es: 試みる
+  - eu: "ez erre"
+    es: "喫煙しないでください"
+  - eu: "ez edan alkoholik"
+    es: "アルコールを飲まないでください"
+  - eu: "ez gehiegi jan"
+    es: "食べ過ぎないでください"
+  - eu: "ez geratu ohean"
+    es: "ベッドにいないでください"
+  - eu: "ez hartu hotzik"
+    es: "風邪をひかないでください"
+  - eu: "hobe duzu..."
+    es: "（あなたが）〜する方が良い…"
+  - eu: "komeni zaizu"
+    es: "あなたのためになる"
+  - eu: "aholkua ematea"
+    es: "アドバイスをする"
+  - eu: "garrantzitsua da"
+    es: "重要です"
+  - eu: "saiatu"
+    es: "試みる"
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:

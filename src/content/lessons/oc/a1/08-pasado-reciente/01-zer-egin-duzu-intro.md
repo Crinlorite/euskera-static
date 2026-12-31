@@ -29,7 +29,7 @@ exercises:
   - 'Era prumèra ei abituau; era dusau, futur pròplèu'
   - 'Era prumèra ei abituau; era dusau, passat recent'
   - 'Era prumèra ei passat recent; era dusau, abituau'
-  - 'Es dues vòlen díder lo madeish en toti es cassi'
+  - 'Es dues vòlen díder eth madeish en toti es cassi'
   answer: 1
   explanation: 'Ei era clau: eth participi + auxiliar SENSE -tzen ei passat recent. Damb -tzen ei abituau.'
 - id: ex-01-zedi-fb1
@@ -76,14 +76,22 @@ exercises:
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:
-  - { eu: 'Joaten naiz', es: 'vau' }
-  - { eu: 'Joan naiz', es: 'è anat' }
-  - { eu: 'Jaten dut', es: 'minji' }
-  - { eu: 'Jan dut', es: 'è minjat' }
-  - { eu: 'Etortzen naiz', es: 'vengui' }
-  - { eu: 'Etorri naiz', es: 'è vengut' }
-  - { eu: 'Ikusten dut', es: 'veigui' }
-  - { eu: 'Ikusi dut', es: 'è vist' }
+  - eu: "Joaten naiz"
+    es: "vau"
+  - eu: "Joan naiz"
+    es: "è anat"
+  - eu: "Jaten dut"
+    es: "mingi"
+  - eu: "Jan dut"
+    es: "è minjat"
+  - eu: "Etortzen naiz"
+    es: "vengui"
+  - eu: "Etorri naiz"
+    es: "è vengut"
+  - eu: "Ikusten dut"
+    es: "veigui"
+  - eu: "Ikusi dut"
+    es: "è vist"
 ---
 
 En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfècte"), qu'equival ath *è minjat / è anat* der aranés. Ei çò que se coneish coma **passat recent**.

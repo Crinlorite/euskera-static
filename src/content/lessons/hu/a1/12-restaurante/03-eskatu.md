@@ -30,7 +30,7 @@ exercises:
   - 'Nirekin, arraina'
   - 'Nire arraina da'
   answer: 0
-  explanation: "*Niretzat* — \"nekem, a számomra\" (célhatározó). Közös asztalnál rendeléskor ez a természetes formula."
+  explanation: '*Niretzat* — "nekem, számomra" (célhatározó). Közös asztalnál való rendeléskor ez a természetes formula.'
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: 'Hogy megkérdezd a társadtól: "és neked?" = Eta ___?'
@@ -52,18 +52,30 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "Mit kérsz?" }
-    - { eu: "Zer hartuko duzu?", es: "Mit fogsz kérni?" }
-    - { eu: "Hartuko dut...", es: "…-t kérek" }
-    - { eu: "Niretzat...", es: "Nekem…" }
-    - { eu: "Eta zuretzat?", es: "És neked?" }
-    - { eu: "Hasteko...", es: "Kezdésnek…" }
-    - { eu: "Bigarrenerako...", es: "Második fogásnak…" }
-    - { eu: "Postrerako...", es: "Desszertnek…" }
-    - { eu: "Edateko, ardo beltza", es: "Innivalónak vörösbort" }
-    - { eu: "Nahiago dut...", es: "Inkább…" }
-    - { eu: "Ez dut nahi", es: "Nem kérek" }
-    - { eu: "Ez zait gustatzen", es: "Nem szeretem" }
+  - eu: "Zer nahi duzu?"
+    es: "Mit parancsol?"
+  - eu: "Zer hartuko duzu?"
+    es: "Mit kér?"
+  - eu: "Hartuko dut..."
+    es: "…-t kérek"
+  - eu: "Niretzat..."
+    es: "Nekem…"
+  - eu: "Eta zuretzat?"
+    es: "És neked?"
+  - eu: "Hasteko..."
+    es: "Kezdésnek…"
+  - eu: "Bigarrenerako..."
+    es: "Második fogásnak…"
+  - eu: "Postrerako..."
+    es: "Desszertnek…"
+  - eu: "Edateko, ardo beltza"
+    es: "Innivalónak vörösbort"
+  - eu: "Nahiago dut..."
+    es: "Inkább…"
+  - eu: "Ez dut nahi"
+    es: "Nem kérek"
+  - eu: "Ez zait gustatzen"
+    es: "Nem szeretem"
 - id: ex-esk-mp
   type: match-pairs
   pairs:

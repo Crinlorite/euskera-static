@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — "alle nove" (caso inesivo plurale per le ore).'
+  explanation: '*Bederatzietan* — "alle nove" (caso inessivo plurale per le ore).'
 - id: ex-laf-fc
   type: flashcards
   cards:

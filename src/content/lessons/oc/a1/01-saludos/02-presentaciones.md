@@ -19,7 +19,7 @@ exercises:
   explanation: '"Naiz" ei era forma de "izan" (èster/estar) entà "jo".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Vòs díder "Sò Maialen". Cossí ac dides?
+  prompt: 'Vòs díder "Sò Maialen". Com ac dides?'
   options:
   - Ni Maialen naiz
   - Ni Maialen da

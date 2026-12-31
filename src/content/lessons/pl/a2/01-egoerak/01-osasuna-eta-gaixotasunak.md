@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-eg1-mc1
   type: multiple-choice
-  prompt: Co znaczy "Sukarra daukat"?
+  prompt: 'Co znaczy „Sukarra daukat”?'
   options:
   - Mam gorączkę
   - Mam kaszel
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Sukarra* to gorączka. Struktura *X daukat* (mam X) służy do opisywania prawie każdego objawu.'
 - id: ex-a2-eg1-mc2
   type: multiple-choice
-  prompt: W gabinecie lekarskim lekarz mówi ci "Zer duzu?". O co cię pyta?
+  prompt: 'W gabinecie lekarskim lekarz mówi ci „Zer duzu?”. O co cię pyta?'
   options:
   - 'Co ci dolega?'
   - 'Gdzie cię boli?'

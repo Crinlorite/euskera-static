@@ -52,49 +52,49 @@ exercises:
 - id: ex-tab-fc
   type: flashcards
   cards:
-  - eu: mesedez
-    es: per favore
-  - eu: eskerrik asko
-    es: molte grazie
-  - eu: ez horregatik
-    es: prego
-  - eu: Zer nahi duzu?
-    es: Cosa vuoi?
-  - eu: Nahi duzu kafea?
-    es: Vuoi del caffè?
-  - eu: Kafe bat mesedez
-    es: Un caffè, per favore
-  - eu: Hartuko dut...
-    es: Prenderò...
-  - eu: Niretzat...
-    es: Per me...
-  - eu: Beste bat mesedez
-    es: Un altro, per favore
-  - eu: Aizu!
-    es: Senta! (per chiamare il cameriere)
-  - eu: ona dago
-    es: è buono
-  - eu: goxoa da
-    es: è buono/saporito
+  - eu: "mesedez"
+    es: "per favore"
+  - eu: "eskerrik asko"
+    es: "molte grazie"
+  - eu: "ez horregatik"
+    es: "prego"
+  - eu: "Zer nahi duzu?"
+    es: "Cosa vuoi?"
+  - eu: "Nahi duzu kafea?"
+    es: "Vuoi del caffè?"
+  - eu: "Kafe bat mesedez"
+    es: "Un caffè, per favore"
+  - eu: "Hartuko dut..."
+    es: "Prenderò..."
+  - eu: "Niretzat..."
+    es: "Per me..."
+  - eu: "Beste bat mesedez"
+    es: "Un altro, per favore"
+  - eu: "Aizu!"
+    es: "Senti! (per chiamare il cameriere)"
+  - eu: "ona dago"
+    es: "è buono"
+  - eu: "goxoa da"
+    es: "è buono/saporito"
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: per favore
-  - eu: eskerrik asko
-    es: grazie mille
-  - eu: ez horregatik
-    es: prego
-  - eu: Nahi duzu...?
-    es: Vuoi...?
-  - eu: Hartuko dut
-    es: Prenderò
-  - eu: Aizu!
-    es: Senta!
-  - eu: Niretzat
-    es: Per me
-  - eu: ona
-    es: buono
+  - eu: "mesedez"
+    es: "per favore"
+  - eu: "eskerrik asko"
+    es: "molte grazie"
+  - eu: "ez horregatik"
+    es: "prego"
+  - eu: "Nahi duzu...?"
+    es: "Vuoi...?"
+  - eu: "Hartuko dut"
+    es: "Prenderò"
+  - eu: "Aizu!"
+    es: "Senti!"
+  - eu: "Niretzat"
+    es: "Per me"
+  - eu: "ona"
+    es: "buono"
 ---
 
 Ordinare al bar è una delle cose più utili che imparerai a dire in basco. La formula base è molto diretta: nome di ciò che vuoi + **bat** (uno) + **mesedez** (per favore). Tutto qui.

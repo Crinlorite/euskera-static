@@ -20,76 +20,76 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* ei eth passat de *izan* entà "jo": "jo èri / jo sigueri".'
+  explanation: '*Nintzen* ei eth passat de *izan* entà "jo": "jo èra / jo siguí".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" vò díder…'
   options:
-  - Aué sò en Bilbao
-  - Demà serè en Bilbao
-  - Ager sigueri en Bilbao
-  - È estat en Bilbao
+  - 'Aué sò en Bilbao'
+  - 'Deman serè en Bilbao'
+  - 'Ager siguí en Bilbao'
+  - 'È estat en Bilbao'
   answer: 2
-  explanation: 'Atzo = ager. Egon nintzen = sigueri. Passat complet: hèt concrèt e barrat.'
+  explanation: 'Atzo = ager. Egon nintzen = siguí. Passat complèt: hèt concrèt e barrat.'
 - id: ex-a2-ir1-fb1
   type: fill-in-blank
-  prompt: Hè dos ans èrem vesins = Duela bi urte bizilagunak ___ .
+  prompt: 'Hè dus ans èrem vesins = Duela bi urte bizilagunak ___ .'
   answers:
   - ginen
   explanation: Passat de "izan" entà "gu" (nosati) = *ginen*.
 - id: ex-a2-ir1-fb2
   type: fill-in-blank
-  prompt: Anet siguerem en cinèma = Bart zinean egon ___ .
+  prompt: 'Anet siguérem en cinèma = Bart zinean egon ___ .'
   answers:
   - ginen
   - gara
-  explanation: '*Egon ginen* = siguerem.'
+  explanation: '*Egon ginen* = siguérem.'
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
-  - eu: nintzen
-    es: jo èri/sigueri
-  - eu: zinen
-    es: tu ères/sigueres
-  - eu: zen
-    es: eth/era ère/siguec
-  - eu: ginen
-    es: èrem/siguerem
-  - eu: zineten
-    es: èretz/sigueretz
-  - eu: ziren
-    es: èren/sigueren
-  - eu: nengoen
-    es: jo èri (sintetic, egon)
-  - eu: zegoen
-    es: eth/era ère (sintetic)
-  - eu: zeuden
-    es: èren (sintetic)
-  - eu: atzo
-    es: ager
-  - eu: bart
-    es: anet
-  - eu: joan den astean
-    es: era setmana passada
-  - eu: duela bi urte
-    es: hè dos ans
-  - eu: orduan
-    es: alavetz
+  - eu: "nintzen"
+    es: "jo èra/siguí"
+  - eu: "zinen"
+    es: "tu ères/sigueres"
+  - eu: "zen"
+    es: "eth/era ère/siguec"
+  - eu: "ginen"
+    es: "èrem/siguérem"
+  - eu: "zineten"
+    es: "èretz/siguéretz"
+  - eu: "ziren"
+    es: "èren/sigueren"
+  - eu: "nengoen"
+    es: "jo èra (sintetic, egon)"
+  - eu: "zegoen"
+    es: "eth/era ère (sintetic)"
+  - eu: "zeuden"
+    es: "èren (sintetic)"
+  - eu: "atzo"
+    es: "ager"
+  - eu: "bart"
+    es: "anet"
+  - eu: "joan den astean"
+    es: "era setmana passada"
+  - eu: "duela bi urte"
+    es: "hè dus ans"
+  - eu: "orduan"
+    es: "alavetz"
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: Ager estèri/èri en casa
-  - eu: Joan den astean Donostian
-    es: Era setmana passada en Sant Sebastian
-  - eu: Ikasleak ginen
-    es: Èrem estudiants
-  - eu: Bart pozik nengoen
-    es: Ager ath ser èri content
-  - eu: Zergatik zineten han?
-    es: Perqué èretz alà?
-  - eu: Duela urtebete
-    es: Hè un an
+  - eu: "Atzo etxean nintzen"
+    es: "Ager estè/èra en casa"
+  - eu: "Joan den astean Donostian"
+    es: "Era setmana passada en Donostia"
+  - eu: "Ikasleak ginen"
+    es: "Èrem estudiants"
+  - eu: "Bart pozik nengoen"
+    es: "Ager ath ser èra content"
+  - eu: "Zergatik zineten han?"
+    es: "Perqué èretz aquiu delà?"
+  - eu: "Duela urtebete"
+    es: "Hè un an"
 ---
 
 Ja coneishes eth **passat recent** (*joan naiz*, *jan dut*) d'A1. En A2 hès un pas decisiu: eth **passat complèt** (*iragan burutua*). Ei er equivalent ath "siguí / èra / hí / diguí" qu'utilizes entà narrar hèts barrats, aluenhadi o ja distants en temps.

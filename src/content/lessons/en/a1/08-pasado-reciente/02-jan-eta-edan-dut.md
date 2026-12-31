@@ -47,22 +47,22 @@ exercises:
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
-  - eu: jan dut
-    es: I have eaten
-  - eu: edan dut
-    es: I have drunk
-  - eu: ikusi dut
-    es: I have seen
-  - eu: irakurri dut
-    es: I have read
-  - eu: erosi dut
-    es: I have bought
-  - eu: egin dut
-    es: I have done
-  - eu: hartu dut
-    es: I have taken / I have picked up
-  - eu: ikasi dut
-    es: I have learned / I have studied
+  - eu: "jan dut"
+    es: "I have eaten"
+  - eu: "edan dut"
+    es: "I have drunk"
+  - eu: "ikusi dut"
+    es: "I have seen"
+  - eu: "irakurri dut"
+    es: "I have read"
+  - eu: "erosi dut"
+    es: "I have bought"
+  - eu: "egin dut"
+    es: "I have done / made"
+  - eu: "hartu dut"
+    es: "I have taken"
+  - eu: "ikasi dut"
+    es: "I have learned / I have studied"
 - id: ex-02-jed-fc
   type: flashcards
   cards:

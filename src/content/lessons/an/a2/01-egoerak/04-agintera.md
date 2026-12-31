@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-a2-eg4-mc1
   type: multiple-choice
-  prompt: "Pa decir \"ven\" a una persona (zu) en basco, ¿qué forma emplegas?"
+  prompt: 'Pa decir "vien" a una persona (zu) en basco, ¿qué forma emplegas?'
   options:
     - "Etorri zara"
     - "Etortzen zara"
     - "Etorriko zara"
     - "Zatoz"
   answer: 3
-  explanation: "*Zatoz* ye a forma sintetica de l'imperativo de *etorri* (vinir) pa *zu*. Ye a forma natural en ordens y demandas."
+  explanation: '*Zatoz* ye a forma sintetica de l''imperativo de *etorri* (venir) pa *zu*. Ye a forma natural en ordens y demandas.'
 - id: ex-a2-eg4-mc2
   type: multiple-choice
   prompt: '"Eseri, mesedez" quiere decir…'
@@ -30,7 +30,7 @@ exercises:
   - ¿M'asiento?
   - No te sientes
   answer: 0
-  explanation: 'L''imperativo afirmativo mas emplegau se forma simplament con o participio: *hartu* (pilla), *eseri* (sienta-te). O "por favor" ye *mesedez*.'
+  explanation: 'L''imperativo afirmativo más emplegau se forma simplement con o participio: *hartu* (pilla), *eseri* (sienta-te). O "por favor" ye *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: "Da-me l'augua, por favor = ___ ura, mesedez."
@@ -39,51 +39,51 @@ exercises:
 - id: ex-a2-eg4-fc
   type: flashcards
   cards:
-  - eu: zatoz
-    es: ven (tú)
-  - eu: zatozte
-    es: vinitz (vusatros)
-  - eu: zoaz
-    es: ves-te-ne (tú)
-  - eu: zoazte
-    es: itz-vos-ne (vusatros)
-  - eu: hartu
-    es: pilla / prene
-  - eu: eseri
-    es: sienta-te
-  - eu: jaiki
-    es: leva-te
-  - eu: itxoin
-    es: aspera
-  - eu: entzun
-    es: escuita
-  - eu: errepikatu
-    es: repite
-  - eu: idatzi
-    es: escribe
-  - eu: irakurri
-    es: leye
-  - eu: emadazu
-    es: da-me
-  - eu: esadazu
-    es: di-me
-  - eu: lasai
-    es: tranquilo/a (calma-te)
+  - eu: "zatoz"
+    es: "vien (tu)"
+  - eu: "zatozte"
+    es: "veniz (vusatros)"
+  - eu: "zoaz"
+    es: "ves-te-ne (tu)"
+  - eu: "zoazte"
+    es: "iz-vos-ne (vusatros)"
+  - eu: "hartu"
+    es: "pilla / prene"
+  - eu: "eseri"
+    es: "sienta-te"
+  - eu: "jaiki"
+    es: "leva-te"
+  - eu: "itxoin"
+    es: "aspera"
+  - eu: "entzun"
+    es: "escuita"
+  - eu: "errepikatu"
+    es: "repite"
+  - eu: "idatzi"
+    es: "escribe"
+  - eu: "irakurri"
+    es: "leye"
+  - eu: "emadazu"
+    es: "da-me"
+  - eu: "esadazu"
+    es: "di-me"
+  - eu: "lasai"
+    es: "tranquilo/a (calma-te)"
 - id: ex-a2-eg4-mp
   type: match-pairs
   pairs:
-  - eu: Zatoz hona
-    es: Ven aquí
-  - eu: Hartu hau
-    es: Pilla isto
-  - eu: Eseri hemen
-    es: Sienta-te aquí
-  - eu: Esadazu egia
-    es: Di-me a verdat
-  - eu: Itxoin pixka bat
-    es: Aspera un poquet
-  - eu: Errepikatu mesedez
-    es: Repite, por favor
+  - eu: "Zatoz hona"
+    es: "Vien aquí"
+  - eu: "Hartu hau"
+    es: "Pilla isto"
+  - eu: "Eseri hemen"
+    es: "Sienta-te aquí"
+  - eu: "Esadazu egia"
+    es: "Di-me a verdat"
+  - eu: "Itxoin pixka bat"
+    es: "Aspera un poquet"
+  - eu: "Errepikatu mesedez"
+    es: "Repite, por favor"
 ---
 
 L'**imperativo** (*agintera*) sirve pa dar instruccions, fer demandas y dar consellos. En basco ye **muito más sencillo de lo que pareix**: a forma más emplegada coincide cuasi siempre con o **participio** d'o verbo.

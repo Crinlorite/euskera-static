@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(내가) 그/그녀에게 그것을" — 중간의 -o-는 3인칭 NORI를 나타냅니다.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Ainara에게 선물을 하나 사주었다 = Ainarari opari bat erosi ___ ."
+  prompt: 'Ainara에게 선물을 하나 사주었다 (오늘) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NORI가 그/그녀인 1인칭 NOR-NORI-NORK 동사입니다. 그리고 *Ainarari*의 NORI 표시는 *Ainara* + *-ri*입니다."
 - id: ex-a2-ad1-fc

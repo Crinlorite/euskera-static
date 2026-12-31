@@ -38,7 +38,7 @@ exercises:
   answers:
   - Zenbat
   - zenbat
-  explanation: '*Zenbat da?* mooy kàddu bu gàtt te bu bari ngir "ñaata la?" ci muju jënd.'
+  explanation: '*Zenbat da?* mooy kàddu bu gàtt te bu bare ngir "ñaata la?" ci muju jënd.'
 - id: ex-prec-fb2
   type: fill-in-blank
   prompt: "\"Kilo bi 5 euro la\" = Kiloa bost ___ dago."
@@ -47,32 +47,32 @@ exercises:
 - id: ex-prec-fc
   type: flashcards
   cards:
-  - eu: Zenbat balio du?
-    es: Ñaata la jar?
-  - eu: Zenbat da?
-    es: Ñaata la? (bu ñuy fey)
-  - eu: Zenbatean dago kiloa?
-    es: Kilo bi ñaata la?
-  - eu: Kiloa hamar eurotan dago
-    es: Kilo bi 10 euro la
-  - eu: 'Hiru euro balio du'
-    es: 'Ñetti euro la jar'
-  - eu: garestia
-    es: seer
-  - eu: merkea
-    es: tuuti njëg
-  - eu: Garestia da
-    es: Seer na
-  - eu: Merkea da
-    es: Tuuti njëg la
-  - eu: txartela
-    es: kart
-  - eu: Txartelaz ordain dezaket?
-    es: Ndax mën naa fey ak kart?
-  - eu: dirua
-    es: xaalis
-  - eu: kanbioa
-    es: weccit
+  - eu: "Zenbat balio du?"
+    es: "Ñaata la jar?"
+  - eu: "Zenbat da?"
+    es: "Ñaata la? (bu ñuy fey)"
+  - eu: "Zenbatean dago kiloa?"
+    es: "Kilo bi ñaata la?"
+  - eu: "Kiloa hamar eurotan dago"
+    es: "Kilo bi 10 euro la"
+  - eu: "Hiru euro balio du"
+    es: "Ñetti euro la jar"
+  - eu: "garestia"
+    es: "seer"
+  - eu: "merkea"
+    es: "yomb"
+  - eu: "Garestia da"
+    es: "Seer na"
+  - eu: "Merkea da"
+    es: "Yomb na"
+  - eu: "txartela"
+    es: "kart"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "Ndax mën naa fey ak kart?"
+  - eu: "dirua"
+    es: "xaalis"
+  - eu: "kanbioa"
+    es: "weccit"
 - id: ex-prec-mp
   type: match-pairs
   pairs:

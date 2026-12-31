@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK 现在时 — 我给了他/它，我告诉了你
+title: 'NOR-NORI-NORK 现在时 — 我把它给了他，我告诉了你'
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -29,43 +29,43 @@ exercises:
   - 他/她告诉我了
   - 我告诉你们了
   answer: 0
-  explanation: '*Diot* = “我告诉他/她了” — 中间的 -o- 标记了第三人称的 NORI。'
+  explanation: '*Diot* = “我把它给他/她” — 中间的 -o- 标记了第三人称的 NORI。'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "我给 Ainara 买了一件礼物 = Ainarari opari bat erosi ___ ."
+  prompt: '我给 Ainara 买了一件礼物（今天） = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 第一人称，其中 NORI = 他/她。并且 *Ainarari* 带有 NORI 标记：*Ainara* + *-ri*。"
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
-  - eu: dit
-    es: 他/她给我/它
-  - eu: dizut
-    es: 我给你/它
-  - eu: diozu
-    es: 你给他/她/它
-  - eu: diot
-    es: 我给他/她/它
-  - eu: dio
-    es: 他/她给他/她/它
-  - eu: digute
-    es: 他们/她们给我们/它
-  - eu: dizugu
-    es: 我们给你/它
-  - eu: diote
-    es: 他们/她们给他/她/它
-  - eu: eman
-    es: 给
-  - eu: esan
-    es: 说
-  - eu: erakutsi
-    es: 教 / 展示
-  - eu: oparitu
-    es: 赠送
-  - eu: erosi
-    es: 买
-  - eu: ekarri
-    es: 带来
+  - eu: "dit"
+    es: "他/她把它给我"
+  - eu: "dizut"
+    es: "我把它给你"
+  - eu: "diozu"
+    es: "你把它给他/她"
+  - eu: "diot"
+    es: "我把它给他/她"
+  - eu: "dio"
+    es: "他/她把它给他/她"
+  - eu: "digute"
+    es: "他们/她们把它给我们"
+  - eu: "dizugu"
+    es: "我们把它给你"
+  - eu: "diote"
+    es: "他们/她们把它给他/她"
+  - eu: "eman"
+    es: "给"
+  - eu: "esan"
+    es: "说"
+  - eu: "erakutsi"
+    es: "教 / 展示"
+  - eu: "oparitu"
+    es: "赠送"
+  - eu: "erosi"
+    es: "买"
+  - eu: "ekarri"
+    es: "带来"
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:

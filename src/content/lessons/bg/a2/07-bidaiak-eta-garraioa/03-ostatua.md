@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: Имам резервация
-  - eu: Zure izena, mesedez?
-    es: Името ви, моля?
-  - eu: Hemen duzu giltza
-    es: Ето ви ключа
-  - eu: Zer ordutan da gosaria?
-    es: В колко часа е закуската?
-  - eu: Bista ederra du gelak
-    es: Стаята има хубава гледка
-  - eu: Wifia doan da
-    es: Wi-Fi е безплатен
+  - eu: "Erreserba bat daukat"
+    es: "Имам резервация"
+  - eu: "Zure izena, mesedez?"
+    es: "Името Ви, моля?"
+  - eu: "Hemen duzu giltza"
+    es: "Ето Ви ключа"
+  - eu: "Zer ordutan da gosaria?"
+    es: "В колко часа е закуската?"
+  - eu: "Bista ederra du gelak"
+    es: "Стаята има хубава гледка"
+  - eu: "Wifia doan da"
+    es: "Wi-Fi е безплатен"
 ---
 
 Вече знаеш как да пристигнеш; сега е ред да **преспиш**. От хотела до селската къща за гости (*landetxea* — много типично за Euskal Herria), този урок обхваща резервацията, настаняването и въпросите по време на престоя.

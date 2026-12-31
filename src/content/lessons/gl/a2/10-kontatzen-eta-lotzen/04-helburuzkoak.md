@@ -29,7 +29,7 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Movemento + **-tzera**: ikastera etorri naiz (vin A aprender), bazkaltzera noa (vou A comer).'
+  explanation: 'Movemento + **-tzera**: ikastera etorri naiz (vin aprender), bazkaltzera noa (vou comer). Responde a "a que?".'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "\"Vin axudarte\" = …"
@@ -85,18 +85,18 @@ exercises:
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:
-  - eu: Zertarako da hau?
-    es: Para que é isto?
-  - eu: Idazteko da
-    es: É para escribir
-  - eu: Nora zoaz?
-    es: Onde vas?
-  - eu: Ogia erostera
-    es: A mercar pan
-  - eu: Zertara etorri da?
-    es: A que veu?
-  - eu: Agur esatera
-    es: A dicir adeus
+  - eu: "Zertarako da hau?"
+    es: "Para que é isto?"
+  - eu: "Idazteko da"
+    es: "É para escribir"
+  - eu: "Nora zoaz?"
+    es: "A onde vas?"
+  - eu: "Ogia erostera"
+    es: "A mercar pan"
+  - eu: "Zertara etorri da?"
+    es: "A que veu?"
+  - eu: "Agur esatera"
+    es: "A dicir adeus"
 ---
 
 Penúltima lección do nivel: expresar **o propósito** — para que serve algo e a que vas. Dous sufixos irmáns, unha regra de repartición clarísima.

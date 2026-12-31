@@ -5,7 +5,7 @@ code: 04-iragan-ez-burutua
 unit: 02-iragana
 level: a2
 order: 4
-title: "Iragan ez-burutua — Imperfekt und Verlaufsform"
+title: "Iragan ez-burutua – Imperfekt und Verlaufsform"
 estimatedMinutes: 14
 covers:
 - a2-past-imperfect
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-ir4-mc1
   type: multiple-choice
-  prompt: '"Lan egiten nuen Bilbon" bedeutet …'
+  prompt: '„Lan egiten nuen Bilbon“ bedeutet …'
   options:
   - 'Früher arbeitete ich in Bilbao'
   - 'Heute habe ich in Bilbao gearbeitet'
@@ -24,12 +24,12 @@ exercises:
   explanation: '*Egiten nuen* ist Imperfekt: eine Gewohnheit oder wiederholte Handlung in der Vergangenheit.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
-  prompt: Was ist der Unterschied zwischen "irakurri nuen" und "irakurtzen nuen"?
+  prompt: 'Was ist der Unterschied zwischen „irakurri nuen“ und „irakurtzen nuen“?'
   options:
-  - '"Irakurri nuen" = ich las einmal; "irakurtzen nuen" = ich las regelmäßig'
-  - '"Irakurri nuen" = ich las regelmäßig; "irakurtzen nuen" = ich las einmal'
-  - '"Irakurri nuen" = ich las regelmäßig; "irakurtzen nuen" = ich habe gelesen'
-  - '"Irakurri nuen" = ich lese gerade; "irakurtzen nuen" = ich las einmal'
+  - '„Irakurri nuen“ = ich las einmal; „irakurtzen nuen“ = ich las regelmäßig'
+  - '„Irakurri nuen“ = ich las regelmäßig; „irakurtzen nuen“ = ich las einmal'
+  - '„Irakurri nuen“ = ich las regelmäßig; „irakurtzen nuen“ = ich habe gelesen'
+  - '„Irakurri nuen“ = ich lese gerade; „irakurtzen nuen“ = ich las einmal'
   answer: 0
   explanation: 'Das ist der entscheidende Gegensatz in A2: Partizip = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
 - id: ex-a2-ir4-fb1
@@ -42,7 +42,7 @@ exercises:
   prompt: Ich aß gerade, als er/sie ankam = Jaten ari ___ etorri zenean.
   answers:
   - nintzen
-  explanation: '*Ari + nintzen* = "ich tat gerade". Verlaufsform in der Vergangenheit.'
+  explanation: '*Ari + nintzen* = „ich tat gerade“. Verlaufsform in der Vergangenheit.'
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
@@ -71,12 +71,18 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Ich ging (einmal)" }
-    - { eu: "Joaten nintzen", es: "Ich ging (gewohnheitsmäßig)" }
-    - { eu: "Joan naiz", es: "Ich bin gegangen" }
-    - { eu: "Joaten ari nintzen", es: "Ich war unterwegs" }
-    - { eu: "Bizi nintzen Bilbon", es: "Ich lebte in Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Ich bin gestern nach Bilbao gefahren" }
+  - eu: "Joan nintzen"
+    es: "Ich ging (einmal)"
+  - eu: "Joaten nintzen"
+    es: "Ich ging (gewohnheitsmäßig)"
+  - eu: "Joan naiz"
+    es: "Ich bin gegangen (heute)"
+  - eu: "Joaten ari nintzen"
+    es: "Ich war unterwegs"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Ich lebte in Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Ich bin gestern nach Bilbao gefahren"
 ---
 
 Das **Imperfekt** im Baskischen (*iragan ez-burutua*) entspricht im Großen und Ganzen dem deutschen „ich aß / ich lebte / ich ging / ich arbeitete“. Das Deutsche hat dafür dieselbe Form wie für die abgeschlossene Vergangenheit („ich ging“); beim Imperfekt kannst du dir „früher immer“ oder „gerade“ dazudenken. Man verwendet es für:
@@ -98,7 +104,7 @@ Vergleich Präsens vs. Imperfekt:
 | *Filmak ikusten ditut* (ich sehe) | *Filmak ikusten **nituen*** (ich sah) |
 | *Egunero joaten naiz* (ich gehe) | *Egunero **joaten nintzen*** (ich ging) |
 
-> Das Hauptverb steht in seiner **habituellen** Form (-tzen / -ten — dieselbe wie in A1) und das Hilfsverb steht in der **Vergangenheit** (die Formen aus Lektion 1 und 2).
+> Das Hauptverb steht in seiner **habituellen** Form (-tzen / -ten – dieselbe wie in A1) und das Hilfsverb steht in der **Vergangenheit** (die Formen aus Lektion 1 und 2).
 
 ## Konjugation mit dem Hilfsverb NOR (intransitiv)
 
@@ -111,7 +117,7 @@ Vergleich Präsens vs. Imperfekt:
 | zuek | *joaten* **zineten** | ihr gingt |
 | haiek | *joaten* **ziren** | sie gingen |
 
-> *Garai hartan Donostian **bizi nintzen**.* — Damals lebte ich in Donostia.
+> *Garai hartan Donostian **bizi nintzen**.* – Damals lebte ich in Donostia.
 >
 > Achtung: *bizi* wird ohne *-tzen* verwendet (*bizi naiz* → *bizi nintzen*, ich wohnte), und „war“ ist einfach *nintzen* (*irakasle nintzen*, ich war Lehrer).
 
@@ -126,7 +132,7 @@ Vergleich Präsens vs. Imperfekt:
 | zuek | *egiten* **zenuten** | ihr machtet es |
 | haiek | *egiten* **zuten** | sie machten es |
 
-> *Aitak afari berezia **prestatzen zuen** igandero.* — Der Vater bereitete jeden Sonntag ein besonderes Abendessen zu.
+> *Aitak afari berezia **prestatzen zuen** igandero.* – Der Vater bereitete jeden Sonntag ein besonderes Abendessen zu.
 
 ## Burutua vs. ez-burutua: der entscheidende Gegensatz
 
@@ -175,11 +181,11 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 
 ## Vergleichender Mini-Text
 
-> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* — Gestern ging ich zu Irati nach Hause, trank einen Kaffee und kam um zwölf zurück.
+> **Burutua:** *Atzo Iratiren etxera **joan nintzen**, kafea **hartu nuen**, eta hamabietan **itzuli nintzen**.* – Gestern ging ich zu Irati nach Hause, trank einen Kaffee und kam um zwölf zurück.
 >
-> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* — Früher ging ich jede Woche zu Irati nach Hause. Dort tranken wir Kaffee und unterhielten uns lange.
+> **Ez-burutua:** *Lehen Iratiren etxera **joaten nintzen** astero. Han kafea **hartzen genuen** eta luze **hitz egiten genuen**.* – Früher ging ich jede Woche zu Irati nach Hause. Dort tranken wir Kaffee und unterhielten uns lange.
 >
-> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* — Gestern, als wir gerade Kaffee tranken, klingelte das Telefon.
+> **Progresiboa:** *Atzo, kafea **hartzen ari ginela**, telefonoak jo zuen.* – Gestern, als wir gerade Kaffee tranken, klingelte das Telefon.
 
 ## Häufige Fehlerquellen
 

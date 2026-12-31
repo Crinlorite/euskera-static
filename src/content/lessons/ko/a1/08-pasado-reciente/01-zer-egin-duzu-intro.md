@@ -34,45 +34,45 @@ exercises:
   explanation: '이것이 핵심입니다: -tzen이 없는 분사 + 조동사는 최근 과거를, -tzen이 있으면 습관상을 나타냅니다.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: 나는 먹었다 = jan ___ ('나 + 목적어'에 대한 조동사).
+  prompt: '나는 먹었다 (오늘) = jan ___ (''나 + 목적어''에 대한 조동사).'
   answers:
   - dut
   explanation: '"Jan"(먹다)은 타동사이므로 ukan을 사용합니다. ''나'' → *dut*. 결과: *jan dut* (나는 먹었다).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: 나는 갔다 = joan ___ (목적어 없는 '나'에 대한 조동사).
+  prompt: '나는 갔다 (오늘) = joan ___ (목적어 없는 ''나''에 대한 조동사).'
   answers:
   - naiz
   explanation: '"Joan"(가다)은 자동사이므로 izan을 사용합니다. ''나'' → *naiz*. 결과: *joan naiz* (나는 갔다).'
 - id: ex-01-zedi-fc
   type: flashcards
   cards:
-  - eu: Zer egin duzu gaur?
-    es: 오늘 뭐 했어요?
-  - eu: Zer egin du Mikelek?
-    es: Mikel은 뭐 했어요?
-  - eu: Zer egin duzue gaur?
-    es: 오늘 (너희는) 뭐 했어요?
-  - eu: gaur
-    es: 오늘
-  - eu: gaur goizean
-    es: 오늘 아침에
-  - eu: gaur arratsaldean
-    es: 오늘 오후에
-  - eu: partizipioa
-    es: '분사 (동사 형태: jan, edan, joan, ikusi)'
-  - eu: jan dut
-    es: 나는 먹었다
-  - eu: joan naiz
-    es: 나는 갔다
-  - eu: ikusi dut
-    es: 나는 봤다
-  - eu: etorri naiz
-    es: 나는 왔다
-  - eu: gosaldu dut
-    es: 나는 아침을 먹었다
-  - eu: esnatu naiz
-    es: 나는 일어났다
+  - eu: "Zer egin duzu gaur?"
+    es: "오늘 뭐 했어요?"
+  - eu: "Zer egin du Mikelek?"
+    es: "Mikel은 뭐 했어요?"
+  - eu: "Zer egin duzue gaur?"
+    es: "오늘 (너희는) 뭐 했어요?"
+  - eu: "gaur"
+    es: "오늘"
+  - eu: "gaur goizean"
+    es: "오늘 아침에"
+  - eu: "gaur arratsaldean"
+    es: "오늘 오후에"
+  - eu: "partizipioa"
+    es: "분사 (동사 형태: jan, edan, joan, ikusi)"
+  - eu: "jan dut"
+    es: "나는 먹었다"
+  - eu: "joan naiz"
+    es: "나는 갔다"
+  - eu: "ikusi dut"
+    es: "나는 봤다"
+  - eu: "etorri naiz"
+    es: "나는 왔다"
+  - eu: "gosaldu dut"
+    es: "나는 아침을 먹었다"
+  - eu: "esnatu naiz"
+    es: "나는 잠에서 깼다"
 - id: ex-01-zedi-mp
   type: match-pairs
   pairs:

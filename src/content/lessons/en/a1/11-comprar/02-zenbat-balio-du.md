@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"The kilo is 5 euros\" = Kiloa bost ___ dago."
   answers: ["eurotan", "euroan"]
-  explanation: "For prices \"at X euros\", the inessive is used: *eurotan* or *euroan*. Both forms are correct."
+  explanation: 'For prices "at X euros", the locative is used: *eurotan* or *euroan*. Both forms are correct.'
 - id: ex-prec-fc
   type: flashcards
   cards:

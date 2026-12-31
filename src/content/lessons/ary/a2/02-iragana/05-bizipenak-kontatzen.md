@@ -31,46 +31,46 @@ exercises:
   - 'الماضي القريب، ديال اليوم (joan naiz)'
   - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
-  explanation: "المشهد، الوصف والعادات كايمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكاتقدم الحكاية كاتمشي فـburutua."
+  explanation: 'المشهد، الوصف والعادات كيمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكتقدم الحكاية كتمشي فـ burutua.'
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: هادي شهر مشيت لدونوستي = Duela hilabete Donostiara joan ___ .
+  prompt: 'هادي شهر مشيت لدونوستيا = Duela hilabete Donostiara joan ___ .'
   answers:
   - nintzen
   explanation: 'حدث وقع مرة وحدة فالماضي: *partizipioa + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: اللول / فالبداية
-  - eu: ondoren
-    es: من بعد هادشي
-  - eu: gero
-    es: من بعد
-  - eu: azkenean
-    es: فالأخير
-  - eu: bat-batean
-    es: فجأة
-  - eu: bitartean
-    es: فنفس الوقت
-  - eu: geroago
-    es: من بعد شوية
-  - eu: orduan
-    es: ديك الساعة
-  - eu: 'duela bost urte'
-    es: 'هادي خمس سنين'
-  - eu: '1990ean jaio nintzen'
-    es: 'تزاديت ف 1990'
-  - eu: '2010ean hasi nintzen'
-    es: 'بديت ف 2010'
-  - eu: ezagutu
-    es: تعرف (على شي حد)
-  - eu: oroitzapen
-    es: ذكرى
-  - eu: bidaiatu
-    es: سافر
-  - eu: ezkondu
-    es: تزوج
+  - eu: "lehenengo"
+    es: "اللول / فالبداية"
+  - eu: "ondoren"
+    es: "من بعد هادشي"
+  - eu: "gero"
+    es: "من بعد"
+  - eu: "azkenean"
+    es: "فالأخير"
+  - eu: "bat-batean"
+    es: "فجأة"
+  - eu: "bitartean"
+    es: "فنفس الوقت"
+  - eu: "geroago"
+    es: "من بعد شوية"
+  - eu: "orduan"
+    es: "ديك الساعة"
+  - eu: "duela bost urte"
+    es: "هادي خمس سنين"
+  - eu: "1990ean jaio nintzen"
+    es: "تزاديت فـ 1990"
+  - eu: "2010ean hasi nintzen"
+    es: "بديت فـ 2010"
+  - eu: "ezagutu"
+    es: "تعرف (على شي حد)"
+  - eu: "oroitzapen"
+    es: "ذكرى"
+  - eu: "bidaiatu"
+    es: "سافر"
+  - eu: "ezkondu"
+    es: "تزوج"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:

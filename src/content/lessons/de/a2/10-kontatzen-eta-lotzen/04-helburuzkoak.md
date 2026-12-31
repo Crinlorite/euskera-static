@@ -5,14 +5,14 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — Wofür und wozu
+title: Helburuzkoak – Wofür und wozu
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
 exercises:
 - id: ex-a2-ko4-mc1
   type: multiple-choice
-  prompt: '"Euskara ikasteko aplikazio bat da" bedeutet …'
+  prompt: '„Euskara ikasteko aplikazio bat da“ bedeutet …'
   options:
   - Es ist eine App, die Baskisch lernt
   - Es ist eine App, die auf Baskisch gemacht ist
@@ -99,31 +99,31 @@ exercises:
     es: Um sich zu verabschieden
 ---
 
-Vorletzte Lektion des Niveaus: **den Zweck** ausdrücken — wofür etwas dient und wozu du hingehst. Zwei verwandte Suffixe, eine glasklare Verteilungsregel.
+Vorletzte Lektion des Niveaus: **den Zweck** ausdrücken – wofür etwas dient und wozu du hingehst. Zwei verwandte Suffixe, eine glasklare Verteilungsregel.
 
 ## -TZEKO: „um zu“ (Zweck, Verwendung)
 
-> *Betaurrekoak **irakurtzeko** dira.* — Die Brille ist zum Lesen.
+> *Betaurrekoak **irakurtzeko** dira.* – Die Brille ist zum Lesen.
 >
-> *Euskara **ikasteko** aplikazioa.* — Eine App, um Baskisch zu lernen. (Hallo. 👋)
+> *Euskara **ikasteko** aplikazioa.* – Eine App, um Baskisch zu lernen. (Hallo. 👋)
 >
-> *Denbora **aurrezteko**, trenez joango gara.* — Um Zeit zu sparen, fahren wir mit dem Zug.
+> *Denbora **aurrezteko**, trenez joango gara.* – Um Zeit zu sparen, fahren wir mit dem Zug.
 >
-> *Ez daukat dirurik **sarrera ordaintzeko**.* — Ich habe kein Geld, um den Eintritt zu bezahlen.
+> *Ez daukat dirurik **sarrera ordaintzeko**.* – Ich habe kein Geld, um den Eintritt zu bezahlen.
 
 Die Frage: ***Zertarako**?* (wofür?) → *Horretarako* (dafür).
 
 ## -TZERA: „hin, um zu“ (mit Bewegungsverben)
 
-Wenn eine Bewegung stattfindet — *joan, etorri, atera, igo…* — verwendet das Baskische **-tzera**:
+Wenn eine Bewegung stattfindet – *joan, etorri, atera, igo…* – verwendet das Baskische **-tzera**:
 
-> *Ogia **erostera** noa.* — Ich gehe Brot kaufen.
+> *Ogia **erostera** noa.* – Ich gehe Brot kaufen.
 >
-> *Euskara **ikastera** etorri naiz.* — Ich bin gekommen, um Baskisch zu lernen.
+> *Euskara **ikastera** etorri naiz.* – Ich bin gekommen, um Baskisch zu lernen.
 >
-> *Lagunak **bisitatzera** joango gara.* — Wir gehen die Freunde besuchen.
+> *Lagunak **bisitatzera** joango gara.* – Wir gehen die Freunde besuchen.
 >
-> *Atera zaitez **arnasa hartzera**!* — Geh an die frische Luft!
+> *Atera zaitez **arnasa hartzera**!* – Geh an die frische Luft!
 
 Die Frage: ***Zertara** etorri zara?* (Wozu bist du gekommen?) → *Laguntzera!* (Um zu helfen!)
 
@@ -131,10 +131,10 @@ Die Frage: ***Zertara** etorri zara?* (Wozu bist du gekommen?) → *Laguntzera!*
 
 | Gibt es Bewegung? | Suffix | Beispiel |
 |---|---|---|
-| Nein — es ist ein „um zu“ | **-tzeko** | *Hau ikasteko da* |
-| Ja — du gehst/kommst, um zu | **-tzera** | *Ikastera noa* |
+| Nein – es ist ein „um zu“ | **-tzeko** | *Hau ikasteko da* |
+| Ja – du gehst/kommst, um zu | **-tzera** | *Ikastera noa* |
 
-> Klassische Falle: „ich gehe einkaufen“ (irgendwohin, um zu kaufen) ist im Baskischen KEINE Zukunft — es ist eine Bewegung: *erostera noa*. Die echte Zukunftsform kennst du bereits: *erosiko dut*.
+> Klassische Falle: „ich gehe einkaufen“ (irgendwohin, um zu kaufen) ist im Baskischen KEINE Zukunft – es ist eine Bewegung: *erostera noa*. Die echte Zukunftsform kennst du bereits: *erosiko dut*.
 
 ## Alles zusammen (und mit den Temporalsätzen von gestern)
 
@@ -144,7 +144,7 @@ Die Frage: ***Zertara** etorri zara?* (Wozu bist du gekommen?) → *Laguntzera!*
 
 > *— Kaixo! **Zertara zatoz** gurera?*
 >
-> *— Liburu bat **itzultzera** — eta, egia esateko, zure tarta famatua **probatzera**.* 😄
+> *— Liburu bat **itzultzera** – eta, egia esateko, zure tarta famatua **probatzera**.* 😄
 >
 > *— Jakina! Horretarako **egin dut**: **partekatzeko**.*
 >

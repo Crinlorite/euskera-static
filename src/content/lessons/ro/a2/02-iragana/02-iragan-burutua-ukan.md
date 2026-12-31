@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "ei l-au" (sg.), trecut. *Zituzten* ar fi plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Am cumpărat biletele = Sarrerak erosi ___ .
+  prompt: 'Am cumpărat biletele (ieri) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Deoarece complementul este la plural (sarrerak), auxiliarul este la plural: *nituen*.'

@@ -16,7 +16,7 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: “Naiz”是动词“izan”（是/在）用于“我”的形式。
+  explanation: '“Naiz”是动词“izan”（是）用于“我”的形式。'
 - id: ex-02-pres-mc1
   type: multiple-choice
   prompt: 你想说“我是 Maialen”。该怎么说？

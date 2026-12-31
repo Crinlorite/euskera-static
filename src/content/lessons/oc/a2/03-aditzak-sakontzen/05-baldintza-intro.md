@@ -14,25 +14,25 @@ exercises:
   type: multiple-choice
   prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": ací \"banaiz\" vò díder…"
   options:
-    - "Estau"
-    - "Sò"
-    - "Se sò"
-    - "Non sò"
+  - 'Sò (en un lòc)'
+  - 'Sò'
+  - 'Se sò'
+  - 'Non sò'
   answer: 2
-  explanation: "*Ba-* prefixat ath vèrb en context adequat introdusís ua condicion: *banaiz* = \"se sò / s'estau\". Er aute usatge de *ba-* (afirmatiu intensiu \"òc que sò\") apareish en d'auti contèxtes."
+  explanation: '*Ba-* prefixat ath vèrb en contèxte adequat introdusís ua condicion: *banaiz* = "se sò". Er aute usatge de *ba-* (afirmatiu intensiu "òc que sò") apareish en d''auti contèxtes.'
 - id: ex-a2-ad5-mc2
   type: multiple-choice
   prompt: '"Diru asko banu, etxe bat erosiko nuke" vò díder...'
   options:
-  - È fòrça sòs, compri ua casa
-  - Aurè fòrça sòs, comprarè ua casa
-  - S'aués fòrça sòs, comprarie ua casa
-  - S'auí fòrça sòs, comprèri ua casa
+  - 'È fòrça sòs, crompi ua casa'
+  - 'Aurè fòrça sòs, cromparè ua casa'
+  - 'S''auessa fòrça sòs, cromparia ua casa'
+  - 'S''auí fòrça sòs, crompè ua casa'
   answer: 2
-  explanation: 'Condicionau irreau: *banu* (s''ac aués) + *erosiko nuke* (comprarie).'
+  explanation: 'Condicionau irreau: *banu* (s''ac auessa) + *erosiko nuke* (cromparia).'
 - id: ex-a2-ad5-fb1
   type: fill-in-blank
-  prompt: Se plòu deman, non anarè = Bihar euria egiten ___, ez naiz joango.
+  prompt: 'Se plò deman, non anarè = Bihar euria egiten ___, ez naiz joango.'
   answers:
   - badu
   - baldin badu
@@ -40,47 +40,47 @@ exercises:
 - id: ex-a2-ad5-fc
   type: flashcards
   cards:
-  - eu: banaiz
-    es: se sò/estau (jo)
-  - eu: bazara
-    es: se ès/estàs (tu)
-  - eu: bada
-    es: se ei/està
-  - eu: badut
-    es: s'ac è
-  - eu: baduzu
-    es: s'ac as
-  - eu: badu
-    es: s'ac a
-  - eu: banintz
-    es: s'èra
-  - eu: banu
-    es: s'ac aués
-  - eu: balitz
-    es: s'èra
-  - eu: izango nintzateke
-    es: serie (jo)
-  - eu: erosiko nuke
-    es: comprarie (jo)
-  - eu: joango ginateke
-    es: anaríem
-  - eu: lukete
-    es: aurien
+  - eu: "banaiz"
+    es: "se sò (jo)"
+  - eu: "bazara"
+    es: "se ès (tu)"
+  - eu: "bada"
+    es: "s'ei"
+  - eu: "badut"
+    es: "s'ac è"
+  - eu: "baduzu"
+    es: "s'ac as"
+  - eu: "badu"
+    es: "s'ac a"
+  - eu: "banintz"
+    es: "s'èra"
+  - eu: "banu"
+    es: "s'ac auessa"
+  - eu: "balitz"
+    es: "s'ère"
+  - eu: "izango nintzateke"
+    es: "seria (jo)"
+  - eu: "erosiko nuke"
+    es: "cromparia (jo)"
+  - eu: "joango ginateke"
+    es: "anaríem"
+  - eu: "lukete"
+    es: "aurien"
 - id: ex-a2-ad5-mp
   type: match-pairs
   pairs:
-  - eu: Bihar euria egiten badu
-    es: Se deman plòu
-  - eu: Astia banu
-    es: Se auia temps
-  - eu: Erosiko nuke
-    es: Ac comprarie
-  - eu: Joango nintzateke
-    es: Anarie
-  - eu: Aberatsa banintz
-    es: Se jo siguesse ric
-  - eu: Bagenu
-    es: S'auéssem
+  - eu: "Bihar euria egiten badu"
+    es: "Se deman plò"
+  - eu: "Astia banu"
+    es: "S'auessa temps"
+  - eu: "Erosiko nuke"
+    es: "Ac cromparia"
+  - eu: "Joango nintzateke"
+    es: "Anaria"
+  - eu: "Aberatsa banintz"
+    es: "Se jo siguessa ric"
+  - eu: "Bagenu"
+    es: "S'auéssem"
 ---
 
 Eth **condicionau** (*baldintza*) en basc a diuèrses formes. En A2 mos quedam damb es **dues mès utiles**:

@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: contento
-  - eu: triste
-    es: triste
-  - eu: nekatuta
-    es: cansau
-  - eu: haserre
-    es: enfadau
-  - eu: gaixorik
-    es: malo
-  - eu: ondo
-    es: bien
-  - eu: gaizki
-    es: mal
-  - eu: lasai
-    es: tranquilo (agora)
+  - eu: "pozik"
+    es: "contento"
+  - eu: "triste"
+    es: "triste"
+  - eu: "nekatuta"
+    es: "cansau"
+  - eu: "haserre"
+    es: "enfadau"
+  - eu: "gaixorik"
+    es: "malauto"
+  - eu: "ondo"
+    es: "bien"
+  - eu: "gaizki"
+    es: "mal"
+  - eu: "lasai"
+    es: "tranquilo (agora)"
 ---
 
 En basco bi ha dos verbos pa "ser" y "estar". Ya conoixes **izan** ("ser/estar" pa cualidaz). Agora toca **egon**, que se traduce como "estar" cuan charramos d'**estaus pasachers**: cómo está belún hue, agora mesmo, en iste inte.

@@ -13,27 +13,27 @@ covers:
 exercises:
 - id: ex-a2-ad2-mc1
   type: multiple-choice
-  prompt: '"Eman zion liburua" 的意思是…'
+  prompt: '"Eman zion liburua" 的意思是……'
   options:
-  - 他/她给他/她书
-  - 他/她已经给了他/她书
-  - 他/她给了他/她书
-  - 他/她给了你书
+  - '他/她给他/她书'
+  - '他/她今天给了他/她书'
+  - '他/她给了他/她书'
+  - '他/她给了你书'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK 过去时：“他/她把它给了他/她”。完整的过去时态：“给了他/她”。'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: “我告诉过你了”怎么说？
+  prompt: '“我当时告诉过你了”怎么说？'
   options:
   - Esan dizut
   - Esan nizun
   - Esan zenidan
   - Esan didazu
   answer: 1
-  explanation: '*Nizun* = “我给你（过去时）”。*Esan nizun* = “我告诉过你了”。'
+  explanation: '*Nizun* = “我给你（过去时）”。*Esan nizun* = “我当时告诉过你了”。'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: 他/她给了我一本书 = Liburu bat eman ___ .
+  prompt: '他/她当时给了我一本书 = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = “他/她给我（过去时）”。'

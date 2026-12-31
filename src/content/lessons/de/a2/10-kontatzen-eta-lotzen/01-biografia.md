@@ -5,19 +5,19 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: Biografie — ein Leben erzählen
+title: Biografie – ein Leben erzählen
 estimatedMinutes: 14
 covers:
 - a2-biography
 exercises:
 - id: ex-a2-ko1-mc1
   type: multiple-choice
-  prompt: "\"1990ean jaio nintzen Gasteizen\" bedeutet …"
+  prompt: '„1990ean jaio nintzen Gasteizen“ bedeutet …'
   options:
-    - "1990 lebte ich in Vitoria"
-    - "Ich wurde 1990 in Vitoria geboren"
-    - "Ich bin 1990 nach Vitoria gezogen"
-    - "Ich habe bis 1990 in Vitoria gearbeitet"
+  - '1990 lebte ich in Gasteiz'
+  - 'Ich wurde 1990 in Gasteiz geboren'
+  - 'Ich bin 1990 nach Gasteiz gezogen'
+  - 'Ich habe bis 1990 in Gasteiz gearbeitet'
   answer: 1
   explanation: "*Jaio* = geboren werden: jaio nintzen = ich wurde geboren. Mit der Jahreszahl im Inessiv: 1990**ean** (im Jahr 1990; *hamar* endet auf einen Konsonanten: vergleiche mit 1982**an**)."
 - id: ex-a2-ko1-mc2
@@ -38,7 +38,7 @@ exercises:
   explanation: 'Sie beide, NOR Plural in der Vergangenheit: **ziren**. *Ezkondu* = heiraten.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Er/Sie hat in Bilbao Medizin studiert = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Er/Sie hat in Bilbao Medizin studiert (vor Jahren) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (Plural) + er/sie in der Vergangenheit → NOR-NORK Plural: egin **zituen**.'
@@ -109,13 +109,13 @@ Letzte Einheit des Niveaus – die, in der wir **alles zusammenfügen**. Wir beg
 
 ## Daten und Epochen
 
-> *1990**ean** jaio nintzen.* — Ich wurde 1990 geboren. (Jahr + *-ean*, wenn die Zahl beim Lesen auf einen Konsonanten endet, wie 1990ean; *-an*, wenn sie auf einen Vokal endet, wie 1982an; nur *-n*, wenn sie schon auf *-a* endet, wie 2000n und 2011n)
+> *1990**ean** jaio nintzen.* – Ich wurde 1990 geboren. (Jahr + *-ean*, wenn die Zahl beim Lesen auf einen Konsonanten endet, wie 1990ean; *-an*, wenn sie auf einen Vokal endet, wie 1982an; nur *-n*, wenn sie schon auf *-a* endet, wie 2000n und 2011n)
 >
-> ***Gaztaroan** Iruñean bizi izan zen.* — In seiner/ihrer Jugend lebte er/sie in Pamplona.
+> ***Gaztaroan** Iruñean bizi izan zen.* – In seiner/ihrer Jugend lebte er/sie in Pamplona.
 >
-> ***Garai hartan** ez zegoen Internetik.* — In jener Zeit gab es kein Internet.
+> ***Garai hartan** ez zegoen Internetik.* – In jener Zeit gab es kein Internet.
 >
-> ***Urte askoan** irakasle ibili zen.* — Viele Jahre lang arbeitete sie als Lehrerin.
+> ***Urte askoan** irakasle ibili zen.* – Viele Jahre lang arbeitete sie als Lehrerin.
 
 ## Eine runde Biografie (Prüfungsmodell)
 
@@ -131,12 +131,12 @@ Vergangenheit → Gegenwart → Zukunft. Drei Zeiten, ein Leben: die perfekte An
 
 ## Nach dem Leben des anderen fragen
 
-> ***Non jaio zinen**?* — Wo wurdest du geboren?
+> ***Non jaio zinen**?* – Wo wurdest du geboren?
 >
-> ***Non hazi zinen**?* — Wo bist du aufgewachsen?
+> ***Non hazi zinen**?* – Wo bist du aufgewachsen?
 >
-> ***Zer ikasi zenuen**?* — Was hast du studiert?
+> ***Zer ikasi zenuen**?* – Was hast du studiert?
 >
-> ***Noiz hasi zinen** lanean?* — Wann hast du angefangen zu arbeiten?
+> ***Noiz hasi zinen** lanean?* – Wann hast du angefangen zu arbeiten?
 >
-> ***Nolakoa zen** zure herria garai hartan?* — Wie war dein Dorf/deine Stadt damals?
+> ***Nolakoa zen** zure herria garai hartan?* – Wie war dein Dorf/deine Stadt damals?

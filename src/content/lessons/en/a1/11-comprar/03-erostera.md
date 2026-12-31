@@ -45,7 +45,7 @@ exercises:
   - Nor da azkenengoa
   - Zein da azkena
   - Azkena nor da
-  explanation: '*Azkena, mesedez?* is the universal formula for asking who is last in a queue.'
+  explanation: '*Azkena, mesedez?* is the universal formula for asking who is last in line.'
 - id: ex-erostera-fb2
   type: fill-in-blank
   prompt: 'Shopkeeper: "Anything else?" in Basque = "___?"'
@@ -74,36 +74,43 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Who's last, please? (in the queue)
-  - eu: Zer nahi duzu?
-    es: What do you want?
-  - eu: Jarriko al didazu...?
-    es: Can you give me...?
-  - eu: Hartuko dut
-    es: I'll take it
-  - eu: 'Eman ogia, mesedez'
-    es: 'Give me the bread, please'
-  - eu: Besterik?
-    es: Anything else?
-  - eu: Ez, besterik ez
-    es: No, nothing else
-  - eu: Tori!
-    es: Here you go!
-  - eu: Eskerrik asko!
-    es: Thank you very much!
-  - eu: Zuri!
-    es: Thank you! (lit. 'To you!', reply to 'thank you')
+  - eu: "Azkena, mesedez?"
+    es: "Who's last, please? (in line)"
+  - eu: "Zer nahi duzu?"
+    es: "What do you want?"
+  - eu: "Jarriko al didazu...?"
+    es: "Can you give me...?"
+  - eu: "Hartuko dut"
+    es: "I'll take it"
+  - eu: "Eman ogia, mesedez"
+    es: "Give me the bread, please"
+  - eu: "Besterik?"
+    es: "Anything else?"
+  - eu: "Ez, besterik ez"
+    es: "No, nothing else"
+  - eu: "Tori!"
+    es: "Here you go!"
+  - eu: "Eskerrik asko!"
+    es: "Thank you very much!"
+  - eu: "Zuri!"
+    es: "Thank you! (lit. 'To you!', reply to 'thank you')"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
-  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Give me a kilo of apples, please' }
-  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Can you give me a kilo of apples?' }
-  - { eu: 'Hartuko dut kilo bat sagar', es: 'I''ll take a kilo of apples' }
-  - { eu: 'Nolakoa nahi duzu?', es: 'What kind do you want?' }
-  - { eu: 'Zenbat nahi duzu?', es: 'How much do you want?' }
-  - { eu: 'Pentsatu duzu?', es: 'Have you decided?' }
-  - { eu: 'Zenbat da dena?', es: 'How much is it all together?' }
+  - eu: "Eman kilo bat sagar, mesedez"
+    es: "Give me a kilo of apples, please"
+  - eu: "Jarriko al didazu kilo bat sagar?"
+    es: "Can you give me a kilo of apples?"
+  - eu: "Hartuko dut kilo bat sagar"
+    es: "I'll take a kilo of apples"
+  - eu: "Nolakoa nahi duzu?"
+    es: "What kind do you want?"
+  - eu: "Zenbat nahi duzu?"
+    es: "How much do you want?"
+  - eu: "Pentsatu duzu?"
+    es: "Have you decided?"
+  - eu: "Zenbat da dena?"
+    es: "How much is it altogether?"
 ---
 
 This lesson teaches the phrases that are repeated over and over again in a shop. With four or five formulas, you can handle almost any situation.
@@ -144,7 +151,7 @@ And to finish:
 
 ## Finalizing the purchase
 
-- **Zenbat da dena?** — How much is it all together?
+- **Zenbat da dena?** — How much is it altogether?
 - **Tori!** — Here you go! (when handing over money)
 - **Eskerrik asko! Agur!** — Thank you! Goodbye!
 - **Zuri! Agur!** — Thank you! Goodbye! (lit. 'To you!'; the shopkeeper's reply)

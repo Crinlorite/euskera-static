@@ -22,7 +22,7 @@ exercises:
   explanation: '*Bihar* (明天) 要求使用将来时：*joango naiz*。其他选项混合了不可能的时间标记和时态 — 这是A2级别不再容忍的典型错误。'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
-  prompt: 复习 · “我把钥匙给邻居了” = …
+  prompt: '复习 · “我把钥匙给邻居了” = ……'
   options:
   - Giltzak bizilagunari eman dizkiot
   - Giltzak bizilagunak eman dit
@@ -39,10 +39,10 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = 习惯性未完成时。另外三个选项分别是：今天-最近的过去 / 将来 / 现在。'
+  explanation: '*Gaztetan* + *egunero* + *egiten nuen* = 习惯性未完成过去时。另外三个选项分别是：今天-最近的过去 / 将来 / 现在。'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
-  prompt: 复习 · “我不知道博物馆是否会开门” = …
+  prompt: '复习 · “我不知道博物馆是否会开门” = ……'
   options:
   - Ez dakit museoa irekita dagoela
   - Ez dakit museoa irekita egongo den
@@ -71,30 +71,30 @@ exercises:
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: 我去了 / 我常去 / 我将去
-  - eu: eman dizkiot
-    es: 我把它们给他/她了
-  - eu: hartu ohi dut
-    es: 我通常会拿/乘
-  - eu: ez dakit non dagoen
-    es: 我不知道它在哪
-  - eu: iritsi nintzenean
-    es: 当我到达时
-  - eu: bazkaldu ondoren
-    es: 吃饭后
-  - eu: ikasteko / ikastera
-    es: 为了学习 / 去学习
-  - eu: handiegia
-    es: 太大了
-  - eu: euria egingo du
-    es: 将会下雨
-  - eu: merezi izan zuen
-    es: 是值得的
-  - eu: ondo iruditzen zait
-    es: 我觉得很好
-  - eu: zorionak, A2 gaindituta!
-    es: 恭喜，A2通过了！
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "我去了 / 我过去常去 / 我将去"
+  - eu: "eman dizkiot"
+    es: "我把它们给他/她了"
+  - eu: "hartu ohi dut"
+    es: "我通常会拿/乘"
+  - eu: "ez dakit non dagoen"
+    es: "我不知道它在哪"
+  - eu: "iritsi nintzenean"
+    es: "当我到达时"
+  - eu: "bazkaldu ondoren"
+    es: "吃饭后"
+  - eu: "ikasteko / ikastera"
+    es: "为了学习 / 去学习"
+  - eu: "handiegia"
+    es: "太大了"
+  - eu: "euria egingo du"
+    es: "将会下雨"
+  - eu: "merezi izan zuen"
+    es: "很值得"
+  - eu: "ondo iruditzen zait"
+    es: "我觉得很好"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "恭喜，A2通过了！"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:

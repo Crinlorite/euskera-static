@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-03-mp
   type: match-pairs
   pairs:
-  - eu: garbitu
-    es: чистить / мыть
-  - eu: prestatu
-    es: готовить
-  - eu: jaso
-    es: собирать / прибирать
-  - eu: lisatu
-    es: гладить
-  - eu: erosketak egin
-    es: делать покупки
-  - eu: zaborra atera
-    es: выносить мусор
+  - eu: "garbitu"
+    es: "убирать / чистить"
+  - eu: "prestatu"
+    es: "готовить"
+  - eu: "jaso"
+    es: "собирать / убирать"
+  - eu: "lisatu"
+    es: "гладить"
+  - eu: "erosketak egin"
+    es: "делать покупки"
+  - eu: "zaborra atera"
+    es: "выносить мусор"
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "Как сказать «мыть посуду»?"

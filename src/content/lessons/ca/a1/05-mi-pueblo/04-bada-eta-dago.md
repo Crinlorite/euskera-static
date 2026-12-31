@@ -53,7 +53,7 @@ exercises:
   - 'dago és present, badago és passat'
   - 'dago és singular, badago és plural'
   answer: 0
-  explanation: "\"Dago\" és la forma neutra: \"és/està\" o \"hi ha\" (Hemen taberna bat dago). \"Ba-\" és un \"sí\" enganxat al verb; per això apareix en preguntes de sí o no (Ba al dago?) i en respostes afirmatives (Bai, badago), tan freqüents en dir si n'hi ha alguna cosa."
+  explanation: '"Dago" és la forma neutra: "és/està" o "hi ha" (Hemen taberna bat dago). "Ba-" és un "sí" enganxat al verb; per això apareix en preguntes de sí o no (Ba al dago?) i en respostes afirmatives (Bai, badago), tan freqüents en dir si hi ha alguna cosa.'
 - id: ex-bd-fc
   type: flashcards
   cards:

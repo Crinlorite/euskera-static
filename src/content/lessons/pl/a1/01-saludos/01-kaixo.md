@@ -73,18 +73,18 @@ exercises:
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Cześć
-  - eu: Agur
-    es: Do widzenia
-  - eu: Egun on
-    es: Dzień dobry
-  - eu: Gabon
-    es: Dobranoc
-  - eu: Gero arte
-    es: Do zobaczenia
-  - eu: Eskerrik asko
-    es: Dziękuję bardzo
+  - eu: "Kaixo"
+    es: "Cześć"
+  - eu: "Agur"
+    es: "Do widzenia"
+  - eu: "Egun on"
+    es: "Dzień dobry"
+  - eu: "Gabon"
+    es: "Dobry wieczór / Dobranoc"
+  - eu: "Gero arte"
+    es: "Do zobaczenia"
+  - eu: "Eskerrik asko"
+    es: "Dziękuję bardzo"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Dzień dobry (po południu) = Arratsalde ___.'

@@ -38,10 +38,10 @@ exercises:
   - Joan semaforoa ezkerrera
   - Semaforora ezkerrera
   answer: 1
-  explanation: '"Jo ezkerrera" (biege links ab) + Ort mit „-an“: „semaforoan“ (an der Ampel).'
+  explanation: '„Jo ezkerrera“ (biege links ab) + Ort mit „-an“: „semaforoan“ (an der Ampel).'
 - id: ex-no-mc2
   type: multiple-choice
-  prompt: "\"Zeharkatu\" bedeutet …"
+  prompt: '„Zeharkatu“ bedeutet …'
   options:
     - "geradeaus gehen"
     - "überqueren"
@@ -69,7 +69,7 @@ exercises:
   - Zuzen jarraitu
   - Jo zuzen
   - Zoaz zuzen
-  explanation: '"Segi aurrera" oder „jarraitu aurrera“ – beides ist gültig für „geh geradeaus“.'
+  explanation: '„Segi aurrera“ oder „jarraitu aurrera“ – beides ist gültig für „geh geradeaus“.'
 - id: ex-no-mc3
   type: multiple-choice
   prompt: Du möchtest nach dem Weg zum Krankenhaus fragen. Was sagst du?
@@ -79,7 +79,7 @@ exercises:
   - Nondik dator ospitalea?
   - Nongoa da ospitalea?
   answer: 0
-  explanation: '"Non dago…?" fragt, wo etwas ist; ideal, um nach dem Weg zu fragen.'
+  explanation: '„Non dago…?“ fragt, wo etwas ist; ideal, um nach dem Weg zu fragen.'
 - id: ex-no-fc
   type: flashcards
   cards:
@@ -155,21 +155,21 @@ Im Baskischen ist der bejahte Imperativ der Bewegungsverben sehr direkt:
 
 ## Beispielsätze
 
-- **Jo ezkerrera bidegurutzean.** — Biege an der Kreuzung links ab.
-- **Segi aurrera semafororaino.** — Geh geradeaus bis zur Ampel.
-- **Zeharkatu zebra-bidea.** — Überquere den Zebrastreifen.
-- **Igo eskailerak eta sartu eraikinean.** — Geh die Treppe hinauf und betritt das Gebäude.
-- **Jaitsi aldapa, eta gero jo eskuinera.** — Geh den Hang hinunter und biege dann rechts ab.
-- **Egin atzera; gehiegi joan zara.** — Geh zurück; du bist zu weit gegangen.
+- **Jo ezkerrera bidegurutzean.** – Biege an der Kreuzung links ab.
+- **Segi aurrera semafororaino.** – Geh geradeaus bis zur Ampel.
+- **Zeharkatu zebra-bidea.** – Überquere den Zebrastreifen.
+- **Igo eskailerak eta sartu eraikinean.** – Geh die Treppe hinauf und betritt das Gebäude.
+- **Jaitsi aldapa, eta gero jo eskuinera.** – Geh den Hang hinunter und biege dann rechts ab.
+- **Egin atzera; gehiegi joan zara.** – Geh zurück; du bist zu weit gegangen.
 
 ## Nach dem Weg fragen und ihn beschreiben
 
-> — *Barkatu, **non dago** udaletxea?* — Entschuldigung, wo ist das Rathaus?
+> — *Barkatu, **non dago** udaletxea?* – Entschuldigung, wo ist das Rathaus?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Geh geradeaus bis zur Ampel. Biege dort rechts ab und überquere den Platz. Das Rathaus ist neben der Kirche.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* – Geh geradeaus bis zur Ampel. Biege dort rechts ab und überquere den Platz. Das Rathaus ist neben der Kirche.
 >
-> — *Eta gertu **dago**?* — Und ist es in der Nähe?
+> — *Eta gertu **dago**?* – Und ist es in der Nähe?
 >
-> — *Bai, oso gertu. Bost minutu oinez.* — Ja, sehr nah. Fünf Minuten zu Fuß.
+> — *Bai, oso gertu. Bost minutu oinez.* – Ja, sehr nah. Fünf Minuten zu Fuß.
 
 > **Tipp:** Viele Wegbeschreibungen folgen einem festen Muster: Imperativ (*jo*, *segi*, *zeharkatu*) + Ort mit Suffix (*ezkerrera*, *semaforora*) oder, bei *zeharkatu*, das Objekt ohne Suffix (*zebra-bidea*). Wenn du dir das Muster einprägst, kannst du lange Anweisungen durch Kombination von Bausteinen verketten.

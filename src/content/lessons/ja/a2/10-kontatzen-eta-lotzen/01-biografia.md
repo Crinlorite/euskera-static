@@ -38,7 +38,7 @@ exercises:
   explanation: 彼ら二人、過去形のNOR複数形：**ziren**。*Ezkondu* = 結婚する。
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: 彼はビルバオで医学を学びました = medikuntza-ikasketak Bilbon egin ___。
+  prompt: '彼はビルバオで医学を学びました（何年も前に） = medikuntza-ikasketak Bilbon egin ___。'
   answers:
   - zituen
   explanation: Ikasketak（複数形）+ 彼/彼女（過去形） → NOR-NORK複数形：egin **zituen**。

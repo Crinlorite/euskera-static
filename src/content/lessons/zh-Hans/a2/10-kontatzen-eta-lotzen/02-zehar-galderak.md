@@ -65,45 +65,45 @@ exercises:
 - id: ex-a2-ko2-fc
   type: flashcards
   cards:
-  - eu: ez dakit egia den
-    es: '我不知道这是不是真的'
-  - eu: ea etorriko den
-    es: 看看是否会来
-  - eu: galdetu
-    es: 提问
-  - eu: erantzun
-    es: 回答
-  - eu: ez dakit non dagoen
-    es: 我不知道在哪儿
-  - eu: ez dakit zer nahi duen
-    es: 我不知道想要什么
-  - eu: ez dakit nola egiten den
-    es: 我不知道怎么做
-  - eu: badakizu noiz datorren?
-    es: 你知道什么时候来吗？
-  - eu: ikusiko dugu ea...
-    es: 我们看看是否……
-  - eu: ziur ez nago
-    es: 我不确定
-  - eu: baietz uste dut
-    es: 我想是的
-  - eu: ezetz uste dut
-    es: 我想不是
+  - eu: "ez dakit egia den"
+    es: "我不知道这是不是真的"
+  - eu: "ea etorriko den"
+    es: "看看他/她是否会来"
+  - eu: "galdetu"
+    es: "提问"
+  - eu: "erantzun"
+    es: "回答"
+  - eu: "ez dakit non dagoen"
+    es: "我不知道他/她在哪儿"
+  - eu: "ez dakit zer nahi duen"
+    es: "我不知道他/她想要什么"
+  - eu: "ez dakit nola egiten den"
+    es: "我不知道怎么做"
+  - eu: "badakizu noiz datorren?"
+    es: "你知道他/她什么时候来吗？"
+  - eu: "ikusiko dugu ea..."
+    es: "我们看看是否……"
+  - eu: "ziur ez nago"
+    es: "我不确定"
+  - eu: "baietz uste dut"
+    es: "我想是的"
+  - eu: "ezetz uste dut"
+    es: "我想不是"
 - id: ex-a2-ko2-mp
   type: match-pairs
   pairs:
-  - eu: Nor da? → ez dakit nor den
-    es: 是谁 → 我不知道是谁
-  - eu: Non dago? → ez dakit non dagoen
-    es: 在哪儿 → 我不知道在哪儿
-  - eu: Zer nahi du? → ez dakit zer nahi duen
-    es: 想要什么 → 我不知道想要什么
-  - eu: Etorriko da? → ea etorriko den
-    es: 会来 → 看看是否会来
-  - eu: Noiz da? → badakizu noiz den?
-    es: 是什么时候 → 你知道是什么时候吗？
-  - eu: Nola egiten da? → ez dakit nola egiten den
-    es: 怎么做 → 我不知道怎么做
+  - eu: "Nor da? → ez dakit nor den"
+    es: "是谁 → 我不知道是谁"
+  - eu: "Non dago? → ez dakit non dagoen"
+    es: "他/她在哪儿 → 我不知道他/她在哪儿"
+  - eu: "Zer nahi du? → ez dakit zer nahi duen"
+    es: "他/她想要什么 → 我不知道他/她想要什么"
+  - eu: "Etorriko da? → ea etorriko den"
+    es: "他/她会来 → 看看他/她是否会来"
+  - eu: "Noiz da? → badakizu noiz den?"
+    es: "是什么时候 → 你知道是什么时候吗？"
+  - eu: "Nola egiten da? → ez dakit nola egiten den"
+    es: "怎么做 → 我不知道怎么做"
 ---
 
 到目前为止，你都是直接提问：*Etorriko da?* 现在你将学习如何**间接地**提问：*我不知道**他/她是否会来***，*问问他/她**是否有时间***。这些就是 *zehar-galderak*（间接问句），其诀窍只有一个字母：**-n**。

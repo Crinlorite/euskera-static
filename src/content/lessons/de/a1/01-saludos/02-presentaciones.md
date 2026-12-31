@@ -16,17 +16,17 @@ exercises:
   prompt: Ni Egoitz ___.
   answers:
   - naiz
-  explanation: '"Naiz" ist die Form von "izan" (sein) für "ich".'
+  explanation: '„Naiz“ ist die Form von „izan“ (sein) für „ich“.'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Du willst "Ich bin Maialen" sagen. Wie sagst du das?
+  prompt: 'Du willst „Ich bin Maialen“ sagen. Wie sagst du das?'
   options:
   - Ni Maialen naiz
   - Ni Maialen da
   - Ni Maialen zara
   - Ni Maialen gara
   answer: 0
-  explanation: Für die 1. Person Singular verwenden wir "naiz".
+  explanation: 'Für die 1. Person Singular verwenden wir „naiz“.'
 - id: ex-02-pres-fc
   type: flashcards
   cards:

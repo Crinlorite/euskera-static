@@ -31,10 +31,10 @@ exercises:
   - goiz zortziak
   - zortzi goizeko
   answer: 1
-  explanation: 'Entà precisar maitin/vrèspe se met dauant era part deth dia damb eth sufix "-(e)ko": *goizeko zortziak* (es ueit deth maitin).'
+  explanation: 'Entà precisar maitin/vrèspe se met deuant era part deth dia damb eth sufixe "-(e)ko": *goizeko zortziak* (es ueit deth maitin).'
 - id: ex-03-em-fb1
   type: fill-in-blank
-  prompt: Peth vrèspe = ___ (emplena era paraula completa).
+  prompt: 'Peth vrèspe = ___ (aumplís era paraula complèta).'
   answers:
   - arratsaldean
   - Arratsaldean
@@ -45,7 +45,7 @@ exercises:
   explanation: '"Arratsalde" = vrèspe; damb locatiu "-(e)an": *arratsaldean* (peth vrèspe).'
 - id: ex-03-em-fb2
   type: fill-in-blank
-  prompt: Pera net = ___ (emplena era paraula completa).
+  prompt: 'Pera net = ___ (aumplís era paraula complèta).'
   answers:
   - gauean
   - Gauean
@@ -57,57 +57,57 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: peth maitin
-  - eu: eguerdian
-    es: a meddia
-  - eu: arratsaldean
-    es: peth vrèspe
-  - eu: iluntzean
-    es: ath capvèspre
-  - eu: gauean
-    es: pera net
-  - eu: gaur
-    es: aué
-  - eu: bihar
-    es: deman (dia següent)
-  - eu: atzo
-    es: ager
+  - eu: "goizean"
+    es: "peth maitin"
+  - eu: "eguerdian"
+    es: "a meddia"
+  - eu: "arratsaldean"
+    es: "peth vrèspe"
+  - eu: "iluntzean"
+    es: "ara serada"
+  - eu: "gauean"
+    es: "pera net"
+  - eu: "gaur"
+    es: "aué"
+  - eu: "bihar"
+    es: "deman (dia següent)"
+  - eu: "atzo"
+    es: "ager"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: eth maitin
-  - eu: eguerdia
-    es: eth meddia
-  - eu: arratsaldea
-    es: eth vrèspe
-  - eu: iluntzea
-    es: eth vespre
-  - eu: gaua
-    es: era net
-  - eu: goizean
-    es: peth maitin
-  - eu: eguerdian
-    es: a meddia
-  - eu: arratsaldean
-    es: peth vrèspe
-  - eu: iluntzean
-    es: ath vespre
-  - eu: gauean
-    es: pera net
-  - eu: goizeko zortziak
-    es: es ueit deth maitin
-  - eu: arratsaldeko hirurak
-    es: es tres deth vrèspe
-  - eu: gaueko hamarrak
-    es: es dètz dera net
-  - eu: gaur
-    es: aué
-  - eu: atzo
-    es: ager
-  - eu: bihar
-    es: deman (dia següent)
+  - eu: "goiza"
+    es: "eth maitin"
+  - eu: "eguerdia"
+    es: "eth meddia"
+  - eu: "arratsaldea"
+    es: "eth vrèspe"
+  - eu: "iluntzea"
+    es: "era serada"
+  - eu: "gaua"
+    es: "era net"
+  - eu: "goizean"
+    es: "peth maitin"
+  - eu: "eguerdian"
+    es: "a meddia"
+  - eu: "arratsaldean"
+    es: "peth vrèspe"
+  - eu: "iluntzean"
+    es: "ara serada"
+  - eu: "gauean"
+    es: "pera net"
+  - eu: "goizeko zortziak"
+    es: "es ueit deth maitin"
+  - eu: "arratsaldeko hirurak"
+    es: "es tres deth vrèspe"
+  - eu: "gaueko hamarrak"
+    es: "es dètz dera net"
+  - eu: "gaur"
+    es: "aué"
+  - eu: "atzo"
+    es: "ager"
+  - eu: "bihar"
+    es: "deman (dia següent)"
 ---
 
 Es parts deth dia en basc foncionen damb dus sufixes clau: **`-(e)an`** ("en/per") e **`-(e)ko`** ("de") segontes entà qué les hèsques servir. Çò de bon ei que se combinen de manèra regulara damb totes es paraules.

@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" maanaam mooy…'
   options:
-  - Téy maa ngi ci Bilbao
-  - Ëllëg dinaa nekk ci Bilbao
-  - Démb nekkoon naa ci Bilbao
-  - Nekk naa ci Bilbao
+  - 'Tey maa ngi ci Bilbao'
+  - 'Ëllëg dinaa nekk ci Bilbao'
+  - 'Démb nekkoon naa ci Bilbao'
+  - 'Nekk naa ci Bilbao'
   answer: 2
   explanation: 'Atzo = démb. Egon nintzen = toogoon naa fa. Pase bu jeex: jëf bu dëgg te jeex.'
 - id: ex-a2-ir1-fb1

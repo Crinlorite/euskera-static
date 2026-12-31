@@ -74,26 +74,26 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Ultimul, vă rog? (la coadă)
-  - eu: Zer nahi duzu?
-    es: Ce dorești?
-  - eu: Jarriko al didazu...?
-    es: Îmi pui...?
-  - eu: Hartuko dut
-    es: Îl voi lua / Îl iau
-  - eu: 'Eman ogia, mesedez'
-    es: 'Dă-mi pâinea, te rog'
-  - eu: Besterik?
-    es: Altceva?
-  - eu: Ez, besterik ez
-    es: Nu, nimic altceva
-  - eu: Tori!
-    es: Poftim!
-  - eu: Eskerrik asko!
-    es: Mulțumesc mult!
-  - eu: Zuri!
-    es: Ție! (răspuns la mulțumiri)
+  - eu: "Azkena, mesedez?"
+    es: "Ultimul, vă rog? (la coadă)"
+  - eu: "Zer nahi duzu?"
+    es: "Ce dorești?"
+  - eu: "Jarriko al didazu...?"
+    es: "Îmi pui...?"
+  - eu: "Hartuko dut"
+    es: "Îl voi lua / Îl iau"
+  - eu: "Eman ogia, mesedez"
+    es: "Dă-mi pâinea, te rog"
+  - eu: "Besterik?"
+    es: "Altceva?"
+  - eu: "Ez, besterik ez"
+    es: "Nu, nimic altceva"
+  - eu: "Tori!"
+    es: "Poftim!"
+  - eu: "Eskerrik asko!"
+    es: "Mulțumesc mult!"
+  - eu: "Zuri!"
+    es: "Eu îți mulțumesc! (răspuns la mulțumiri)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

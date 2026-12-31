@@ -13,26 +13,31 @@ exercises:
 - id: ex-aa-fc
   type: flashcards
   cards:
-    - { eu: "aitona", es: "pairin" }
-    - { eu: "amona", es: "pairia" }
-    - { eu: "aitona-amonak", es: "es pairins" }
-    - { eu: "biloba", es: "neth/a" }
-    - { eu: "bilobak", es: "es nethi" }
+  - eu: "aitona"
+    es: "pairin"
+  - eu: "amona"
+    es: "mairia"
+  - eu: "aitona-amonak"
+    es: "es pairins"
+  - eu: "biloba"
+    es: "arrehilh/a"
+  - eu: "bilobak"
+    es: "es arrehilhs"
 - id: ex-aa-fb1
   type: fill-in-blank
   prompt: "Es mèns pairins = nire ___."
   answers: ["aitona-amonak", "aiton-amonak", aitaita-amamak, aitita-amamak, aitona eta amona, aitaita eta amama, aitita eta amama, aitatxi eta amatxi]
-  explanation: "\"Aitona-amonak\" combine aitona + amona en plurau — ua convencion frequenta en basc entàs parelhes."
+  explanation: '"Aitona-amonak" combine aitona + amona en plurau — ua convencion freqüenta en basc entàs parelhes.'
 - id: ex-aa-mc1
   type: multiple-choice
   prompt: '"Biloba" ei...'
   options:
-  - eth nebot
-  - eth neth
-  - eth cosin
-  - eth sògre
+  - 'eth nebot'
+  - 'eth arrehilh'
+  - 'eth cosin'
+  - 'eth pairastre'
   answer: 1
-  explanation: '"Biloba" ei neth/neta. Non a cap de marca de genre.'
+  explanation: '"Biloba" ei arrehilh/arrehilha. Non a cap de marca de genre.'
 - id: ex-aa-mp
   type: match-pairs
   pairs:

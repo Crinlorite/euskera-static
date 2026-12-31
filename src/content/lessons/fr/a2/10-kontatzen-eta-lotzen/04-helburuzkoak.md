@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Les compléments de but — pour quoi et à quoi
+title: 'Helburuzkoak — pour quoi et à quoi'
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da" signifie…'
   options:
-  - C'est une appli qui apprend le basque
-  - C'est une appli faite en basque
-  - C'est une appli pour apprendre le basque
-  - C'est une appli en train d'apprendre le basque
+  - 'C''est une appli qui apprend elle-même le basque'
+  - 'C''est une appli faite en basque'
+  - 'C''est une appli pour apprendre le basque'
+  - 'C''est une appli en train d''apprendre le basque'
   answer: 2
   explanation: '*-tzeko* = pour + infinitif : ikas**teko** = pour apprendre. (Oui, comme Kaixo 😄.)'
 - id: ex-a2-ko4-mc2

@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: Tenho uma reserva
-  - eu: Zure izena, mesedez?
-    es: Seu nome, por favor?
-  - eu: Hemen duzu giltza
-    es: Aqui está a chave
-  - eu: Zer ordutan da gosaria?
-    es: A que horas é o café da manhã?
-  - eu: Bista ederra du gelak
-    es: O quarto tem uma bela vista
-  - eu: Wifia doan da
-    es: O wifi é grátis
+  - eu: "Erreserba bat daukat"
+    es: "Tenho uma reserva"
+  - eu: "Zure izena, mesedez?"
+    es: "Seu nome, por favor?"
+  - eu: "Hemen duzu giltza"
+    es: "Aqui está a chave"
+  - eu: "Zer ordutan da gosaria?"
+    es: "A que horas é o café da manhã?"
+  - eu: "Bista ederra du gelak"
+    es: "O quarto tem uma bela vista"
+  - eu: "Wifia doan da"
+    es: "O wi-fi é grátis"
 ---
 
 Você já sabe chegar; agora é hora de **dormir**. Do hotel à casa de campo (*landetxea* — muito típica de Euskal Herria), esta lição aborda a reserva, o check-in e as perguntas durante a estadia.

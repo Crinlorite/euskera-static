@@ -30,7 +30,7 @@ exercises:
   - 'Nirekin, arraina'
   - 'Nire arraina da'
   answer: 0
-  explanation: "*Niretzat* — „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt."
+  explanation: "*Niretzat* – „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt."
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Um deine Begleitung zu fragen „und für dich?“ = Eta ___?
@@ -40,7 +40,7 @@ exercises:
   - zuretako
   - zeuretzat
   - hiretzat
-  explanation: '*Zuretzat* — „für dich/Sie“ (Standard-Anrede).'
+  explanation: '*Zuretzat* – „für dich/Sie“ (Standard-Anrede).'
 - id: ex-esk-fb2
   type: fill-in-blank
   prompt: „Als Hauptgang Fleisch“ = Bigarrenerako, ___
@@ -48,7 +48,7 @@ exercises:
   - haragia
   - okela
   - haragikia
-  explanation: '*Bigarrenerako* — „als Hauptgang“. *Haragia* — das Fleisch.'
+  explanation: '*Bigarrenerako* – „als Hauptgang“. *Haragia* – das Fleisch.'
 - id: ex-esk-fc
   type: flashcards
   cards:
@@ -82,9 +82,9 @@ In dieser Lektion lernst du die Redewendungen, um am Tisch zu bestellen: wie du 
 
 Der Kellner wird mit einer dieser Fragen beginnen:
 
-- **Zer nahi duzu(e)?** — Was wünschen Sie?
-- **Zer hartuko duzu(e)?** — Was nehmen Sie?
-- **Pentsatu duzu(e)?** — Haben Sie sich schon entschieden?
+- **Zer nahi duzu(e)?** – Was wünschen Sie?
+- **Zer hartuko duzu(e)?** – Was nehmen Sie?
+- **Pentsatu duzu(e)?** – Haben Sie sich schon entschieden?
 
 ## Die Bestellung strukturieren
 
@@ -115,11 +115,11 @@ Beispiel:
 
 ## Vorlieben
 
-- **Nahiago dut...** — Ich mag ... lieber
-   - *Nahiago dut arraina haragia baino.* — Ich mag Fisch lieber als Fleisch.
-- **Ez dut ... nahi.** — Ich möchte kein(en)...
-- **Ez zait gustatzen.** — Ich mag ... nicht.
-- **... gustatzen zait.** — Ich mag...
+- **Nahiago dut...** – Ich mag ... lieber
+   - *Nahiago dut arraina haragia baino.* – Ich mag Fisch lieber als Fleisch.
+- **Ez dut ... nahi.** – Ich möchte kein(en)...
+- **Ez zait gustatzen.** – Ich mag ... nicht.
+- **... gustatzen zait.** – Ich mag...
 
 ## Mini-Dialog am Tisch
 
@@ -141,4 +141,4 @@ Beispiel:
 >
 > **Egoitz:** *Niretzat ere ardo zuria, mesedez.*
 
-> **Kultureller Hinweis:** In kleinen Restaurants ist es sehr üblich, dass ein Gast für die ganze Gruppe bestellt (*Niretzat legatza eta beretzat haragia* — für mich Seehecht und für ihn/sie Fleisch). Deshalb sind *niretzat / zuretzat / beretzat* von Anfang an sehr nützliche Wörter.
+> **Kultureller Hinweis:** In kleinen Restaurants ist es sehr üblich, dass ein Gast für die ganze Gruppe bestellt (*Niretzat legatza eta beretzat haragia* – für mich Seehecht und für ihn/sie Fleisch). Deshalb sind *niretzat / zuretzat / beretzat* von Anfang an sehr nützliche Wörter.

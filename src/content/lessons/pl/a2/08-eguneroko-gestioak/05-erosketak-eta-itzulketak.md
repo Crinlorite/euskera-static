@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = przymierzać. Z trybem *ahalera*: proba **ditzaket** albo, z rdzenia, **proba ditzaket** (liczba mnoga: ubranie \"praka\" jest w liczbie mnogiej, tak jak polskie „spodnie”)."
+  explanation: '*Probatu* = przymierzać. Z trybem *ahalera*: **proba ditzaket** (liczba mnoga: ubranie "praka" jest w liczbie mnogiej, tak jak polskie „spodnie”).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Jest na mnie za małe; chcę to wymienić = txiki geratzen zait; ___ nahi dut.

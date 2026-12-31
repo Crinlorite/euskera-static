@@ -19,7 +19,7 @@ exercises:
   explanation: '"Naiz" mooy mbindu "izan" (nekk) bu "man".'
 - id: ex-02-pres-mc1
   type: multiple-choice
-  prompt: Bëgg nga wax "Maialen laa". Naka nga koy wax?
+  prompt: 'Bëgg nga wax "Maialen laa". Naka nga koy waxe?'
   options:
   - Ni Maialen naiz
   - Ni Maialen da

@@ -67,20 +67,34 @@ exercises:
 - id: ex-ga-fc
   type: flashcards
   cards:
-    - { eu: "oinez", es: "pe jos" }
-    - { eu: "autoz", es: "cu mașina" }
-    - { eu: "autobusez", es: "cu autobuzul" }
-    - { eu: "trenez", es: "cu trenul" }
-    - { eu: "bizikletaz", es: "cu bicicleta" }
-    - { eu: "motorrez", es: "cu motocicleta" }
-    - { eu: "hegazkinez", es: "cu avionul" }
-    - { eu: "itsasontziz", es: "cu barca" }
-    - { eu: "taxiz", es: "cu taxiul" }
-    - { eu: "metroz", es: "cu metroul" }
-    - { eu: "Nola zoaz?", es: "Cum mergi?" }
-    - { eu: "Zerez zoaz?", es: "Cu ce mijloc de transport mergi?" }
-    - { eu: "garraiobide", es: "mijloc de transport" }
-    - { eu: "ibilbide", es: "traseu / itinerar" }
+  - eu: "oinez"
+    es: "pe jos"
+  - eu: "autoz"
+    es: "cu mașina"
+  - eu: "autobusez"
+    es: "cu autobuzul"
+  - eu: "trenez"
+    es: "cu trenul"
+  - eu: "bizikletaz"
+    es: "cu bicicleta"
+  - eu: "motorrez"
+    es: "cu motocicleta"
+  - eu: "hegazkinez"
+    es: "cu avionul"
+  - eu: "itsasontziz"
+    es: "cu vaporul"
+  - eu: "taxiz"
+    es: "cu taxiul"
+  - eu: "metroz"
+    es: "cu metroul"
+  - eu: "Nola zoaz?"
+    es: "Cum mergi?"
+  - eu: "Zerez zoaz?"
+    es: "Cu ce mijloc de transport mergi?"
+  - eu: "garraiobide"
+    es: "mijloc de transport"
+  - eu: "ibilbide"
+    es: "traseu / itinerar"
 ---
 
 Pentru a încheia unitatea, ne lipsește o piesă: **cum te deplasezi**. În română folosim „cu + mijloc de transport” („cu mașina”, „cu autobuzul”). În bască se folosește sufixul **`-z`** (cazul *instrumental*), care se adaugă la mijlocul de transport și, în mod surprinzător, și la cuvântul pentru „picior”.

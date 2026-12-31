@@ -5,7 +5,7 @@ code: 05-errepasoa
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 5
-title: Errepasoa — die Abschlussprüfung für A2
+title: Errepasoa – die Abschlussprüfung für A2
 estimatedMinutes: 16
 covers:
 - a2-exam-review
@@ -19,10 +19,10 @@ exercises:
   - Bihar mendira joango naiz lagunekin
   - Bihar mendira joaten ari nintzen
   answer: 2
-  explanation: '*Bihar* (morgen) verlangt die Zukunftsform: *joango naiz*. Die anderen mischen unmögliche Zeitmarker und Zeitformen — der klassische Fehler, den das A2-Niveau nicht mehr verzeiht.'
+  explanation: '*Bihar* (morgen) verlangt die Zukunftsform: *joango naiz*. Die anderen mischen unmögliche Zeitmarker und Zeitformen – der klassische Fehler, den das A2-Niveau nicht mehr verzeiht.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
-  prompt: WIEDERHOLUNG · "Ich habe dem Nachbarn die Schlüssel gegeben" = …
+  prompt: 'WIEDERHOLUNG · „Ich habe dem Nachbarn die Schlüssel gegeben“ = …'
   options:
   - Giltzak bizilagunari eman dizkiot
   - Giltzak bizilagunak eman dit
@@ -42,7 +42,7 @@ exercises:
   explanation: '*Gaztetan* + *egunero* + *egiten nuen* = Imperfekt der Gewohnheit. Heute-nahe Vergangenheit / Zukunft / genau jetzt sind die anderen drei.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
-  prompt: WIEDERHOLUNG · "Ich weiß nicht, ob das Museum geöffnet sein wird" = …
+  prompt: 'WIEDERHOLUNG · „Ich weiß nicht, ob das Museum geöffnet sein wird“ = …'
   options:
   - Ez dakit museoa irekita dagoela
   - Ez dakit museoa irekita egongo den
@@ -112,7 +112,7 @@ exercises:
     es: 'das Niveau B1!'
 ---
 
-Letzte Lektion des A2-Niveaus. **Keine neue Grammatik** — es gibt etwas Besseres: den Beweis, dass alles Gelernte ZUSAMMEN funktioniert. Prüfungsformat: Lies, lausche deiner inneren baskischen Stimme und antworte. *Ea zer moduz!*
+Letzte Lektion des A2-Niveaus. **Keine neue Grammatik** – es gibt etwas Besseres: den Beweis, dass alles Gelernte ZUSAMMEN funktioniert. Prüfungsformat: Lies, lausche deiner inneren baskischen Stimme und antworte. *Ea zer moduz!*
 
 ## Die Landkarte dessen, was du schon kannst
 
@@ -152,6 +152,6 @@ Du kannst sagen, dass du A2 beherrschst, wenn du das hier ohne Nachschauen kanns
 
 ## Zorionak!
 
-> *Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** — oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
+> *Hemen bukatzen da A2 maila. **Bidaia ederra izan da**: orain euskaraz **bizi zaitezke** – oinarrizko gauzetan, baina **benetan**. Hurrengo geltokia: **B1**. Han **ikasiko duzu** iritziak defendatzen, istorio luzeagoak kontatzen eta euskara **zure-zurea** egiten.*
 >
-> ***Eskerrik asko** gurekin ikasteagatik — eta gogoratu: euskarak ez du etxerik galtzen. **Aurrera**!* 💪
+> ***Eskerrik asko** gurekin ikasteagatik – eta gogoratu: euskarak ez du etxerik galtzen. **Aurrera**!* 💪

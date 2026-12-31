@@ -92,18 +92,18 @@ exercises:
 - id: ex-na-mp
   type: match-pairs
   pairs:
-  - eu: Nolakoa da zure herria?
-    es: Wie ist dein Dorf?
-  - eu: Zer dago auzoan?
-    es: Was gibt es im Stadtviertel?
-  - eu: Non dago euskaltegia?
-    es: Wo ist das *euskaltegi*?
-  - eu: Ba al dago tabernarik?
-    es: Gibt es eine Bar?
-  - eu: erdigunea
-    es: das Zentrum
-  - eu: hiri handi bat
-    es: eine große Stadt
+  - eu: "Nolakoa da zure herria?"
+    es: "Wie ist dein Dorf?"
+  - eu: "Zer dago auzoan?"
+    es: "Was gibt es im Stadtviertel?"
+  - eu: "Non dago euskaltegia?"
+    es: "Wo ist das Euskaltegi?"
+  - eu: "Ba al dago tabernarik?"
+    es: "Gibt es eine Bar?"
+  - eu: "erdigunea"
+    es: "das Zentrum"
+  - eu: "hiri handi bat"
+    es: "eine große Stadt"
 ---
 
 Diese Lektion fasst alles aus der Einheit zusammen: Wortschatz zu Orten, den Lokativ `-(e)an`, räumliche Positionen (*aurrean*, *ondoan*…) und die Unterscheidung zwischen **existieren / sich befinden** (*badago* / *dago*). Wenn du fertig bist, kannst du dein Stadtviertel oder dein Dorf mit echten Sätzen beschreiben.

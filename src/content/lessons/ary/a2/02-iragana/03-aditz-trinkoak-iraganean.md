@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Lanera nindoan goizeko zortzietan" معناها…'
   options:
-  - كنمشي للخدمة مع الثمنية
-  - غادي نجي للخدمة مع الثمنية
-  - مشيت للخدمة مع الثمنية (مرة وحدة)
-  - كنت كنمشي للخدمة مع الثمنية
+  - 'كنمشي للخدمة مع التمنية'
+  - 'غادي نجي للخدمة مع التمنية'
+  - 'مشيت للخدمة مع التمنية (مرة وحدة)'
+  - 'كنت كنمشي للخدمة مع التمنية'
   answer: 3
-  explanation: '*Nindoan* هي الماضي المستمر التركيبي ديال *joan*: كتوصف حاجة كانت كاتوقع ولا عادة فالماضي، ماشي حدث وقع مرة وسالا.'
+  explanation: '*Nindoan* هي الماضي الناقص التركيبي ديال *joan*: كتوصف حاجة كانت كتوقع ولا عادة فالماضي، ماشي حدث وقع مرة وسالا.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
   prompt: شنو هي صيغة الماضي التركيبي ديال "etorri" مع "أنا"؟
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Nentorren* = كنت كنجي. المقابل ديالها فالحاضر هو *nator* (كنجي).'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garazi كانت كاتسارا فالجبل = Garazi mendian ___ .
+  prompt: 'Garazi كانت كتسارا فالجبل = Garazi mendian ___ .'
   answers:
   - zebilen
   - ibiltzen zen

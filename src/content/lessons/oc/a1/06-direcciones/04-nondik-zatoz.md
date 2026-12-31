@@ -30,11 +30,11 @@ exercises:
   explanation: '"Etxe" + tik = "etxetik" (d''ostau, origina).'
 - id: ex-nzt-fb2
   type: fill-in-blank
-  prompt: Venen de Madrid = Madril___ datoz.
+  prompt: 'Vien de Madrid = Madril___ datoz.'
   answers:
   - dik
   - etik
-  explanation: 'Darrèr de consonant, eth sufixe s''adapte: "Madril" → "Madrildik" o "Madriletik" (es dues formes s''accepten).'
+  explanation: 'Darrèr de consonanta, eth sufixe s''adapte: "Madril" → "Madrildik" o "Madriletik" (es dues formes s''accepten).'
 - id: ex-nzt-mc2
   type: multiple-choice
   prompt: Qué signifique "Lanetik nator"?
@@ -47,7 +47,7 @@ exercises:
   explanation: '"Lan" + etik = "lanetik" (deth trabalh, origina). "Nator" = vengui (etorri sintetic).'
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Combina origina e destinacion: "Vengui deth banc e vau ath supermercat":'
+  prompt: 'Combina origina e destinacion: "Vengui dera banca e vau ath supermercat":'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
@@ -69,47 +69,47 @@ exercises:
 - id: ex-nzt-fc
   type: flashcards
   cards:
-  - eu: Nondik?
-    es: D'on?
-  - eu: Nondik zatoz?
-    es: D'on vies?
-  - eu: Nondik dator?
-    es: D'on ven?
-  - eu: etxetik
-    es: d'ostau
-  - eu: lanetik
-    es: deth trabalh
-  - eu: euskaltegitik
-    es: deth euskaltegi
-  - eu: eskolatik
-    es: dera escòla
-  - eu: tabernatik
-    es: deth bar
-  - eu: dendatik
-    es: dera botiga
-  - eu: medikutik
-    es: 'deth mètge (dera consulta)'
-  - eu: Bilbotik
-    es: de Bilbao
-  - eu: Iruñetik
-    es: de Pamplona
-  - eu: Madriletik
-    es: de Madrid
-  - eu: Nondik nora?
-    es: D'on entà on?
+  - eu: "Nondik?"
+    es: "D'on?"
+  - eu: "Nondik zatoz?"
+    es: "D'on vies?"
+  - eu: "Nondik dator?"
+    es: "D'on ven?"
+  - eu: "etxetik"
+    es: "d'ostau"
+  - eu: "lanetik"
+    es: "deth trabalh"
+  - eu: "euskaltegitik"
+    es: "der euskaltegi"
+  - eu: "eskolatik"
+    es: "dera escòla"
+  - eu: "tabernatik"
+    es: "deth bar"
+  - eu: "dendatik"
+    es: "dera botiga"
+  - eu: "medikutik"
+    es: "deth mètge (dera consulta)"
+  - eu: "Bilbotik"
+    es: "de Bilbao"
+  - eu: "Iruñetik"
+    es: "de Pampalona"
+  - eu: "Madriletik"
+    es: "de Madrid"
+  - eu: "Nondik nora?"
+    es: "D'on entà on?"
 - id: ex-nzt-mp
   type: match-pairs
   pairs:
-  - eu: Nondik zatoz?
-    es: D'on vies?
-  - eu: Lanetik nator
-    es: Vengui deth trabalh
-  - eu: Etxetik dator
-    es: Ven d'ostau
-  - eu: Hemendik hara
-    es: D'aciu entà aquerí
-  - eu: Bilbotik Donostiara
-    es: De Bilbao a Donostia
+  - eu: "Nondik zatoz?"
+    es: "D'on vies?"
+  - eu: "Lanetik nator"
+    es: "Vengui deth trabalh"
+  - eu: "Etxetik dator"
+    es: "Ven d'ostau"
+  - eu: "Hemendik hara"
+    es: "D'aciu entà aquiu delà"
+  - eu: "Bilbotik Donostiara"
+    es: "De Bilbao tà Donostia"
 ---
 
 S'ena leçon anteriora aprenérem **NORA** (entà on vas), ara ven era sua parelha: **NONDIK** — *d'on* vies. Eth sufixe ei **`-tik`**. Peth sòn compde non ei dificil; çò d'important ei **non barrejar-lo** damb NORA.

@@ -12,14 +12,14 @@ covers:
 exercises:
 - id: ex-a2-ge5-mc1
   type: multiple-choice
-  prompt: '"Handiegia da" signifique que era peça de ròba ei…'
+  prompt: '"Handiegia da" signifique qu''era pèça de ròba ei…'
   options:
-  - Massa cara
-  - Massa gran
-  - Fòrça polida
-  - Massa petita
+  - 'Tròp cara'
+  - 'Tròp grana'
+  - 'Fòrça polida'
+  - 'Tròp petita'
   answer: 1
-  explanation: 'Er *-egi* dera unitat 04 (gehiegi/gutxiegi) aplicat ara talha: handi**egi**a = tròp gran; txiki**egi**a = tròp petita.'
+  explanation: 'Er *-egi* dera unitat 04 (gehiegi/gutxiegi) aplicat ara talha: handi**egi**a = tròp grana; txiki**egi**a = tròp petita.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Vòs tornar quauquarren e recuperar es sòs. Dides…"
@@ -29,7 +29,7 @@ exercises:
     - "Beste kolore bat baduzue?"
     - "Poltsa bat nahi dut"
   answer: 1
-  explanation: "*Dirua itzuliko didazue?* = me tornatz es sòs? *Itzuli* ei eth vèrb estela dera leccion: tornar (render) E tornar (arribar un aute còp). Atencion: *Dirua itzuli nahi nuke* serie \"(jo) volerie tornar es sòs\"."
+  explanation: '*Dirua itzuliko didazue?* = me tornatz es sòs? *Itzuli* ei eth vèrb estela dera leçon: tornar (render) E tornar (arribar un aute còp). Atencion: *Dirua itzuli nahi nuke* serie "(jo) voleria tornar es sòs".'
 - id: ex-a2-ge5-mc3
   type: multiple-choice
   prompt: Entà escambiar o tornar quauquarren, quasi tostemp te demanaràn…
@@ -39,52 +39,66 @@ exercises:
   - Gidabaimena
   - Tiketa
   answer: 3
-  explanation: '*Tiketa* = eth tiquet/reçut. Sense tiquet non i a paradís (ne devolucion).'
+  explanation: '*Tiketa* = eth tiquet/recebut. Sense tiquet non i a paradís (ne devolucion).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = emprovar(-se). Damb ahalera: proba **ditzaket** o, damb era arraïtz, **proba ditzaket** (plurau: es pèces de ròba \"praka\" van en plurau, coma en aranés)."
+  explanation: '*Probatu* = emprovar(-se). Damb ahalera: **proba ditzaket** (plurau: es pèces de ròba "praka" van en plurau, coma en aranés).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
-  prompt: Me va petit; lo vòi escambiar = txiki geratzen zait; ___ nahi dut.
+  prompt: 'Me va petit; lo voi escambiar = txiki geratzen zait; ___ nahi dut.'
   answers:
   - aldatu
   - trukatu
   - kanbiatu
-  explanation: '*Aldatu* = escambiar. *Geratzen zait* = me va (NOR-NORI: era peça de ròba A JO).'
+  explanation: '*Aldatu* = escambiar. *Geratzen zait* = me va (NOR-NORI: era pèça de ròba A JO).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "emprovar(-se)" }
-    - { eu: "probagela", es: "er emprovador" }
-    - { eu: "neurria", es: "era talha" }
-    - { eu: "ondo geratzen zait", es: "me va ben" }
-    - { eu: "txikiegia", es: "tròp petit" }
-    - { eu: "handiegia", es: "tròp gran" }
-    - { eu: "aldatu", es: "escambiar" }
-    - { eu: "itzuli", es: "tornar" }
-    - { eu: "dirua itzuli", es: "tornar es sòs" }
-    - { eu: "tiketa", es: "eth tiquet" }
-    - { eu: "merkealdia", es: "es rebaishes" }
-    - { eu: "deskontua", es: "eth descompte" }
-    - { eu: "beste kolore batean", es: "en un aute color" }
-    - { eu: "akats bat dauka", es: "a un defècte" }
+  - eu: "probatu"
+    es: "emprovar(-se)"
+  - eu: "probagela"
+    es: "er emprovador"
+  - eu: "neurria"
+    es: "era talha"
+  - eu: "ondo geratzen zait"
+    es: "me va ben"
+  - eu: "txikiegia"
+    es: "tròp petit"
+  - eu: "handiegia"
+    es: "tròp gran"
+  - eu: "aldatu"
+    es: "escambiar"
+  - eu: "itzuli"
+    es: "tornar"
+  - eu: "dirua itzuli"
+    es: "tornar es sòs"
+  - eu: "tiketa"
+    es: "eth tiquet"
+  - eu: "merkealdia"
+    es: "es rebaishes"
+  - eu: "deskontua"
+    es: "eth descompde"
+  - eu: "beste kolore batean"
+    es: "en un aute color"
+  - eu: "akats bat dauka"
+    es: "a un defècte"
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Proba dezaket?
-    es: Me'l pòdi emprovar?
-  - eu: Ondo geratzen zait
-    es: Me va ben
-  - eu: Handiegia da
-    es: Me va gran
-  - eu: Aldatu nahi nuke
-    es: Lo volerie escambiar
-  - eu: Tiketa badaukazu?
-    es: Auetz eth tiquet?
-  - eu: Akats bat dauka
-    es: A un defècte
+  - eu: "Proba dezaket?"
+    es: "Me'l pòdi emprovar?"
+  - eu: "Ondo geratzen zait"
+    es: "Me va ben"
+  - eu: "Handiegia da"
+    es: "Me va gran"
+  - eu: "Aldatu nahi nuke"
+    es: "Lo voleria escambiar"
+  - eu: "Tiketa badaukazu?"
+    es: "Auetz eth tiquet?"
+  - eu: "Akats bat dauka"
+    es: "A un defècte"
 ---
 
 Crompar ne sabies ja der A1. Aguesta leçon ei eth **nivèu 2 de botiga**: emprovar-te ròba, baralhar-te damb es talhes e —eth cap finau— **escambiar o tornar** sense sudar. Damb dus vielhi amics trabalhadors: er *-egi* (tròp) e eth NOR-NORI (*geratzen zait*).

@@ -63,44 +63,44 @@ exercises:
   - علاش غادي للبار؟
   - فين كاين البار؟
   answer: 2
-  explanation: '"Zertara" = علاش (باش دير شنو)؛ عادةً كيتجاوب بفعل + -tzera: "kafe bat hartzera" (باش نشرب قهوة).'
+  explanation: '"Zertara" = علاش (باش دير شنو)؛ عادة كيتجاوب بفعل + -tzera: "kafe bat hartzera" (باش نشرب قهوة).'
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: فين (لفين)؟
-  - eu: Nora zoaz?
-    es: فين غادي؟
-  - eu: Nora doa?
-    es: فين غادي هو؟
-  - eu: etxera
-    es: للدار
-  - eu: eskolara
-    es: للمدرسة
-  - eu: euskaltegira
-    es: للeuskaltegi
-  - eu: tabernara
-    es: للبار
-  - eu: lanera
-    es: للخدمة
-  - eu: hondartzara
-    es: للبحر
-  - eu: mendira
-    es: للجبل
-  - eu: Bilbora
-    es: لبلباو
-  - eu: Iruñera
-    es: لبامبلونا
-  - eu: Madrilera
-    es: لمدريد
-  - eu: Zertara?
-    es: علاش؟ (باش دير شنو؟)
-  - eu: erostera
-    es: باش نتقضّى
-  - eu: bazkaltzera
-    es: باش نتغدّى
-  - eu: ikastera
-    es: باش نقرا
+  - eu: "Nora?"
+    es: "فين (لفين)؟"
+  - eu: "Nora zoaz?"
+    es: "فين غادي؟"
+  - eu: "Nora doa?"
+    es: "فين غادي هو؟"
+  - eu: "etxera"
+    es: "للدار"
+  - eu: "eskolara"
+    es: "للمدرسة"
+  - eu: "euskaltegira"
+    es: "للـ euskaltegi"
+  - eu: "tabernara"
+    es: "للبار"
+  - eu: "lanera"
+    es: "للخدمة"
+  - eu: "hondartzara"
+    es: "للبحر"
+  - eu: "mendira"
+    es: "للجبل"
+  - eu: "Bilbora"
+    es: "لبلباو"
+  - eu: "Iruñera"
+    es: "لبامبلونا"
+  - eu: "Madrilera"
+    es: "لمدريد"
+  - eu: "Zertara?"
+    es: "علاش؟ (باش دير شنو؟)"
+  - eu: "erostera"
+    es: "باش نتقضّى"
+  - eu: "bazkaltzera"
+    es: "باش نتغدّى"
+  - eu: "ikastera"
+    es: "باش نقرا"
 - id: ex-nz-mp
   type: match-pairs
   pairs:

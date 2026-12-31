@@ -38,22 +38,22 @@ exercises:
   type: fill-in-blank
   prompt: "Мои соседи дружелюбные / приятные = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" или \"jatorrak\" — это два наиболее употребительных прилагательных для обозначения \"приятные/дружелюбные\" во множественном числе. Подходит и \"sinpatikoak\"."
+  explanation: '"Atseginak" или "jatorrak" — это два наиболее употребительных прилагательных для обозначения «приятные/дружелюбные» во множественном числе. Подходит и "sinpatikoak".'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: дружелюбный/ая (приятный/ая в общении)
-  - eu: atsegina
-    es: приятный
-  - eu: alaia
-    es: весёлый
-  - eu: lasaia
-    es: тихий
-  - eu: berritsua
-    es: болтливый/ая
-  - eu: zaratatsua
-    es: шумный
+  - eu: "jatorra"
+    es: "дружелюбный/ая (приятный/ая в общении)"
+  - eu: "atsegina"
+    es: "приятный"
+  - eu: "alaia"
+    es: "весёлый"
+  - eu: "lasaia"
+    es: "спокойный"
+  - eu: "berritsua"
+    es: "болтливый/ая"
+  - eu: "zaratatsua"
+    es: "шумный"
 - id: ex-10-05-fc
   type: flashcards
   cards:

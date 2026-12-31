@@ -64,61 +64,61 @@ exercises:
 - id: ex-iza-fc
   type: flashcards
   cards:
-  - eu: alaia
-    es: فرحان
-  - eu: jatorra
-    es: ظريفة، زوينة فالتعامل
-  - eu: atsegina
-    es: لطيف، مزيان فالتعامل
-  - eu: ona
-    es: مزيان/مزيانة
-  - eu: txarra
-    es: خايب/خايبة
-  - eu: isila
-    es: ساكت
-  - eu: berritsua
-    es: هضّار، كيهضر بزاف
-  - eu: lasaia
-    es: مهدّن
-  - eu: urduria
-    es: متوتر
-  - eu: langilea
-    es: خدّام
-  - eu: alferra
-    es: كسول/معڭاز
-  - eu: ausarta
-    es: شجاع
-  - eu: beldurtia
-    es: خوّاف
-  - eu: bihurria
-    es: شيطان، مقلّق
-  - eu: zintzoa
-    es: معقول، نية
-  - eu: serioa
-    es: جدّي
-  - eu: lotsatia
-    es: حشومي
-  - eu: bikaina
-    es: ممتاز، واعر
+  - eu: "alaia"
+    es: "فرحان"
+  - eu: "jatorra"
+    es: "ظريفة، زوينة فالتعامل"
+  - eu: "atsegina"
+    es: "لطيف، مزيان فالتعامل"
+  - eu: "ona"
+    es: "مزيان/مزيانة"
+  - eu: "txarra"
+    es: "خايب/خايبة"
+  - eu: "isila"
+    es: "ساكت"
+  - eu: "berritsua"
+    es: "هضّار، كيهضر بزاف"
+  - eu: "lasaia"
+    es: "مهدّن"
+  - eu: "urduria"
+    es: "متوتر"
+  - eu: "langilea"
+    es: "خدّام"
+  - eu: "alferra"
+    es: "كسول/معگاز"
+  - eu: "ausarta"
+    es: "شجاع"
+  - eu: "beldurtia"
+    es: "خوّاف"
+  - eu: "bihurria"
+    es: "شيطان، مقلّق"
+  - eu: "zintzoa"
+    es: "معقول، نية"
+  - eu: "serioa"
+    es: "جدّي"
+  - eu: "lotsatia"
+    es: "حشومي"
+  - eu: "bikaina"
+    es: "ممتاز، واعر"
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: فرحان
-  - eu: isila
-    es: ساكت
-  - eu: berritsua
-    es: هضّار
-  - eu: lasaia
-    es: مهدّن
-  - eu: urduria
-    es: متوتر
-  - eu: langilea
-    es: خدّام
-  - eu: alferra
-    es: معڭاز
-  - eu: jatorra
-    es: ظريف
+  - eu: "alaia"
+    es: "فرحان"
+  - eu: "isila"
+    es: "ساكت"
+  - eu: "berritsua"
+    es: "هضّار"
+  - eu: "lasaia"
+    es: "مهدّن"
+  - eu: "urduria"
+    es: "متوتر"
+  - eu: "langilea"
+    es: "خدّام"
+  - eu: "alferra"
+    es: "معگاز"
+  - eu: "jatorra"
+    es: "ظريف"
 ---
 
 من بعد ما توصف كيفاش داير شي واحد فالشكل، الطبيعي هو تحكي **كيفاش هو من الداخل**: الطبع ديالو، الطريقة ديالو. فالباسكية هاد الصفات حتى هي كتبنى بـ **izan** + صفة + `-a`، بحال ديال الشكل.

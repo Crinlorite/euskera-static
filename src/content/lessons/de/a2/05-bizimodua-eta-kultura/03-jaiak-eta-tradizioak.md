@@ -5,7 +5,7 @@ code: 03-jaiak-eta-tradizioak
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 3
-title: Jaiak eta tradizioak — Feste und kulturelle Vergleiche
+title: Jaiak eta tradizioak – Feste und kulturelle Vergleiche
 estimatedMinutes: 13
 covers:
 - a2-festivals
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: "\"San Joan sua\" da…"
+  prompt: '„San Joan sua“ da…'
   options:
     - "Das Fest der Arbeit"
     - "Das Johannisfeuer"
@@ -24,14 +24,14 @@ exercises:
   explanation: "*Sua* = das Feuer, das Freudenfeuer. *San Joan sua* ist das traditionelle Johannisfeuer am 23. Juni."
 - id: ex-a2-bz3-mc2
   type: multiple-choice
-  prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" bedeutet…'
+  prompt: '„Lehen baserrian bizi ginen, orain hirian bizi gara“ bedeutet…'
   options:
   - 'Früher lebten wir auf dem Bauernhof, heute leben wir in der Stadt'
   - 'Früher lebten wir in der Stadt, heute leben wir auf dem Bauernhof'
   - 'Wir leben auf dem Bauernhof, aber wir arbeiten in der Stadt'
   - 'Früher fuhren wir auf den Bauernhof, heute fahren wir in die Stadt'
   answer: 0
-  explanation: '*Lehen... orain...* ist die Formel für den zeitlichen Vergleich "früher... heute...", die sehr typisch ist, um über kulturelle Veränderungen zu sprechen.'
+  explanation: '*Lehen... orain...* ist die Formel für den zeitlichen Vergleich „früher... heute...“, die sehr typisch ist, um über kulturelle Veränderungen zu sprechen.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
   prompt: Wie sagt man „sowohl im Sommer als auch im Winter“?
@@ -135,9 +135,9 @@ Der kulturelle Vergleich dreht sich um diese beiden Wörter:
 | Früher... heute... | *Lehen... orain...* |
 | Vor einigen Jahren | *Duela urte batzuk* |
 
-> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* — Früher lebten wir auf dem Bauernhof, heute leben wir in der Stadt.
+> *Lehen baserrian **bizi ginen**, orain hirian **bizi gara**.* – Früher lebten wir auf dem Bauernhof, heute leben wir in der Stadt.
 >
-> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* — Früher wurde alles auf Baskisch gemacht; heutzutage wird auch viel auf Spanisch gemacht.
+> *Garai batean **dena euskaraz egiten zen**; gaur egun, **erdaraz ere asko** egiten da.* – Früher wurde alles auf Baskisch gemacht; heutzutage wird auch viel auf Spanisch gemacht.
 
 ## Orte vergleichen: *bai... bai...*, *baita... ere*
 
@@ -148,9 +148,9 @@ Der kulturelle Vergleich dreht sich um diese beiden Wörter:
 | Weder in X noch in Y | *Ez X (NON), ez Y (NON)* |
 | Nicht nur X, sondern auch Y | *Ez **bakarrik** X, **baita** Y **ere*** |
 
-> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* — Das Johannisfeuer wird sowohl in Donostia als auch in Bilbao gefeiert.
+> *San Joan sua **bai** Donostian, **bai** Bilbon ospatzen da.* – Das Johannisfeuer wird sowohl in Donostia als auch in Bilbao gefeiert.
 >
-> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* — *Korrika* findet sowohl in Hegoalde als auch in Iparralde statt.
+> *Korrika **bai** Hego Euskal Herrian, **bai** Iparraldean egiten da.* – *Korrika* findet sowohl in Hegoalde als auch in Iparralde statt.
 
 ## Wie man ein Fest beschreibt
 

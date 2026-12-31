@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Euria ari du" quiere decir…'
   options:
-  - Ye pleviendo
-  - Va a plever
-  - Plovió ahiere
-  - Ha deixau de plever
+  - 'Ye plevendo'
+  - 'Va a plever'
+  - 'Plovió ahiere'
+  - 'Ha dixau de plever'
   answer: 0
   explanation: '*Ari du* con fenomenos meteorolochicos = ye pasando AGORA: euria ari du (pleve), elurra ari du (nieva).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
   prompt: 'A previsión diz: "Bihar eguzkia aterako da". Qué t''aspera manyana?'
   options:
-  - Pluvia
-  - Viento fuerte
-  - Sol
-  - Boira
+  - 'Plevia'
+  - 'Viento fuerte'
+  - 'Sol'
+  - 'Boira'
   answer: 2
   explanation: '*Eguzkia atera* = salir o sol; en futuro, *aterako da* — manyana ferá sol.'
 - id: ex-a2-et4-mc3
@@ -40,7 +40,7 @@ exercises:
   - Zenbat urte dituzu?
   - Zenbat gradu daude?
   answer: 3
-  explanation: '*Zenbat gradu daude?* = cuantos graus bi ha? As atras preguntan o precio, a hora y a edat.'
+  explanation: '*Zenbat gradu daude?* = cuántos graus bi ha? As atras preguntan o precio, a hora y a edat.'
 - id: ex-a2-et4-fb1
   type: fill-in-blank
   prompt: Manyana pleverá = bihar euria ___ du.
@@ -49,7 +49,7 @@ exercises:
   - ariko
   - eginen
   - botako
-  explanation: 'A previsión fa servir *egin* en futuro: euria/elurra **egingo du**. Para cuenta: l''orache "fa" plebia en basco.'
+  explanation: 'A previsión fa servir *egin* en futuro: euria/elurra **egingo du**. Para cuenta: l''orache "fa" plevia en basco.'
 - id: ex-a2-et4-fb2
   type: fill-in-blank
   prompt: "Fa muita fredor = hotz handia ___ du."
@@ -58,53 +58,53 @@ exercises:
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
-  - eu: eguraldia
-    es: l'orache
-  - eu: eguzkia
-    es: o sol
-  - eu: euria
-    es: a plebia
-  - eu: elurra
-    es: a nieu
-  - eu: haizea
-    es: l'aire
-  - eu: lainoa
-    es: a boira
-  - eu: hodeiak
-    es: as nubles
-  - eu: hodeitsu
-    es: anublau
-  - eu: eguzkitsu
-    es: asolau
-  - eu: euritsu
-    es: plevioso
-  - eu: beroa
-    es: a calor
-  - eu: hotza
-    es: a fredor
-  - eu: tenperatura
-    es: a temperatura
-  - eu: graduak
-    es: os graus
-  - eu: iragarpena
-    es: a previsión / o pronostico
-  - eu: zaparrada
-    es: o ruixazo
+  - eu: "eguraldia"
+    es: "l'orache"
+  - eu: "eguzkia"
+    es: "o sol"
+  - eu: "euria"
+    es: "a plevia"
+  - eu: "elurra"
+    es: "a nieu"
+  - eu: "haizea"
+    es: "l'aire"
+  - eu: "lainoa"
+    es: "a boira"
+  - eu: "hodeiak"
+    es: "as nubles"
+  - eu: "hodeitsu"
+    es: "anublau"
+  - eu: "eguzkitsu"
+    es: "asolau"
+  - eu: "euritsu"
+    es: "plevioso"
+  - eu: "beroa"
+    es: "a calor"
+  - eu: "hotza"
+    es: "a fredor"
+  - eu: "tenperatura"
+    es: "a temperatura"
+  - eu: "graduak"
+    es: "os graus"
+  - eu: "iragarpena"
+    es: "a previsión / o pronostico"
+  - eu: "zaparrada"
+    es: "o ruixazo"
 - id: ex-a2-et4-mp
   type: match-pairs
   pairs:
-  - eu: Euria ari du
-    es: Ye pleviendo (agora)
-  - eu: Euria egingo du
-    es: Pleverá (previsión)
-  - eu: Eguzkia aterako da
-    es: Saldrá o sol
-  - eu: Haizea dabil
-    es: Fa viento
-  - eu: Hotz handia egiten du
-    es: Fa muita fredor
-  - eu: Hodeitsu dago
-    es: Ye anublau
+  - eu: "Euria ari du"
+    es: "Ye plevendo (agora)"
+  - eu: "Euria egingo du"
+    es: "Pleverá (previsión)"
+  - eu: "Eguzkia aterako da"
+    es: "Saldrá o sol"
+  - eu: "Haizea dabil"
+    es: "Fa viento"
+  - eu: "Hotz handia egiten du"
+    es: "Fa muita fredor"
+  - eu: "Hodeitsu dago"
+    es: "Ye anublau"
 ---
 
 En un país an que puede fer sol, plever y tornar a salir o sol en o mesmo maitín, **charrar de l'orache ye esporte nacional**. Y tiene premio doble: o vocabulario de l'*eguraldia* ye O terreno perfecto pa practicar o tuyo futuro recient aprendiu, porque a previsión se diz siempre en *geroaldia*.

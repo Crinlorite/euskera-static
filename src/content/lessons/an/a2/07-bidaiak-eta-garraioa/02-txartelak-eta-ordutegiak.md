@@ -5,7 +5,7 @@ code: 02-txartelak-eta-ordutegiak
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 2
-title: Txartelak eta ordutegiak — billetz y horarios
+title: 'Txartelak eta ordutegiak — billez y horarios'
 estimatedMinutes: 13
 covers:
 - a2-tickets-schedules

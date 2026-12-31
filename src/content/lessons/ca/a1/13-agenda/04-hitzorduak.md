@@ -84,18 +84,18 @@ exercises:
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: cita
-  - eu: bilera
-    es: reunió
-  - eu: libre
-    es: lliure
-  - eu: lanpetuta
-    es: ocupat/da
-  - eu: geratu
-    es: quedar
-  - eu: geratuko gara
-    es: quedarem
+  - eu: "hitzordua"
+    es: "cita"
+  - eu: "bilera"
+    es: "reunió"
+  - eu: "libre"
+    es: "lliure"
+  - eu: "lanpetuta"
+    es: "ocupat/ada"
+  - eu: "geratu"
+    es: "quedar"
+  - eu: "geratuko gara"
+    es: "quedarem"
 ---
 
 Una agenda viva és plena de cites i compromisos. Aquesta lliçó t'ensenya a parlar-ne: tenir una cita, quedar amb algú, dir si estàs lliure.

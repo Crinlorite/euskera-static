@@ -57,34 +57,34 @@ exercises:
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: aniré
-  - eu: etorriko da
-    es: vindrà
-  - eu: egingo dut
-    es: ho faré
-  - eu: ikusiko dugu
-    es: el veurem
-  - eu: hartuko duzu
-    es: l'agafaràs / el prendràs
-  - eu: jango dute
-    es: menjaran
-  - eu: emango dizut
-    es: te'l donaré
-  - eu: esango diot
-    es: li ho diré
-  - eu: izango da
-    es: serà
-  - eu: izango dut
-    es: ho tindré
-  - eu: egongo gara
-    es: estarem
-  - eu: ikasiko dut
-    es: aprendré / estudiaré
-  - eu: erosiko dugu
-    es: el comprarem
-  - eu: helduko da
-    es: arribarà
+  - eu: "joango naiz"
+    es: "aniré"
+  - eu: "etorriko da"
+    es: "vindrà"
+  - eu: "egingo dut"
+    es: "ho faré"
+  - eu: "ikusiko dugu"
+    es: "el veurem"
+  - eu: "hartuko duzu"
+    es: "l'agafaràs / el prendràs"
+  - eu: "jango dute"
+    es: "menjaran"
+  - eu: "emango dizut"
+    es: "te'l donaré"
+  - eu: "esango diot"
+    es: "l'hi diré"
+  - eu: "izango da"
+    es: "serà"
+  - eu: "izango dut"
+    es: "ho tindré"
+  - eu: "egongo gara"
+    es: "estarem"
+  - eu: "ikasiko dut"
+    es: "aprendré / estudiaré"
+  - eu: "erosiko dugu"
+    es: "el comprarem"
+  - eu: "helduko da"
+    es: "arribarà"
 - id: ex-a2-et1-mp
   type: match-pairs
   pairs:

@@ -57,57 +57,57 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: in the morning
-  - eu: eguerdian
-    es: at midday
-  - eu: arratsaldean
-    es: in the afternoon
-  - eu: iluntzean
-    es: at dusk
-  - eu: gauean
-    es: at night
-  - eu: gaur
-    es: today
-  - eu: bihar
-    es: tomorrow (the next day)
-  - eu: atzo
-    es: yesterday
+  - eu: "goizean"
+    es: "in the morning"
+  - eu: "eguerdian"
+    es: "at midday"
+  - eu: "arratsaldean"
+    es: "in the afternoon"
+  - eu: "iluntzean"
+    es: "at dusk"
+  - eu: "gauean"
+    es: "in the evening / at night"
+  - eu: "gaur"
+    es: "today"
+  - eu: "bihar"
+    es: "tomorrow (the next day)"
+  - eu: "atzo"
+    es: "yesterday"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: the morning
-  - eu: eguerdia
-    es: midday
-  - eu: arratsaldea
-    es: the afternoon
-  - eu: iluntzea
-    es: dusk
-  - eu: gaua
-    es: the night
-  - eu: goizean
-    es: in the morning
-  - eu: eguerdian
-    es: at midday
-  - eu: arratsaldean
-    es: in the afternoon
-  - eu: iluntzean
-    es: at dusk
-  - eu: gauean
-    es: at night
-  - eu: goizeko zortziak
-    es: eight in the morning
-  - eu: arratsaldeko hirurak
-    es: three in the afternoon
-  - eu: gaueko hamarrak
-    es: ten at night
-  - eu: gaur
-    es: today
-  - eu: atzo
-    es: yesterday
-  - eu: bihar
-    es: tomorrow (the next day)
+  - eu: "goiza"
+    es: "the morning"
+  - eu: "eguerdia"
+    es: "midday"
+  - eu: "arratsaldea"
+    es: "the afternoon"
+  - eu: "iluntzea"
+    es: "dusk"
+  - eu: "gaua"
+    es: "the evening / the night"
+  - eu: "goizean"
+    es: "in the morning"
+  - eu: "eguerdian"
+    es: "at midday"
+  - eu: "arratsaldean"
+    es: "in the afternoon"
+  - eu: "iluntzean"
+    es: "at dusk"
+  - eu: "gauean"
+    es: "in the evening / at night"
+  - eu: "goizeko zortziak"
+    es: "eight in the morning"
+  - eu: "arratsaldeko hirurak"
+    es: "three in the afternoon"
+  - eu: "gaueko hamarrak"
+    es: "ten at night"
+  - eu: "gaur"
+    es: "today"
+  - eu: "atzo"
+    es: "yesterday"
+  - eu: "bihar"
+    es: "tomorrow (the next day)"
 ---
 
 The parts of the day in Basque work with two key suffixes: **`-(e)an`** ("in/at") and **`-(e)ko`** ("of") depending on how you use them. The good thing is that they combine regularly with all the words.

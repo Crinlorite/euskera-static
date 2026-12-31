@@ -57,22 +57,22 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: утром
-  - eu: eguerdian
-    es: в полдень
-  - eu: arratsaldean
-    es: днём
-  - eu: iluntzean
-    es: на закате
-  - eu: gauean
-    es: ночью
-  - eu: gaur
-    es: сегодня
-  - eu: bihar
-    es: завтра (следующий день)
-  - eu: atzo
-    es: вчера
+  - eu: "goizean"
+    es: "утром"
+  - eu: "eguerdian"
+    es: "в полдень"
+  - eu: "arratsaldean"
+    es: "днём"
+  - eu: "iluntzean"
+    es: "в сумерках"
+  - eu: "gauean"
+    es: "ночью"
+  - eu: "gaur"
+    es: "сегодня"
+  - eu: "bihar"
+    es: "завтра (следующий день)"
+  - eu: "atzo"
+    es: "вчера"
 - id: ex-03-em-fc
   type: flashcards
   cards:

@@ -5,7 +5,7 @@ code: 04-zer-egiten-du
 unit: 10-mi-gente
 level: a1
 order: 4
-title: Was macht er/sie? — Über die Routine anderer sprechen
+title: Was macht er/sie? – Über die Routine anderer sprechen
 estimatedMinutes: 12
 covers:
 - daily-routine-third-person
@@ -30,7 +30,7 @@ exercises:
   explanation: '„Bizi da“ = er/sie wohnt. Für die 1. Person wäre es „bizi naiz“.'
 - id: ex-10-04-mc2
   type: multiple-choice
-  prompt: "„Berak euskaltegian lan egiten du“ — zu welchem Beruf passt das am besten?"
+  prompt: "„Berak euskaltegian lan egiten du“ – zu welchem Beruf passt das am besten?"
   options:
     - "sukaldaria"
     - "irakaslea"
@@ -46,7 +46,7 @@ exercises:
   - dauzka
   - du
   - dauka
-  explanation: „Ditu“ = er/sie hat (3. Person, Objekt im Plural — die Jahre werden im Plural gezählt).
+  explanation: „Ditu“ = er/sie hat (3. Person, Objekt im Plural – die Jahre werden im Plural gezählt).
 - id: ex-10-04-fc
   type: flashcards
   cards:
@@ -109,11 +109,11 @@ Kombiniere das Gelernte. Die Struktur ist: **Subjekt + Ergänzungen + Verb**.
 
 | Thema | Beispielsatz |
 |---|---|
-| Wohnort | *Bera **Iruñean bizi da**.* — Er/sie wohnt in Pamplona. |
-| Zusammenleben | *Bera **bikotekidearekin bizi da**.* — Er/sie wohnt mit seinem/ihrem Partner. |
-| Alter | *Bera**k hogeita hamar urte ditu**.* — Er/sie ist 30 Jahre alt. |
-| Beruf | *Bera **medikua da**.* — Er/sie ist Arzt/Ärztin. |
-| Arbeit | *Bera**k ospitalean lan egiten du**.* — Er/sie arbeitet im Krankenhaus. |
+| Wohnort | *Bera **Iruñean bizi da**.* – Er/sie wohnt in Pamplona. |
+| Zusammenleben | *Bera **bikotekidearekin bizi da**.* – Er/sie wohnt mit seinem/ihrem Partner. |
+| Alter | *Bera**k hogeita hamar urte ditu**.* – Er/sie ist 30 Jahre alt. |
+| Beruf | *Bera **medikua da**.* – Er/sie ist Arzt/Ärztin. |
+| Arbeit | *Bera**k ospitalean lan egiten du**.* – Er/sie arbeitet im Krankenhaus. |
 
 ## Lokativ `-(e)an` für den Arbeitsort
 
@@ -153,8 +153,8 @@ Die Kombination von Beruf und Ort macht die Vorstellung eines Nachbarn stimmig:
 
 Um zu beschreiben, was jemand gewöhnlich macht, wiederhole das Muster **`-ten` / `-tzen` + du**, das du schon bei den Hausarbeiten gesehen hast:
 
-- *Goizean **lana hasten du** zortzietan.* — Er/sie beginnt die Arbeit um acht.
-- *Eguerdian **etxean bazkaltzen du**.* — Mittags isst er/sie zu Hause.
-- *Arratsaldean **kirola egiten du**.* — Am Nachmittag treibt er/sie Sport.
+- *Goizean **lana hasten du** zortzietan.* – Er/sie beginnt die Arbeit um acht.
+- *Eguerdian **etxean bazkaltzen du**.* – Mittags isst er/sie zu Hause.
+- *Arratsaldean **kirola egiten du**.* – Am Nachmittag treibt er/sie Sport.
 
 > Für A1 reichen dir einzelne Sätze; du musst nicht den ganzen Tagesablauf aneinanderreihen. Wenn du drei klare Dinge über einen Nachbarn sagen kannst, stellst du ihn schon gut vor.

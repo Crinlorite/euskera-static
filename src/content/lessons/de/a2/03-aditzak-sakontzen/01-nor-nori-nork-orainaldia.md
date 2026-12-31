@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK Präsens — ich habe es ihm gegeben, ich habe es dir gesagt
+title: NOR-NORI-NORK Präsens – ich habe es ihm gegeben, ich habe es dir gesagt
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -19,7 +19,7 @@ exercises:
   - Ich habe dir das Buch gegeben
   - Er/Sie hat dir ein Buch gegeben
   answer: 2
-  explanation: '*Eman dizut* = „(ich) habe es dir gegeben“ — NOR-NORI-NORK: NOR = Buch (es), NORI = dir (-zu), NORK = ich.'
+  explanation: '*Eman dizut* = „(ich) habe es dir gegeben“ – NOR-NORI-NORK: NOR = Buch (es), NORI = dir (-zu), NORK = ich.'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: Was bedeutet „Esan diot“?
@@ -29,10 +29,10 @@ exercises:
   - Er/Sie hat es mir gesagt
   - Ich habe es euch gesagt
   answer: 0
-  explanation: '*Diot* = „(ich) es ihm/ihr“ — das -o- in der Mitte markiert die 3. Person NORI.'
+  explanation: '*Diot* = „(ich) es ihm/ihr“ – das -o- in der Mitte markiert die 3. Person NORI.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Ich habe Ainara ein Geschenk gekauft = Ainarari opari bat erosi ___ ."
+  prompt: 'Ich habe Ainara ein Geschenk gekauft (heute) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 1. Pers. mit NORI=er/sie. Und *Ainarari* trägt die NORI-Markierung: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
@@ -104,11 +104,11 @@ Tabelle mit NOR im Singular („es“). Zeilen = wem (NORI), Spalten = wer (NORK
 
 | NORI ↓ / NORK → | nik (ich) | zuk (du) | hark (er/sie) | guk (wir) | zuek (ihr) | haiek (sie Pl.) |
 |---|---|---|---|---|---|---|
-| niri (mir) | — | **didazu** | **dit** | — | **didazue** | **didate** |
-| zuri (dir) | **dizut** | — | **dizu** | **dizugu** | — | **dizute** |
+| niri (mir) | – | **didazu** | **dit** | – | **didazue** | **didate** |
+| zuri (dir) | **dizut** | – | **dizu** | **dizugu** | – | **dizute** |
 | hari (ihm/ihr) | **diot** | **diozu** | **dio** | **diogu** | **diozue** | **diote** |
-| guri (uns) | — | **diguzu** | **digu** | — | **diguzue** | **digute** |
-| zuei (euch) | **dizuet** | — | **dizue** | **dizuegu** | — | **dizuete** |
+| guri (uns) | – | **diguzu** | **digu** | – | **diguzue** | **digute** |
+| zuei (euch) | **dizuet** | – | **dizue** | **dizuegu** | – | **dizuete** |
 | haiei (ihnen) | **diet** | **diezu** | **die** | **diegu** | **diezue** | **diete** |
 
 > **Lerne nicht die ganze Tabelle** auf einmal auswendig. Konzentriere dich für A2 zuerst auf vier Felder: **dizut, diot, dit, dio**. Mit diesen vier und ihren Ableitungen (digu, dizu, didate, diote) kommst du 80 % der Zeit aus.
@@ -140,15 +140,15 @@ Wenn das Objekt im **Plural** steht („sie“), ändert sich die Form. Für A2 
 | dit | **dizkit** | es mir / sie mir |
 | digute | **dizkigute** | es uns / sie uns |
 
-> *Eman dizkizut bi liburuak.* — Ich habe dir die beiden Bücher gegeben.
+> *Eman dizkizut bi liburuak.* – Ich habe dir die beiden Bücher gegeben.
 
 ## Und natürlich hat **NORK** die Endung -k
 
 Das Subjekt von NOR-NORI-NORK ist ergativ (genau wie bei NOR-NORK):
 
-> *Lander**rek** Ainara**ri** opari bat eman **dio**.* — Lander hat Ainara ein Geschenk gegeben.
+> *Lander**rek** Ainara**ri** opari bat eman **dio**.* – Lander hat Ainara ein Geschenk gegeben.
 >
-> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* — Der Großvater hat dem Sohn eine Geschichte erzählt.
+> *Aitona**k** semea**ri** istorio bat kontatu **dio**.* – Der Großvater hat dem Sohn eine Geschichte erzählt.
 
 ## Typische NOR-NORI-NORK-Verben
 
@@ -171,7 +171,7 @@ Vergleiche die drei Arten von „geben“:
 
 | Typ | Struktur | Beispiel |
 |---|---|---|
-| NOR (ohne Objekt): nicht anwendbar auf *eman* | — | — |
+| NOR (ohne Objekt): nicht anwendbar auf *eman* | – | – |
 | NOR-NORK (einfach transitiv) | *Opari bat eman dut.* | Ich habe ein Geschenk gegeben. |
 | NOR-NORI-NORK (mit Empfänger) | *Opari bat eman diot Ainarari.* | Ich habe Ainara ein Geschenk gegeben. |
 

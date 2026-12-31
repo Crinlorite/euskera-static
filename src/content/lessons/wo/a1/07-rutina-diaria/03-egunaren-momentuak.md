@@ -57,57 +57,57 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: ci suba
-  - eu: eguerdian
-    es: ci njolloor
-  - eu: arratsaldean
-    es: ci ngoon
-  - eu: iluntzean
-    es: ci timis
-  - eu: gauean
-    es: ci guddi
-  - eu: gaur
-    es: téy
-  - eu: bihar
-    es: ëllëg
-  - eu: atzo
-    es: démb
+  - eu: "goizean"
+    es: "ci suba"
+  - eu: "eguerdian"
+    es: "ci njolloor"
+  - eu: "arratsaldean"
+    es: "ci ngoon"
+  - eu: "iluntzean"
+    es: "ci timis"
+  - eu: "gauean"
+    es: "ci guddi"
+  - eu: "gaur"
+    es: "tey"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "atzo"
+    es: "démb"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: suba si
-  - eu: eguerdia
-    es: njolloor gi
-  - eu: arratsaldea
-    es: ngoon gi
-  - eu: iluntzea
-    es: timis gi
-  - eu: gaua
-    es: guddi gi
-  - eu: goizean
-    es: ci suba
-  - eu: eguerdian
-    es: ci njolloor
-  - eu: arratsaldean
-    es: ci ngoon
-  - eu: iluntzean
-    es: ci timis
-  - eu: gauean
-    es: ci guddi
-  - eu: goizeko zortziak
-    es: juróom-ñetti waxtu ci suba
-  - eu: arratsaldeko hirurak
-    es: ñetti waxtu ci ngoon
-  - eu: gaueko hamarrak
-    es: fukki waxtu ci guddi
-  - eu: gaur
-    es: téy
-  - eu: atzo
-    es: démb
-  - eu: bihar
-    es: ëllëg
+  - eu: "goiza"
+    es: "suba si"
+  - eu: "eguerdia"
+    es: "njolloor gi"
+  - eu: "arratsaldea"
+    es: "ngoon gi"
+  - eu: "iluntzea"
+    es: "timis gi"
+  - eu: "gaua"
+    es: "guddi gi"
+  - eu: "goizean"
+    es: "ci suba"
+  - eu: "eguerdian"
+    es: "ci njolloor"
+  - eu: "arratsaldean"
+    es: "ci ngoon"
+  - eu: "iluntzean"
+    es: "ci timis"
+  - eu: "gauean"
+    es: "ci guddi"
+  - eu: "goizeko zortziak"
+    es: "juróom-ñetti waxtu ci suba"
+  - eu: "arratsaldeko hirurak"
+    es: "ñetti waxtu ci ngoon"
+  - eu: "gaueko hamarrak"
+    es: "fukki waxtu ci guddi"
+  - eu: "gaur"
+    es: "tey"
+  - eu: "atzo"
+    es: "démb"
+  - eu: "bihar"
+    es: "ëllëg"
 ---
 
 Jamonoy bés bi ci euskera dañuy dox ak ñaari sufiks (suffixe) yu mag: **`-(e)an`** ("ci") ak **`-(e)ko`** ("bu"). Li baax mooy dañuy boole ci anam bu dëppoo ak baat yépp.

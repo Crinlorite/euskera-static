@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: 一皿目
-  - eu: bigarren platera
-    es: 二皿目
-  - eu: postrea
-    es: デザート
-  - eu: edaria
-    es: 飲み物
-  - eu: eguneko menua
-    es: 日替わりメニュー
-  - eu: karta
-    es: メニュー
+  - eu: "lehen platera"
+    es: "一皿目"
+  - eu: "bigarren platera"
+    es: "二皿目"
+  - eu: "postrea"
+    es: "デザート"
+  - eu: "edaria"
+    es: "飲み物"
+  - eu: "eguneko menua"
+    es: "日替わりメニュー"
+  - eu: "karta"
+    es: "アラカルトメニュー"
 ---
 
 メニューが読めると、選択肢が広がります。ほとんどの *jatetxeak* では、一皿目、二皿目、デザートという伝統的な3部構成になっています。

@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Gero eta hotzago" maanaam mooy…'
   options:
-  - Sedd bu bari
-  - Sedd ni démb
-  - Di gën a sedd
-  - Sedd torop
+  - 'Sedd bu bare'
+  - 'Sedd ni démb'
+  - 'Di gën a sedd'
+  - 'Sedd torop'
   answer: 2
   explanation: '*Gero eta + melokaan-ago* = "di gën a X". Mooy kàddu bu konparatif bu di yokk.'
 - id: ex-a2-de3-fb1

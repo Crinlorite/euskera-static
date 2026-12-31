@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Postrea" en aragonés ye…'
   options:
-  - Bebida
-  - Aperitivo
-  - Postre
-  - Plato principal
+  - 'Bebida'
+  - 'Aperitivo'
+  - 'Postre'
+  - 'Plato prencipal'
   answer: 2
   explanation: '*Postrea* — postre. A traducción ye directa.'
 - id: ex-menu-fb1

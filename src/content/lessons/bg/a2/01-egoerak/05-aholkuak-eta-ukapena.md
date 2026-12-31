@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:
-  - eu: Ez erre
-    es: Не пуши
-  - eu: Ez edan asko
-    es: Не пий много
-  - eu: Hartu fruta
-    es: Яж плодове
-  - eu: Egin kirola
-    es: Спортувай
-  - eu: Ondo lo egin
-    es: Спи добре
-  - eu: Saiatu lasai egoten
-    es: Опитай се да си спокоен
+  - eu: "Ez erre"
+    es: "Не пуши"
+  - eu: "Ez edan asko"
+    es: "Не пий много"
+  - eu: "Hartu fruta"
+    es: "Яж плодове"
+  - eu: "Egin kirola"
+    es: "Спортувай"
+  - eu: "Ondo lo egin"
+    es: "Спи добре"
+  - eu: "Saiatu lasai egoten"
+    es: "Опитай се да запазиш спокойствие"
 ---
 
 Този урок обединява трите теми на раздела: даваме **съвети**, забрани и препоръки за здравословен живот. Ще научиш **отрицателното повелително** и няколко много продуктивни формули на ниво A2, за да изразяваш мнение за това какво е добре да се прави.

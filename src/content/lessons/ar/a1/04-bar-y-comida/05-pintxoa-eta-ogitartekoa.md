@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" تعني...'
   options:
-  - pintxo
-  - شطيرة
-  - طبق مشكّل
-  - حلوى
+  - 'pintxo'
+  - 'ساندويتش'
+  - 'طبق مشكّل'
+  - 'حلوى'
   answer: 1
   explanation: '*ogitartekoa* تأتي من *ogi* (خبز) + *arte* (بين): "ما بين الخبزين" — أي الساندويتش.'
 - id: ex-pin-mc2
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "بينتشو" }
-    - { eu: "ogitartekoa", es: "شطيرة" }
-    - { eu: "plater konbinatua", es: "طبق مشكّل" }
-    - { eu: "errazioa", es: "حصة (طبق)" }
-    - { eu: "txorizoa", es: "تشوريزو" }
-    - { eu: "txistorra", es: "تشيستورا" }
-    - { eu: "gazta", es: "جبن" }
-    - { eu: "tortilla", es: "تورتيا" }
+  - eu: "pintxoa"
+    es: "pintxo (مقبلات صغيرة)"
+  - eu: "ogitartekoa"
+    es: "ساندويتش"
+  - eu: "plater konbinatua"
+    es: "طبق مشكّل"
+  - eu: "errazioa"
+    es: "حصة (طبق)"
+  - eu: "txorizoa"
+    es: "تشوريزو"
+  - eu: "txistorra"
+    es: "تشيستورا"
+  - eu: "gazta"
+    es: "جبن"
+  - eu: "tortilla"
+    es: "تورتيا"
 ---
 
 تدور ثقافة الحانات الباسكية العظيمة حول ثلاثة أشكال رئيسية: **pintxo** (صغير، يؤكل عند المنضدة)، و**ogitarteko** (ساندويتش)، و**plater konbinatua** (طبق مشكل). معرفة كيفية طلب الأنواع المختلفة تتيح لك تناول الطعام في أي مكان.

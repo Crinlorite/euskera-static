@@ -5,7 +5,7 @@ code: 01-garraioa
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 1
-title: Garraioa — 环游世界
+title: 'Garraioa — 交通与出行'
 estimatedMinutes: 12
 covers:
 - a2-transport-vocab

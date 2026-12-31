@@ -54,50 +54,50 @@ exercises:
 - id: ex-10-02-fc
   type: flashcards
   cards:
-  - eu: lanbidea
-    es: profesión
-  - eu: ikaslea
-    es: estudiante
-  - eu: irakaslea
-    es: profesor/a
-  - eu: medikua
-    es: médicu/a
-  - eu: erizaina
-    es: enfermeru/a
-  - eu: sukaldaria
-    es: cocineru/a
-  - eu: kazetaria
-    es: periodista
-  - eu: polizia
-    es: policía
-  - eu: dendaria
-    es: dependiente/a
-  - eu: zerbitzaria
-    es: camareru/a
-  - eu: mekanikaria
-    es: mecánicu/a
-  - eu: idazlea
-    es: escritor/a
-  - eu: abokatua
-    es: abogáu/a
-  - eu: arkitektoa
-    es: arquitectu/a
-  - eu: igeltseroa
-    es: arbañil
-  - eu: nekazaria
-    es: agricultor/a
-  - eu: arrantzalea
-    es: pescador/a
-  - eu: langilea
-    es: trabayador/a
-  - eu: jubilatua
-    es: xubiláu/a
-  - eu: langabea
-    es: en paru / desemplegáu/a
-  - eu: Zer da zure lanbidea?
-    es: ¿Cuál ye la to profesión?
-  - eu: Zertan egiten duzu lan?
-    es: ¿En qué trabayes?
+  - eu: "lanbidea"
+    es: "profesión"
+  - eu: "ikaslea"
+    es: "estudiante"
+  - eu: "irakaslea"
+    es: "profesor/a"
+  - eu: "medikua"
+    es: "médicu/a"
+  - eu: "erizaina"
+    es: "enfermeru/a"
+  - eu: "sukaldaria"
+    es: "cocineru/a"
+  - eu: "kazetaria"
+    es: "periodista"
+  - eu: "polizia"
+    es: "policía"
+  - eu: "dendaria"
+    es: "dependiente/a"
+  - eu: "zerbitzaria"
+    es: "camareru/a"
+  - eu: "mekanikaria"
+    es: "mecánicu/a"
+  - eu: "idazlea"
+    es: "escritor/a"
+  - eu: "abokatua"
+    es: "abogáu/a"
+  - eu: "arkitektoa"
+    es: "arquiteutu/a"
+  - eu: "igeltseroa"
+    es: "albañil"
+  - eu: "nekazaria"
+    es: "agricultor/a"
+  - eu: "arrantzalea"
+    es: "pescador/a"
+  - eu: "langilea"
+    es: "trabayador/a"
+  - eu: "jubilatua"
+    es: "xubiláu/a"
+  - eu: "langabea"
+    es: "en paru / desemplegáu/a"
+  - eu: "Zer da zure lanbidea?"
+    es: "¿Cuál ye la to profesión?"
+  - eu: "Zertan egiten duzu lan?"
+    es: "¿En qué trabayes?"
 ---
 
 Nesta lleición **amplíense** les profesiones que yá visti na unidá de descripción personal. Equí tienes un repertoriu mayor, centráu nes qu'apaecen n'histories y conversaciones cotidianes sobre vecinos.

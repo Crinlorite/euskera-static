@@ -100,9 +100,9 @@ exercises:
     es: 'ACUM: sunt pe drum'
 ---
 
-Ultima lecție a unității — și încheierea unui ciclu enorm: cu viitorul deja în buzunar, **stăpânești cele trei timpuri**. Această lecție adaugă cireașa de pe tort (*ohi*, echivalentul basc pentru "a obișnui") și te face să plimbi aceeași idee prin trecut, prezent-obicei și viitor. Acesta este, exact, lucrul pe care o comisie de A2 vrea să-l audă.
+Ultima lecție a unității — și încheierea unui ciclu enorm: cu viitorul deja în buzunar, **stăpânești cele trei timpuri**. Această lecție adaugă cireașa de pe tort (*ohi*, echivalentul basc pentru „a obișnui”) și te face să plimbi aceeași idee prin trecut, prezent-obicei și viitor. Acesta este, exact, lucrul pe care o comisie de A2 vrea să-l audă.
 
-## "Ohi" — echivalentul basc pentru "a obișnui"
+## „Ohi” — echivalentul basc pentru „a obișnui”
 
 > **participiu + ohi + auxiliar**
 
@@ -116,9 +116,9 @@ Ultima lecție a unității — și încheierea unui ciclu enorm: cu viitorul de
 Două observații:
 
 1. **În propozițiile afirmative, poziția este fixă**: între participiu și auxiliar. *Joan ohi naiz* ✓ — niciodată *ohi joan naiz*. În cele negative vine imediat după *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (nu obișnuiesc să merg).
-2. Cu **auxiliarul la trecut** obții "obișnuiam": *joan ohi nintzen* (obișnuiam să merg). Este văr primar cu imperfectul pe care îl cunoști deja (*joaten nintzen*) — *ohi* subliniază obiceiul.
+2. Cu **auxiliarul la trecut** obții „obișnuiam”: *joan ohi nintzen* (obișnuiam să merg). Este văr primar cu imperfectul pe care îl cunoști deja (*joaten nintzen*) — *ohi* subliniază obiceiul.
 
-> **Și fără "ohi"?** Prezentul habitual (*joaten naiz*) exprimă deja un obicei. *Ohi* este o întărire elegantă, specifică textelor scrise și examenelor. Folosește-l când vrei să suni rafinat: *Igandeetan hondartzara joan ohi gara.*
+> **Și fără „ohi”?** Prezentul habitual (*joaten naiz*) exprimă deja un obicei. *Ohi* este o întărire elegantă, specifică textelor scrise și examenelor. Folosește-l când vrei să suni rafinat: *Igandeetan hondartzara joan ohi gara.*
 
 ## Adverbele care însoțesc obiceiul
 

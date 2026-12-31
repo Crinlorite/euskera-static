@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Gehiegi jan dut" signifique…'
   options:
-  - Èi manjat fòrça
-  - Èi manjat pòc
-  - Èi manjat tròp
-  - Non èi manjat
+  - 'È minjat fòrça'
+  - 'È minjat pòc'
+  - 'È minjat tròp'
+  - 'Non è minjat'
   answer: 2
   explanation: '*Gehiegi* = "tròp" (quantitat excessiva). Diferent de *asko* (fòrça).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
   prompt: '"Gero eta hotzago" signifique…'
   options:
-  - Pro fret
-  - Tan fret coma ager
-  - Cada viatge mès fret
-  - Tròp fret
+  - 'Pro heired'
+  - 'Tan heired coma ager'
+  - 'Cada viatge mès heired'
+  - 'Tròp heired'
   answer: 2
   explanation: '*Gero eta + adjectiu-ago* = "cada viatge mès X". Ei era formula deth comparatiu progressiu.'
 - id: ex-a2-de3-fb1
@@ -39,47 +39,53 @@ exercises:
   - handiegi
   - sobera handia
   - lar handia
-  explanation: 'Sufix -egi sus er adjectiu + -a finau: *handi → handiegia* = tròp gran.'
+  explanation: 'Sufixe -egi sus er adjectiu + -a finau: *handi → handiegia* = tròp gran.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: tròp
-  - eu: gutxiegi
-    es: tròp pòc / insufisent
-  - eu: handiegia
-    es: tròp gran
-  - eu: txikiegia
-    es: tròp petit
-  - eu: garestiegia
-    es: tròp car
-  - eu: beroegia
-    es: tròp caud
-  - eu: goizegi
-    es: tròp lèu
-  - eu: beranduegi
-    es: tròp tard
-  - eu: gero eta hobea
-    es: cada viatge melhor
-  - eu: gero eta okerragoa
-    es: cada viatge pièger
-  - eu: gero eta gehiago
-    es: cada viatge mès
-  - eu: gero eta gutxiago
-    es: cada viatge mens
-  - eu: pixka bat
-    es: un pòc
-  - eu: askoz
-    es: fòrça (intensifique)
+  - eu: "gehiegi"
+    es: "tròp"
+  - eu: "gutxiegi"
+    es: "tròp pòc / insufisent"
+  - eu: "handiegia"
+    es: "tròp gran"
+  - eu: "txikiegia"
+    es: "tròp petit"
+  - eu: "garestiegia"
+    es: "tròp car"
+  - eu: "beroegia"
+    es: "tròp caud"
+  - eu: "goizegi"
+    es: "tròp lèu"
+  - eu: "beranduegi"
+    es: "tròp tard"
+  - eu: "gero eta hobea"
+    es: "cada viatge milhor"
+  - eu: "gero eta okerragoa"
+    es: "cada viatge pitjor"
+  - eu: "gero eta gehiago"
+    es: "cada viatge mès"
+  - eu: "gero eta gutxiago"
+    es: "cada viatge mens"
+  - eu: "pixka bat"
+    es: "un pòc"
+  - eu: "askoz"
+    es: "fòrça (intensifique)"
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "manjar tròp" }
-    - { eu: "gutxiegi lo egin", es: "dormir tròp pòc" }
-    - { eu: "gero eta hotzago", es: "cada viatge mès fret" }
-    - { eu: "gero eta gutxiago", es: "cada còp mens" }
-    - { eu: "pixka bat berandu", es: "un pòc tard" }
-    - { eu: "askoz hobeto", es: "fòrça melhor" }
+  - eu: "gehiegi jan"
+    es: "minjar tròp"
+  - eu: "gutxiegi lo egin"
+    es: "dormir tròp pòc"
+  - eu: "gero eta hotzago"
+    es: "cada viatge mès heired"
+  - eu: "gero eta gutxiago"
+    es: "cada còp mens"
+  - eu: "pixka bat berandu"
+    es: "un pòc tard"
+  - eu: "askoz hobeto"
+    es: "fòrça milhor"
 ---
 
 Aguesta leçon complète es comparasons damb dues pèces mès:

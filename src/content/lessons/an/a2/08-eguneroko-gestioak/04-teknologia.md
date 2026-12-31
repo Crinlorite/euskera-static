@@ -5,7 +5,7 @@ code: 04-teknologia
 unit: 08-eguneroko-gestioak
 level: a2
 order: 4
-title: Teknologia — l'ordinador, o móbil y a ret
+title: 'Teknologia — l''ordinador, o móbil y o ret'
 estimatedMinutes: 12
 covers:
 - a2-tech-basics
@@ -29,7 +29,7 @@ exercises:
   - Non dago ordenagailua?
   - Bateria baduzu?
   answer: 1
-  explanation: '*Zein da wifiaren pasahitza?* = cuál ye a clau d''o wifi? A pregunta mas feita d''o sieglo XXI.'
+  explanation: '*Zein da wifiaren pasahitza?* = cuál ye a clau d''o wifi? A pregunta más feita d''o sieglo XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
   prompt: T'he ninviau un correu electronico = mezu ___ bat bidali dizut.
@@ -47,49 +47,49 @@ exercises:
 - id: ex-a2-ge4-fc
   type: flashcards
   cards:
-  - eu: ordenagailua
-    es: l'ordinador
-  - eu: mugikorra / sakelakoa
-    es: o móbil
-  - eu: pantaila
-    es: a pantalla
-  - eu: teklatua
-    es: o teclau
-  - eu: sarea
-    es: a ret
-  - eu: wifia
-    es: o wifi
-  - eu: pasahitza
-    es: a clau
-  - eu: erabiltzailea
-    es: o usuario
-  - eu: posta elektronikoa
-    es: o correu electronico
-  - eu: aplikazioa
-    es: l'aplicación
-  - eu: deskargatu
-    es: descargar
-  - eu: piztu
-    es: prender
-  - eu: itzali
-    es: amortar
-  - eu: gorde
-    es: alzar
+  - eu: "ordenagailua"
+    es: "l'ordinador"
+  - eu: "mugikorra / sakelakoa"
+    es: "o móbil"
+  - eu: "pantaila"
+    es: "a pantalla"
+  - eu: "teklatua"
+    es: "o teclau"
+  - eu: "sarea"
+    es: "o ret"
+  - eu: "wifia"
+    es: "o wifi"
+  - eu: "pasahitza"
+    es: "a clau"
+  - eu: "erabiltzailea"
+    es: "o usuario"
+  - eu: "posta elektronikoa"
+    es: "o correu electronico"
+  - eu: "aplikazioa"
+    es: "l'aplicación"
+  - eu: "deskargatu"
+    es: "descargar"
+  - eu: "piztu"
+    es: "encender"
+  - eu: "itzali"
+    es: "amortar"
+  - eu: "gorde"
+    es: "alzar"
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: prender
-  - eu: itzali
-    es: amortar
-  - eu: gorde
-    es: alzar
-  - eu: ezabatu
-    es: borrar
-  - eu: deskargatu
-    es: descargar
-  - eu: partekatu
-    es: compartir
+  - eu: "piztu"
+    es: "encender"
+  - eu: "itzali"
+    es: "amortar"
+  - eu: "gorde"
+    es: "alzar"
+  - eu: "ezabatu"
+    es: "borrar"
+  - eu: "deskargatu"
+    es: "descargar"
+  - eu: "partekatu"
+    es: "compartir"
 ---
 
 D'o paper a o píxel: a lección de **tecnolochía cutiana**. Vocabulario que fas servir cient vegadas a o día — agora en basco, que antimás presume de parolas transparents y bien construyidas (*pasahitza* = parola de paso; *sakelakoa* = "o de pocha").

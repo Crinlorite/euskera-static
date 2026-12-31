@@ -19,10 +19,10 @@ exercises:
   - чёрный кофе
   - кофе без кофеина
   answer: 2
-  explanation: '*hutsa* происходит от *huts* ("пустой", "чистый"): кофе без ничего, чёрный кофе.'
+  explanation: '*hutsa* происходит от *huts* («пустой», «чистый»): кофе без ничего, чёрный кофе.'
 - id: ex-edj-mc2
   type: multiple-choice
-  prompt: Как сказать "вода" на баскском?
+  prompt: 'Как сказать «вода» на баскском?'
   options:
   - ardo
   - ura
@@ -36,7 +36,7 @@ exercises:
   answers:
   - sagardoa
   - sagardo
-  explanation: '*sagardoa* происходит от *sagar* ("яблоко") + *ardo* ("вино"): яблочное вино.'
+  explanation: '*sagardoa* происходит от *sagar* («яблоко») + *ardo* («вино»): яблочное вино.'
 - id: ex-edj-fb2
   type: fill-in-blank
   prompt: Пиво = ___.
@@ -45,7 +45,7 @@ exercises:
   - garagardo
   - zerbeza
   - biera
-  explanation: '*garagardoa* происходит от *garagar* ("ячмень") + *ardo*: буквально "ячменное вино".'
+  explanation: '*garagardoa* происходит от *garagar* («ячмень») + *ardo*: буквально «ячменное вино».'
 - id: ex-edj-fc
   type: flashcards
   cards:

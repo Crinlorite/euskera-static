@@ -19,10 +19,10 @@ exercises:
   - Dar as gracias
   - Convidar a belún
   answer: 3
-  explanation: '*Nahi duzu…?* (¿quiers…?) + verbo ye o convite mas directo: ¿quiers cenar con yo?'
+  explanation: '*Nahi duzu…?* (¿quiers…?) + verbo ye o convite más directo: ¿quiers cenar con yo?'
 - id: ex-a2-et3-mc2
   type: multiple-choice
-  prompt: ¿Cuál d'istas respuestas ACEPTA o plan?
+  prompt: '¿Cuál d''istas respuestas ACCEPTA o plan?'
   options:
   - Ezin dut, beste plan bat daukat
   - Ondo iruditzen zait!
@@ -39,7 +39,7 @@ exercises:
   - Nora joango gara?
   - Noiz etorriko zara menditik?
   answer: 0
-  explanation: '*Zergatik ez…?* + verbo en present ye a propuesta suau clasica, como l''aragonés «por qué no…?». As atras preguntan por o pasau, o destín u a tornada.'
+  explanation: '*Zergatik ez…?* + verbo en present ye a propuesta suave clasica, como l''aragonés «por qué no…?». As atras preguntan por o pasau, o destín u a tornada.'
 - id: ex-a2-et3-fb1
   type: fill-in-blank
   prompt: ¿Quedamos a as seis? = seietan ___ gara?

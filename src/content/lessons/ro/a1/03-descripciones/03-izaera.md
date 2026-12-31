@@ -103,22 +103,22 @@ exercises:
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: vesel
-  - eu: isila
-    es: tăcut
-  - eu: berritsua
-    es: vorbăreț
-  - eu: lasaia
-    es: liniștit
-  - eu: urduria
-    es: agitat
-  - eu: langilea
-    es: harnic
-  - eu: alferra
-    es: leneș
-  - eu: jatorra
-    es: simpatic
+  - eu: "alaia"
+    es: "vesel"
+  - eu: "isila"
+    es: "tăcut"
+  - eu: "berritsua"
+    es: "vorbăreț"
+  - eu: "lasaia"
+    es: "liniștit"
+  - eu: "urduria"
+    es: "agitat"
+  - eu: "langilea"
+    es: "muncitor"
+  - eu: "alferra"
+    es: "leneș"
+  - eu: "jatorra"
+    es: "simpatic"
 ---
 
 După ce descriem cum este cineva din punct de vedere fizic, este firesc să povestim **cum este pe dinăuntru**: caracterul său, felul său de a fi. În bască, aceste adjective se construiesc tot cu **izan** + adjectiv + `-a`, la fel ca cele fizice.
@@ -142,7 +142,7 @@ Adjectivele vin aproape întotdeauna în perechi de antonime:
 | *lotsatia* | timid | — |
 | *bikaina* | excelent, grozav | — |
 
-> Multe dintre aceste adjective provin dintr-un substantiv + sufix. De exemplu, *langile* vine de la *lan* ("muncă"); *beldurti* vine de la *beldur* ("frică"). Nu trebuie să înveți logica internă la nivelul A1, dar te va ajuta să memorezi.
+> Multe dintre aceste adjective provin dintr-un substantiv + sufix. De exemplu, *langile* vine de la *lan* („muncă”); *beldurti* vine de la *beldur* („frică”). Nu trebuie să înveți logica internă la nivelul A1, dar te va ajuta să memorezi.
 
 ## Structură: la fel ca cele fizice
 
@@ -154,13 +154,13 @@ Adjectivele vin aproape întotdeauna în perechi de antonime:
 
 ## Înșiruirea mai multor adjective
 
-Un mod foarte natural de a prezenta pe cineva este să spui 3-4 trăsături la rând. Limba bască face acest lucru cu conjuncția **eta** ("și") doar înaintea ultimului adjectiv:
+Un mod foarte natural de a prezenta pe cineva este să spui 3-4 trăsături la rând. Limba bască face acest lucru cu conjuncția **eta** („și”) doar înaintea ultimului adjectiv:
 
 > *Nire arreba alaia, jatorra **eta** langilea da.*
 >
 > Sora mea este veselă, simpatică și muncitoare.
 
-## "Oso" și "nahiko" pentru a nuanța
+## „Oso” și „nahiko” pentru a nuanța
 
 - **oso** alaia → foarte vesel/ă
 - **nahiko** isila → destul de tăcut/ă

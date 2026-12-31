@@ -103,22 +103,22 @@ exercises:
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: alegre
-  - eu: isila
-    es: calado
-  - eu: berritsua
-    es: falante
-  - eu: lasaia
-    es: tranquilo
-  - eu: urduria
-    es: nervoso
-  - eu: langilea
-    es: trabalhador
-  - eu: alferra
-    es: preguiçoso
-  - eu: jatorra
-    es: simpático
+  - eu: "alaia"
+    es: "alegre"
+  - eu: "isila"
+    es: "calado"
+  - eu: "berritsua"
+    es: "tagarela"
+  - eu: "lasaia"
+    es: "tranquilo"
+  - eu: "urduria"
+    es: "nervoso"
+  - eu: "langilea"
+    es: "trabalhador"
+  - eu: "alferra"
+    es: "preguiçoso"
+  - eu: "jatorra"
+    es: "simpático"
 ---
 
 Depois de descrever como alguém é fisicamente, o natural é contar **como é por dentro**: sua personalidade, seu jeito de ser. Em basco, esses adjetivos também se constroem com **izan** + adjetivo + `-a`, igual aos físicos.

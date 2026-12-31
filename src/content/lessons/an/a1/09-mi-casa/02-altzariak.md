@@ -5,7 +5,7 @@ code: 02-altzariak
 unit: 09-mi-casa
 level: a1
 order: 2
-title: Muebles y obchetos d'a casa
+title: 'Muebles y obchectos d''a casa'
 estimatedMinutes: 12
 covers:
 - furniture
@@ -14,20 +14,20 @@ exercises:
 - id: ex-09-02-mp
   type: match-pairs
   pairs:
-  - eu: mahaia
-    es: mesa
-  - eu: aulkia
-    es: cadiera
-  - eu: ohea
-    es: cama
-  - eu: armairua
-    es: armario
-  - eu: sofa
-    es: sofá
-  - eu: telebista
-    es: televisión
-  - eu: hozkailua
-    es: nevera
+  - eu: "mahaia"
+    es: "mesa"
+  - eu: "aulkia"
+    es: "cadiera"
+  - eu: "ohea"
+    es: "leito"
+  - eu: "armairua"
+    es: "armario"
+  - eu: "sofa"
+    es: "sofá"
+  - eu: "telebista"
+    es: "televisión"
+  - eu: "hozkailua"
+    es: "nevera"
 - id: ex-09-02-mc1
   type: multiple-choice
   prompt: ¿En qué cambra ye o "hozkailua"?
@@ -60,7 +60,7 @@ exercises:
   - dauzkat nire
   - dut nire
   - daukat nire
-  explanation: '"Ditut" = "yo tiengo (bellas cosas)" — verbo "ukan" con obcheto plural.'
+  explanation: '"Ditut" = "yo tiengo (bellas cosas)" — verbo "ukan" con obchecto plural.'
 - id: ex-09-02-fc
   type: flashcards
   cards:

@@ -81,18 +81,18 @@ exercises:
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:
-  - eu: nindoan
-    es: I was going
-  - eu: nentorren
-    es: I was coming
-  - eu: nenbilen
-    es: I was walking around
-  - eu: neukan
-    es: I had
-  - eu: nekien
-    es: I knew
-  - eu: nengoen
-    es: I was (somewhere)
+  - eu: "nindoan"
+    es: "I was going"
+  - eu: "nentorren"
+    es: "I was coming"
+  - eu: "nenbilen"
+    es: "I was walking"
+  - eu: "neukan"
+    es: "I had"
+  - eu: "nekien"
+    es: "I knew"
+  - eu: "nengoen"
+    es: "I was (somewhere)"
 ---
 
 **Synthetic verbs** (*aditz trinkoak*) are the few Basque verbs that are conjugated **without an auxiliary**, in a single word. You already know their present tense forms: *noa, nator, nabil, daukat, dakit, nago*. In the past tense, they have parallel forms that are good to recognize and, for the most common ones, to master.

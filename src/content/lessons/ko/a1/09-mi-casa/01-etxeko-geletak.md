@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-01-mp
   type: match-pairs
   pairs:
-  - eu: sukaldea
-    es: 부엌
-  - eu: logela
-    es: 침실
-  - eu: komuna
-    es: 욕실
-  - eu: egongela
-    es: 거실
-  - eu: sarrera
-    es: 현관
-  - eu: korridorea
-    es: 복도
+  - eu: "sukaldea"
+    es: "부엌"
+  - eu: "logela"
+    es: "침실"
+  - eu: "komuna"
+    es: "화장실"
+  - eu: "egongela"
+    es: "거실"
+  - eu: "sarrera"
+    es: "현관"
+  - eu: "korridorea"
+    es: "복도"
 - id: ex-09-01-mc1
   type: multiple-choice
   prompt: 샤워하고 싶어요. 어느 방으로 가나요?

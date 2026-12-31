@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (przyjść) jest nieprzechodni: łączy się z *izan*. „Ona” → *da*. Bez -k w podmiocie. Wynik: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Obudziłem/am się późno = Berandu esnatu ___.
+  prompt: 'Obudziłem/am się późno (dzisiaj) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (budzić się) jest nieprzechodni: łączy się z izan; „ja” → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Poszli do kina = Zinera joan ___.
+  prompt: 'Poszli do kina (dzisiaj) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" łączy się z izan; „oni” → *dira*. Wynik: *haiek zinera joan dira*.'

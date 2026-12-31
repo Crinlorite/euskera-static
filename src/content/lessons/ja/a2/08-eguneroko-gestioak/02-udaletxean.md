@@ -58,7 +58,7 @@ exercises:
   answers:
   - ditut
   - dut
-  explanation: '複数形 (agiriak = 複数の書類) → NOR-NORK の複数形: behar **ditut**。残念ながら、書類手続きはいつも複数形ですね。'
+  explanation: '複数形 (agiriak = 複数の書類) → NOR-NORK の複数形：behar **ditut**。残念ながら、書類手続きはいつも複数形ですね。'
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:

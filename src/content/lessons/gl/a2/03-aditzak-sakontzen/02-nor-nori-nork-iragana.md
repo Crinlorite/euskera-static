@@ -15,15 +15,15 @@ exercises:
   type: multiple-choice
   prompt: '"Eman zion liburua" significa…'
   options:
-  - Dálle o libro
-  - Tenlle dado o libro
-  - Deulle o libro
-  - Deuche o libro
+  - 'Dálle o libro'
+  - 'Hoxe deulle o libro'
+  - 'Deulle o libro'
+  - 'Deuche o libro'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK pasado: "el/ela llo (a el/ela)". Pasado completo: "deulle".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: Como se di "Díxencho"?
+  prompt: 'Como se di "Díxencho" (onte)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "eu cho (pasado)". *Esan nizun* = "díxencho".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Deume un libro = Liburu bat eman ___ .
+  prompt: 'Deume un libro (onte) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "el/ela mo (pasado)".'
@@ -65,18 +65,18 @@ exercises:
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
-  - eu: eman zidan
-    es: deume
-  - eu: eman nizun
-    es: dinche
-  - eu: eman zion
-    es: deulle
-  - eu: eman nion
-    es: deille
-  - eu: eman ziguten
-    es: déronnos
-  - eu: eman nizkion
-    es: dinlle (os)
+  - eu: "eman zidan"
+    es: "deume"
+  - eu: "eman nizun"
+    es: "deiche"
+  - eu: "eman zion"
+    es: "deulle"
+  - eu: "eman nion"
+    es: "deille"
+  - eu: "eman ziguten"
+    es: "déronnos"
+  - eu: "eman nizkion"
+    es: "deille (os)"
 ---
 
 O pasado NOR-NORI-NORK segue a mesma lóxica que o presente, pero con marcas de **pasado** (as terminacións en -**n** e a inicial cambia).

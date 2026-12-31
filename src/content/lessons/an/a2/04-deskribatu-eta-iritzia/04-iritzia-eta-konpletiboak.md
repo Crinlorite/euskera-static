@@ -66,18 +66,18 @@ exercises:
 - id: ex-a2-de4-mp
   type: match-pairs
   pairs:
-  - eu: Uste dut etorriko dela
-    es: Creigo que vendrá
-  - eu: Badakit nahi duzula
-    es: Sé que quiers
-  - eu: Ez dut uste ona denik
-    es: No creigo que sía bueno
-  - eu: Etorri delako
-    es: Porque ha veniu
-  - eu: Egia delako
-    es: Porque ye verdat
-  - eu: Argi dago zaila dela
-    es: Ye claro que ye dificil
+  - eu: "Uste dut etorriko dela"
+    es: "Creigo que vendrá"
+  - eu: "Badakit nahi duzula"
+    es: "Sé que quiers"
+  - eu: "Ez dut uste ona denik"
+    es: "No creigo que sía bueno"
+  - eu: "Etorri delako"
+    es: "Porque ha veniu"
+  - eu: "Egia delako"
+    es: "Porque ye verdat"
+  - eu: "Argi dago zaila dela"
+    es: "Ye claro que ye difícil"
 ---
 
 Pa A2 expresar opinión ye una d'as **competencias clau**. Ista lección te da:

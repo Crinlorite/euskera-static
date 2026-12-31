@@ -39,7 +39,7 @@ exercises:
   - Etxetik atera aurretik, itzali argiak
   - Argiak itzali eta gero atera zinen
   answer: 2
-  explanation: '*Atera aurretik* = antis de salir. A primera diz "dimpués", y as atras cambian o tiempo u o sentiu.'
+  explanation: '*Atera aurretik* = antis de salir. A primera diz "dimpués", y as atras cambean o tiempo u o sentiu.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
   prompt: Cuan pleve, leigo en casa = euria egiten ___, etxean irakurtzen dut.

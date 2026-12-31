@@ -5,7 +5,7 @@ code: 04-teknologia
 unit: 08-eguneroko-gestioak
 level: a2
 order: 4
-title: Teknologia — er ordinator, eth mobil e eth hilat
+title: 'Teknologia — er ordenador, eth mobil e eth hilat'
 estimatedMinutes: 12
 covers:
 - a2-tech-basics
@@ -32,64 +32,64 @@ exercises:
   explanation: '*Zein da wifiaren pasahitza?* = quin ei eth mot de pas deth wifi? Era qüestion mès hèta deth sègle XXI.'
 - id: ex-a2-ge4-fb1
   type: fill-in-blank
-  prompt: T'è trametut un corrèu electronic = mezu ___ bat bidali dizut.
+  prompt: 'T''è enviat un corrèu electronic = mezu ___ bat bidali dizut.'
   answers:
   - elektroniko
-  explanation: '*Posta / mezu elektronikoa* = eth corrèu electronic (tanben sentiràs a díder *emaila*, segur).'
+  explanation: '*Posta / mezu elektronikoa* = eth corrèu electronic (tanben senteràs a díder *emaila*, segur).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
-  prompt: Cau telecargar era aplicacion = aplikazioa ___ behar da.
+  prompt: 'Cau descargar era aplicacion = aplikazioa ___ behar da.'
   answers:
   - deskargatu
   - jaitsi
   - jautsi
-  explanation: '*Deskargatu* (o *jaitsi*, "baishar") = telecargar. S''utilizen es dues.'
+  explanation: '*Deskargatu* (o *jaitsi*, "baishar") = descargar. S''utilizen es dues.'
 - id: ex-a2-ge4-fc
   type: flashcards
   cards:
-  - eu: ordenagailua
-    es: er ordinator
-  - eu: mugikorra / sakelakoa
-    es: eth mobil
-  - eu: pantaila
-    es: er ecran
-  - eu: teklatua
-    es: eth clavièr
-  - eu: sarea
-    es: eth hilat
-  - eu: wifia
-    es: eth wifi
-  - eu: pasahitza
-    es: eth mot de pas
-  - eu: erabiltzailea
-    es: er usatgèr
-  - eu: posta elektronikoa
-    es: eth corrèu electronic
-  - eu: aplikazioa
-    es: era aplicacion
-  - eu: deskargatu
-    es: telecargar
-  - eu: piztu
-    es: alugar
-  - eu: itzali
-    es: atudar
-  - eu: gorde
-    es: sauvar
+  - eu: "ordenagailua"
+    es: "er ordenador"
+  - eu: "mugikorra / sakelakoa"
+    es: "eth mobil"
+  - eu: "pantaila"
+    es: "era pantalha"
+  - eu: "teklatua"
+    es: "eth teclat"
+  - eu: "sarea"
+    es: "eth hilat"
+  - eu: "wifia"
+    es: "eth wifi"
+  - eu: "pasahitza"
+    es: "eth mot de pas"
+  - eu: "erabiltzailea"
+    es: "er usatgèr"
+  - eu: "posta elektronikoa"
+    es: "eth corrèu electronic"
+  - eu: "aplikazioa"
+    es: "era aplicacion"
+  - eu: "deskargatu"
+    es: "descargar"
+  - eu: "piztu"
+    es: "alugar"
+  - eu: "itzali"
+    es: "amortar"
+  - eu: "gorde"
+    es: "sauvar"
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: alugar
-  - eu: itzali
-    es: atudar
-  - eu: gorde
-    es: sauvar
-  - eu: ezabatu
-    es: esfaçar
-  - eu: deskargatu
-    es: telecargar
-  - eu: partekatu
-    es: partejar
+  - eu: "piztu"
+    es: "alugar"
+  - eu: "itzali"
+    es: "amortar"
+  - eu: "gorde"
+    es: "sauvar"
+  - eu: "ezabatu"
+    es: "esfaçar"
+  - eu: "deskargatu"
+    es: "descargar"
+  - eu: "partekatu"
+    es: "partejar"
 ---
 
 Deth papèr ath pixèl: era leçon de **tecnologia quotidiana**. Vocabulari que hès servir cent còps ath dia — ara en basc, que, ath delà, a paraules transparentes e ben bastides (*pasahitza* = paraula de pas; *sakelakoa* = "eth de pòcha").

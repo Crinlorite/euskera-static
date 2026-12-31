@@ -5,7 +5,7 @@ code: 03-aurrean-atzean
 unit: 05-mi-pueblo
 level: a1
 order: 3
-title: Posicions espaciaus (davant, darrèr, ath costat…)
+title: 'Posicions espaciaus (deuant, darrèr, ath costat…)'
 estimatedMinutes: 12
 covers:
 - spatial-positions
@@ -15,22 +15,22 @@ exercises:
 - id: ex-aatz-mp
   type: match-pairs
   pairs:
-  - eu: aurrean
-    es: dauant
-  - eu: atzean
-    es: darrèr
-  - eu: ondoan
-    es: ath costat
-  - eu: gainean
-    es: dessús
-  - eu: azpian
-    es: dejós
-  - eu: artean
-    es: entre
-  - eu: ezkerrean
-    es: ara quèrra
-  - eu: eskuinean
-    es: ara dreta
+  - eu: "aurrean"
+    es: "deuant"
+  - eu: "atzean"
+    es: "darrèr"
+  - eu: "ondoan"
+    es: "ath costat"
+  - eu: "gainean"
+    es: "dessús"
+  - eu: "azpian"
+    es: "dejós"
+  - eu: "artean"
+    es: "entre"
+  - eu: "ezkerrean"
+    es: "ara quèrra"
+  - eu: "eskuinean"
+    es: "ara dreta"
 - id: ex-aatz-mc1
   type: multiple-choice
   prompt: '"Eth gat ei dejós dera taula" — eth mot corrècte ei:'
@@ -43,14 +43,14 @@ exercises:
   explanation: '"Azpian" = dejós. "Gainean" = dessús.'
 - id: ex-aatz-mc2
   type: multiple-choice
-  prompt: Com se ditz "davant dera glèisa"?
+  prompt: 'Com se ditz "deuant dera glèisa"?'
   options:
   - elizaren aurrean
   - elizan aurrean
   - elizara aurrean
   - elizako aurrean
   answer: 0
-  explanation: 'Era formula ei "X-(r)en + posicion": elizaren aurrean (dera glèisa + davant).'
+  explanation: 'Era formula ei "X-(r)en + posicion": elizaren aurrean (dera glèisa + deuant).'
 - id: ex-aatz-fb1
   type: fill-in-blank
   prompt: Mahaiaren ___ daude liburuak (es libres son dessús dera taula).
@@ -62,43 +62,43 @@ exercises:
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifiquen, respectivament:'
   options:
-  - alià, aquí, ací
-  - ací, aquí, alià
-  - aquí, ací, alià
-  - ací, alià, aquí
+  - 'aquiu delà, aquí, ací'
+  - 'ací, aquí, aquiu delà'
+  - 'aquí, ací, aquiu delà'
+  - 'ací, aquiu delà, aquí'
   answer: 1
-  explanation: 'Es tres distàncies deth basc: HEMEN (près de jo, "ací"), HOR (près de qui escote, "aquí"), HAN (luenh des dus, "alià").'
+  explanation: 'Es tres distàncies deth basc: HEMEN (apròp de jo, "ací"), HOR (apròp de qui escote, "aquí"), HAN (luenh des dus, "aquiu delà").'
 - id: ex-aatz-fc
   type: flashcards
   cards:
-  - eu: aurrean
-    es: davant
-  - eu: atzean
-    es: darrèr
-  - eu: ondoan
-    es: ath costat
-  - eu: gainean
-    es: dessús
-  - eu: azpian
-    es: dejós
-  - eu: artean
-    es: entre
-  - eu: ezkerrean
-    es: ara quèrra
-  - eu: eskuinean
-    es: ara dreta
-  - eu: barruan
-    es: laguens
-  - eu: kanpoan
-    es: dehòra
-  - eu: erdian
-    es: en miei
-  - eu: hemen
-    es: ací
-  - eu: hor
-    es: aquí
-  - eu: han
-    es: alià
+  - eu: "aurrean"
+    es: "deuant"
+  - eu: "atzean"
+    es: "darrèr"
+  - eu: "ondoan"
+    es: "ath costat"
+  - eu: "gainean"
+    es: "dessús"
+  - eu: "azpian"
+    es: "dejós"
+  - eu: "artean"
+    es: "entre"
+  - eu: "ezkerrean"
+    es: "ara quèrra"
+  - eu: "eskuinean"
+    es: "ara dreta"
+  - eu: "barruan"
+    es: "laguens"
+  - eu: "kanpoan"
+    es: "dehòra"
+  - eu: "erdian"
+    es: "en miei"
+  - eu: "hemen"
+    es: "ací"
+  - eu: "hor"
+    es: "aquí"
+  - eu: "han"
+    es: "aquiu delà"
 ---
 
 Un còp sabes díder "ei en X", eth següent pas ei díder **a on exactament**: dessús, dejós, ath costat, darrèr… En basc aguestes posicions se bastissen tostemp damb eth patron **lòc de referéncia + posicion**.

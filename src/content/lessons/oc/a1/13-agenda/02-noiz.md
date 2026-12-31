@@ -43,7 +43,7 @@ exercises:
   explanation: '*Datorren* — "eth/era que ven" (literaument: "que ven"). *Datorren astean* ei era forma estandard.'
 - id: ex-noiz-fb2
   type: fill-in-blank
-  prompt: '"Quan vens?" = ___ zatoz?'
+  prompt: '"Quan vies?" = ___ zatoz?'
   answers:
   - Noiz
   - noiz
@@ -51,47 +51,47 @@ exercises:
 - id: ex-noiz-fc
   type: flashcards
   cards:
-  - eu: atzo
-    es: ager
-  - eu: gaur
-    es: aué
-  - eu: bihar
-    es: deman
-  - eu: etzi
-    es: deman passat
-  - eu: datorren astean
-    es: era setmana que ven
-  - eu: datorren astelehenean
-    es: eth deluns que ven
-  - eu: datorren urtean
-    es: er an que ven
-  - eu: asteburuan
-    es: era fin de setmana
-  - eu: aste honetan
-    es: aguesta setmana
-  - eu: orain
-    es: ara
-  - eu: gero
-    es: dempús, après
-  - eu: lehen
-    es: abans
-  - eu: noiz?
-    es: quan?
+  - eu: "atzo"
+    es: "ager"
+  - eu: "gaur"
+    es: "aué"
+  - eu: "bihar"
+    es: "deman"
+  - eu: "etzi"
+    es: "deman passat"
+  - eu: "datorren astean"
+    es: "era setmana que ven"
+  - eu: "datorren astelehenean"
+    es: "eth deluns que ven"
+  - eu: "datorren urtean"
+    es: "er an que ven"
+  - eu: "asteburuan"
+    es: "eth cap de setmana"
+  - eu: "aste honetan"
+    es: "aguesta setmana"
+  - eu: "orain"
+    es: "ara"
+  - eu: "gero"
+    es: "dempús, après"
+  - eu: "lehen"
+    es: "abans"
+  - eu: "noiz?"
+    es: "quan?"
 - id: ex-noiz-mp
   type: match-pairs
   pairs:
-  - eu: atzo
-    es: ager
-  - eu: gaur
-    es: aué
-  - eu: bihar
-    es: deman
-  - eu: etzi
-    es: depús deman
-  - eu: datorren astean
-    es: era setmana que ven
-  - eu: datorren urtean
-    es: er an que ven
+  - eu: "atzo"
+    es: "ager"
+  - eu: "gaur"
+    es: "aué"
+  - eu: "bihar"
+    es: "deman"
+  - eu: "etzi"
+    es: "deman passat"
+  - eu: "datorren astean"
+    es: "era setmana que ven"
+  - eu: "datorren urtean"
+    es: "er an que ven"
 ---
 
 Tà parlar de plans cau dominar es marcaires temporaus. Ací as es der ais passat-present-futur e es mès emplegadi entath futur pròplèu.

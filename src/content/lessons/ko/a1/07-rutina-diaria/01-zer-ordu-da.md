@@ -30,7 +30,7 @@ exercises:
   - Bat da
   - Hamabiak dira
   answer: 1
-  explanation: 1시는 특별해요. 단수형으로, 정관사 "-a"를 붙여 "ordu bata da"라고 말합니다.
+  explanation: '1시는 특별합니다. 단수형으로, 정관사 "-a"를 붙여 "ordu bata da"라고 말합니다.'
 - id: ex-01-zod-mc3
   type: multiple-choice
   prompt: 정각 5시입니다. 어떻게 말할까요?
@@ -40,7 +40,7 @@ exercises:
   - Bostak dira
   - Bost dira
   answer: 2
-  explanation: '2시부터 바스크어의 시간은 복수형으로 표현해요: "bostak dira" (직역: "5시들이다").'
+  explanation: '2시부터 바스크어의 시간은 복수형으로 표현합니다: "bostak dira" (직역: "5시들이다").'
 - id: ex-01-zod-fb1
   type: fill-in-blank
   prompt: 8시입니다 = Zortziak ___.

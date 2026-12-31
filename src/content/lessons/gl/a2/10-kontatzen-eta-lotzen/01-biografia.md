@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: Biografía — contar unha vida
+title: 'Biografia — contar unha vida'
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -38,7 +38,7 @@ exercises:
   explanation: 'Eles dous, NOR plural en pasado: **ziren**. *Ezkondu* = casar.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Estudou medicina en Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Estudou medicina en Bilbao (hai anos) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (plural) + el/ela en pasado → NOR-NORK plural: egin **zituen**.'

@@ -5,7 +5,7 @@ code: 01-jantziak-eta-etxebizitza
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 1
-title: Jantziak eta etxebizitza — Kleidung und Wohnen erweitert
+title: Jantziak eta etxebizitza – Kleidung und Wohnen erweitert
 estimatedMinutes: 13
 covers:
 - a2-clothes-extended
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-bz1-mc1
   type: multiple-choice
-  prompt: '"Etxebizitza alokairuan dago" bedeutet…'
+  prompt: '„Etxebizitza alokairuan dago“ bedeutet…'
   options:
   - Die Wohnung steht leer
   - Die Wohnung wird vermietet
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Alokairua* = Miete. *Alokairuan dago* = wird vermietet.'
 - id: ex-a2-bz1-mc2
   type: multiple-choice
-  prompt: Was bedeutet "neurri txikiagoa daukat"?
+  prompt: 'Was bedeutet „neurri txikiagoa daukat“?'
   options:
   - Ich habe eine größere Größe
   - Ich habe eine kleinere Größe

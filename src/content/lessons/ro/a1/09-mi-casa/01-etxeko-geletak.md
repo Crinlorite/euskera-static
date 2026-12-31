@@ -89,7 +89,7 @@ exercises:
     es: Unde este bucătăria?
 ---
 
-Începem cu elementul de bază al oricărei locuințe: **încăperile**. Cuvântul general pentru "cameră / încăpere" este **gela**, iar majoritatea numelor de încăperi se construiesc combinând o rădăcină cu `-gela`.
+Începem cu elementul de bază al oricărei locuințe: **încăperile**. Cuvântul general pentru „cameră / încăpere” este **gela**, iar majoritatea numelor de încăperi se construiesc combinând o rădăcină cu `-gela`.
 
 ## Vocabular de bază
 
@@ -111,11 +111,11 @@ exercises:
 
 Limba bască este foarte transparentă cu aceste cuvinte. Dacă te uiți cum sunt compuse, le reții mai bine:
 
-- **logela** → *lo* (somn) + *gela* (cameră) = "camera somnului" → dormitor
-- **egongela** → *egon* (a sta) + *gela* = "camera de stat" → sufragerie
-- **sukaldea** → *su* (foc) + *aldea* (zonă) = "zona focului" → bucătărie
+- **logela** → *lo* (somn) + *gela* (cameră) = „camera somnului” → dormitor
+- **egongela** → *egon* (a sta) + *gela* = „camera de stat” → sufragerie
+- **sukaldea** → *su* (foc) + *aldea* (zonă) = „zona focului” → bucătărie
 
-> **Komuna** și **bainugela** sunt sinonime: *komuna* este cuvântul de zi cu zi, în timp ce *bainugela* (literal "camera de baie") este puțin mai formal.
+> **Komuna** și **bainugela** sunt sinonime: *komuna* este cuvântul de zi cu zi, în timp ce *bainugela* (literal „camera de baie”) este puțin mai formal.
 
 ## Clădire: etaj și lift
 

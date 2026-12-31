@@ -44,7 +44,7 @@ exercises:
   - telefonoz deituko
   - dei egingo
   - hots egingo
-  explanation: '*Deitu* + -ko = deituko. NOR-NORI-NORKに注意してください: deituko **dizut** (「君に」電話する)。'
+  explanation: '*Deitu* + -ko = deituko. NOR-NORI-NORKに注意してください：deituko **dizut** (「あなたに」電話する)。'
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
@@ -79,18 +79,18 @@ exercises:
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:
-  - eu: Bai, esan?
-    es: もしもし？
-  - eu: Nor da?
-    es: どなたですか？
-  - eu: Ane dago?
-    es: Aneはいますか？
-  - eu: Une batez, orain jarriko da
-    es: 少々お待ちください、今代わります
-  - eu: Mezu bat utziko diot
-    es: メッセージを残します
-  - eu: Gero deituko dizut
-    es: 後でかけ直します
+  - eu: "Bai, esan?"
+    es: "もしもし？"
+  - eu: "Nor da?"
+    es: "どなたですか？"
+  - eu: "Ane dago?"
+    es: "アネはいますか？"
+  - eu: "Une batez, orain jarriko da"
+    es: "少々お待ちください、今代わります"
+  - eu: "Mezu bat utziko diot"
+    es: "メッセージを残します"
+  - eu: "Gero deituko dizut"
+    es: "後でかけ直します"
 ---
 
 他の言語で電話で話すのは緊張しますよね — 顔が見えず、ジェスチャーもありませんから。だからこそ、このレッスンは**決まり文句のオンパレード**です。フォーマルな電話からWhatsAppの音声メッセージまで、いつでも使える定番フレーズを学びましょう。

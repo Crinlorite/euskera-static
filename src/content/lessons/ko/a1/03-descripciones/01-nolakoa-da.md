@@ -46,55 +46,55 @@ exercises:
 - id: ex-nlk-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: 어때? (너)
-  - eu: Nolakoa da?
-    es: 어때? (그/그녀)
-  - eu: altua
-    es: 키가 큰
-  - eu: baxua
-    es: 키가 작은
-  - eu: handia
-    es: 큰
-  - eu: txikia
-    es: 작은
-  - eu: lodia
-    es: 뚱뚱한
-  - eu: argala
-    es: 마른
-  - eu: gaztea
-    es: 젊은
-  - eu: heldua
-    es: 성인 (나이가 많은)
-  - eu: zaharra
-    es: 늙은
-  - eu: polita
-    es: 예쁜/잘생긴
-  - eu: itsusia
-    es: 못생긴
-  - eu: ederra
-    es: 아름다운
-  - eu: dotorea
-    es: 우아한
+  - eu: "Nolakoa zara?"
+    es: "어떤 사람이야? (너)"
+  - eu: "Nolakoa da?"
+    es: "어떤 사람이야? (그/그녀)"
+  - eu: "altua"
+    es: "키가 큰"
+  - eu: "baxua"
+    es: "키가 작은"
+  - eu: "handia"
+    es: "큰"
+  - eu: "txikia"
+    es: "작은"
+  - eu: "lodia"
+    es: "뚱뚱한"
+  - eu: "argala"
+    es: "마른"
+  - eu: "gaztea"
+    es: "젊은"
+  - eu: "heldua"
+    es: "성인 (나이가 많은)"
+  - eu: "zaharra"
+    es: "늙은"
+  - eu: "polita"
+    es: "예쁜/잘생긴"
+  - eu: "itsusia"
+    es: "못생긴"
+  - eu: "ederra"
+    es: "아름다운"
+  - eu: "dotorea"
+    es: "우아한"
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
-  - eu: altua
-    es: 키가 크다
-  - eu: baxua
-    es: 키가 작다
-  - eu: handia
-    es: 크다
-  - eu: txikia
-    es: 작다
-  - eu: lodia
-    es: 뚱뚱하다
-  - eu: argala
-    es: 날씬하다
-  - eu: polita
-    es: 예쁘다
-  - eu: itsusia
-    es: 못생겼다
+  - eu: "altua"
+    es: "키가 큰"
+  - eu: "baxua"
+    es: "키가 작은"
+  - eu: "handia"
+    es: "큰"
+  - eu: "txikia"
+    es: "작은"
+  - eu: "lodia"
+    es: "뚱뚱한"
+  - eu: "argala"
+    es: "마른"
+  - eu: "polita"
+    es: "예쁜"
+  - eu: "itsusia"
+    es: "못생긴"
 ---
 
 사람이나 사물의 **변치 않는** 특징(신체적, 일반적)을 묘사하고 싶을 때, 바스크어에서는 **Nolakoa da?**('어떤 사람/것이야?')라는 질문을 사용하고 **izan** 동사와 끝에 `-a`가 붙는 형용사로 대답합니다.

@@ -25,7 +25,7 @@ exercises:
     es: 侄子/侄女
 - id: ex-fe-mc1
   type: multiple-choice
-  prompt: '"Lehengusu" 是...'
+  prompt: '"Lehengusu" 是……'
   options:
   - 堂兄弟/表兄弟
   - 兄弟

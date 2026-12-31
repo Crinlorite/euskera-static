@@ -5,7 +5,7 @@ code: 01-nor-nori-nork-orainaldia
 unit: 03-aditzak-sakontzen
 level: a2
 order: 1
-title: NOR-NORI-NORK 現在形 — 彼にあげた、君に言った
+title: 'NOR-NORI-NORK 現在形 — 彼にあげた、あなたに言った'
 estimatedMinutes: 14
 covers:
 - a2-nor-nori-nork
@@ -14,73 +14,73 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua eman dizut" の意味は…'
   options:
-  - 君に本を何冊もあげた
+  - あなたに本を何冊もあげた
   - 彼/彼女に本を1冊あげた
-  - 君にその本をあげた
-  - 彼/彼女が君に本を1冊あげた
+  - あなたにその本をあげた
+  - 彼/彼女があなたに本を1冊あげた
   answer: 2
-  explanation: '*Eman dizut* = 「（私が）君にそれをあげた」 — NOR-NORI-NORK: NOR = 本 (それ), NORI = 君に (-zu), NORK = 私。'
+  explanation: '*Eman dizut* = 「（私が）あなたにそれをあげた」 — NOR-NORI-NORK: NOR = 本 (それ), NORI = あなたに (-zu), NORK = 私。'
 - id: ex-a2-ad1-mc2
   type: multiple-choice
   prompt: '"Esan diot" の意味は？'
   options:
-  - 彼/彼女に言った
-  - 君に言った
-  - 彼/彼女が私に言った
-  - 君たちに言った
+  - '彼/彼女に言った'
+  - 'あなたに言った'
+  - '彼/彼女が私に言った'
+  - 'あなたたちに言った'
   answer: 0
   explanation: '*Diot* = 「（私が）彼/彼女にそれを」 — 中央の-o-はNORIの3人称を示します。'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "「アイナラにプレゼントを買ってあげた」 = Ainarari opari bat erosi ___ ."
+  prompt: '「アイナラにプレゼントを買ってあげた」（今日） = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NORIが彼/彼女の場合のNOR-NORI-NORK 1人称単数形。そして *Ainarari* の NORI の印は *Ainara* + *-ri* です。"
 - id: ex-a2-ad1-fc
   type: flashcards
   cards:
-  - eu: dit
-    es: 彼/彼女が私にそれを
-  - eu: dizut
-    es: 私が君にそれを
-  - eu: diozu
-    es: 君が彼/彼女にそれを
-  - eu: diot
-    es: 私が彼/彼女にそれを
-  - eu: dio
-    es: 彼/彼女が彼/彼女にそれを
-  - eu: digute
-    es: 彼らが私たちにそれを
-  - eu: dizugu
-    es: 私たちが君にそれを
-  - eu: diote
-    es: 彼らが彼/彼女にそれを
-  - eu: eman
-    es: 与える
-  - eu: esan
-    es: 言う
-  - eu: erakutsi
-    es: 教える / 見せる
-  - eu: oparitu
-    es: プレゼントする
-  - eu: erosi
-    es: 買う
-  - eu: ekarri
-    es: 持ってくる
+  - eu: "dit"
+    es: "彼/彼女が私にそれを"
+  - eu: "dizut"
+    es: "私があなたにそれを"
+  - eu: "diozu"
+    es: "あなたが彼/彼女にそれを"
+  - eu: "diot"
+    es: "私が彼/彼女にそれを"
+  - eu: "dio"
+    es: "彼/彼女が彼/彼女にそれを"
+  - eu: "digute"
+    es: "彼らが私たちにそれを"
+  - eu: "dizugu"
+    es: "私たちがあなたにそれを"
+  - eu: "diote"
+    es: "彼らが彼/彼女にそれを"
+  - eu: "eman"
+    es: "与える"
+  - eu: "esan"
+    es: "言う"
+  - eu: "erakutsi"
+    es: "教える / 見せる"
+  - eu: "oparitu"
+    es: "プレゼントする"
+  - eu: "erosi"
+    es: "買う"
+  - eu: "ekarri"
+    es: "持ってくる"
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:
-  - eu: eman dizut
-    es: 君にそれをあげた
-  - eu: eman diot
-    es: 彼/彼女にそれをあげた
-  - eu: eman digute
-    es: 彼らが私たちにそれをくれた
-  - eu: esan dizut
-    es: 君にそれを言った
-  - eu: esan diot
-    es: 彼/彼女にそれを言った
-  - eu: erakutsi dit
-    es: 彼/彼女が私にそれを教えてくれた
+  - eu: "eman dizut"
+    es: "あなたにそれをあげた"
+  - eu: "eman diot"
+    es: "彼/彼女にそれをあげた"
+  - eu: "eman digute"
+    es: "彼らが私たちにそれをくれた"
+  - eu: "esan dizut"
+    es: "あなたにそれを言った"
+  - eu: "esan diot"
+    es: "彼/彼女にそれを言った"
+  - eu: "erakutsi dit"
+    es: "彼/彼女が私にそれを教えてくれた"
 ---
 
 **NOR-NORI-NORK**は**3つの項**を持つ動詞です。誰か(NORK)が、**誰かに**(NORI)、何か(NOR)をします。日本語の「（あなたに）それをあげる」「（彼に）それを言った」「（私に）それを見せた」のような文に相当します。

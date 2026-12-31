@@ -34,7 +34,7 @@ exercises:
   explanation: В *Pintxo bat* слово *pintxoa* теряет окончание `-a` при использовании с *bat*; описание (*tortilla*) ставится в начале.
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"Комбинированное блюдо" на баскском = ___ ___.'
+  prompt: '«Комбинированное блюдо» на баскском = ___ ___.'
   answers:
   - plater konbinatua
   - plater konbinatu

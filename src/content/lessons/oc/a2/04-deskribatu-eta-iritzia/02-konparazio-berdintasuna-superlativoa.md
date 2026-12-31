@@ -23,17 +23,17 @@ exercises:
   explanation: '*Bezain* = "tan... coma" en comparatiu d''egalitat. *Zu bezain altua* = tan naut coma tu.'
 - id: ex-a2-de2-mc2
   type: multiple-choice
-  prompt: "Com se ditz \"eth melhor\"?"
+  prompt: 'Com se ditz "eth milhor"?'
   options:
     - "hobea"
     - "hobeagoa"
     - "onena"
     - "oso ona"
   answer: 2
-  explanation: "*Onena* (o *hoberena*) = \"eth/era melhor\". *Onena* ei regular (*on* + *-ena*); *hoberena* se forme sus *hobe*."
+  explanation: '*Onena* (o *hoberena*) = "eth/era milhor". *Onena* ei regular (*on* + *-ena*); *hoberena* se forme sus *hobe*.'
 - id: ex-a2-de2-fb1
   type: fill-in-blank
-  prompt: Ei eth filme mès polit = Filmik ___ da.
+  prompt: 'Ei eth film mès polit = Filmik ___ da.'
   answers:
   - politena
   - ederrena
@@ -41,47 +41,47 @@ exercises:
 - id: ex-a2-de2-fc
   type: flashcards
   cards:
-  - eu: bezain
-    es: tan... coma
-  - eu: adina
-    es: tant coma (quantitat)
-  - eu: beste
-    es: tant coma
-  - eu: zu bezain
-    es: tan... coma tu
-  - eu: zuk adina
-    es: tant coma tu
-  - eu: politena
-    es: eth/era mès polit/a
-  - eu: handiena
-    es: eth/era mès gran/a
-  - eu: txikiena
-    es: eth/era mès petit/a
-  - eu: onena
-    es: eth/era melhor
-  - eu: okerrena
-    es: eth/era pièger
-  - eu: azkarrena
-    es: eth/era mès rapid/a
-  - eu: gehien
-    es: çò que mès
-  - eu: gutxien
-    es: çò que mens
+  - eu: "bezain"
+    es: "tan... coma"
+  - eu: "adina"
+    es: "tant coma (quantitat)"
+  - eu: "beste"
+    es: "tant coma"
+  - eu: "zu bezain"
+    es: "tan... coma tu"
+  - eu: "zuk adina"
+    es: "tant coma tu"
+  - eu: "politena"
+    es: "eth/era mès polit/polida"
+  - eu: "handiena"
+    es: "eth/era mès gran/a"
+  - eu: "txikiena"
+    es: "eth/era mès petit/a"
+  - eu: "onena"
+    es: "eth/era milhor"
+  - eu: "okerrena"
+    es: "eth/era pitjor"
+  - eu: "azkarrena"
+    es: "eth/era mès rapid/a"
+  - eu: "gehien"
+    es: "çò que mès"
+  - eu: "gutxien"
+    es: "çò que mens"
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
-  - eu: zu bezain ona
-    es: tan bon coma tu
-  - eu: zuk adina ikasi
-    es: estudiar tant coma tu
-  - eu: mundu zabaleko handiena
-    es: eth mès gran deth mon
-  - eu: denetan onena
-    es: eth melhor de toti
-  - eu: lagun guztietan altuena
-    es: eth mès naut entre es amics
-  - eu: gehien gustatzen zaidana
-    es: çò que mès me shauta
+  - eu: "zu bezain ona"
+    es: "tan bon coma tu"
+  - eu: "zuk adina ikasi"
+    es: "estudiar tant coma tu"
+  - eu: "mundu zabaleko handiena"
+    es: "eth mès gran deth mon"
+  - eu: "denetan onena"
+    es: "eth milhor de toti"
+  - eu: "lagun guztietan altuena"
+    es: "eth mès naut entre es amics"
+  - eu: "gehien gustatzen zaidana"
+    es: "çò que mès me shaute"
 ---
 
 En aguesta leçon complètes era familha des comparasons damb dues pèces:

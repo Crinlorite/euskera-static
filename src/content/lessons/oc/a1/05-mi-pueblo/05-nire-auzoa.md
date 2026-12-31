@@ -5,7 +5,7 @@ code: 05-nire-auzoa
 unit: 05-mi-pueblo
 level: a1
 order: 5
-title: Eth mèn quartièr (leccion integradora)
+title: 'Eth mèn quartièr (leçon integradora)'
 estimatedMinutes: 12
 covers:
 - places-town
@@ -36,10 +36,10 @@ exercises:
   explanation: '"Auzo + an" (en quartièr) ei era ubicacion; "parke handi bat" ei eth subjècte qu''existís; "dago" ei eth vèrb.'
 - id: ex-na-fb1
   type: fill-in-blank
-  prompt: Vivi apròp deth centre = Erdigunetik gertu ___ naiz.
+  prompt: 'Viui apròp deth centre = Erdigunetik gertu ___ naiz.'
   answers:
   - bizi
-  explanation: '"Bizi naiz" = "vivi" (jo). Recòrda que tà "víuer en" utilizam tostemp "bizi".'
+  explanation: '"Bizi naiz" = "viui" (jo). Recòrda que tà "víuer en" utilizam tostemp "bizi".'
 - id: ex-na-fb2
   type: fill-in-blank
   prompt: En mèn pòble non i a espitau = Nire herrian ez dago ospitale___.
@@ -48,14 +48,14 @@ exercises:
   explanation: '"Non i a" = "ez dago" + substantiu damb "-rik": "ospitalerik". En cambi, entà díder que n''i a un s''emplegue "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
-  prompt: Quina qüestion hè bèth un que vò saber a on ei eth forn de pan?
+  prompt: 'Quina qüestion hè bèth un que vò saber a on ei eth horn de pan?'
   options:
   - Ba al dago okindegirik?
   - Non dago okindegia?
   - Nongoa da okindegia?
   - Nora doa okindegia?
   answer: 1
-  explanation: '"Non dago…?" demane per era ubicacion de quauquarren que ja se considère qu''existís.'
+  explanation: '"Non dago…?" demane pera ubicacion de quauquarren que ja se considère qu''existís.'
 - id: ex-na-fc
   type: flashcards
   cards:
@@ -92,18 +92,18 @@ exercises:
 - id: ex-na-mp
   type: match-pairs
   pairs:
-  - eu: Nolakoa da zure herria?
-    es: Com ei eth tòn pòble?
-  - eu: Zer dago auzoan?
-    es: Qué i a en quartièr?
-  - eu: Non dago euskaltegia?
-    es: A on ei er euskaltegi?
-  - eu: Ba al dago tabernarik?
-    es: I a bèra tavèrna?
-  - eu: erdigunea
-    es: eth centre
-  - eu: hiri handi bat
-    es: ua ciutat grana
+  - eu: "Nolakoa da zure herria?"
+    es: "Com ei eth tòn pòble?"
+  - eu: "Zer dago auzoan?"
+    es: "Qué i a en quartièr?"
+  - eu: "Non dago euskaltegia?"
+    es: "A on ei er euskaltegi?"
+  - eu: "Ba al dago tabernarik?"
+    es: "I a bèth bar?"
+  - eu: "erdigunea"
+    es: "eth centre"
+  - eu: "hiri handi bat"
+    es: "ua ciutat grana"
 ---
 
 Aguesta leçon amasse tot çò dera unitat: vocabulari de lòcs, locatiu `-(e)an`, posicions espaciaus (*aurrean*, *ondoan*…), e era distincion **existir / èster plaçat** (*badago* / *dago*). Quan acabes, poderàs descríuer eth tòn quartièr o pòble damb frases reaus.

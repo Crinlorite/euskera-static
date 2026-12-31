@@ -34,7 +34,7 @@ exercises:
   explanation: A *Lehen... orain...* a "régen... most..." időbeli összehasonlítás formulája, amely nagyon jellemző a kulturális változásokról szóló beszédben.
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: 'Hogy mondják: «nyáron is, télen is»?'
+  prompt: 'Hogy mondják: "nyáron is, télen is"?'
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
@@ -64,12 +64,18 @@ exercises:
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:
-    - { eu: "San Joan", es: "június 23.: máglyák" }
-    - { eu: "Olentzero", es: "december 24.: szénégető" }
-    - { eu: "Korrika", es: "futás a baszk nyelvért" }
-    - { eu: "Aste Nagusia", es: "a bilbaói Nagy Hét" }
-    - { eu: "Aratusteak", es: "farsang" }
-    - { eu: "Santa Agata", es: "házról házra éneklés" }
+  - eu: "San Joan"
+    es: "június 23.: máglyák"
+  - eu: "Olentzero"
+    es: "december 24.: szénégető"
+  - eu: "Korrika"
+    es: "futás a baszk nyelvért"
+  - eu: "Aste Nagusia"
+    es: "Bilbao nagy ünnepi hete"
+  - eu: "Aratusteak"
+    es: "farsang"
+  - eu: "Santa Agata"
+    es: "házról házra éneklés"
 - id: ex-a2-bz3-fb1
   type: fill-in-blank
   prompt: 'Nemcsak Donostiában, hanem Bilbaóban is = Ez bakarrik Donostian, baita Bilbon ___.'

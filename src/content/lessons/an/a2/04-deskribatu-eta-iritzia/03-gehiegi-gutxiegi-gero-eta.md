@@ -25,12 +25,12 @@ exercises:
   type: multiple-choice
   prompt: '"Gero eta hotzago" significa…'
   options:
-  - Prou frío
-  - Tan frío como ahiere
-  - Cada vegada mas frío
-  - Masiau frío
+  - 'Prou fredo'
+  - 'Tan fredo como ahiere'
+  - 'Cada vegada más fredo'
+  - 'Masiau fredo'
   answer: 2
-  explanation: '*Gero eta + adchectivo-ago* = "cada vegada mas X". Ye a formula d''o comparativo progresivo.'
+  explanation: '*Gero eta + adchectivo-ago* = "cada vegada más X". Ye a formula d''o comparativo progresivo.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
   prompt: Ista camisa ye masiau gran = Alkandora hau ___ da.
@@ -43,43 +43,49 @@ exercises:
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-  - eu: gehiegi
-    es: masiau
-  - eu: gutxiegi
-    es: masiau poco / insuficient
-  - eu: handiegia
-    es: masiau gran
-  - eu: txikiegia
-    es: masiau chico
-  - eu: garestiegia
-    es: masiau caro
-  - eu: beroegia
-    es: masiau calient
-  - eu: goizegi
-    es: masiau luego
-  - eu: beranduegi
-    es: masiau tardi
-  - eu: gero eta hobea
-    es: cada vegada millor
-  - eu: gero eta okerragoa
-    es: cada vegada pior
-  - eu: gero eta gehiago
-    es: cada vegada mas
-  - eu: gero eta gutxiago
-    es: cada vegada menos
-  - eu: pixka bat
-    es: un poco
-  - eu: askoz
-    es: muito (intensifica)
+  - eu: "gehiegi"
+    es: "masiau"
+  - eu: "gutxiegi"
+    es: "masiau poco / insuficient"
+  - eu: "handiegia"
+    es: "masiau gran"
+  - eu: "txikiegia"
+    es: "masiau chico"
+  - eu: "garestiegia"
+    es: "masiau caro"
+  - eu: "beroegia"
+    es: "masiau calient"
+  - eu: "goizegi"
+    es: "masiau luego"
+  - eu: "beranduegi"
+    es: "masiau tardi"
+  - eu: "gero eta hobea"
+    es: "cada vegada millor"
+  - eu: "gero eta okerragoa"
+    es: "cada vegada pior"
+  - eu: "gero eta gehiago"
+    es: "cada vegada más"
+  - eu: "gero eta gutxiago"
+    es: "cada vegada menos"
+  - eu: "pixka bat"
+    es: "un poco"
+  - eu: "askoz"
+    es: "muito (intensifica)"
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "minchar masiau" }
-    - { eu: "gutxiegi lo egin", es: "dormir masiau poco" }
-    - { eu: "gero eta hotzago", es: "cada vegada mas frío" }
-    - { eu: "gero eta gutxiago", es: "cada vegada menos" }
-    - { eu: "pixka bat berandu", es: "un poco tardi" }
-    - { eu: "askoz hobeto", es: "muito millor" }
+  - eu: "gehiegi jan"
+    es: "minchar masiau"
+  - eu: "gutxiegi lo egin"
+    es: "dormir masiau poco"
+  - eu: "gero eta hotzago"
+    es: "cada vegada más fredo"
+  - eu: "gero eta gutxiago"
+    es: "cada vegada menos"
+  - eu: "pixka bat berandu"
+    es: "un poco tardi"
+  - eu: "askoz hobeto"
+    es: "muito millor"
 ---
 
 Ista lección completa as comparanzas con dos piezas más:

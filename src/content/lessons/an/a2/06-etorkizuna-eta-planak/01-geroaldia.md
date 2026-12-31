@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bihar Bilbora joango naiz" quiere decir…'
   options:
-  - Ahiere fui ta Bilbao
-  - Manyana iré ta Bilbao
-  - Goso ir ta Bilbao
-  - Soi indo ta Bilbao
+  - 'Ahiere fui ta Bilbau'
+  - 'Manyana iré ta Bilbau'
+  - 'Goso ir ta Bilbau'
+  - 'Soi indo ta Bilbau'
   answer: 1
   explanation: '*Joango naiz* = iré. O futuro se forma con o participio + *-go* (joan → joango) y l''auxiliar en present.'
 - id: ex-a2-et1-mc2
@@ -30,7 +30,7 @@ exercises:
     - "egingo"
     - "egiten"
   answer: 2
-  explanation: "Os participios remataus en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, a forma de Navarra y Iparralde, tamién ye correcta en batua; en iste curso practicamos *egingo*, a mas estendida.)"
+  explanation: 'Os participios remataus en *-n* prenen *-go*: egin → e**gingo**, joan → joa**ngo**, esan → esa**ngo**. (*Eginen*, a forma de Navarra y Iparralde, tamién ye correcta en batua; en iste curso practicamos *egingo*, a más estendida.)'
 - id: ex-a2-et1-mc3
   type: multiple-choice
   prompt: 'Completa: "Datorren urtean 30 urte ___ ditut."'
@@ -57,49 +57,49 @@ exercises:
 - id: ex-a2-et1-fc
   type: flashcards
   cards:
-  - eu: joango naiz
-    es: iré
-  - eu: etorriko da
-    es: vendrá
-  - eu: egingo dut
-    es: lo feré
-  - eu: ikusiko dugu
-    es: lo veremos
-  - eu: hartuko duzu
-    es: lo pillarás / prenerás
-  - eu: jango dute
-    es: mincharán
-  - eu: emango dizut
-    es: te lo daré
-  - eu: esango diot
-    es: le lo diré
-  - eu: izango da
-    es: será
-  - eu: izango dut
-    es: lo tendré
-  - eu: egongo gara
-    es: seremos
-  - eu: ikasiko dut
-    es: aprenderé / estudiaré
-  - eu: erosiko dugu
-    es: lo mercaremos
-  - eu: helduko da
-    es: plegará
+  - eu: "joango naiz"
+    es: "iré"
+  - eu: "etorriko da"
+    es: "vendrá"
+  - eu: "egingo dut"
+    es: "lo feré"
+  - eu: "ikusiko dugu"
+    es: "lo veyeremos"
+  - eu: "hartuko duzu"
+    es: "lo pillarás / prenerás"
+  - eu: "jango dute"
+    es: "mincharán"
+  - eu: "emango dizut"
+    es: "te lo daré"
+  - eu: "esango diot"
+    es: "le lo diré"
+  - eu: "izango da"
+    es: "será"
+  - eu: "izango dut"
+    es: "lo tendré"
+  - eu: "egongo gara"
+    es: "seremos"
+  - eu: "ikasiko dut"
+    es: "aprenderé / estudiaré"
+  - eu: "erosiko dugu"
+    es: "lo mercaremos"
+  - eu: "helduko da"
+    es: "plegará"
 - id: ex-a2-et1-mp
   type: match-pairs
   pairs:
-  - eu: hartu
-    es: hartuko (pillará)
-  - eu: ikusi
-    es: ikusiko (verá)
-  - eu: joan
-    es: joango (irá)
-  - eu: egin
-    es: egingo (ferá)
-  - eu: izan
-    es: izango (será)
-  - eu: bukatu
-    es: bukatuko (rematará)
+  - eu: "hartu"
+    es: "hartuko (pillará)"
+  - eu: "ikusi"
+    es: "ikusiko (veyerá)"
+  - eu: "joan"
+    es: "joango (irá)"
+  - eu: "egin"
+    es: "egingo (ferá)"
+  - eu: "izan"
+    es: "izango (será)"
+  - eu: "bukatu"
+    es: "bukatuko (rematará)"
 ---
 
 Dica agora sapebas charrar d'o present y d'o pasau. Ista unidat ubre a tercera puerta: **o futuro** (*geroaldia*). A buena noticia: si ya dominas os participios (y los dominas dende l'A1!), o futuro ye cuasi un regalo — se construye **sobre o participio**, sin formas nuevas de l'auxiliar.

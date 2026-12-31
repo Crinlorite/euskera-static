@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Maleta prestatuko dut gaur gauean" signifique…'
   options:
-  - Prepararè era maleta aguesta net
-  - Preparèri era maleta ager ser
-  - Sò a preparar era maleta
-  - Sòli preparar era maleta de net
+  - 'Prepararè era maleta aguesta net'
+  - 'Preparè era maleta ager ser'
+  - 'Sò en tot preparar era maleta'
+  - 'Sòli preparar era maleta de net'
   answer: 0
   explanation: '*Prestatuko dut* = futur (prestatu + -ko). Ager ser serie *prestatu nuen*; ara madeish, *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
@@ -91,18 +91,18 @@ exercises:
 - id: ex-a2-bi4-mp
   type: match-pairs
   pairs:
-  - eu: Nora joango gara?
-    es: 'A on anaram?'
-  - eu: Txartelak erosiko ditugu
-    es: Crompar bilhets
-  - eu: Hotela erreserbatuko dugu
-    es: Reservar lotjament
-  - eu: Maleta prestatuko dut
-    es: Hèr era maleta
-  - eu: Ez ahaztu kargagailua!
-    es: Non desbrembar eth cargador!
-  - eu: Aurrekontua zenbatekoa da?
-    es: 'De guaire ei eth presupòst?'
+  - eu: "Nora joango gara?"
+    es: "Tà on anaram?"
+  - eu: "Txartelak erosiko ditugu"
+    es: "Crompar bilhets"
+  - eu: "Hotela erreserbatuko dugu"
+    es: "Reservar lotjament"
+  - eu: "Maleta prestatuko dut"
+    es: "Hèr era maleta"
+  - eu: "Ez ahaztu kargagailua!"
+    es: "Non desbrembar eth cargador!"
+  - eu: "Aurrekontua zenbatekoa da?"
+    es: "De quant ei eth pressupòst?"
 ---
 
 Un viatge se gaudís dus còps: en tot víuer-lo e **en tot planificar-lo**. Aguesta leçon ei futur aplicat pur: eth plan, era lista e era maleta — damb tot çò qu'apreneres ena unitat 06 foncionant de vertat.

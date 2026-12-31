@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" signifique que auem pujat…'
+  prompt: '"Gailurrera igo gara" signifique qu''auem pujat…'
   options:
   - Ath tren
   - Ath tuc
@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "Er arriu passe pera val = ibaia ___ pasatzen da. (haran + -tik)"
   answers: ["haranetik"]
-  explanation: "*Harana* = era val; damb -tik: haran**e**tik (darrèr consonanta, es nòms comuns i meten ua -e- d'enlaç; compare damb mendi → menditik)."
+  explanation: '*Harana* = era val; damb -tik: haran**e**tik (darrèr consonanta, es nòms comuns i meten ua -e- d''enlaç; compara damb mendi → menditik).'
 - id: ex-a2-na1-fb2
   type: fill-in-blank
   prompt: Auem baishat deth tuc = gailurretik ___ gara.
@@ -47,49 +47,49 @@ exercises:
 - id: ex-a2-na1-fc
   type: flashcards
   cards:
-  - eu: mendia
-    es: era montanha
-  - eu: gailurra
-    es: eth tuc
-  - eu: basoa
-    es: eth bòsc
-  - eu: zuhaitza
-    es: er arbre
-  - eu: ibaia
-    es: er arriu
-  - eu: harana
-    es: era val
-  - eu: itsasoa
-    es: era mar
-  - eu: hondartza
-    es: era platja
-  - eu: olatuak
-    es: es vagues
-  - eu: harkaitza
-    es: era ròca / penha
-  - eu: belarra
-    es: era èrba
-  - eu: lorea
-    es: era flor
-  - eu: bidezidorra
-    es: eth sendèr
-  - eu: paisaia
-    es: eth paisatge
+  - eu: "mendia"
+    es: "era montanha"
+  - eu: "gailurra"
+    es: "eth tuc"
+  - eu: "basoa"
+    es: "eth bòsc"
+  - eu: "zuhaitza"
+    es: "er arbre"
+  - eu: "ibaia"
+    es: "er arriu"
+  - eu: "harana"
+    es: "era val"
+  - eu: "itsasoa"
+    es: "era mar"
+  - eu: "hondartza"
+    es: "era plaja"
+  - eu: "olatuak"
+    es: "es ondades"
+  - eu: "harkaitza"
+    es: "era ròca / penha"
+  - eu: "belarra"
+    es: "era èrba"
+  - eu: "lorea"
+    es: "era flor"
+  - eu: "bidezidorra"
+    es: "eth sendèr"
+  - eu: "paisaia"
+    es: "eth paisatge"
 - id: ex-a2-na1-mp
   type: match-pairs
   pairs:
-  - eu: mendira igo
-    es: pujar ara montanha
-  - eu: gailurrera iritsi
-    es: arribar ath tuc
-  - eu: basoan barrena ibili
-    es: caminar peth bòsc
-  - eu: ibaian bainatu
-    es: banhar-se en arriu
-  - eu: itsasoari begira egon
-    es: estar en tot guardar era mar
-  - eu: argazkia atera
-    es: hèr era fòto
+  - eu: "mendira igo"
+    es: "pujar ara montanha"
+  - eu: "gailurrera iritsi"
+    es: "arribar ath tuc"
+  - eu: "basoan barrena ibili"
+    es: "caminar peth bòsc"
+  - eu: "ibaian bainatu"
+    es: "banhar-se en arriu"
+  - eu: "itsasoari begira egon"
+    es: "èster en tot guardar era mar"
+  - eu: "argazkia atera"
+    es: "hèr era fòto"
 ---
 
 Unitat naua: **aire liure**. Començam per escenari — montanha, bòsc, arriu e mar — qu'en Euskal Herria non ei un decorat: ei un plan de dimenge, religion laica e un tèma de conversacion infinit.

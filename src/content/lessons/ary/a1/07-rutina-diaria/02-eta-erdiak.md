@@ -20,7 +20,7 @@ exercises:
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 'باش تقول "و نص" كنستعملو "eta erdiak" (حرفياً "و نصاص"؛ الجمع كيجي هنا). الرقم كيجي بلا "-ak" قبل "eta erdiak": "bost eta erdiak".'
+  explanation: 'باش تقول "و نص" كنستعملو "eta erdiak" (حرفيا "و نصاص"؛ الجمع كيجي هنا). الرقم كيجي بلا "-ak" قبل "eta erdiak": "bost eta erdiak".'
 - id: ex-02-ee-mc2
   type: multiple-choice
   prompt: الساعة التلاتة و ربع. كيفاش كتقولها؟
@@ -30,7 +30,7 @@ exercises:
   - Hirurak eta laurden dira
   - Laurden eta hirurak dira
   answer: 2
-  explanation: '"Eta laurden" معناها "و ربع"؛ الساعة كتكون فالجمع، و *hiru* كتولي *hirurak* (ماشي *hiruak*): *Hirurak eta laurden dira*. حتى *hiru eta laurdenak* صحيحة، والجمع كاين غير ف *laurdenak*.'
+  explanation: '"Eta laurden" معناها "و ربع"؛ الساعة كتكون فالجمع، و *hiru* كتولي *hirurak* (ماشي *hiruak*): *Hirurak eta laurden dira*. حتى *hiru eta laurdenak* صحيحة، والجمع كاين غير فـ *laurdenak*.'
 - id: ex-02-ee-mc3
   type: multiple-choice
   prompt: الساعة التسعود قل ربع. كيفاش كتقولها؟
@@ -40,7 +40,7 @@ exercises:
   - Laurden bederatziak dira
   - Bederatzi gutxi laurden
   answer: 0
-  explanation: 'بالباسكية "قل" كتقال "gutxi" وكتجي من اللور. حرفياً: "التسعود ربع قل".'
+  explanation: 'بالباسكية "قل" كتقال "gutxi" وكتجي من اللور. حرفيا: "التسعود ربع قل".'
 - id: ex-02-ee-fb1
   type: fill-in-blank
   prompt: الساعة السبعة و خمسة = Zazpiak eta ___ dira.

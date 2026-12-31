@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" تعني...'
   options:
-  - 'كنت أعمل سابقاً في بلباو'
+  - 'كنت أعمل سابقًا في بلباو'
   - 'عملت اليوم في بلباو'
-  - 'سأعمل غداً في بلباو'
-  - 'عملت يوماً واحداً في بلباو'
+  - 'سأعمل غدًا في بلباو'
+  - 'عملت يومًا واحدًا في بلباو'
   answer: 0
   explanation: '*Egiten nuen* هي صيغة الماضي الناقص: عادة أو فعل متكرر في الماضي.'
 - id: ex-a2-ir4-mc2
@@ -34,7 +34,7 @@ exercises:
   explanation: 'هذا هو التقابل الرئيسي في المستوى A2: partizipioa = حدث محدد؛ -tzen + فعل مساعد في الماضي = عادة أو حدث جارٍ.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
-  prompt: "عندما كنت صغيراً كنت ألعب كرة القدم = Txikitan futbolean ___ nuen."
+  prompt: 'عندما كنت صغيرًا كنت ألعب كرة القدم = Txikitan futbolean ___ nuen.'
   answers: ["jokatzen", "egiten", jarduten, jokatu ohi, egin ohi, jokatzen ohi, egiten ohi]
   explanation: "للتعبير عن عادة في الماضي: الفعل بصيغة *-tzen* + فعل مساعد في الماضي. *Jokatu* = يلعب (رياضة): *futbolean jokatzen nuen*. وتصلح أيضًا *futbolean egiten nuen*."
 - id: ex-a2-ir4-fb2
@@ -45,37 +45,43 @@ exercises:
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: كنت أعمل (أنا)
-  - eu: ikusten zuen
-    es: كان/كانت يرى/ترى
-  - eu: jaten genuen
-    es: كنا نأكل
-  - eu: bizi nintzen
-    es: كنت أعيش (أنا)
-  - eu: joaten ginen
-    es: كنا نذهب (عادةً)
-  - eu: irakasle nintzen
-    es: كنت أستاذاً
-  - eu: jaten ari nintzen
-    es: كنت آكل
-  - eu: lanean ari ginen
-    es: كنا نعمل
-  - eu: txikitan
-    es: عندما كنت صغيراً
-  - eu: garai hartan
-    es: في تلك الفترة
-  - eu: lehen
-    es: سابقاً
+  - eu: "lan egiten nuen"
+    es: "كنت أعمل (أنا)"
+  - eu: "ikusten zuen"
+    es: "كان/كانت يرى/ترى"
+  - eu: "jaten genuen"
+    es: "كنا نأكل"
+  - eu: "bizi nintzen"
+    es: "كنت أعيش (أنا)"
+  - eu: "joaten ginen"
+    es: "كنا نذهب (عادةً)"
+  - eu: "irakasle nintzen"
+    es: "كنت أستاذًا"
+  - eu: "jaten ari nintzen"
+    es: "كنت آكل"
+  - eu: "lanean ari ginen"
+    es: "كنا نعمل"
+  - eu: "txikitan"
+    es: "عندما كنت صغيرًا"
+  - eu: "garai hartan"
+    es: "في تلك الفترة"
+  - eu: "lehen"
+    es: "سابقًا"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "ذهبتُ (مرة واحدة)" }
-    - { eu: "Joaten nintzen", es: "كنت أذهب (عادة)" }
-    - { eu: "Joan naiz", es: "لقد ذهبت" }
-    - { eu: "Joaten ari nintzen", es: "كنتُ في الطريق" }
-    - { eu: "Bizi nintzen Bilbon", es: "كنت أعيش في بلباو" }
-    - { eu: "Bilbora joan nintzen atzo", es: "ذهبتُ إلى بلباو أمس" }
+  - eu: "Joan nintzen"
+    es: "ذهبتُ (مرة واحدة)"
+  - eu: "Joaten nintzen"
+    es: "كنت أذهب (عادة)"
+  - eu: "Joan naiz"
+    es: "لقد ذهبت (اليوم)"
+  - eu: "Joaten ari nintzen"
+    es: "كنتُ في الطريق"
+  - eu: "Bizi nintzen Bilbon"
+    es: "كنت أعيش في بلباو"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "ذهبتُ إلى بلباو أمس"
 ---
 
 **الماضي الناقص** في اللغة الباسكية (*iragan ez-burutua*) يقابل، بشكل عام، صيغة "كنت آكل / كنت أعيش / كنت أذهب / كنت أعمل" في اللغة العربية. يُستخدم لوصف:

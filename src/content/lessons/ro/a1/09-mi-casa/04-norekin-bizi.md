@@ -41,29 +41,43 @@ exercises:
   type: multiple-choice
   prompt: '"Bikotekidearekin bizi naiz" înseamnă...'
   options:
-  - Locuiesc singur
-  - Locuiesc cu partenerul/partenera mea
-  - Locuiesc cu un coleg
-  - Locuiesc cu fratele meu
+  - 'Locuiesc singur'
+  - 'Locuiesc cu partenerul meu/partenera mea'
+  - 'Locuiesc cu un coleg'
+  - 'Locuiesc cu fratele meu'
   answer: 1
   explanation: '„Bikotekide” = partener/ă (literal: „membru al cuplului”). Cu -arekin = „cu partenerul/partenera”.'
 - id: ex-09-04-fc
   type: flashcards
   cards:
-    - { eu: "Norekin bizi zara?", es: "Cu cine locuiești?" }
-    - { eu: "bakarrik bizi naiz", es: "locuiesc singur/ă" }
-    - { eu: "gurasoekin bizi naiz", es: "locuiesc cu părinții mei" }
-    - { eu: "lagunarekin bizi naiz", es: "locuiesc cu prietenul meu/prietena mea" }
-    - { eu: "lagunekin bizi naiz", es: "locuiesc cu prietenii mei" }
-    - { eu: "bikotekidearekin", es: "cu partenerul/partenera mea" }
-    - { eu: "senarrarekin", es: "cu soțul meu" }
-    - { eu: "emaztearekin", es: "cu soția mea" }
-    - { eu: "anaiarekin / arrebarekin", es: "cu fratele / sora mea (spus de un bărbat)" }
-    - { eu: "pisukidea", es: "coleg/ă de apartament" }
-    - { eu: "txakurrarekin", es: "cu câinele" }
-    - { eu: "katuarekin", es: "cu pisica" }
-    - { eu: "alokairuan bizi naiz", es: "locuiesc în chirie" }
-    - { eu: "nire pisua da", es: "este apartamentul meu (proprietate personală)" }
+  - eu: "Norekin bizi zara?"
+    es: "Cu cine locuiești?"
+  - eu: "bakarrik bizi naiz"
+    es: "locuiesc singur/ă"
+  - eu: "gurasoekin bizi naiz"
+    es: "locuiesc cu părinții mei"
+  - eu: "lagunarekin bizi naiz"
+    es: "locuiesc cu prietenul meu/prietena mea"
+  - eu: "lagunekin bizi naiz"
+    es: "locuiesc cu prietenii mei"
+  - eu: "bikotekidearekin"
+    es: "cu partenerul meu/partenera mea"
+  - eu: "senarrarekin"
+    es: "cu soțul meu"
+  - eu: "emaztearekin"
+    es: "cu soția mea"
+  - eu: "anaiarekin / arrebarekin"
+    es: "cu fratele meu / sora mea (spus de un bărbat)"
+  - eu: "pisukidea"
+    es: "coleg/ă de apartament"
+  - eu: "txakurrarekin"
+    es: "cu câinele"
+  - eu: "katuarekin"
+    es: "cu pisica"
+  - eu: "alokairuan bizi naiz"
+    es: "locuiesc în chirie"
+  - eu: "nire pisua da"
+    es: "este apartamentul meu (proprietate personală)"
 ---
 
 Una dintre întrebările de bază pentru a cunoaște pe cineva este **Norekin bizi zara?** — „Cu cine locuiești?”. Răspunsul folosește sufixul **`-(r)ekin`**, numit **sociativ**, care este „cu” de companie în bască.

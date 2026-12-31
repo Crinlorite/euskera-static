@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Pot să probez acești pantaloni? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = a proba. Cu *ahalera*: proba **ditzaket** sau, cu rădăcina, **proba ditzaket** (plural: articolul vestimentar \"praka\" este la plural, la fel ca în română)."
+  explanation: '*Probatu* = a proba. Cu *ahalera*: **proba ditzaket** (plural: articolul vestimentar "praka" este la plural, la fel ca în română).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Îmi este mic; vreau să îl schimb = txiki geratzen zait; ___ nahi dut.

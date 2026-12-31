@@ -64,46 +64,46 @@ exercises:
 - id: ex-09-02-fc
   type: flashcards
   cards:
-  - eu: altzaria
-    es: moble
-  - eu: mahaia
-    es: mesa
-  - eu: aulkia
-    es: cadeira
-  - eu: besaulkia
-    es: cadeira de brazos / butaca
-  - eu: sofa
-    es: sofá
-  - eu: ohea
-    es: cama
-  - eu: gau-mahaia
-    es: mesiña de noite
-  - eu: armairua
-    es: armario
-  - eu: apalategia
-    es: estantería
-  - eu: lanpara
-    es: lámpada
-  - eu: kuxina
-    es: coxín
-  - eu: telebista
-    es: televisión
-  - eu: ordenagailua
-    es: ordenador
-  - eu: hozkailua
-    es: neveira
-  - eu: labea
-    es: forno
-  - eu: mikrouhina
-    es: microondas
-  - eu: garbigailua
-    es: lavadora
-  - eu: ispilua
-    es: espello
-  - eu: dutxa
-    es: ducha
-  - eu: bainuontzia
-    es: bañeira
+  - eu: "altzaria"
+    es: "moble"
+  - eu: "mahaia"
+    es: "mesa"
+  - eu: "aulkia"
+    es: "cadeira"
+  - eu: "besaulkia"
+    es: "cadeira de brazos / butaca"
+  - eu: "sofa"
+    es: "sofá"
+  - eu: "ohea"
+    es: "cama"
+  - eu: "gau-mahaia"
+    es: "mesiña de noite"
+  - eu: "armairua"
+    es: "armario"
+  - eu: "apalategia"
+    es: "estante"
+  - eu: "lanpara"
+    es: "lámpada"
+  - eu: "kuxina"
+    es: "coxín"
+  - eu: "telebista"
+    es: "televisión"
+  - eu: "ordenagailua"
+    es: "ordenador"
+  - eu: "hozkailua"
+    es: "neveira"
+  - eu: "labea"
+    es: "forno"
+  - eu: "mikrouhina"
+    es: "microondas"
+  - eu: "garbigailua"
+    es: "lavadora"
+  - eu: "ispilua"
+    es: "espello"
+  - eu: "dutxa"
+    es: "ducha"
+  - eu: "bainuontzia"
+    es: "bañeira"
 ---
 
 Cada cuarto ten o seu mobiliario. A palabra xeral para "moble" é **altzaria** (en plural *altzariak*). Imos percorrer a casa cuarto a cuarto.

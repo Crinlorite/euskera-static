@@ -34,70 +34,70 @@ exercises:
   explanation: "En Hegoalde *gosaldu* ye transitivu (lleva oxetu implícitu: l'almuerzu). El suxetu va con NORK (-k): *Mikelek*; l'auxiliar ye *du*. N'Iparralde va con *da* y ensin -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Mercamos pan = Ogia erosi ___.
+  prompt: 'Mercamos pan (güei) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" lleva ukan; "nós" → *dugu*. Suxetu: *guk*. Resultáu: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Bebieron vinu = Ardoa edan ___.
+  prompt: 'Bebieron vinu (güei) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" lleva ukan; "ellos" → *dute*. Suxetu: *haiek*. Resultáu: *haiek ardoa edan dute*.'
 - id: ex-02-jed-mp
   type: match-pairs
   pairs:
-  - eu: jan dut
-    es: comí
-  - eu: edan dut
-    es: bebí
-  - eu: ikusi dut
-    es: vi
-  - eu: irakurri dut
-    es: lleí
-  - eu: erosi dut
-    es: merqué
-  - eu: egin dut
-    es: fici
-  - eu: hartu dut
-    es: tomé / garré
-  - eu: ikasi dut
-    es: deprendí / estudié
+  - eu: "jan dut"
+    es: "comí"
+  - eu: "edan dut"
+    es: "bebí"
+  - eu: "ikusi dut"
+    es: "vi"
+  - eu: "irakurri dut"
+    es: "lleí"
+  - eu: "erosi dut"
+    es: "merqué"
+  - eu: "egin dut"
+    es: "fixi"
+  - eu: "hartu dut"
+    es: "tomé / coyí"
+  - eu: "ikasi dut"
+    es: "deprendí / estudié"
 - id: ex-02-jed-fc
   type: flashcards
   cards:
-  - eu: jan dut
-    es: comí
-  - eu: edan dut
-    es: bebí
-  - eu: ikusi dut
-    es: vi
-  - eu: irakurri dut
-    es: lleí
-  - eu: erosi dut
-    es: merqué
-  - eu: egin dut
-    es: fixi
-  - eu: ekarri dut
-    es: traxi
-  - eu: eraman dut
-    es: llevé
-  - eu: hartu dut
-    es: tomé / coyí
-  - eu: eskatu dut
-    es: pidí
-  - eu: ikasi dut
-    es: aprendí
-  - eu: gosaldu dut
-    es: almorcé
-  - eu: bazkaldu dut
-    es: comí (xinté)
-  - eu: afaldu dut
-    es: cené
-  - eu: lan egin dut
-    es: trabayé
-  - eu: lo egin dut
-    es: dormí
+  - eu: "jan dut"
+    es: "comí"
+  - eu: "edan dut"
+    es: "bebí"
+  - eu: "ikusi dut"
+    es: "vi"
+  - eu: "irakurri dut"
+    es: "lleí"
+  - eu: "erosi dut"
+    es: "merqué"
+  - eu: "egin dut"
+    es: "fixi"
+  - eu: "ekarri dut"
+    es: "traxi"
+  - eu: "eraman dut"
+    es: "llevé"
+  - eu: "hartu dut"
+    es: "tomé / coyí"
+  - eu: "eskatu dut"
+    es: "pidí"
+  - eu: "ikasi dut"
+    es: "deprendí"
+  - eu: "gosaldu dut"
+    es: "almorcé"
+  - eu: "bazkaldu dut"
+    es: "comí (xinté)"
+  - eu: "afaldu dut"
+    es: "cené"
+  - eu: "lan egin dut"
+    es: "trabayé"
+  - eu: "lo egin dut"
+    es: "dormí"
 ---
 
 Los **verbos transitivos** son los que lleven oxetu: daquién come *daqué*, ve *daqué*, llee *daqué*. N'eusquera estos verbos usen l'auxiliar **ukan** (dut, duzu, du…). Nel pasáu recién, la fórmula ye:

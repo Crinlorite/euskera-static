@@ -29,7 +29,7 @@ exercises:
   - 'Abans viuíem ena bòrda, ara viuem ena ciutat'
   - 'Abans viuíem ena ciutat, ara viuem ena bòrda'
   - 'Viuem ena bòrda, mès trabalham ena ciutat'
-  - 'Abans anàuem tara bòrda, ara anam tara ciutat'
+  - 'Abans anàuem tara bòrda, ara vam tara ciutat'
   answer: 0
   explanation: '*Lehen... orain...* ei era formula de comparason temporau "abans... ara..." fòrça tipica entà parlar de cambis culturaus.'
 - id: ex-a2-bz3-mc3

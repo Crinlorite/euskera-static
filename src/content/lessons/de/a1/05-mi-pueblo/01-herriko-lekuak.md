@@ -38,17 +38,17 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ist die Bäckerei. "Oki(n)" ist mit "ogi" (Brot) verwandt – der Ort des Brotes.'
+  explanation: '„Okindegia“ ist die Bäckerei. „Oki(n)“ ist mit „ogi“ (Brot) verwandt – der Ort des Brotes.'
 - id: ex-hl-mc2
   type: multiple-choice
-  prompt: '"Osasun-etxea" ist …'
+  prompt: '„Osasun-etxea“ ist …'
   options:
   - das Rathaus
   - das Gesundheitszentrum
   - das Postamt
   - der Friseursalon
   answer: 1
-  explanation: '"Osasun" bedeutet „Gesundheit“ und "etxe(a)" ist „Haus“: wörtlich „Haus der Gesundheit“ = Ambulatorium oder Gesundheitszentrum.'
+  explanation: '„Osasun“ bedeutet „Gesundheit“ und „etxe(a)“ ist „Haus“: wörtlich „Haus der Gesundheit“ = Ambulatorium oder Gesundheitszentrum.'
 - id: ex-hl-fb1
   type: fill-in-blank
   prompt: Ich gehe Geld abheben, ich gehe zur Bank = ___ noa.
@@ -59,7 +59,7 @@ exercises:
   - bankura
   - Diru-etxera
   - Diru etxera
-  explanation: '"Banketxe" (Bank) + Suffix -ra für die Richtung = banketxera, „zur Bank“.'
+  explanation: '„Banketxe“ (Bank) + Suffix -ra für die Richtung = banketxera, „zur Bank“.'
 - id: ex-hl-fc
   type: flashcards
   cards:

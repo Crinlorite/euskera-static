@@ -74,26 +74,26 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: O último, por favor? (na fila)
-  - eu: Zer nahi duzu?
-    es: O que você quer?
-  - eu: Jarriko al didazu...?
-    es: Você me dá...?
-  - eu: Hartuko dut
-    es: Vou pegar / Vou levar
-  - eu: 'Eman ogia, mesedez'
-    es: 'Me dê o pão, por favor'
-  - eu: Besterik?
-    es: Algo mais?
-  - eu: Ez, besterik ez
-    es: Não, nada mais
-  - eu: Tori!
-    es: Toma!
-  - eu: Eskerrik asko!
-    es: Muito obrigado!
-  - eu: Zuri!
-    es: A você! (resposta ao agradecimento)
+  - eu: "Azkena, mesedez?"
+    es: "O último, por favor? (na fila)"
+  - eu: "Zer nahi duzu?"
+    es: "O que você quer?"
+  - eu: "Jarriko al didazu...?"
+    es: "Você me dá...?"
+  - eu: "Hartuko dut"
+    es: "Vou pegar / Vou levar"
+  - eu: "Eman ogia, mesedez"
+    es: "Me dê o pão, por favor"
+  - eu: "Besterik?"
+    es: "Algo mais?"
+  - eu: "Ez, besterik ez"
+    es: "Não, nada mais"
+  - eu: "Tori!"
+    es: "Toma!"
+  - eu: "Eskerrik asko!"
+    es: "Muito obrigado!"
+  - eu: "Zuri!"
+    es: "Eu que agradeço! (resposta ao agradecimento)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

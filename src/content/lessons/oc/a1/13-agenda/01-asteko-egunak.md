@@ -27,10 +27,10 @@ exercises:
   options:
   - 'eth començament dera setmana'
   - 'un dia laborau'
-  - 'era fin de setmana'
+  - 'eth cap de setmana'
   - 'era setmana que ven'
   answer: 2
-  explanation: '*Asteburua* — fin de setmana, literaument "eth finau de setmana".'
+  explanation: '*Asteburua* — cap de setmana, literaument "eth finau de setmana".'
 - id: ex-eg-fb1
   type: fill-in-blank
   prompt: "\"Vau ath poliesportiu eth deluns\" = ___ kiroldegira noa."
@@ -47,34 +47,34 @@ exercises:
   - astelehen guzietan
   - astelehen oro
   - astelehen bakoitzean
-  explanation: 'Eth sufix *-ero* indique "cada / toti es": *astelehenero* = "toti es deluns".'
+  explanation: 'Eth sufixe *-ero* indique "cada / toti es": *astelehenero* = "toti es deluns".'
 - id: ex-eg-fc
   type: flashcards
   cards:
-  - eu: astelehena
-    es: deluns
-  - eu: asteartea
-    es: dimars
-  - eu: asteazkena
-    es: dimèrcles
-  - eu: osteguna
-    es: dijaus
-  - eu: ostirala
-    es: diuendres
-  - eu: larunbata
-    es: dissabte
-  - eu: igandea
-    es: dimenge
-  - eu: astelehenean
-    es: eth deluns
-  - eu: ostiralean
-    es: eth diuendres
-  - eu: asteburuan
-    es: era fin de setmana
-  - eu: astelehenero
-    es: toti es deluns
-  - eu: egunero
-    es: cada dia / toti es dies
+  - eu: "astelehena"
+    es: "deluns"
+  - eu: "asteartea"
+    es: "dimars"
+  - eu: "asteazkena"
+    es: "dimèrcles"
+  - eu: "osteguna"
+    es: "dijaus"
+  - eu: "ostirala"
+    es: "diuendres"
+  - eu: "larunbata"
+    es: "dissabte"
+  - eu: "igandea"
+    es: "dimenge"
+  - eu: "astelehenean"
+    es: "eth deluns"
+  - eu: "ostiralean"
+    es: "eth diuendres"
+  - eu: "asteburuan"
+    es: "eth cap de setmana"
+  - eu: "astelehenero"
+    es: "toti es deluns"
+  - eu: "egunero"
+    es: "cada dia / toti es dies"
 - id: ex-eg-mp
   type: match-pairs
   pairs:

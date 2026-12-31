@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: В чём разница между "irakurri nuen" и "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = я прочитал; "irakurtzen nuen" = я читал'
-  - '"Irakurri nuen" = я читал; "irakurtzen nuen" = я прочитал'
-  - '"Irakurri nuen" = я читал; "irakurtzen nuen" = я буду читать'
-  - '"Irakurri nuen" = я читаю; "irakurtzen nuen" = я прочитал'
+  - '"Irakurri nuen" = я прочитал(а); "irakurtzen nuen" = я читал(а)'
+  - '"Irakurri nuen" = я читал(а); "irakurtzen nuen" = я прочитал(а)'
+  - '"Irakurri nuen" = я читал(а); "irakurtzen nuen" = я буду читать'
+  - '"Irakurri nuen" = я читаю; "irakurtzen nuen" = я прочитал(а)'
   answer: 0
-  explanation: 'Это ключевое противопоставление уровня А2: причастие = однократное действие; -tzen + вспомогательный глагол в прошедшем времени = привычка или действие в процессе.'
+  explanation: 'Это ключевое противопоставление уровня A2: причастие = однократное действие; -tzen + вспомогательный глагол в прошедшем времени = привычка или действие в процессе.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "В детстве я играл в футбол = Txikitan futbolean ___ nuen."
@@ -42,41 +42,47 @@ exercises:
   prompt: Я ел, когда он пришёл = Jaten ari ___ etorri zenean.
   answers:
   - nintzen
-  explanation: '*Ari + nintzen* = «я (что-то) делал (в тот момент)». Длительный аспект в прошедшем времени.'
+  explanation: '*Ari + nintzen* = «я (что-то) делал(а) (в тот момент)». Длительный аспект в прошедшем времени.'
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: я работал
-  - eu: ikusten zuen
-    es: он/она видел(а)
-  - eu: jaten genuen
-    es: мы ели
-  - eu: bizi nintzen
-    es: я жил
-  - eu: joaten ginen
-    es: мы ходили (регулярно)
-  - eu: irakasle nintzen
-    es: я был(а) преподавателем
-  - eu: jaten ari nintzen
-    es: я ел (в тот момент)
-  - eu: lanean ari ginen
-    es: мы работали (в тот момент)
-  - eu: txikitan
-    es: в детстве
-  - eu: garai hartan
-    es: в то время
-  - eu: lehen
-    es: раньше
+  - eu: "lan egiten nuen"
+    es: "я работал(а)"
+  - eu: "ikusten zuen"
+    es: "он/она видел(а)"
+  - eu: "jaten genuen"
+    es: "мы ели"
+  - eu: "bizi nintzen"
+    es: "я жил(а)"
+  - eu: "joaten ginen"
+    es: "мы ходили (регулярно)"
+  - eu: "irakasle nintzen"
+    es: "я был(а) преподавателем"
+  - eu: "jaten ari nintzen"
+    es: "я ел(а) (в тот момент)"
+  - eu: "lanean ari ginen"
+    es: "мы работали (в тот момент)"
+  - eu: "txikitan"
+    es: "в детстве"
+  - eu: "garai hartan"
+    es: "в то время"
+  - eu: "lehen"
+    es: "раньше"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Я сходил(а) (в другой день, один раз)" }
-    - { eu: "Joaten nintzen", es: "Я ходил(а) (привычка)" }
-    - { eu: "Joan naiz", es: "Я сходил(а) (сегодня, недавно)" }
-    - { eu: "Joaten ari nintzen", es: "Я был(а) в пути" }
-    - { eu: "Bizi nintzen Bilbon", es: "Я жил в Бильбао" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Вчера я съездил(а) в Бильбао" }
+  - eu: "Joan nintzen"
+    es: "Я сходил(а) (в другой день, один раз)"
+  - eu: "Joaten nintzen"
+    es: "Я ходил(а) (привычка)"
+  - eu: "Joan naiz"
+    es: "Я сходил(а) (сегодня, недавно)"
+  - eu: "Joaten ari nintzen"
+    es: "Я был(а) в пути"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Я жил(а) в Бильбао"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Вчера я съездил(а) в Бильбао"
 ---
 
 **Имперфект** в баскском языке (*iragan ez-burutua*) в общих чертах соответствует русским формам «ел / жил / ходил / работал». Он используется, чтобы рассказать о:
@@ -98,7 +104,7 @@ exercises:
 | *Filmak ikusten ditut* (я смотрю) | *Filmak ikusten **nituen*** (я смотрел(а)) |
 | *Egunero joaten naiz* (я хожу) | *Egunero **joaten nintzen*** (я ходил(а)) |
 
-> Основной глагол стоит в своей **обычной** форме (-tzen / -ten — той же, что и на уровне А1), а вспомогательный глагол — в **прошедшем времени** (формы из уроков 1 и 2).
+> Основной глагол стоит в своей **обычной** форме (-tzen / -ten — той же, что и на уровне A1), а вспомогательный глагол — в **прошедшем времени** (формы из уроков 1 и 2).
 
 ## Спряжение со вспомогательным глаголом NOR (непереходные)
 
@@ -152,10 +158,10 @@ exercises:
 
 | Русский | Баскский |
 |---|---|
-| Я ел (в тот момент) | *Jaten **ari nintzen*** |
+| Я ел(а) (в тот момент) | *Jaten **ari nintzen*** |
 | Мы работали (в тот момент) | *Lanean **ari ginen*** |
 | Шёл дождь | *Euria **ari zuen*** |
-| Что ты делал (в тот момент)? | *Zer **ari zinen** egiten?* |
+| Что ты делал(а) (в тот момент)? | *Zer **ari zinen** egiten?* |
 
 > Так же, как в настоящем времени *ari naiz*, в прошедшем — *ari nintzen*. Эта форма указывает, что действие было **в процессе** в конкретный момент. (*Euria ari du* → *euria ari zuen*.)
 
@@ -183,7 +189,7 @@ exercises:
 
 ## Частые ловушки
 
-1. **Правильный глагол + -tzen** работает почти всегда. Внимание: *jan → jaten* (не *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Они заучиваются на уровне А1.
+1. **Правильный глагол + -tzen** работает почти всегда. Внимание: *jan → jaten* (не *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Они заучиваются на уровне A1.
 2. **Не переводите дословно конструкции с «был»**: в баскском языке имперфект покрывает большинство случаев описательного прошедшего времени без необходимости добавлять *ari*.
 3. **Вспомогательный глагол тот же**, что и с причастием (*nintzen, nuen*); меняется только форма основного глагола.
 

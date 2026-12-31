@@ -98,7 +98,7 @@ exercises:
 
 ## Конструкция: -t(z)ea
 
-С уровня А1 вы знаете *gustatzen zait* с предметами (*kafea gustatzen zait*). Чтобы сказать, что вам нравится какое-то **действие**, глагол нужно превратить в существительное:
+С уровня A1 вы знаете *gustatzen zait* с предметами (*kafea gustatzen zait*). Чтобы сказать, что вам нравится какое-то **действие**, глагол нужно превратить в существительное:
 
 > **irakurri → irakurtzea** · **abestu → abestea** · **bidaiatu → bidaiatzea** · **kozinatu → kozinatzea**
 

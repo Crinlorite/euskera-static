@@ -5,7 +5,7 @@ code: 01-zer-egin-duzu-intro
 unit: 08-pasado-reciente
 level: a1
 order: 1
-title: Was hast du heute gemacht? — die nahe Vergangenheit
+title: Was hast du heute gemacht? – die nahe Vergangenheit
 estimatedMinutes: 10
 covers:
 - participle-form
@@ -34,13 +34,13 @@ exercises:
   explanation: 'Das ist der Schlüssel: Partizip + Hilfsverb OHNE -tzen ist die nahe Vergangenheit. Mit -tzen drückt es eine Gewohnheit aus.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Ich habe gegessen = jan ___ (Hilfsverb für „ich + Objekt“).
+  prompt: 'Ich habe gegessen (heute) = jan ___ (Hilfsverb für „ich + Objekt“).'
   answers:
   - dut
   explanation: '„Jan“ (essen) ist transitiv, es verwendet also ukan. „Ich“ → *dut*. Ergebnis: *jan dut* (ich habe gegessen).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Ich bin gegangen = joan ___ (Hilfsverb für „ich“ ohne Objekt).
+  prompt: 'Ich bin gegangen (heute) = joan ___ (Hilfsverb für „ich“ ohne Objekt).'
   answers:
   - naiz
   explanation: '„Joan“ (gehen) ist intransitiv, es verwendet also izan. „Ich“ → *naiz*. Ergebnis: *joan naiz* (ich bin gegangen).'
@@ -104,20 +104,20 @@ Im Vergleich zum habituellen Aspekt, den du in der vorigen Einheit kennengelernt
 
 > **Es ist derselbe Unterschied wie im Deutschen** zwischen dem Präsens für Gewohnheiten und dem Perfekt:
 >
-> - *Egunero euskaltegira **joaten naiz**.* — Jeden Tag gehe ich zum Euskaltegi.
-> - *Gaur goizean euskaltegira **joan naiz**.* — Heute Morgen bin ich zum Euskaltegi gegangen.
+> - *Egunero euskaltegira **joaten naiz**.* – Jeden Tag gehe ich zum Euskaltegi.
+> - *Gaur goizean euskaltegira **joan naiz**.* – Heute Morgen bin ich zum Euskaltegi gegangen.
 
 ## Die typische Frage
 
-> *— **Zer egin duzu gaur?*** — Was hast du heute gemacht?
+> *— **Zer egin duzu gaur?*** – Was hast du heute gemacht?
 >
-> *— Lan egin dut, eta gero zinera joan naiz.* — Ich habe gearbeitet und bin dann ins Kino gegangen.
+> *— Lan egin dut, eta gero zinera joan naiz.* – Ich habe gearbeitet und bin dann ins Kino gegangen.
 
 Achte auf die beiden Formen: **lan egin dut** (mit *dut*, weil „arbeiten“ im Baskischen ein Objekt hat) und **joan naiz** (mit *naiz*, weil „gehen“ kein Objekt hat).
 
-## Die zwei Hilfsverben — eine kurze Wiederholung
+## Die zwei Hilfsverben – eine kurze Wiederholung
 
-### Mit izan (NOR) — naiz / zara / da / gara / zarete / dira
+### Mit izan (NOR) – naiz / zara / da / gara / zarete / dira
 
 | Pronomen | Hilfsverb | Beispiel |
 |---|---|---|
@@ -128,7 +128,7 @@ Achte auf die beiden Formen: **lan egin dut** (mit *dut*, weil „arbeiten“ im
 | zuek (ihr) | zarete | *etorri **zarete*** (ihr seid gekommen) |
 | haiek (sie) | dira | *joan **dira*** (sie sind gegangen) |
 
-### Mit ukan (NOR-NORK) — dut / duzu / du / dugu / duzue / dute
+### Mit ukan (NOR-NORK) – dut / duzu / du / dugu / duzue / dute
 
 | Pronomen | Hilfsverb | Beispiel |
 |---|---|---|

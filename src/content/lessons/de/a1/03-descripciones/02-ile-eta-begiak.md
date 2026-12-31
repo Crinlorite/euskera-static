@@ -90,22 +90,22 @@ exercises:
 - id: ex-ileg-mp
   type: match-pairs
   pairs:
-  - eu: ile beltza
-    es: schwarze Haare
-  - eu: ile horia
-    es: blonde Haare
-  - eu: ile motza
-    es: kurze Haare
-  - eu: ile luzea
-    es: lange Haare
-  - eu: begi urdinak
-    es: blaue Augen
-  - eu: begi marroiak
-    es: braune Augen
-  - eu: bizarduna
-    es: mit Bart
-  - eu: betaurrekoduna
-    es: mit Brille
+  - eu: "ile beltza"
+    es: "schwarzes Haar"
+  - eu: "ile horia"
+    es: "blondes Haar"
+  - eu: "ile motza"
+    es: "kurzes Haar"
+  - eu: "ile luzea"
+    es: "langes Haar"
+  - eu: "begi urdinak"
+    es: "blaue Augen"
+  - eu: "begi marroiak"
+    es: "braune Augen"
+  - eu: "bizarduna"
+    es: "mit Bart"
+  - eu: "betaurrekoduna"
+    es: "mit Brille"
 ---
 
 Um Haare und Augen auf Baskisch zu beschreiben, verwendet man **ukan** („haben“), wie im Deutschen *ich habe schwarzes Haar*, *ich habe blaue Augen*, und nicht **izan** („sein“).
@@ -128,8 +128,8 @@ Das Wort für „Haar“ ist **ile** (mit Artikel: *ilea*). Die Adjektive stehen
 
 > Das Haar steht im Baskischen im **Singular**, auch wenn man auf Deutsch oft „die Haare“ sagt. Deshalb verwendet man *dut* / *du* (nicht *ditut* / *ditu*).
 
-- *Ile beltza eta luzea **dut**.* — Ich habe schwarzes und langes Haar.
-- *Maialenek ile kizkurra **du**.* — Maialen hat lockiges Haar.
+- *Ile beltza eta luzea **dut**.* – Ich habe schwarzes und langes Haar.
+- *Maialenek ile kizkurra **du**.* – Maialen hat lockiges Haar.
 
 ## Augen: begiak
 
@@ -144,8 +144,8 @@ Im Gegensatz zum Haar ist „die Augen“ **Plural** (*begiak*). Daher stehen au
 | *begi argiak* | helle Augen |
 | *begi ilunak* | dunkle Augen |
 
-- *Begi urdinak **ditut**.* — Ich habe blaue Augen.
-- *Mikelek begi marroiak **ditu**.* — Mikel hat braune Augen.
+- *Begi urdinak **ditut**.* – Ich habe blaue Augen.
+- *Mikelek begi marroiak **ditu**.* – Mikel hat braune Augen.
 
 ## Andere Merkmale: das Suffix -dun
 
@@ -160,8 +160,8 @@ Um „der/die X trägt“ oder „mit X“ zu sagen, hat das Baskische ein sehr 
 
 Diese werden mit **izan** verwendet, da sie eine Eigenschaft wie ein Adjektiv beschreiben:
 
-- *Hura biboteduna da.* — Er trägt einen Schnurrbart.
-- *Nire aitona burusoila da.* — Mein Großvater ist kahl.
+- *Hura biboteduna da.* – Er trägt einen Schnurrbart.
+- *Nire aitona burusoila da.* – Mein Großvater ist kahl.
 
 ## Alles zusammenfügen
 

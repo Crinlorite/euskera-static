@@ -19,7 +19,7 @@ exercises:
   - Mui guapa
   - Demasiao pequeña
   answer: 1
-  explanation: 'El *-egi* de la unidá 04 (gehiegi/gutxiegi) aplicáu a la talla: handi**egi**a = demasiáu grande; txiki**egi**a = demasiáu pequeña.'
+  explanation: 'El *-egi* de la unidá 04 (gehiegi/gutxiegi) aplicáu a la talla: handi**egi**a = demasiao grande; txiki**egi**a = demasiao pequeña.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Quies devolver daqué y recuperar el dineru. Dices…"
@@ -32,7 +32,7 @@ exercises:
   explanation: "*Dirua itzuliko didazue?* = ¿devolvéisme'l dineru? *Itzuli* ye'l verbu estrella de la lleición: devolver Y volver. Güeyu: *Dirua itzuli nahi nuke* sería \"(yo) querría devolver el dineru\"."
 - id: ex-a2-ge5-mc3
   type: multiple-choice
-  prompt: Pa cambiar o devolver daqué, casi siempre te van pidir…
+  prompt: 'Pa cambiar o devolver daqué, cuasi siempre te van pidir…'
   options:
   - Pasahitza
   - Errolda-agiria
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "¿Puedo probar estos pantalones? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = probar(se). Con ahalera: proba **ditzaket** o, col raigañu, **proba ditzaket** (plural: les prendes \"praka\" van en plural, como n'asturianu)."
+  explanation: '*Probatu* = probar(se). Con ahalera: **proba ditzaket** (plural: les prendes "praka" van en plural, como n''asturianu).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Quédame pequeñu; quiero cambialo = txiki geratzen zait; ___ nahi dut.
@@ -52,24 +52,38 @@ exercises:
   - aldatu
   - trukatu
   - kanbiatu
-  explanation: '*Aldatu* = cambiar. *Geratzen zait* = quédame (NOR-NORI: la prenda A MÍ).'
+  explanation: '*Aldatu* = cambiar. *Geratzen zait* = quédame (NOR-NORI: la prenda A MIN).'
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "probar(se)" }
-    - { eu: "probagela", es: "el probador" }
-    - { eu: "neurria", es: "la talla" }
-    - { eu: "ondo geratzen zait", es: "quédame bien" }
-    - { eu: "txikiegia", es: "demasiáu pequeñu" }
-    - { eu: "handiegia", es: "demasiáu grande" }
-    - { eu: "aldatu", es: "cambiar" }
-    - { eu: "itzuli", es: "devolver" }
-    - { eu: "dirua itzuli", es: "devolver el dineru" }
-    - { eu: "tiketa", es: "el tique" }
-    - { eu: "merkealdia", es: "les rebaixes" }
-    - { eu: "deskontua", es: "el descuentu" }
-    - { eu: "beste kolore batean", es: "n'otru color" }
-    - { eu: "akats bat dauka", es: "tien un defeutu" }
+  - eu: "probatu"
+    es: "probar(se)"
+  - eu: "probagela"
+    es: "el probador"
+  - eu: "neurria"
+    es: "la talla"
+  - eu: "ondo geratzen zait"
+    es: "quédame bien"
+  - eu: "txikiegia"
+    es: "demasiao pequeñu"
+  - eu: "handiegia"
+    es: "demasiao grande"
+  - eu: "aldatu"
+    es: "cambiar"
+  - eu: "itzuli"
+    es: "devolver"
+  - eu: "dirua itzuli"
+    es: "devolver el dineru"
+  - eu: "tiketa"
+    es: "el tique"
+  - eu: "merkealdia"
+    es: "les rebaxes"
+  - eu: "deskontua"
+    es: "el descuentu"
+  - eu: "beste kolore batean"
+    es: "n'otru color"
+  - eu: "akats bat dauka"
+    es: "tien un defeutu"
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:

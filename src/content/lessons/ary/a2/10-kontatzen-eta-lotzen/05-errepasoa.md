@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: 'Gaztetan + egunero + egiten nuen = الماضي ديال العادة. الثلاثة الأخرين: الماضي القريب / المستقبل / دابا نيشان.'
+  explanation: 'Gaztetan + egunero + egiten nuen = الماضي ديال العادة. التلاتة الأخرين: الماضي القريب / المستقبل / دابا نيشان.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: مراجعة · "ما عرفتش واش المتحف غادي يكون محلول" = …
@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'سؤال غير مباشر فالمستقبل: egongo da → egongo de**n**. ب -la غادي تكون تأكيد («بلي محلول»)، ماشي شك.'
+  explanation: 'سؤال غير مباشر فالمستقبل: egongo da → egongo de**n**. بـ -la غادي تكون تأكيد («بلي محلول»)، ماشي شك.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: مراجعة · ملي كنت صغيرة، كنت كنمشي للبحر = txikia ___, hondartzara joan ohi nintzen.

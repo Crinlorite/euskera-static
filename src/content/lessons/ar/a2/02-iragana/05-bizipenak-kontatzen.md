@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-a2-ir5-mc1
   type: multiple-choice
-  prompt: للتعبير عن "أولاً"، "ثم"، "أخيرًا" في سرد ما، ما هو الترتيب الصحيح؟
+  prompt: 'للتعبير عن "أولًا"، "ثم"، "أخيرًا" في سرد ما، ما هو الترتيب الصحيح؟'
   options:
   - lehenengo... gero... azkenean
   - azkenean... lehenengo... gero
   - gero... lehenengo... azkenean
   - beti... askotan... inoiz
   answer: 0
-  explanation: '*Lehenengo* = أولاً؛ *gero* = ثم؛ *azkenean* = أخيرًا. هذا هو التسلسل القياسي لربط الأحداث.'
+  explanation: '*Lehenengo* = أولًا؛ *gero* = ثم؛ *azkenean* = أخيرًا. هذا هو التسلسل القياسي لربط الأحداث.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
   prompt: "للحديث عن المشهد في الخلفية (كيف كان اليوم، أين كانوا) في قصة ما، أي زمن ماضٍ أستخدم؟"
@@ -34,43 +34,43 @@ exercises:
   explanation: "المشهد والوصف والعادات تأتي في الماضي الناقص. أما الأحداث المحددة التي تدفع القصة إلى الأمام فتأتي في صيغة *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: ذهبت إلى *Donosti* قبل شهر = *Duela hilabete Donostiara joan* ___ .
+  prompt: 'ذهبت إلى دونوستيا قبل شهر = *Duela hilabete Donostiara joan* ___ .'
   answers:
   - nintzen
   explanation: 'حدث محدد في الماضي: *partizipioa + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: أولاً / في البداية
-  - eu: ondoren
-    es: بعد ذلك
-  - eu: gero
-    es: ثم
-  - eu: azkenean
-    es: أخيرًا / في النهاية
-  - eu: bat-batean
-    es: فجأة
-  - eu: bitartean
-    es: في هذه الأثناء
-  - eu: geroago
-    es: لاحقًا
-  - eu: orduan
-    es: حينها / عندئذ
-  - eu: 'duela bost urte'
-    es: 'قبل خمس سنوات'
-  - eu: '1990ean jaio nintzen'
-    es: 'ولدت عام 1990'
-  - eu: '2010ean hasi nintzen'
-    es: 'بدأت عام 2010'
-  - eu: ezagutu
-    es: تعرف (على شخص ما)
-  - eu: oroitzapen
-    es: ذكرى
-  - eu: bidaiatu
-    es: سافر
-  - eu: ezkondu
-    es: تزوج
+  - eu: "lehenengo"
+    es: "أولًا / في البداية"
+  - eu: "ondoren"
+    es: "بعد ذلك"
+  - eu: "gero"
+    es: "ثم"
+  - eu: "azkenean"
+    es: "أخيرًا / في النهاية"
+  - eu: "bat-batean"
+    es: "فجأة"
+  - eu: "bitartean"
+    es: "في هذه الأثناء"
+  - eu: "geroago"
+    es: "لاحقًا"
+  - eu: "orduan"
+    es: "حينها / عندئذ"
+  - eu: "duela bost urte"
+    es: "قبل خمس سنوات"
+  - eu: "1990ean jaio nintzen"
+    es: "ولدت عام 1990"
+  - eu: "2010ean hasi nintzen"
+    es: "بدأت عام 2010"
+  - eu: "ezagutu"
+    es: "تعرف (على شخص ما)"
+  - eu: "oroitzapen"
+    es: "ذكرى"
+  - eu: "bidaiatu"
+    es: "سافر"
+  - eu: "ezkondu"
+    es: "تزوج"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:

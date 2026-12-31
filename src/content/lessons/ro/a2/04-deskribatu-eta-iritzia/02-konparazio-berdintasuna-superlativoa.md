@@ -30,7 +30,7 @@ exercises:
     - "onena"
     - "oso ona"
   answer: 2
-  explanation: "*Onena* (sau *hoberena*) = \"cel/cea mai bun(ă)\". *Onena* este regulat (*on* + *-ena*); *hoberena* se formează pe *hobe*."
+  explanation: '*Onena* (sau *hoberena*) = "cel/cea mai bun/ă". *Onena* este regulat (*on* + *-ena*); *hoberena* se formează pe *hobe*.'
 - id: ex-a2-de2-fb1
   type: fill-in-blank
   prompt: Este cel mai frumos film = Filmik ___ da.
@@ -86,12 +86,12 @@ exercises:
 
 În această lecție, completezi familia comparațiilor cu două piese:
 
-1. **Egalitate** ("la fel de... ca", "la fel de mult ca"): *bezain*, *adina*, *beste*.
-2. **Superlativ** ("cel mai..."): *-en + a*.
+1. **Egalitate** („la fel de... ca”, „la fel de mult ca”): *bezain*, *adina*, *beste*.
+2. **Superlativ** („cel mai...”): *-en + a*.
 
 ## Egalitate: *bezain*
 
-Pentru "la fel de... ca" cu adjectiv sau adverb:
+Pentru „la fel de... ca” cu adjectiv sau adverb:
 
 > **X bezain Y**
 
@@ -106,7 +106,7 @@ Pentru "la fel de... ca" cu adjectiv sau adverb:
 
 ## Egalitate de cantitate: *adina / beste*
 
-Pentru "la fel de mult ca" cu substantiv sau cantitate:
+Pentru „la fel de mult ca” cu substantiv sau cantitate:
 
 | Română | Bască |
 |---|---|
@@ -139,7 +139,7 @@ O altă formă de egalitate, de data aceasta de **mod** sau **manieră**:
 
 ## Superlativ: *-en + a*
 
-Pentru "cel mai..." adaugi **-en** la adjectiv sau adverb + articolul **-a**:
+Pentru „cel mai...” adaugi **-en** la adjectiv sau adverb + articolul **-a**:
 
 | Adjectiv | Superlativ |
 |---|---|

@@ -5,7 +5,7 @@ code: 02-non-dago
 unit: 05-mi-pueblo
 level: a1
 order: 2
-title: Wo ist es? — der Fall NON
+title: Wo ist es? – der Fall NON
 estimatedMinutes: 12
 covers:
 - locative-non
@@ -44,17 +44,17 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
-  explanation: '"Non" = „wo“. Mit "dago" fragst du nach einer einzigen Sache; sind es mehrere, verwendet man "daude": "Non daude?" (wo sind sie?).'
+  explanation: '„Non“ = „wo“. Mit „dago“ fragst du nach einer einzigen Sache; sind es mehrere, verwendet man „daude“: „Non daude?“ (wo sind sie?).'
 - id: ex-nd-mc2
   type: multiple-choice
-  prompt: '"Banketxean nago" bedeutet...'
+  prompt: '„Banketxean nago“ bedeutet...'
   options:
   - Ich bin von der Bank
   - Ich gehe zur Bank
   - Ich bin in der Bank
   - Ich komme von der Bank
   answer: 2
-  explanation: '"-an" zeigt den Ort an; "nago" ist „ich bin“ (egon).'
+  explanation: '„-an“ zeigt den Ort an; „nago“ ist „ich bin“ (egon).'
 - id: ex-nd-fc
   type: flashcards
   cards:
@@ -108,10 +108,10 @@ Du kennst bereits das Suffix **`-(e)n`** aus der Lektion „Wo du wohnst“ (*Bi
 
 Um zu fragen, **wo ist...?**, verwenden wir:
 
-- **Non dago …?** — Wo ist + (Subjekt im Singular)?
-- **Non daude …?** — Wo sind + (Subjekt im Plural)?
-- **Non zaude?** — Wo bist du?
-- **Non nago?** — Wo bin ich?
+- **Non dago …?** – Wo ist + (Subjekt im Singular)?
+- **Non daude …?** – Wo sind + (Subjekt im Plural)?
+- **Non zaude?** – Wo bist du?
+- **Non nago?** – Wo bin ich?
 
 Das Verb ist **egon** („sein“), das du bereits in Einheit 3 gesehen hast. Erinnere dich an die Formen:
 
@@ -138,18 +138,18 @@ Um zu sagen, **wo etwas ist**, füge das Suffix **`-(e)an`** an den Ort an:
 
 ## Vollständige Beispiele
 
-- **Botika kalean dago.** — Die Apotheke ist in der Straße.
-- **Liburuak mahaian daude.** — Die Bücher sind auf dem Tisch.
-- **Ikaslea ikasgelan dago.** — Der Schüler ist im Klassenzimmer.
-- **Aita tabernan dago.** — Papa ist in der Bar.
-- **Ni euskaltegian nago.** — Ich bin im Euskaltegi.
-- **Bilbo Bizkaian dago.** — Bilbao ist in Bizkaia.
+- **Botika kalean dago.** – Die Apotheke ist in der Straße.
+- **Liburuak mahaian daude.** – Die Bücher sind auf dem Tisch.
+- **Ikaslea ikasgelan dago.** – Der Schüler ist im Klassenzimmer.
+- **Aita tabernan dago.** – Papa ist in der Bar.
+- **Ni euskaltegian nago.** – Ich bin im Euskaltegi.
+- **Bilbo Bizkaian dago.** – Bilbao ist in Bizkaia.
 
 ## Mini-Dialog
 
-> — *Aupa! **Non dago** liburutegia?* — Hallo! Wo ist die Bibliothek?
+> — *Aupa! **Non dago** liburutegia?* – Hallo! Wo ist die Bibliothek?
 >
-> — *Liburutegia plazan dago, eskolaren ondoan.* — Die Bibliothek ist auf dem Platz, neben der Schule.
+> — *Liburutegia plazan dago, eskolaren ondoan.* – Die Bibliothek ist auf dem Platz, neben der Schule.
 >
 > — *Eskerrik asko!*
 

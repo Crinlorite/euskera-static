@@ -59,24 +59,24 @@ exercises:
 - id: ex-10-03-fc
   type: flashcards
   cards:
-  - eu: Nor da hau?
-    es: Cine este acesta/aceasta?
-  - eu: Hau nire laguna da.
-    es: Aceasta este prietena mea.
-  - eu: Hau Egoitz da.
-    es: Acesta este Egoitz.
-  - eu: Bera nire bizilaguna da.
-    es: El/ea este vecinul/vecina mea.
-  - eu: Bera erizaina da.
-    es: El/ea este asistent/ă medical/ă.
-  - eu: Hauek nire lankideak dira.
-    es: Aceștia sunt colegii mei de muncă.
-  - eu: Pozten naiz zu ezagutzeaz
-    es: Încântat/ă de cunoștință.
-  - eu: Aspaldiko!
-    es: Cât timp a trecut!
-  - eu: Ezagutzen al duzu?
-    es: O/Îl cunoști?
+  - eu: "Nor da hau?"
+    es: "Cine este acesta/aceasta?"
+  - eu: "Hau nire laguna da."
+    es: "Aceasta este prietena mea."
+  - eu: "Hau Egoitz da."
+    es: "Acesta este Egoitz."
+  - eu: "Bera nire bizilaguna da."
+    es: "El/ea este vecinul meu/vecina mea."
+  - eu: "Bera erizaina da."
+    es: "El/ea este asistent/ă medical/ă."
+  - eu: "Hauek nire lankideak dira."
+    es: "Aceștia sunt colegii mei de muncă."
+  - eu: "Pozten naiz zu ezagutzeaz"
+    es: "Încântat/ă de cunoștință."
+  - eu: "Aspaldiko!"
+    es: "Cât timp a trecut!"
+  - eu: "Ezagutzen al duzu?"
+    es: "O/Îl cunoști?"
 ---
 
 Până acum ai învățat să vorbești despre tine (*Ni X naiz*) și despre interlocutorul tău (*Zu X zara*). În această lecție adaugi piesa care lipsește: **a vorbi despre o altă persoană**, a o prezenta, a spune cine este și ce face.
@@ -99,7 +99,7 @@ Până acum ai învățat să vorbești despre tine (*Ni X naiz*) și despre int
 | **horiek** | aceia, acelea |
 | **haiek** | aceia, acelea (de acolo) |
 
-## Prezentarea cuiva cu "Hau ... da"
+## Prezentarea cuiva cu „Hau ... da”
 
 Formula de bază este:
 

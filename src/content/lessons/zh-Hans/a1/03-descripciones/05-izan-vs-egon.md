@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-ive-mc1
   type: multiple-choice
-  prompt: 要说“Maialen很快乐（总的来说，她就是这样的人）”，我们用…
+  prompt: '要说“Maialen很快乐（总的来说，她就是这样的人）”，我们用……'
   options:
   - Maialen alai dago
   - Maialen alaia da
@@ -24,7 +24,7 @@ exercises:
   explanation: 稳定的性质 → *izan* + 带 `-a` 的形容词。
 - id: ex-ive-mc2
   type: multiple-choice
-  prompt: "要说“今天Maialen很高兴/开心（这是一种状态）”，我们用…"
+  prompt: '要说“今天Maialen很高兴/开心（这是一种状态）”，我们用……'
   options:
     - "Maialen pozik dago"
     - "Maialen alaia da"

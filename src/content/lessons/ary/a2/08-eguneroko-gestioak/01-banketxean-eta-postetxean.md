@@ -49,34 +49,34 @@ exercises:
 - id: ex-a2-ge1-fc
   type: flashcards
   cards:
-  - eu: banketxea
-    es: البنكة
-  - eu: postetxea
-    es: البوسطة
-  - eu: kontua
-    es: الحساب
-  - eu: dirua atera
-    es: تجبد الفلوس
-  - eu: dirua sartu
-    es: تدخل الفلوس
-  - eu: transferentzia
-    es: التحويل (الفيرمون)
-  - eu: kutxazaina
-    es: الگيشي الأوتوماتيكي
-  - eu: txartela
-    es: الكارطة
-  - eu: gutuna
-    es: البرية
-  - eu: paketea
-    es: الكولي
-  - eu: zigilua
-    es: التنبر
-  - eu: bidali
-    es: صيفط
-  - eu: jaso
-    es: توصل ب
-  - eu: sinatu
-    es: سيني
+  - eu: "banketxea"
+    es: "البنكة"
+  - eu: "postetxea"
+    es: "البوسطة"
+  - eu: "kontua"
+    es: "الحساب"
+  - eu: "dirua atera"
+    es: "تجبد الفلوس"
+  - eu: "dirua sartu"
+    es: "تدخل الفلوس"
+  - eu: "transferentzia"
+    es: "التحويل (الفيرمون)"
+  - eu: "kutxazaina"
+    es: "الگيشي الأوتوماتيكي"
+  - eu: "txartela"
+    es: "الكارطة"
+  - eu: "gutuna"
+    es: "البرية"
+  - eu: "paketea"
+    es: "الكولي"
+  - eu: "zigilua"
+    es: "التنبر"
+  - eu: "bidali"
+    es: "صيفط"
+  - eu: "jaso"
+    es: "توصل بـ"
+  - eu: "sinatu"
+    es: "سيني"
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:

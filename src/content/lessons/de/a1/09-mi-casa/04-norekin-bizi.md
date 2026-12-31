@@ -5,7 +5,7 @@ code: 04-norekin-bizi
 unit: 09-mi-casa
 level: a1
 order: 4
-title: Norekin bizi zara? — Mit wem wohnst du?
+title: Norekin bizi zara? – Mit wem wohnst du?
 estimatedMinutes: 10
 covers:
 - companions-rekin
@@ -66,7 +66,7 @@ exercises:
     - { eu: "nire pisua da", es: "es ist meine eigene Wohnung" }
 ---
 
-Eine der grundlegenden Fragen, um jemanden kennenzulernen, ist **Norekin bizi zara?** — „Mit wem wohnst du?“. Die Antwort verwendet das Suffix **`-(r)ekin`**, das **Soziativ** genannt wird, welches das „mit“ der Begleitung im Baskischen ist.
+Eine der grundlegenden Fragen, um jemanden kennenzulernen, ist **Norekin bizi zara?** – „Mit wem wohnst du?“. Die Antwort verwendet das Suffix **`-(r)ekin`**, das **Soziativ** genannt wird, welches das „mit“ der Begleitung im Baskischen ist.
 
 ## Das Suffix `-rekin`
 
@@ -95,8 +95,8 @@ Es wird an das Substantiv angehängt, das bereits seinen Artikel hat:
 
 Wenn du alleine wohnst, musst du `-rekin` nicht verwenden:
 
-- **Bakarrik bizi naiz.** — Ich wohne alleine.
-- **Bakarrik bizi naiz, baina katu batekin.** — Ich wohne alleine, aber mit einer Katze.
+- **Bakarrik bizi naiz.** – Ich wohne alleine.
+- **Bakarrik bizi naiz, baina katu batekin.** – Ich wohne alleine, aber mit einer Katze.
 
 ## Die häufigsten Wohnformen
 
@@ -112,9 +112,9 @@ Wenn du alleine wohnst, musst du `-rekin` nicht verwenden:
 
 ## Miete oder Eigentum
 
-- **Alokairuan bizi naiz.** — Ich wohne zur Miete.
-- **Nire pisua da.** — Das ist meine eigene Wohnung.
-- **Errenta gora doa.** — Die Miete steigt. *(umgangssprachlich)*
+- **Alokairuan bizi naiz.** – Ich wohne zur Miete.
+- **Nire pisua da.** – Das ist meine eigene Wohnung.
+- **Errenta gora doa.** – Die Miete steigt. *(umgangssprachlich)*
 
 ## Beispielgespräch
 

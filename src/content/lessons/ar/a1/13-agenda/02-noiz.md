@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-noiz-mc1
   type: multiple-choice
-  prompt: '"غدًا" بلغة الباسك هي...'
+  prompt: '"غدًا" باللغة الباسكية هي...'
   options:
   - atzo
   - gaur

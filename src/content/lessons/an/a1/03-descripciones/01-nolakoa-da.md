@@ -46,55 +46,55 @@ exercises:
 - id: ex-nlk-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: ¿Cómo yes?
-  - eu: Nolakoa da?
-    es: ¿Cómo ye (él/ella)?
-  - eu: altua
-    es: alto/alta
-  - eu: baxua
-    es: baixo/baixa
-  - eu: handia
-    es: gran
-  - eu: txikia
-    es: chicot/chicota
-  - eu: lodia
-    es: gordo/gorda
-  - eu: argala
-    es: delgau/delgada
-  - eu: gaztea
-    es: choven
-  - eu: heldua
-    es: adulto/adulta (mayor)
-  - eu: zaharra
-    es: viello/viella
-  - eu: polita
-    es: polito/guapo
-  - eu: itsusia
-    es: feo/fea
-  - eu: ederra
-    es: fermoso/fermosa
-  - eu: dotorea
-    es: elegant
+  - eu: "Nolakoa zara?"
+    es: "¿Cómo yes?"
+  - eu: "Nolakoa da?"
+    es: "¿Cómo ye (él/ella)?"
+  - eu: "altua"
+    es: "alto/alta"
+  - eu: "baxua"
+    es: "baixo/baixa"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "chicot/chicota"
+  - eu: "lodia"
+    es: "gordo/gorda"
+  - eu: "argala"
+    es: "delgau/delgada"
+  - eu: "gaztea"
+    es: "choven"
+  - eu: "heldua"
+    es: "adulto/adulta (mayor)"
+  - eu: "zaharra"
+    es: "viello/viella"
+  - eu: "polita"
+    es: "polito/guapo"
+  - eu: "itsusia"
+    es: "fiero/fiera"
+  - eu: "ederra"
+    es: "fermoso/fermosa"
+  - eu: "dotorea"
+    es: "elegant"
 - id: ex-nlk-mp
   type: match-pairs
   pairs:
-  - eu: altua
-    es: alto
-  - eu: baxua
-    es: baixo
-  - eu: handia
-    es: grande
-  - eu: txikia
-    es: chicot
-  - eu: lodia
-    es: gordo
-  - eu: argala
-    es: delgau
-  - eu: polita
-    es: polito
-  - eu: itsusia
-    es: feo
+  - eu: "altua"
+    es: "alto"
+  - eu: "baxua"
+    es: "baixo"
+  - eu: "handia"
+    es: "gran"
+  - eu: "txikia"
+    es: "chicot"
+  - eu: "lodia"
+    es: "gordo"
+  - eu: "argala"
+    es: "delgau"
+  - eu: "polita"
+    es: "polito"
+  - eu: "itsusia"
+    es: "fiero"
 ---
 
 Cuan quiers describir cómo ye una persona u una cosa de traza **estable** (fisicament, en cheneral), en basco emplegamos a pregunta **Nolakoa da?** ("¿cómo ye?") y respondemos con o verbo **izan** + un adchectivo con a marca `-a` final.

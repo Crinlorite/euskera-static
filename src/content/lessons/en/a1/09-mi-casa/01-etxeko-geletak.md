@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-01-mp
   type: match-pairs
   pairs:
-  - eu: sukaldea
-    es: kitchen
-  - eu: logela
-    es: bedroom
-  - eu: komuna
-    es: bathroom
-  - eu: egongela
-    es: living room
-  - eu: sarrera
-    es: entrance hall
-  - eu: korridorea
-    es: corridor
+  - eu: "sukaldea"
+    es: "kitchen"
+  - eu: "logela"
+    es: "bedroom"
+  - eu: "komuna"
+    es: "bathroom"
+  - eu: "egongela"
+    es: "living room"
+  - eu: "sarrera"
+    es: "entrance"
+  - eu: "korridorea"
+    es: "corridor"
 - id: ex-09-01-mc1
   type: multiple-choice
   prompt: You want to take a shower. Which room do you go to?

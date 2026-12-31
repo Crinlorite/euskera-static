@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: "\"1990ean jaio nintzen Gasteizen\" signifique…"
   options:
-    - "En 1990 demorèri en Vitòria"
-    - "Neishegui en 1990 en Vitòria"
-    - "Me mudèri a Vitòria en 1990"
-    - "Trabalhèri en Vitòria enquia 1990"
+  - 'En 1990 viuia en Vitòria'
+  - 'Neishí en 1990 en Vitòria'
+  - 'Me mudè tà Vitòria en 1990'
+  - 'Trabalhè en Vitòria enquia 1990'
   answer: 1
-  explanation: "*Jaio* = néisher: jaio nintzen = neishegui. Damb er an en inesiu: 1990**ean** (en 1990; *hamar* acabe en consonanta: compare damb 1982**an**)."
+  explanation: '*Jaio* = néisher: jaio nintzen = neishí. Damb er an en inesiu: 1990**ean** (en 1990; *hamar* acabe en consonanta: compara damb 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Quin ei er ORDE naturau d'ua biografia?
@@ -35,7 +35,7 @@ exercises:
   prompt: Se maridèren en 2015 = 2015ean ezkondu ___.
   answers:
   - ziren
-  explanation: 'Eths dus, NOR plurau en passat: **ziren**. *Ezkondu* = maridar-se.'
+  explanation: 'Es dus, NOR plurau en passat: **ziren**. *Ezkondu* = maridar-se.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
   prompt: Estudièc medecina en Bilbao = medikuntza-ikasketak Bilbon egin ___.
@@ -45,49 +45,49 @@ exercises:
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
-  - eu: jaio
-    es: néisher
-  - eu: hazi
-    es: créisher
-  - eu: ikasketak egin
-    es: estudiar (har estudis)
-  - eu: lanean hasi
-    es: començar a trabalhar
-  - eu: ezkondu
-    es: maridar-se
-  - eu: seme-alabak izan
-    es: auer mainatges
-  - eu: bizi izan
-    es: víuer (ua epòca)
-  - eu: erretiroa hartu
-    es: jubilar-se
-  - eu: hil
-    es: morir
-  - eu: gaztaroa
-    es: era joenessa
-  - eu: ezaguna egin zen
-    es: se hec coneishut/uda
-  - eu: sari bat irabazi zuen
-    es: guanhèc un prèmi
-  - eu: garai hartan
-    es: en aquera epòca
-  - eu: urte askoan
-    es: pendent fòrça ans
+  - eu: "jaio"
+    es: "néisher"
+  - eu: "hazi"
+    es: "créisher"
+  - eu: "ikasketak egin"
+    es: "estudiar (hèr estudis)"
+  - eu: "lanean hasi"
+    es: "començar a trabalhar"
+  - eu: "ezkondu"
+    es: "maridar-se"
+  - eu: "seme-alabak izan"
+    es: "auer mainatges"
+  - eu: "bizi izan"
+    es: "víuer (ua epòca)"
+  - eu: "erretiroa hartu"
+    es: "jubilar-se"
+  - eu: "hil"
+    es: "morir"
+  - eu: "gaztaroa"
+    es: "era joenessa"
+  - eu: "ezaguna egin zen"
+    es: "se hec coneishut/uda"
+  - eu: "sari bat irabazi zuen"
+    es: "guanhèc un prèmi"
+  - eu: "garai hartan"
+    es: "en aquera epòca"
+  - eu: "urte askoan"
+    es: "pendent fòrça ans"
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:
-  - eu: 1957an jaio zen
-    es: Neishec en 1957
-  - eu: Parisen hazi zen
-    es: Creishec en París
-  - eu: Kimika ikasi zuen
-    es: Estudièc quimia
-  - eu: 1984an ezkondu ziren
-    es: Se maridèren en 1984
-  - eu: Hiru seme-alaba izan zituzten
-    es: Agueren tres hilhs
-  - eu: 2020an erretiroa hartu zuen
-    es: Se jubilèc en 2020
+  - eu: "1957an jaio zen"
+    es: "Neishec en 1957"
+  - eu: "Parisen hazi zen"
+    es: "Creishec en París"
+  - eu: "Kimika ikasi zuen"
+    es: "Estudièc quimica"
+  - eu: "1984an ezkondu ziren"
+    es: "Se maridèren en 1984"
+  - eu: "Hiru seme-alaba izan zituzten"
+    es: "Aueren tres hilhs"
+  - eu: "2020an erretiroa hartu zuen"
+    es: "Se jubilèc en 2020"
 ---
 
 Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva reina deth tòn passat: **explicar ua vida sancera**, era tua o era de quinsevolh. Ei ER exercici classic d'examen A2 e, ath madeish temps, era milhora manèra de conéisher a quauquarrés.

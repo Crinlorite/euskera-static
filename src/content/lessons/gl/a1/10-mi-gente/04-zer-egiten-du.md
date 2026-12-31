@@ -129,7 +129,7 @@ O sufixo **`-(e)an`** ("en") xa o coñeces da unidade de barrio e de residencia.
 | euskaltegia (academia de éuscaro) | *euskaltegi**an** lan egiten du* |
 | etxean (na casa) | *etxean lan egiten du* |
 
-> Lembra: se a palabra acaba en `-a` orgánica (tabern**a**), mantense → *tabernan*. Se acaba en consoante (hotel), intercálase `-e-` → *hotelean*.
+> Lembra: se a palabra acaba en `-a` orgánico (tabern**a**), mantense → *tabernan*. Se acaba en consoante (hotel), intercálase `-e-` → *hotelean*.
 
 ## Profesión + lugar = retrato completo
 

@@ -83,22 +83,22 @@ exercises:
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: سعيد
-  - eu: triste
-    es: حزين
-  - eu: nekatuta
-    es: متعب
-  - eu: haserre
-    es: غاضب
-  - eu: gaixorik
-    es: مريض
-  - eu: ondo
-    es: بخير
-  - eu: gaizki
-    es: بحال سيئة
-  - eu: lasai
-    es: هادئ (الآن)
+  - eu: "pozik"
+    es: "سعيد"
+  - eu: "triste"
+    es: "حزين"
+  - eu: "nekatuta"
+    es: "متعب"
+  - eu: "haserre"
+    es: "غاضب"
+  - eu: "gaixorik"
+    es: "مريض"
+  - eu: "ondo"
+    es: "بخير"
+  - eu: "gaizki"
+    es: "بحالة سيئة"
+  - eu: "lasai"
+    es: "هادئ (الآن)"
 ---
 
 في اللغة الباسكية يوجد فعلان لمعنى «يكون». أنت تعرف بالفعل **izan** ("يكون" للصفات الثابتة). الآن جاء دور **egon**، الذي يُترجم بـ "يكون" عندما نتحدث عن **الحالات العابرة**: كيف حال شخص ما اليوم، الآن، في هذه اللحظة.

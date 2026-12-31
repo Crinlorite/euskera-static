@@ -22,17 +22,17 @@ exercises:
   - dauzkat
   - dut
   - daukat
-  explanation: '"Ditut" = "ich habe (mehrere)" — Form von "ukan" (haben) NOR-NORK.'
+  explanation: '„Ditut“ = „ich habe (mehrere)“ – Form von „ukan“ (haben) NOR-NORK.'
 - id: ex-zs-mc1
   type: multiple-choice
-  prompt: Wie sagt man "drei" auf Baskisch?
+  prompt: 'Wie sagt man „drei“ auf Baskisch?'
   options:
   - bat
   - bi
   - hiru
   - lau
   answer: 2
-  explanation: '"Hiru" = 3. Die ersten vier Zahlen sind: bat (1), bi (2), hiru (3), lau (4).'
+  explanation: '„Hiru“ = 3. Die ersten vier Zahlen sind: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -96,21 +96,21 @@ Um darüber zu sprechen, wie viele Mitglieder eine Familie hat, verwenden wir:
 
 Hier kommt eine erste Form des Verbs **ukan** (haben) ins Spiel, die wir in den nächsten Lektionen ausführlich behandeln werden:
 
-- **Anaia bat dut.** — Ich habe einen Bruder.
-- **Bi anaia ditut.** — Ich habe zwei Brüder.
-- **Hiru seme ditut.** — Ich habe drei Söhne.
-- **Ez dut anaiarik.** — Ich habe keine Brüder. (verneinte Form)
+- **Anaia bat dut.** – Ich habe einen Bruder.
+- **Bi anaia ditut.** – Ich habe zwei Brüder.
+- **Hiru seme ditut.** – Ich habe drei Söhne.
+- **Ez dut anaiarik.** – Ich habe keine Brüder. (verneinte Form)
 
 > **dut** wird verwendet, wenn es **nur eine Sache** (Substantiv im Singular) ist. **ditut** wird verwendet, wenn es **mehrere Sachen** sind. Das ist wie der Unterschied zwischen „ich habe ein Buch“ (Singular) und „ich habe Bücher“ (Plural).
 
 ## Typische Sätze bei Vorstellungen
 
-- *Familia handi bat dut: bi anaia eta arreba bat.* — Ich habe eine große Familie: zwei Brüder und eine Schwester.
-- *Seme bakarra / alaba bakarra naiz.* — Ich bin Einzelkind.
-- *Zure familia handia da?* — Ist deine Familie groß?
+- *Familia handi bat dut: bi anaia eta arreba bat.* – Ich habe eine große Familie: zwei Brüder und eine Schwester.
+- *Seme bakarra / alaba bakarra naiz.* – Ich bin Einzelkind.
+- *Zure familia handia da?* – Ist deine Familie groß?
 
 ## Alter
 
-- **Zenbat urte dituzu?** — Wie alt bist du?
-- **Hogeita hamar urte ditut.** — Ich bin dreißig Jahre alt.
-- **Hirurogeita hamabost urte ditu.** — Er/Sie ist fünfundsiebzig Jahre alt.
+- **Zenbat urte dituzu?** – Wie alt bist du?
+- **Hogeita hamar urte ditut.** – Ich bin dreißig Jahre alt.
+- **Hirurogeita hamabost urte ditu.** – Er/Sie ist fünfundsiebzig Jahre alt.

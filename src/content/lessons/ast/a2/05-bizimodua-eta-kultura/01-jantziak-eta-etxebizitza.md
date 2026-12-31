@@ -66,18 +66,18 @@ exercises:
 - id: ex-a2-bz1-mp
   type: match-pairs
   pairs:
-  - eu: alkandora
-    es: camisa
-  - eu: galtzak
-    es: pantalones
-  - eu: soineko
-    es: vestíu
-  - eu: jertsea
-    es: xersei
-  - eu: zapatak
-    es: zapatos
-  - eu: beroki
-    es: abrigu
+  - eu: "alkandora"
+    es: "camisa"
+  - eu: "galtzak"
+    es: "pantalones"
+  - eu: "soineko"
+    es: "vistíu"
+  - eu: "jertsea"
+    es: "xerséi"
+  - eu: "zapatak"
+    es: "zapatos"
+  - eu: "beroki"
+    es: "abrigu"
 ---
 
 N'A1 visti'l vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexistros más concretos: **talles, probador, complementos**, y a la **vivienda como espaciu social** (arriendu, propietariu, barriu, xardín).

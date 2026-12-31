@@ -24,16 +24,16 @@ exercises:
   explanation: 'Для «в/на + место» мы добавляем к слову -an: kale + an = kalean («на улице»).'
 - id: ex-nd-fb1
   type: fill-in-blank
-  prompt: Donostia + локатив (в Доностии) = Donostia___.
+  prompt: 'Donostia + местный падеж (в Доностии) = Donostia___.'
   answers:
   - n
   explanation: 'Слова, оканчивающиеся на органическое -a, просто добавляют -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
-  prompt: Madril (Мадрид) + локатив = Madril___.
+  prompt: 'Madril (Мадрид) + местный падеж = Madril___.'
   answers:
   - en
-  explanation: 'После конечной согласной в локативе вставляется -e-: Madril → Madrilen.'
+  explanation: 'После конечной согласной в местном падеже вставляется -e-: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'Вопрос: «Где находится аптека?» = ___ dago botika?'

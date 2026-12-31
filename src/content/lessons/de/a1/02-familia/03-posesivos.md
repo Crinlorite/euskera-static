@@ -34,17 +34,17 @@ exercises:
   - ene
   - neure
   - gure
-  explanation: '"Nire" = „mein/e“, das Possessivpronomen zu "ni" (ich); es steht vor dem Substantiv: "nire ama". Verwechsle es nicht mit "zure" (dein/e) oder "bere" (sein/e, ihr/e).'
+  explanation: '„Nire“ = „mein/e“, das Possessivpronomen zu „ni“ (ich); es steht vor dem Substantiv: „nire ama“. Verwechsle es nicht mit „zure“ (dein/e) oder „bere“ (sein/e, ihr/e).'
 - id: ex-pos-mc1
   type: multiple-choice
-  prompt: Wie sagt man "unser Haus" auf Baskisch?
+  prompt: 'Wie sagt man „unser Haus“ auf Baskisch?'
   options:
   - nire etxea
   - zure etxea
   - gure etxea
   - beren etxea
   answer: 2
-  explanation: '"Gure" ist das Possessivpronomen für „wir“.'
+  explanation: '„Gure“ ist das Possessivpronomen für „wir“.'
 - id: ex-pos-fc
   type: flashcards
   cards:
@@ -79,7 +79,7 @@ Im Baskischen stehen die Possessivpronomen **vor dem Substantiv**, genau wie im 
 
 Kombiniere das Gelernte, um deine Familie zu beschreiben:
 
-- *Nire aita Mattin da.* — Mein Vater ist Mattin.
-- *Zure ama nongoa da?* — Woher kommt deine Mutter?
-- *Bere arreba Donostiakoa da.* — Seine Schwester ist aus Donostia.
-- *Gure aitona-amonak Bilbon bizi dira.* — Unsere Großeltern leben in Bilbao.
+- *Nire aita Mattin da.* – Mein Vater ist Mattin.
+- *Zure ama nongoa da?* – Woher kommt deine Mutter?
+- *Bere arreba Donostiakoa da.* – Seine Schwester ist aus Donostia.
+- *Gure aitona-amonak Bilbon bizi dira.* – Unsere Großeltern leben in Bilbao.

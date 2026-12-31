@@ -45,7 +45,7 @@ exercises:
   - Nor zara?
   - Zer egiten duzu?
   answer: 1
-  explanation: '„Non“ ist „wo“, „bizi zara“ ist „du wohnst“ — wörtlich: „Wo wohnst du?“'
+  explanation: '„Non“ ist „wo“, „bizi zara“ ist „du wohnst“ – wörtlich: „Wo wohnst du?“'
 - id: ex-05-nz-fc
   type: flashcards
   cards:
@@ -109,18 +109,18 @@ Für deinen aktuellen Wohnort fragst du **Non bizi zara?** („Wo wohnst du?“)
 
 ## Beides in einem Gespräch
 
-> — *Kaixo! Zein da zure izena?* — Hallo, wie heißt du?
+> — *Kaixo! Zein da zure izena?* – Hallo, wie heißt du?
 >
-> — *Ni Maialen naiz. Eta zu?* — Ich bin Maialen. Und du?
+> — *Ni Maialen naiz. Eta zu?* – Ich bin Maialen. Und du?
 >
-> — *Egoitz naiz. **Nongoa zara?*** — Ich bin Egoitz. Woher kommst du?
+> — *Egoitz naiz. **Nongoa zara?*** – Ich bin Egoitz. Woher kommst du?
 >
-> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* — Ich komme aus Pamplona, aber ich wohne jetzt in Bilbao.
+> — ***Iruñekoa naiz**, baina **Bilbon bizi naiz** orain.* – Ich komme aus Pamplona, aber ich wohne jetzt in Bilbao.
 
 ## Nützlicher Wortschatz
 
-- **herri** — Dorf
-- **hiri** — Stadt
-- **herrialde** — Gebiet / Provinz
-- **estatu** — Staat / Land
-- **norekin bizi zara?** — Mit wem wohnst du? → *Bakarrik bizi naiz* (ich wohne allein) / *Gurasoekin bizi naiz* (ich wohne bei meinen Eltern)
+- **herri** – Dorf
+- **hiri** – Stadt
+- **herrialde** – Gebiet / Provinz
+- **estatu** – Staat / Land
+- **norekin bizi zara?** – Mit wem wohnst du? → *Bakarrik bizi naiz* (ich wohne allein) / *Gurasoekin bizi naiz* (ich wohne bei meinen Eltern)

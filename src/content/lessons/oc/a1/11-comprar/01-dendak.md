@@ -14,18 +14,18 @@ exercises:
 - id: ex-dendak-mp
   type: match-pairs
   pairs:
-  - eu: harategia
-    es: carnisseria
-  - eu: okindegia
-    es: forn
-  - eu: arrandegia
-    es: peishateria
-  - eu: fruta-denda
-    es: fruteria
-  - eu: supermerkatua
-    es: supermercat
-  - eu: kutxazain automatikoa
-    es: caishèr automatic
+  - eu: "harategia"
+    es: "carnisseria"
+  - eu: "okindegia"
+    es: "horn de pan"
+  - eu: "arrandegia"
+    es: "peishateria"
+  - eu: "fruta-denda"
+    es: "fruteria"
+  - eu: "supermerkatua"
+    es: "supermercat"
+  - eu: "kutxazain automatikoa"
+    es: "caishèr automatic"
 - id: ex-dendak-mc1
   type: multiple-choice
   prompt: A on crompes pan?
@@ -38,7 +38,7 @@ exercises:
   explanation: '"Okindegia" ven de *okin* (hornèr); eth sufixe *-degi* vò díder "lòc a on i a…".'
 - id: ex-dendak-mc2
   type: multiple-choice
-  prompt: Vòs crompar legatza (lui). A quina botiga vas?
+  prompt: 'Vòs crompar legatza (merluç). A quina botiga vas?'
   options:
   - Harategira
   - Okindegira
@@ -48,40 +48,40 @@ exercises:
   explanation: '*Arrandegia* ven de *arrain* (peish). Eth sufixe *-ra* indique destinacion: "vau ara peishateria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
-  prompt: "Era carnisseria = ___ (mot complet, en singular damb article)."
+  prompt: 'Era carnisseria = ___ (mot complèt, en singular damb article).'
   answers: ["harategia", "Harategia", harakindegia]
   explanation: "De *haragi* (carn) + *-tegi* (lòc; en quauques mots, darrèr *n* o *l*, ei *-degi*) + *-a* (article)."
 - id: ex-dendak-fc
   type: flashcards
   cards:
-  - eu: denda
-    es: botiga (generau)
-  - eu: harategia
-    es: carnisseria
-  - eu: okindegia
-    es: forn
-  - eu: arrandegia
-    es: peishateria
-  - eu: fruta-denda
-    es: fruteria
-  - eu: supermerkatua
-    es: supermercat
-  - eu: hipermerkatua
-    es: ipermercat
-  - eu: azoka
-    es: mercat
-  - eu: plaza
-    es: plaça (mercat ara aira liura)
-  - eu: kutxazain automatikoa
-    es: caishèr automatic
-  - eu: banketxea
-    es: banca
-  - eu: postetxea
-    es: burèu de corrèus
-  - eu: tabako-denda
-    es: estanc
-  - eu: liburu-denda
-    es: libreria
+  - eu: "denda"
+    es: "botiga (generau)"
+  - eu: "harategia"
+    es: "carnisseria"
+  - eu: "okindegia"
+    es: "horn de pan"
+  - eu: "arrandegia"
+    es: "peishateria"
+  - eu: "fruta-denda"
+    es: "fruteria"
+  - eu: "supermerkatua"
+    es: "supermercat"
+  - eu: "hipermerkatua"
+    es: "ipermercat"
+  - eu: "azoka"
+    es: "mercat"
+  - eu: "plaza"
+    es: "plaça (mercat ath aire liure)"
+  - eu: "kutxazain automatikoa"
+    es: "caishèr automatic"
+  - eu: "banketxea"
+    es: "banca"
+  - eu: "postetxea"
+    es: "burèu de corrèus"
+  - eu: "tabako-denda"
+    es: "estanc"
+  - eu: "liburu-denda"
+    es: "libreria"
 ---
 
 Quan vas a hèr era crompa en Euskal Herria, cada producte sòl auer era sua botiga especializada, sustot enes pòbles e barris. Apréner es nòms t'ajude a botjar-te e tanben a enténer es cartèus.

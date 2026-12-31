@@ -98,18 +98,18 @@ exercises:
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:
-  - eu: Etorkizuna eta planak
-    es: 'the future: I will go'
-  - eu: Bidaiak eta garraioa
-    es: 'travel: return ticket'
-  - eu: Eguneroko gestioak
-    es: 'errands: make an appointment'
-  - eu: Natura, kirola eta aisia
-    es: 'free time: I like…'
-  - eu: Kontatzen eta lotzen
-    es: 'linking sentences: when…, in order to…, whether…'
-  - eu: Hurrengo geltokia
-    es: 'level B1!'
+  - eu: "Etorkizuna eta planak"
+    es: "the future: I will go"
+  - eu: "Bidaiak eta garraioa"
+    es: "travel: round-trip ticket"
+  - eu: "Eguneroko gestioak"
+    es: "errands: make an appointment"
+  - eu: "Natura, kirola eta aisia"
+    es: "free time: I like…"
+  - eu: "Kontatzen eta lotzen"
+    es: "linking sentences: when…, in order to…, whether…"
+  - eu: "Hurrengo geltokia"
+    es: "level B1!"
 ---
 
 Last lesson of A2. **There's no new grammar** — there's something better: proof that everything you've learned works TOGETHER. Exam format: read, listen to your inner voice in Basque, and answer. *Ea zer moduz!*

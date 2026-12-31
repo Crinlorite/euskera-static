@@ -30,24 +30,24 @@ exercises:
     es: Kühlschrank
 - id: ex-09-02-mc1
   type: multiple-choice
-  prompt: In welchem Zimmer ist der "hozkailua"?
+  prompt: 'In welchem Zimmer ist der „hozkailua“?'
   options:
   - logelan
   - sukaldean
   - komunean
   - egongelan
   answer: 1
-  explanation: '"Hozkailua" (Kühlschrank) ist immer in der Küche (sukaldean).'
+  explanation: '„Hozkailua“ (Kühlschrank) ist immer in der Küche (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
-  prompt: '"Gau-mahaia" bedeutet …'
+  prompt: '„Gau-mahaia“ bedeutet …'
   options:
   - Esstisch
   - Schreibtisch
   - Nachttisch
   - Couchtisch
   answer: 2
-  explanation: '"Gau" = Nacht, "mahaia" = Tisch. Wörtlich „Nachttisch“.'
+  explanation: '„Gau“ = Nacht, „mahaia“ = Tisch. Wörtlich „Nachttisch“.'
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: Ich habe zwei Betten in meinem Haus = Bi ohe ___ etxean.
@@ -60,7 +60,7 @@ exercises:
   - dauzkat nire
   - dut nire
   - daukat nire
-  explanation: '"Ditut" = „ich habe (mehrere Dinge)“ — Verb "ukan" mit Pluralobjekt.'
+  explanation: '„Ditut“ = „ich habe (mehrere Dinge)“ – Verb „ukan“ mit Pluralobjekt.'
 - id: ex-09-02-fc
   type: flashcards
   cards:
@@ -108,7 +108,7 @@ exercises:
 
 Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück“ ist **altzaria** (im Plural *altzariak*, „Möbel“). Gehen wir durch die Zimmer des Hauses.
 
-## Egongelan — Im Wohnzimmer
+## Egongelan – Im Wohnzimmer
 
 | Baskisch | Deutsch |
 |---|---|
@@ -121,7 +121,7 @@ Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück�
 | *telebista* | Fernseher |
 | *apalategia* | Regal |
 
-## Logelan — Im Schlafzimmer
+## Logelan – Im Schlafzimmer
 
 | Baskisch | Deutsch |
 |---|---|
@@ -132,7 +132,7 @@ Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück�
 | *ordenagailua* | Computer |
 | *posterra* | Poster |
 
-## Sukaldean — In der Küche
+## Sukaldean – In der Küche
 
 | Baskisch | Deutsch |
 |---|---|
@@ -145,7 +145,7 @@ Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück�
 | *edalontzia* | Glas |
 | *koilara / sardexka / labana* | Löffel / Gabel / Messer |
 
-## Komunean — Im Badezimmer
+## Komunean – Im Badezimmer
 
 | Baskisch | Deutsch |
 |---|---|
@@ -160,8 +160,8 @@ Jedes Zimmer hat seine eigenen Möbel. Das allgemeine Wort für „Möbelstück�
 
 Erinnere dich daran, was du bereits über **ukan** (haben) weißt, und wende es an:
 
-- *Sukaldean hozkailu bat dut.* — In der Küche habe ich einen Kühlschrank.
-- *Egongelan bi besaulki ditugu.* — Im Wohnzimmer haben wir zwei Sessel.
-- *Logelan ez dut posterrik.* — Im Schlafzimmer habe ich keine Poster. *(Verneinung mit `-rik`)*
+- *Sukaldean hozkailu bat dut.* – In der Küche habe ich einen Kühlschrank.
+- *Egongelan bi besaulki ditugu.* – Im Wohnzimmer haben wir zwei Sessel.
+- *Logelan ez dut posterrik.* – Im Schlafzimmer habe ich keine Poster. *(Verneinung mit `-rik`)*
 
 > **Hinweis:** *garbigailua* (Waschmaschine) und *ontzi-garbigailua* (Geschirrspüler) teilen sich die Wurzel *garbi-* (reinigen). Das ist ein gutes Beispiel dafür, wie das Baskische sehr transparente zusammengesetzte Wörter bildet.

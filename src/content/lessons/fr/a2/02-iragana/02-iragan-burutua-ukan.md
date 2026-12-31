@@ -20,7 +20,7 @@ exercises:
   - J'ai lu le livre (un autre jour)
   - Je vais lire le livre
   answer: 2
-  explanation: '*Nuen* est le passé de *dut* (je le). *Irakurri nuen* = "j''ai lu" (passé complet).'
+  explanation: '*Nuen* est le passé de *dut* (je le). *Irakurri nuen* = "j''ai lu" (passé accompli).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
   prompt: Quelle forme de "ukan" au passé correspond à "ils le" ?
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "ils le" (sing.), passé. *Zituzten* serait le pluriel.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: J'ai acheté les billets = Sarrerak erosi ___ .
+  prompt: 'J''ai acheté les billets (hier) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Comme l''objet est pluriel (sarrerak), l''auxiliaire est au pluriel : *nituen*.'
@@ -41,7 +41,7 @@ exercises:
   type: fill-in-blank
   prompt: "Lander avait une voiture rouge = Landerrek auto gorri bat ___ ."
   answers: ["zeukan", "zuen"]
-  explanation: "*Eduki* au passé synthétique, 3ème personne du singulier = *zeukan*. *zuen* (de *ukan*) est aussi correct."
+  explanation: '*Eduki* au passé synthétique, 3e personne du singulier = *zeukan*. *zuen* (de *ukan*) est aussi correct.'
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:

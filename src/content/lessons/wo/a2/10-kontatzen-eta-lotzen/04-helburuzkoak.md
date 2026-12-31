@@ -5,7 +5,7 @@ code: 04-helburuzkoak
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 4
-title: Helburuzkoak — ngir lan ak jëm lan
+title: 'Helburuzkoak — ngir lan mbir di dox ak ngir lan ngay dem'
 estimatedMinutes: 13
 covers:
 - a2-purpose-clauses
@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Euskara ikasteko aplikazio bat da" maanaam mooy…'
   options:
-  - Aplikasooŋ bu jàng euskera la
-  - Aplikasooŋ bu ñu def ci euskera la
-  - Aplikasooŋ ngir jàng euskera la
-  - Aplikasooŋ bu nekk di jàng euskera la
+  - 'Aplikasiyoŋ bi mooy jàng euskera'
+  - 'Aplikasiyoŋ bu ñu def ci euskera la'
+  - 'Aplikasiyoŋ ngir jàng euskera la'
+  - 'Aplikasiyoŋ bu nekk di jàng euskera la'
   answer: 2
   explanation: '*-tzeko* = ngir + ënfinitif: ikas**teko** = ngir jàng. (Waaw, ni Kaixo 😄.)'
 - id: ex-a2-ko4-mc2
@@ -29,7 +29,7 @@ exercises:
   - -tzean
   - -tzeagatik
   answer: 1
-  explanation: 'Dox + **-tzera**: ikastera etorri naiz (ñëw naa NGIR jàng), bazkaltzera noa (damaa dem NGIR lekk).'
+  explanation: 'Dox + **-tzera**: ikastera etorri naiz (ñëw naa NGIR jàng), bazkaltzera noa (damay dem NGIR lekk).'
 - id: ex-a2-ko4-mc3
   type: multiple-choice
   prompt: "«Ñëw naa ngir dimbali la» = …"
@@ -42,46 +42,46 @@ exercises:
   explanation: "Etorri (dox) + laguntz**era** = ñëw naa ngir dimbali. Yeneen yi: «ngir dimbali la», «dimbali naa la» ak «yow yaa ngi may dimbali»."
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: Soxla naa linët ngir jàng = betaurrekoak behar ditut ___.
+  prompt: 'Soxla naa linet ngir jàng = betaurrekoak behar ditut ___.'
   answers:
   - irakurtzeko
   - leitzeko
   explanation: 'Yéene: irakur(ri) + **-tzeko** = ngir jàng.'
 - id: ex-a2-ko4-fb2
   type: fill-in-blank
-  prompt: Damaa dem jënd mburu = ogia ___ noa.
+  prompt: 'Damay dem jënd mburu = ogia ___ noa.'
   answers:
   - erostera
   - erosteko
   - erosten
-  explanation: Noa (damaa dem, dox) + eros(i) + **-tera** → erostera. Ngir jënd.
+  explanation: 'Noa (damay dem, dox) + eros(i) + **-tera** → erostera. Ngir jënd.'
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:
-  - eu: ikasteko
-    es: ngir jàng
-  - eu: irakurtzeko
-    es: ngir jàng téere
-  - eu: lo egiteko
-    es: ngir nelaw
-  - eu: ordaintzeko
-    es: ngir fey
-  - eu: ikastera
-    es: jëm jàng (dox)
-  - eu: bazkaltzera
-    es: jëm lekk (dox)
-  - eu: erostera noa
-    es: damaa dem jënd
-  - eu: bisitatzera etorri dira
-    es: ñëw nañu ngir seeti
-  - eu: zertarako?
-    es: ngir lan?
-  - eu: horretarako
-    es: ngir loolu
-  - eu: laguntzeko prest
-    es: waaj naa dimbali
-  - eu: denbora aurrezteko
-    es: ngir denc waxtu
+  - eu: "ikasteko"
+    es: "ngir jàng"
+  - eu: "irakurtzeko"
+    es: "ngir jàng téere"
+  - eu: "lo egiteko"
+    es: "ngir nelaw"
+  - eu: "ordaintzeko"
+    es: "ngir fey"
+  - eu: "ikastera"
+    es: "jëm jàng (dox)"
+  - eu: "bazkaltzera"
+    es: "jëm lekk (dox)"
+  - eu: "erostera noa"
+    es: "damay dem jënd"
+  - eu: "bisitatzera etorri dira"
+    es: "ñëw nañu ngir seeti"
+  - eu: "zertarako?"
+    es: "ngir lan?"
+  - eu: "horretarako"
+    es: "ngir loolu"
+  - eu: "laguntzeko prest"
+    es: "waaj naa dimbali"
+  - eu: "denbora aurrezteko"
+    es: "ngir denc waxtu"
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:

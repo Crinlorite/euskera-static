@@ -14,20 +14,20 @@ exercises:
 - id: ex-mu-mp
   type: match-pairs
   pairs:
-  - eu: joan
-    es: to go
-  - eu: etorri
-    es: to come
-  - eu: ibili
-    es: to walk / to move around
-  - eu: sartu
-    es: to go in
-  - eu: irten
-    es: to go out
-  - eu: igo
-    es: to go up
-  - eu: jaitsi
-    es: to go down
+  - eu: "joan"
+    es: "to go"
+  - eu: "etorri"
+    es: "to come"
+  - eu: "ibili"
+    es: "to walk / to move around"
+  - eu: "sartu"
+    es: "to enter / to go in"
+  - eu: "irten"
+    es: "to leave / to go out"
+  - eu: "igo"
+    es: "to go up"
+  - eu: "jaitsi"
+    es: "to go down"
 - id: ex-mu-fb1
   type: fill-in-blank
   prompt: I go = Ni ___.
@@ -48,10 +48,10 @@ exercises:
   type: multiple-choice
   prompt: '"Nora zoaz?" means…'
   options:
-  - Where do you come from?
-  - Where are you going?
-  - Where are you?
-  - Where are you walking around?
+  - 'Where are you coming from?'
+  - 'Where are you going?'
+  - 'Where are you?'
+  - 'Where are you walking around?'
   answer: 1
   explanation: '"Nora" = where to; "zoaz" = you go (synthetic form of "joan" for "zu").'
 - id: ex-mu-mc2
@@ -67,50 +67,50 @@ exercises:
 - id: ex-mu-fc
   type: flashcards
   cards:
-  - eu: joan
-    es: to go
-  - eu: noa
-    es: I go
-  - eu: zoaz
-    es: you go
-  - eu: doa
-    es: he/she/it goes
-  - eu: goaz
-    es: we go
-  - eu: zoazte
-    es: you (pl.) go
-  - eu: doaz
-    es: they go
-  - eu: etorri
-    es: to come
-  - eu: nator
-    es: I come
-  - eu: zatoz
-    es: you come
-  - eu: dator
-    es: he/she/it comes
-  - eu: gatoz
-    es: we come
-  - eu: zatozte
-    es: you (pl.) come
-  - eu: datoz
-    es: they come
-  - eu: ibili
-    es: to walk / to be moving around
-  - eu: nabil
-    es: I walk
-  - eu: zabiltza
-    es: you walk
-  - eu: dabil
-    es: he/she/it walks
-  - eu: sartu
-    es: to enter
-  - eu: irten
-    es: to leave / to go out
-  - eu: igo
-    es: to go up
-  - eu: jaitsi
-    es: to go down
+  - eu: "joan"
+    es: "to go"
+  - eu: "noa"
+    es: "I go"
+  - eu: "zoaz"
+    es: "you go"
+  - eu: "doa"
+    es: "he/she/it goes"
+  - eu: "goaz"
+    es: "we go"
+  - eu: "zoazte"
+    es: "you (pl.) go"
+  - eu: "doaz"
+    es: "they go"
+  - eu: "etorri"
+    es: "to come"
+  - eu: "nator"
+    es: "I come"
+  - eu: "zatoz"
+    es: "you come"
+  - eu: "dator"
+    es: "he/she/it comes"
+  - eu: "gatoz"
+    es: "we come"
+  - eu: "zatozte"
+    es: "you (pl.) come"
+  - eu: "datoz"
+    es: "they come"
+  - eu: "ibili"
+    es: "to walk / to be moving around"
+  - eu: "nabil"
+    es: "I walk"
+  - eu: "zabiltza"
+    es: "you walk"
+  - eu: "dabil"
+    es: "he/she/it walks"
+  - eu: "sartu"
+    es: "to enter / to go in"
+  - eu: "irten"
+    es: "to leave / to go out"
+  - eu: "igo"
+    es: "to go up"
+  - eu: "jaitsi"
+    es: "to go down"
 ---
 
 Three basic verbs will come up all the time: **joan** (to go), **etorri** (to come), and **ibili** (to walk, "to move from one place to another"). All three have **synthetic** forms (without an auxiliary verb) that are used very frequently in the present tense — and it's a good idea to learn them as a block.
@@ -139,7 +139,7 @@ Three basic verbs will come up all the time: **joan** (to go), **etorri** (to co
 | zuek | **zatozte** | you (pl.) come |
 | haiek | **datoz** | they come |
 
-> The key question: ***Nondik zatoz?*** — Where do you come from? We'll work on this in lesson 04.
+> The key question: ***Nondik zatoz?*** — Where are you coming from? We'll work on this in lesson 04.
 
 ## Ibili — to walk, to move around
 

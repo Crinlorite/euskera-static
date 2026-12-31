@@ -33,7 +33,7 @@ exercises:
   explanation: '*Asteburua* — weekend, literally "the end of the week".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"I go to the sports centre on Monday\" = ___ kiroldegira noa."
+  prompt: '"I go to the sports center on Monday" = ___ kiroldegira noa.'
   answers: ["Astelehenean", "astelehenean"]
   explanation: "*-(e)an* on days = \"on\". *Astelehenean* — \"on Monday\"."
 - id: ex-eg-fb2

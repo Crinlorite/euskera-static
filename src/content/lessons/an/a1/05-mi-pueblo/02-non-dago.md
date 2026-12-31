@@ -30,7 +30,7 @@ exercises:
   explanation: 'As parolas rematadas en -a organica nomás adhiben -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
-  prompt: Madril (Madrid) + locativo = Madril___.
+  prompt: 'Madril (Madrit) + locativo = Madril___.'
   answers:
   - en
   explanation: 'Dimpués de consonant final, o locativo intercala -e-: Madril → Madrilen.'

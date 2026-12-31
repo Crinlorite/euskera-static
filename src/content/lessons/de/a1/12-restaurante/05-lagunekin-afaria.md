@@ -23,7 +23,7 @@ exercises:
   - 'Afaria prestatu nahi duzu?'
   - 'Etorri zara afaltzera?'
   answer: 0
-  explanation: '*Etorri nahi duzu...?* — „Willst du kommen...?“. *Afaltzera* = „zum Abendessen“ (NORA-Fall mit Verb).'
+  explanation: '*Etorri nahi duzu...?* – „Willst du kommen...?“. *Afaltzera* = „zum Abendessen“ (NORA-Fall mit Verb).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: „Einverstanden, um wie viel Uhr treffen wir uns?“ sagt man …
@@ -33,7 +33,7 @@ exercises:
   - 'Ados, zein egunetan geratuko gara?'
   - 'Ados, non izango da afaria?'
   answer: 0
-  explanation: '*Ados* — einverstanden. *Geratuko gara* — „wir werden uns treffen“ (Zukunft von *geratu*).'
+  explanation: '*Ados* – einverstanden. *Geratuko gara* – „wir werden uns treffen“ (Zukunft von *geratu*).'
 - id: ex-laf-fb1
   type: fill-in-blank
   prompt: „Ich kann nicht, ich habe morgen Arbeit“ = Ezin dut, bihar ___ dut.
@@ -42,7 +42,7 @@ exercises:
   - Lana
   - beharra
   - lan egin behar
-  explanation: '*Lana dut / lan egin behar dut* — „ich habe Arbeit / ich muss arbeiten“.'
+  explanation: '*Lana dut / lan egin behar dut* – „ich habe Arbeit / ich muss arbeiten“.'
 - id: ex-laf-fb2
   type: fill-in-blank
   prompt: „Wir treffen uns um neun“ = ___ geratuko gara.
@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — „um neun“ (Inessiv Plural bei Uhrzeiten).'
+  explanation: '*Bederatzietan* – „um neun“ (Inessiv Plural bei Uhrzeiten).'
 - id: ex-laf-fc
   type: flashcards
   cards:
@@ -101,23 +101,23 @@ Du kennst bereits alle Teile: Restauranttypen, Speisekarte, bestellen, bezahlen.
 
 ## 1. Sich zum Abendessen verabreden
 
-> — *Aizue, ostiralean afaltzera joango gara?* — Hey, gehen wir am Freitag essen?
+> — *Aizue, ostiralean afaltzera joango gara?* – Hey, gehen wir am Freitag essen?
 >
-> — *Bai, ideia ona!* — Ja, gute Idee!
+> — *Bai, ideia ona!* – Ja, gute Idee!
 >
-> — *Nik ezin dut ostiralean. Larunbatean ondo?* — Ich kann am Freitag nicht. Passt es am Samstag?
+> — *Nik ezin dut ostiralean. Larunbatean ondo?* – Ich kann am Freitag nicht. Passt es am Samstag?
 >
-> — *Ados. Zer ordutan geratuko gara?* — Einverstanden. Um wie viel Uhr treffen wir uns?
+> — *Ados. Zer ordutan geratuko gara?* – Einverstanden. Um wie viel Uhr treffen wir uns?
 >
-> — *Bederatzi eta erdietan, taberna ondoan?* — Um halb zehn, neben der Bar?
+> — *Bederatzi eta erdietan, taberna ondoan?* – Um halb zehn, neben der Bar?
 >
-> — *Ederki!* — Perfekt!
+> — *Ederki!* – Perfekt!
 
 Sätze, um abzusagen, wenn du nicht kannst:
 
-- **Ezin dut, beste plan bat dut.** — Ich kann nicht, ich habe etwas anderes vor.
-- **Ezin dut, bihar lan egin behar dut.** — Ich kann nicht, ich muss morgen arbeiten.
-- **Beste egun batean izan beharko du.** — Es muss ein andermal sein.
+- **Ezin dut, beste plan bat dut.** – Ich kann nicht, ich habe etwas anderes vor.
+- **Ezin dut, bihar lan egin behar dut.** – Ich kann nicht, ich muss morgen arbeiten.
+- **Beste egun batean izan beharko du.** – Es muss ein andermal sein.
 
 ## 2. Reservieren
 
@@ -145,8 +145,8 @@ Sätze, um abzusagen, wenn du nicht kannst:
 
 Begrüßungen beim Hinsetzen:
 
-- **On egin!** — Guten Appetit!
-- **Topa!** — Prost! (beim Anstoßen)
+- **On egin!** – Guten Appetit!
+- **Topa!** – Prost! (beim Anstoßen)
 
 Bestellen, jetzt mit allen Teilen:
 

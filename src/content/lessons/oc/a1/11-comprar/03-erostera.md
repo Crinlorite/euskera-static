@@ -21,17 +21,17 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Me''n botatz…, se vos platz?". Estructura cortesa e frequenta.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Me''n botatz…, se vos platz?". Estructura cortesa e freqüenta.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" vò díder…'
   options:
   - 'Lo prenerè'
-  - 'Non lo vòi'
+  - 'Non lo voi'
   - 'L''as?'
   - 'Ei car'
   answer: 0
-  explanation: '*Hartuko dut* — futur de *hartu* (préner/gafar). S''emplega entà confirmar era crompa.'
+  explanation: '*Hartuko dut* — futur de *hartu* (préner/gahar). S''emplegue entà confirmar era crompa.'
 - id: ex-erostera-fb1
   type: fill-in-blank
   prompt: 'Entà demanar quauquarren: "Eth darrèr, se vos platz?" → ___, mesedez?'
@@ -74,26 +74,26 @@ exercises:
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: Eth darrèr, se vos platz? (ena coa)
-  - eu: Zer nahi duzu?
-    es: Qué vòs?
-  - eu: Jarriko al didazu...?
-    es: Me'n botatz...?
-  - eu: Hartuko dut
-    es: Lo prenerè / M'ac emportarè
-  - eu: 'Eman ogia, mesedez'
-    es: 'Da''m eth pan, se vos platz'
-  - eu: Besterik?
-    es: Quauquarren mès?
-  - eu: Ez, besterik ez
-    es: Non, arren mès
-  - eu: Tori!
-    es: Pren!
-  - eu: Eskerrik asko!
-    es: Plan mercés!
-  - eu: Zuri!
-    es: A tu! (responsa as gràcies)
+  - eu: "Azkena, mesedez?"
+    es: "Eth darrèr, se vos platz? (ena coa)"
+  - eu: "Zer nahi duzu?"
+    es: "Qué vòs?"
+  - eu: "Jarriko al didazu...?"
+    es: "Me'n botatz...?"
+  - eu: "Hartuko dut"
+    es: "Lo prenerè / M'ac emportarè"
+  - eu: "Eman ogia, mesedez"
+    es: "Da'm eth pan, se te platz"
+  - eu: "Besterik?"
+    es: "Quauquarren mès?"
+  - eu: "Ez, besterik ez"
+    es: "Non, arren mès"
+  - eu: "Tori!"
+    es: "Pren!"
+  - eu: "Eskerrik asko!"
+    es: "Plan mercés!"
+  - eu: "Zuri!"
+    es: "A tu! (responsa as gràcies)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

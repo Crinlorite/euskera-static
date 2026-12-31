@@ -29,27 +29,33 @@ exercises:
 - id: ex-03-pn-fc
   type: flashcards
   cards:
-  - eu: izen
-    es: имя
-  - eu: nire
-    es: мой
-  - eu: zure
-    es: твой
-  - eu: bere
-    es: его / её
-  - eu: Zein da zure izena?
-    es: Как тебя зовут?
-  - eu: Nire izena Egoitz da
-    es: Моё имя — Egoitz
+  - eu: "izen"
+    es: "имя"
+  - eu: "nire"
+    es: "мой"
+  - eu: "zure"
+    es: "твой"
+  - eu: "bere"
+    es: "его / её"
+  - eu: "Zein da zure izena?"
+    es: "Как тебя зовут?"
+  - eu: "Nire izena Egoitz da"
+    es: "Моё имя — Эгойц"
 - id: ex-03-pn-mp
   type: match-pairs
   pairs:
-  - { eu: 'Zein da zure izena?', es: 'Как твоё имя?' }
-  - { eu: 'Zein da bere izena?', es: 'Как его/её имя?' }
-  - { eu: 'Nire izena Egoitz da', es: 'Моё имя — Egoitz' }
-  - { eu: 'Zure izena Egoitz da?', es: 'Твоё имя — Egoitz?' }
-  - { eu: 'Bere izena Egoitz da', es: 'Его/её имя — Egoitz' }
-  - { eu: 'Egoitz naiz', es: 'Я Egoitz' }
+  - eu: "Zein da zure izena?"
+    es: "Как твоё имя?"
+  - eu: "Zein da bere izena?"
+    es: "Как его/её имя?"
+  - eu: "Nire izena Egoitz da"
+    es: "Моё имя — Эгойц"
+  - eu: "Zure izena Egoitz da?"
+    es: "Твоё имя — Эгойц?"
+  - eu: "Bere izena Egoitz da"
+    es: "Его/её имя — Эгойц"
+  - eu: "Egoitz naiz"
+    es: "Я Эгойц"
 ---
 
 Есть два одинаково правильных способа спросить имя:

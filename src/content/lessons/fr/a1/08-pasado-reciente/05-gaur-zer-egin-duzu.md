@@ -36,15 +36,15 @@ exercises:
   explanation: 'En basque, le sujet des verbes transitifs porte la marque NORK (-k) : Mikel**ek** a lu le journal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "J'ai pris des tartines et un café au petit-déjeuner = Tostadak eta kafea ___ ___ (complète : participe + auxiliaire pour « je »)."
+  prompt: 'J''ai pris des tartines et un café au petit-déjeuner (aujourd''hui) = Tostadak eta kafea ___ ___ (complète : participe + auxiliaire pour « je »).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Pour « prendre/manger plusieurs choses », on utilise *ditut* (auxiliaire pluriel de *ukan*) : *hartu ditut*. *gosaldu ditut* convient aussi."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Je suis allé(e) à l''euskaltegi à pied = Euskaltegira oinez ___ ___ (complète : participe + auxiliaire).'
+  prompt: 'Je suis allé(e) à l''euskaltegi à pied (aujourd''hui) = Euskaltegira oinez ___ ___ (complète : participe + auxiliaire).'
   answers:
   - joan naiz
-  explanation: '*Joan* (intransitif) + *naiz* (1ère personne) = *joan naiz*.'
+  explanation: '*Joan* (intransitif) + *naiz* (1re personne) = *joan naiz*.'
 - id: ex-05-gze-fc
   type: flashcards
   cards:

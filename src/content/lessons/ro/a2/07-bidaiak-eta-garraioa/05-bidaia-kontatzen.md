@@ -15,7 +15,7 @@ exercises:
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" este la…'
   options:
   - 'Viitor'
-  - 'Prezent obișnuit'
+  - 'Prezent habitual'
   - 'Trecut punctual'
   - 'Imperativ'
   answer: 2
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = am dormit în avion (trecut). Celelalte: viitor, obișnuință și o opinie la prezent.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Am pierdut trenul de întoarcere = itzulerako trena galdu ___.
+  prompt: 'Am pierdut trenul de întoarcere (ieri) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK la trecut, noi: **genuen**. Anecdota clasică a oricărei călătorii care se respectă.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Ne-am simțit foarte bine = oso ondo pasatu ___.
+  prompt: 'Ne-am simțit foarte bine (ieri) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = a se simți bine. La trecut, noi: oso ondo pasatu **genuen**. Fraza care rezumă orice călătorie reușită.'

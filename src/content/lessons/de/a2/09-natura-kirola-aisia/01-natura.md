@@ -5,24 +5,24 @@ code: 01-natura
 unit: 09-natura-kirola-aisia
 level: a2
 order: 1
-title: Natura — der Berg, das Meer und die Landschaft
+title: Natura – der Berg, das Meer und die Landschaft
 estimatedMinutes: 12
 covers:
 - a2-nature-vocab
 exercises:
 - id: ex-a2-na1-mc1
   type: multiple-choice
-  prompt: '"Gailurrera igo gara" bedeutet, dass wir ... sind.'
+  prompt: '„Gailurrera igo gara“ bedeutet, dass wir ... sind.'
   options:
   - In den Zug gestiegen
   - Auf den Gipfel gestiegen
   - In den Aufzug gestiegen
   - Auf den Baum geklettert
   answer: 1
-  explanation: '*Gailurra* = der Gipfel. *Gailurrera igo* = auf den Gipfel steigen — der Satz für das obligatorische Gipfelfoto.'
+  explanation: '*Gailurra* = der Gipfel. *Gailurrera igo* = auf den Gipfel steigen – der Satz für das obligatorische Gipfelfoto.'
 - id: ex-a2-na1-mc2
   type: multiple-choice
-  prompt: Was ist ein "bidezidorra"?
+  prompt: 'Was ist ein „bidezidorra“?'
   options:
   - Eine Brücke
   - Eine Autobahn
@@ -107,9 +107,9 @@ Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss 
 | Der Fels / Felsen | *harkaitza* |
 | Das Tal | *harana* |
 
-> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* — Den Pfad hinauf, in zwei Stunden erreichen wir den Gipfel.
+> *Bidezidorretik gora, bi ordutan **gailurrera iritsiko gara**.* – Den Pfad hinauf, in zwei Stunden erreichen wir den Gipfel.
 >
-> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* — Wir wanderten durch den Wald und sahen niemanden. Frieden.
+> *Basoan barrena **ibili ginen**, eta ez genuen inor ikusi. Bakea.* – Wir wanderten durch den Wald und sahen niemanden. Frieden.
 
 ## Das Wasser
 
@@ -123,15 +123,15 @@ Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss 
 | Die Wellen | *olatuak* |
 | Die Klippe | *labarra* |
 
-> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* — Diesen Sommer werden wir im Fluss baden, denn am Strand sind zu viele Leute. (Das Suffix *-egi* und das kausale *eta* sind hier am Werk.)
+> *Uda honetan ibaian **bainatuko gara**, hondartzan **jende gehiegi** dago eta.* – Diesen Sommer werden wir im Fluss baden, denn am Strand sind zu viele Leute. (Das Suffix *-egi* und das kausale *eta* sind hier am Werk.)
 
 ## Die Landschaft beschreiben
 
-> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Von hier aus hat man eine beeindruckende Aussicht: das Tal, den Wald und in der Ferne das Meer.
+> *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* – Von hier aus hat man eine beeindruckende Aussicht: das Tal, den Wald und in der Ferne das Meer.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Im Herbst hat der Wald wunderschöne Farben.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* – Im Herbst hat der Wald wunderschöne Farben.
 >
-> *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Dieser Baum ist sehr alt: mehr als hundert Jahre. (Komparative aus Einheit 04.)
+> *Zuhaitz hori **oso zaharra da** – ehun urte baino **gehiago** ditu.* – Dieser Baum ist sehr alt: mehr als hundert Jahre. (Komparative aus Einheit 04.)
 
 ## Dialog: Der Sonntagsplan
 

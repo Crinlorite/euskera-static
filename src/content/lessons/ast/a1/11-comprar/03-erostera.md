@@ -97,13 +97,20 @@ exercises:
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
-  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dame un quilu mazanes, por favor' }
-  - { eu: 'Jarriko al didazu kilo bat sagar?', es: '¿Pónesme un quilu mazanes?' }
-  - { eu: 'Hartuko dut kilo bat sagar', es: 'Llevo un quilu mazanes' }
-  - { eu: 'Nolakoa nahi duzu?', es: '¿Cómo lo quies?' }
-  - { eu: 'Zenbat nahi duzu?', es: '¿Cuánto quies?' }
-  - { eu: 'Pentsatu duzu?', es: '¿Pensástilo?' }
-  - { eu: 'Zenbat da dena?', es: '¿Cuánto ye too?' }
+  - eu: "Eman kilo bat sagar, mesedez"
+    es: "Dame un quilo mazanes, por favor"
+  - eu: "Jarriko al didazu kilo bat sagar?"
+    es: "¿Pónesme un quilo mazanes?"
+  - eu: "Hartuko dut kilo bat sagar"
+    es: "Llevo un quilo mazanes"
+  - eu: "Nolakoa nahi duzu?"
+    es: "¿Cómo lo quies?"
+  - eu: "Zenbat nahi duzu?"
+    es: "¿Cuánto quies?"
+  - eu: "Pentsatu duzu?"
+    es: "¿Pensástilo?"
+  - eu: "Zenbat da dena?"
+    es: "¿Cuánto ye too?"
 ---
 
 Esta lleición enseña les frases que se repiten una y otra vez na tienda. Con cuatro o cinco fórmules puedes resolver cuasi cualquier situación.

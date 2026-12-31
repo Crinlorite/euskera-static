@@ -24,7 +24,7 @@ exercises:
   explanation: '*ogitartekoa* vient de *ogi* (pain) + *arte* (entre) : "ce qui est entre deux pains" — le sandwich.'
 - id: ex-pin-mc2
   type: multiple-choice
-  prompt: Vous voulez un pintxo de tortilla. Comment le demandez-vous ?
+  prompt: 'Tu veux un pintxo de tortilla. Comment le demandes-tu ?'
   options:
   - Tortillaren pintxoa
   - Tortilla pintxoa bat

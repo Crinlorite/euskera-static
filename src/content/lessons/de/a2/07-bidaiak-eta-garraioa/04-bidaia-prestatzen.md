@@ -5,14 +5,14 @@ code: 04-bidaia-prestatzen
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 4
-title: Bidaia prestatzen — die Reise vorbereiten (angewandtes Futur)
+title: Bidaia prestatzen – die Reise vorbereiten (angewandtes Futur)
 estimatedMinutes: 13
 covers:
 - a2-travel-planning
 exercises:
 - id: ex-a2-bi4-mc1
   type: multiple-choice
-  prompt: '"Maleta prestatuko dut gaur gauean" bedeutet …'
+  prompt: '„Maleta prestatuko dut gaur gauean“ bedeutet …'
   options:
   - Ich werde heute Abend den Koffer packen
   - Ich habe gestern Abend den Koffer gepackt
@@ -109,13 +109,13 @@ Eine Reise genießt man zweimal: wenn man sie erlebt und **wenn man sie plant**.
 
 ## Die Entscheidungen für den Plan
 
-> ***Nora joango gara**?* — Wohin werden wir fahren?
+> ***Nora joango gara**?* – Wohin werden wir fahren?
 >
-> ***Noiz aterako gara** eta **noiz itzuliko gara**?* — Wann werden wir aufbrechen und wann werden wir zurückkehren?
+> ***Noiz aterako gara** eta **noiz itzuliko gara**?* – Wann werden wir aufbrechen und wann werden wir zurückkehren?
 >
-> ***Non lo egingo dugu**?* — Wo werden wir schlafen?
+> ***Non lo egingo dugu**?* – Wo werden wir schlafen?
 >
-> ***Zenbat gastatuko dugu**? Aurrekontua!* — Wie viel werden wir ausgeben? Das Budget!
+> ***Zenbat gastatuko dugu**? Aurrekontua!* – Wie viel werden wir ausgeben? Das Budget!
 
 ## Die Reihenfolge des Plans (Konnektoren + Futur)
 
@@ -134,17 +134,17 @@ Eine Reise genießt man zweimal: wenn man sie erlebt und **wenn man sie plant**.
 | Die (Reise-)Versicherung | *(bidaia-)asegurua* |
 | Der Regenschirm | *aterkia* |
 
-> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* — Ich werde den Badeanzug und die Sonnencreme einpacken… und den Regenschirm auch. Ich komme aus dem Baskenland: **für alle Fälle**.
+> *Bainujantzia eta eguzkitako krema **sartuko ditut**… eta aterkia ere bai. Euskal Herritik nator: **badaezpada**.* – Ich werde den Badeanzug und die Sonnencreme einpacken… und den Regenschirm auch. Ich komme aus dem Baskenland: **für alle Fälle**.
 
 *Badaezpada* = für alle Fälle. Ein Wort von nationaler Überlebenswichtigkeit.
 
 ## Verben der Vorbereitung
 
-> *Dena **prestatuko dut** asteazkenean.* — Ich werde am Mittwoch alles vorbereiten.
+> *Dena **prestatuko dut** asteazkenean.* – Ich werde am Mittwoch alles vorbereiten.
 >
-> *Ez dut ezer **ahaztuko**… espero dut!* — Ich werde nichts vergessen… hoffe ich!
+> *Ez dut ezer **ahaztuko**… espero dut!* – Ich werde nichts vergessen… hoffe ich!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — Nimmst du das Ladegerät mit? Letztes Jahr hast du es vergessen. (Zack: Vergangenheit + Zukunft im selben Satz, A2-Niveau freigeschaltet.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* – Nimmst du das Ladegerät mit? Letztes Jahr hast du es vergessen. (Zack: Vergangenheit + Zukunft im selben Satz, A2-Niveau freigeschaltet.)
 
 ## Dialog: Der Plan für das lange Wochenende
 

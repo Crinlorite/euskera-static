@@ -56,32 +56,32 @@ exercises:
 - id: ex-05-ne-fc
   type: flashcards
   cards:
-  - eu: Zer ordutan esnatzen zara?
-    es: 몇 시에 잠에서 깨세요?
-  - eu: Zer ordutan oheratzen zara?
-    es: 몇 시에 잠자리에 드세요?
-  - eu: Zer egiten duzu goizean?
-    es: 아침에 무엇을 하세요?
-  - eu: zazpietan
-    es: 7시에
-  - eu: zortzietan
-    es: 8시에
-  - eu: hamarretan
-    es: 10시에
-  - eu: hamabietan
-    es: 12시에
-  - eu: ordu bietan
+  - eu: "Zer ordutan esnatzen zara?"
+    es: "몇 시에 잠에서 깨세요?"
+  - eu: "Zer ordutan oheratzen zara?"
+    es: "몇 시에 잠자리에 드세요?"
+  - eu: "Zer egiten duzu goizean?"
+    es: "아침에 무엇을 하세요?"
+  - eu: "zazpietan"
+    es: "7시에"
+  - eu: "zortzietan"
+    es: "8시에"
+  - eu: "hamarretan"
+    es: "10시에"
+  - eu: "hamabietan"
+    es: "12시에"
+  - eu: "ordu bietan"
     es: "2시에"
-  - eu: bost eta erdietan
-    es: 5시 30분에
-  - eu: lanera
-    es: 직장으로
-  - eu: euskaltegira
-    es: 에우스칼테기(바스크어 학원)로
-  - eu: etxera
-    es: 집으로
-  - eu: ohera
-    es: 침대로
+  - eu: "bost eta erdietan"
+    es: "5시 30분에"
+  - eu: "lanera"
+    es: "직장으로"
+  - eu: "euskaltegira"
+    es: "바스크어 학원으로"
+  - eu: "etxera"
+    es: "집으로"
+  - eu: "ohera"
+    es: "침대로"
 - id: ex-05-ne-mp
   type: match-pairs
   pairs:

@@ -24,16 +24,16 @@ exercises:
   explanation: 'باش تقول "ف + بلاصة" كنزيدو -an للكلمة: kale + an = kalean ("فالزنقة").'
 - id: ex-nd-fb1
   type: fill-in-blank
-  prompt: Donostia + حالة المكان (ف Donostia) = Donostia___.
+  prompt: 'Donostia + حالة المكان (فـ Donostia) = Donostia___.'
   answers:
   - n
-  explanation: 'الكلمات اللي كاتسالي ب -a أصلية كازيدو غير -n: Donostian.'
+  explanation: 'الكلمات اللي كتسالي بـ -a أصلية كتزيدو غير -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
   prompt: Madril (مدريد) + حالة المكان = Madril___.
   answers:
   - en
-  explanation: 'من بعد حرف ساكن فالآخر، حالة المكان كاتدخّل -e-: Madril → Madrilen.'
+  explanation: 'من بعد حرف ساكن فالآخر، حالة المكان كتدخّل -e-: Madril → Madrilen.'
 - id: ex-nd-fb3
   type: fill-in-blank
   prompt: 'السؤال: "فين كاينة الفارماسيان؟" = ___ dago botika?'
@@ -44,7 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
-  explanation: '"Non" = "فين". مع "dago" كتسول على حاجة وحدة؛ وإلا كانو جوج ولا كتر، كنستعملو "daude": "Non daude?" (فين كاينين؟).'
+  explanation: '"Non" = "فين". مع "dago" كتسول على حاجة وحدة؛ وإلا كانو جوج ولا كثر، كنستعملو "daude": "Non daude?" (فين كاينين؟).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" معناها…'
@@ -54,52 +54,59 @@ exercises:
   - أنا فالبنكة
   - جاي من البنكة
   answer: 2
-  explanation: '"-an" كاتبيّن البلاصة؛ "nago" هي "أنا كاين" (egon).'
+  explanation: '"-an" كتبيّن البلاصة؛ "nago" هي "أنا كاين" (egon).'
 - id: ex-nd-fc
   type: flashcards
   cards:
-  - eu: Non?
-    es: فين؟
-  - eu: Non dago?
-    es: فين كاين؟
-  - eu: Non daude?
-    es: فين كاينين؟
-  - eu: Non zaude?
-    es: فين نتا؟
-  - eu: kalean
-    es: فالزنقة
-  - eu: etxean
-    es: فالدار
-  - eu: euskaltegian
-    es: فال euskaltegi
-  - eu: tabernan
-    es: فالبار
-  - eu: parkean
-    es: فالجردة
-  - eu: Bilbon
-    es: ف بيلباو
-  - eu: Donostian
-    es: ف Donostia
-  - eu: Iruñean
-    es: ف بامبلونا
-  - eu: Madrilen
-    es: ف مدريد
-  - eu: nago
-    es: أنا كاين
-  - eu: dago
-    es: كاين
-  - eu: daude
-    es: كاينين
+  - eu: "Non?"
+    es: "فين؟"
+  - eu: "Non dago?"
+    es: "فين كاين؟"
+  - eu: "Non daude?"
+    es: "فين كاينين؟"
+  - eu: "Non zaude?"
+    es: "فين نتا؟"
+  - eu: "kalean"
+    es: "فالزنقة"
+  - eu: "etxean"
+    es: "فالدار"
+  - eu: "euskaltegian"
+    es: "فالـ euskaltegi"
+  - eu: "tabernan"
+    es: "فالبار"
+  - eu: "parkean"
+    es: "فالجردة"
+  - eu: "Bilbon"
+    es: "فبلباو"
+  - eu: "Donostian"
+    es: "فـ Donostia"
+  - eu: "Iruñean"
+    es: "فبامبلونا"
+  - eu: "Madrilen"
+    es: "فمدريد"
+  - eu: "nago"
+    es: "أنا كاين"
+  - eu: "dago"
+    es: "كاين"
+  - eu: "daude"
+    es: "كاينين"
 - id: ex-nd-mp
   type: match-pairs
   pairs:
-  - { eu: 'Botika kalean dago', es: 'الفارماسيان كاينة فالزنقة' }
-  - { eu: 'Liburuak mahaian daude', es: 'الكتوبا كاينين فوق الطبلة' }
-  - { eu: 'Ikaslea ikasgelan dago', es: 'التلميذ كاين فالقسم' }
-  - { eu: 'Aita tabernan dago', es: 'بابا فالبار' }
-  - { eu: 'Ni euskaltegian nago', es: 'أنا فال euskaltegi' }
-  - { eu: 'Bilbo Bizkaian dago', es: 'بيلباو كاينة ف Bizkaia' }
-  - { eu: 'Non nago?', es: 'فين أنا؟' }
+  - eu: "Botika kalean dago"
+    es: "الفارماسيان كاينة فالزنقة"
+  - eu: "Liburuak mahaian daude"
+    es: "الكتوبة كاينين فوق الطبلة"
+  - eu: "Ikaslea ikasgelan dago"
+    es: "التلميذ كاين فالقسم"
+  - eu: "Aita tabernan dago"
+    es: "بابا فالبار"
+  - eu: "Ni euskaltegian nago"
+    es: "أنا فالـ euskaltegi"
+  - eu: "Bilbo Bizkaian dago"
+    es: "بلباو كاينة فـ Bizkaia"
+  - eu: "Non nago?"
+    es: "فين أنا؟"
 ---
 
 دابا راك كتعرف اللاحقة **`-(e)n`** من الدرس "فين ساكن" (*Bilbon bizi naiz*). هنا غادي نستعملوها فالحومة: فين كاين كل حاجة.

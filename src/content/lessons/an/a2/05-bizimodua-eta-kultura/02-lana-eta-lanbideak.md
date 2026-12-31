@@ -42,38 +42,55 @@ exercises:
 - id: ex-a2-bz2-fc
   type: flashcards
   cards:
-    - { eu: "lana", es: "o treballo" }
-    - { eu: "lanbidea", es: "o treballo / profesión" }
-    - { eu: "soldata / lansaria", es: "sueldo" }
-    - { eu: "lanaldia", es: "chornada laboral" }
-    - { eu: "lanaldi osoa", es: "chornada completa" }
-    - { eu: "lanaldi erdia", es: "meya chornada" }
-    - { eu: "lankidea", es: "companyer/a de treballo" }
-    - { eu: "nagusia", es: "o chefe / a chefa" }
-    - { eu: "langilea", es: "treballador/a" }
-    - { eu: "enpresa", es: "empresa" }
-    - { eu: "kontratua", es: "contracto" }
-    - { eu: "oporrak", es: "vacanzas" }
-    - { eu: "lan-elkarrizketa", es: "entrevista de treballo" }
-    - { eu: "curriculuma", es: "CV" }
-    - { eu: "esperientzia", es: "experiencia" }
-    - { eu: "lanpostua", es: "puesto de treballo" }
-    - { eu: "lanbide elkargoa", es: "colechio profesional" }
+  - eu: "lana"
+    es: "o treballo"
+  - eu: "lanbidea"
+    es: "o treballo / profesión"
+  - eu: "soldata / lansaria"
+    es: "sueldo"
+  - eu: "lanaldia"
+    es: "chornada laboral"
+  - eu: "lanaldi osoa"
+    es: "chornada completa"
+  - eu: "lanaldi erdia"
+    es: "meya chornada"
+  - eu: "lankidea"
+    es: "companyer/a de treballo"
+  - eu: "nagusia"
+    es: "o chefe / a chefa"
+  - eu: "langilea"
+    es: "treballador/a"
+  - eu: "enpresa"
+    es: "empresa"
+  - eu: "kontratua"
+    es: "contrato"
+  - eu: "oporrak"
+    es: "vacanzas"
+  - eu: "lan-elkarrizketa"
+    es: "entrevista de treballo"
+  - eu: "curriculuma"
+    es: "CV"
+  - eu: "esperientzia"
+    es: "experiencia"
+  - eu: "lanpostua"
+    es: "puesto de treballo"
+  - eu: "lanbide elkargoa"
+    es: "colechio profesional"
 - id: ex-a2-bz2-mp
   type: match-pairs
   pairs:
-  - eu: irakasle
-    es: profesor/a
-  - eu: erizain
-    es: infermero/a
-  - eu: sukaldari
-    es: cocinero/a
-  - eu: kazetari
-    es: periodista
-  - eu: mekanikari
-    es: mecanico/a
-  - eu: arkitekto
-    es: arquitecto/a
+  - eu: "irakasle"
+    es: "profesor/a"
+  - eu: "erizain"
+    es: "enfermero/a"
+  - eu: "sukaldari"
+    es: "cocinero/a"
+  - eu: "kazetari"
+    es: "periodista"
+  - eu: "mekanikari"
+    es: "mecanico/a"
+  - eu: "arkitekto"
+    es: "arquitecto/a"
 ---
 
 A2 t'ubre o mundo d'o **treballo** dillá de "soi estudiant / soi profesor". Agora dentras a charrar de:

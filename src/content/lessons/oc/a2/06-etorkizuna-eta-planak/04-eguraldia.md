@@ -15,32 +15,32 @@ exercises:
   type: multiple-choice
   prompt: '"Euria ari du" signifique…'
   options:
-  - Plòu
-  - Va a plòir
-  - Ploguèc ager
-  - A deishat de plòir
+  - 'Plò'
+  - 'Va a plòir'
+  - 'Ploguèc ager'
+  - 'A deishat de plòir'
   answer: 0
-  explanation: '*Ari du* damb fenomèns meteorologics = se passe ARA: euria ari du (plòu), elurra ari du (nhèue).'
+  explanation: '*Ari du* damb fenomèns meteorologics = se passe ARA: euria ari du (plò), elurra ari du (nhèue).'
 - id: ex-a2-et4-mc2
   type: multiple-choice
   prompt: 'Era prevision ditz: "Bihar eguzkia aterako da". Qué t''espere deman?'
   options:
-  - Ploja
-  - Vent fòrt
-  - Solei
-  - Bromèra
+  - 'Ploja'
+  - 'Vent fòrt'
+  - 'Solei'
+  - 'Broma'
   answer: 2
-  explanation: '*Eguzkia atera* = gessir eth solei; en futur, *aterako da* — deman harà solei.'
+  explanation: '*Eguzkia atera* = gésser eth solei; en futur, *aterako da* — deman harà solei.'
 - id: ex-a2-et4-mc3
   type: multiple-choice
-  prompt: Com demandes era temperatura?
+  prompt: 'Com demanes era temperatura?'
   options:
   - Zenbat balio du?
   - Zer ordu da?
   - Zenbat urte dituzu?
   - Zenbat gradu daude?
   answer: 3
-  explanation: '*Zenbat gradu daude?* = quanti gradus i a? Es autes demanden eth prètz, era ora e era edat.'
+  explanation: '*Zenbat gradu daude?* = quanti grads i a? Es autes demanen eth prètz, era ora e era edat.'
 - id: ex-a2-et4-fb1
   type: fill-in-blank
   prompt: Deman plourà = bihar euria ___ du.
@@ -58,53 +58,53 @@ exercises:
 - id: ex-a2-et4-fc
   type: flashcards
   cards:
-  - eu: eguraldia
-    es: eth temps (meteorologic)
-  - eu: eguzkia
-    es: eth solei
-  - eu: euria
-    es: era ploja
-  - eu: elurra
-    es: era nhèu
-  - eu: haizea
-    es: eth vent
-  - eu: lainoa
-    es: era broma
-  - eu: hodeiak
-    es: es nivols
-  - eu: hodeitsu
-    es: anivolat
-  - eu: eguzkitsu
-    es: assolelhat
-  - eu: euritsu
-    es: plojós
-  - eu: beroa
-    es: era calor
-  - eu: hotza
-    es: eth heired
-  - eu: tenperatura
-    es: era temperatura
-  - eu: graduak
-    es: es gradus
-  - eu: iragarpena
-    es: era prevision / eth pronostic
-  - eu: zaparrada
-    es: eth raivat
+  - eu: "eguraldia"
+    es: "eth temps (meteorologic)"
+  - eu: "eguzkia"
+    es: "eth solei"
+  - eu: "euria"
+    es: "era ploja"
+  - eu: "elurra"
+    es: "era nhèu"
+  - eu: "haizea"
+    es: "eth vent"
+  - eu: "lainoa"
+    es: "era broma"
+  - eu: "hodeiak"
+    es: "es bromes"
+  - eu: "hodeitsu"
+    es: "embromat"
+  - eu: "eguzkitsu"
+    es: "assolelhat"
+  - eu: "euritsu"
+    es: "plojós"
+  - eu: "beroa"
+    es: "era calor"
+  - eu: "hotza"
+    es: "eth heired"
+  - eu: "tenperatura"
+    es: "era temperatura"
+  - eu: "graduak"
+    es: "es grads"
+  - eu: "iragarpena"
+    es: "era prevision / eth pronostic"
+  - eu: "zaparrada"
+    es: "eth plojat"
 - id: ex-a2-et4-mp
   type: match-pairs
   pairs:
-  - eu: Euria ari du
-    es: Plòu (ara)
-  - eu: Euria egingo du
-    es: Plourà (prevision)
-  - eu: Eguzkia aterako da
-    es: Gesserà eth solei
-  - eu: Haizea dabil
-    es: Hè vent
-  - eu: Hotz handia egiten du
-    es: Hè fòrça heired
-  - eu: Hodeitsu dago
-    es: Ei anivolat
+  - eu: "Euria ari du"
+    es: "Plò (ara)"
+  - eu: "Euria egingo du"
+    es: "Plourà (prevision)"
+  - eu: "Eguzkia aterako da"
+    es: "Gesserà eth solei"
+  - eu: "Haizea dabil"
+    es: "Hè vent"
+  - eu: "Hotz handia egiten du"
+    es: "Hè fòrça heired"
+  - eu: "Hodeitsu dago"
+    es: "Ei embromat"
 ---
 
 En un país a on pòt hèr solei, plòir e tornar a gésser eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terren perfècte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.

@@ -34,7 +34,7 @@ exercises:
   explanation: '*Kafe bat, mesedez* — "O cafea, te rog". Substantivul pierde `-a` atunci când este însoțit de *bat*.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Voi lua o cafea scurtă cu lapte" = Ebakia ___ ___.'
+  prompt: '"Voi lua o cafea scurtă cu puțin lapte" = Ebakia ___ ___.'
   answers:
   - hartuko dut
   - edango dut
@@ -79,22 +79,22 @@ exercises:
 - id: ex-tab-mp
   type: match-pairs
   pairs:
-  - eu: mesedez
-    es: te rog
-  - eu: eskerrik asko
-    es: mulțumesc mult
-  - eu: ez horregatik
-    es: cu plăcere
-  - eu: Nahi duzu...?
-    es: Vrei...?
-  - eu: Hartuko dut
-    es: Voi lua
-  - eu: Aizu!
-    es: Auziți!
-  - eu: Niretzat
-    es: Pentru mine
-  - eu: ona
-    es: bun
+  - eu: "mesedez"
+    es: "te rog"
+  - eu: "eskerrik asko"
+    es: "mulțumesc mult"
+  - eu: "ez horregatik"
+    es: "cu plăcere"
+  - eu: "Nahi duzu...?"
+    es: "Vrei...?"
+  - eu: "Hartuko dut"
+    es: "Voi lua"
+  - eu: "Aizu!"
+    es: "Hei!"
+  - eu: "Niretzat"
+    es: "Pentru mine"
+  - eu: "ona"
+    es: "bun"
 ---
 
 A comanda la bar este unul dintre cele mai utile lucruri pe care le vei învăța să le spui în bască. Formula de bază este foarte directă: numele a ceea ce vrei + **bat** (unu) + **mesedez** (te rog). Și gata.
@@ -118,9 +118,9 @@ Asta îți rezolvă 80% din situații. Observă două lucruri:
 
 ## Variante cu verbe
 
-Pentru a suna puțin mai natural și mai puțin "robotic", există și alte moduri la fel de corecte:
+Pentru a suna puțin mai natural și mai puțin „robotic”, există și alte moduri la fel de corecte:
 
-- **Hartuko dut...** — *Voi lua...* (literal: "voi lua"). Foarte folosit.
+- **Hartuko dut...** — *Voi lua...* (literal: „voi lua”). Foarte folosit.
   - *Ebakia hartuko dut.* — Voi lua o cafea scurtă cu puțin lapte.
   - *Garagardo bat hartuko dut.* — Voi lua o bere.
 - **Niretzat...** — *Pentru mine...* (când comandați mai multe persoane).
@@ -139,7 +139,7 @@ Când cineva îți oferă ceva:
 
 ## Cum să chemi ospătarul
 
-În bască, tipicul "hei / auziți" pentru a atrage atenția este **Aizu!** (informal și foarte folosit) sau **Mesedez!** (puțin mai formal):
+În bască, tipicul „hei / auziți” pentru a atrage atenția este **Aizu!** (informal și foarte folosit) sau **Mesedez!** (puțin mai formal):
 
 > *Aizu, ebakia mesedez!* — Hei, o cafea scurtă cu puțin lapte, te rog!
 
@@ -162,4 +162,4 @@ Când cineva îți oferă ceva:
 >
 > — *Ederki!* — Excelent!
 
-> **Notă culturală:** într-o tavernă bască, este normal să comanzi la bar, să bei în picioare și să vorbești tare. *Mesedez* și *eskerrik asko* sunt de bază, dar nu obligatorii în fiecare propoziție — spre deosebire de română, un "*ebakia*" sec nu este considerat nepoliticos, atâta timp cât tonul este cordial.
+> **Notă culturală:** într-o tavernă bască, este normal să comanzi la bar, să bei în picioare și să vorbești tare. *Mesedez* și *eskerrik asko* sunt de bază, dar nu obligatorii în fiecare propoziție — spre deosebire de română, un „*ebakia*” sec nu este considerat nepoliticos, atâta timp cât tonul este cordial.

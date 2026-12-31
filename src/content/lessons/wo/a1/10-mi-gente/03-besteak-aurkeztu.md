@@ -30,7 +30,7 @@ exercises:
   - bera
   - Hura
   - hura
-  explanation: '"Bera" walla "hura" maanaam mooy moom ci euskera. "Bera" mooy melo bi gën a bari ci waxtaan.'
+  explanation: '"Bera" walla "hura" maanaam mooy moom ci euskera. "Bera" mooy melo bi gën a bare ci waxtaan.'
 - id: ex-10-03-mc2
   type: multiple-choice
   prompt: '"Bera nire lankidea da" mooy...'

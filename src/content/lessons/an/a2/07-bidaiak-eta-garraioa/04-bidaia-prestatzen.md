@@ -22,7 +22,7 @@ exercises:
   explanation: '*Prestatuko dut* = futuro (prestatu + -ko). Anueit sería *prestatu nuen*; agora mesmo, *prestatzen ari naiz*.'
 - id: ex-a2-bi4-mc2
   type: multiple-choice
-  prompt: Qué documento cal pa viachar a l'extranchero?
+  prompt: 'Qué documento cal pa viachar a l''estranchero?'
   options:
   - Errolda-agiria
   - Pasaportea
@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Os conectors d'orden que ya conoixes (*lehenengo, gero, azkenik*) + futuro = o plan perfecto. As atras mezclan tiempos imposibles (atzo/bihar con o tiempo equivocau).
+  explanation: 'Os conectors d''orden que ya conoixes (*lehenengo, gero, azkenik*) + futuro = o plan perfecto. As atras mezclan tiempos imposibles (atzo/bihar con o tiempo entivocau).'
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Ficaré o banyador en a maleta = bainujantzia maletan ___ dut.
@@ -91,18 +91,18 @@ exercises:
 - id: ex-a2-bi4-mp
   type: match-pairs
   pairs:
-  - eu: Nora joango gara?
-    es: 'T''an iremos?'
-  - eu: Txartelak erosiko ditugu
-    es: Mercar billetz
-  - eu: Hotela erreserbatuko dugu
-    es: Reservar alochamiento
-  - eu: Maleta prestatuko dut
-    es: Fer a maleta
-  - eu: Ez ahaztu kargagailua!
-    es: No xublidar-se d'o cargador!
-  - eu: Aurrekontua zenbatekoa da?
-    es: 'De quánto ye o presupuesto?'
+  - eu: "Nora joango gara?"
+    es: "T'an iremos?"
+  - eu: "Txartelak erosiko ditugu"
+    es: "Mercar billez"
+  - eu: "Hotela erreserbatuko dugu"
+    es: "Reservar aloixamiento"
+  - eu: "Maleta prestatuko dut"
+    es: "Fer a maleta"
+  - eu: "Ez ahaztu kargagailua!"
+    es: "No xublidar-se d'o cargador!"
+  - eu: "Aurrekontua zenbatekoa da?"
+    es: "De cuánto ye o presupuesto?"
 ---
 
 Un viache se desfruta dos vegadas: en vivir-lo y **en planificar-lo**. Ista lección ye puro futuro aplicau: o plan, a lista y a maleta — con tot o que aprendiés en a unidat 06 funcionando de verdat.

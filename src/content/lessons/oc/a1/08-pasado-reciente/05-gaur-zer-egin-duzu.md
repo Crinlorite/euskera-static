@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Conda eth tòn dia d'aué (leccion integradora)
+title: 'Conda eth tòn dia d''aué (leçon integradora)'
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: Quina ei era traduccion corrècta de "Aguest maitin me sò desvelhat tard"?
+  prompt: 'Quina ei era traduccion corrècta de "Aguest maitin m''è desvelhat tard"?'
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
@@ -33,55 +33,62 @@ exercises:
   - 'Pr''amor qu''eth nòm va en plurau, coma lagunak'
   - 'Pr''amor qu''ei er objècte d''un vèrb transitiu'
   answer: 1
-  explanation: 'En basc eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth diari.'
+  explanation: 'En basc eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth jornau.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Èi esdejoat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: participi + auxiliar entà \"jo\")."
+  prompt: 'È esdejoat torrades e cafè = Tostadak eta kafea ___ ___ (aumplís: participi + auxiliar entà "jo").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Entà \"préner/minjar diuèrses causes\" s'emplegue *ditut* (auxiliar plurau d'ukan): *hartu ditut*. Tanben vau *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Sò anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: participi + auxiliar).'
+  prompt: 'È anat ar euskaltegi a pè = Euskaltegira oinez ___ ___ (aumplís: participi + auxiliar).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitiu + "naiz" entara 1a persona = "joan naiz".'
 - id: ex-05-gze-fc
   type: flashcards
   cards:
-  - eu: Gaur zer egin duzu?
-    es: Qué as hèt aué?
-  - eu: Gaur goizean lanera joan naiz
-    es: Aguest maitin sò anat ath trabalh
-  - eu: Etxean gosaldu dut
-    es: Èi esdejoat a casa
-  - eu: Eguerdian lagunekin bazkaldu dut
-    es: A meddia èi dinat damb amics
-  - eu: Arratsaldean kafea hartu dut
-    es: Peth vrèspe èi pres cafè
-  - eu: Buelta bat eman dut
-    es: Èi hèta ua virada
-  - eu: Erosketak egin ditut
-    es: Èi hèt era crompa
-  - eu: Etxera bueltatu naiz
-    es: Sò tornat a casa
-  - eu: Telebista ikusi dut
-    es: Èi vist era television
-  - eu: Hamaiketan oheratu naiz
-    es: Me sò ajaçat as onze
-  - eu: Lasai egon naiz
-    es: Sò estat tranquil/a
-  - eu: Asko ikasi dut
-    es: Èi aprés fòrça
+  - eu: "Gaur zer egin duzu?"
+    es: "Qué as hèt aué?"
+  - eu: "Gaur goizean lanera joan naiz"
+    es: "Aguest maitin è anat ath trabalh"
+  - eu: "Etxean gosaldu dut"
+    es: "È esdejoat a casa"
+  - eu: "Eguerdian lagunekin bazkaldu dut"
+    es: "A meddia è dinat damb amics"
+  - eu: "Arratsaldean kafea hartu dut"
+    es: "Peth vrèspe è pres cafè"
+  - eu: "Buelta bat eman dut"
+    es: "È hèt ua virada"
+  - eu: "Erosketak egin ditut"
+    es: "È hèt era crompa"
+  - eu: "Etxera bueltatu naiz"
+    es: "È tornat tà casa"
+  - eu: "Telebista ikusi dut"
+    es: "È vist era television"
+  - eu: "Hamaiketan oheratu naiz"
+    es: "M'è ajaçat as onze"
+  - eu: "Lasai egon naiz"
+    es: "È estat tranquil/tranquilla"
+  - eu: "Asko ikasi dut"
+    es: "È aprenut fòrça"
 - id: ex-05-gze-mp
   type: match-pairs
   pairs:
-  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada dia me desvelhi as sèt' }
-  - { eu: 'Normalean kafea hartzen dut', es: 'Normaument prengui cafè' }
-  - { eu: 'Gaur tea hartu dut', es: 'Aué è pres tè' }
-  - { eu: 'Etxetik atera naiz', es: 'È gessut de casa' }
-  - { eu: 'Tostadak jan ditut', es: 'È minjat torrades' }
-  - { eu: 'Lagunekin hitz egin dut', es: 'È parlat damb amics' }
-  - { eu: 'Lo-kuluxka egin dut', es: 'È hèt era becada' }
+  - eu: "Egunero zazpietan esnatzen naiz"
+    es: "Cada dia me desvelhi as sèt"
+  - eu: "Normalean kafea hartzen dut"
+    es: "Normaument preni cafè"
+  - eu: "Gaur tea hartu dut"
+    es: "Aué è pres tè"
+  - eu: "Etxetik atera naiz"
+    es: "È gessut de casa"
+  - eu: "Tostadak jan ditut"
+    es: "È minjat torrades"
+  - eu: "Lagunekin hitz egin dut"
+    es: "È parlat damb amics"
+  - eu: "Lo-kuluxka egin dut"
+    es: "È hèt era becada"
 ---
 
 Aguesta leçon amasse tot eth materiau dera unitat: passat recent damb es dus auxiliars, marcaires temporaus, parts deth dia e vèrbs quotidians. Er objectiu ei que pogues condar eth tòn dia complèt.

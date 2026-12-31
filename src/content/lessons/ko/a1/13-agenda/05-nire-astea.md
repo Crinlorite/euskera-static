@@ -5,7 +5,7 @@ code: 05-nire-astea
 unit: 13-agenda
 level: a1
 order: 5
-title: 나의 일주일 (통합 단원)
+title: '나의 일주일 (통합 학습)'
 estimatedMinutes: 12
 covers:
 - weekly-planning

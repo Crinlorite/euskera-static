@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Hello
-  - eu: Hepa / Aupa
-    es: Hello! (informal)
-  - eu: Egun on
-    es: Good morning
-  - eu: Eguerdi on
-    es: Good midday
-  - eu: Arratsalde on
-    es: Good afternoon
-  - eu: Gabon
-    es: Good night
-  - eu: Aspaldiko
-    es: Long time no see!
-  - eu: Agur
-    es: Goodbye
-  - eu: Gero arte
-    es: See you later
-  - eu: Bihar arte
-    es: See you tomorrow
-  - eu: Ondo ibili
-    es: Take care
-  - eu: Eskerrik asko
-    es: Thank you very much
-  - eu: Ez horregatik
-    es: You're welcome
+  - eu: "Kaixo"
+    es: "Hello"
+  - eu: "Hepa / Aupa"
+    es: "Hello! (informal)"
+  - eu: "Egun on"
+    es: "Good morning"
+  - eu: "Eguerdi on"
+    es: "Good midday"
+  - eu: "Arratsalde on"
+    es: "Good afternoon"
+  - eu: "Gabon"
+    es: "Good evening / Good night"
+  - eu: "Aspaldiko"
+    es: "Long time no see!"
+  - eu: "Agur"
+    es: "Goodbye"
+  - eu: "Gero arte"
+    es: "See you later"
+  - eu: "Bihar arte"
+    es: "See you tomorrow"
+  - eu: "Ondo ibili"
+    es: "Take care"
+  - eu: "Eskerrik asko"
+    es: "Thank you very much"
+  - eu: "Ez horregatik"
+    es: "You're welcome"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Hello
-  - eu: Agur
-    es: Goodbye
-  - eu: Egun on
-    es: Good morning
-  - eu: Gabon
-    es: Good night
-  - eu: Gero arte
-    es: See you later
-  - eu: Eskerrik asko
-    es: Thank you very much
+  - eu: "Kaixo"
+    es: "Hello"
+  - eu: "Agur"
+    es: "Goodbye"
+  - eu: "Egun on"
+    es: "Good morning"
+  - eu: "Gabon"
+    es: "Good evening / Good night"
+  - eu: "Gero arte"
+    es: "See you later"
+  - eu: "Eskerrik asko"
+    es: "Thank you very much"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Good afternoon = Arratsalde ___.'

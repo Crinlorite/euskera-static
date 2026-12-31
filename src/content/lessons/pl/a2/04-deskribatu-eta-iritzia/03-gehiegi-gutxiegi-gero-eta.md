@@ -13,24 +13,24 @@ covers:
 exercises:
 - id: ex-a2-de3-mc1
   type: multiple-choice
-  prompt: '"Gehiegi jan dut" oznacza…'
+  prompt: '„Gehiegi jan dut” oznacza…'
   options:
   - Zjadłem dużo
   - Zjadłem mało
   - Zjadłem za dużo
   - Nie jadłem
   answer: 2
-  explanation: '*Gehiegi* = "zbyt dużo" (nadmierna ilość). Inaczej niż *asko* (dużo).'
+  explanation: '*Gehiegi* = „zbyt dużo” (nadmierna ilość). Inaczej niż *asko* (dużo).'
 - id: ex-a2-de3-mc2
   type: multiple-choice
-  prompt: '"Gero eta hotzago" oznacza…'
+  prompt: '„Gero eta hotzago” oznacza…'
   options:
   - Dość zimno
   - Tak zimno jak wczoraj
   - Coraz zimniej
   - Zbyt zimno
   answer: 2
-  explanation: '*Gero eta + przymiotnik-ago* = "coraz bardziej X". To formuła stopniowania progresywnego.'
+  explanation: '*Gero eta + przymiotnik-ago* = „coraz bardziej X”. To formuła stopniowania progresywnego.'
 - id: ex-a2-de3-fb1
   type: fill-in-blank
   prompt: Ta koszula jest za duża = Alkandora hau ___ da.
@@ -39,7 +39,7 @@ exercises:
   - handiegi
   - sobera handia
   - lar handia
-  explanation: 'Sufiks -egi do przymiotnika + końcowe -a: *handi → handiegia* = za duży.'
+  explanation: 'Przyrostek -egi do przymiotnika + końcowe -a: *handi → handiegia* = za duży.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:

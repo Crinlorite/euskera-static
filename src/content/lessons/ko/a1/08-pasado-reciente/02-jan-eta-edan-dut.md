@@ -24,7 +24,7 @@ exercises:
   explanation: '"Irakurri" (읽다) + "dut" (나 + 목적어) = "읽었다". -tzen이 없으면 최근 과거를 나타냅니다.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "\"미켈이 집에서 아침을 먹었다\"를 어떻게 말할까요?"
+  prompt: '"Mikel이 집에서 아침을 먹었다"를 어떻게 말할까요?'
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
@@ -34,13 +34,13 @@ exercises:
   explanation: "Hegoalde에서 *Gosaldu*는 타동사입니다 (암시적 목적어인 아침 식사를 가집니다). 주어는 NORK (-k)와 함께 쓰입니다: *Mikelek*; 조동사는 *du*입니다. Iparralde에서는 *da*를 쓰고 -k가 없습니다: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: 우리는 빵을 샀다 = Ogia erosi ___.
+  prompt: '우리는 빵을 샀다 (오늘) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi"는 ukan을 사용합니다; "우리" → *dugu*. 주어: *guk*. 결과: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: 그들은 와인을 마셨다 = Ardoa edan ___.
+  prompt: '그들은 와인을 마셨다 (오늘) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan"은 ukan을 사용합니다; "그들" → *dute*. 주어: *haiek*. 결과: *haiek ardoa edan dute*.'

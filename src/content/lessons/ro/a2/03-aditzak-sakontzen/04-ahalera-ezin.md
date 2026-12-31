@@ -63,9 +63,9 @@ exercises:
     - { eu: "Ezin daiteke jakin", es: "Nu se poate ști" }
 ---
 
-Pentru a spune "pot / poți / putem" în limba bască ai două opțiuni, una **formală** (ahalera cu auxiliar special) și una **colocvială** (*ahal* cu auxiliar normal). La nivelul A2 este indicat să le recunoști pe amândouă.
+Pentru a spune „pot / poți / putem” în limba bască ai două opțiuni, una **formală** (ahalera cu auxiliar special) și una **colocvială** (*ahal* cu auxiliar normal). La nivelul A2 este indicat să le recunoști pe amândouă.
 
-Pentru "a nu putea" există, de asemenea, un cuvânt dedicat: **ezin**.
+Pentru „a nu putea” există, de asemenea, un cuvânt dedicat: **ezin**.
 
 ## Opțiunea 1: forma colocvială — *ahal*
 
@@ -154,11 +154,11 @@ Negația lui ahalera are propriul său cuvânt: **ezin**.
 
 > *Atzo ezin nintzen joan, gaixorik nengoen.* — Ieri nu am putut merge, eram bolnav.
 
-## Modal vs. auxiliar: trei forme pentru "poți să o faci"
+## Modal vs. auxiliar: trei forme pentru „poți să o faci”
 
 1. **Colocvială:** *Egin ahal duzu.* — Cea mai naturală în vorbire.
 2. **Cu auxiliar de potențial:** *Egin dezakezu.* — Mai formală sau scrisă.
-3. **Negativă cu ezin:** *Ezin duzu egin.* — Pentru "nu poți să o faci".
+3. **Negativă cu ezin:** *Ezin duzu egin.* — Pentru „nu poți să o faci”.
 
 Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
 
@@ -187,4 +187,4 @@ Cele trei coexistă. La A2, produci primele două și le recunoști pe toate.
 >
 > *— **Ekar dezakezu** ardo botila bat, hori asko gustatzen zaigu.*
 
-> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut* / *ezin naiz etorri* pentru "nu pot" și *ahal duzu?* pentru a întreba. Formele de ahalera (*dezaket, naiteke*) le vei integra prin lectură. Nivelul B1 le aprofundează.
+> **Notă pedagogică:** la A2 cel mai util este să stăpânești bine *ezin dut* / *ezin naiz etorri* pentru „nu pot” și *ahal duzu?* pentru a întreba. Formele de ahalera (*dezaket, naiteke*) le vei integra prin lectură. Nivelul B1 le aprofundează.

@@ -5,7 +5,7 @@ code: 05-lagunekin-afaria
 unit: 12-restaurante
 level: a1
 order: 5
-title: Sopar damb amics (leccion integradora)
+title: 'Sopar damb amics (leçon integradora)'
 estimatedMinutes: 12
 covers:
 - restaurant-vocab
@@ -56,45 +56,45 @@ exercises:
 - id: ex-laf-fc
   type: flashcards
   cards:
-  - eu: Etorri nahi duzu afaltzera?
-    es: Vòs vier a sopar?
-  - eu: Bai, oso ongi
-    es: Òc, perhèit
-  - eu: Ezin dut
-    es: Non pòdi
-  - eu: Geratuko gara
-    es: Quedaram
-  - eu: Bederatzietan
-    es: As nau
-  - eu: Erreserba egingo dut
-    es: Herè era resèrva
-  - eu: Hasteko, niretzat...
-    es: Entà començar, entà jo...
-  - eu: Zer iruditzen zaizu?
-    es: Qué te sembla?
-  - eu: Topa!
-    es: Santat!
-  - eu: On egin!
-    es: Bon profit!
-  - eu: Oso goxoa zegoen
-    es: Ère fòrça bon
-  - eu: Hurrengora arte!
-    es: Enquia era pròplèu!
+  - eu: "Etorri nahi duzu afaltzera?"
+    es: "Vòs vier a sopar?"
+  - eu: "Bai, oso ongi"
+    es: "Òc, perfècte"
+  - eu: "Ezin dut"
+    es: "Non pòdi"
+  - eu: "Geratuko gara"
+    es: "Quedaram"
+  - eu: "Bederatzietan"
+    es: "As nau"
+  - eu: "Erreserba egingo dut"
+    es: "Harè era resèrva"
+  - eu: "Hasteko, niretzat..."
+    es: "Entà començar, entà jo..."
+  - eu: "Zer iruditzen zaizu?"
+    es: "Qué te semble?"
+  - eu: "Topa!"
+    es: "Santat!"
+  - eu: "On egin!"
+    es: "Bon profit!"
+  - eu: "Oso goxoa zegoen"
+    es: "Ère fòrça bon"
+  - eu: "Hurrengora arte!"
+    es: "Enquiara pròplèu!"
 - id: ex-laf-mp
   type: match-pairs
   pairs:
-  - eu: Hasteko
-    es: Entà començar
-  - eu: Bigarrenerako
-    es: De dusau
-  - eu: Postrerako
-    es: De pòstres
-  - eu: Edateko
-    es: Entà béuer
-  - eu: Kontua, mesedez
-    es: Eth compde, se vos platz
-  - eu: On egin!
-    es: Bon profit!
+  - eu: "Hasteko"
+    es: "Entà començar"
+  - eu: "Bigarrenerako"
+    es: "De dusau"
+  - eu: "Postrerako"
+    es: "De pòstre"
+  - eu: "Edateko"
+    es: "Entà béuer"
+  - eu: "Kontua, mesedez"
+    es: "Era nòta, se vos platz"
+  - eu: "On egin!"
+    es: "Bon profit!"
 ---
 
 Ja as totes es pèces: tipes de restaurant, menú, demanar, pagar. Vam a integrar-les en un sopar damb amics: organizar era amassada, demanar e acabar era net.

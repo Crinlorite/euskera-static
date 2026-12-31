@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Dirua atera nahi dut" — ¿qué quies facer?'
   options:
-  - Ingresar dineru
-  - Pedir un préstamu
-  - Abrir una cuenta
-  - Sacar dineru
+  - 'Ingresar dineru'
+  - 'Pidir un préstamu'
+  - 'Abrir una cuenta'
+  - 'Sacar dineru'
   answer: 3
   explanation: '*Dirua atera* = sacar dineru (atera = sacar/salir). Ingresar ye *dirua sartu* — la pareya de siempre.'
 - id: ex-a2-ge1-mc2
@@ -49,49 +49,49 @@ exercises:
 - id: ex-a2-ge1-fc
   type: flashcards
   cards:
-  - eu: banketxea
-    es: el bancu
-  - eu: postetxea
-    es: correos
-  - eu: kontua
-    es: la cuenta
-  - eu: dirua atera
-    es: sacar dineru
-  - eu: dirua sartu
-    es: ingresar dineru
-  - eu: transferentzia
-    es: la tresferencia
-  - eu: kutxazaina
-    es: el caxeru automáticu
-  - eu: txartela
-    es: la tarxeta
-  - eu: gutuna
-    es: la carta
-  - eu: paketea
-    es: el paquete
-  - eu: zigilua
-    es: el sellu
-  - eu: bidali
-    es: unviar
-  - eu: jaso
-    es: recibir
-  - eu: sinatu
-    es: roblar
+  - eu: "banketxea"
+    es: "el bancu"
+  - eu: "postetxea"
+    es: "correos"
+  - eu: "kontua"
+    es: "la cuenta"
+  - eu: "dirua atera"
+    es: "sacar dineru"
+  - eu: "dirua sartu"
+    es: "ingresar dineru"
+  - eu: "transferentzia"
+    es: "la tresferencia"
+  - eu: "kutxazaina"
+    es: "el caxeru automáticu"
+  - eu: "txartela"
+    es: "la tarxeta"
+  - eu: "gutuna"
+    es: "la carta"
+  - eu: "paketea"
+    es: "el paquete"
+  - eu: "zigilua"
+    es: "el sellu"
+  - eu: "bidali"
+    es: "unviar"
+  - eu: "jaso"
+    es: "recibir"
+  - eu: "sinatu"
+    es: "firmar"
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
-  - eu: Dirua atera
-    es: Sacar perres
-  - eu: Dirua sartu
-    es: Ingresar perres
-  - eu: Transferentzia egin
-    es: Facer una tresferencia
-  - eu: Paketea bidali
-    es: Unviar un paquete
-  - eu: Paketea jaso
-    es: Recibir un paquete
-  - eu: Hemen sinatu, mesedez
-    es: Roble equí, por favor
+  - eu: "Dirua atera"
+    es: "Sacar dineru"
+  - eu: "Dirua sartu"
+    es: "Ingresar dineru"
+  - eu: "Transferentzia egin"
+    es: "Facer una tresferencia"
+  - eu: "Paketea bidali"
+    es: "Unviar un paquete"
+  - eu: "Paketea jaso"
+    es: "Recibir un paquete"
+  - eu: "Hemen sinatu, mesedez"
+    es: "Firme equí, por favor"
 ---
 
 Unidá nueva: **la vida práutica**. Naide viaxa tolos díes, pero tol mundu acaba nel bancu o en correos. Empezamos per ehí — y vas ver cuánto A1 recicles: númberos, precios, *nahi dut*, *behar dut*…

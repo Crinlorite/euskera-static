@@ -34,13 +34,13 @@ exercises:
   explanation: 'Essa é a chave: o particípio + auxiliar SEM -tzen é passado recente. Com -tzen é habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: Comi = jan ___ (auxiliar para "eu + objeto").
+  prompt: 'Comi (hoje) = jan ___ (auxiliar para "eu + objeto").'
   answers:
   - dut
   explanation: '"Jan" (comer) é transitivo: leva ukan. "Eu" → *dut*. Resultado: *jan dut* (comi).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: Fui = joan ___ (auxiliar para "eu" sem objeto).
+  prompt: 'Fui (hoje) = joan ___ (auxiliar para "eu" sem objeto).'
   answers:
   - naiz
   explanation: '"Joan" (ir) é intransitivo: leva izan. "Eu" → *naiz*. Resultado: *joan naiz* (fui).'

@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = „(ja) jemu/jej to” — *-o-* w środku oznacza NORI w 3. osobie.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Kupiłem/am prezent Ainarze = Ainarari opari bat erosi ___ ."
+  prompt: 'Kupiłem/am prezent Ainarze (dzisiaj) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 1. os. z NORI=on/ona. A *Ainarari* ma znacznik NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

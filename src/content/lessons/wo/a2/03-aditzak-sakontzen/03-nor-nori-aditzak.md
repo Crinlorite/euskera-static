@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Lan mooy maanaa "Ahaztu zait"?
   options:
-  - "Dinaa ko fàtte"
-  - Réer na ma
-  - Fàtte naa moom
-  - Moo ma fàtte
+  - 'Dinaa ko fàtte'
+  - 'Fàtte naa ko'
+  - 'Fàtte naa la'
+  - 'Moo ma fàtte'
   answer: 1
   explanation: '*Ahaztu zait* = "fàtte naa ko" — sije bi ci gramer mooy mbir mi ñu fàtte, te ci man (zait) fàtte gi àgg.'
 - id: ex-a2-ad3-fb1

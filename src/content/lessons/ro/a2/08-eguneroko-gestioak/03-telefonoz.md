@@ -79,18 +79,18 @@ exercises:
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:
-  - eu: Bai, esan?
-    es: Da, alo?
-  - eu: Nor da?
-    es: Cine e?
-  - eu: Ane dago?
-    es: E Ane?
-  - eu: Une batez, orain jarriko da
-    es: Un moment, vine acum
-  - eu: Mezu bat utziko diot
-    es: Îi voi lăsa un mesaj
-  - eu: Gero deituko dizut
-    es: Te sun mai târziu
+  - eu: "Bai, esan?"
+    es: "Da, alo?"
+  - eu: "Nor da?"
+    es: "Cine e?"
+  - eu: "Ane dago?"
+    es: "E Ane acolo?"
+  - eu: "Une batez, orain jarriko da"
+    es: "Un moment, vine acum"
+  - eu: "Mezu bat utziko diot"
+    es: "Îi voi lăsa un mesaj"
+  - eu: "Gero deituko dizut"
+    es: "Te sun mai târziu"
 ---
 
 A vorbi la telefon într-o altă limbă este intimidant — nu vezi fața, nu există gesturi. De aceea, această lecție este **o pură formulă gata făcută**: fraze fixe care funcționează mereu, de la apelul formal la mesajul audio de pe WhatsApp.

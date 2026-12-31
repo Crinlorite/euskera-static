@@ -16,12 +16,12 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" significa…'
   options:
-  - pintxo
-  - bocadillo
-  - plato combinau
-  - postre
+  - 'pintxo'
+  - 'entropán'
+  - 'plato combinau'
+  - 'postre'
   answer: 1
-  explanation: '*ogitartekoa* provién de *ogi* (pan) + *arte* (entre): "lo d''entre dos pans" — o bocadillo.'
+  explanation: '*ogitartekoa* provién de *ogi* (pan) + *arte* (entre): "lo d''entre dos pans" — o entropán.'
 - id: ex-pin-mc2
   type: multiple-choice
   prompt: Quiers un pincho de tortilla. ¿Cómo lo demandas?
@@ -31,7 +31,7 @@ exercises:
   - Tortilla pintxo bat
   - Pintxoa tortilla
   answer: 2
-  explanation: '"Pintxo bat" pierde la `-a` cuan va con *bat*; o descriptor (*tortilla*) va devant.'
+  explanation: '"Pintxo bat" pierde a `-a` cuan va con *bat*; o descriptor (*tortilla*) va devant.'
 - id: ex-pin-fb1
   type: fill-in-blank
   prompt: '"Plato combinau" en basco = ___ ___.'
@@ -43,35 +43,57 @@ exercises:
   type: fill-in-blank
   prompt: "Pa yo, una ración de queso = Niretzat ___ ___."
   answers: ["gazta errazioa", "gazta errazio bat", gazta-errazioa, gazta-errazio bat]
-  explanation: "*errazioa* = ración; con *bat* pierde la `-a`. A forma \"gazta errazioa\" (la ración de queso) ye valida."
+  explanation: '*errazioa* = ración; con *bat* pierde a `-a`. A forma "gazta errazioa" (a ración de queso) ye valida.'
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "pincho (tapa chicota)" }
-    - { eu: "ogitartekoa", es: "bocadillo" }
-    - { eu: "plater konbinatua", es: "plato combinau" }
-    - { eu: "errazioa", es: "ración" }
-    - { eu: "tortilla pintxoa", es: "pincho de tortilla" }
-    - { eu: "gilda", es: "gilda (banderilla tipica)" }
-    - { eu: "tortilla ogitartekoa", es: "bocadillo de tortilla" }
-    - { eu: "gazta ogitartekoa", es: "bocadillo de queso" }
-    - { eu: "urdaiazpiko ogitartekoa", es: "bocadillo de pernil" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "antxoa", es: "anchova" }
-    - { eu: "Niretzat pintxo bat", es: "Pa yo, un pincho" }
-    - { eu: "Errazio bat hartuko dugu", es: "Prenderemos una ración" }
+  - eu: "pintxoa"
+    es: "pincho (tapa chicota)"
+  - eu: "ogitartekoa"
+    es: "entropán"
+  - eu: "plater konbinatua"
+    es: "plato combinau"
+  - eu: "errazioa"
+    es: "ración"
+  - eu: "tortilla pintxoa"
+    es: "pincho de tortilla"
+  - eu: "gilda"
+    es: "gilda (banderilla tipica)"
+  - eu: "tortilla ogitartekoa"
+    es: "entropán de tortilla"
+  - eu: "gazta ogitartekoa"
+    es: "entropán de queso"
+  - eu: "urdaiazpiko ogitartekoa"
+    es: "entropán de pernil"
+  - eu: "txorizoa"
+    es: "chorizo"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "antxoa"
+    es: "anchova"
+  - eu: "Niretzat pintxo bat"
+    es: "Pa yo, un pincho"
+  - eu: "Errazio bat hartuko dugu"
+    es: "Preneremos una ración"
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "pincho" }
-    - { eu: "ogitartekoa", es: "bocadillo" }
-    - { eu: "plater konbinatua", es: "plato combinau" }
-    - { eu: "errazioa", es: "ración" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "gazta", es: "queso" }
-    - { eu: "tortilla", es: "tortilla" }
+  - eu: "pintxoa"
+    es: "pincho"
+  - eu: "ogitartekoa"
+    es: "entropán"
+  - eu: "plater konbinatua"
+    es: "plato combinau"
+  - eu: "errazioa"
+    es: "ración"
+  - eu: "txorizoa"
+    es: "chorizo"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "gazta"
+    es: "queso"
+  - eu: "tortilla"
+    es: "tortilla"
 ---
 
 A gran cultura d'o bar basco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), l'**ogitarteko** (entropán) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en cualsiquier puesto.

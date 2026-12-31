@@ -30,7 +30,7 @@ exercises:
     - "لن أذهب"
     - "لم أذهب"
   answer: 1
-  explanation: "*Ezin* + فعل مساعد + فعل = عدم الاستطاعة. والفعل المساعد هو فعل الفعل: *joan* يأتي مع *naiz* ← *Ezin naiz joan* = لا أستطيع الذهاب."
+  explanation: '*Ezin* + فعل مساعد + فعل = عدم الاستطاعة. والفعل المساعد هو الذي يطلبه الفعل: *joan* يأتي مع *naiz* ← *Ezin naiz joan* = لا أستطيع الذهاب.'
 - id: ex-a2-ad4-fb1
   type: fill-in-blank
   prompt: "أستطيع فعل هذا = Hau egin ___ ."

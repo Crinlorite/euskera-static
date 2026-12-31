@@ -47,7 +47,7 @@ exercises:
   - edango dut
   - edanen ditut
   - edanen dut
-  explanation: 'Ci "ay yëf yu bare" li gëna bari mooy *ditut*; *dut* itam baax na.'
+  explanation: 'Ci "ay yëf yu bare" li gën a bare mooy *ditut*; *dut* itam baax na.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

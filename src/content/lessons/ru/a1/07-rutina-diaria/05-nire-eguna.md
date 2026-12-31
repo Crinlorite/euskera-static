@@ -24,24 +24,24 @@ exercises:
   - 'Во сколько ты ложишься спать?'
   - 'Во сколько ты завтракаешь?'
   answer: 1
-  explanation: '"Zer ordutan…?" = "во сколько…?". Суффикс "-tan" выполняет функцию предлога "в (столько-то часов)".'
+  explanation: '"Zer ordutan…?" = «во сколько…?». Суффикс "-tan" выполняет функцию предлога «в (столько-то часов)».'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: Как сказать "Я просыпаюсь в семь"?
+  prompt: 'Как сказать «Я просыпаюсь в семь»?'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
   - Zazpiak dira esnatzen
   - Zazpiko esnatu naiz
   answer: 1
-  explanation: 'Чтобы сказать "в (столько-то) часов", используется "-etan" с формой времени во множественном числе: zazpi**etan** = в семь.'
+  explanation: 'Чтобы сказать «в (столько-то) часов», используется "-etan" с формой времени во множественном числе: zazpi**etan** = в семь.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
   prompt: В девять = ___ (впишите слово целиком).
   answers:
   - bederatzietan
   - Bederatzietan
-  explanation: 'Время в значении "в X часов" образуется с помощью "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
+  explanation: 'Время в значении «в X часов» образуется с помощью "-etan": *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
   prompt: Утром я иду на работу = Goizean ___ joaten naiz.
@@ -52,7 +52,7 @@ exercises:
   - lantegira
   - beharrera
   - lanlekura
-  explanation: '"Lan" = работа. С падежом NORA (-ra, направление): *lanera* = "на работу".'
+  explanation: '"Lan" = работа. С падежом NORA (-ra, направление): *lanera* = «на работу».'
 - id: ex-05-ne-fc
   type: flashcards
   cards:

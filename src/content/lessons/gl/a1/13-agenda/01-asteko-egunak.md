@@ -30,7 +30,7 @@ exercises:
   - 'a fin de semana'
   - 'a próxima semana'
   answer: 2
-  explanation: '*Asteburua* — fin de semana, literal "a fin de semana".'
+  explanation: '*Asteburua* — fin de semana, literal "o final da semana".'
 - id: ex-eg-fb1
   type: fill-in-blank
   prompt: "\"Vou ao polideportivo o luns\" = ___ kiroldegira noa."

@@ -33,7 +33,7 @@ exercises:
   - Ogia ez du
   - Ez ogia da
   answer: 1
-  explanation: 'Cu negația + obiect nedefinit se folosește partitivul *-rik*: **ogi-rik**.'
+  explanation: 'Cu negația + complement nedefinit se folosește partitivul *-rik*: **ogi-rik**.'
 - id: ex-eros-fb1
   type: fill-in-blank
   prompt: "\"Cât costă totul?\" = Zenbat da ___?"
@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "Pentru a întreba dacă au un produs: \"Aveți lapte?\" = Esne___ badaukazue?"
   answers: ["rik", a]
-  explanation: "Întrebare de existență cu obiect nedefinit = partitiv **-rik** (esne**rik**)."
+  explanation: 'Întrebare de existență cu complement nedefinit = partitiv **-rik** (esne**rik**).'
 - id: ex-eros-fc
   type: flashcards
   cards:
@@ -106,7 +106,7 @@ Pentru a întreba dacă un magazin are un anumit produs, folosește **partitivul
 - *Ez dago ogi**rik**.* — Nu este pâine.
 - *Ez daukat sagar**rik**.* — Nu am mere.
 
-> Partitivul `-(r)ik` se folosește cu lucruri nedefinite în întrebări și în negații; când afirmi se revine la articol (*Esnea behar dugu* — "avem nevoie de lapte"). Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
+> Partitivul `-(r)ik` se folosește cu lucruri nedefinite în întrebări și în negații; când afirmi se revine la articol (*Esnea behar dugu* — „avem nevoie de lapte”). Forma produsului este fără articol (*ogi**rik***, nu *ogiarik*).
 
 ## Împărțirea cumpărăturilor pe magazine
 

@@ -73,18 +73,18 @@ exercises:
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Ciao
-  - eu: Agur
-    es: Addio
-  - eu: Egun on
-    es: Buongiorno
-  - eu: Gabon
-    es: Buonanotte
-  - eu: Gero arte
-    es: A dopo
-  - eu: Eskerrik asko
-    es: Grazie mille
+  - eu: "Kaixo"
+    es: "Ciao"
+  - eu: "Agur"
+    es: "Addio"
+  - eu: "Egun on"
+    es: "Buongiorno"
+  - eu: "Gabon"
+    es: "Buonasera / Buonanotte"
+  - eu: "Gero arte"
+    es: "A dopo"
+  - eu: "Eskerrik asko"
+    es: "Molte grazie"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Buon pomeriggio = Arratsalde ___.'

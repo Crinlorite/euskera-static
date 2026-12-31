@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" signifique…'
   options:
-  - pintxo
-  - entrepan
-  - plat combinat
-  - pòstres
+  - 'pintxo'
+  - 'entrepan'
+  - 'plat combinat'
+  - 'pòstre'
   answer: 1
   explanation: '*ogitartekoa* ven de *ogi* (pan) + *arte* (entre): "çò d''entre pans" — er entrepan.'
 - id: ex-pin-mc2
@@ -47,31 +47,53 @@ exercises:
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "pintxo (tapa petita)" }
-    - { eu: "ogitartekoa", es: "entrepan" }
-    - { eu: "plater konbinatua", es: "plat combinat" }
-    - { eu: "errazioa", es: "racion" }
-    - { eu: "tortilla pintxoa", es: "pintxo de tortilha" }
-    - { eu: "gilda", es: "gilda (banderilha tipica)" }
-    - { eu: "tortilla ogitartekoa", es: "entrepan de tortilha" }
-    - { eu: "gazta ogitartekoa", es: "entrepan de hormatge" }
-    - { eu: "urdaiazpiko ogitartekoa", es: "entrepan de jambon" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "antxoa", es: "anchòia" }
-    - { eu: "Niretzat pintxo bat", es: "Entà jo, un pintxo" }
-    - { eu: "Errazio bat hartuko dugu", es: "Prenerem ua racion" }
+  - eu: "pintxoa"
+    es: "pintxo (tapa petita)"
+  - eu: "ogitartekoa"
+    es: "entrepan"
+  - eu: "plater konbinatua"
+    es: "plat combinat"
+  - eu: "errazioa"
+    es: "racion"
+  - eu: "tortilla pintxoa"
+    es: "pintxo de tortilha"
+  - eu: "gilda"
+    es: "gilda (banderilha tipica)"
+  - eu: "tortilla ogitartekoa"
+    es: "entrepan de tortilha"
+  - eu: "gazta ogitartekoa"
+    es: "entrepan de hormatge"
+  - eu: "urdaiazpiko ogitartekoa"
+    es: "entrepan de cambajon"
+  - eu: "txorizoa"
+    es: "choriço"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "antxoa"
+    es: "anchòia"
+  - eu: "Niretzat pintxo bat"
+    es: "Entà jo, un pintxo"
+  - eu: "Errazio bat hartuko dugu"
+    es: "Preneram ua racion"
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "pintxo" }
-    - { eu: "ogitartekoa", es: "entrepan" }
-    - { eu: "plater konbinatua", es: "plat combinat" }
-    - { eu: "errazioa", es: "racion" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "gazta", es: "hormatge" }
-    - { eu: "tortilla", es: "tortilha" }
+  - eu: "pintxoa"
+    es: "pintxo"
+  - eu: "ogitartekoa"
+    es: "entrepan"
+  - eu: "plater konbinatua"
+    es: "plat combinat"
+  - eu: "errazioa"
+    es: "racion"
+  - eu: "txorizoa"
+    es: "choriço"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "gazta"
+    es: "hormatge"
+  - eu: "tortilla"
+    es: "tortilha"
 ---
 
 Era grana cultura deth bar basc gire ath torn de tres formats principaus: eth **pintxo** (petit, de barra), er **ogitarteko** (entrepan) e eth **plater konbinatua** (plat combinat). Conéisher com demanar variantes te permet de minjar en quinsevolh lòc.

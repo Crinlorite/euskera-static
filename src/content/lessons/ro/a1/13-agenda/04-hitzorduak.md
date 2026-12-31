@@ -84,18 +84,18 @@ exercises:
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: întâlnire
-  - eu: bilera
-    es: ședință
-  - eu: libre
-    es: liber
-  - eu: lanpetuta
-    es: ocupat/ă
-  - eu: geratu
-    es: a-și da întâlnire
-  - eu: geratuko gara
-    es: ne vom întâlni
+  - eu: "hitzordua"
+    es: "programare"
+  - eu: "bilera"
+    es: "ședință"
+  - eu: "libre"
+    es: "liber/ă"
+  - eu: "lanpetuta"
+    es: "ocupat/ă"
+  - eu: "geratu"
+    es: "a-și da întâlnire"
+  - eu: "geratuko gara"
+    es: "ne vom întâlni"
 ---
 
 O agendă activă este plină de întâlniri și programări. Această lecție te învață să vorbești despre ele: să ai o programare, să te întâlnești cu cineva, să spui dacă ai timp.

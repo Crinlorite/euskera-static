@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: What does "Esan diot" mean?
   options:
-  - I have told him/her
-  - I have told you
-  - He/she has told me
-  - I have told you all
+  - 'I have told him/her'
+  - 'I have told you'
+  - 'He/she has told me'
+  - 'I have told you (pl.)'
   answer: 0
   explanation: '*Diot* = "I ... it to him/her" — the -o- in the middle marks the 3rd person NORI.'
 - id: ex-a2-ad1-fb1

@@ -5,7 +5,7 @@ code: 05-errepasoa
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 5
-title: Errepasoa — l'exame final del A2
+title: 'Errepasoa — l''esame final del A2'
 estimatedMinutes: 16
 covers:
 - a2-exam-review
@@ -32,7 +32,7 @@ exercises:
   explanation: NOR (giltzak, plural) - NORI (bizilagunari) - NORK (nik) → eman **dizkiot**. La xoya de la unidá 03, rellumando.
 - id: ex-a2-ko5-mc3
   type: multiple-choice
-  prompt: REPASU · ¿Cuál describe un HÁBITU del pasáu?
+  prompt: 'REPASU · ¿Cuál describe un VEZU del pasáu?'
   options:
   - Gaur goizean korrika egin dut
   - Gaztetan egunero korrika egiten nuen
@@ -58,7 +58,7 @@ exercises:
   - nintzelarik
   - nintzen garaian
   - nintzela
-  explanation: 'Pasáu + -nean (denborazkoak) + ohi (hábitu): txikia nintzen**ean**, joan **ohi** nintzen. Dos pieces de la unidá, xuntes.'
+  explanation: 'Pasáu + -nean (denborazkoak) + ohi (vezu): txikia nintzen**ean**, joan **ohi** nintzen. Dos pieces de la unidá, xuntes.'
 - id: ex-a2-ko5-fb2
   type: fill-in-blank
   prompt: REPASU · Vinimos a celebrar el to cumpleaños = zure urtebetetzea ___ etorri gara.
@@ -71,30 +71,30 @@ exercises:
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: fui / diba / voi dir
-  - eu: eman dizkiot
-    es: di-ylos
-  - eu: hartu ohi dut
-    es: suelo coyer
-  - eu: ez dakit non dagoen
-    es: nun sé ónde ta
-  - eu: iritsi nintzenean
-    es: cuando llegué
-  - eu: bazkaldu ondoren
-    es: dempués de comer
-  - eu: ikasteko / ikastera
-    es: p'aprender / a aprender
-  - eu: handiegia
-    es: demasiao grande
-  - eu: euria egingo du
-    es: va llover
-  - eu: merezi izan zuen
-    es: mereció la pena
-  - eu: ondo iruditzen zait
-    es: paréceme bien
-  - eu: zorionak, A2 gaindituta!
-    es: ¡norabona, A2 superáu!
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "fui / diba / voi dir"
+  - eu: "eman dizkiot"
+    es: "di-ylos"
+  - eu: "hartu ohi dut"
+    es: "suelo coyer"
+  - eu: "ez dakit non dagoen"
+    es: "nun sé ónde ta"
+  - eu: "iritsi nintzenean"
+    es: "cuando llegué"
+  - eu: "bazkaldu ondoren"
+    es: "dempués de comer"
+  - eu: "ikasteko / ikastera"
+    es: "pa deprender / a deprender"
+  - eu: "handiegia"
+    es: "demasiao grande"
+  - eu: "euria egingo du"
+    es: "va llover"
+  - eu: "merezi izan zuen"
+    es: "mereció la pena"
+  - eu: "ondo iruditzen zait"
+    es: "paezme bien"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "¡norabona, A2 superáu!"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:

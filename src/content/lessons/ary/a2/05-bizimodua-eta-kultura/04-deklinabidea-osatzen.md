@@ -22,17 +22,17 @@ exercises:
     - "شريت كادو مع الصاحب"
     - "شريت كادو بسباب الصاحب"
   answer: 1
-  explanation: "اللاحقة *-rentzat* هي حالة المستفيد: \"ل X\". *Lagunarentzat* = للصاحب."
+  explanation: 'اللاحقة *-rentzat* هي حالة المستفيد: "لـ X". *Lagunarentzat* = للصاحب.'
 - id: ex-a2-bz4-mc2
   type: multiple-choice
   prompt: شنو معنى "Bilboraino joan zen"؟
   options:
-  - رجع من بيلباو
-  - داز من بيلباو
-  - مشى حتى لبيلباو
-  - كيسكن فبيلباو
+  - 'رجع من بلباو'
+  - 'داز من بلباو'
+  - 'مشى حتى لبلباو'
+  - 'كيسكن فبلباو'
   answer: 2
-  explanation: '*-raino* = "حتى ل" (الحد ديال الحركة). *Bilboraino* = حتى لبيلباو.'
+  explanation: '*-raino* = "حتى ل" (الحد ديال الحركة). *Bilboraino* = حتى لبلباو.'
 - id: ex-a2-bz4-fb1
   type: fill-in-blank
   prompt: جيهة الجبل = mendi___ .
@@ -49,34 +49,47 @@ exercises:
 - id: ex-a2-bz4-fc
   type: flashcards
   cards:
-    - { eu: "-(r)entzat", es: "ل (اللي موجه ليه، NORENTZAT)" }
-    - { eu: "-(r)aino", es: "حتى ل (NORAINO)" }
-    - { eu: "-(r)antz", es: "جيهة (NORANTZ)" }
-    - { eu: "-a(ren)gatik / -engatik", es: "بسباب (NORENGATIK)" }
-    - { eu: "-(e)ko", es: "ديال (مكان/وقت، NONGO/NOIZKO)" }
-    - { eu: "niretzat", es: "ليا" }
-    - { eu: "guretzat", es: "لينا" }
-    - { eu: "mendiraino", es: "حتى للجبل" }
-    - { eu: "etxerantz", es: "جيهة الدار" }
-    - { eu: "zergatik", es: "علاش؟ (السبب)" }
-    - { eu: "Bilboko", es: "ديال بيلباو (صفة)" }
-    - { eu: "gaurko", es: "ديال اليوم" }
-    - { eu: "atzoko", es: "ديال البارح" }
+  - eu: "-(r)entzat"
+    es: "ل (اللي موجه ليه، NORENTZAT)"
+  - eu: "-(r)aino"
+    es: "حتى ل (NORAINO)"
+  - eu: "-(r)antz"
+    es: "جيهة (NORANTZ)"
+  - eu: "-a(ren)gatik / -engatik"
+    es: "بسباب (NORENGATIK)"
+  - eu: "-(e)ko"
+    es: "ديال (مكان/وقت، NONGO/NOIZKO)"
+  - eu: "niretzat"
+    es: "ليا"
+  - eu: "guretzat"
+    es: "لينا"
+  - eu: "mendiraino"
+    es: "حتى للجبل"
+  - eu: "etxerantz"
+    es: "جيهة الدار"
+  - eu: "zergatik"
+    es: "علاش؟ (السبب)"
+  - eu: "Bilboko"
+    es: "ديال بلباو (صفة)"
+  - eu: "gaurko"
+    es: "ديال اليوم"
+  - eu: "atzoko"
+    es: "ديال البارح"
 - id: ex-a2-bz4-mp
   type: match-pairs
   pairs:
-  - eu: lagunarentzat
-    es: للصاحب
-  - eu: mendiraino
-    es: حتى للجبل
-  - eu: etxerantz
-    es: جيهة الدار
-  - eu: lagunarengatik
-    es: بسباب الصاحب
-  - eu: Bilboko jendea
-    es: الناس ديال بيلباو
-  - eu: gaurko egunkaria
-    es: الجريدة ديال اليوم
+  - eu: "lagunarentzat"
+    es: "للصاحب"
+  - eu: "mendiraino"
+    es: "حتى للجبل"
+  - eu: "etxerantz"
+    es: "جيهة الدار"
+  - eu: "lagunarengatik"
+    es: "بسباب الصاحب"
+  - eu: "Bilboko jendea"
+    es: "الناس ديال بلباو"
+  - eu: "gaurko egunkaria"
+    es: "الجريدة ديال اليوم"
 ---
 
 هاد الدرس الشامل كيراجع **ربعة ديال الحالات الجداد ديال الإعراب** اللي كيزيدهم A2 على داكشي ديال A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). هوما اللي كيبانو فأي امتحان A2 وكيكملو "الوردة" ديال الباسكية.

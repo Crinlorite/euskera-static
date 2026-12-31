@@ -116,29 +116,29 @@ Beide Formen (*Nola* und *Zerez*) sind gültig und gebräuchlich. *Nola* ist all
 
 ## Vollständige Beispiele
 
-- **Oinez noa lanera.** — Ich gehe zu Fuß zur Arbeit.
-- **Iruñera trenez goaz.** — Wir fahren mit dem Zug nach Pamplona.
-- **Bilbora hegazkinez doaz.** — Sie fliegen mit dem Flugzeug nach Bilbao.
-- **Eskolara bizikletaz dator alaba.** — Die Tochter kommt mit dem Fahrrad zur Schule.
-- **Mendira oinez igotzen gara.** — Wir steigen zu Fuß auf den Berg.
+- **Oinez noa lanera.** – Ich gehe zu Fuß zur Arbeit.
+- **Iruñera trenez goaz.** – Wir fahren mit dem Zug nach Pamplona.
+- **Bilbora hegazkinez doaz.** – Sie fliegen mit dem Flugzeug nach Bilbao.
+- **Eskolara bizikletaz dator alaba.** – Die Tochter kommt mit dem Fahrrad zur Schule.
+- **Mendira oinez igotzen gara.** – Wir steigen zu Fuß auf den Berg.
 
 ## Kombination von NONDIK + NORA + NOLA
 
 Ein typischer Satz über eine Reise besteht oft aus drei Teilen: **woher + wohin + wie**.
 
-- **Iruñetik Donostiara autobusez doa.** — Er/Sie fährt von Pamplona nach Donostia mit dem Bus.
-- **Bilbotik Madrilera trenez gatoz.** — Wir kommen von Bilbao nach Madrid mit dem Zug.
-- **Etxetik euskaltegira oinez noa.** — Ich gehe von zu Hause zum Euskaltegi zu Fuß.
+- **Iruñetik Donostiara autobusez doa.** – Er/Sie fährt von Pamplona nach Donostia mit dem Bus.
+- **Bilbotik Madrilera trenez gatoz.** – Wir kommen von Bilbao nach Madrid mit dem Zug.
+- **Etxetik euskaltegira oinez noa.** – Ich gehe von zu Hause zum Euskaltegi zu Fuß.
 
 ## Mini-Dialog
 
-> — *Aupa! Bihar Bilbora **noa**.* — Hallo! Morgen fahre ich nach Bilbao.
+> — *Aupa! Bihar Bilbora **noa**.* – Hallo! Morgen fahre ich nach Bilbao.
 >
-> — *Eta **nola** zoaz?* — Und wie fährst du?
+> — *Eta **nola** zoaz?* – Und wie fährst du?
 >
-> — *Trenez. Oso erosoa da.* — Mit dem Zug. Das ist sehr bequem.
+> — *Trenez. Oso erosoa da.* – Mit dem Zug. Das ist sehr bequem.
 >
-> — *Ni autoz noa beti, baina garestia da gasolina.* — Ich fahre immer mit dem Auto, aber das Benzin ist teuer.
+> — *Ni autoz noa beti, baina garestia da gasolina.* – Ich fahre immer mit dem Auto, aber das Benzin ist teuer.
 
 ## Über „oinez“
 
@@ -152,4 +152,4 @@ Auf den ersten Blick scheint *oinez* ein Sonderfall zu sein („mit Fuß“), ab
 | **Nondik?** | -tik | Woher? | *Bilbo**tik** nator.* |
 | **Nola? / Zerez?** | -z | Wie? / Womit? | *Tren**ez** noa.* |
 
-> **Tipp:** Mit diesen drei Suffixen zusammen kannst du fast jeden Satz über eine Reise bilden. Zum Beispiel: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. — „Wir fahren von Bilbao nach Donostia mit dem Bus, um einen Freund zu besuchen.“ Wenn du diese drei Suffixe + die synthetischen Formen von *joan* und *etorri* beherrschst, kannst du über jede deiner täglichen Fahrten und Wege sprechen.
+> **Tipp:** Mit diesen drei Suffixen zusammen kannst du fast jeden Satz über eine Reise bilden. Zum Beispiel: *Bilbotik Donostiara autobusez goaz, lagun bat bisitatzera*. – „Wir fahren von Bilbao nach Donostia mit dem Bus, um einen Freund zu besuchen.“ Wenn du diese drei Suffixe + die synthetischen Formen von *joan* und *etorri* beherrschst, kannst du über jede deiner täglichen Fahrten und Wege sprechen.

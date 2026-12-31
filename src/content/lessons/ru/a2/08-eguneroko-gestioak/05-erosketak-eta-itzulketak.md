@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = примерять. С ahalera: proba **ditzaket** или, с основой, **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском)."
+  explanation: '*Probatu* = примерять. С ahalera: **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Мне мало; я хочу обменять = *txiki geratzen zait;* ___ *nahi dut*.
@@ -56,38 +56,52 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "примерять" }
-    - { eu: "probagela", es: "примерочная" }
-    - { eu: "neurria", es: "размер" }
-    - { eu: "ondo geratzen zait", es: "мне хорошо сидит" }
-    - { eu: "txikiegia", es: "слишком маленький" }
-    - { eu: "handiegia", es: "слишком большой" }
-    - { eu: "aldatu", es: "обменять" }
-    - { eu: "itzuli", es: "вернуть" }
-    - { eu: "dirua itzuli", es: "вернуть деньги" }
-    - { eu: "tiketa", es: "чек" }
-    - { eu: "merkealdia", es: "распродажа" }
-    - { eu: "deskontua", es: "скидка" }
-    - { eu: "beste kolore batean", es: "в другом цвете" }
-    - { eu: "akats bat dauka", es: "с дефектом" }
+  - eu: "probatu"
+    es: "примерять"
+  - eu: "probagela"
+    es: "примерочная"
+  - eu: "neurria"
+    es: "размер"
+  - eu: "ondo geratzen zait"
+    es: "на мне хорошо сидит"
+  - eu: "txikiegia"
+    es: "слишком маленький"
+  - eu: "handiegia"
+    es: "слишком большой"
+  - eu: "aldatu"
+    es: "обменять"
+  - eu: "itzuli"
+    es: "вернуть"
+  - eu: "dirua itzuli"
+    es: "вернуть деньги"
+  - eu: "tiketa"
+    es: "чек"
+  - eu: "merkealdia"
+    es: "распродажа"
+  - eu: "deskontua"
+    es: "скидка"
+  - eu: "beste kolore batean"
+    es: "в другом цвете"
+  - eu: "akats bat dauka"
+    es: "здесь есть дефект"
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Proba dezaket?
-    es: Можно примерить?
-  - eu: Ondo geratzen zait
-    es: Мне хорошо сидит
-  - eu: Handiegia da
-    es: Мне велико
-  - eu: Aldatu nahi nuke
-    es: Я хотел(а) бы обменять
-  - eu: Tiketa badaukazu?
-    es: У вас есть чек?
-  - eu: Akats bat dauka
-    es: Здесь есть дефект
+  - eu: "Proba dezaket?"
+    es: "Можно примерить?"
+  - eu: "Ondo geratzen zait"
+    es: "На мне хорошо сидит"
+  - eu: "Handiegia da"
+    es: "Мне велико"
+  - eu: "Aldatu nahi nuke"
+    es: "Я хотел(а) бы обменять"
+  - eu: "Tiketa badaukazu?"
+    es: "У вас есть чек?"
+  - eu: "Akats bat dauka"
+    es: "Здесь есть дефект"
 ---
 
-Покупать вы уже умели с уровня А1. Этот урок — **второй уровень по магазинам**: примерять одежду, бороться с размерами и — финальный босс — **обменивать или возвращать** товары без лишних усилий. Нам помогут два старых друга: суффикс *-egi* (слишком) и падежная схема NOR-NORI (*geratzen zait*).
+Покупать вы уже умели с уровня A1. Этот урок — **второй уровень по магазинам**: примерять одежду, бороться с размерами и — финальный босс — **обменивать или возвращать** товары без лишних усилий. Нам помогут два старых друга: суффикс *-egi* (слишком) и падежная схема NOR-NORI (*geratzen zait*).
 
 ## В примерочной
 

@@ -23,14 +23,14 @@ exercises:
   explanation: '*Hasteko* (pa prencipiar) + *entsalada hartuko dut* (preneré ensalada). Estructura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
-  prompt: "\"Pa mí, o peix\" se diz…"
+  prompt: '"Pa yo, o peix" se diz…'
   options:
   - 'Niretzat, arraina'
   - 'Zuretzat, arraina'
   - 'Nirekin, arraina'
   - 'Nire arraina da'
   answer: 0
-  explanation: "*Niretzat* — \"pa mí\" (destinatario). Ye a formula natural en demandar en una mesa compartida."
+  explanation: '*Niretzat* — "pa yo" (destinatario). Ye a formula natural en demandar en una mesa compartida.'
 - id: ex-esk-fb1
   type: fill-in-blank
   prompt: Pa preguntar "¿y pa tu?" a o tuyo acompanyant = Eta ___?
@@ -52,28 +52,47 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "Qué quiers?" }
-    - { eu: "Zer hartuko duzu?", es: "Qué vas a prener?" }
-    - { eu: "Hartuko dut...", es: "Voi a prener..." }
-    - { eu: "Niretzat...", es: "Pa mí..." }
-    - { eu: "Eta zuretzat?", es: "¿Y pa tu?" }
-    - { eu: "Hasteko...", es: "Pa prencipiar..." }
-    - { eu: "Bigarrenerako...", es: "De segundo..." }
-    - { eu: "Postrerako...", es: "De postre..." }
-    - { eu: "Edateko, ardo beltza", es: "Pa beber, vin tinto" }
-    - { eu: "Nahiago dut...", es: "M'estimo mas..." }
-    - { eu: "Ez dut nahi", es: "No quiero" }
-    - { eu: "Ez zait gustatzen", es: "No me fa goyo" }
+  - eu: "Zer nahi duzu?"
+    es: "Qué quiers?"
+  - eu: "Zer hartuko duzu?"
+    es: "Qué vas a prener?"
+  - eu: "Hartuko dut..."
+    es: "Voi a prener..."
+  - eu: "Niretzat..."
+    es: "Pa yo..."
+  - eu: "Eta zuretzat?"
+    es: "¿Y pa tu?"
+  - eu: "Hasteko..."
+    es: "Pa prencipiar..."
+  - eu: "Bigarrenerako..."
+    es: "De segundo..."
+  - eu: "Postrerako..."
+    es: "De postre..."
+  - eu: "Edateko, ardo beltza"
+    es: "Pa beber, vin tinto"
+  - eu: "Nahiago dut..."
+    es: "M'estimo más..."
+  - eu: "Ez dut nahi"
+    es: "No quiero"
+  - eu: "Ez zait gustatzen"
+    es: "No me fa goyo"
 - id: ex-esk-mp
   type: match-pairs
   pairs:
-  - { eu: 'Hasteko, entsalada', es: 'Pa prencipiar, ensalada' }
-  - { eu: 'Bigarrenerako, legatza', es: 'De segundo, merluza' }
-  - { eu: 'Postrerako, izozkia', es: 'De postre, chelau' }
-  - { eu: 'Edateko, ardo zuria', es: 'Pa beber, vin blanco' }
-  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Pa yo, merluza, ¿y pa tu?' }
-  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Pa yo merluza y pa él/ella carne' }
-  - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimo mas o peix que a carne' }
+  - eu: "Hasteko, entsalada"
+    es: "Pa prencipiar, ensalada"
+  - eu: "Bigarrenerako, legatza"
+    es: "De segundo, merluza"
+  - eu: "Postrerako, izozkia"
+    es: "De postre, chelau"
+  - eu: "Edateko, ardo zuria"
+    es: "Pa beber, vin blanco"
+  - eu: "Niretzat legatza, eta zuretzat?"
+    es: "Pa yo, merluza, ¿y pa tu?"
+  - eu: "Niretzat legatza eta beretzat haragia"
+    es: "Pa yo merluza y pa él/ella carne"
+  - eu: "Nahiago dut arraina haragia baino"
+    es: "M'estimo más o peix que a carne"
 ---
 
 Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, decir "pa yo" y amostrar preferencias.

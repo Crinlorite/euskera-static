@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" quier dicir…'
   options:
-  - Toi lleendo'l llibru
-  - Tengo lleío'l llibru
-  - Lleí'l llibru
-  - Voi lleer el llibru
+  - 'Toi lleendo''l llibru'
+  - 'Lleo''l llibru'
+  - 'Lleí''l llibru'
+  - 'Voi lleer el llibru'
   answer: 2
   explanation: '*Nuen* ye''l pasáu de *dut* (yo lo). *Irakurri nuen* = "lleí" (pasáu completu).'
 - id: ex-a2-ir2-mc2
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "ellos lo" (sing.), pasáu. *Zituzten* sería plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Merqué les entraes = Sarrerak erosi ___ .
+  prompt: 'Merqué les entraes (ayeri) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Como l''oxetu ye plural (sarrerak), l''auxiliar va en plural: *nituen*.'

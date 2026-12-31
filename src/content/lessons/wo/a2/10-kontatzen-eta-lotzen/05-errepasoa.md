@@ -39,7 +39,7 @@ exercises:
   - Bihar korrika egingo dut
   - Orain korrika egiten ari naiz
   answer: 1
-  explanation: Gaztetan + egunero + egiten nuen = pase bu jeexul, lu doon. Téy-pase bu jege / futir / léegi, ñooy ñetti yeneen.
+  explanation: 'Gaztetan + egunero + egiten nuen = pase bu jeexul, lu doon. Tey-pase bu jege / futir / léegi, ñooy ñetti yeneen.'
 - id: ex-a2-ko5-mc4
   type: multiple-choice
   prompt: SEETATI · «Xamuma ndax mize bi dina ubbeeku» = …

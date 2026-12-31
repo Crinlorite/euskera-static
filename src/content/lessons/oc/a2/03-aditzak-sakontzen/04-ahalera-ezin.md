@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Etor zaitezke?" signifique…'
   options:
-  - Vens?
-  - Pòs vier?
-  - As vengut?
-  - Vieràs?
+  - 'Vies?'
+  - 'Pòs vier?'
+  - 'As vengut?'
+  - 'Vieràs?'
   answer: 1
   explanation: '*Zaitezke* ei era forma de *zaitez* en ahalera = "pòs (intransitiu)". *Etor zaitezke* = pòs vier?'
 - id: ex-a2-ad4-mc2
@@ -55,12 +55,18 @@ exercises:
 - id: ex-a2-ad4-mp
   type: match-pairs
   pairs:
-    - { eu: "Etor zaitezke?", es: "Pòs vier?" }
-    - { eu: "Egin dezakezu", es: "Ac pòs hèr" }
-    - { eu: "Ezin naiz etorri", es: "Non pòdi vier" }
-    - { eu: "Ezin nintzen joan", es: "Non podí anar" }
-    - { eu: "Lagundu ahal duzu?", es: "Pòs ajudar?" }
-    - { eu: "Ezin daiteke jakin", es: "Non se pòt saber" }
+  - eu: "Etor zaitezke?"
+    es: "Pòs vier?"
+  - eu: "Egin dezakezu"
+    es: "Ac pòs hèr"
+  - eu: "Ezin naiz etorri"
+    es: "Non pòdi vier"
+  - eu: "Ezin nintzen joan"
+    es: "Non podia anar"
+  - eu: "Lagundu ahal duzu?"
+    es: "Pòs ajudar?"
+  - eu: "Ezin daiteke jakin"
+    es: "Non se pòt saber"
 ---
 
 Tà díder "pòdi / pòt / podem" en basc as dues opcions, ua **formau** (ahalera damb auxiliar especiau) e ua **colloquiau** (*ahal* damb auxiliar normau). En A2 te conven reconéisher-les totes dues.

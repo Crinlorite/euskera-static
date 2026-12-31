@@ -32,7 +32,7 @@ exercises:
   explanation: '*Nentorren* = 私は来ていました。対応する現在形は *nator*（私は来ます）です。'
 - id: ex-a2-ir3-fb1
   type: fill-in-blank
-  prompt: Garaziは山を歩き回っていました = Garazi mendian ___ .
+  prompt: 'ガラシは山を歩き回っていました = Garazi mendian ___ .'
   answers:
   - zebilen
   - ibiltzen zen
@@ -52,32 +52,32 @@ exercises:
 - id: ex-a2-ir3-fc
   type: flashcards
   cards:
-  - eu: nindoan
-    es: 行っていた（私）
-  - eu: zindoazen
-    es: 行っていた（君）
-  - eu: zihoan
-    es: 行っていた（彼/彼女）
-  - eu: gindoazen
-    es: 行っていた（私たち）
-  - eu: zihoazen
-    es: 行っていた（彼ら/彼女ら）
-  - eu: nentorren
-    es: 来ていた（私）
-  - eu: zentozen
-    es: 来ていた（君）
-  - eu: zetorren
-    es: 来ていた（彼/彼女）
-  - eu: gentozen
-    es: 来ていた（私たち）
-  - eu: zetozen
-    es: 来ていた（彼ら/彼女ら）
-  - eu: nenbilen
-    es: 歩き回っていた（私）
-  - eu: zebilen
-    es: 歩き回っていた（彼/彼女）
-  - eu: zebiltzan
-    es: 歩き回っていた（彼ら/彼女ら）
+  - eu: "nindoan"
+    es: "行っていた（私）"
+  - eu: "zindoazen"
+    es: "行っていた（あなた）"
+  - eu: "zihoan"
+    es: "行っていた（彼/彼女）"
+  - eu: "gindoazen"
+    es: "行っていた（私たち）"
+  - eu: "zihoazen"
+    es: "行っていた（彼ら/彼女ら）"
+  - eu: "nentorren"
+    es: "来ていた（私）"
+  - eu: "zentozen"
+    es: "来ていた（あなた）"
+  - eu: "zetorren"
+    es: "来ていた（彼/彼女）"
+  - eu: "gentozen"
+    es: "来ていた（私たち）"
+  - eu: "zetozen"
+    es: "来ていた（彼ら/彼女ら）"
+  - eu: "nenbilen"
+    es: "歩き回っていた（私）"
+  - eu: "zebilen"
+    es: "歩き回っていた（彼/彼女）"
+  - eu: "zebiltzan"
+    es: "歩き回っていた（彼ら/彼女ら）"
 - id: ex-a2-ir3-mp
   type: match-pairs
   pairs:

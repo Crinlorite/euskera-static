@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Etxera iritsi nintzenean, deitu nizun" signifique…'
   options:
-  - Abans d'arribar a casa te truquèri
-  - Quan arribèri a casa, te truquèri
-  - Te trucarè en arribar a casa
-  - Mentre arribaue, truquères tu
+  - 'Abans d''arribar a casa t''aperè'
+  - 'Quan arribè a casa, t''aperè'
+  - 'T''aperarè en arribar a casa'
+  - 'Mentre arribaua, aperères tu'
   answer: 1
-  explanation: 'Passat + **-nean** = "quan…": iritsi nintzen + -ean → iritsi nintzen**ean** (quan arribèri).'
+  explanation: 'Passat + **-nean** = "quan…": iritsi nintzen + -ean → iritsi nintzen**ean** (quan arribè).'
 - id: ex-a2-ko3-mc2
   type: multiple-choice
   prompt: '"Bazkaldu ondoren, siesta" — quan se hè era sesta?'
@@ -32,17 +32,17 @@ exercises:
   explanation: '*Ondoren* (o *eta gero*) darrèr deth participi = dempús de: bazkaldu ondoren = dempús de dinar. Eth contrari: *bazkaldu aurretik*.'
 - id: ex-a2-ko3-mc3
   type: multiple-choice
-  prompt: 'Tria era frasa corrècta entà "abans de sortir de casa, apaga es lums":'
+  prompt: 'Tria era frasa corrècta entà "abans de gésser de casa, amorta es lums":'
   options:
   - Etxetik atera ondoren, itzali argiak
   - Etxetik ateratzen zarenean ez itzali
   - Etxetik atera aurretik, itzali argiak
   - Argiak itzali eta gero atera zinen
   answer: 2
-  explanation: '*Atera aurretik* = abans de sortir. Era prumèra ditz "dempús", e es autes cambien eth temps o eth sentit.'
+  explanation: '*Atera aurretik* = abans de gésser. Era prumèra ditz "dempús", e es autes càmbien eth temps o eth sentit.'
 - id: ex-a2-ko3-fb1
   type: fill-in-blank
-  prompt: Quan plou, liegi en casa = euria egiten ___, etxean irakurtzen dut.
+  prompt: 'Quan plò, liegi en casa = euria egiten ___, etxean irakurtzen dut.'
   answers:
   - duenean
   - duenetan
@@ -50,39 +50,39 @@ exercises:
   - duen bakoitzean
   - duen aldiro
   - duen guztietan
-  explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plou). Eth -n d''ager + -ean d''aué: es pèces encaishen.'
+  explanation: 'Present + -nean: egiten du → egiten du**enean** (quan plò). Eth -n d''ager + -ean d''aué: es pèces encaishen.'
 - id: ex-a2-ko3-fb2
   type: fill-in-blank
-  prompt: "Dempús de sopar, sortim a passejar = afaldu ___, paseatzera ateratzen gara."
+  prompt: 'Dempús de sopar, gessem a passejar = afaldu ___, paseatzera ateratzen gara.'
   answers: ["ondoren", "eta gero", "ostean", ondoan, ondotik, eta ondoren]
   explanation: "Participi + *ondoren* = dempús de…: afaldu ondoren. (Tanben servís *afaldu eta gero*.)"
 - id: ex-a2-ko3-fc
   type: flashcards
   cards:
-  - eu: iristen naizenean
-    es: quan arribe
-  - eu: iritsi nintzenean
-    es: quan arribèri
-  - eu: euria egiten duenean
-    es: quan plou
-  - eu: txikia nintzenean
-    es: quan èri petit/a
-  - eu: bazkaldu aurretik
-    es: abans de dinar
-  - eu: bazkaldu ondoren
-    es: dempús de dinar
-  - eu: lanera joan baino lehen
-    es: abans d'anar a trabalhar
-  - eu: afaldu eta gero
-    es: dempús de sopar
-  - eu: bitartean
-    es: mentretant
-  - eu: lo egiten duen bitartean
-    es: mentre dòrm
-  - eu: ordurako
-    es: entad aqueth moment
-  - eu: harrezkero
-    es: des d'alavetz
+  - eu: "iristen naizenean"
+    es: "quan arribi"
+  - eu: "iritsi nintzenean"
+    es: "quan arribè"
+  - eu: "euria egiten duenean"
+    es: "quan plò"
+  - eu: "txikia nintzenean"
+    es: "quan èra petit/a"
+  - eu: "bazkaldu aurretik"
+    es: "abans de dinar"
+  - eu: "bazkaldu ondoren"
+    es: "dempús de dinar"
+  - eu: "lanera joan baino lehen"
+    es: "abans d'anar a trabalhar"
+  - eu: "afaldu eta gero"
+    es: "dempús de sopar"
+  - eu: "bitartean"
+    es: "mentretant"
+  - eu: "lo egiten duen bitartean"
+    es: "mentre dormís"
+  - eu: "ordurako"
+    es: "entad aqueth moment"
+  - eu: "harrezkero"
+    es: "des d'alavetz"
 - id: ex-a2-ko3-mp
   type: match-pairs
   pairs:

@@ -30,14 +30,14 @@ exercises:
   - Autobusez noa
   - Autobusetik noa
   answer: 2
-  explanation: '"Autobus" + اللاحقة -ez (الأداة) = "autobusez" (فالطوبيس، طريقة التنقل).'
+  explanation: '"Autobus" + اللاحقة -ez (حالة الوسيلة) = "autobusez" (فالطوبيس، طريقة التنقل).'
 - id: ex-ga-fb1
   type: fill-in-blank
   prompt: غادي على رجلي = ___ noa.
   answers:
   - Oinez
   - oinez
-  explanation: '"Oinez" هي الصيغة الثابتة ديال "على رجليك" (حرفياً "بالرجل").'
+  explanation: '"Oinez" هي الصيغة الثابتة ديال "على رجليك" (حرفيا "بالرجل").'
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: غادي لبامبلونا فالتران = Iruñera ___ noa.
@@ -48,12 +48,12 @@ exercises:
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" كتعني…'
   options:
-  - جايين من بيلباو فالطيارة
-  - غاديين لبيلباو فالطيارة
-  - هو فالطيارة ديال بيلباو
-  - بيلباو فيها مطار
+  - 'جايين من بلباو فالطيارة'
+  - 'غاديين لبلباو فالطيارة'
+  - 'هو فالطيارة ديال بلباو'
+  - 'بلباو فيها مطار'
   answer: 1
-  explanation: Bilbo + ra = لبيلباو؛ hegazkin + ez = فالطيارة؛ doaz = غاديين.
+  explanation: 'Bilbo + ra = لبلباو؛ hegazkin + ez = فالطيارة؛ doaz = غاديين.'
 - id: ex-ga-mc3
   type: multiple-choice
   prompt: كيفاش تسول "كيفاش كتمشي للمدرسة؟"

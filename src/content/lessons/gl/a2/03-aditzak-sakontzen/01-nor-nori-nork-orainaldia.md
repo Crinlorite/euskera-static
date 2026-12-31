@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(eu) llo (a el/ela)" — o -o- no medio marca o NORI da 3ª persoa.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Compreille un agasallo a Ainara = Ainarari opari bat erosi ___ ."
+  prompt: 'Compreille un agasallo a Ainara (hoxe) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 1ª pers. con NORI=el/ela. E *Ainarari* leva a marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

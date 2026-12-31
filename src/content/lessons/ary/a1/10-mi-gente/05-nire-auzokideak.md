@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-10-05-mc1
   type: multiple-choice
-  prompt: "باش تقدم جارة كبيرة فالعمر ساكنة بوحدها، أشنو هو الترتيب لي طبيعي كثر؟"
+  prompt: 'باش تقدم جارة كبيرة فالعمر ساكنة بوحدها، شنو هو الترتيب اللي طبيعي كثر؟'
   options:
     - "Hau ... da → bera ... da → berak ... egiten du"
     - "Berak ... egiten du → hau ... da → bera ... da"
@@ -38,7 +38,7 @@ exercises:
   type: fill-in-blank
   prompt: "الجيران ديالي ظراف = Nire bizilagunak ___ dira."
   answers: ["atseginak", "jatorrak", "sinpatikoak", begikoak, maitagarriak, onesgarriak, lagunkoiak]
-  explanation: "\"Atseginak\" ولا \"jatorrak\" هوما جوج الصفات لي كيتستعملو بزاف بمعنى \"ظراف/زوينين فالتعامل\" فالجمع. وحتى \"sinpatikoak\" صالحة."
+  explanation: '"Atseginak" ولا "jatorrak" هوما جوج الصفات اللي كيتستعملو بزاف بمعنى "ظراف/زوينين فالتعامل" فالجمع. وحتى "sinpatikoak" صالحة.'
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
@@ -57,40 +57,40 @@ exercises:
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: جاري/جارتي
-  - eu: nire bizilagunak
-    es: الجيران ديالي
-  - eu: nire ondoko bizilaguna
-    es: جاري/جارتي لي حدايا
-  - eu: lehenengo solairukoa
-    es: ديال الطبقة الأولى
-  - eu: bigarren solairukoa
-    es: ديال الطبقة الثانية
-  - eu: jatorra
-    es: ظريف/ة
-  - eu: atsegina
-    es: زوين فالتعامل
-  - eu: alaia
-    es: فرحان/ة
-  - eu: lasaia
-    es: مهدّن/ة
-  - eu: berritsua
-    es: هضار/ة
-  - eu: zaratatsua
-    es: كيدير الصداع
-  - eu: jubilatua
-    es: متقاعد/ة
-  - eu: gaztea
-    es: شاب/ة
-  - eu: zaharra
-    es: كبير فالعمر
-  - eu: Asko hitz egiten du
-    es: كيهضر بزاف
-  - eu: Ez dut askotan ikusten
-    es: ما كنشوفهاش بزاف
-  - eu: Beti pozik dago
-    es: ديما فرحان/ة
+  - eu: "nire bizilaguna"
+    es: "جاري/جارتي"
+  - eu: "nire bizilagunak"
+    es: "الجيران ديالي"
+  - eu: "nire ondoko bizilaguna"
+    es: "جاري/جارتي اللي حدايا"
+  - eu: "lehenengo solairukoa"
+    es: "ديال الطابق الأول"
+  - eu: "bigarren solairukoa"
+    es: "ديال الطابق الثاني"
+  - eu: "jatorra"
+    es: "ظريف/ة"
+  - eu: "atsegina"
+    es: "زوين فالتعامل"
+  - eu: "alaia"
+    es: "فرحان/ة"
+  - eu: "lasaia"
+    es: "مهدّن/ة"
+  - eu: "berritsua"
+    es: "هضار/ة"
+  - eu: "zaratatsua"
+    es: "كيدير الصداع"
+  - eu: "jubilatua"
+    es: "متقاعد/ة"
+  - eu: "gaztea"
+    es: "شاب/ة"
+  - eu: "zaharra"
+    es: "كبير فالعمر"
+  - eu: "Asko hitz egiten du"
+    es: "كيهضر بزاف"
+  - eu: "Ez dut askotan ikusten"
+    es: "ما كنشوفهاش بزاف"
+  - eu: "Beti pozik dago"
+    es: "ديما فرحان/ة"
 ---
 
 هاد الدرس كيجمع كلشي ديال الموضوع 10. هنا غادي تتمرن على حاجة واضحة ونافعة: **توصف تلاتة ديال الجيران ديالك** بجمل ساهلة ولكن مربوطة مع بعضها. هادا هو الامتحان الحقيقي ديال A1 — وهو بالضبط داكشي اللي كيتخدم فالتقديمات الأولى فالقسم.

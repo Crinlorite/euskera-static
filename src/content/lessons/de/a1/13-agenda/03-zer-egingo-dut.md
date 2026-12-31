@@ -21,7 +21,7 @@ exercises:
   - Bihar Bilbora joan naiz
   - Bilbora bihar dut
   answer: 1
-  explanation: '*Joango naiz* — Futur von *joan* (gehen/fahren): Partikel *-go* + Hilfsverb *naiz*.'
+  explanation: '*Joango naiz* – Futur von *joan* (gehen/fahren): Partikel *-go* + Hilfsverb *naiz*.'
 - id: ex-fut-mc2
   type: multiple-choice
   prompt: Wie lautet das Futur von „ikusi“ (sehen)?
@@ -145,22 +145,22 @@ Dasselbe gilt für das transitive Hilfsverb (*ukan*), wenn es ein Objekt gibt:
 
 ## Beispiele im Kontext
 
-- *Bihar mendira **joango naiz**.* — Morgen werde ich auf den Berg gehen.
-- *Datorren astean klasera **etorriko zara**?* — Wirst du nächste Woche zum Unterricht kommen?
-- *Asteburuan film bat **ikusiko dugu**.* — Dieses Wochenende werden wir einen Film sehen.
-- *Etzi familia **etorriko da**.* — Übermorgen wird die Familie kommen.
-- *Larunbatean **lan egingo dut**.* — Am Samstag werde ich arbeiten.
+- *Bihar mendira **joango naiz**.* – Morgen werde ich auf den Berg gehen.
+- *Datorren astean klasera **etorriko zara**?* – Wirst du nächste Woche zum Unterricht kommen?
+- *Asteburuan film bat **ikusiko dugu**.* – Dieses Wochenende werden wir einen Film sehen.
+- *Etzi familia **etorriko da**.* – Übermorgen wird die Familie kommen.
+- *Larunbatean **lan egingo dut**.* – Am Samstag werde ich arbeiten.
 
 ## Die Verneinung
 
 Für die Verneinung stellst du *ez* vor das Hilfsverb (das dabei nach vorne rückt):
 
-- *Bihar **ez naiz** Bilbora **joango**.* — Morgen werde ich nicht nach Bilbao gehen.
-- *Filma **ez dut** ikusi**ko**.* — Ich werde den Film nicht sehen.
+- *Bihar **ez naiz** Bilbora **joango**.* – Morgen werde ich nicht nach Bilbao gehen.
+- *Filma **ez dut** ikusi**ko**.* – Ich werde den Film nicht sehen.
 
 Und die Frage:
 
-- ***Etorriko al zara**?* — Wirst du kommen?
-- ***Joango al gara** mendira?* — Werden wir auf den Berg gehen?
+- ***Etorriko al zara**?* – Wirst du kommen?
+- ***Joango al gara** mendira?* – Werden wir auf den Berg gehen?
 
-> **Kultureller Hinweis:** Im Baskischen wird das Futur mit *-ko/-go* auch für vieles verwendet, wofür im Deutschen das Präsens steht: *Zer hartuko duzu?* — „Was nimmst du / was möchtest du nehmen?“. Es ist eines der charakteristischsten Merkmale der Sprache; je früher sich das Ohr daran gewöhnt, desto besser.
+> **Kultureller Hinweis:** Im Baskischen wird das Futur mit *-ko/-go* auch für vieles verwendet, wofür im Deutschen das Präsens steht: *Zer hartuko duzu?* – „Was nimmst du / was möchtest du nehmen?“. Es ist eines der charakteristischsten Merkmale der Sprache; je früher sich das Ohr daran gewöhnt, desto besser.

@@ -53,7 +53,7 @@ exercises:
     es: germans i germanes
 - id: ex-fb-fb1
   type: fill-in-blank
-  prompt: 'L''Egoitz és un home i diu: "La meva germana és la Maialen" = Nire ___ Maialen da.'
+  prompt: 'L''Egoitz és un home i diu: "La meva germana és Maialen" = Nire ___ Maialen da.'
   answers: ['arreba']
   explanation: 'La germana d''un home és "arreba"; la d''una dona, "ahizpa".'
 ---

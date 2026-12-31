@@ -34,13 +34,13 @@ exercises:
   explanation: "En Hegoalde, *gosaldu* est transitif (il a un objet implicite : le petit-déjeuner). Le sujet prend la marque NORK (-k) : *Mikelek* ; l'auxiliaire est *du*. En Iparralde, il va avec *da* et sans -k : *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Nous avons acheté du pain = Ogia erosi ___.
+  prompt: 'Nous avons acheté du pain (aujourd''hui) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" se conjugue avec ukan ; « nous » → *dugu*. Sujet : *guk*. Résultat : *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Ils/Elles ont bu du vin = Ardoa edan ___.
+  prompt: 'Ils/Elles ont bu du vin (aujourd''hui) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" se conjugue avec ukan ; « ils/elles » → *dute*. Sujet : *haiek*. Résultat : *haiek ardoa edan dute*.'

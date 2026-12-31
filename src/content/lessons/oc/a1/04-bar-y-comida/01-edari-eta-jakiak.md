@@ -5,7 +5,7 @@ code: 01-edari-eta-jakiak
 unit: 04-bar-y-comida
 level: a1
 order: 1
-title: Bevudes e minjars basics
+title: 'Begudes e minjars basics'
 estimatedMinutes: 10
 covers:
 - food-bar
@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Kafe hutsa" vò díder...'
   options:
-  - cafè damb lèt
-  - cafè talhat
-  - cafè sol
-  - cafè descafeïnat
+  - 'cafè damb lèit'
+  - 'cafè talhat'
+  - 'cafè solet'
+  - 'cafè descafeïnat'
   answer: 2
-  explanation: '*hutsa* ven de *huts* ("void", "pur"): cafè sense arren, cafè sol.'
+  explanation: '*hutsa* ven de *huts* ("uet", "pur"): cafè sense arren, cafè solet.'
 - id: ex-edj-mc2
   type: multiple-choice
   prompt: Com se ditz "aigua" en basc?
@@ -32,56 +32,83 @@ exercises:
   explanation: '*ura* (damb article) o *ur* (sense).'
 - id: ex-edj-fb1
   type: fill-in-blank
-  prompt: Sidra (tipica basca) = ___.
+  prompt: 'Cidra (tipica basca) = ___.'
   answers:
   - sagardoa
   - sagardo
   explanation: '*sagardoa* ven de *sagar* ("poma") + *ardo* ("vin"): vin de poma.'
 - id: ex-edj-fb2
   type: fill-in-blank
-  prompt: Bièrra = ___.
+  prompt: 'Cervesa = ___.'
   answers:
   - garagardoa
   - garagardo
   - zerbeza
   - biera
-  explanation: '*garagardoa* ven de *garagar* ("òrdi") + *ardo*: literaument "vin d''òrdi".'
+  explanation: '*garagardoa* ven de *garagar* ("uerdi") + *ardo*: literaument "vin d''uerdi".'
 - id: ex-edj-fc
   type: flashcards
   cards:
-    - { eu: "kafea", es: "eth cafè" }
-    - { eu: "kafe hutsa", es: "cafè sol" }
-    - { eu: "kafesnea", es: "cafè damb lèt" }
-    - { eu: "kafe ebakia", es: "cafè talhat" }
-    - { eu: "kafe deskafeinatua", es: "cafè descafeïnat" }
-    - { eu: "infusioa", es: "infusion" }
-    - { eu: "tea", es: "tè" }
-    - { eu: "ura", es: "aigua" }
-    - { eu: "esnea", es: "lèt" }
-    - { eu: "zukua", es: "suc" }
-    - { eu: "ardo beltza", es: "vin nere" }
-    - { eu: "ardo zuria", es: "vin blanc" }
-    - { eu: "garagardoa", es: "bièrra" }
-    - { eu: "zuritoa", es: "bièrra petita (mieja canha)" }
-    - { eu: "sagardoa", es: "sidra" }
-    - { eu: "ogia", es: "pan" }
-    - { eu: "gazta", es: "hormatge" }
-    - { eu: "urdaiazpikoa", es: "cambajon" }
-    - { eu: "tortilla", es: "tortilha" }
+  - eu: "kafea"
+    es: "eth cafè"
+  - eu: "kafe hutsa"
+    es: "cafè solet"
+  - eu: "kafesnea"
+    es: "cafè damb lèit"
+  - eu: "kafe ebakia"
+    es: "cafè talhat"
+  - eu: "kafe deskafeinatua"
+    es: "cafè descafeïnat"
+  - eu: "infusioa"
+    es: "infusion"
+  - eu: "tea"
+    es: "tè"
+  - eu: "ura"
+    es: "aigua"
+  - eu: "esnea"
+    es: "lèit"
+  - eu: "zukua"
+    es: "suc"
+  - eu: "ardo beltza"
+    es: "vin nere"
+  - eu: "ardo zuria"
+    es: "vin blanc"
+  - eu: "garagardoa"
+    es: "cervesa"
+  - eu: "zuritoa"
+    es: "cervesa petita (mieja canha)"
+  - eu: "sagardoa"
+    es: "cidra"
+  - eu: "ogia"
+    es: "pan"
+  - eu: "gazta"
+    es: "hormatge"
+  - eu: "urdaiazpikoa"
+    es: "cambajon"
+  - eu: "tortilla"
+    es: "tortilha"
 - id: ex-edj-mp
   type: match-pairs
   pairs:
-    - { eu: "kafea", es: "cafè" }
-    - { eu: "kafesnea", es: "cafè damb lèt" }
-    - { eu: "ura", es: "aigua" }
-    - { eu: "ardo beltza", es: "vin nere" }
-    - { eu: "garagardoa", es: "bièrra" }
-    - { eu: "sagardoa", es: "sidra" }
-    - { eu: "zukua", es: "suc" }
-    - { eu: "tea", es: "tè" }
+  - eu: "kafea"
+    es: "cafè"
+  - eu: "kafesnea"
+    es: "cafè damb lèit"
+  - eu: "ura"
+    es: "aigua"
+  - eu: "ardo beltza"
+    es: "vin nere"
+  - eu: "garagardoa"
+    es: "cervesa"
+  - eu: "sagardoa"
+    es: "cidra"
+  - eu: "zukua"
+    es: "suc"
+  - eu: "tea"
+    es: "tè"
 ---
 
-Ua bona part dera vida sociau en Euskal Herria passe pera **tavèrna** (eth bar). Conéisher es begudes e es minjars basics en basc te daurirà pòrtes immediates: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
+Ua bona part dera vida sociau en Euskal Herria passe pera **tauèrna** (eth bar). Conéisher es begudes e es minjars basics en basc te daurirà pòrtes immediates: ua còlha d'amics, ua visita a un pòble nau, un *poteo*. Començam peth vocabulari.
 
 ## Eth cafè e es sues variantes
 

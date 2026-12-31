@@ -36,12 +36,12 @@ exercises:
   explanation: 'En éuscaro o suxeito dos verbos transitivos leva a marca NORK (-k): Mikel**ek** leu o xornal.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "Almorcei torradas e café = Tostadak eta kafea ___ ___ (enche: participio + auxiliar para \"eu\")."
+  prompt: 'Almorcei torradas e café (hoxe) = Tostadak eta kafea ___ ___ (enche: participio + auxiliar para "eu").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Para \"tomar/comer varias cousas\" úsase *ditut* (auxiliar plural de ukan): *hartu ditut*. Tamén vale *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'Fun ao euskaltegi a pé = Euskaltegira oinez ___ ___ (enche: participio + auxiliar).'
+  prompt: 'Fun ao euskaltegi a pé (hoxe) = Euskaltegira oinez ___ ___ (enche: participio + auxiliar).'
   answers:
   - joan naiz
   explanation: '"Joan" intransitivo + "naiz" para 1ª persoa = "joan naiz".'

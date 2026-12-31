@@ -15,7 +15,7 @@ covers:
 exercises:
 - id: ex-bd-mc1
   type: multiple-choice
-  prompt: Com demandes "I a un bar en quartièr?"
+  prompt: 'Com demanes "I a un bar en quartièr?"'
   options:
   - Auzoan dago tabernarik?
   - Auzoan badago tabernarik?
@@ -40,7 +40,7 @@ exercises:
   explanation: "\"Badago\" = \"bai dago\" fusionadi: responsa afirmatiua tipica a \"ba al dago…?\". Tanben valen \"badaude\" (se son diuèrsi) e \"bada\"."
 - id: ex-bd-fb2
   type: fill-in-blank
-  prompt: 'Negacion: Ací non i a forn de pan = Hemen ez dago okindegi___.'
+  prompt: 'Negacion: Ací non i a horn de pan = Hemen ez dago okindegi___.'
   answers:
   - rik
   explanation: 'Damb "ez dago" (non i a), eth substantiu pòrte "-rik" darrèr de vocau: "okindegi" + rik = "okindegirik". Darrèr de consonanta ei "-ik".'
@@ -53,7 +53,7 @@ exercises:
   - 'dago ei present, badago ei passat'
   - 'dago ei singular, badago ei plurau'
   answer: 0
-  explanation: "\"Dago\" ei era forma neutra: \"ei\" o \"i a\" (Hemen taberna bat dago). \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
+  explanation: '"Dago" ei era forma neutra: "ei" o "i a" (Hemen taberna bat dago). "Ba-" ei un "òc" apegat ath vèrb; per açò apareish en qüestions d''òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan freqüentes en díder se i a quauquarren.'
 - id: ex-bd-fc
   type: flashcards
   cards:

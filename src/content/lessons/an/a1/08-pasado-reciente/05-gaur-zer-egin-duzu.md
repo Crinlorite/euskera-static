@@ -5,7 +5,7 @@ code: 05-gaur-zer-egin-duzu
 unit: 08-pasado-reciente
 level: a1
 order: 5
-title: Conta o teu día de hue (lección integradora)
+title: 'Conta o tuyo día de hue (lección integradora)'
 estimatedMinutes: 12
 covers:
 - recent-past-dut
@@ -75,13 +75,20 @@ exercises:
 - id: ex-05-gze-mp
   type: match-pairs
   pairs:
-  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada día me despierto a as siet' }
-  - { eu: 'Normalean kafea hartzen dut', es: 'Normalment prengo café' }
-  - { eu: 'Gaur tea hartu dut', es: 'Hue he preso te' }
-  - { eu: 'Etxetik atera naiz', es: 'He saliu de casa' }
-  - { eu: 'Tostadak jan ditut', es: 'He minchau tostadas' }
-  - { eu: 'Lagunekin hitz egin dut', es: 'He charrau con amigos' }
-  - { eu: 'Lo-kuluxka egin dut', es: 'He feito a siesta' }
+  - eu: "Egunero zazpietan esnatzen naiz"
+    es: "Cada día me dispierto a as siet"
+  - eu: "Normalean kafea hartzen dut"
+    es: "Normalment prengo café"
+  - eu: "Gaur tea hartu dut"
+    es: "Hue he preso te"
+  - eu: "Etxetik atera naiz"
+    es: "He saliu de casa"
+  - eu: "Tostadak jan ditut"
+    es: "He minchau tostadas"
+  - eu: "Lagunekin hitz egin dut"
+    es: "He charrau con amigos"
+  - eu: "Lo-kuluxka egin dut"
+    es: "He feito a siesta"
 ---
 
 Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxiliars, marcadors temporals, partis d'o día y verbos cutianos. L'obchectivo ye que puedas contar o tuyo día completo.

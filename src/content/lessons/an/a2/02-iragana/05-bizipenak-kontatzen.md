@@ -21,7 +21,7 @@ exercises:
   - gero... lehenengo... azkenean
   - beti... askotan... inoiz
   answer: 0
-  explanation: '*Lehenengo* = primero; *gero* = dimpués; *azkenean* = finalment. Ye a cadena estandar pa encadenar accions.'
+  explanation: '*Lehenengo* = primero; *gero* = dimpués; *azkenean* = finalment. Ye a cadena estándar pa encadenar accions.'
 - id: ex-a2-ir5-mc2
   type: multiple-choice
   prompt: "Pa charrar d'a escena de fundo (cómo yera o día, an yeran) en una historia, qué pasau faigo servir?"
@@ -34,58 +34,58 @@ exercises:
   explanation: "A escena, a descripción y os habitos van en imperfecto. As accions puntuals que fan abanzar a historia van en burutua."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Fa un mes fui ta Donosti = Duela hilabete Donostiara joan ___ .
+  prompt: 'Fa un mes fui ta Donostia = Duela hilabete Donostiara joan ___ .'
   answers:
   - nintzen
   explanation: 'Feito puntual d''o pasau: *partizipioa + nintzen*.'
 - id: ex-a2-ir5-fc
   type: flashcards
   cards:
-  - eu: lehenengo
-    es: primero / a lo principio
-  - eu: ondoren
-    es: a continuación
-  - eu: gero
-    es: dimpués
-  - eu: azkenean
-    es: finalment / a la fin
-  - eu: bat-batean
-    es: de sopetón
-  - eu: bitartean
-    es: entremistanto
-  - eu: geroago
-    es: mas tardi
-  - eu: orduan
-    es: alavez
-  - eu: 'duela bost urte'
-    es: 'fa cinco anyos'
-  - eu: '1990ean jaio nintzen'
-    es: 'naixí en 1990'
-  - eu: '2010ean hasi nintzen'
-    es: 'prencipié en 2010'
-  - eu: ezagutu
-    es: conoixer (a belún)
-  - eu: oroitzapen
-    es: recuerdo
-  - eu: bidaiatu
-    es: viachar
-  - eu: ezkondu
-    es: casar-se
+  - eu: "lehenengo"
+    es: "primero / a lo prencipio"
+  - eu: "ondoren"
+    es: "a continuación"
+  - eu: "gero"
+    es: "dimpués"
+  - eu: "azkenean"
+    es: "finalment / a la fin"
+  - eu: "bat-batean"
+    es: "de sopetón"
+  - eu: "bitartean"
+    es: "entremistanto"
+  - eu: "geroago"
+    es: "más tardi"
+  - eu: "orduan"
+    es: "alavez"
+  - eu: "duela bost urte"
+    es: "fa cinco anyos"
+  - eu: "1990ean jaio nintzen"
+    es: "naixié en 1990"
+  - eu: "2010ean hasi nintzen"
+    es: "prencipié en 2010"
+  - eu: "ezagutu"
+    es: "conoixer (a belún)"
+  - eu: "oroitzapen"
+    es: "alcordanza"
+  - eu: "bidaiatu"
+    es: "viachar"
+  - eu: "ezkondu"
+    es: "casar-se"
 - id: ex-a2-ir5-mp
   type: match-pairs
   pairs:
-  - eu: jaio nintzen
-    es: naixí
-  - eu: ezkondu zen
-    es: se casó
-  - eu: bidaiatu zuten
-    es: viachoron
-  - eu: ezagutu nuen
-    es: conoixí
-  - eu: maitemindu nintzen
-    es: me enamoré
-  - eu: utzi zuen lana
-    es: deixó o treballo
+  - eu: "jaio nintzen"
+    es: "naixié"
+  - eu: "ezkondu zen"
+    es: "se casó"
+  - eu: "bidaiatu zuten"
+    es: "viachoron"
+  - eu: "ezagutu nuen"
+    es: "conoixié"
+  - eu: "maitemindu nintzen"
+    es: "me enamoré"
+  - eu: "utzi zuen lana"
+    es: "dixó o treballo"
 ---
 
 Ista lección ye **integradora**: combina pasau completo, imperfecto y aspecto progresivo pa que aprendas a **contar una experiencia** con a coreografía de tiempos que fa servir o basco.

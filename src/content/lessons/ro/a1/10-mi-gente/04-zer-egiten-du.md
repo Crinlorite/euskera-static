@@ -46,7 +46,7 @@ exercises:
   - dauzka
   - du
   - dauka
-  explanation: „Ditu” = are (persoana a 3-a, obiect la plural — anii se numără la plural).
+  explanation: '„Ditu” = are (persoana a 3-a, complement la plural — anii se numără la plural).'
 - id: ex-10-04-fc
   type: flashcards
   cards:

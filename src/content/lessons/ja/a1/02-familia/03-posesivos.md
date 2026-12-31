@@ -48,16 +48,26 @@ exercises:
 - id: ex-pos-fc
   type: flashcards
   cards:
-  - { eu: 'Nire ama', es: '私の母' }
-  - { eu: 'Zure aita', es: 'あなたの父' }
-  - { eu: 'Bere arreba', es: '彼の姉妹' }
-  - { eu: 'Gure etxea', es: '私たちの家' }
-  - { eu: 'Zuen lagunak', es: 'あなたたちの友達' }
-  - { eu: 'Beren autoa', es: '彼らの車' }
-  - { eu: 'Nire aita Mattin da', es: '私の父はMattinです' }
-  - { eu: 'Zure ama nongoa da?', es: 'あなたのお母さんはどこの出身ですか？' }
-  - { eu: 'Bere arreba Donostiakoa da', es: '彼の姉妹はドノスティア出身です' }
-  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: '私たちの祖父母はビルバオに住んでいます' }
+  - eu: "Nire ama"
+    es: "私の母"
+  - eu: "Zure aita"
+    es: "あなたの父"
+  - eu: "Bere arreba"
+    es: "彼の姉妹"
+  - eu: "Gure etxea"
+    es: "私たちの家"
+  - eu: "Zuen lagunak"
+    es: "あなたたちの友達"
+  - eu: "Beren autoa"
+    es: "彼らの車"
+  - eu: "Nire aita Mattin da"
+    es: "私の父はマッティンです"
+  - eu: "Zure ama nongoa da?"
+    es: "あなたのお母さんはどこの出身ですか？"
+  - eu: "Bere arreba Donostiakoa da"
+    es: "彼の姉妹はドノスティア出身です"
+  - eu: "Gure aitona-amonak Bilbon bizi dira"
+    es: "私たちの祖父母はビルバオに住んでいます"
 ---
 
 バスク語の所有格は、日本語の「私の〜」と同様に**名詞の前**に置かれます。所有されるものの性によって形は変わりません（*nire* だけです）。

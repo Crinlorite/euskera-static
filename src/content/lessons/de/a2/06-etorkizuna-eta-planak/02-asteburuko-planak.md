@@ -5,7 +5,7 @@ code: 02-asteburuko-planak
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 2
-title: Asteburuko planak — über Pläne und Absichten sprechen
+title: Asteburuko planak – über Pläne und Absichten sprechen
 estimatedMinutes: 13
 covers:
 - a2-future-markers
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-et2-mc1
   type: multiple-choice
-  prompt: '"Etzi" bedeutet...'
+  prompt: '„Etzi“ bedeutet...'
   options:
   - Vorgestern
   - Gestern Abend
@@ -33,7 +33,7 @@ exercises:
   explanation: '*-tzeko asmoa dut* = ich habe die Absicht zu... Die anderen sind Vergangenheitsformen (*nuen*, *dut*) und eine Verlaufsform der Gegenwart (*ari naiz*).'
 - id: ex-a2-et2-mc3
   type: multiple-choice
-  prompt: '"Nächste Woche" ist...'
+  prompt: '„Nächste Woche“ ist...'
   options:
   - joan den astean
   - aste honetan
@@ -47,7 +47,7 @@ exercises:
   answers:
   - egingo
   - eginen
-  explanation: 'DIE Schlüsselfrage für Pläne: *Zer egingo duzu?* — egin + -go + duzu.'
+  explanation: 'DIE Schlüsselfrage für Pläne: *Zer egingo duzu?* – egin + -go + duzu.'
 - id: ex-a2-et2-fb2
   type: fill-in-blank
   prompt: Ich habe die Absicht, Baskisch zu lernen = euskara ikasteko ___ dut.
@@ -125,13 +125,13 @@ Du weißt bereits, wie man das Futur bildet. Jetzt ist es an der Zeit, **es für
 
 ## Die Schlüsselfrage
 
-> ***Zer egingo duzu** asteburuan?* — Was machst du am Wochenende?
+> ***Zer egingo duzu** asteburuan?* – Was machst du am Wochenende?
 
 Und die typischen Antworten darauf:
 
-> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* — Am Samstag gehe ich in die Berge und am Sonntag bleibe ich zu Hause, ganz entspannt.
+> *Larunbatean mendira **joango naiz**, eta igandean etxean **geratuko naiz**, lasai.* – Am Samstag gehe ich in die Berge und am Sonntag bleibe ich zu Hause, ganz entspannt.
 >
-> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* — Ich weiß es noch nicht. Vielleicht gehe ich mit Freunden aus.
+> *Oraindik ez dakit. Agian lagunekin **aterako naiz**.* – Ich weiß es noch nicht. Vielleicht gehe ich mit Freunden aus.
 
 ## Absichten und Entscheidungen
 
@@ -146,11 +146,11 @@ Die gemeinsame Struktur: **Verb + -t(z)eko + Substantiv (asmoa/gogoa)**. Mit dem
 
 ## Beispiele im Kontext
 
-> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* — Nächstes Jahr habe ich die Absicht, eine Baskisch-Prüfung abzulegen.
+> *Datorren urtean euskara-azterketa bat egiteko **asmoa dut**.* – Nächstes Jahr habe ich die Absicht, eine Baskisch-Prüfung abzulegen.
 >
-> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* — Dieses Jahr machen wir keinen Urlaub; wir werden Geld sparen und nächsten Sommer Griechenland kennenlernen.
+> *Aurten ez dugu oporrik hartuko; dirua aurreztuko dugu eta **datorren udan** Grezia ezagutuko dugu.* – Dieses Jahr machen wir keinen Urlaub; wir werden Geld sparen und nächsten Sommer Griechenland kennenlernen.
 >
-> *Laster **jakingo dugu** emaitza.* — Bald werden wir das Ergebnis erfahren.
+> *Laster **jakingo dugu** emaitza.* – Bald werden wir das Ergebnis erfahren.
 
 ## Dialog
 
@@ -164,4 +164,4 @@ Die gemeinsame Struktur: **Verb + -t(z)eko + Substantiv (asmoa/gogoa)**. Mit dem
 
 ## Mini-Text: Meine Pläne
 
-> *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut — afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*
+> *Datorren hilean lan berria hasiko dut. Lehenengo astean jende berria ezagutuko dut eta dena ikasi beharko dut. Urduri nago, baina gogotsu: azkenean, benetan gustatzen zaidan zerbait **egingo dut**. Asteburuan lagunekin ospatuko dut – afari eder bat **prestatuko dugu** eta berandu arte **egongo gara** hizketan.*

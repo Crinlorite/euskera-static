@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hura zu bezain altua da" quiere decir…'
   options:
-  - Él ye mas alto que tu
-  - Él ye tan alto como tu
-  - Él ye menos alto que tu
-  - Tu yes alto
+  - 'Él ye más alto que tu'
+  - 'Él ye tan alto como tu'
+  - 'Él ye menos alto que tu'
+  - 'Tu yes alto'
   answer: 1
   explanation: '*Bezain* = "tan... como" en comparativo d''igualdat. *Zu bezain altua* = tan alto como tu.'
 - id: ex-a2-de2-mc2
@@ -33,7 +33,7 @@ exercises:
   explanation: "*Onena* (u *hoberena*) = \"o/a millor\". *Onena* ye regular (*on* + *-ena*); *hoberena* se forma sobre *hobe*."
 - id: ex-a2-de2-fb1
   type: fill-in-blank
-  prompt: Ye a cinta mas polida = Filmik ___ da.
+  prompt: 'Ye a cinta más polida = Filmik ___ da.'
   answers:
   - politena
   - ederrena
@@ -41,47 +41,47 @@ exercises:
 - id: ex-a2-de2-fc
   type: flashcards
   cards:
-  - eu: bezain
-    es: tan... como
-  - eu: adina
-    es: tanto como (cantidat)
-  - eu: beste
-    es: tanto como
-  - eu: zu bezain
-    es: tan... como tu
-  - eu: zuk adina
-    es: tanto como tu
-  - eu: politena
-    es: o/a mas poliu/da
-  - eu: handiena
-    es: o/a mas gran
-  - eu: txikiena
-    es: o/a mas chicot/a
-  - eu: onena
-    es: o/a millor
-  - eu: okerrena
-    es: o/a pior
-  - eu: azkarrena
-    es: o/a mas rapido/a
-  - eu: gehien
-    es: o que mas
-  - eu: gutxien
-    es: o que menos
+  - eu: "bezain"
+    es: "tan... como"
+  - eu: "adina"
+    es: "tanto como (cantidat)"
+  - eu: "beste"
+    es: "tanto como"
+  - eu: "zu bezain"
+    es: "tan... como tu"
+  - eu: "zuk adina"
+    es: "tanto como tu"
+  - eu: "politena"
+    es: "o/a más poliu/da"
+  - eu: "handiena"
+    es: "o/a más gran"
+  - eu: "txikiena"
+    es: "o/a más chicot/a"
+  - eu: "onena"
+    es: "o/a millor"
+  - eu: "okerrena"
+    es: "o/a pior"
+  - eu: "azkarrena"
+    es: "o/a más rapido/a"
+  - eu: "gehien"
+    es: "o que más"
+  - eu: "gutxien"
+    es: "o que menos"
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
-  - eu: zu bezain ona
-    es: tan bueno como tu
-  - eu: zuk adina ikasi
-    es: estudeyar tanto como tu
-  - eu: mundu zabaleko handiena
-    es: o mas gran d'o mundo
-  - eu: denetan onena
-    es: o millor de toz
-  - eu: lagun guztietan altuena
-    es: o mas alto entre os amigos
-  - eu: gehien gustatzen zaidana
-    es: o que mas me fa goyo
+  - eu: "zu bezain ona"
+    es: "tan bueno como tu"
+  - eu: "zuk adina ikasi"
+    es: "estudiar tanto como tu"
+  - eu: "mundu zabaleko handiena"
+    es: "o más gran d'o mundo"
+  - eu: "denetan onena"
+    es: "o millor de toz"
+  - eu: "lagun guztietan altuena"
+    es: "o más alto entre os amigos"
+  - eu: "gehien gustatzen zaidana"
+    es: "o que más me fa goyo"
 ---
 
 En ista lección completas a familia d'as comparanzas con dos piezas:

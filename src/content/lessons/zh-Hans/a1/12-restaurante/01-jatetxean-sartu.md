@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = “一张两人桌”。*-entzat* 是“为了”；前面有数字时，名词不带冠词（bi lagun + -entzat）。"
+  explanation: '"Mahai bat bi lagunentzat" = “一张两人桌”。*-entzat* 是“为 / 供”；前面有数字时，名词不带冠词（bi lagun + -entzat）。'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" 的意思是……'
@@ -42,43 +42,43 @@ exercises:
   explanation: '*Noren?* — 疑问属格：“谁的？”。*Noren izenean?* 是标准说法。'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: “为了明天晚上” = Bihar ___
+  prompt: '“为明天晚上（预订）” = Bihar ___'
   answers:
   - gauerako
   - Gauerako
   - arratserako
-  explanation: '*Gau*（晚上）+ *-rako*（为了）→ *gauerako* — “为了晚上”。'
+  explanation: '*Gau*（晚上）+ *-rako*（为）→ *gauerako* — “为晚上（预订）”。'
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: 餐厅
-  - eu: erretegia
-    es: 烤肉店
-  - eu: sagardotegia
-    es: 苹果酒屋
-  - eu: pizzeria
-    es: 披萨店
-  - eu: hanburgeseria
-    es: 汉堡店
-  - eu: elkartea
-    es: 美食社团
-  - eu: mahaia
-    es: 桌子
-  - eu: zerbitzaria
-    es: 服务员
-  - eu: bezeroa
-    es: 顾客
-  - eu: erreserba
-    es: 预订
-  - eu: Mahai bat, mesedez
-    es: 请给一张桌子
-  - eu: Lau lagunentzat
-    es: 供四人（四位）
-  - eu: Noren izenean?
-    es: 记在谁的名下？
-  - eu: Bihar gauerako
-    es: 为了明天晚上
+  - eu: "jatetxea"
+    es: "餐厅"
+  - eu: "erretegia"
+    es: "烤肉店"
+  - eu: "sagardotegia"
+    es: "苹果酒屋"
+  - eu: "pizzeria"
+    es: "披萨店"
+  - eu: "hanburgeseria"
+    es: "汉堡店"
+  - eu: "elkartea"
+    es: "美食社团"
+  - eu: "mahaia"
+    es: "桌子"
+  - eu: "zerbitzaria"
+    es: "服务员"
+  - eu: "bezeroa"
+    es: "顾客"
+  - eu: "erreserba"
+    es: "预订"
+  - eu: "Mahai bat, mesedez"
+    es: "请给一张桌子"
+  - eu: "Lau lagunentzat"
+    es: "供四人（四位）"
+  - eu: "Noren izenean?"
+    es: "记在谁的名下？"
+  - eu: "Bihar gauerako"
+    es: "为明天晚上（预订）"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:

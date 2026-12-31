@@ -104,16 +104,16 @@ exercises:
 - id: ex-nz-mp
   type: match-pairs
   pairs:
-  - eu: Nora zoaz?
-    es: 어디로 가니?
-  - eu: Etxera noa
-    es: 집에 가요
-  - eu: Eskolara noa
-    es: 학교에 가
-  - eu: Zertara zoaz?
-    es: 뭐 하러 가니?
-  - eu: Erostera
-    es: 장 보러
+  - eu: "Nora zoaz?"
+    es: "어디로 가니?"
+  - eu: "Etxera noa"
+    es: "집에 가요"
+  - eu: "Eskolara noa"
+    es: "학교에 가"
+  - eu: "Zertara zoaz?"
+    es: "뭐 하러 가니?"
+  - eu: "Erostera"
+    es: "사러"
 ---
 
 **NORA 격**(*향격*이라고도 함)은 움직임의 **목적지**, 즉 어디로 가는지를 나타냅니다. 한국어의 조사 <strong>"~에/~로"</strong>에 해당합니다("집에 가다", "빌바오로", "공원에").

@@ -14,84 +14,84 @@ exercises:
   type: multiple-choice
   prompt: '"Dirua atera nahi dut" — qué vòs hèr?'
   options:
-  - Ingressar sòs
-  - Demandar un prèstec
-  - Dubrir un compde
-  - Trèir sòs
+  - 'Ingressar sòs'
+  - 'Demanar un malhèu'
+  - 'Daurir un compde'
+  - 'Trèir sòs'
   answer: 3
-  explanation: '*Dirua atera* = trèir sòs (atera = trèir/sortir). Ingressar ei *dirua sartu* — era parelha de tostemp.'
+  explanation: '*Dirua atera* = trèir sòs (atera = trèir/gésser). Ingressar ei *dirua sartu* — era parelha de tostemp.'
 - id: ex-a2-ge1-mc2
   type: multiple-choice
-  prompt: A on crompes sagèths entà trameter ua letra?
+  prompt: 'A on crompes sagèths entà enviar ua letra?'
   options:
   - Postetxean
   - Banketxean
   - Kutxazainean
   - Udaletxean
   answer: 0
-  explanation: '*Postetxea* = era oficina de corrèus (posta + etxea). Eth *kutxazaina* ei eth caishèr automatic.'
+  explanation: '*Postetxea* = eth burèu de corrèus (posta + etxea). Eth *kutxazaina* ei eth caishèr automatic.'
 - id: ex-a2-ge1-fb1
   type: fill-in-blank
-  prompt: Vòi dubrir un compde = kontu bat ___ nahi dut.
+  prompt: 'Voi daurir un compde = kontu bat ___ nahi dut.'
   answers:
   - ireki
   - zabaldu
   - sortu
-  explanation: '*Kontua ireki* (o *zabaldu*) = dubrir un compde. Es dus vèrbs servissen.'
+  explanation: '*Kontua ireki* (o *zabaldu*) = daurir un compde. Es dus vèrbs servissen.'
 - id: ex-a2-ge1-fb2
   type: fill-in-blank
-  prompt: Vòi trameter aguest paquet en Alemanha = pakete hau Alemaniara ___ nahi dut.
+  prompt: 'Voi enviar aguest paquet tà Alemanha = pakete hau Alemaniara ___ nahi dut.'
   answers:
   - bidali
   - igorri
   - helarazi
-  explanation: '*Bidali* = trameter. En corrèus: paketea bidali, gutuna bidali.'
+  explanation: '*Bidali* = enviar. En corrèus: paketea bidali, gutuna bidali.'
 - id: ex-a2-ge1-fc
   type: flashcards
   cards:
-  - eu: banketxea
-    es: era banca
-  - eu: postetxea
-    es: corrèus
-  - eu: kontua
-    es: eth compde
-  - eu: dirua atera
-    es: trèir sòs
-  - eu: dirua sartu
-    es: ingressar sòs
-  - eu: transferentzia
-    es: era transferéncia
-  - eu: kutxazaina
-    es: eth caishèr automatic
-  - eu: txartela
-    es: era targeta
-  - eu: gutuna
-    es: era letra
-  - eu: paketea
-    es: eth paquet
-  - eu: zigilua
-    es: eth sagèth
-  - eu: bidali
-    es: trameter
-  - eu: jaso
-    es: arrecéber
-  - eu: sinatu
-    es: signar
+  - eu: "banketxea"
+    es: "era banca"
+  - eu: "postetxea"
+    es: "corrèus"
+  - eu: "kontua"
+    es: "eth compde"
+  - eu: "dirua atera"
+    es: "trèir sòs"
+  - eu: "dirua sartu"
+    es: "ingressar sòs"
+  - eu: "transferentzia"
+    es: "era transferéncia"
+  - eu: "kutxazaina"
+    es: "eth caishèr automatic"
+  - eu: "txartela"
+    es: "era targeta"
+  - eu: "gutuna"
+    es: "era letra"
+  - eu: "paketea"
+    es: "eth paquet"
+  - eu: "zigilua"
+    es: "eth sagèth"
+  - eu: "bidali"
+    es: "enviar"
+  - eu: "jaso"
+    es: "recéber"
+  - eu: "sinatu"
+    es: "signar"
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
-  - eu: Dirua atera
-    es: Trèir argent
-  - eu: Dirua sartu
-    es: Ingressar argent
-  - eu: Transferentzia egin
-    es: Hèr ua transferéncia
-  - eu: Paketea bidali
-    es: Trameter un paquet
-  - eu: Paketea jaso
-    es: Arrecéber un paquet
-  - eu: Hemen sinatu, mesedez
-    es: Signatz ací, se vos platz
+  - eu: "Dirua atera"
+    es: "Trèir sòs"
+  - eu: "Dirua sartu"
+    es: "Ingressar sòs"
+  - eu: "Transferentzia egin"
+    es: "Hèr ua transferéncia"
+  - eu: "Paketea bidali"
+    es: "Enviar un paquet"
+  - eu: "Paketea jaso"
+    es: "Recéber un paquet"
+  - eu: "Hemen sinatu, mesedez"
+    es: "Signatz ací, se vos platz"
 ---
 
 Naua unitat: **era vida practica**. Arrés non viatge cada dia, mès tot eth mon acabe ena banca o en corrèus. Començam per ací — e veiràs quant A1 recicles: numèros, prètzi, *nahi dut*, *behar dut*…

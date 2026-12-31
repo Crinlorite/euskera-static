@@ -30,7 +30,7 @@ exercises:
     es: فريجيدير
 - id: ex-09-02-mc1
   type: multiple-choice
-  prompt: فاشمن بيت كاين "hozkailua"؟
+  prompt: 'فأشمن بيت كاين "hozkailua"؟'
   options:
   - logelan
   - sukaldean
@@ -47,7 +47,7 @@ exercises:
   - طبلة صغيرة حدا الناموسية
   - طبلة قصيرة
   answer: 2
-  explanation: '"Gau" = الليل، "mahaia" = طبلة. حرفياً "طبلة ديال الليل".'
+  explanation: '"Gau" = الليل، "mahaia" = طبلة. حرفيا "طبلة ديال الليل".'
 - id: ex-09-02-fb1
   type: fill-in-blank
   prompt: عندي جوج ناموسيات فداري = Bi ohe ___ etxean.

@@ -34,7 +34,7 @@ exercises:
   explanation: '*Postrea* — десерт. Перевод прямой.'
 - id: ex-menu-fb1
   type: fill-in-blank
-  prompt: '"Меню дня" = Eguneko ___'
+  prompt: '«Комплексный обед» = Eguneko ___'
   answers:
   - menua
   explanation: '*Eguneko menua* — буквально «меню дня» (*eguneko* = дня).'
@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: первое блюдо
-  - eu: bigarren platera
-    es: второе блюдо
-  - eu: postrea
-    es: десерт
-  - eu: edaria
-    es: напиток
-  - eu: eguneko menua
-    es: комплексный обед
-  - eu: karta
-    es: меню
+  - eu: "lehen platera"
+    es: "первое блюдо"
+  - eu: "bigarren platera"
+    es: "второе блюдо"
+  - eu: "postrea"
+    es: "десерт"
+  - eu: "edaria"
+    es: "напиток"
+  - eu: "eguneko menua"
+    es: "комплексный обед"
+  - eu: "karta"
+    es: "меню (а-ля карт)"
 ---
 
 Умение читать меню открывает двери. В большинстве *jatetxeak* вы увидите классическую структуру из трёх частей: первое, второе и десерт.

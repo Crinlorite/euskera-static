@@ -56,45 +56,45 @@ exercises:
 - id: ex-laf-fc
   type: flashcards
   cards:
-  - eu: Etorri nahi duzu afaltzera?
-    es: ¿Quies venir cenar?
-  - eu: Bai, oso ongi
-    es: Sí, perfeutu
-  - eu: Ezin dut
-    es: Nun puedo
-  - eu: Geratuko gara
-    es: Quedaremos
-  - eu: Bederatzietan
-    es: A les nueve
-  - eu: Erreserba egingo dut
-    es: Voi facer la reserva
-  - eu: Hasteko, niretzat...
-    es: Pa empezar, pa min...
-  - eu: Zer iruditzen zaizu?
-    es: ¿Qué te paez?
-  - eu: Topa!
-    es: ¡Salú!
-  - eu: On egin!
-    es: ¡Que aproveche!
-  - eu: Oso goxoa zegoen
-    es: Taba perbono
-  - eu: Hurrengora arte!
-    es: ¡Hasta la próxima!
+  - eu: "Etorri nahi duzu afaltzera?"
+    es: "¿Quies venir cenar?"
+  - eu: "Bai, oso ongi"
+    es: "Sí, perfeutu"
+  - eu: "Ezin dut"
+    es: "Nun puedo"
+  - eu: "Geratuko gara"
+    es: "Quedaremos"
+  - eu: "Bederatzietan"
+    es: "A les nueve"
+  - eu: "Erreserba egingo dut"
+    es: "Voi facer la reserva"
+  - eu: "Hasteko, niretzat..."
+    es: "Pa entamar, pa min..."
+  - eu: "Zer iruditzen zaizu?"
+    es: "¿Qué te paez?"
+  - eu: "Topa!"
+    es: "¡Salú!"
+  - eu: "On egin!"
+    es: "¡Qu'aproveche!"
+  - eu: "Oso goxoa zegoen"
+    es: "Taba perbono"
+  - eu: "Hurrengora arte!"
+    es: "¡Hasta la próxima!"
 - id: ex-laf-mp
   type: match-pairs
   pairs:
-  - eu: Hasteko
-    es: Pa empezar
-  - eu: Bigarrenerako
-    es: De segundu
-  - eu: Postrerako
-    es: De postre
-  - eu: Edateko
-    es: Pa beber
-  - eu: Kontua, mesedez
-    es: La cuenta, por favor
-  - eu: On egin!
-    es: ¡Que aproveche!
+  - eu: "Hasteko"
+    es: "Pa entamar"
+  - eu: "Bigarrenerako"
+    es: "De segundu"
+  - eu: "Postrerako"
+    es: "De postre"
+  - eu: "Edateko"
+    es: "Pa beber"
+  - eu: "Kontua, mesedez"
+    es: "La cuenta, por favor"
+  - eu: "On egin!"
+    es: "¡Qu'aproveche!"
 ---
 
 Yá tienes toles pieces: tipos de restorán, menú, pidir, pagar. Vamos integrales nuna cena con amigos: organizar la cita, pidir y zarrar la nueche.

@@ -5,7 +5,7 @@ code: 03-nora-zoaz
 unit: 06-direcciones
 level: a1
 order: 3
-title: Wohin gehst du? — der Fall NORA
+title: Wohin gehst du? – der Fall NORA
 estimatedMinutes: 12
 covers:
 - nora-allative
@@ -21,14 +21,14 @@ exercises:
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + Suffix -ra (Fall NORA) = "Bilbora", „nach Bilbao“.'
+  explanation: '„Bilbo“ + Suffix -ra (Fall NORA) = „Bilbora“, „nach Bilbao“.'
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: Ich gehe nach Hause = Etxe___ noa.
   answers:
   - ra
   - rat
-  explanation: '"Etxe" + ra = "etxera" (nach Hause). Das Suffix -ra ist der Fall NORA.'
+  explanation: '„Etxe“ + ra = „etxera“ (nach Hause). Das Suffix -ra ist der Fall NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
   prompt: Ich fahre nach Madrid = Madril___ noa.
@@ -36,24 +36,24 @@ exercises:
   - era
   - a
   - erat
-  explanation: 'Nach einem Konsonanten wird das Suffix mit -e- erweitert: "Madril" → "Madrilera". Bei Ortsnamen ist auch „Madrila“ richtig.'
+  explanation: 'Nach einem Konsonanten wird das Suffix mit -e- erweitert: „Madril“ → „Madrilera“. Bei Ortsnamen ist auch „Madrila“ richtig.'
 - id: ex-nz-mc2
   type: multiple-choice
-  prompt: Was bedeutet "Eskolara doa"?
+  prompt: 'Was bedeutet „Eskolara doa“?'
   options:
   - Er/Sie ist in der Schule
   - Er/Sie geht zur Schule
   - Er/Sie kommt von der Schule
   - Er/Sie ist aus der Schule
   answer: 1
-  explanation: '"Eskola" + ra (Fall NORA) = "eskolara" (zur Schule); "doa" = „er/sie/es geht“.'
+  explanation: '„Eskola“ + ra (Fall NORA) = „eskolara“ (zur Schule); „doa“ = „er/sie/es geht“.'
 - id: ex-nz-fb3
   type: fill-in-blank
   prompt: Wir gehen in den Park = Parke___ goaz.
   answers:
   - ra
   - rat
-  explanation: '"Parke" + ra = "parkera" (in den Park): Das Ziel erhält "-ra" (Fall NORA). Verwechsle es nicht mit "parkean", das „im Park“ bedeutet.'
+  explanation: '„Parke“ + ra = „parkera“ (in den Park): Das Ziel erhält „-ra“ (Fall NORA). Verwechsle es nicht mit „parkean“, das „im Park“ bedeutet.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Was bedeutet „Zertara zoaz tabernara?“
@@ -63,7 +63,7 @@ exercises:
   - Wozu gehst du in die Bar?
   - Wo ist die Bar?
   answer: 2
-  explanation: '"Zertara" = wozu (um was zu tun); typischerweise antwortet man mit Verb + -tzera: "kafe bat hartzera" (um einen Kaffee zu trinken).'
+  explanation: '„Zertara“ = wozu (um was zu tun); typischerweise antwortet man mit Verb + -tzera: „kafe bat hartzera“ (um einen Kaffee zu trinken).'
 - id: ex-nz-fc
   type: flashcards
   cards:
@@ -141,44 +141,44 @@ Um zu antworten, fügen wir dem Zielort **`-ra`** hinzu. Das Muster passt sich a
 
 | Ort | -ra-Form | Beispielsatz |
 |---|---|---|
-| etxe (Haus) | **etxera** | *Etxera noa.* — Ich gehe nach Hause. |
-| eskola | **eskolara** | *Eskolara doaz.* — Sie gehen zur Schule. |
-| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* — Wir gehen zum Euskaltegi. |
-| taberna | **tabernara** | *Tabernara zoaz?* — Gehst du in die Bar? |
-| lan (Arbeit) | **lanera** | *Lanera nator.* — Ich komme zur Arbeit. (ebenfalls -era nach Konsonant) |
-| Bilbo | **Bilbora** | *Bilbora doa.* — Er/Sie geht nach Bilbao. |
-| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* — Wir fahren am Wochenende nach Donostia. |
-| Madril | **Madrilera** | *Madrilera doaz.* — Sie fahren nach Madrid. |
-| mendi (Berg) | **mendira** | *Mendira goaz larunbatean.* — Wir gehen am Samstag auf den Berg. |
+| etxe (Haus) | **etxera** | *Etxera noa.* – Ich gehe nach Hause. |
+| eskola | **eskolara** | *Eskolara doaz.* – Sie gehen zur Schule. |
+| euskaltegi | **euskaltegira** | *Euskaltegira goaz.* – Wir gehen zum Euskaltegi. |
+| taberna | **tabernara** | *Tabernara zoaz?* – Gehst du in die Bar? |
+| lan (Arbeit) | **lanera** | *Lanera nator.* – Ich komme zur Arbeit. (ebenfalls -era nach Konsonant) |
+| Bilbo | **Bilbora** | *Bilbora doa.* – Er/Sie geht nach Bilbao. |
+| Donostia | **Donostiara** | *Donostiara goaz asteburuan.* – Wir fahren am Wochenende nach Donostia. |
+| Madril | **Madrilera** | *Madrilera doaz.* – Sie fahren nach Madrid. |
+| mendi (Berg) | **mendira** | *Mendira goaz larunbatean.* – Wir gehen am Samstag auf den Berg. |
 
 > **Mini-Tipp:** *non* → *nora* folgen demselben Muster wie *kale-an* → *kale-ra*. Wenn du *Bilbon* (in Bilbao) bilden kannst, kannst du auch *Bilbora* (nach Bilbao) bilden: Ersetze *-n* durch *-ra*. Wenn du *Madrilen* bilden kannst, kannst du auch *Madrilera* bilden. Achtung bei *Iruñea*: Das auslautende *-a* ist der Artikel und fällt vor *-ra* weg: *Iruñean*, aber *Iruñera*.
 
-## Zertara? — „Wozu?“
+## Zertara? – „Wozu?“
 
 Um zu fragen, **wozu** du gehst (mit welchem Ziel), verwendet man **Zertara zoaz?** und antwortet mit einem Verb + dem Suffix **`-tzera`**:
 
 | Frage | Antwort |
 |---|---|
-| *Zertara zoaz tabernara?* | *Kafea hartzera.* — Um Kaffee zu trinken. |
-| *Zertara doa Kepa supermerkatura?* | *Erostera.* — Um einzukaufen. |
-| *Zertara goaz mendira?* | *Ibiltzera.* — Um zu wandern. |
-| *Zertara doaz hondartzara?* | *Igeri egitera.* — Um zu schwimmen. |
+| *Zertara zoaz tabernara?* | *Kafea hartzera.* – Um Kaffee zu trinken. |
+| *Zertara doa Kepa supermerkatura?* | *Erostera.* – Um einzukaufen. |
+| *Zertara goaz mendira?* | *Ibiltzera.* – Um zu wandern. |
+| *Zertara doaz hondartzara?* | *Igeri egitera.* – Um zu schwimmen. |
 
 > **Muster:** *(Verbstamm: das Partizip ohne -i, -tu, -du oder -n) + -t(z)era*: *erosi → erostera*, *jan → jatera*, *ikasi → ikastera*, *ikusi → ikustera*, *bisitatu → bisitatzera*. Dies entspricht im Grunde dem deutschen „um zu + Infinitiv“.
 
 ## Mini-Dialog
 
-> — *Nora zoaz, Maialen?* — Wohin gehst du, Maialen?
+> — *Nora zoaz, Maialen?* – Wohin gehst du, Maialen?
 >
-> — *Euskaltegira noa.* — Ich gehe zum Euskaltegi.
+> — *Euskaltegira noa.* – Ich gehe zum Euskaltegi.
 >
-> — *Eta zertara?* — Und wozu?
+> — *Eta zertara?* – Und wozu?
 >
-> — *Klasera, noski! Euskara ikastera.* — Zum Unterricht, natürlich! Um Baskisch zu lernen.
+> — *Klasera, noski! Euskara ikastera.* – Zum Unterricht, natürlich! Um Baskisch zu lernen.
 >
-> — *Eta gero?* — Und danach?
+> — *Eta gero?* – Und danach?
 >
-> — *Tabernara goaz lagunekin pote bat hartzera.* — Wir gehen mit Freunden in die Bar, um etwas zu trinken.
+> — *Tabernara goaz lagunekin pote bat hartzera.* – Wir gehen mit Freunden in die Bar, um etwas zu trinken.
 
 ## Adverbien der Richtung
 
@@ -190,7 +190,7 @@ Auch die Demonstrativpronomen haben ihre NORA-Form:
 | hor | **horra** | dahin |
 | han | **hara** | dorthin |
 
-- **Hona zatoz?** — Kommst du hierher?
-- **Hara doaz.** — Sie gehen dorthin.
+- **Hona zatoz?** – Kommst du hierher?
+- **Hara doaz.** – Sie gehen dorthin.
 
 > **Wichtige Erinnerung:** Das verwirrt am Anfang viele Leute: *etxean* (zu Hause) ≠ *etxera* (nach Hause) ≠ *etxetik* (von zu Hause, Lektion 04). Alle drei ähneln sich, weil sie sich alle auf „Haus“ beziehen, aber die Information ist völlig anders. Merke dir: **NON = -an (sein)**, **NORA = -ra (gehen)**, **NONDIK = -tik (kommen, Lektion 4)**.

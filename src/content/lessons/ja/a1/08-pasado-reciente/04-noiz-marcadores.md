@@ -36,10 +36,10 @@ exercises:
   type: multiple-choice
   prompt: 「*askotan*」と「*behin*」を区別してください。それぞれどういう意味ですか？
   options:
-  - askotan = 一回; behin = しばしば
-  - askotan = 決して～ない; behin = いつも
-  - askotan = しばしば; behin = 一回
-  - 両方とも同じ意味です
+  - 'askotan = 一回; behin = しばしば'
+  - 'askotan = 決して〜ない; behin = いつも'
+  - 'askotan = しばしば; behin = 一回'
+  - '両方とも同じ意味です'
   answer: 2
   explanation: 「*Askotan*」= しばしば、何度も。「*Behin*」= 一回（通常、一回きりの行動に伴います）。
 - id: ex-04-nm-fb1

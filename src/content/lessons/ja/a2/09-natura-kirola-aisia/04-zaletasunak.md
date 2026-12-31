@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:
-  - eu: Irakurtzea gustatzen zait
-    es: 読書が好きです
-  - eu: Abestea gustatzen zaio
-    es: 彼／彼女は歌うのが好き
-  - eu: Bidaiatzea gustatzen zaigu
-    es: 私たちは旅行が好き
-  - eu: Margotzen dakit
-    es: 絵が描けます
-  - eu: Dantzatzera noa
-    es: 踊りに行く
-  - eu: Kozinatzen ari naiz
-    es: 料理しているところ
+  - eu: "Irakurtzea gustatzen zait"
+    es: "読書が好きです"
+  - eu: "Abestea gustatzen zaio"
+    es: "彼/彼女は歌うのが好き"
+  - eu: "Bidaiatzea gustatzen zaigu"
+    es: "私たちは旅行が好き"
+  - eu: "Margotzen dakit"
+    es: "絵が描けます"
+  - eu: "Dantzatzera noa"
+    es: "踊りに行く"
+  - eu: "Kozinatzen ari naiz"
+    es: "料理しているところ"
 ---
 
 何もしていない時は何をしますか？このレッスンでは**趣味**について、そして趣味について話す時に使われる文法、動詞を名詞化する **-tzea** (*irakurtzea* = 「読むこと」) について学びます。

@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-nast-mc1
   type: multiple-choice
-  prompt: "\"Tomorrow I'll go to the sports centre\" =…"
+  prompt: '"Tomorrow I''ll go to the sports center" =…'
   options:
     - "Bihar kiroldegira joan naiz"
     - "Bihar kiroldegira joango naiz"
     - "Bihar kiroldegian nago"
     - "Kiroldegira bihar dut"
   answer: 1
-  explanation: "Future tense: *joan + go = joango* + *naiz* (I). *Kiroldegira* = to the sports centre (-ra suffix for destination)."
+  explanation: 'Future tense: *joan + go = joango* + *naiz* (I). *Kiroldegira* = to the sports center (-ra suffix for destination).'
 - id: ex-nast-mc2
   type: multiple-choice
   prompt: '"On Saturday I''ll meet Maialen for coffee" =…'
@@ -51,17 +51,28 @@ exercises:
 - id: ex-nast-fc
   type: flashcards
   cards:
-    - { eu: "agenda", es: "schedule" }
-    - { eu: "Asteko agenda", es: "Weekly schedule" }
-    - { eu: "Zer egingo duzu astelehenean?", es: "What will you do on Monday?" }
-    - { eu: "Kiroldegira joango naiz", es: "I'll go to the sports centre" }
-    - { eu: "Lagunekin afaltzera joango gara", es: "We'll go out for dinner with friends" }
-    - { eu: "Asteburu honetan mendira joango gara", es: "This weekend we'll go to the mountains" }
-    - { eu: "Datorren astean lan asko izango dut", es: "Next week I'll have a lot of work" }
-    - { eu: "Ostiralean parranda egingo dugu", es: "On Friday we'll go out partying" }
-    - { eu: "Bilera dut hamarretan", es: "I have a meeting at ten" }
-    - { eu: "Libre zaude?", es: "Are you free?" }
-    - { eu: "Geratuko gara?", es: "Shall we meet?" }
+  - eu: "agenda"
+    es: "schedule"
+  - eu: "Asteko agenda"
+    es: "Weekly schedule"
+  - eu: "Zer egingo duzu astelehenean?"
+    es: "What will you do on Monday?"
+  - eu: "Kiroldegira joango naiz"
+    es: "I'll go to the sports center"
+  - eu: "Lagunekin afaltzera joango gara"
+    es: "We'll go out for dinner with friends"
+  - eu: "Asteburu honetan mendira joango gara"
+    es: "This weekend we'll go to the mountains"
+  - eu: "Datorren astean lan asko izango dut"
+    es: "Next week I'll have a lot of work"
+  - eu: "Ostiralean parranda egingo dugu"
+    es: "On Friday we'll go out partying"
+  - eu: "Bilera dut hamarretan"
+    es: "I have a meeting at ten"
+  - eu: "Libre zaude?"
+    es: "Are you free?"
+  - eu: "Geratuko gara?"
+    es: "Shall we meet?"
 - id: ex-nast-mp
   type: match-pairs
   pairs:

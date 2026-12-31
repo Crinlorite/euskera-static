@@ -40,43 +40,43 @@ exercises:
 - id: ex-a2-ad2-fc
   type: flashcards
   cards:
-  - eu: nizun
-    es: yo te lo (pasau)
-  - eu: nion
-    es: yo le lo (pasau)
-  - eu: zenidan
-    es: tu me lo (pasau)
-  - eu: zion
-    es: él/ella le lo (pasau)
-  - eu: zidan
-    es: él/ella me lo (pasau)
-  - eu: zigun
-    es: él/ella nos ne (pasau)
-  - eu: genion
-    es: nusatros le lo (pasau)
-  - eu: zioten
-    es: éls le lo (pasau)
-  - eu: ziguten
-    es: éls nos ne (pasau)
-  - eu: zizkidan
-    es: él/ella me los (pl., pasau)
-  - eu: nizkion
-    es: yo le los (pl., pasau)
+  - eu: "nizun"
+    es: "yo te lo (pasau)"
+  - eu: "nion"
+    es: "yo le lo (pasau)"
+  - eu: "zenidan"
+    es: "tu me lo (pasau)"
+  - eu: "zion"
+    es: "él/ella le lo (pasau)"
+  - eu: "zidan"
+    es: "él/ella me lo (pasau)"
+  - eu: "zigun"
+    es: "él/ella nos lo (pasau)"
+  - eu: "genion"
+    es: "nusatros le lo (pasau)"
+  - eu: "zioten"
+    es: "éls le lo (pasau)"
+  - eu: "ziguten"
+    es: "éls nos lo (pasau)"
+  - eu: "zizkidan"
+    es: "él/ella me los (pl., pasau)"
+  - eu: "nizkion"
+    es: "yo le los (pl., pasau)"
 - id: ex-a2-ad2-mp
   type: match-pairs
   pairs:
-  - eu: eman zidan
-    es: me dio
-  - eu: eman nizun
-    es: te dié
-  - eu: eman zion
-    es: le dio
-  - eu: eman nion
-    es: le di
-  - eu: eman ziguten
-    es: nos dioron
-  - eu: eman nizkion
-    es: le dié (os)
+  - eu: "eman zidan"
+    es: "me dio"
+  - eu: "eman nizun"
+    es: "te dié"
+  - eu: "eman zion"
+    es: "le dio"
+  - eu: "eman nion"
+    es: "le dié"
+  - eu: "eman ziguten"
+    es: "nos dioron"
+  - eu: "eman nizkion"
+    es: "le dié (los)"
 ---
 
 O pasau NOR-NORI-NORK sigue a mesma lochica que o present, pero con marcas de **pasau** (as terminacions en -**n** y a inicial cambea).

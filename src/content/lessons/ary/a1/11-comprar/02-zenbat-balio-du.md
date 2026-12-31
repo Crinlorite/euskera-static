@@ -21,7 +21,7 @@ exercises:
   - 'Non dago denda?'
   - 'Zenbat urte ditu?'
   answer: 1
-  explanation: '"Zenbat balio du?" حرفياً معناها "شحال كتسوا؟". وكيستعملو حتى "Zenbat da?" اللي هي عامية كثر.'
+  explanation: '"Zenbat balio du?" حرفيا معناها "شحال كتسوا؟". وكيستعملو حتى "Zenbat da?" اللي هي عامية كثر.'
 - id: ex-prec-mc2
   type: multiple-choice
   prompt: '"Kiloa zortzi eurotan dago" معناها…'
@@ -31,7 +31,7 @@ exercises:
   - كيوزن تمنية كيلو
   - عندي تمنية أورو
   answer: 0
-  explanation: '"X eurotan dago" — "راه ب X أورو" (الثمن اللي خدام دابا فالحانوت).'
+  explanation: '"X eurotan dago" — "راه بـ X أورو" (الثمن اللي خدام دابا فالحانوت).'
 - id: ex-prec-fb1
   type: fill-in-blank
   prompt: '"شحال؟" (ملي كتخلص) بالباسكية = ___ da?'
@@ -41,38 +41,38 @@ exercises:
   explanation: '*Zenbat da?* هي الطريقة القصيرة اللي كتتقال بزاف باش تقول "شحال؟" فالآخر ديال الشرا.'
 - id: ex-prec-fb2
   type: fill-in-blank
-  prompt: "\"الكيلو ب 5 أورو\" = Kiloa bost ___ dago."
+  prompt: '"الكيلو بـ 5 أورو" = Kiloa bost ___ dago.'
   answers: ["eurotan", "euroan"]
-  explanation: "باش تقول الثمن \"ب X أورو\" كنستعملو الحالة NON (inesiboa): *eurotan* ولا *euroan*. بجوج صحاح."
+  explanation: 'باش تقول الثمن "بـ X أورو" كنستعملو الحالة NON (inesiboa): *eurotan* ولا *euroan*. بجوج صحاح.'
 - id: ex-prec-fc
   type: flashcards
   cards:
-  - eu: Zenbat balio du?
-    es: شحال كتسوا؟
-  - eu: Zenbat da?
-    es: شحال؟ (ملي كتخلص)
-  - eu: Zenbatean dago kiloa?
-    es: بشحال الكيلو؟
-  - eu: Kiloa hamar eurotan dago
-    es: الكيلو ب 10 أورو
-  - eu: 'Hiru euro balio du'
-    es: 'كتسوا 3 أورو'
-  - eu: garestia
-    es: غالي
-  - eu: merkea
-    es: رخيص
-  - eu: Garestia da
-    es: هادا غالي
-  - eu: Merkea da
-    es: هادا رخيص
-  - eu: txartela
-    es: لاكارط
-  - eu: Txartelaz ordain dezaket?
-    es: نقدر نخلص بلاكارط؟
-  - eu: dirua
-    es: الفلوس
-  - eu: kanbioa
-    es: الصرف (الباقي)
+  - eu: "Zenbat balio du?"
+    es: "شحال كتسوا؟"
+  - eu: "Zenbat da?"
+    es: "شحال؟ (ملي كتخلص)"
+  - eu: "Zenbatean dago kiloa?"
+    es: "بشحال الكيلو؟"
+  - eu: "Kiloa hamar eurotan dago"
+    es: "الكيلو بـ 10 أورو"
+  - eu: "Hiru euro balio du"
+    es: "كتسوا 3 أورو"
+  - eu: "garestia"
+    es: "غالي"
+  - eu: "merkea"
+    es: "رخيص"
+  - eu: "Garestia da"
+    es: "هادا غالي"
+  - eu: "Merkea da"
+    es: "هادا رخيص"
+  - eu: "txartela"
+    es: "لاكارط"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "نقدر نخلص بلاكارط؟"
+  - eu: "dirua"
+    es: "الفلوس"
+  - eu: "kanbioa"
+    es: "الصرف (الباقي)"
 - id: ex-prec-mp
   type: match-pairs
   pairs:

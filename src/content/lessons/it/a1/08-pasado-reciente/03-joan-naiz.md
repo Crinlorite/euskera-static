@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (venire) è intransitivo: usa *izan*. "Lei" → *da*. Senza -k nel soggetto. Risultato: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Mi sono svegliato/a tardi = Berandu esnatu ___.
+  prompt: 'Mi sono svegliato/a tardi (oggi) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '"Esnatu" (svegliarsi) è intransitivo: usa izan; "io" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Sono andati/e al cinema = Zinera joan ___.
+  prompt: 'Sono andati/e al cinema (oggi) = Zinera joan ___.'
   answers:
   - dira
   explanation: '"Joan" usa izan; "loro" → *dira*. Risultato: *haiek zinera joan dira*.'

@@ -5,7 +5,7 @@ code: 05-erosketak-eta-itzulketak
 unit: 08-eguneroko-gestioak
 level: a2
 order: 5
-title: Erosketak eta itzulketak — cambeos y tornas
+title: 'Erosketak eta itzulketak — cambios y tornas'
 estimatedMinutes: 13
 covers:
 - a2-shopping-returns
@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Handiegia da" significa que a prenda ye…'
   options:
-  - Masiau cara
-  - Masiau gran
-  - Muit polita
-  - Masiau chicota
+  - 'Masiau cara'
+  - 'Masiau gran'
+  - 'Muito polita'
+  - 'Masiau chicota'
   answer: 1
   explanation: 'O *-egi* d''a unidat 04 (gehiegi/gutxiegi) aplicau a la talla: handi**egi**a = masiau gran; txiki**egi**a = masiau chicota.'
 - id: ex-a2-ge5-mc2
@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Me puedo prebar istos pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = prebar(se). Con ahalera: proba **ditzaket** u, con a radiz, **proba ditzaket** (plural: as prendas \"praka\" van en plural, como en aragonés)."
+  explanation: '*Probatu* = prebar(se). Con ahalera: **proba ditzaket** (plural: as prendas "praka" van en plural, como en aragonés).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Me queda chicot; quiero cambear-lo = txiki geratzen zait; ___ nahi dut.

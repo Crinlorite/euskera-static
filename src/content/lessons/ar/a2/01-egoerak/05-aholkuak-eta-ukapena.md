@@ -34,7 +34,7 @@ exercises:
   explanation: '*Hobe duzu + -tzea* = "من الأفضل أن (أنت)..." — صيغة أساسية لتقديم النصائح.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
-  prompt: لا تأكل كثيراً = ___ jan hainbeste.
+  prompt: 'لا تأكل كثيرًا = ___ jan hainbeste.'
   answers:
   - ez
   - ez ezazu
@@ -54,41 +54,41 @@ exercises:
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
-  - eu: ez erre
-    es: لا تدخن
-  - eu: ez edan alkoholik
-    es: لا تشرب الكحول
-  - eu: ez gehiegi jan
-    es: لا تأكل كثيراً
-  - eu: ez geratu ohean
-    es: لا تبقَ في السرير
-  - eu: ez hartu hotzik
-    es: لا تصب بالبرد
-  - eu: hobe duzu...
-    es: من الأفضل أن...
-  - eu: komeni zaizu
-    es: من مصلحتك
-  - eu: aholkua ematea
-    es: إعطاء نصيحة
-  - eu: garrantzitsua da
-    es: من المهم
-  - eu: saiatu
-    es: أن تحاول
+  - eu: "ez erre"
+    es: "لا تدخن"
+  - eu: "ez edan alkoholik"
+    es: "لا تشرب الكحول"
+  - eu: "ez gehiegi jan"
+    es: "لا تأكل أكثر من اللازم"
+  - eu: "ez geratu ohean"
+    es: "لا تبقَ في السرير"
+  - eu: "ez hartu hotzik"
+    es: "لا تصب بالبرد"
+  - eu: "hobe duzu..."
+    es: "من الأفضل أن..."
+  - eu: "komeni zaizu"
+    es: "من مصلحتك"
+  - eu: "aholkua ematea"
+    es: "إعطاء نصيحة"
+  - eu: "garrantzitsua da"
+    es: "من المهم"
+  - eu: "saiatu"
+    es: "أن تحاول"
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:
-  - eu: Ez erre
-    es: لا تدخن
-  - eu: Ez edan asko
-    es: لا تشرب كثيراً
-  - eu: Hartu fruta
-    es: كُل الفاكهة
-  - eu: Egin kirola
-    es: مارس الرياضة
-  - eu: Ondo lo egin
-    es: نَم جيدًا
-  - eu: Saiatu lasai egoten
-    es: حاول أن تبقى هادئًا
+  - eu: "Ez erre"
+    es: "لا تدخن"
+  - eu: "Ez edan asko"
+    es: "لا تشرب كثيرًا"
+  - eu: "Hartu fruta"
+    es: "كُل الفاكهة"
+  - eu: "Egin kirola"
+    es: "مارس الرياضة"
+  - eu: "Ondo lo egin"
+    es: "نَم جيدًا"
+  - eu: "Saiatu lasai egoten"
+    es: "حاول أن تبقى هادئًا"
 ---
 
 يدمج هذا الدرس المواضيع الثلاثة للوحدة: نقدم **النصائح** والمحظورات والتوصيات من أجل حياة صحية. سوف تتعلم **صيغة الأمر المنفي** ومجموعة من صيغ المستوى A2 المفيدة جدًا لإبداء الرأي حول ما ينبغي فعله.
@@ -103,7 +103,7 @@ exercises:
 |---|---|
 | لا تدخن | *Ez erre* |
 | لا تشرب الكحول | *Ez edan alkoholik* |
-| لا تأكل كثيرًا | *Ez gehiegi jan* / *Ez jan gehiegi* |
+| لا تأكل أكثر من اللازم | *Ez gehiegi jan* / *Ez jan gehiegi* |
 | لا تتحرك | *Ez mugitu* |
 | لا تصرخ | *Ez oihu egin* |
 | لا تخف | *Ez izan beldurrik* |

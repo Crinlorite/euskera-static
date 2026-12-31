@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-03-mp
   type: match-pairs
   pairs:
-  - eu: garbitu
-    es: llimpiar
-  - eu: prestatu
-    es: preparar
-  - eu: jaso
-    es: recoyer
-  - eu: lisatu
-    es: planchar
-  - eu: erosketak egin
-    es: facer la compra
-  - eu: zaborra atera
-    es: sacar la basoria
+  - eu: "garbitu"
+    es: "llimpiar"
+  - eu: "prestatu"
+    es: "preparar"
+  - eu: "jaso"
+    es: "recoyer"
+  - eu: "lisatu"
+    es: "planchar"
+  - eu: "erosketak egin"
+    es: "facer la compra"
+  - eu: "zaborra atera"
+    es: "sacar la basura"
 - id: ex-09-03-mc1
   type: multiple-choice
   prompt: "¿Cómo se diz «fregar los platos»?"
@@ -56,24 +56,42 @@ exercises:
 - id: ex-09-03-fc
   type: flashcards
   cards:
-    - { eu: "etxeko lanak", es: "les xeres doméstiques" }
-    - { eu: "garbitu", es: "llimpiar" }
-    - { eu: "prestatu", es: "preparar" }
-    - { eu: "jaso", es: "recoyer" }
-    - { eu: "lisatu", es: "planchar" }
-    - { eu: "ohea jantzi", es: "facer la cama" }
-    - { eu: "ontziak garbitu", es: "fregar los platos" }
-    - { eu: "harrikoa egin", es: "fregar (espresión)" }
-    - { eu: "arropa lisatu", es: "planchar la ropa" }
-    - { eu: "arropa zabaldu", es: "tender la ropa" }
-    - { eu: "zaborra atera", es: "sacar la basoria" }
-    - { eu: "erosketak egin", es: "facer la compra" }
-    - { eu: "xurgagailua pasatu", es: "pasar l'aspiradora" }
-    - { eu: "bazkaria prestatu", es: "preparar la comida" }
-    - { eu: "txakurra paseatu", es: "pasiar al perru" }
-    - { eu: "Nork egiten du?", es: "¿Quién lo fai?" }
-    - { eu: "egunero", es: "tolos díes" }
-    - { eu: "astean behin", es: "una vez per selmana" }
+  - eu: "etxeko lanak"
+    es: "les xeres doméstiques"
+  - eu: "garbitu"
+    es: "llimpiar"
+  - eu: "prestatu"
+    es: "preparar"
+  - eu: "jaso"
+    es: "recoyer"
+  - eu: "lisatu"
+    es: "planchar"
+  - eu: "ohea jantzi"
+    es: "facer la cama"
+  - eu: "ontziak garbitu"
+    es: "fregar los platos"
+  - eu: "harrikoa egin"
+    es: "fregar (espresión)"
+  - eu: "arropa lisatu"
+    es: "planchar la ropa"
+  - eu: "arropa zabaldu"
+    es: "tender la ropa"
+  - eu: "zaborra atera"
+    es: "sacar la basura"
+  - eu: "erosketak egin"
+    es: "facer la compra"
+  - eu: "xurgagailua pasatu"
+    es: "pasar l'aspiradora"
+  - eu: "bazkaria prestatu"
+    es: "preparar la comida"
+  - eu: "txakurra paseatu"
+    es: "pasiar al perru"
+  - eu: "Nork egiten du?"
+    es: "¿Quién lo fai?"
+  - eu: "egunero"
+    es: "tolos díes"
+  - eu: "astean behin"
+    es: "una vez per selmana"
 ---
 
 Nesta lleición deprendes los verbos básicos pa falar de les **etxeko lanak** (xeres de casa). N'eusquera, los verbos suelen dase en forma de **participiu** (`-tu`, `-i`, `-n`, `-o`…), que ye la forma «de diccionariu»: *garbitu*, *prestatu*, *jaso*…

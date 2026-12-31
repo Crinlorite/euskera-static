@@ -95,7 +95,7 @@ Această lecție completează comparațiile cu încă două elemente:
 
 Plus câțiva modificatori utili pentru a nuanța (*pixka bat, askoz, dezente*).
 
-## Sufixul -**egi** — "prea"
+## Sufixul -**egi** — „prea”
 
 Pentru a spune că ceva este **excesiv**, adaugi **-egi** la adjectiv (*handiegi da* = *handiegia da*; *beroegi dago*):
 
@@ -134,7 +134,7 @@ Ca adverbe independente:
 
 ## Comparativul progresiv: *gero eta + -ago*
 
-Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bască folosește o formulă foarte expresivă:
+Pentru „**din ce în ce mai X**” sau „**din ce în ce mai puțin X**”, limba bască folosește o formulă foarte expresivă:
 
 > **gero eta + adjectiv/adverb-ago(a)**
 
@@ -155,9 +155,9 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 >
 > *Gazteek gero eta gutxiago hitz egiten dute euskaraz.* — Tinerii vorbesc din ce în ce mai puțin în bască.
 
-> **Truc mnemonic:** *gero eta* înseamnă literal "apoi și" — ideea este "apoi, și apoi, și apoi mai mult...". Este modul basc de a exprima progresia.
+> **Truc mnemonic:** *gero eta* înseamnă literal „apoi și” — ideea este „apoi, și apoi, și apoi mai mult...”. Este modul basc de a exprima progresia.
 
-## *Hain* — "atât de" (cu sau fără negație)
+## *Hain* — „atât de” (cu sau fără negație)
 
 | Română | Bască |
 |---|---|
@@ -165,7 +165,7 @@ Pentru "**din ce în ce mai X**" sau "**din ce în ce mai puțin X**", limba bas
 | Nu este atât de scump | *Ez da **hain** garestia* |
 | Este atât de frumos! | *Hain polita da!* |
 
-> Pentru "nu este atât de... ca..." se folosește *bezain* (lecția anterioară):
+> Pentru „nu este atât de... ca...” se folosește *bezain* (lecția anterioară):
 >
 > *Ez da zuk uste duzun bezain ona.* — Nu este atât de bun pe cât crezi tu.
 

@@ -23,7 +23,7 @@ exercises:
     - "Hark ... egiten du → hau ... naiz → bera ... zara"
     - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: "Primero presentes (Hau X da), depués añades datos (Bera Y da), y por último cuentes qué fai (Berak Z egiten du)."
+  explanation: 'Primero presentes (Hau X da), dempués añades datos (Bera Y da), y por último cuntes qué fai (Berak Z egiten du).'
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" quier dicir…'
@@ -42,55 +42,55 @@ exercises:
 - id: ex-10-05-mp
   type: match-pairs
   pairs:
-  - eu: jatorra
-    es: simpáticu/a (cercanu)
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: alegre
-  - eu: lasaia
-    es: tranquilu/a
-  - eu: berritsua
-    es: charlatán/ana
-  - eu: zaratatsua
-    es: ruidosu/osa
+  - eu: "jatorra"
+    es: "simpáticu/a (cercanu)"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "allegre"
+  - eu: "lasaia"
+    es: "tranquilu/a"
+  - eu: "berritsua"
+    es: "charlatán/ana"
+  - eu: "zaratatsua"
+    es: "ruidosu/osa"
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: el mio vecín / la mio vecina
-  - eu: nire bizilagunak
-    es: los mios vecinos
-  - eu: nire ondoko bizilaguna
-    es: el mio vecín / la mio vecina de la vera
-  - eu: lehenengo solairukoa
-    es: del primer pisu
-  - eu: bigarren solairukoa
-    es: del segundu pisu
-  - eu: jatorra
-    es: simpáticu/a
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: allegre
-  - eu: lasaia
-    es: tranquilu/a
-  - eu: berritsua
-    es: charlatán/ana
-  - eu: zaratatsua
-    es: ruidosu/a
-  - eu: jubilatua
-    es: xubiláu/ada
-  - eu: gaztea
-    es: xoven
-  - eu: zaharra
-    es: mayor
-  - eu: Asko hitz egiten du
-    es: Fala muncho
-  - eu: Ez dut askotan ikusten
-    es: Nun la veo a menudo
-  - eu: Beti pozik dago
-    es: Siempre ta contentu/a
+  - eu: "nire bizilaguna"
+    es: "el mio vecín / la mio vecina"
+  - eu: "nire bizilagunak"
+    es: "los mios vecinos"
+  - eu: "nire ondoko bizilaguna"
+    es: "el mio vecín / la mio vecina de la vera"
+  - eu: "lehenengo solairukoa"
+    es: "del primer pisu"
+  - eu: "bigarren solairukoa"
+    es: "del segundu pisu"
+  - eu: "jatorra"
+    es: "simpáticu/a"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "allegre"
+  - eu: "lasaia"
+    es: "tranquilu/a"
+  - eu: "berritsua"
+    es: "charlatán/ana"
+  - eu: "zaratatsua"
+    es: "ruidosu/a"
+  - eu: "jubilatua"
+    es: "xubiláu/ada"
+  - eu: "gaztea"
+    es: "xoven"
+  - eu: "zaharra"
+    es: "mayor"
+  - eu: "Asko hitz egiten du"
+    es: "Fala muncho"
+  - eu: "Ez dut askotan ikusten"
+    es: "Nun la veo de cutiu"
+  - eu: "Beti pozik dago"
+    es: "Siempre ta contentu/a"
 ---
 
 Esta lleición integra tolo del tema 10. Equí prautiques daqué concreto y útil: **describir a tres vecinos tuyos** con frases simples pero conectaes. Ye la prueba de fueu d'A1 — y ye exautamente lo que se trabaya nes primeres presentaciones d'aula.

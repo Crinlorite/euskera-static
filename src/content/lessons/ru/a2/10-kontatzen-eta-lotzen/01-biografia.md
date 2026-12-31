@@ -19,7 +19,7 @@ exercises:
     - "Я переехал(а) в Виторию в 1990 году"
     - "Я работал(а) в Витории до 1990 года"
   answer: 1
-  explanation: "*Jaio* = родиться: jaio nintzen = я родился/родилась. С годом в инессиве: 1990**ean** (в 1990 году; *hamar* оканчивается на согласную: сравните с 1982**an**)."
+  explanation: '*Jaio* = родиться: jaio nintzen = я родился/родилась. С годом в местном падеже: 1990**ean** (в 1990 году; *hamar* оканчивается на согласную: сравните с 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: Каков естественный ПОРЯДОК в биографии?
@@ -38,7 +38,7 @@ exercises:
   explanation: 'Они (двое), NOR во множественном числе прошедшего времени: **ziren**. *Ezkondu* = жениться / выходить замуж.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Он/она изучал(а) медицину в Бильбао = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Он/она изучал(а) медицину в Бильбао (много лет назад) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (мн.ч.) + он/она в прошедшем времени → NOR-NORK во множественном числе: egin **zituen**.'
@@ -90,7 +90,7 @@ exercises:
     es: Вышел/вышла на пенсию в 2020 году
 ---
 
-Последний раздел уровня — время **подводить итоги**. Начнём с главной проверки вашего прошедшего времени: **рассказать о целой жизни**, своей или чьей-то ещё. Это классическое упражнение для экзамена уровня А2 и, к тому же, лучший способ узнать человека.
+Последний раздел уровня — время **подводить итоги**. Начнём с главной проверки вашего прошедшего времени: **рассказать о целой жизни**, своей или чьей-то ещё. Это классическое упражнение для экзамена уровня A2 и, к тому же, лучший способ узнать человека.
 
 ## Вехи жизни
 
@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Обратите внимание на полный набор: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK и NORI), *zeuden / zegoen* (описания)... **Всё прошедшее время уровня А2 в одном абзаце.**
+Обратите внимание на полный набор: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK и NORI), *zeuden / zegoen* (описания)... **Всё прошедшее время уровня A2 в одном абзаце.**
 
 ## Ваша очередь: структура
 

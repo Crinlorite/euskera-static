@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na2-mp
   type: match-pairs
   pairs:
-  - eu: txakurra
-    es: lladra i passeja
-  - eu: katua
-    es: dorm 16 hores
-  - eu: behia
-    es: dona llet
-  - eu: ardia
-    es: dona llana i formatge
-  - eu: txoria
-    es: canta a trenc d'alba
-  - eu: basurdea
-    es: destrossa la dacsa
+  - eu: "txakurra"
+    es: "lladra i passeja"
+  - eu: "katua"
+    es: "dorm 16 hores"
+  - eu: "behia"
+    es: "dona llet"
+  - eu: "ardia"
+    es: "dona llana i formatge"
+  - eu: "txoria"
+    es: "canta a trenc d'alba"
+  - eu: "basurdea"
+    es: "destrossa el blat de moro"
 ---
 
 Del paisatge als seus habitants: **els animals** — els de casa, els del mas i els del bosc. Vocabulari agraït, ple de paraules compostes que expliquen històries (*basurdea* = "porc del bosc").

@@ -12,17 +12,17 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: "\"Aberatsa banaiz, etxe bat erosiko dut\": 这里 \"banaiz\" 的意思是…"
+  prompt: '"Aberatsa banaiz, etxe bat erosiko dut": 这里 "banaiz" 的意思是……'
   options:
     - "我在"
     - "我是"
     - "如果我是"
     - "我不是"
   answer: 2
-  explanation: "在适当的上下文中，加在动词前的 *Ba-* 表示条件：*banaiz* = “如果我是 / 如果我在”。*ba-* 的另一个用法（加强肯定语气，“是的，我是”）出现在其他上下文中。"
+  explanation: '在适当的上下文中，加在动词前的 *Ba-* 表示条件：*banaiz* = “如果我是”。*ba-* 的另一个用法（加强肯定语气，“是的，我是”）出现在其他上下文中。'
 - id: ex-a2-ad5-mc2
   type: multiple-choice
-  prompt: '"Diru asko banu, etxe bat erosiko nuke" 的意思是…'
+  prompt: '"Diru asko banu, etxe bat erosiko nuke" 的意思是……'
   options:
   - 我有很多钱，我买一座房子
   - 我将有很多钱，我将买一座房子
@@ -40,32 +40,32 @@ exercises:
 - id: ex-a2-ad5-fc
   type: flashcards
   cards:
-  - eu: banaiz
-    es: 如果我是/我在 (我)
-  - eu: bazara
-    es: 如果你是/你在 (你)
-  - eu: bada
-    es: 如果是/在
-  - eu: badut
-    es: 如果我有它
-  - eu: baduzu
-    es: 如果你有它
-  - eu: badu
-    es: 如果他有它
-  - eu: banintz
-    es: 如果我是（假设）
-  - eu: banu
-    es: 如果我有它（假设）
-  - eu: balitz
-    es: 如果是（假设）
-  - eu: izango nintzateke
-    es: 我会是 (我)
-  - eu: erosiko nuke
-    es: 我会买 (我)
-  - eu: joango ginateke
-    es: 我们会去
-  - eu: lukete
-    es: 他们会有
+  - eu: "banaiz"
+    es: "如果我是 (我)"
+  - eu: "bazara"
+    es: "如果你是 (你)"
+  - eu: "bada"
+    es: "如果是"
+  - eu: "badut"
+    es: "如果我有它"
+  - eu: "baduzu"
+    es: "如果你有它"
+  - eu: "badu"
+    es: "如果他有它"
+  - eu: "banintz"
+    es: "如果我是/我在（假设）"
+  - eu: "banu"
+    es: "如果我有它（假设）"
+  - eu: "balitz"
+    es: "如果是/在（假设）"
+  - eu: "izango nintzateke"
+    es: "我会是 (我)"
+  - eu: "erosiko nuke"
+    es: "我会买 (我)"
+  - eu: "joango ginateke"
+    es: "我们会去"
+  - eu: "lukete"
+    es: "他们会有"
 - id: ex-a2-ad5-mp
   type: match-pairs
   pairs:

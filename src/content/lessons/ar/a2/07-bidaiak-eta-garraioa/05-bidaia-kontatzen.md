@@ -16,10 +16,10 @@ exercises:
   options:
   - 'المستقبل'
   - 'المضارع الاعتيادي'
-  - 'الماضي البسيط'
+  - 'الماضي التام'
   - 'الأمر'
   answer: 2
-  explanation: '*Joan ginen* (ذهبنا) + *ikusi genuen* (رأينا): الماضي البسيط — الزمن المستخدم لسرد أحداث الرحلات. *Iaz* = العام الماضي.'
+  explanation: '*Joan ginen* (ذهبنا) + *ikusi genuen* (رأينا): الماضي التام — الزمن المستخدم لسرد أحداث الرحلات. *Iaz* = العام الماضي.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: أي جملة تعبر عما حدث أثناء الرحلة الجوية؟
@@ -32,48 +32,48 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = نمت في الطائرة (ماضٍ). الجمل الأخرى: مستقبل، عادة، ورأي في المضارع.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: فاتنا قطار العودة = itzulerako trena galdu ___.
+  prompt: 'فاتنا قطار العودة (أمس) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'صيغة NOR-NORK في الماضي، ضمير "نحن": **genuen**. الحكاية الكلاسيكية في كل رحلة تستحق الذكر.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: قضينا وقتاً ممتعاً جداً = oso ondo pasatu ___.
+  prompt: 'قضينا وقتًا ممتعًا جدًا (أمس) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = قضاء وقت ممتع. في الماضي، ضمير "نحن": oso ondo pasatu **genuen**. الجملة التي تلخص كل رحلة جيدة.'
 - id: ex-a2-bi5-fc
   type: flashcards
   cards:
-  - eu: bidaia
-    es: الرحلة
-  - eu: oporrak
-    es: العطلة
-  - eu: iaz
-    es: العام الماضي
-  - eu: itzulera
-    es: العودة / الرجوع
-  - eu: oso ondo pasatu genuen
-    es: قضينا وقتاً ممتعاً جداً
-  - eu: argazkiak atera genituen
-    es: التقطنا صوراً
-  - eu: toki askotara joan ginen
-    es: ذهبنا إلى أماكن كثيرة
-  - eu: jende jatorra ezagutu genuen
-    es: تعرفنا على أناس لطفاء
-  - eu: galdu egin ginen
-    es: ضللنا الطريق
-  - eu: merezi izan zuen
-    es: كان الأمر يستحق العناء
-  - eu: oroigarria
-    es: التذكار (souvenir)
-  - eu: paisaia ikusgarria
-    es: منظر طبيعي خلاب
-  - eu: bertako janaria
-    es: الطعام المحلي
-  - eu: hurrengoan
-    es: المرة القادمة
+  - eu: "bidaia"
+    es: "الرحلة"
+  - eu: "oporrak"
+    es: "العطلة"
+  - eu: "iaz"
+    es: "العام الماضي"
+  - eu: "itzulera"
+    es: "العودة / الرجوع"
+  - eu: "oso ondo pasatu genuen"
+    es: "قضينا وقتًا ممتعًا جدًا"
+  - eu: "argazkiak atera genituen"
+    es: "التقطنا صورًا"
+  - eu: "toki askotara joan ginen"
+    es: "ذهبنا إلى أماكن كثيرة"
+  - eu: "jende jatorra ezagutu genuen"
+    es: "تعرفنا على أناس لطفاء"
+  - eu: "galdu egin ginen"
+    es: "ضللنا الطريق"
+  - eu: "merezi izan zuen"
+    es: "كان الأمر يستحق العناء"
+  - eu: "oroigarria"
+    es: "التذكار (souvenir)"
+  - eu: "paisaia ikusgarria"
+    es: "منظر طبيعي خلاب"
+  - eu: "bertako janaria"
+    es: "الطعام المحلي"
+  - eu: "hurrengoan"
+    es: "المرة القادمة"
 - id: ex-a2-bi5-mp
   type: match-pairs
   pairs:

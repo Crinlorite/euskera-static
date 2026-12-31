@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-03-em-mc1
   type: multiple-choice
-  prompt: '"Goizean" oznacza…'
+  prompt: '„Goizean” oznacza…'
   options:
   - w nocy
   - rano
   - w południe
   - teraz, w tej chwili
   answer: 1
-  explanation: '"Goiz" = ranek; z miejscownikiem "-ean": "rano".'
+  explanation: '„Goiz” = ranek; z miejscownikiem „-ean”: „rano”.'
 - id: ex-03-em-mc2
   type: multiple-choice
   prompt: "Chcesz powiedzieć „ósma rano”. Jak to powiesz?"
@@ -31,7 +31,7 @@ exercises:
     - "goiz zortziak"
     - "zortzi goizeko"
   answer: 1
-  explanation: "Aby określić, czy chodzi o rano/po południu, stawia się porę dnia z przyrostkiem \"-(e)ko\" przed godziną: *goizeko zortziak* (ósma rano)."
+  explanation: 'Aby określić, czy chodzi o rano/po południu, stawia się porę dnia z przyrostkiem „-(e)ko” przed godziną: *goizeko zortziak* (ósma rano).'
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: Po południu = ___ (uzupełnij całe słowo).
@@ -42,7 +42,7 @@ exercises:
   - arratsaldeetan
   - arrastian
   - arrastirian
-  explanation: '"Arratsalde" = popołudnie; z miejscownikiem "-(e)an": *arratsaldean* (po południu).'
+  explanation: '„Arratsalde” = popołudnie; z miejscownikiem „-(e)an”: *arratsaldean* (po południu).'
 - id: ex-03-em-fb2
   type: fill-in-blank
   prompt: W nocy = ___ (uzupełnij całe słowo).
@@ -53,7 +53,7 @@ exercises:
   - gauaz
   - gauetan
   - arratsean
-  explanation: '"Gau" = noc; z miejscownikiem "-ean": *gauean*.'
+  explanation: '„Gau” = noc; z miejscownikiem „-ean”: *gauean*.'
 - id: ex-03-em-mp
   type: match-pairs
   pairs:

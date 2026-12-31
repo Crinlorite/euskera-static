@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: "\"1990ean jaio nintzen Gasteizen\" كتعني…"
   options:
-    - "ف 1990 كنت ساكن ف Vitoria"
-    - "تزاديت ف 1990 ف Vitoria"
-    - "رحلت ل Vitoria ف 1990"
-    - "خدمت ف Vitoria حتى ل 1990"
+  - 'فـ 1990 كنت ساكن فـ Vitoria'
+  - 'تزاديت فـ 1990 فـ Vitoria'
+  - 'رحلت لـ Vitoria فـ 1990'
+  - 'خدمت فـ Vitoria حتى لـ 1990'
   answer: 1
-  explanation: "*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان — الحالة NON (inesiboa): 1990**ean** (ف 1990؛ *hamar* كيسالي بحرف ساكن: قارن مع 1982**an**)."
+  explanation: '*Jaio* = تزاد: jaio nintzen = تزاديت. والعام فيه لاحقة المكان/الزمان — الحالة NON (inesiboa): 1990**ean** (فـ 1990؛ *hamar* كيسالي بحرف ساكن: قارن مع 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: شنو هو الترتيب الطبيعي ديال شي سيرة حياة؟
@@ -29,65 +29,65 @@ exercises:
   - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
   - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
-  explanation: تزاد → كبر → قرا → بدا يخدم. الأجوبة لخرين فيهم اللي كيحيا من الموت ولا كيخدم قبل ما يتزاد 😄.
+  explanation: 'تزاد → كبر → قرا → بدا يخدم. الأجوبة الأخرين فيهم اللي كيحيا من الموت ولا كيخدم قبل ما يتزاد 😄.'
 - id: ex-a2-ko1-fb1
   type: fill-in-blank
-  prompt: تزوجو ف 2015 = 2015ean ezkondu ___.
+  prompt: 'تزوجو فـ 2015 = 2015ean ezkondu ___.'
   answers:
   - ziren
-  explanation: 'هوما بجوج، NOR ف الجمع ف الماضي: **ziren**. *Ezkondu* = تزوج.'
+  explanation: 'هوما بجوج، NOR فالجمع فالماضي: **ziren**. *Ezkondu* = تزوج.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: قرا الطب ف Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'قرا الطب فـ Bilbao (هادي سنين) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
-  explanation: 'Ikasketak (جمع) + هو/هي ف الماضي → NOR-NORK ف الجمع: egin **zituen**.'
+  explanation: 'Ikasketak (جمع) + هو/هي فالماضي → NOR-NORK فالجمع: egin **zituen**.'
 - id: ex-a2-ko1-fc
   type: flashcards
   cards:
-  - eu: jaio
-    es: تزاد
-  - eu: hazi
-    es: كبر
-  - eu: ikasketak egin
-    es: قرا (دار الدراسة)
-  - eu: lanean hasi
-    es: بدا يخدم
-  - eu: ezkondu
-    es: تزوج
-  - eu: seme-alabak izan
-    es: جاب ولاد
-  - eu: bizi izan
-    es: عاش (شي مرحلة)
-  - eu: erretiroa hartu
-    es: تقاعد
-  - eu: hil
-    es: مات
-  - eu: gaztaroa
-    es: الشباب
-  - eu: ezaguna egin zen
-    es: ولا معروف/معروفة
-  - eu: sari bat irabazi zuen
-    es: ربح جايزة
-  - eu: garai hartan
-    es: ف داك الوقت
-  - eu: urte askoan
-    es: بزاف ديال السنين
+  - eu: "jaio"
+    es: "تزاد"
+  - eu: "hazi"
+    es: "كبر"
+  - eu: "ikasketak egin"
+    es: "قرا (دار الدراسة)"
+  - eu: "lanean hasi"
+    es: "بدا يخدم"
+  - eu: "ezkondu"
+    es: "تزوج"
+  - eu: "seme-alabak izan"
+    es: "جاب ولاد"
+  - eu: "bizi izan"
+    es: "عاش (شي مرحلة)"
+  - eu: "erretiroa hartu"
+    es: "تقاعد"
+  - eu: "hil"
+    es: "مات"
+  - eu: "gaztaroa"
+    es: "الشباب"
+  - eu: "ezaguna egin zen"
+    es: "ولا معروف/معروفة"
+  - eu: "sari bat irabazi zuen"
+    es: "ربح جايزة"
+  - eu: "garai hartan"
+    es: "فداك الوقت"
+  - eu: "urte askoan"
+    es: "بزاف ديال السنين"
 - id: ex-a2-ko1-mp
   type: match-pairs
   pairs:
-  - eu: 1957an jaio zen
-    es: تزاد ف 1957
-  - eu: Parisen hazi zen
-    es: كبر ف باريس
-  - eu: Kimika ikasi zuen
-    es: قرا الكيمياء
-  - eu: 1984an ezkondu ziren
-    es: تزوجو ف 1984
-  - eu: Hiru seme-alaba izan zituzten
-    es: جابو تلاتة ديال الدراري
-  - eu: 2020an erretiroa hartu zuen
-    es: تقاعد ف 2020
+  - eu: "1957an jaio zen"
+    es: "تزاد فـ 1957"
+  - eu: "Parisen hazi zen"
+    es: "كبر فباريس"
+  - eu: "Kimika ikasi zuen"
+    es: "قرا الكيمياء"
+  - eu: "1984an ezkondu ziren"
+    es: "تزوجو فـ 1984"
+  - eu: "Hiru seme-alaba izan zituzten"
+    es: "جابو تلاتة ديال الدراري"
+  - eu: "2020an erretiroa hartu zuen"
+    es: "تقاعد فـ 2020"
 ---
 
 آخر وحدة فهاد المستوى — ديال **جمع الخيوط**. غادي نبداو بأكبر امتحان فالزمن الماضي: **تحكي حياة كاملة**، ديالك ولا ديال أي واحد. هادا هو التمرين الكلاسيكي ديال امتحان A2، وزيدون أحسن طريقة باش تعرف شي واحد.

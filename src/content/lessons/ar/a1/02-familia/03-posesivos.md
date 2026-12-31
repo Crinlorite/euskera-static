@@ -48,16 +48,26 @@ exercises:
 - id: ex-pos-fc
   type: flashcards
   cards:
-  - { eu: 'Nire ama', es: 'أمي' }
-  - { eu: 'Zure aita', es: 'أبوك' }
-  - { eu: 'Bere arreba', es: 'أخته (له)' }
-  - { eu: 'Gure etxea', es: 'بيتنا' }
-  - { eu: 'Zuen lagunak', es: 'أصدقاؤكم' }
-  - { eu: 'Beren autoa', es: 'سيارتهم' }
-  - { eu: 'Nire aita Mattin da', es: 'أبي هو Mattin' }
-  - { eu: 'Zure ama nongoa da?', es: 'من أين والدتك؟' }
-  - { eu: 'Bere arreba Donostiakoa da', es: 'أخته من Donostia' }
-  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'أجدادنا يعيشون في Bilbao' }
+  - eu: "Nire ama"
+    es: "أمي"
+  - eu: "Zure aita"
+    es: "أبوك"
+  - eu: "Bere arreba"
+    es: "أخته (له)"
+  - eu: "Gure etxea"
+    es: "بيتنا"
+  - eu: "Zuen lagunak"
+    es: "أصدقاؤكم"
+  - eu: "Beren autoa"
+    es: "سيارتهم"
+  - eu: "Nire aita Mattin da"
+    es: "أبي هو Mattin"
+  - eu: "Zure ama nongoa da?"
+    es: "من أين والدتك؟"
+  - eu: "Bere arreba Donostiakoa da"
+    es: "أخته من دونوستيا"
+  - eu: "Gure aitona-amonak Bilbon bizi dira"
+    es: "أجدادنا يعيشون في بلباو"
 ---
 
 تأتي صفات الملكية في اللغة الباسكية **قبل الاسم**، على عكس العربية التي تُلحق الضمير بآخر الاسم («بيتي»). لا يتغير شكلها حسب جنس الشيء المملوك (تقول *nire* دائمًا).

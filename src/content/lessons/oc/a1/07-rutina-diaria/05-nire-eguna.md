@@ -5,7 +5,7 @@ code: 05-nire-eguna
 unit: 07-rutina-diaria
 level: a1
 order: 5
-title: Eth men dia (cònta era tua rutina)
+title: 'Eth mèn dia (conda era tua rutina)'
 estimatedMinutes: 12
 covers:
 - daily-routine
@@ -24,10 +24,10 @@ exercises:
   - 'A quina ora te gites?'
   - 'A quina ora esdejoes?'
   answer: 1
-  explanation: '"Zer ordutan…?" = "a quina ora…?". Eth sufix "-tan" hè era foncion de "as (ores)".'
+  explanation: '"Zer ordutan…?" = "a quina ora…?". Eth sufixe "-tan" hè era foncion de "as (ores)".'
 - id: ex-05-ne-mc2
   type: multiple-choice
-  prompt: Cossí diries "As sèt me desvelhi"?
+  prompt: 'Com diries "As sèt me desvelhi"?'
   options:
   - Zazpiak esnatzen naiz
   - Zazpietan esnatzen naiz
@@ -37,7 +37,7 @@ exercises:
   explanation: 'Entà díder "as (ores)" s''aplique "-etan" ara ora plurau: zazpi**etan** = as sèt.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
-  prompt: As nau = ___ (emplena era paraula completa).
+  prompt: 'As nau = ___ (aumplís era paraula complèta).'
   answers:
   - bederatzietan
   - Bederatzietan
@@ -56,32 +56,32 @@ exercises:
 - id: ex-05-ne-fc
   type: flashcards
   cards:
-  - eu: Zer ordutan esnatzen zara?
-    es: A quina ora te desvelhes?
-  - eu: Zer ordutan oheratzen zara?
-    es: A quina ora te gites?
-  - eu: Zer egiten duzu goizean?
-    es: Qué hès peth maitin?
-  - eu: zazpietan
-    es: as sèt
-  - eu: zortzietan
-    es: as ueit
-  - eu: hamarretan
-    es: as dètz
-  - eu: hamabietan
-    es: as dotze
-  - eu: ordu bietan
+  - eu: "Zer ordutan esnatzen zara?"
+    es: "A quina ora te desvelhes?"
+  - eu: "Zer ordutan oheratzen zara?"
+    es: "A quina ora te gites?"
+  - eu: "Zer egiten duzu goizean?"
+    es: "Qué hès peth maitin?"
+  - eu: "zazpietan"
+    es: "as sèt"
+  - eu: "zortzietan"
+    es: "as ueit"
+  - eu: "hamarretan"
+    es: "as dètz"
+  - eu: "hamabietan"
+    es: "as dotze"
+  - eu: "ordu bietan"
     es: "as dues"
-  - eu: bost eta erdietan
-    es: as cinc e mieja
-  - eu: lanera
-    es: ath trabalh
-  - eu: euskaltegira
-    es: ath euskaltegi (escòla de basc)
-  - eu: etxera
-    es: tà casa
-  - eu: ohera
-    es: ath lieit
+  - eu: "bost eta erdietan"
+    es: "as cinc e mieja"
+  - eu: "lanera"
+    es: "ath trabalh"
+  - eu: "euskaltegira"
+    es: "ar euskaltegi (escòla de basc)"
+  - eu: "etxera"
+    es: "tà casa"
+  - eu: "ohera"
+    es: "ath lhet"
 - id: ex-05-ne-mp
   type: match-pairs
   pairs:

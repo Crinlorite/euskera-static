@@ -20,7 +20,7 @@ exercises:
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: “...点半”用“eta erdiak”（字面意思是“和半”，复数就加在这里）。在“eta erdiak”前面，数字不带“-ak”：“bost eta erdiak”。
+  explanation: '“……点半”用“eta erdiak”（字面意思是“和半”，复数就加在这里）。在“eta erdiak”前面，数字不带“-ak”：“bost eta erdiak”。'
 - id: ex-02-ee-mc2
   type: multiple-choice
   prompt: 现在是三点一刻。怎么说？
@@ -63,24 +63,24 @@ exercises:
 - id: ex-02-ee-fc
   type: flashcards
   cards:
-  - eu: eta erdiak
-    es: '...点半 (3:30 = hiru eta erdiak)'
-  - eu: eta laurden
-    es: 过一刻 (3:15 = hirurak eta laurden)
-  - eu: laurden gutxi
-    es: 差一刻 (2:45 = hirurak laurden gutxi)
-  - eu: gutxi
-    es: 差（用于钟点表达）
-  - eu: Hirurak eta laurden dira
-    es: 现在是三点一刻
-  - eu: Bederatziak laurden gutxi dira
-    es: 现在是差一刻九点
-  - eu: Hamarrak eta hamar dira
-    es: 现在是十点十分
-  - eu: Zortziak hamar gutxi dira
-    es: 现在是差十分八点
-  - eu: Sei eta erdiak dira
-    es: 现在是六点半
+  - eu: "eta erdiak"
+    es: "……点半 (3:30 = hiru eta erdiak)"
+  - eu: "eta laurden"
+    es: "过一刻 (3:15 = hirurak eta laurden)"
+  - eu: "laurden gutxi"
+    es: "差一刻 (2:45 = hirurak laurden gutxi)"
+  - eu: "gutxi"
+    es: "差（用于钟点表达）"
+  - eu: "Hirurak eta laurden dira"
+    es: "现在是三点一刻"
+  - eu: "Bederatziak laurden gutxi dira"
+    es: "现在是差一刻九点"
+  - eu: "Hamarrak eta hamar dira"
+    es: "现在是十点十分"
+  - eu: "Zortziak hamar gutxi dira"
+    es: "现在是差十分八点"
+  - eu: "Sei eta erdiak dira"
+    es: "现在是六点半"
 - id: ex-02-ee-mp
   type: match-pairs
   pairs:

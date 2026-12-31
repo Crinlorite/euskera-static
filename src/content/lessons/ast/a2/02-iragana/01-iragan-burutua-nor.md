@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" quier dicir…'
   options:
-  - Güei toi en Bilbao
-  - Mañana voi tar en Bilbao
-  - Ayeri tuvi en Bilbao
-  - Tengo tao en Bilbao
+  - 'Güei toi en Bilbao'
+  - 'Mañana voi tar en Bilbao'
+  - 'Ayeri tuvi en Bilbao'
+  - 'Nunca nun tuvi en Bilbao'
   answer: 2
   explanation: 'Atzo = ayeri. Egon nintzen = tuvi. Pasáu completu: fechu concretu y zarráu.'
 - id: ex-a2-ir1-fb1
@@ -39,7 +39,7 @@ exercises:
   explanation: Pasáu de "izan" pa "gu" (nós) = *ginen*.
 - id: ex-a2-ir1-fb2
   type: fill-in-blank
-  prompt: Anuechi tuvimos nel cine = Bart zinean egon ___ .
+  prompt: 'Anueche tuvimos nel cine = Bart zinean egon ___ .'
   answers:
   - ginen
   - gara
@@ -47,49 +47,49 @@ exercises:
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
-  - eu: nintzen
-    es: yo yera/taba/fui/tuvi
-  - eu: zinen
-    es: tu yeres/tabes
-  - eu: zen
-    es: él/ella yera/taba
-  - eu: ginen
-    es: yéramos/tábemos
-  - eu: zineten
-    es: yerais/tabais
-  - eu: ziren
-    es: yeren/taben
-  - eu: nengoen
-    es: yo taba (sintéticu, egon)
-  - eu: zegoen
-    es: él/ella taba (sintéticu)
-  - eu: zeuden
-    es: taben (sintéticu)
-  - eu: atzo
-    es: ayeri
-  - eu: bart
-    es: anuechi
-  - eu: joan den astean
-    es: la selmana pasada
-  - eu: duela bi urte
-    es: fai dos años
-  - eu: orduan
-    es: entós
+  - eu: "nintzen"
+    es: "yo yera/taba/fui/tuvi"
+  - eu: "zinen"
+    es: "tu yeres/tabes"
+  - eu: "zen"
+    es: "él/ella yera/taba"
+  - eu: "ginen"
+    es: "yéramos/tábemos"
+  - eu: "zineten"
+    es: "yerais/tabais"
+  - eu: "ziren"
+    es: "yeren/taben"
+  - eu: "nengoen"
+    es: "yo taba (sintéticu, egon)"
+  - eu: "zegoen"
+    es: "él/ella taba (sintéticu)"
+  - eu: "zeuden"
+    es: "taben (sintéticu)"
+  - eu: "atzo"
+    es: "ayeri"
+  - eu: "bart"
+    es: "anueche"
+  - eu: "joan den astean"
+    es: "la selmana pasada"
+  - eu: "duela bi urte"
+    es: "fai dos años"
+  - eu: "orduan"
+    es: "entós"
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: Ayeri tuvi/taba en casa
-  - eu: Joan den astean Donostian
-    es: La selmana pasada en San Sebastián
-  - eu: Ikasleak ginen
-    es: Yéramos estudiantes
-  - eu: Bart pozik nengoen
-    es: Anuechi taba contentu
-  - eu: Zergatik zineten han?
-    es: ¿Por qué tabais ellí?
-  - eu: Duela urtebete
-    es: Fai un añu
+  - eu: "Atzo etxean nintzen"
+    es: "Ayeri tuvi/taba en casa"
+  - eu: "Joan den astean Donostian"
+    es: "La selmana pasada en Donostia"
+  - eu: "Ikasleak ginen"
+    es: "Yéramos estudiantes"
+  - eu: "Bart pozik nengoen"
+    es: "Anueche taba contentu"
+  - eu: "Zergatik zineten han?"
+    es: "¿Por qué tabais ellí?"
+  - eu: "Duela urtebete"
+    es: "Fai un añu"
 ---
 
 Yá conoces el **pasáu recién** (*joan naiz*, *jan dut*) d'A1. N'A2 das un pasu decisivu: el **pasáu completu** (*iragan burutua*). Ye l'equivalente al "fui / tuvi / fixi / dixi" qu'uses pa narrar fechos zarraos, alloñaos o yá distantes nel tiempu.

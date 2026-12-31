@@ -39,7 +39,7 @@ exercises:
   - hartuko dut
   - edango dut
   - edanen dut
-  explanation: '*hartuko dut* = "preneré". Ye una traza mui común de demandar.'
+  explanation: '*hartuko dut* = "preneré". Ye una traza muito común de demandar.'
 - id: ex-tab-fb2
   type: fill-in-blank
   prompt: '"Quiers café?" = ___ ___ kafea?'

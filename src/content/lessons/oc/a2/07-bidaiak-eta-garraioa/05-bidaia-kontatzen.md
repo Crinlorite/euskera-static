@@ -19,7 +19,7 @@ exercises:
   - 'Passat puntuau'
   - 'Imperatiu'
   answer: 2
-  explanation: '*Joan ginen* (anèrem) + *ikusi genuen* (vedèrem): passat puntuau — eth temps de condar viatges. *Iaz* = er an passat.'
+  explanation: '*Joan ginen* (anèrem) + *ikusi genuen* (vedérem): passat puntuau — eth temps de condar viatges. *Iaz* = er an passat.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: Quina exprimís çò que passèc PENDENT eth vòl?
@@ -29,10 +29,10 @@ exercises:
   - Hegazkinez joaten naiz beti
   - Hegazkina garestia da
   answer: 1
-  explanation: '*Hegazkinean lo egin nuen* = dromí en er avion (passat). Es autes: futur, abitud e ua opinion en present.'
+  explanation: '*Hegazkinean lo egin nuen* = dromí en avion (passat). Es autes: futur, abitud e ua opinion en present.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Perdèrem eth tren de tornada = itzulerako trena galdu ___.
+  prompt: 'Perdérem eth tren de tornada = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
@@ -46,49 +46,49 @@ exercises:
 - id: ex-a2-bi5-fc
   type: flashcards
   cards:
-  - eu: bidaia
-    es: eth viatge
-  - eu: oporrak
-    es: es vacances
-  - eu: iaz
-    es: er an passat
-  - eu: itzulera
-    es: era tornada / eth retorn
-  - eu: oso ondo pasatu genuen
-    es: mos ac passèrem fòrça ben
-  - eu: argazkiak atera genituen
-    es: hèrem fòtos
-  - eu: toki askotara joan ginen
-    es: anèrem a fòrça endrets
-  - eu: jende jatorra ezagutu genuen
-    es: coneishèrem gent simpatica
-  - eu: galdu egin ginen
-    es: mos perdèrem
-  - eu: merezi izan zuen
-    es: valèc era pena
-  - eu: oroigarria
-    es: eth rebrembe (souvenir)
-  - eu: paisaia ikusgarria
-    es: un paisatge impressionant
-  - eu: bertako janaria
-    es: eth manjar locau
-  - eu: hurrengoan
-    es: eth pròplèu còp
+  - eu: "bidaia"
+    es: "eth viatge"
+  - eu: "oporrak"
+    es: "es vacances"
+  - eu: "iaz"
+    es: "er an passat"
+  - eu: "itzulera"
+    es: "era tornada / eth retorn"
+  - eu: "oso ondo pasatu genuen"
+    es: "mos ac passèrem fòrça ben"
+  - eu: "argazkiak atera genituen"
+    es: "hérem fòtos"
+  - eu: "toki askotara joan ginen"
+    es: "anèrem a fòrça endrets"
+  - eu: "jende jatorra ezagutu genuen"
+    es: "coneishérem gent simpatica"
+  - eu: "galdu egin ginen"
+    es: "mos perdérem"
+  - eu: "merezi izan zuen"
+    es: "valec era pena"
+  - eu: "oroigarria"
+    es: "eth rebrembe (souvenir)"
+  - eu: "paisaia ikusgarria"
+    es: "un paisatge impressionant"
+  - eu: "bertako janaria"
+    es: "eth minjar locau"
+  - eu: "hurrengoan"
+    es: "eth pròplèu còp"
 - id: ex-a2-bi5-mp
   type: match-pairs
   pairs:
-  - eu: Nora joan zineten?
-    es: A on anèretz?
-  - eu: Norekin joan zinen?
-    es: Damb qui anères?
-  - eu: Zer ikusi zenuten?
-    es: Qué vedèretz?
-  - eu: Zer moduz bidaia?
-    es: Qué tal eth viatge?
-  - eu: Primeran, merezi izan zuen
-    es: Geniau, valèc era pena
-  - eu: Hurrengoan zurekin!
-    es: Eth pròplèu còp damb tu!
+  - eu: "Nora joan zineten?"
+    es: "Tà on anèretz?"
+  - eu: "Norekin joan zinen?"
+    es: "Damb qui anères?"
+  - eu: "Zer ikusi zenuten?"
+    es: "Qué vedéretz?"
+  - eu: "Zer moduz bidaia?"
+    es: "Qué tal eth viatge?"
+  - eu: "Primeran, merezi izan zuen"
+    es: "Geniau, valec era pena"
+  - eu: "Hurrengoan zurekin!"
+    es: "Eth pròplèu còp damb tu!"
 ---
 
 Barrament dera unitat viatgèra: era tornada. Perque un viatge non acabe en aterrar — acabe **quan lo condes**. Ací metes a trabalhar TOT eth passat dera unitat 02 damb eth vocabulari nau d'aguesta.

@@ -55,47 +55,47 @@ exercises:
 - id: ex-hit-fc
   type: flashcards
   cards:
-  - eu: hitzordua
-    es: randewu
-  - eu: bilera
-    es: ndaje
-  - eu: Bilera dut
-    es: Am naa ndaje
-  - eu: Mikelekin geratu naiz
-    es: Dajee naa ak Mikel
-  - eu: Mikelekin geratuko naiz
-    es: Dinaa dajee ak Mikel
-  - eu: Zer ordutan geratuko gara?
-    es: Ci ban waxtu lanuy dajee?
-  - eu: Bederatziak aldera
-    es: Ci wetu juróom-ñeenti waxtu
-  - eu: Libre nago
-    es: Féex naa
-  - eu: Lanpetuta nago
-    es: Dama jàpp
-  - eu: Ezin dut, beste plan bat dut
-    es: Mënuma, am naa beneen plan
-  - eu: Ados!
-    es: Baax na!
-  - eu: dentista
-    es: dantiist
-  - eu: medikua
-    es: doktoor bi
+  - eu: "hitzordua"
+    es: "randewu"
+  - eu: "bilera"
+    es: "ndaje"
+  - eu: "Bilera dut"
+    es: "Am naa ndaje"
+  - eu: "Mikelekin geratu naiz"
+    es: "Dëppoo naa ak Mikel ngir dajee"
+  - eu: "Mikelekin geratuko naiz"
+    es: "Dinaa dajee ak Mikel"
+  - eu: "Zer ordutan geratuko gara?"
+    es: "Ci ban waxtu lanuy dajee?"
+  - eu: "Bederatziak aldera"
+    es: "Ci wetu juróom-ñeenti waxtu"
+  - eu: "Libre nago"
+    es: "Féex naa"
+  - eu: "Lanpetuta nago"
+    es: "Dama jàpp"
+  - eu: "Ezin dut, beste plan bat dut"
+    es: "Mënuma, am naa beneen plaan"
+  - eu: "Ados!"
+    es: "Baax na!"
+  - eu: "dentista"
+    es: "dantiist"
+  - eu: "medikua"
+    es: "doktoor bi"
 - id: ex-hit-mp
   type: match-pairs
   pairs:
-  - eu: hitzordua
-    es: randewu
-  - eu: bilera
-    es: ndaje
-  - eu: libre
-    es: féex
-  - eu: lanpetuta
-    es: jàpp
-  - eu: geratu
-    es: dajee
-  - eu: geratuko gara
-    es: dinanu dajee
+  - eu: "hitzordua"
+    es: "randewu"
+  - eu: "bilera"
+    es: "ndaje"
+  - eu: "libre"
+    es: "féex"
+  - eu: "lanpetuta"
+    es: "jàpp"
+  - eu: "geratu"
+    es: "dëppoo ngir dajee"
+  - eu: "geratuko gara"
+    es: "dinanu dajee"
 ---
 
 Ajeenda bu dund fees na ak randewu ak dig. Njàng bii di la jàngal wax ci ñoom: am randewu, dajee ak kenn, wax ndax féex nga.

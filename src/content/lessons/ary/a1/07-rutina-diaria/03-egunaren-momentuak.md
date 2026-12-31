@@ -24,14 +24,14 @@ exercises:
   explanation: '"Goiz" = الصباح؛ مع اللاحقة ديال المكان/الوقت "-ean": "فالصباح".'
 - id: ex-03-em-mc2
   type: multiple-choice
-  prompt: بغيتي تقول "الثمنية ديال الصباح". كيفاش تقولها؟
+  prompt: 'بغيتي تقول "التمنية ديال الصباح". كيفاش تقولها؟'
   options:
   - zortziak goizean
   - goizeko zortziak
   - goiz zortziak
   - zortzi goizeko
   answer: 1
-  explanation: 'باش تحدد الصباح/العشية، كاتحط جزء النهار قبل الساعة مع اللاحقة "-(e)ko": *goizeko zortziak* (الثمنية ديال الصباح).'
+  explanation: 'باش تحدد الصباح/العشية، كتحط جزء النهار قبل الساعة مع اللاحقة "-(e)ko": *goizeko zortziak* (التمنية ديال الصباح).'
 - id: ex-03-em-fb1
   type: fill-in-blank
   prompt: فالعشية = ___ (عمّر الكلمة كاملة).
@@ -76,38 +76,38 @@ exercises:
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: الصباح
-  - eu: eguerdia
-    es: الظهر
-  - eu: arratsaldea
-    es: العشية
-  - eu: iluntzea
-    es: المغرب (وقت الغروب)
-  - eu: gaua
-    es: الليل
-  - eu: goizean
-    es: فالصباح
-  - eu: eguerdian
-    es: فالظهر
-  - eu: arratsaldean
-    es: فالعشية
-  - eu: iluntzean
-    es: مع المغرب
-  - eu: gauean
-    es: فالليل
-  - eu: goizeko zortziak
-    es: الثمنية ديال الصباح
-  - eu: arratsaldeko hirurak
-    es: الثلاثة ديال العشية
-  - eu: gaueko hamarrak
-    es: العشرة ديال الليل
-  - eu: gaur
-    es: اليوم
-  - eu: atzo
-    es: البارح
-  - eu: bihar
-    es: غدا
+  - eu: "goiza"
+    es: "الصباح"
+  - eu: "eguerdia"
+    es: "الظهر"
+  - eu: "arratsaldea"
+    es: "العشية"
+  - eu: "iluntzea"
+    es: "المغرب (وقت الغروب)"
+  - eu: "gaua"
+    es: "الليل"
+  - eu: "goizean"
+    es: "فالصباح"
+  - eu: "eguerdian"
+    es: "فالظهر"
+  - eu: "arratsaldean"
+    es: "فالعشية"
+  - eu: "iluntzean"
+    es: "مع المغرب"
+  - eu: "gauean"
+    es: "فالليل"
+  - eu: "goizeko zortziak"
+    es: "التمنية ديال الصباح"
+  - eu: "arratsaldeko hirurak"
+    es: "التلاتة ديال العشية"
+  - eu: "gaueko hamarrak"
+    es: "العشرة ديال الليل"
+  - eu: "gaur"
+    es: "اليوم"
+  - eu: "atzo"
+    es: "البارح"
+  - eu: "bihar"
+    es: "غدا"
 ---
 
 أوقات النهار فالباسكية كتخدم بجوج ديال اللواحق مهمين: **`-(e)an`** ("ف") و **`-(e)ko`** ("ديال"، بحال de) على حسب شنو بغيتي تقول. الزوين هو أنهم كيتركبو بطريقة منتظمة مع جميع الكلمات.

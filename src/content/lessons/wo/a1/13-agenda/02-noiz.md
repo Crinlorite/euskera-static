@@ -51,47 +51,47 @@ exercises:
 - id: ex-noiz-fc
   type: flashcards
   cards:
-  - eu: atzo
-    es: démb
-  - eu: gaur
-    es: téy
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw ëllëg
-  - eu: datorren astean
-    es: ayubés bi di ñëw
-  - eu: datorren astelehenean
-    es: altine bi di ñëw
-  - eu: datorren urtean
-    es: at mi di ñëw
-  - eu: asteburuan
-    es: wikën bi
-  - eu: aste honetan
-    es: ayubés bii
-  - eu: orain
-    es: léegi
-  - eu: gero
-    es: gannaaw loolu, ci kanam
-  - eu: lehen
-    es: bu njëkk
-  - eu: noiz?
-    es: kañ?
+  - eu: "atzo"
+    es: "démb"
+  - eu: "gaur"
+    es: "tey"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw ëllëg"
+  - eu: "datorren astean"
+    es: "ayubés bi di ñëw"
+  - eu: "datorren astelehenean"
+    es: "altine bi di ñëw"
+  - eu: "datorren urtean"
+    es: "at mi di ñëw"
+  - eu: "asteburuan"
+    es: "wikën bi"
+  - eu: "aste honetan"
+    es: "ayubés bii"
+  - eu: "orain"
+    es: "léegi"
+  - eu: "gero"
+    es: "gannaaw loolu, ci kanam"
+  - eu: "lehen"
+    es: "bu njëkk"
+  - eu: "noiz?"
+    es: "kañ?"
 - id: ex-noiz-mp
   type: match-pairs
   pairs:
-  - eu: atzo
-    es: démb
-  - eu: gaur
-    es: téy
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw ëllëg
-  - eu: datorren astean
-    es: ayubés bi di ñëw
-  - eu: datorren urtean
-    es: at mi di ñëw
+  - eu: "atzo"
+    es: "démb"
+  - eu: "gaur"
+    es: "tey"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw ëllëg"
+  - eu: "datorren astean"
+    es: "ayubés bi di ñëw"
+  - eu: "datorren urtean"
+    es: "at mi di ñëw"
 ---
 
 Ngir wax ci plaan yi, war nga xam kàddu yi ci waxtu. Fii nga am yi ci yoonu pase-prezan-futir, ak yi gën a bare ci futir bu jege.

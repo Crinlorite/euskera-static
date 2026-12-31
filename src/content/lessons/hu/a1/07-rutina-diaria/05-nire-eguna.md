@@ -44,7 +44,7 @@ exercises:
   explanation: 'Az "X órakor" alakot "-etan" végződéssel képezzük: *bederatzi* + *-etan* = *bederatzietan*.'
 - id: ex-05-ne-fb2
   type: fill-in-blank
-  prompt: Reggel munkába megyek = Goizean ___ joaten naiz.
+  prompt: 'Reggelente munkába járok = Goizean ___ joaten naiz.'
   answers:
   - lanera
   - Lanera

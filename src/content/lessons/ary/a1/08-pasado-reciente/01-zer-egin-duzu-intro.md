@@ -34,13 +34,13 @@ exercises:
   explanation: 'هادي هي الساروت: partizipio + المساعد بلا -tzen هو الماضي القريب. مع -tzen كيولي عادة.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
-  prompt: كليت = jan ___ (المساعد ديال "أنا + مفعول").
+  prompt: 'كليت (اليوم) = jan ___ (المساعد ديال "أنا + مفعول").'
   answers:
   - dut
   explanation: '"Jan" (كلا) فعل متعدي: كياخد ukan. "أنا" → *dut*. النتيجة: *jan dut* (كليت).'
 - id: ex-01-zedi-fb2
   type: fill-in-blank
-  prompt: مشيت = joan ___ (المساعد ديال "أنا" بلا مفعول).
+  prompt: 'مشيت (اليوم) = joan ___ (المساعد ديال "أنا" بلا مفعول).'
   answers:
   - naiz
   explanation: '"Joan" (مشى) فعل لازم: كياخد izan. "أنا" → *naiz*. النتيجة: *joan naiz* (مشيت).'

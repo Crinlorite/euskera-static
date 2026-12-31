@@ -94,7 +94,7 @@ Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să 
 | *Zenbat da?* | Cât este? | la final, când plătești |
 | *Zenbatean dago kiloa?* | Cu cât este kilogramul? | întrebând prețul pe unitate |
 
-`Zenbat` înseamnă "cât/câți/câte". *Balio* înseamnă "a valora". *Du* este auxiliarul lui (de la verbul *ukan*, "a avea").
+`Zenbat` înseamnă „cât/câți/câte”. *Balio* înseamnă „a valora”. *Du* este auxiliarul lui (de la verbul *ukan*, „a avea”).
 
 ## Cum să răspunzi cu prețul
 
@@ -105,14 +105,14 @@ Există două structuri frecvente:
 - **Kiloa X eurotan dago** — Kilogramul este X euro.
    - *Kiloa hamar eurotan dago.* → Kilogramul este 10 euro.
 
-> *Eurotan* înseamnă "în euro" (inesiv); se spune și *euroan*: *Kiloa hamar euroan dago*. În vorbirea de zi cu zi este, de asemenea, foarte comun să auzi pur și simplu "*Hamar euro*" fără verb, la fel ca în română.
+> *Eurotan* înseamnă „în euro” (inesiv); se spune și *euroan*: *Kiloa hamar euroan dago*. În vorbirea de zi cu zi este, de asemenea, foarte comun să auzi pur și simplu „*Hamar euro*” fără verb, la fel ca în română.
 
 ## Dacă ți se pare scump sau ieftin
 
 - **Garestia da** — Este scump.
 - **Merkea da** — Este ieftin.
 - **Hau garestia da!** — Asta este scump!
-- **Merkeak ere ez!** — Nici ieftini nu sunt! (literal: "nici măcar ieftini")
+- **Merkeak ere ez!** — Nici ieftini nu sunt! (literal: „nici măcar ieftini”)
 
 ## Plata și restul
 

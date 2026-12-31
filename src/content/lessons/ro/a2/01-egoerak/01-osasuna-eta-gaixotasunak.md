@@ -83,23 +83,23 @@ exercises:
 - id: ex-a2-eg1-mp
   type: match-pairs
   pairs:
-  - eu: ospitalea
-    es: spitalul
-  - eu: anbulatorioa
-    es: centrul de sănătate
-  - eu: medikua
-    es: medic/ă
-  - eu: erizaina
-    es: asistent/ă medical/ă
-  - eu: botikaria
-    es: farmacist/ă
-  - eu: botika / farmazia
-    es: farmacia
+  - eu: "ospitalea"
+    es: "spitalul"
+  - eu: "anbulatorioa"
+    es: "centrul de sănătate"
+  - eu: "medikua"
+    es: "medic"
+  - eu: "erizaina"
+    es: "asistent/ă medical/ă"
+  - eu: "botikaria"
+    es: "farmacist/ă"
+  - eu: "botika / farmazia"
+    es: "farmacia"
 ---
 
 Nivelul A2 îți deschide ușa pentru a vorbi despre cum te simți fizic: când ți-e rău, ce te doare și ce ți-a prescris medicul. Structura de bază pe care o cunoști deja de la A1 (*mina daukat*) se extinde cu vocabular specific, personal sanitar și dialoguri de la cabinet.
 
-## Cum să spui "sunt bolnav"
+## Cum să spui „sunt bolnav”
 
 În limba bască ai mai multe forme frecvente:
 
@@ -125,7 +125,7 @@ Ca la A1, simptomele se construiesc cu *eduki* (a avea):
 
 ## Durere: *mina*
 
-**Durerea** este un substantiv în bască (*mina*) și se combină cu partea corpului la cazul **NONGO (-ko)**, care acționează ca un complement pentru "ce tip de durere":
+**Durerea** este un substantiv în bască (*mina*) și se combină cu partea corpului la cazul **NONGO (-ko)**, care acționează ca un complement pentru „ce tip de durere”:
 
 > **parte a corpului + -ko + mina + daukat**
 
@@ -138,7 +138,7 @@ Ca la A1, simptomele se construiesc cu *eduki* (a avea):
 | Mă doare spatele | *Bizkarreko mina daukat* |
 | Mă dor picioarele | *Oinetako mina daukat* |
 
-O altă formă foarte frecventă, mai ales când ceva te doare "chiar acum":
+O altă formă foarte frecventă, mai ales când ceva te doare „chiar acum”:
 
 - *Buruak min ematen dit.* — Capul îmi provoacă durere.
 
@@ -178,4 +178,4 @@ O altă formă foarte frecventă, mai ales când ceva te doare "chiar acum":
 >
 > *— Ondo. **Hartu** pilula hauek **zortzi orduan behin**, eta **edan** ur asko. Hobeto ez bazaude, bihar etorri berriro.*
 
-> **Notă culturală:** în Țara Bascilor, *"botikaria"* (farmacist/ă) continuă să fie, în multe sate mici, prima opțiune pentru probleme minore: răceli, înțepături, amețeli. Farmacia funcționează ca un filtru înainte de medicul de familie.
+> **Notă culturală:** în Țara Bascilor, *„botikaria”* (farmacist/ă) continuă să fie, în multe sate mici, prima opțiune pentru probleme minore: răceli, înțepături, amețeli. Farmacia funcționează ca un filtru înainte de medicul de familie.

@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "én neked (azt), múlt". *Esan nizun* = "megmondtam neked".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Adott nekem egy könyvet = Liburu bat eman ___ .
+  prompt: 'Adott nekem egy könyvet (tegnap) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "ő nekem (azt), múlt".'

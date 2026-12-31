@@ -34,7 +34,7 @@ exercises:
   explanation: '"Pintxo bat"은 *bat*과 함께 쓰일 때 `-a`가 탈락하며, 설명어(*tortilla*)가 앞에 옵니다.'
 - id: ex-pin-fb1
   type: fill-in-blank
-  prompt: '"모둠 접시 요리(plato combinado)"는 바스크어로 ___ ___입니다.'
+  prompt: '"정식"은 바스크어로 ___ ___입니다.'
   answers:
   - plater konbinatua
   - plater konbinatu
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "핀초" }
-    - { eu: "ogitartekoa", es: "바게트 샌드위치" }
-    - { eu: "plater konbinatua", es: "정식" }
-    - { eu: "errazioa", es: "라시온 (나눠 먹는 요리)" }
-    - { eu: "txorizoa", es: "초리소" }
-    - { eu: "txistorra", es: "치스토라" }
-    - { eu: "gazta", es: "치즈" }
-    - { eu: "tortilla", es: "토르티야" }
+  - eu: "pintxoa"
+    es: "핀초"
+  - eu: "ogitartekoa"
+    es: "보카디요 (샌드위치)"
+  - eu: "plater konbinatua"
+    es: "정식"
+  - eu: "errazioa"
+    es: "라시온 (나눠 먹는 요리)"
+  - eu: "txorizoa"
+    es: "초리소"
+  - eu: "txistorra"
+    es: "치스토라"
+  - eu: "gazta"
+    es: "치즈"
+  - eu: "tortilla"
+    es: "토르티야"
 ---
 
 바스크 바(bar)의 위대한 문화는 세 가지 주요 형태를 중심으로 이루어집니다: **pintxo**(작은 바 음식), **ogitarteko**(샌드위치), 그리고 **plater konbinatua**(정식). 다양한 변형을 주문하는 법을 알면 어디서든 식사할 수 있습니다.

@@ -34,14 +34,14 @@ exercises:
   explanation: '*Lehen... orain...* е формулата за времево сравнение "преди... сега...", много типична, когато се говори за културни промени.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
-  prompt: Как се казва «и през лятото, и през зимата»?
+  prompt: 'Как се казва "и през лятото, и през зимата"?'
   options:
   - bai udan, bai neguan
   - edo udan, edo neguan
   - ez udan, ez neguan
   - ala udan, ala neguan
   answer: 0
-  explanation: '*Bai... bai...* = "и... и..." в разделителни конструкции. С *edo/ala* би било "или... или...", а *ez... ez...* = "нито... нито...".'
+  explanation: '*Bai... bai...* = "и... и..." в съчинителни конструкции. С *edo/ala* би било "или... или...", а *ez... ez...* = "нито... нито...".'
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:

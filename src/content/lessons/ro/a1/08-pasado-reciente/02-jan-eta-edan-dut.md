@@ -34,13 +34,13 @@ exercises:
   explanation: "În Hegoalde *gosaldu* este tranzitiv (are un complement implicit: micul dejun). Subiectul poartă marca NORK (-k): *Mikelek*; auxiliarul este *du*. În Iparralde merge cu *da* și fără -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: Noi am cumpărat pâine = Ogia erosi ___.
+  prompt: 'Noi am cumpărat pâine (azi) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" folosește ukan; „noi” → *dugu*. Subiect: *guk*. Rezultat: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: Au băut vin = Ardoa edan ___.
+  prompt: 'Au băut vin (azi) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" folosește ukan; „ei” → *dute*. Subiect: *haiek*. Rezultat: *haiek ardoa edan dute*.'

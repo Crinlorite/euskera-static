@@ -33,7 +33,7 @@ exercises:
   explanation: このパターンでは、形容詞に冠詞の`-a`が付きます：*altu* + *-a* = *altua*。
 - id: ex-nlk-fb1
   type: fill-in-blank
-  prompt: Maialenはとても親切です = Maialen oso atsegin___ da.
+  prompt: 'マイアレンはとても親切です = Maialen oso atsegin___ da.'
   answers:
   - a
   explanation: 性質を説明するときは、形容詞に冠詞の`-a`を付けます：*atsegina*。
@@ -46,36 +46,36 @@ exercises:
 - id: ex-nlk-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: 君はどんな人？
-  - eu: Nolakoa da?
-    es: 彼/彼女はどんな人？
-  - eu: altua
-    es: 背が高い
-  - eu: baxua
-    es: 背が低い
-  - eu: handia
-    es: 大きい
-  - eu: txikia
-    es: 小さい
-  - eu: lodia
-    es: 太っている
-  - eu: argala
-    es: 痩せている
-  - eu: gaztea
-    es: 若い
-  - eu: heldua
-    es: 大人（年上）
-  - eu: zaharra
-    es: 年老いた
-  - eu: polita
-    es: きれいな/かっこいい
-  - eu: itsusia
-    es: 醜い
-  - eu: ederra
-    es: 美しい
-  - eu: dotorea
-    es: エレガントな
+  - eu: "Nolakoa zara?"
+    es: "あなたはどんな人？"
+  - eu: "Nolakoa da?"
+    es: "彼/彼女はどんな人？"
+  - eu: "altua"
+    es: "背が高い"
+  - eu: "baxua"
+    es: "背が低い"
+  - eu: "handia"
+    es: "大きい"
+  - eu: "txikia"
+    es: "小さい"
+  - eu: "lodia"
+    es: "太っている"
+  - eu: "argala"
+    es: "痩せている"
+  - eu: "gaztea"
+    es: "若い"
+  - eu: "heldua"
+    es: "大人（年上）"
+  - eu: "zaharra"
+    es: "年老いた"
+  - eu: "polita"
+    es: "きれいな/かっこいい"
+  - eu: "itsusia"
+    es: "醜い"
+  - eu: "ederra"
+    es: "美しい"
+  - eu: "dotorea"
+    es: "エレガントな"
 - id: ex-nlk-mp
   type: match-pairs
   pairs:

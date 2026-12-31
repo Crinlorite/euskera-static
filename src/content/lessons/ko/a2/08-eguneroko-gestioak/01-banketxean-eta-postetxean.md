@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-ge1-mp
   type: match-pairs
   pairs:
-  - eu: Dirua atera
-    es: 돈 찾기
-  - eu: Dirua sartu
-    es: 돈 입금하기
-  - eu: Transferentzia egin
-    es: 계좌 이체하기
-  - eu: Paketea bidali
-    es: 소포 보내기
-  - eu: Paketea jaso
-    es: 소포 받기
-  - eu: Hemen sinatu, mesedez
-    es: 여기에 서명해 주세요
+  - eu: "Dirua atera"
+    es: "돈 인출하기"
+  - eu: "Dirua sartu"
+    es: "돈 입금하기"
+  - eu: "Transferentzia egin"
+    es: "계좌 이체하기"
+  - eu: "Paketea bidali"
+    es: "소포 보내기"
+  - eu: "Paketea jaso"
+    es: "소포 받기"
+  - eu: "Hemen sinatu, mesedez"
+    es: "여기에 서명해 주세요"
 ---
 
 새로운 단원: **실용적인 생활**. 매일 여행하는 사람은 없지만, 누구나 결국 은행이나 우체국에 가게 되죠. 여기서부터 시작해 봅시다. 숫자, 가격, *nahi dut*, *behar dut* 등 A1 레벨에서 배운 내용을 얼마나 많이 복습하게 될지 알게 될 것입니다…

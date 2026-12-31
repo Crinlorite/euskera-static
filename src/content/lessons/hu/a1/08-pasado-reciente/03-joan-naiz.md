@@ -44,13 +44,13 @@ exercises:
   explanation: 'Az *Etorri* (jönni) tárgyatlan: az *izan* igével áll. "Ő" → *da*. Az alany -k nélkül. Eredmény: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Későn ébredtem fel = Berandu esnatu ___.
+  prompt: 'Későn ébredtem fel (ma) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: 'Az "Esnatu" (felébredni) tárgyatlan: az izan igével áll; "én" → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Elmentek moziba = Zinera joan ___.
+  prompt: 'Elmentek moziba (ma) = Zinera joan ___.'
   answers:
   - dira
   explanation: 'A "Joan" az izan igével áll; "ők" → *dira*. Eredmény: *haiek zinera joan dira*.'

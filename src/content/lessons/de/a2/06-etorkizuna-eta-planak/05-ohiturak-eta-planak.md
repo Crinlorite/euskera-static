@@ -5,14 +5,14 @@ code: 05-ohiturak-eta-planak
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 5
-title: Ohiturak eta planak — "ohi" und die drei Zeitformen zusammen
+title: 'Ohiturak eta planak – „ohi“ und die drei Zeitformen zusammen'
 estimatedMinutes: 14
 covers:
 - a2-ohi-habitual
 exercises:
 - id: ex-a2-et5-mc1
   type: multiple-choice
-  prompt: '"Igandeetan mendira joan ohi naiz" bedeutet…'
+  prompt: '„Igandeetan mendira joan ohi naiz“ bedeutet…'
   options:
   - Am Sonntag werde ich auf den Berg gehen
   - Sonntags gehe ich für gewöhnlich auf den Berg
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Ohi* zwischen Partizip und Hilfsverb = pflegen zu: joan **ohi** naiz = ich gehe für gewöhnlich. Es ist DER Marker für Gewohnheiten.'
 - id: ex-a2-et5-mc2
   type: multiple-choice
-  prompt: Wo wird "ohi" in einem bejahten Satz platziert?
+  prompt: 'Wo wird „ohi“ in einem bejahten Satz platziert?'
   options:
   - 'Am Ende, hinter dem Hilfsverb'
   - 'Hinter dem Partizip und ohne Hilfsverb'
@@ -51,7 +51,7 @@ exercises:
   prompt: 'Früher habe ich geraucht, jetzt rauche ich nicht und morgen werde ich auch nicht rauchen: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
   answers:
   - nuen
-  explanation: 'Gewohnheit in der Vergangenheit = ohi + Hilfsverb in der VERGANGENHEIT: erre ohi **nuen** (ich habe früher geraucht). Die drei Zeitformen in einem Satz — du beherrschst sie alle.'
+  explanation: 'Gewohnheit in der Vergangenheit = ohi + Hilfsverb in der VERGANGENHEIT: erre ohi **nuen** (ich habe früher geraucht). Die drei Zeitformen in einem Satz – du beherrschst sie alle.'
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
@@ -100,9 +100,9 @@ exercises:
     es: 'JETZT: ich bin unterwegs'
 ---
 
-Letzte Lektion der Einheit — und der Abschluss eines riesigen Zyklus: Mit der Zukunft bereits in der Tasche **beherrschst du die drei Zeitformen**. Diese Lektion setzt dem Ganzen das i-Tüpfelchen auf (*ohi*, das baskische „pflegen zu“) und lässt dich dieselbe Idee durch Vergangenheit, Gegenwart-Gewohnheit und Zukunft bewegen. Das ist genau das, was ein A2-Prüfer hören will.
+Letzte Lektion der Einheit – und der Abschluss eines riesigen Zyklus: Mit der Zukunft bereits in der Tasche **beherrschst du die drei Zeitformen**. Diese Lektion setzt dem Ganzen das i-Tüpfelchen auf (*ohi*, das baskische „pflegen zu“) und lässt dich dieselbe Idee durch Vergangenheit, Gegenwart-Gewohnheit und Zukunft bewegen. Das ist genau das, was ein A2-Prüfer hören will.
 
-## „Ohi“ — das baskische „pflegen zu“
+## „Ohi“ – das baskische „pflegen zu“
 
 > **Partizip + ohi + Hilfsverb**
 
@@ -115,8 +115,8 @@ Letzte Lektion der Einheit — und der Abschluss eines riesigen Zyklus: Mit der 
 
 Zwei Anmerkungen:
 
-1. **In bejahten Sätzen ist die Position fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ — niemals *ohi joan naiz*. In verneinten Sätzen steht es direkt nach *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (ich gehe gewöhnlich nicht).
-2. Mit dem **Hilfsverb in der Vergangenheit** erhältst du die Bedeutung von „früher etwas tun“: *joan ohi nintzen* (ich pflegte zu gehen). Es ist eng verwandt mit dem Imperfekt, das du bereits kennst (*joaten nintzen*) — *ohi* betont die Gewohnheit.
+1. **In bejahten Sätzen ist die Position fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ – niemals *ohi joan naiz*. In verneinten Sätzen steht es direkt nach *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (ich gehe gewöhnlich nicht).
+2. Mit dem **Hilfsverb in der Vergangenheit** erhältst du die Bedeutung von „früher etwas tun“: *joan ohi nintzen* (ich pflegte zu gehen). Es ist eng verwandt mit dem Imperfekt, das du bereits kennst (*joaten nintzen*) – *ohi* betont die Gewohnheit.
 
 > **Und ohne „ohi“?** Das Präsens für Gewohnheiten (*joaten naiz*) drückt bereits eine Gewohnheit aus. *Ohi* ist eine elegante Verstärkung, typisch für geschriebene Texte und Prüfungen. Verwende es, wenn du gewählt klingen möchtest: *Igandeetan hondartzara joan ohi gara.*
 
@@ -147,7 +147,7 @@ Sechs Felder. Ein einziges Verb. **Alle gehören dir.**
 
 ## Mini-Text: früher, jetzt und morgen
 
-> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** — hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
+> *Lehen, lanera autoz joan **ohi nintzen**: ordu erdi trafikoan, egunero. Orain bizikletaz **joaten naiz** – hamar minutu, eta gainera kirola **egiten dut**. Datorren urtean lanetik gertuago **biziko naiz**, eta orduan oinez **joango naiz**. Nire medikua pozik **egongo da**!* 😄
 
 ## Wiederholungsdialog (die drei Zeitformen in Aktion)
 

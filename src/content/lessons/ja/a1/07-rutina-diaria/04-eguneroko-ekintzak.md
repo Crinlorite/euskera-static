@@ -39,14 +39,14 @@ exercises:
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: '-tu/-du で終わる動詞は、習慣相を作るためにその語尾を "-tzen" に変えます: esna**tu** → esna**tzen**。'
+  explanation: '-tu/-du で終わる動詞は、習慣相を作るためにその語尾を "-tzen" に変えます：esna**tu** → esna**tzen**。'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (食べる) → 習慣形 ___ (習慣相の語尾を付けて)。
   answers:
   - jaten
   - jaten dut
-  explanation: '-n で終わる動詞は変化します: ja**n** → ja**ten** ("janten" ではありません)。ルール: 語末の -n → "-ten"。'
+  explanation: '-n で終わる動詞は変化します：ja**n** → ja**ten** ("janten" ではありません)。ルール：語末の -n → "-ten"。'
 - id: ex-04-ee-mp
   type: match-pairs
   pairs:
@@ -71,38 +71,38 @@ exercises:
 - id: ex-04-ee-fc
   type: flashcards
   cards:
-  - eu: esnatu / esnatzen naiz
-    es: 目が覚める / 私は目が覚める
-  - eu: jaiki / jaikitzen naiz
-    es: 起きる / 私は起きる
-  - eu: dutxatu / dutxatzen naiz
-    es: シャワーを浴びる / 私はシャワーを浴びる
-  - eu: jantzi / janzten naiz
-    es: 服を着る / 私は服を着る
-  - eu: gosaldu / gosaltzen dut
-    es: 朝食をとる / 私は朝食をとる
-  - eu: bazkaldu / bazkaltzen dut
-    es: 昼食をとる / 私は昼食をとる
-  - eu: afaldu / afaltzen dut
-    es: 夕食をとる / 私は夕食をとる
-  - eu: lan egin / lan egiten dut
-    es: 働く / 私は働く
-  - eu: lo egin / lo egiten dut
-    es: 眠る / 私は眠る
-  - eu: oheratu / oheratzen naiz
-    es: 寝る / 私は寝る
-  - eu: lo-kuluxka egin
-    es: 昼寝をする
-  - eu: egunero
-    es: 毎日
-  - eu: beti
-    es: いつも
-  - eu: askotan
-    es: よく
-  - eu: batzuetan
-    es: ときどき
-  - eu: inoiz ez
-    es: 決して～ない
+  - eu: "esnatu / esnatzen naiz"
+    es: "目が覚める / 私は目が覚める"
+  - eu: "jaiki / jaikitzen naiz"
+    es: "起きる / 私は起きる"
+  - eu: "dutxatu / dutxatzen naiz"
+    es: "シャワーを浴びる / 私はシャワーを浴びる"
+  - eu: "jantzi / janzten naiz"
+    es: "服を着る / 私は服を着る"
+  - eu: "gosaldu / gosaltzen dut"
+    es: "朝食をとる / 私は朝食をとる"
+  - eu: "bazkaldu / bazkaltzen dut"
+    es: "昼食をとる / 私は昼食をとる"
+  - eu: "afaldu / afaltzen dut"
+    es: "夕食をとる / 私は夕食をとる"
+  - eu: "lan egin / lan egiten dut"
+    es: "働く / 私は働く"
+  - eu: "lo egin / lo egiten dut"
+    es: "眠る / 私は眠る"
+  - eu: "oheratu / oheratzen naiz"
+    es: "寝る / 私は寝る"
+  - eu: "lo-kuluxka egin"
+    es: "昼寝をする"
+  - eu: "egunero"
+    es: "毎日"
+  - eu: "beti"
+    es: "いつも"
+  - eu: "askotan"
+    es: "よく"
+  - eu: "batzuetan"
+    es: "ときどき"
+  - eu: "inoiz ez"
+    es: "決して〜ない"
 ---
 
 毎日することについて話すとき、バスク語では**習慣相**を使います。動詞（分詞形）に **-tzen** または **-ten** を付け、その後、助動詞 **izan** (naiz, zara, da…) または **ukan** (dut, duzu, du…) と組み合わせます。

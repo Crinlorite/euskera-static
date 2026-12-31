@@ -87,18 +87,18 @@ exercises:
 - id: ex-menu-mp
   type: match-pairs
   pairs:
-  - eu: lehen platera
-    es: الطبق الأول
-  - eu: bigarren platera
-    es: الطبق الثاني
-  - eu: postrea
-    es: حلوى
-  - eu: edaria
-    es: مشروب
-  - eu: eguneko menua
-    es: قائمة اليوم
-  - eu: karta
-    es: قائمة الطعام
+  - eu: "lehen platera"
+    es: "الطبق الأول"
+  - eu: "bigarren platera"
+    es: "الطبق الثاني"
+  - eu: "postrea"
+    es: "حلوى"
+  - eu: "edaria"
+    es: "مشروب"
+  - eu: "eguneko menua"
+    es: "قائمة اليوم"
+  - eu: "karta"
+    es: "قائمة حسب الطلب"
 ---
 
 معرفة قراءة قائمة الطعام تفتح لك الأبواب. في معظم مطاعم *jatetxeak* سترى الهيكل الكلاسيكي المكون من ثلاثة أجزاء: الطبق الأول، والطبق الثاني، والحلوى.

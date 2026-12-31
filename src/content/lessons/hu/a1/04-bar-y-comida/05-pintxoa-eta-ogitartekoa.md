@@ -38,7 +38,7 @@ exercises:
   answers:
   - plater konbinatua
   - plater konbinatu
-  explanation: '*plater konbinatua* — a spanyol «plato combinado» átvétele, különösebb átalakítás nélkül.'
+  explanation: '*plater konbinatua* — a spanyol "plato combinado" átvétele, különösebb átalakítás nélkül.'
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Nekem egy adag sajtot = Niretzat ___ ___."
@@ -47,20 +47,34 @@ exercises:
 - id: ex-pin-fc
   type: flashcards
   cards:
-    - { eu: "pintxoa", es: "pintxo (kis falatka)" }
-    - { eu: "ogitartekoa", es: "szendvics (bagett)" }
-    - { eu: "plater konbinatua", es: "vegyes tál" }
-    - { eu: "errazioa", es: "adag (megosztásra)" }
-    - { eu: "tortilla pintxoa", es: "tortillás pintxo" }
-    - { eu: "gilda", es: "gilda (jellegzetes nyárson falat)" }
-    - { eu: "tortilla ogitartekoa", es: "tortillás szendvics" }
-    - { eu: "gazta ogitartekoa", es: "sajtos szendvics" }
-    - { eu: "urdaiazpiko ogitartekoa", es: "sonkás szendvics" }
-    - { eu: "txorizoa", es: "chorizo (fűszeres kolbász)" }
-    - { eu: "txistorra", es: "txistorra (vékony kolbász)" }
-    - { eu: "antxoa", es: "szardella" }
-    - { eu: "Niretzat pintxo bat", es: "Nekem egy pintxót" }
-    - { eu: "Errazio bat hartuko dugu", es: "Kérünk egy adagot" }
+  - eu: "pintxoa"
+    es: "pintxo (kis falatka)"
+  - eu: "ogitartekoa"
+    es: "szendvics (bagett)"
+  - eu: "plater konbinatua"
+    es: "vegyes tál"
+  - eu: "errazioa"
+    es: "adag (megosztásra)"
+  - eu: "tortilla pintxoa"
+    es: "tortillás pintxo"
+  - eu: "gilda"
+    es: "gilda (jellegzetes, nyársra tűzött falat)"
+  - eu: "tortilla ogitartekoa"
+    es: "tortillás szendvics"
+  - eu: "gazta ogitartekoa"
+    es: "sajtos szendvics"
+  - eu: "urdaiazpiko ogitartekoa"
+    es: "sonkás szendvics"
+  - eu: "txorizoa"
+    es: "chorizo (fűszeres kolbász)"
+  - eu: "txistorra"
+    es: "txistorra (vékony kolbász)"
+  - eu: "antxoa"
+    es: "szardella"
+  - eu: "Niretzat pintxo bat"
+    es: "Nekem egy pintxót"
+  - eu: "Errazio bat hartuko dugu"
+    es: "Kérünk egy adagot"
 - id: ex-pin-mp
   type: match-pairs
   pairs:

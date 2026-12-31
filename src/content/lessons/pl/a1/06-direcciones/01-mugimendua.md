@@ -35,7 +35,7 @@ exercises:
   - noa
   - banoa
   - joaten naiz
-  explanation: Forma syntetyczna czasownika "joan" dla "ja" to "noa". Często występuje w pytaniach takich jak "Nora noa?" → "Dokąd idę?".
+  explanation: 'Forma syntetyczna czasownika „joan” dla „ja” to „noa”. Często występuje w pytaniach takich jak „Nora noa?” → „Dokąd idę?”.'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: Ty przychodzisz = Zu ___.
@@ -43,27 +43,27 @@ exercises:
   - zatoz
   - bazatoz
   - etortzen zara
-  explanation: '"Zatoz" to forma syntetyczna czasownika "etorri" dla "zu".'
+  explanation: '„Zatoz” to forma syntetyczna czasownika „etorri” dla „zu”.'
 - id: ex-mu-mc1
   type: multiple-choice
-  prompt: '"Nora zoaz?" znaczy…'
+  prompt: '„Nora zoaz?” znaczy…'
   options:
   - Skąd przychodzisz?
   - Dokąd idziesz?
   - Gdzie jesteś?
   - Którędy chodzisz?
   answer: 1
-  explanation: '"Nora" = dokąd; "zoaz" = idziesz (forma syntetyczna czasownika "joan" dla "zu").'
+  explanation: '„Nora” = dokąd; „zoaz” = idziesz (forma syntetyczna czasownika „joan” dla „zu”).'
 - id: ex-mu-mc2
   type: multiple-choice
-  prompt: '"Sartu" i jego przeciwieństwo "irten" oznaczają odpowiednio:'
+  prompt: '„Sartu” i jego przeciwieństwo „irten” oznaczają odpowiednio:'
   options:
   - wchodzić / wychodzić
   - wchodzić na górę / schodzić
   - iść / przychodzić
   - otwierać / zamykać
   answer: 0
-  explanation: '"Sartu" = wchodzić (do środka); "irten" = wychodzić. "Wchodzić na górę / schodzić" to "igo / jaitsi", a "iść / przychodzić" to "joan / etorri".'
+  explanation: '„Sartu” = wchodzić (do środka); „irten” = wychodzić. „Wchodzić na górę / schodzić” to „igo / jaitsi”, a „iść / przychodzić” to „joan / etorri”.'
 - id: ex-mu-fc
   type: flashcards
   cards:

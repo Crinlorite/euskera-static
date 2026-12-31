@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" maanaam mooy…'
   options:
-  - Maa ngi jàng téere bi
-  - Jàng naa téere bi
-  - Jàngoon naa téere bi
-  - Dinaa jàng téere bi
+  - 'Maa ngi jàng téere bi'
+  - 'Jàng naa téere bi (tey)'
+  - 'Jàngoon naa téere bi'
+  - 'Dinaa jàng téere bi'
   answer: 2
   explanation: '*Nuen* mooy pase bu *dut* (man ko). *Irakurri nuen* mooy "jàngoon naa" (pase bu jeex).'
 - id: ex-a2-ir2-mc2

@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = nelaw naa ci awiyoŋ bi (pase). Yeneen yi: futir, lu doon, ak xalaat ci prezan.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Wuute nanu ak tren bu ñibbi bi = itzulerako trena galdu ___.
+  prompt: 'Wuute nanu ak tren bu ñibbi bi (démb) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK ci pase, nun: **genuen**. Nettali bu faral a am ci bépp tukki bu doy waar.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Am nanu jamono bu baax lool = oso ondo pasatu ___.
+  prompt: 'Am nanu jamono bu baax lool (démb) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = am jamono bu baax. Ci pase, nun: oso ondo pasatu **genuen**. Kàddu bi di dajale bépp tukki bu baax.'

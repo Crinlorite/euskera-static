@@ -19,7 +19,7 @@ exercises:
   - Errezeta
   - Ordutegia
   answer: 0
-  explanation: '*Errolda* = سجل السكان؛ *errolda-agiria* = إثبات التسجيل فيه (غير موقّع). الورقة الأكثر طلباً في البلدية.'
+  explanation: '*Errolda* = سجل السكان؛ *errolda-agiria* = إثبات التسجيل فيه (غير موقّع). الورقة الأكثر طلبًا في البلدية.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" تعني أن...'
@@ -27,7 +27,7 @@ exercises:
   - 'يمكنك الذهاب بدون موعد مسبق'
   - 'يجب طلب موعد عبر الموقع الإلكتروني'
   - 'الموقع الإلكتروني للمواعيد لا يعمل'
-  - 'سيتصلون بك هاتفياً لتحديد موعد'
+  - 'سيتصلون بك هاتفيًا لتحديد موعد'
   answer: 1
   explanation: '*Hitzordua* = الموعد (hitz + ordu: "ساعة الكلمة") + *eskatu* = طلب. جملة عصرنا.'
 - id: ex-a2-ge2-mc3
@@ -42,7 +42,7 @@ exercises:
   explanation: '*NANa* (nortasun-agiri nazionala) = بطاقة الهوية الوطنية. الباقي لحقيبة الوحدة السابقة 😄.'
 - id: ex-a2-ge2-fb1
   type: fill-in-blank
-  prompt: أريد أن أطلب موعداً = ___ eskatu nahi dut.
+  prompt: 'أريد أن أطلب موعدًا = ___ eskatu nahi dut.'
   answers:
   - hitzordua
   - hitzordu bat
@@ -51,14 +51,14 @@ exercises:
   - zita bat
   - ordua
   - txanda bat
-  explanation: '*Hitzordua eskatu* = طلب موعد. ستسمعها أيضاً كـ *txanda eskatu* (طلب دور).'
+  explanation: '*Hitzordua eskatu* = طلب موعد. ستسمعها أيضًا كـ *txanda eskatu* (طلب دور).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank
   prompt: ما هي الأوراق التي يجب أن أحضرها؟ = zer agiri ekarri behar ___?
   answers:
   - ditut
   - dut
-  explanation: 'الجمع (agiriak = عدة أوراق) → NOR-NORK بصيغة الجمع: behar **ditut**. الإجراءات الورقية دائماً بصيغة الجمع، للأسف.'
+  explanation: 'الجمع (agiriak = عدة أوراق) → NOR-NORK بصيغة الجمع: behar **ditut**. الإجراءات الورقية دائمًا بصيغة الجمع، للأسف.'
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:

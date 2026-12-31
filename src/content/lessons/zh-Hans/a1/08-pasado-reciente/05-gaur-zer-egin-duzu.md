@@ -36,12 +36,12 @@ exercises:
   explanation: 在巴斯克语中，及物动词的主语带有 NORK 标记 (-k)：Mikel**ek** 读了报纸。
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "我早餐吃了烤面包片和咖啡 = Tostadak eta kafea ___ ___ （填空：分词 + 用于“我”的助动词）。"
+  prompt: '我早餐吃了烤面包片和咖啡（今天） = Tostadak eta kafea ___ ___ （填空：分词 + 用于“我”的助动词）。'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "表示“吃/喝几样东西”时，使用 *ditut*（ukan 的复数助动词）：*hartu ditut*。也可以用 *gosaldu ditut*。"
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 我走路去了 euskaltegi = Euskaltegira oinez ___ ___ （填空：分词 + 助动词）。
+  prompt: '我走路去了 euskaltegi（今天） = Euskaltegira oinez ___ ___ （填空：分词 + 助动词）。'
   answers:
   - joan naiz
   explanation: 不及物动词 “Joan” + 第一人称的 “naiz” = “joan naiz”。

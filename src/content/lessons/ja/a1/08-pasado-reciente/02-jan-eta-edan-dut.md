@@ -34,13 +34,13 @@ exercises:
   explanation: "南バスク地方では *Gosaldu* は他動詞です（暗黙の目的語：朝食、をとります）。主語には NORK 格 (-k) が付き *Mikelek* となり、助動詞は *du* です。北バスク地方では *da* を使い、-k は付きません：*Mikel gosaldu da*。"
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: 私たちはパンを買いました = Ogia erosi ___.
+  prompt: '私たちはパンを買いました（今日） = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" は ukan をとります。「私たち」→ *dugu*。主語は *guk*。したがって、*guk ogia erosi dugu* となります。'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: 彼らはワインを飲みました = Ardoa edan ___.
+  prompt: '彼らはワインを飲みました（今日） = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" は ukan をとります。「彼ら」→ *dute*。主語は *haiek*。したがって、*haiek ardoa edan dute* となります。'

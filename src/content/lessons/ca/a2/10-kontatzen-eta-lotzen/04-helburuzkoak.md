@@ -58,30 +58,30 @@ exercises:
 - id: ex-a2-ko4-fc
   type: flashcards
   cards:
-  - eu: ikasteko
-    es: per aprendre
-  - eu: irakurtzeko
-    es: per llegir
-  - eu: lo egiteko
-    es: per dormir
-  - eu: ordaintzeko
-    es: per pagar
-  - eu: ikastera
-    es: a aprendre (moviment)
-  - eu: bazkaltzera
-    es: a dinar (moviment)
-  - eu: erostera noa
-    es: vaig a comprar
-  - eu: bisitatzera etorri dira
-    es: han vingut a visitar
-  - eu: zertarako?
-    es: per a què?
-  - eu: horretarako
-    es: per a això
-  - eu: laguntzeko prest
-    es: disposat/da a ajudar
-  - eu: denbora aurrezteko
-    es: per estalviar temps
+  - eu: "ikasteko"
+    es: "per aprendre"
+  - eu: "irakurtzeko"
+    es: "per llegir"
+  - eu: "lo egiteko"
+    es: "per dormir"
+  - eu: "ordaintzeko"
+    es: "per pagar"
+  - eu: "ikastera"
+    es: "a aprendre (moviment)"
+  - eu: "bazkaltzera"
+    es: "a dinar (moviment)"
+  - eu: "erostera noa"
+    es: "vaig a comprar"
+  - eu: "bisitatzera etorri dira"
+    es: "han vingut a visitar"
+  - eu: "zertarako?"
+    es: "per a què?"
+  - eu: "horretarako"
+    es: "per a això"
+  - eu: "laguntzeko prest"
+    es: "disposat/ada a ajudar"
+  - eu: "denbora aurrezteko"
+    es: "per estalviar temps"
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:

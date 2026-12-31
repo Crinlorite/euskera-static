@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"столик для двоих\". *-entzat* — это «для»; если впереди стоит число, существительное идёт без артикля (bi lagun + -entzat)."
+  explanation: '"Mahai bat bi lagunentzat" = «столик для двоих». *-entzat* — это «для»; если впереди стоит число, существительное идёт без артикля (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означает…'
@@ -31,23 +31,23 @@ exercises:
   - 'Я хочу отменить бронирование'
   - 'Я хочу пересесть за другой столик'
   answer: 1
-  explanation: '*Erreserba egin* — "забронировать". *Nahi dut* — "я хочу".'
+  explanation: '*Erreserba egin* — «забронировать». *Nahi dut* — «я хочу».'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 'Официант спрашивает: "На чьё имя?" = "___ izenean?"'
+  prompt: 'Официант спрашивает: «На чьё имя?» = "___ izenean?"'
   answers:
   - Noren
   - noren
   - Zeinen
-  explanation: '*Noren?* — вопросительная форма родительного падежа: "чей?", "кого?". *Noren izenean?* — это стандартная формула.'
+  explanation: '*Noren?* — вопросительная форма родительного падежа: «чей?», «кого?». *Noren izenean?* — это стандартная формула.'
 - id: ex-jat1-fb2
   type: fill-in-blank
-  prompt: '"На завтрашний вечер" = Bihar ___'
+  prompt: '«На завтрашний вечер» = Bihar ___'
   answers:
   - gauerako
   - Gauerako
   - arratserako
-  explanation: '*Gau* (ночь) + *-rako* (на/для) → *gauerako* — "на вечер".'
+  explanation: '*Gau* (ночь) + *-rako* (на/для) → *gauerako* — «на вечер».'
 - id: ex-jat1-fc
   type: flashcards
   cards:

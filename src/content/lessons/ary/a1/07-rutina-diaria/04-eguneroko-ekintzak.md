@@ -22,7 +22,7 @@ exercises:
   - غادي نفيق
   - كنت كنفيق
   answer: 1
-  explanation: 'الصيغة ديال العادة (-tzen + naiz/dut) كتعبّر على داكشي اللي كدير عادةً: "كنفيق" (كل نهار).'
+  explanation: 'الصيغة ديال العادة (-tzen + naiz/dut) كتعبّر على داكشي اللي كدير عادة: "كنفيق" (كل نهار).'
 - id: ex-04-ee-mc2
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" كتعني…'
@@ -32,77 +32,77 @@ exercises:
   - 'غادي نفطر غدا'
   - 'راني كنفطر دابا'
   answer: 1
-  explanation: '"Egunero" = كل نهار؛ "gosaltzen dut" = كنفطر (عادةً).'
+  explanation: '"Egunero" = كل نهار؛ "gosaltzen dut" = كنفطر (عادة).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
-  prompt: Esnatu (فاق) → الصيغة ديال العادة ___ (بالـ-n ديال صيغة العادة).
+  prompt: 'Esnatu (فاق) → الصيغة ديال العادة ___ (بالـ -n ديال صيغة العادة).'
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'الأفعال اللي كتسالي بـ-tu/-du كتبدّل هاد النهاية بـ "-tzen" فصيغة العادة: esna**tu** → esna**tzen**.'
+  explanation: 'الأفعال اللي كتسالي بـ -tu/-du كتبدّل هاد النهاية بـ "-tzen" فصيغة العادة: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (كلا) → الصيغة ديال العادة ___ (بالنهاية ديال صيغة العادة).
   answers:
   - jaten
   - jaten dut
-  explanation: 'الأفعال اللي كتسالي بـ-n كيتبدلو: ja**n** → ja**ten** (ماشي "janten"). القاعدة: -n فالآخر → "-ten".'
+  explanation: 'الأفعال اللي كتسالي بـ -n كيتبدلو: ja**n** → ja**ten** (ماشي "janten"). القاعدة: -n فالآخر → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs
   pairs:
-  - eu: esnatu
-    es: فاق
-  - eu: jaiki
-    es: ناض
-  - eu: dutxatu
-    es: دوّش
-  - eu: gosaldu
-    es: فطر
-  - eu: bazkaldu
-    es: تغدّا
-  - eu: afaldu
-    es: تعشّا
-  - eu: lan egin
-    es: خدم
-  - eu: lo egin
-    es: نعس
-  - eu: oheratu
-    es: تكّا (مشا ينعس)
+  - eu: "esnatu"
+    es: "فاق"
+  - eu: "jaiki"
+    es: "ناض"
+  - eu: "dutxatu"
+    es: "دوّش"
+  - eu: "gosaldu"
+    es: "فطر"
+  - eu: "bazkaldu"
+    es: "تغدّا"
+  - eu: "afaldu"
+    es: "تعشّا"
+  - eu: "lan egin"
+    es: "خدم"
+  - eu: "lo egin"
+    es: "نعس"
+  - eu: "oheratu"
+    es: "تكّا (مشى ينعس)"
 - id: ex-04-ee-fc
   type: flashcards
   cards:
-  - eu: esnatu / esnatzen naiz
-    es: فاق / كنفيق
-  - eu: jaiki / jaikitzen naiz
-    es: ناض / كننوض
-  - eu: dutxatu / dutxatzen naiz
-    es: دوّش / كندوّش
-  - eu: jantzi / janzten naiz
-    es: لبس / كنلبس
-  - eu: gosaldu / gosaltzen dut
-    es: فطر / كنفطر
-  - eu: bazkaldu / bazkaltzen dut
-    es: كلا / كناكل (الغدا)
-  - eu: afaldu / afaltzen dut
-    es: تعشّا / كنتعشّا
-  - eu: lan egin / lan egiten dut
-    es: خدم / كنخدم
-  - eu: lo egin / lo egiten dut
-    es: نعس / كننعس
-  - eu: oheratu / oheratzen naiz
-    es: تكّا / كنتكّا
-  - eu: lo-kuluxka egin
-    es: دار تعسيلة (القيلولة)
-  - eu: egunero
-    es: كل نهار / كاع النهارات
-  - eu: beti
-    es: ديما
-  - eu: askotan
-    es: بزاف د المرات
-  - eu: batzuetan
-    es: شي مرات
-  - eu: inoiz ez
-    es: عمّر
+  - eu: "esnatu / esnatzen naiz"
+    es: "فاق / كنفيق"
+  - eu: "jaiki / jaikitzen naiz"
+    es: "ناض / كننوض"
+  - eu: "dutxatu / dutxatzen naiz"
+    es: "دوّش / كندوّش"
+  - eu: "jantzi / janzten naiz"
+    es: "لبس / كنلبس"
+  - eu: "gosaldu / gosaltzen dut"
+    es: "فطر / كنفطر"
+  - eu: "bazkaldu / bazkaltzen dut"
+    es: "كلا / كناكل (الغدا)"
+  - eu: "afaldu / afaltzen dut"
+    es: "تعشّا / كنتعشّا"
+  - eu: "lan egin / lan egiten dut"
+    es: "خدم / كنخدم"
+  - eu: "lo egin / lo egiten dut"
+    es: "نعس / كننعس"
+  - eu: "oheratu / oheratzen naiz"
+    es: "تكّا / كنتكّا"
+  - eu: "lo-kuluxka egin"
+    es: "دار تعسيلة (القيلولة)"
+  - eu: "egunero"
+    es: "كل نهار / كاع النهارات"
+  - eu: "beti"
+    es: "ديما"
+  - eu: "askotan"
+    es: "بزاف ديال المرات"
+  - eu: "batzuetan"
+    es: "شي مرات"
+  - eu: "inoiz ez"
+    es: "عمّر"
 ---
 
 باش تقول شنو كدير كل نهار، الباسكية كتستعمل **الصيغة ديال العادة**: كتاخد الفعل (partizipio) وكتزيد ليه **-tzen** ولا **-ten**، ومن بعد كتجمعو مع الفعل المساعد **izan** (naiz, zara, da…) ولا **ukan** (dut, duzu, du…).

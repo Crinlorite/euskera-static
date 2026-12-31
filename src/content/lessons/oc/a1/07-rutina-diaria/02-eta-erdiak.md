@@ -13,17 +13,17 @@ covers:
 exercises:
 - id: ex-02-ee-mc1
   type: multiple-choice
-  prompt: Son es cinc e mieja. Cossí ac dides en basc?
+  prompt: 'Son es cinc e mieja. Com ac dides en basc?'
   options:
   - Bost eta erdi da
   - Bost eta erdiak dira
   - Bostak erdi dira
   - Bost erdi
   answer: 1
-  explanation: 'Entà "e mieja" s''emplegue "eta erdiak" (literaument "e miejes"; eth plurau va aciu). Eth nombre va sense "-ak" abans de "eta erdiak": "bost eta erdiak".'
+  explanation: 'Entà "e mieja" s''emplegue "eta erdiak" (literaument "e mieges"; eth plurau va aciu). Eth nombre va sense "-ak" abans de "eta erdiak": "bost eta erdiak".'
 - id: ex-02-ee-mc2
   type: multiple-choice
-  prompt: Son es tres e quart. Cossí ac dides?
+  prompt: 'Son es tres e quart. Com ac dides?'
   options:
   - Hiruak eta laurden
   - Hiruak eta laurdenak dira
@@ -33,7 +33,7 @@ exercises:
   explanation: '"Eta laurden" vò díder "e quart"; era ora va en plurau, e *hiru* hè *hirurak* (non *hiruak*): *Hirurak eta laurden dira*. Tanben ei corrècte *hiru eta laurdenak*, damb eth plurau sonque en *laurdenak*.'
 - id: ex-02-ee-mc3
   type: multiple-choice
-  prompt: Son es nau mens quart. Cossí ac dides?
+  prompt: 'Son es nau mens quart. Com ac dides?'
   options:
   - Bederatziak laurden gutxi dira
   - Bederatziak gutxi laurden
@@ -48,7 +48,7 @@ exercises:
   - bost
   - bortz
   - bost minutu
-  explanation: Es minutes que passen se díden damb "eta + nombre". Cinc = bost.
+  explanation: 'Es menutes que passen se diden damb "eta + nombre". Cinc = bost.'
 - id: ex-02-ee-fb2
   type: fill-in-blank
   prompt: Son es quate mens dètz = Laurak hamar ___ dira.

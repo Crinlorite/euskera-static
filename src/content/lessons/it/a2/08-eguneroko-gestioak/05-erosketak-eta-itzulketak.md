@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Posso provare questi pantaloni? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = provare. Con l'*ahalera*: proba **ditzaket** o, con la radice, **proba ditzaket** (plurale: il capo \"praka\" è al plurale, come in italiano)."
+  explanation: '*Probatu* = provare. Con l''*ahalera*: **proba ditzaket** (plurale: il capo "praka" è al plurale, come in italiano).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Mi sta piccolo; voglio cambiarlo = txiki geratzen zait; ___ nahi dut.

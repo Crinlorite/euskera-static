@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Hura zu bezain altua da" の意味は…'
   options:
-  - 彼は君より背が高い
-  - 彼は君と同じくらい背が高い
-  - 彼は君より背が低い
-  - 君は背が高い
+  - '彼はあなたより背が高い'
+  - '彼はあなたと同じくらい背が高い'
+  - '彼はあなたより背が低い'
+  - 'あなたは背が高い'
   answer: 1
-  explanation: '*Bezain* = 同等比較の「〜と同じくらい…」。*Zu bezain altua* = 君と同じくらい背が高い。'
+  explanation: '*Bezain* = 同等比較の「〜と同じくらい…」。*Zu bezain altua* = あなたと同じくらい背が高い。'
 - id: ex-a2-de2-mc2
   type: multiple-choice
   prompt: "「一番いい」はどう言いますか？"
@@ -37,51 +37,51 @@ exercises:
   answers:
   - politena
   - ederrena
-  explanation: '最上級: 形容詞 + -ena。*Polita → politena*。'
+  explanation: '最上級：形容詞 + -ena。*Polita → politena*。'
 - id: ex-a2-de2-fc
   type: flashcards
   cards:
-  - eu: bezain
-    es: 〜と同じくらい…
-  - eu: adina
-    es: 〜と同じくらい (量)
-  - eu: beste
-    es: 〜と同じくらい
-  - eu: zu bezain
-    es: 君と同じくらい…
-  - eu: zuk adina
-    es: 君と同じくらい
-  - eu: politena
-    es: 最も美しい
-  - eu: handiena
-    es: 最も大きい
-  - eu: txikiena
-    es: 最も小さい
-  - eu: onena
-    es: 最も良い
-  - eu: okerrena
-    es: 最も悪い
-  - eu: azkarrena
-    es: 最も速い
-  - eu: gehien
-    es: 一番〜なこと/もの
-  - eu: gutxien
-    es: 一番〜でないこと/もの
+  - eu: "bezain"
+    es: "〜と同じくらい…"
+  - eu: "adina"
+    es: "〜と同じくらい (量)"
+  - eu: "beste"
+    es: "〜と同じくらい"
+  - eu: "zu bezain"
+    es: "あなたと同じくらい…"
+  - eu: "zuk adina"
+    es: "あなたと同じくらい"
+  - eu: "politena"
+    es: "最も美しい"
+  - eu: "handiena"
+    es: "最も大きい"
+  - eu: "txikiena"
+    es: "最も小さい"
+  - eu: "onena"
+    es: "最も良い"
+  - eu: "okerrena"
+    es: "最も悪い"
+  - eu: "azkarrena"
+    es: "最も速い"
+  - eu: "gehien"
+    es: "一番〜なこと/もの"
+  - eu: "gutxien"
+    es: "一番〜でないこと/もの"
 - id: ex-a2-de2-mp
   type: match-pairs
   pairs:
-  - eu: zu bezain ona
-    es: 君と同じくらい良い
-  - eu: zuk adina ikasi
-    es: 君と同じくらい勉強する
-  - eu: mundu zabaleko handiena
-    es: 世界で最も大きい
-  - eu: denetan onena
-    es: すべての中で最も良い
-  - eu: lagun guztietan altuena
-    es: 友達の中で最も背が高い
-  - eu: gehien gustatzen zaidana
-    es: 私が一番好きなこと
+  - eu: "zu bezain ona"
+    es: "あなたと同じくらい良い"
+  - eu: "zuk adina ikasi"
+    es: "あなたと同じくらい勉強する"
+  - eu: "mundu zabaleko handiena"
+    es: "世界で最も大きい"
+  - eu: "denetan onena"
+    es: "すべての中で最も良い"
+  - eu: "lagun guztietan altuena"
+    es: "友達の中で最も背が高い"
+  - eu: "gehien gustatzen zaidana"
+    es: "私が一番好きなこと"
 ---
 
 このレッスンでは、比較の仲間を2つの要素で完成させます：

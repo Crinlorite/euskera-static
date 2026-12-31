@@ -14,20 +14,20 @@ exercises:
 - id: ex-09-02-mp
   type: match-pairs
   pairs:
-  - eu: mahaia
-    es: 탁자
-  - eu: aulkia
-    es: 의자
-  - eu: ohea
-    es: 침대
-  - eu: armairua
-    es: 옷장
-  - eu: sofa
-    es: 소파
-  - eu: telebista
-    es: 텔레비전
-  - eu: hozkailua
-    es: 냉장고
+  - eu: "mahaia"
+    es: "테이블"
+  - eu: "aulkia"
+    es: "의자"
+  - eu: "ohea"
+    es: "침대"
+  - eu: "armairua"
+    es: "옷장"
+  - eu: "sofa"
+    es: "소파"
+  - eu: "telebista"
+    es: "텔레비전"
+  - eu: "hozkailua"
+    es: "냉장고"
 - id: ex-09-02-mc1
   type: multiple-choice
   prompt: '"hozkailua"는 어느 방에 있나요?'

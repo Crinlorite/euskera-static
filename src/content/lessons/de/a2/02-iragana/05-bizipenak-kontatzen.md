@@ -5,7 +5,7 @@ code: 05-bizipenak-kontatzen
 unit: 02-iragana
 level: a2
 order: 5
-title: Bizipenak kontatzen — Erfahrungen in der Vergangenheit erzählen
+title: Bizipenak kontatzen – Erfahrungen in der Vergangenheit erzählen
 estimatedMinutes: 15
 covers:
 - a2-past-narrative
@@ -34,7 +34,7 @@ exercises:
   explanation: "Die Szene, die Beschreibung und Gewohnheiten stehen im Imperfekt. Die punktuellen Handlungen, die die Geschichte voranbringen, stehen im *burutua*."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: Vor einem Monat fuhr ich nach Donosti = *Duela hilabete Donostiara joan* ___ .
+  prompt: 'Vor einem Monat fuhr ich nach Donostia = *Duela hilabete Donostiara joan* ___ .'
   answers:
   - nintzen
   explanation: 'Punktuelles Ereignis in der Vergangenheit: *Partizip + nintzen*.'

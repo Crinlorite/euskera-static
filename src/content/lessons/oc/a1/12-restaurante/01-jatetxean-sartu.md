@@ -21,20 +21,20 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"ua taula entà dues persones\". *-entzat* ei \"entà\"; damb un nombre dauant eth nòm va sense article (bi lagun + -entzat)."
+  explanation: '"Mahai bat bi lagunentzat" = "ua taula entà dues persones". *-entzat* ei "entà"; damb un nombre deuant eth nòm va sense article (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" signifique…'
   options:
-  - 'Vòi pagar eth compde'
-  - 'Vòi hèr ua resèrva'
-  - 'Vòi anullar ua resèrva'
-  - 'Vòi cambiar de taula'
+  - 'Voi pagar era nòta'
+  - 'Voi hèr ua resèrva'
+  - 'Voi anullar ua resèrva'
+  - 'Voi cambiar de taula'
   answer: 1
-  explanation: '*Erreserba egin* — "hèr ua resèrva". *Nahi dut* — "vòi".'
+  explanation: '*Erreserba egin* — "hèr ua resèrva". *Nahi dut* — "voi".'
 - id: ex-jat1-fb1
   type: fill-in-blank
-  prompt: 'Eth cambrèr demane: "A nòm de qui?" = "___ izenean?"'
+  prompt: 'Eth crambèr demane: "A nòm de qui?" = "___ izenean?"'
   answers:
   - Noren
   - noren
@@ -51,34 +51,34 @@ exercises:
 - id: ex-jat1-fc
   type: flashcards
   cards:
-  - eu: jatetxea
-    es: restaurant
-  - eu: erretegia
-    es: grasilha, rostidor
-  - eu: sagardotegia
-    es: sidreria
-  - eu: pizzeria
-    es: pizzeria
-  - eu: hanburgeseria
-    es: amburgueseria
-  - eu: elkartea
-    es: societat gastronomica
-  - eu: mahaia
-    es: taula
-  - eu: zerbitzaria
-    es: cambrèr, cambrèra
-  - eu: bezeroa
-    es: client
-  - eu: erreserba
-    es: resèrva
-  - eu: Mahai bat, mesedez
-    es: Ua taula, se vos platz
-  - eu: Lau lagunentzat
-    es: Entà quate persones
-  - eu: Noren izenean?
-    es: A nòm de qui?
-  - eu: Bihar gauerako
-    es: Entara net de deman
+  - eu: "jatetxea"
+    es: "restaurant"
+  - eu: "erretegia"
+    es: "gresilha, rostidor"
+  - eu: "sagardotegia"
+    es: "cidreria"
+  - eu: "pizzeria"
+    es: "pizzeria"
+  - eu: "hanburgeseria"
+    es: "amborgeseria"
+  - eu: "elkartea"
+    es: "societat gastronomica"
+  - eu: "mahaia"
+    es: "taula"
+  - eu: "zerbitzaria"
+    es: "crambèr, crambèra"
+  - eu: "bezeroa"
+    es: "client"
+  - eu: "erreserba"
+    es: "resèrva"
+  - eu: "Mahai bat, mesedez"
+    es: "Ua taula, se vos platz"
+  - eu: "Lau lagunentzat"
+    es: "Entà quate persones"
+  - eu: "Noren izenean?"
+    es: "A nòm de qui?"
+  - eu: "Bihar gauerako"
+    es: "Entara net de deman"
 - id: ex-jat1-mp
   type: match-pairs
   pairs:

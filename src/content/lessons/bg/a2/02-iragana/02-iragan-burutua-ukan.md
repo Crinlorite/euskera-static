@@ -20,7 +20,7 @@ exercises:
   - Прочетох книгата
   - Ще прочета книгата
   answer: 2
-  explanation: '*Nuen* е миналото време на *dut* (аз го). *Irakurri nuen* = "прочетох" (завършено минало).'
+  explanation: '*Nuen* е миналото време на *dut* (аз го). *Irakurri nuen* = "прочетох" (минало свършено).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
   prompt: Коя форма на "ukan" в минало време съответства на "те го"?
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "те го" (ед.ч.), минало. *Zituzten* би било за множествено число.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Купих билетите = Sarrerak erosi ___ .
+  prompt: 'Купих билетите (вчера) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Понеже допълнението е в множествено число (sarrerak), спомагателният глагол е в множествено число: *nituen*.'

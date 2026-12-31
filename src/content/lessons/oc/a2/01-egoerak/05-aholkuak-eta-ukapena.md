@@ -16,25 +16,25 @@ exercises:
   type: multiple-choice
   prompt: '"Ez erre" signifique…'
   options:
-  - Non fumes
-  - Fuma
-  - Èi fumat
-  - Estau en tot fumar
+  - 'Non humes'
+  - 'Huma'
+  - 'È humat'
+  - 'Sò en tot humar'
   answer: 0
-  explanation: 'Er imperatiu negatiu se forme damb *ez* + participi: *ez erre* = non fumes.'
+  explanation: 'Er imperatiu negatiu se forme damb *ez* + participi: *ez erre* = non humes.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" ei…'
   options:
-  - 'T''as repausat melhor'
-  - 'Vòi repausar-me melhor'
-  - 'Ei melhor que non te repauses'
-  - 'Ei melhor que te repauses'
+  - 'T''as repausat milhor'
+  - 'Voi repausar-me milhor'
+  - 'Ei milhor que non te repauses'
+  - 'Ei milhor que te repauses'
   answer: 3
-  explanation: '*Hobe duzu + -tzea* = "ei melhor que (tu)…" — formula clau entà dar conselhs.'
+  explanation: '*Hobe duzu + -tzea* = "ei milhor que (tu)…" — formula clau entà dar conselhs.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
-  prompt: Non manges tant = ___ jan hainbeste.
+  prompt: 'Non minges tant = ___ jan hainbeste.'
   answers:
   - ez
   - ez ezazu
@@ -42,7 +42,7 @@ exercises:
   explanation: 'Er imperatiu negatiu simple ei *ez* + participi: *ez jan*.'
 - id: ex-a2-eg5-fb2
   type: fill-in-blank
-  prompt: Serie melhor caminar mès = Hobe litzateke gehiago ___.
+  prompt: 'Serie milhor caminar mès = Hobe litzateke gehiago ___.'
   answers:
   - ibiltzea
   - ibili
@@ -50,45 +50,45 @@ exercises:
   - oinez ibili
   - paseatzea
   - paseatu
-  explanation: 'Darrèr de *hobe litzateke* (serie melhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
+  explanation: 'Darrèr de *hobe litzateke* (serie milhor) emplegam eth vèrb nominalizat en *-tzea*: *ibiltzea*.'
 - id: ex-a2-eg5-fc
   type: flashcards
   cards:
-  - eu: ez erre
-    es: non fumes
-  - eu: ez edan alkoholik
-    es: non beues alcòl
-  - eu: ez gehiegi jan
-    es: non manges tròp
-  - eu: ez geratu ohean
-    es: non te quedes en lèit
-  - eu: ez hartu hotzik
-    es: non prengues heired
-  - eu: hobe duzu...
-    es: ei melhor que tu...
-  - eu: komeni zaizu
-    es: te conven
-  - eu: aholkua ematea
-    es: dar un conselh
-  - eu: garrantzitsua da
-    es: ei important
-  - eu: saiatu
-    es: provar
+  - eu: "ez erre"
+    es: "non humes"
+  - eu: "ez edan alkoholik"
+    es: "non beues alcoòl"
+  - eu: "ez gehiegi jan"
+    es: "non minges tròp"
+  - eu: "ez geratu ohean"
+    es: "non te quedes en lhet"
+  - eu: "ez hartu hotzik"
+    es: "non prengues heired"
+  - eu: "hobe duzu..."
+    es: "ei milhor que tu..."
+  - eu: "komeni zaizu"
+    es: "te conven"
+  - eu: "aholkua ematea"
+    es: "dar un conselh"
+  - eu: "garrantzitsua da"
+    es: "ei important"
+  - eu: "saiatu"
+    es: "provar"
 - id: ex-a2-eg5-mp
   type: match-pairs
   pairs:
-  - eu: Ez erre
-    es: Non fumes
-  - eu: Ez edan asko
-    es: Non beues fòrça
-  - eu: Hartu fruta
-    es: Minja fruta
-  - eu: Egin kirola
-    es: Hè espòrt
-  - eu: Ondo lo egin
-    es: Dormís ben
-  - eu: Saiatu lasai egoten
-    es: Ensatja d'estar tranquil
+  - eu: "Ez erre"
+    es: "Non humes"
+  - eu: "Ez edan asko"
+    es: "Non beues fòrça"
+  - eu: "Hartu fruta"
+    es: "Minja fruta"
+  - eu: "Egin kirola"
+    es: "Hè espòrt"
+  - eu: "Ondo lo egin"
+    es: "Dormís ben"
+  - eu: "Saiatu lasai egoten"
+    es: "Prova d'èster tranquil"
 ---
 
 Aguesta leçon intègre es tres tèmes dera unitat: dam **conselhs**, proïbicions e recomandacions entà ua vida sana. Vas a apréner er **imperatiu negatiu** e un bon nombre de formules A2 fòrça productives entà opinar sus çò que conven hèr.

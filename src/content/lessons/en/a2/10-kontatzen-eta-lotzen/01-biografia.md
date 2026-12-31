@@ -5,7 +5,7 @@ code: 01-biografia
 unit: 10-kontatzen-eta-lotzen
 level: a2
 order: 1
-title: Biography — Telling a Life Story
+title: 'Biografia — telling a life story'
 estimatedMinutes: 14
 covers:
 - a2-biography
@@ -19,7 +19,7 @@ exercises:
     - "I moved to Vitoria in 1990"
     - "I worked in Vitoria until 1990"
   answer: 1
-  explanation: "*Jaio* = to be born: jaio nintzen = I was born. With the year in the inessive case: 1990**ean** (in 1990; *hamar* ends in a consonant: compare with 1982**an**)."
+  explanation: '*Jaio* = to be born: jaio nintzen = I was born. With the year in the locative case: 1990**ean** (in 1990; *hamar* ends in a consonant: compare with 1982**an**).'
 - id: ex-a2-ko1-mc2
   type: multiple-choice
   prompt: What is the natural ORDER of a biography?

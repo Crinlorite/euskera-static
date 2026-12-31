@@ -54,7 +54,7 @@ exercises:
   type: fill-in-blank
   prompt: "Este foarte frig = hotz handia ___ du."
   answers: ["egiten", "ari"]
-  explanation: "Fenomenele cu *egin* la prezentul obișnuit: hotz/bero handia **egiten du** (este foarte frig/cald). Pentru „chiar acum” merge și *ari*: hotz handia **ari du**."
+  explanation: 'Fenomenele cu *egin* la prezentul habitual: hotz/bero handia **egiten du** (este foarte frig/cald). Pentru „chiar acum” merge și *ari*: hotz handia **ari du**.'
 - id: ex-a2-et4-fc
   type: flashcards
   cards:

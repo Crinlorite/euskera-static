@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-10-03-mc1
   type: multiple-choice
-  prompt: Как представить кого-то, кто стоит рядом с вами? "Это моя подруга"
+  prompt: 'Как представить кого-то, кто стоит рядом с вами? «Это моя подруга»'
   options:
   - Hau nire laguna da
   - Ni nire laguna naiz
@@ -40,7 +40,7 @@ exercises:
   - 'Он/она мой/моя коллега по работе'
   - 'Он/она мой/моя одноклассник/одноклассница'
   answer: 2
-  explanation: '"Bera" = он/она, "lankidea" = коллега, "da" = есть (форма глагола ''быть'').'
+  explanation: '"Bera" = он/она, "lankidea" = коллега, "da" = есть (форма глагола «быть»).'
 - id: ex-10-03-mp
   type: match-pairs
   pairs:
@@ -59,24 +59,24 @@ exercises:
 - id: ex-10-03-fc
   type: flashcards
   cards:
-  - eu: Nor da hau?
-    es: Кто это?
-  - eu: Hau nire laguna da.
-    es: Это моя подруга.
-  - eu: Hau Egoitz da.
-    es: Это Egoitz.
-  - eu: Bera nire bizilaguna da.
-    es: Он/она мой сосед/моя соседка.
-  - eu: Bera erizaina da.
-    es: Он/она медбрат/медсестра.
-  - eu: Hauek nire lankideak dira.
-    es: Это мои коллеги.
-  - eu: Pozten naiz zu ezagutzeaz
-    es: Приятно познакомиться.
-  - eu: Aspaldiko!
-    es: Давно не виделись!
-  - eu: Ezagutzen al duzu?
-    es: Ты его/её знаешь?
+  - eu: "Nor da hau?"
+    es: "Кто это?"
+  - eu: "Hau nire laguna da."
+    es: "Это моя подруга."
+  - eu: "Hau Egoitz da."
+    es: "Это Эгойц."
+  - eu: "Bera nire bizilaguna da."
+    es: "Он/она мой сосед/моя соседка."
+  - eu: "Bera erizaina da."
+    es: "Он/она медбрат/медсестра."
+  - eu: "Hauek nire lankideak dira."
+    es: "Это мои коллеги."
+  - eu: "Pozten naiz zu ezagutzeaz"
+    es: "Приятно познакомиться."
+  - eu: "Aspaldiko!"
+    es: "Давно не виделись!"
+  - eu: "Ezagutzen al duzu?"
+    es: "Ты его/её знаешь?"
 ---
 
 До сих пор вы научились говорить о себе (*Ni X naiz*) и о вашем собеседнике (*Zu X zara*). В этом уроке вы добавите недостающий элемент: **говорить о другом человеке**, представлять его, говорить, кто он и чем занимается.

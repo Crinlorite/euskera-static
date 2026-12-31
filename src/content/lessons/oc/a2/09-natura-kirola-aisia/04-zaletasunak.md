@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Irakurtzea gustatzen zait" signifique…'
   options:
-  - Vòi liéger ara
-  - M'agrade liéger
-  - Sabi liéger
-  - Estau en tot liéger
+  - 'Voi liéger ara'
+  - 'M''agrade liéger'
+  - 'Sabi liéger'
+  - 'Sò en tot liéger'
   answer: 1
-  explanation: 'Eth vèrb en *-tzea* se convertís en "causa": irakur**tzea** = eth liéger → m''agrade LIÉGER. Er element clau dera leccion.'
+  explanation: 'Eth vèrb en *-tzea* se convertís en "causa": irakur**tzea** = eth liéger → m''agrade LIÉGER. Er element clau dera leçon.'
 - id: ex-a2-na4-mc2
   type: multiple-choice
   prompt: Quina ei ben construïda entà díder "m'encante codinar"?
@@ -80,18 +80,18 @@ exercises:
 - id: ex-a2-na4-mp
   type: match-pairs
   pairs:
-  - eu: Irakurtzea gustatzen zait
-    es: M'agrade liéger
-  - eu: Abestea gustatzen zaio
-    es: Li agrade cantar
-  - eu: Bidaiatzea gustatzen zaigu
-    es: Mos agrade viatjar
-  - eu: Margotzen dakit
-    es: Sabi pintar
-  - eu: Dantzatzera noa
-    es: Vau a balhar
-  - eu: Kozinatzen ari naiz
-    es: Sò en tot codinar
+  - eu: "Irakurtzea gustatzen zait"
+    es: "M'agrade liéger"
+  - eu: "Abestea gustatzen zaio"
+    es: "Li agrade cantar"
+  - eu: "Bidaiatzea gustatzen zaigu"
+    es: "Mos agrade viatjar"
+  - eu: "Margotzen dakit"
+    es: "Sabi pintar"
+  - eu: "Dantzatzera noa"
+    es: "Vau a dançar"
+  - eu: "Kozinatzen ari naiz"
+    es: "Sò en tot codinar"
 ---
 
 Qué hès quan non hès arren? Aguesta leçon tracte sus es **aficions** — e der element de gramatica que les govèrne: eth vèrb convertit en substantiu damb **-tzea** (*irakurtzea* = "eth liéger").

@@ -24,7 +24,7 @@ exercises:
   explanation: '"Atzo" = ager; "arratsaldean" = de vrèspe. Combinadi: "ager de vrèspe".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Vòs díder "Aguest maitin èi esdejoat en casa". Com ac dides?
+  prompt: 'Vòs díder "Aguest maitin è esdejoat en casa". Com ac dides?'
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
@@ -44,7 +44,7 @@ exercises:
   explanation: '"Askotan" = soent, fòrça còps. "Behin" = un còp (acostume a acompanhar accions puntuaus).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
-  prompt: Deman passat = ___ (emplena era paraula).
+  prompt: 'Deman passat = ___ (aumplís era paraula).'
   answers:
   - etzi
   - Etzi
@@ -52,24 +52,24 @@ exercises:
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
-  - eu: gaur
-    es: aué
-  - eu: atzo
-    es: ager
-  - eu: bihar
-    es: deman
-  - eu: etzi
-    es: depús deman
-  - eu: gaur goizean
-    es: aguest maitin
-  - eu: gaur arratsaldean
-    es: aguest vrèspe
-  - eu: atzo gauean
-    es: ager ath ser
-  - eu: orain
-    es: ara
-  - eu: lehen
-    es: abans
+  - eu: "gaur"
+    es: "aué"
+  - eu: "atzo"
+    es: "ager"
+  - eu: "bihar"
+    es: "deman"
+  - eu: "etzi"
+    es: "deman passat"
+  - eu: "gaur goizean"
+    es: "aguest maitin"
+  - eu: "gaur arratsaldean"
+    es: "aguest vrèspe"
+  - eu: "atzo gauean"
+    es: "ager ath ser"
+  - eu: "orain"
+    es: "ara"
+  - eu: "lehen"
+    es: "abans"
 - id: ex-04-nm-fc
   type: flashcards
   cards:

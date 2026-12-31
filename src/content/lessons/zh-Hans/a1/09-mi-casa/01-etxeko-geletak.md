@@ -13,18 +13,18 @@ exercises:
 - id: ex-09-01-mp
   type: match-pairs
   pairs:
-  - eu: sukaldea
-    es: 厨房
-  - eu: logela
-    es: 卧室
-  - eu: komuna
-    es: 卫生间
-  - eu: egongela
-    es: 客厅
-  - eu: sarrera
-    es: 门厅
-  - eu: korridorea
-    es: 走廊
+  - eu: "sukaldea"
+    es: "厨房"
+  - eu: "logela"
+    es: "卧室"
+  - eu: "komuna"
+    es: "卫生间"
+  - eu: "egongela"
+    es: "客厅"
+  - eu: "sarrera"
+    es: "玄关 / 入口"
+  - eu: "korridorea"
+    es: "走廊"
 - id: ex-09-01-mc1
   type: multiple-choice
   prompt: 你想洗个澡。你去哪个房间？

@@ -5,7 +5,7 @@ code: 04-eguneroko-ekintzak
 unit: 07-rutina-diaria
 level: a1
 order: 4
-title: Tägliche Handlungen und der habituale Aspekt
+title: 'Tägliche Handlungen und der habituelle Aspekt'
 estimatedMinutes: 12
 covers:
 - daily-routine
@@ -15,34 +15,34 @@ covers:
 exercises:
 - id: ex-04-ee-mc1
   type: multiple-choice
-  prompt: Was bedeutet "esnatzen naiz"?
+  prompt: 'Was bedeutet „esnatzen naiz“?'
   options:
   - ich bin aufgewacht
   - ich wache auf
   - ich werde aufwachen
   - ich wachte gerade auf
   answer: 1
-  explanation: 'Der habituale Aspekt (-tzen + naiz/dut) drückt aus, was du normalerweise tust: „ich wache auf“ (jeden Tag).'
+  explanation: 'Der habituelle Aspekt (-tzen + naiz/dut) drückt aus, was du normalerweise tust: „ich wache auf“ (jeden Tag).'
 - id: ex-04-ee-mc2
   type: multiple-choice
-  prompt: '"Egunero gosaltzen dut" bedeutet…'
+  prompt: '„Egunero gosaltzen dut“ bedeutet…'
   options:
   - 'Ich habe heute gefrühstückt'
   - 'Ich frühstücke jeden Tag'
   - 'Ich werde morgen frühstücken'
   - 'Ich frühstücke gerade'
   answer: 1
-  explanation: '"Egunero" = jeden Tag; "gosaltzen dut" = ich frühstücke (gewohnheitsmäßig).'
+  explanation: '„Egunero“ = jeden Tag; „gosaltzen dut“ = ich frühstücke (gewohnheitsmäßig).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
-  prompt: Esnatu (aufwachen) → habituale Form ___ (mit der Endung des habitualen Aspekts).
+  prompt: 'Esnatu (aufwachen) → habituelle Form ___ (mit der Endung des habituellen Aspekts).'
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Verben, die auf -tu/-du enden, ersetzen diese Endung für den habitualen Aspekt durch „-tzen“: esna**tu** → esna**tzen**.'
+  explanation: 'Verben, die auf -tu/-du enden, ersetzen diese Endung für den habituellen Aspekt durch „-tzen“: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
-  prompt: Jan (essen) → habituale Form ___ (mit der Endung des habitualen Aspekts).
+  prompt: 'Jan (essen) → habituelle Form ___ (mit der Endung des habituellen Aspekts).'
   answers:
   - jaten
   - jaten dut
@@ -118,13 +118,13 @@ Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituell
 
 > Zwei Hinweise: Nach *s, z, x, ts, tz, tx* bekommen auch die Verben auf *-tu* **-ten** (*ahaztu* → *ahazten*); und Verben, die nicht auf *-tu/-du*, *-n* oder *-i* enden, hängen einfach **-tzen** an (*atera* → *ateratzen*).
 
-> Das Verb *jan* (essen) wird **nicht** zu *janten*, sondern zu *jaten* — das finale „n“ fällt weg. Dasselbe gilt für *edan* → *edaten*, *egon* → *egoten*.
+> Das Verb *jan* (essen) wird **nicht** zu *janten*, sondern zu *jaten* – das finale „n“ fällt weg. Dasselbe gilt für *edan* → *edaten*, *egon* → *egoten*.
 
 ## Alltägliche Verben
 
 ### NOR (Hilfsverb **izan**: naiz, zara, da…)
 
-Diese werden **mit izan** verwendet, weil sie intransitiv sind — das Subjekt erfährt die Handlung ohne ein Objekt:
+Diese werden **mit izan** verwendet, weil sie intransitiv sind – das Subjekt erfährt die Handlung ohne ein Objekt:
 
 | Partizip | Habitueller Aspekt | Bedeutung |
 |---|---|---|
@@ -155,7 +155,7 @@ Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 | *irakurri* | *irakurtzen dut* | ich lese |
 | *erosi* | *erosten dut* | ich kaufe |
 
-> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Einheit ausführlich behandelt — für den Moment merke dir die Verb + Hilfsverb-Paare.
+> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Einheit ausführlich behandelt – für den Moment merke dir die Verb + Hilfsverb-Paare.
 
 ## Häufigkeitsadverbien
 
@@ -174,12 +174,12 @@ Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 
 ## Verbundene Beispiele
 
-> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* — Jeden Tag wache ich um sieben auf und dusche.
+> *Egunero zazpietan esnatzen naiz eta dutxatzen naiz.* – Jeden Tag wache ich um sieben auf und dusche.
 >
-> *Goizean kafea hartzen dut.* — Morgens trinke ich Kaffee.
+> *Goizean kafea hartzen dut.* – Morgens trinke ich Kaffee.
 >
-> *Askotan lagunekin afaltzen dut.* — Oft esse ich mit Freunden zu Abend.
+> *Askotan lagunekin afaltzen dut.* – Oft esse ich mit Freunden zu Abend.
 >
-> *Batzuetan lo-kuluxka egiten dut bazkalostean.* — Manchmal mache ich nach dem Mittagessen ein Nickerchen.
+> *Batzuetan lo-kuluxka egiten dut bazkalostean.* – Manchmal mache ich nach dem Mittagessen ein Nickerchen.
 
-> **Hinweis:** *bazkalostean* = „nach dem Mittagessen“ (wörtlich: „nach dem Essen“). Die baskische Kultur hat kompakte Wörter für alltägliche Konzepte wie dieses kurze Nickerchen — *lo-kuluxka* ist genau das.
+> **Hinweis:** *bazkalostean* = „nach dem Mittagessen“ (wörtlich: „nach dem Essen“). Die baskische Kultur hat kompakte Wörter für alltägliche Konzepte wie dieses kurze Nickerchen – *lo-kuluxka* ist genau das.

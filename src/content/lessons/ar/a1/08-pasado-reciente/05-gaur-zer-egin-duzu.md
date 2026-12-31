@@ -36,12 +36,12 @@ exercises:
   explanation: 'في اللغة الباسكية، يأخذ فاعل الأفعال المتعدية علامة NORK (-k): Mikel**ek** قرأ الجريدة.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "أفطرت خبزًا محمصًا وقهوة = *Tostadak eta kafea* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد لضمير \"أنا\")."
+  prompt: 'أفطرت خبزًا محمصًا وقهوة (اليوم) = *Tostadak eta kafea* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد لضمير "أنا").'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "للتعبير عن \"تناول/أكل عدة أشياء\"، نستخدم *ditut* (الفعل المساعد للجمع من *ukan*): *hartu ditut*. وتصلح أيضًا *gosaldu ditut*."
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 'ذهبت إلى معهد اللغة الباسكية سيرًا على الأقدام = *Euskaltegira oinez* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد).'
+  prompt: 'ذهبت إلى الـ euskaltegi سيرًا على الأقدام (اليوم) = *Euskaltegira oinez* ___ ___ (املأ الفراغ: partizipioa + الفعل المساعد).'
   answers:
   - joan naiz
   explanation: '"Joan" فعل لازم + "naiz" لضمير المتكلم المفرد = "joan naiz".'

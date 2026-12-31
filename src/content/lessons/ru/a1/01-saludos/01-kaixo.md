@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Привет
-  - eu: Hepa / Aupa
-    es: Привет! (неформально)
-  - eu: Egun on
-    es: Доброе утро
-  - eu: Eguerdi on
-    es: Добрый день (в полдень)
-  - eu: Arratsalde on
-    es: Добрый день
-  - eu: Gabon
-    es: Доброй ночи
-  - eu: Aspaldiko
-    es: Сколько лет, сколько зим!
-  - eu: Agur
-    es: До свидания
-  - eu: Gero arte
-    es: До скорого
-  - eu: Bihar arte
-    es: До завтра
-  - eu: Ondo ibili
-    es: Всего хорошего
-  - eu: Eskerrik asko
-    es: Большое спасибо
-  - eu: Ez horregatik
-    es: Не за что
+  - eu: "Kaixo"
+    es: "Привет"
+  - eu: "Hepa / Aupa"
+    es: "Привет! (неформально)"
+  - eu: "Egun on"
+    es: "Доброе утро"
+  - eu: "Eguerdi on"
+    es: "Добрый день (в полдень)"
+  - eu: "Arratsalde on"
+    es: "Добрый день"
+  - eu: "Gabon"
+    es: "Добрый вечер / Доброй ночи"
+  - eu: "Aspaldiko"
+    es: "Сколько лет, сколько зим!"
+  - eu: "Agur"
+    es: "До свидания"
+  - eu: "Gero arte"
+    es: "До скорого"
+  - eu: "Bihar arte"
+    es: "До завтра"
+  - eu: "Ondo ibili"
+    es: "Всего хорошего"
+  - eu: "Eskerrik asko"
+    es: "Большое спасибо"
+  - eu: "Ez horregatik"
+    es: "Не за что"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Привет
-  - eu: Agur
-    es: До свидания
-  - eu: Egun on
-    es: Доброе утро
-  - eu: Gabon
-    es: Спокойной ночи
-  - eu: Gero arte
-    es: До встречи
-  - eu: Eskerrik asko
-    es: Большое спасибо
+  - eu: "Kaixo"
+    es: "Привет"
+  - eu: "Agur"
+    es: "До свидания"
+  - eu: "Egun on"
+    es: "Доброе утро"
+  - eu: "Gabon"
+    es: "Добрый вечер / Доброй ночи"
+  - eu: "Gero arte"
+    es: "До скорого"
+  - eu: "Eskerrik asko"
+    es: "Большое спасибо"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Добрый день (после обеда) = Arratsalde ___.'

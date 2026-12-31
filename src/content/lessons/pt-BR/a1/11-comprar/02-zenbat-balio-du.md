@@ -43,7 +43,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"O quilo está a 5 euros\" = Kiloa bost ___ dago."
   answers: ["eurotan", "euroan"]
-  explanation: "Para preços \"a X euros\", usa-se o inesivo: *eurotan* ou *euroan*. As duas formas estão certas."
+  explanation: 'Para preços "a X euros", usa-se o inessivo: *eurotan* ou *euroan*. As duas formas estão certas.'
 - id: ex-prec-fc
   type: flashcards
   cards:

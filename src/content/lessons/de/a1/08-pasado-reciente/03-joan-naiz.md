@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-03-jn-mc1
   type: multiple-choice
-  prompt: '"Etxera joan naiz" bedeutet …'
+  prompt: '„Etxera joan naiz“ bedeutet …'
   options:
   - Ich gehe nach Hause
   - Ich bin nach Hause gegangen
   - Ich werde nach Hause kommen
   - Ich bin zu Hause
   answer: 1
-  explanation: '"Joan" + "naiz" ohne -tzen kennzeichnet die nahe Vergangenheit: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
+  explanation: '„Joan“ + „naiz“ ohne -tzen kennzeichnet die nahe Vergangenheit: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Warum verwendet „joan“ das Hilfsverb naiz und nicht dut?
@@ -44,13 +44,13 @@ exercises:
   explanation: '*Etorri* (kommen) ist intransitiv: es verwendet *izan*. „Sie“ → *da*. Ohne -k beim Subjekt. Ergebnis: *Maialen berandu etorri da*.'
 - id: ex-03-jn-fb1
   type: fill-in-blank
-  prompt: Ich bin spät aufgewacht = Berandu esnatu ___.
+  prompt: 'Ich bin spät aufgewacht (heute) = Berandu esnatu ___.'
   answers:
   - naiz
   explanation: '„Esnatu“ (aufwachen) ist intransitiv: es verwendet izan; „ich“ → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: Sie sind ins Kino gegangen = Zinera joan ___.
+  prompt: 'Sie sind ins Kino gegangen (heute) = Zinera joan ___.'
   answers:
   - dira
   explanation: '„Joan“ verwendet izan; „sie“ (Plural) → *dira*. Ergebnis: *haiek zinera joan dira*.'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Sie sind gegangen' }
 ---
 
-**Intransitive Verben** sind solche, die **kein Objekt haben**: Niemand *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
+**Intransitive Verben** sind solche, die **kein Objekt haben**: Niemand *geht etwas* – man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -171,20 +171,20 @@ Mit *joan* (gehen):
 
 ## Typische Sätze
 
-- *Goizeko zazpietan esnatu naiz.* — Ich bin um sieben Uhr morgens aufgewacht.
-- *Lanera autobusez joan naiz.* — Ich bin mit dem Bus zur Arbeit gefahren.
-- *Etxera oinez etorri naiz.* — Ich bin zu Fuß nach Hause gekommen.
-- *Egoitz berandu jaiki da gaur.* — Egoitz ist heute spät aufgestanden.
-- *Gu zinera joan gara.* — Wir sind ins Kino gegangen.
-- *Haiek tabernan egon dira.* — Sie sind in der Bar gewesen.
+- *Goizeko zazpietan esnatu naiz.* – Ich bin um sieben Uhr morgens aufgewacht.
+- *Lanera autobusez joan naiz.* – Ich bin mit dem Bus zur Arbeit gefahren.
+- *Etxera oinez etorri naiz.* – Ich bin zu Fuß nach Hause gekommen.
+- *Egoitz berandu jaiki da gaur.* – Egoitz ist heute spät aufgestanden.
+- *Gu zinera joan gara.* – Wir sind ins Kino gegangen.
+- *Haiek tabernan egon dira.* – Sie sind in der Bar gewesen.
 
 ## Verneinung
 
-> *Ez naiz lanera joan.* — Ich bin nicht zur Arbeit gegangen.
+> *Ez naiz lanera joan.* – Ich bin nicht zur Arbeit gegangen.
 >
-> *Ez da etorri.* — Er/Sie ist nicht gekommen.
+> *Ez da etorri.* – Er/Sie ist nicht gekommen.
 >
-> *Ez gara goiz esnatu.* — Wir sind nicht früh aufgewacht.
+> *Ez gara goiz esnatu.* – Wir sind nicht früh aufgewacht.
 
 ## Mini-Dialog
 

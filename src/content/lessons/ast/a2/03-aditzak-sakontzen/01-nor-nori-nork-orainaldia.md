@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = "(yo) y lo (a él/ella)" — el -o- en metá marca NORI 3ª persona.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "Merqué-y un regalu a Ainara = Ainarari opari bat erosi ___ ."
+  prompt: 'Merqué-y un regalu a Ainara (güei) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK 1ª pers. con NORI=él/ella. Y *Ainarari* lleva la marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc
@@ -69,18 +69,18 @@ exercises:
 - id: ex-a2-ad1-mp
   type: match-pairs
   pairs:
-  - eu: eman dizut
-    es: dítelo
-  - eu: eman diot
-    es: di-ylo
-  - eu: eman digute
-    es: diéronnoslo
-  - eu: esan dizut
-    es: díxitelo
-  - eu: esan diot
-    es: díxi-ylo
-  - eu: erakutsi dit
-    es: enseñómo
+  - eu: "eman dizut"
+    es: "dítelo"
+  - eu: "eman diot"
+    es: "di-ylo"
+  - eu: "eman digute"
+    es: "diéronnoslo"
+  - eu: "esan dizut"
+    es: "díxitelo"
+  - eu: "esan diot"
+    es: "díxi-ylo"
+  - eu: "erakutsi dit"
+    es: "enseñómelo"
 ---
 
 El **NOR-NORI-NORK** ye'l verbu de **tres argumentos**: daquién (NORK) fai daqué (NOR) **a daquién** (NORI). N'asturianu correspuende a les construcciones con pronome doble — *dóitelo*, *díxi-ylo*, *enseñómelo*.

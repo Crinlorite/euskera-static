@@ -14,20 +14,20 @@ exercises:
 - id: ex-mu-mp
   type: match-pairs
   pairs:
-  - eu: joan
-    es: ir
-  - eu: etorri
-    es: vinir
-  - eu: ibili
-    es: andar / mover-se
-  - eu: sartu
-    es: entrar
-  - eu: irten
-    es: salir
-  - eu: igo
-    es: puyar
-  - eu: jaitsi
-    es: baixar
+  - eu: "joan"
+    es: "ir"
+  - eu: "etorri"
+    es: "venir"
+  - eu: "ibili"
+    es: "andar / mover-se"
+  - eu: "sartu"
+    es: "dentrar"
+  - eu: "irten"
+    es: "salir"
+  - eu: "igo"
+    es: "puyar"
+  - eu: "jaitsi"
+    es: "baixar"
 - id: ex-mu-fb1
   type: fill-in-blank
   prompt: Yo voi = Ni ___.
@@ -58,59 +58,59 @@ exercises:
   type: multiple-choice
   prompt: '"Sartu" y o suyo oposau "irten" quieren decir, respectivament:'
   options:
-  - entrar / salir
-  - puyar / baixar
-  - ir / vinir
-  - ubrir / zarrar
+  - 'dentrar / salir'
+  - 'puyar / baixar'
+  - 'ir / venir'
+  - 'ubrir / zarrar'
   answer: 0
   explanation: '"Sartu" = dentrar; "irten" = salir. "Puyar / baixar" ye "igo / jaitsi", y "ir / venir" ye "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:
-  - eu: joan
-    es: ir
-  - eu: noa
-    es: voi
-  - eu: zoaz
-    es: vas
-  - eu: doa
-    es: va
-  - eu: goaz
-    es: imos
-  - eu: zoazte
-    es: iz
-  - eu: doaz
-    es: van
-  - eu: etorri
-    es: vinir
-  - eu: nator
-    es: viengo
-  - eu: zatoz
-    es: viens
-  - eu: dator
-    es: vien
-  - eu: gatoz
-    es: vinimos
-  - eu: zatozte
-    es: veniz
-  - eu: datoz
-    es: vienen
-  - eu: ibili
-    es: andar / estar (indo d'un costau ta atro)
-  - eu: nabil
-    es: ando
-  - eu: zabiltza
-    es: andas
-  - eu: dabil
-    es: anda
-  - eu: sartu
-    es: dentrar
-  - eu: irten
-    es: salir
-  - eu: igo
-    es: puyar
-  - eu: jaitsi
-    es: baixar
+  - eu: "joan"
+    es: "ir"
+  - eu: "noa"
+    es: "voi"
+  - eu: "zoaz"
+    es: "vas"
+  - eu: "doa"
+    es: "va"
+  - eu: "goaz"
+    es: "imos"
+  - eu: "zoazte"
+    es: "iz"
+  - eu: "doaz"
+    es: "van"
+  - eu: "etorri"
+    es: "venir"
+  - eu: "nator"
+    es: "viengo"
+  - eu: "zatoz"
+    es: "viens"
+  - eu: "dator"
+    es: "vien"
+  - eu: "gatoz"
+    es: "venimos"
+  - eu: "zatozte"
+    es: "veniz"
+  - eu: "datoz"
+    es: "vienen"
+  - eu: "ibili"
+    es: "andar / estar (indo d'un costau ta atro)"
+  - eu: "nabil"
+    es: "ando"
+  - eu: "zabiltza"
+    es: "andas"
+  - eu: "dabil"
+    es: "anda"
+  - eu: "sartu"
+    es: "dentrar"
+  - eu: "irten"
+    es: "salir"
+  - eu: "igo"
+    es: "puyar"
+  - eu: "jaitsi"
+    es: "baixar"
 ---
 
 Tres verbos basicos amaneixerán de contino: **joan** (ir), **etorri** (venir) y **ibili** (andar, "mover-se d'un costau ta atro"). Os tres tienen formas **sinteticas** (sin auxiliar) que se fan servir a embute en present — y cal aprender-las como un bloque.

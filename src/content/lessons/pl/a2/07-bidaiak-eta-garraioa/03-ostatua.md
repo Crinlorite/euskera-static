@@ -77,18 +77,18 @@ exercises:
 - id: ex-a2-bi3-mp
   type: match-pairs
   pairs:
-  - eu: Erreserba bat daukat
-    es: Mam rezerwację
-  - eu: Zure izena, mesedez?
-    es: Pana/Pani nazwisko, proszę?
-  - eu: Hemen duzu giltza
-    es: Oto klucz
-  - eu: Zer ordutan da gosaria?
-    es: O której jest śniadanie?
-  - eu: Bista ederra du gelak
-    es: Pokój ma ładne widoki
-  - eu: Wifia doan da
-    es: Wi-Fi jest darmowe
+  - eu: "Erreserba bat daukat"
+    es: "Mam rezerwację"
+  - eu: "Zure izena, mesedez?"
+    es: "Pana/pani nazwisko, proszę?"
+  - eu: "Hemen duzu giltza"
+    es: "Oto klucz"
+  - eu: "Zer ordutan da gosaria?"
+    es: "O której jest śniadanie?"
+  - eu: "Bista ederra du gelak"
+    es: "Pokój ma ładne widoki"
+  - eu: "Wifia doan da"
+    es: "Wi-Fi jest darmowe"
 ---
 
 Wiesz już, jak dotrzeć na miejsce; teraz czas na **spanie**. Od hotelu po wiejski dom (*landetxea* — bardzo typowy dla Kraju Basków), ta lekcja obejmuje rezerwację, zameldowanie i pytania dotyczące pobytu.

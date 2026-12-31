@@ -20,7 +20,7 @@ exercises:
   - Por favor
   - Gracias
   answer: 0
-  explanation: '"Kaixo" ye o saludo mas común en basco, equivalent a "ola".'
+  explanation: '"Kaixo" ye o saludo más común en basco, equivalent a "ola".'
 - id: ex-01-kaixo-mc2
   type: multiple-choice
   prompt: Ye de nueit y te trobas a un amigo. ¿Cómo lo saludas?
@@ -44,32 +44,32 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Ola
-  - eu: Hepa / Aupa
-    es: ¡Ola! (informal)
-  - eu: Egun on
-    es: Buenos días
-  - eu: Eguerdi on
-    es: Buen meyodía
-  - eu: Arratsalde on
-    es: Buenas tardis
-  - eu: Gabon
-    es: Buenas nueis
-  - eu: Aspaldiko
-    es: ¡Cuanto tiempo!
-  - eu: Agur
-    es: Adiós
-  - eu: Gero arte
-    es: Dica luego
-  - eu: Bihar arte
-    es: Dica manyana
-  - eu: Ondo ibili
-    es: Que te vaiga bien
-  - eu: Eskerrik asko
-    es: Muitas gracias
-  - eu: Ez horregatik
-    es: De nada
+  - eu: "Kaixo"
+    es: "Ola"
+  - eu: "Hepa / Aupa"
+    es: "¡Ola! (informal)"
+  - eu: "Egun on"
+    es: "Buenos días"
+  - eu: "Eguerdi on"
+    es: "Buen meyodía"
+  - eu: "Arratsalde on"
+    es: "Buenas tardis"
+  - eu: "Gabon"
+    es: "Buenas nueis"
+  - eu: "Aspaldiko"
+    es: "¡Cuánto tiempo!"
+  - eu: "Agur"
+    es: "Adiós"
+  - eu: "Gero arte"
+    es: "Dica luego"
+  - eu: "Bihar arte"
+    es: "Dica manyana"
+  - eu: "Ondo ibili"
+    es: "Que te vaiga bien"
+  - eu: "Eskerrik asko"
+    es: "Muitas gracias"
+  - eu: "Ez horregatik"
+    es: "De nada"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:

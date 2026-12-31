@@ -15,15 +15,15 @@ exercises:
   type: multiple-choice
   prompt: '"Eman zion liburua" تعني...'
   options:
-  - يعطيه الكتاب
-  - لقد أعطاه الكتاب
-  - أعطاه الكتاب
-  - أعطاك الكتاب
+  - 'يعطيه الكتاب'
+  - 'لقد أعطاه الكتاب (اليوم)'
+  - 'أعطاه الكتاب'
+  - 'أعطاك الكتاب'
   answer: 2
-  explanation: '*Zion* = صيغة NOR-NORI-NORK في الماضي: "هو/هي له (له/لها)". الفعل الماضي الكامل: "أعطاه".'
+  explanation: '*Zion* = صيغة NOR-NORI-NORK في الماضي: "هو/هي له (له/لها)". الماضي التام: "أعطاه".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: كيف تقول "قلته لك"؟
+  prompt: 'كيف تقول "قلته لك" (أمس)؟'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "أنا لك (في الماضي)". *Esan nizun* = "قلته لك".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: أعطاني كتابًا = Liburu bat eman ___ .
+  prompt: 'أعطاني كتابًا (أمس) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "هو/هي لي (في الماضي)".'

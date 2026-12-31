@@ -39,32 +39,32 @@ exercises:
 - id: ex-a2-ad3-fc
   type: flashcards
   cards:
-  - eu: zait
-    es: me (para mim, sing.)
-  - eu: zaizu
-    es: te (para você, sing.)
-  - eu: zaio
-    es: lhe (para ele/ela, sing.)
-  - eu: zaigu
-    es: nos (para nós, sing.)
-  - eu: zaizue
-    es: vos (para vocês, sing.)
-  - eu: zaie
-    es: lhes (para eles/elas, sing.)
-  - eu: zaizkit
-    es: me (pl.)
-  - eu: zaizkio
-    es: lhe (pl.)
-  - eu: gustatu zait
-    es: gostei
-  - eu: iruditzen zait
-    es: me parece
-  - eu: ahaztu zait
-    es: esqueci
-  - eu: erori zaio
-    es: ele/ela deixou cair (lit. caiu para ele/ela)
-  - eu: gertatu zait
-    es: me aconteceu
+  - eu: "zait"
+    es: "me (para mim, sing.)"
+  - eu: "zaizu"
+    es: "te (para você, sing.)"
+  - eu: "zaio"
+    es: "lhe (para ele/ela, sing.)"
+  - eu: "zaigu"
+    es: "nos (para nós, sing.)"
+  - eu: "zaizue"
+    es: "a vocês (sing.)"
+  - eu: "zaie"
+    es: "lhes (para eles/elas, sing.)"
+  - eu: "zaizkit"
+    es: "me (pl.)"
+  - eu: "zaizkio"
+    es: "lhe (pl.)"
+  - eu: "gustatu zait"
+    es: "gostei"
+  - eu: "iruditzen zait"
+    es: "me parece"
+  - eu: "ahaztu zait"
+    es: "esqueci"
+  - eu: "erori zaio"
+    es: "ele/ela deixou cair (lit. caiu para ele/ela)"
+  - eu: "gertatu zait"
+    es: "me aconteceu"
 - id: ex-a2-ad3-mp
   type: match-pairs
   pairs:

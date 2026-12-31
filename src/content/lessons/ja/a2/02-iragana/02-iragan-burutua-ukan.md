@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = 「彼らがそれを」（単数）、過去形。*Zituzten* は複数形になります。'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: 私はチケットを買った = Sarrerak erosi ___ .
+  prompt: '私はチケットを買った（昨日） = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 目的語が複数 (sarrerak) なので、助動詞は複数形になります：*nituen*。
@@ -45,51 +45,51 @@ exercises:
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
-  - eu: nuen
-    es: 私がそれを（過去）
-  - eu: zenuen
-    es: 君がそれを（過去）
-  - eu: zuen
-    es: 彼/彼女がそれを（過去）
-  - eu: genuen
-    es: 私たちがそれを（過去）
-  - eu: zenuten
-    es: 君たちがそれを（過去）
-  - eu: zuten
-    es: 彼らがそれを（過去）
-  - eu: nituen
-    es: 私がそれらを（過去、目的語複数）
-  - eu: zenituen
-    es: 君がそれらを（過去）
-  - eu: zituen
-    es: 彼/彼女がそれらを（過去）
-  - eu: genituen
-    es: 私たちがそれらを（過去）
-  - eu: zituzten
-    es: 彼らがそれらを（過去）
-  - eu: neukan
-    es: 私は持っていた（統合動詞, eduki）
-  - eu: zeukan
-    es: 彼/彼女は持っていた
-  - eu: nekien
-    es: 私は知っていた（jakin）
-  - eu: zekien
-    es: 彼/彼女は知っていた
+  - eu: "nuen"
+    es: "私がそれを（過去）"
+  - eu: "zenuen"
+    es: "あなたがそれを（過去）"
+  - eu: "zuen"
+    es: "彼/彼女がそれを（過去）"
+  - eu: "genuen"
+    es: "私たちがそれを（過去）"
+  - eu: "zenuten"
+    es: "あなたたちがそれを（過去）"
+  - eu: "zuten"
+    es: "彼らがそれを（過去）"
+  - eu: "nituen"
+    es: "私がそれらを（過去、目的語複数）"
+  - eu: "zenituen"
+    es: "あなたがそれらを（過去）"
+  - eu: "zituen"
+    es: "彼/彼女がそれらを（過去）"
+  - eu: "genituen"
+    es: "私たちがそれらを（過去）"
+  - eu: "zituzten"
+    es: "彼らがそれらを（過去）"
+  - eu: "neukan"
+    es: "私は持っていた（統合動詞, eduki）"
+  - eu: "zeukan"
+    es: "彼/彼女は持っていた"
+  - eu: "nekien"
+    es: "私は知っていた（jakin）"
+  - eu: "zekien"
+    es: "彼/彼女は知っていた"
 - id: ex-a2-ir2-mp
   type: match-pairs
   pairs:
-  - eu: Liburua irakurri nuen
-    es: 私は本を読んだ
-  - eu: Filma ikusi genuen
-    es: 私たちは映画を見た
-  - eu: Sarrerak erosi nituen
-    es: 私はチケットを買った
-  - eu: Egia jakin zuten
-    es: 彼らは真実を知った
-  - eu: Nik bizikleta neukan
-    es: 私は自転車を持っていた
-  - eu: Zer esan zenuen?
-    es: 君は何と言った？
+  - eu: "Liburua irakurri nuen"
+    es: "私は本を読んだ"
+  - eu: "Filma ikusi genuen"
+    es: "私たちは映画を見た"
+  - eu: "Sarrerak erosi nituen"
+    es: "私はチケットを買った"
+  - eu: "Egia jakin zuten"
+    es: "彼らは真実を知った"
+  - eu: "Nik bizikleta neukan"
+    es: "私は自転車を持っていた"
+  - eu: "Zer esan zenuen?"
+    es: "あなたは何と言った？"
 ---
 
 このレッスンでは、過去形を **NOR-NORK** 動詞（他動詞：私がそれを、あなたがそれを、彼がそれを）に広げます。これは、目的語を持つすべての行動（*食べた、見た、した、言った、買った、呼んだ...*）を語るための基礎です。

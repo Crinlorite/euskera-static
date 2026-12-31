@@ -39,7 +39,7 @@ exercises:
   - handiegi
   - sobera handia
   - lar handia
-  explanation: '形容詞に接尾辞 -egi + 語末の -a: *handi → handiegia* = 大きすぎる。'
+  explanation: '形容詞に接尾辞 -egi + 語末の -a：*handi → handiegia* = 大きすぎる。'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:

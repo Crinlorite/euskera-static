@@ -45,7 +45,7 @@ exercises:
   - Arrandegira
   - Fruta-dendara
   answer: 2
-  explanation: '*Arrandegia* ve d''*arrain* (peix). El sufix *-ra* indica destí: "vaig a la peixateria".'
+  explanation: '*Arrandegia* ve d''*arrain* (peix). El sufix *-ra* indica destinació: "vaig a la peixateria".'
 - id: ex-dendak-fb1
   type: fill-in-blank
   prompt: "La carnisseria = ___ (paraula completa, en singular amb l'article)."

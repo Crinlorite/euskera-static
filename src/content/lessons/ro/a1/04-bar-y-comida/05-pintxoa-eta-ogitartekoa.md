@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" înseamnă…'
   options:
-  - pintxo
-  - sandviș
-  - platou combinat
-  - desert
+  - 'pintxo'
+  - 'sandviș'
+  - 'farfurie asortată'
+  - 'desert'
   answer: 1
   explanation: '*ogitartekoa* provine din *ogi* (pâine) + *arte* (între): "cel dintre două pâini" — sandvișul.'
 - id: ex-pin-mc2
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "pintxo" }
-    - { eu: "ogitartekoa", es: "sandviș" }
-    - { eu: "plater konbinatua", es: "platou combinat" }
-    - { eu: "errazioa", es: "porție" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "gazta", es: "brânză" }
-    - { eu: "tortilla", es: "omletă" }
+  - eu: "pintxoa"
+    es: "pintxo"
+  - eu: "ogitartekoa"
+    es: "sandviș"
+  - eu: "plater konbinatua"
+    es: "farfurie asortată"
+  - eu: "errazioa"
+    es: "porție"
+  - eu: "txorizoa"
+    es: "chorizo"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "gazta"
+    es: "brânză"
+  - eu: "tortilla"
+    es: "omletă"
 ---
 
 Marea cultură a barurilor basce se învârte în jurul a trei formate principale: **pintxo** (mic, de bar), **ogitarteko** (sandviș) și **plater konbinatua** (farfurie asortată). A ști cum să ceri variante îți permite să mănânci oriunde.
@@ -85,7 +93,7 @@ Marea cultură a barurilor basce se învârte în jurul a trei formate principal
 | *plater konbinatua* | farfurie asortată | masă completă |
 | *errazioa* | porție | de împărțit |
 
-> **Ogitarteko** înseamnă literal "cel dintre pâini": *ogi* (pâine) + *arte* (între) + *-ko*. Este sandvișul clasic, dar făcut cu pâine bască bună și umpluturi generoase.
+> **Ogitarteko** înseamnă literal „cel dintre pâini”: *ogi* (pâine) + *arte* (între) + *-ko*. Este sandvișul clasic, dar făcut cu pâine bască bună și umpluturi generoase.
 
 ## Umpluturi tipice
 
@@ -111,7 +119,7 @@ Formula este: **descriptor + format + bat (mesedez)**. Descriptorul (ce conține
 - *Txistor **errazio bat** hartuko dugu.* — Vom lua o porție de txistorra.
 - *Ogitarteko **mistoa**, mesedez.* — Un sandviș mixt, vă rog.
 
-> Când comanzi pentru a împărți, folosești **hartuko dugu** ("vom lua"). În grup este foarte obișnuit să se comande mai multe porții pentru toată lumea.
+> Când comanzi pentru a împărți, folosești **hartuko dugu** („vom lua”). În grup este foarte obișnuit să se comande mai multe porții pentru toată lumea.
 
 ## Variante și nuanțe
 

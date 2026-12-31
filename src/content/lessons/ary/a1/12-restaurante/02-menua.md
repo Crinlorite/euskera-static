@@ -37,7 +37,7 @@ exercises:
   prompt: '"منيو ديال النهار" = Eguneko ___'
   answers:
   - menua
-  explanation: '*Eguneko menua* — حرفياً "المنيو ديال النهار" (eguneko = ديال النهار).'
+  explanation: '*Eguneko menua* — حرفيا "المنيو ديال النهار" (eguneko = ديال النهار).'
 - id: ex-menu-fb2
   type: fill-in-blank
   prompt: 'طلبتي "شلاضة وحوت". السرباي كيأكد: "Hasteko, entsalada eta bigarrenerako, ___."'

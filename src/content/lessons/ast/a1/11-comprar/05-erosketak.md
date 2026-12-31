@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Tas na frutería. ¿Cómo pides mediu quilu de mazanes?
+  prompt: 'Tas na frutería. ¿Cómo pides mediu quilo de mazanes?'
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez
   - Erdia bat kilo sagar
   - Sagarra erdi mesedez
   answer: 1
-  explanation: 'Patrón cantidá + productu ensin artículu: **kilo erdi sagar** (mediu quilu de mazanes).'
+  explanation: 'Patrón cantidá + productu ensin artículu: **kilo erdi sagar** (mediu quilo de mazanes).'
 - id: ex-eros-mc2
   type: multiple-choice
   prompt: '"Nun hai pan" dizse…'
@@ -47,20 +47,34 @@ exercises:
 - id: ex-eros-fc
   type: flashcards
   cards:
-    - { eu: "erosketa-zerrenda", es: "llista de la compra" }
-    - { eu: "Zer behar dugu?", es: "¿Qué necesitamos?" }
-    - { eu: "Ez dago ogirik", es: "Nun hai pan" }
-    - { eu: "Esnerik badaukazue?", es: "¿Tenéis lleche?" }
-    - { eu: "Bai, badago", es: "Sí, hai" }
-    - { eu: "Ez, ez dago", es: "Non, nun hai" }
-    - { eu: "Erosketak egitera noa", es: "Voi facer la compra" }
-    - { eu: "barazkiak", es: "verdures" }
-    - { eu: "frutak", es: "frutes" }
-    - { eu: "haragia", es: "carne" }
-    - { eu: "arraina", es: "pexe" }
-    - { eu: "esnea", es: "lleche" }
-    - { eu: "ogia", es: "pan" }
-    - { eu: "arrautzak", es: "güevos" }
+  - eu: "erosketa-zerrenda"
+    es: "llista de la compra"
+  - eu: "Zer behar dugu?"
+    es: "¿Qué necesitamos?"
+  - eu: "Ez dago ogirik"
+    es: "Nun hai pan"
+  - eu: "Esnerik badaukazue?"
+    es: "¿Tenéis lleche?"
+  - eu: "Bai, badago"
+    es: "Sí, hai"
+  - eu: "Ez, ez dago"
+    es: "Non, nun hai"
+  - eu: "Erosketak egitera noa"
+    es: "Voi facer la compra"
+  - eu: "barazkiak"
+    es: "verdures"
+  - eu: "frutak"
+    es: "frutes"
+  - eu: "haragia"
+    es: "carne"
+  - eu: "arraina"
+    es: "pescáu"
+  - eu: "esnea"
+    es: "lleche"
+  - eu: "ogia"
+    es: "pan"
+  - eu: "arrautzak"
+    es: "güevos"
 - id: ex-eros-mp
   type: match-pairs
   pairs:

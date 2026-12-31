@@ -34,7 +34,7 @@ exercises:
   explanation: "장면, 묘사, 습관은 미완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
 - id: ex-a2-ir5-fb1
   type: fill-in-blank
-  prompt: 한 달 전에 Donosti에 갔습니다 = Duela hilabete Donostiara joan ___ .
+  prompt: '한 달 전에 도노스티아에 갔습니다 = Duela hilabete Donostiara joan ___ .'
   answers:
   - nintzen
   explanation: '과거의 특정 시점 사건: *partizipioa + nintzen*.'

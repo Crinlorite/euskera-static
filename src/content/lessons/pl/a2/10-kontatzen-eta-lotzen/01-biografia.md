@@ -38,7 +38,7 @@ exercises:
   explanation: 'Ich dwoje, NOR w liczbie mnogiej w czasie przeszłym: **ziren**. *Ezkondu* = pobrać się.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Studiował/a medycynę w Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Studiował/a medycynę w Bilbao (lata temu) = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (liczba mnoga) + on/ona w czasie przeszłym → NOR-NORK w liczbie mnogiej: egin **zituen**.'

@@ -35,7 +35,7 @@ exercises:
   type: fill-in-blank
   prompt: "\"Hétfőn sportközpontba megyek\" = ___ kiroldegira noa."
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "A napoknál a *-(e)an* jelentése \"-n/-en/-ön\". *Astelehenean* — \"hétfőn\"."
+  explanation: 'A napoknál az *-(e)an* jelentése "-n/-en/-ön". *Astelehenean* — "hétfőn".'
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Minden hétfőn" = ___'

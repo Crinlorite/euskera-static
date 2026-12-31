@@ -35,7 +35,7 @@ exercises:
   type: multiple-choice
   prompt: „Aspaldiko” înseamnă…
   options:
-  - 'Pe mâine dimineață!'
+  - 'Pe mâine-dimineață!'
   - 'Cât timp a trecut!'
   - 'Bună ziua!'
   - 'Cu multă plăcere!'
@@ -44,47 +44,47 @@ exercises:
 - id: ex-01-kaixo-fc
   type: flashcards
   cards:
-  - eu: Kaixo
-    es: Salut
-  - eu: Hepa / Aupa
-    es: Salut! (informal)
-  - eu: Egun on
-    es: Bună dimineața
-  - eu: Eguerdi on
-    es: Bună ziua (la prânz)
-  - eu: Arratsalde on
-    es: Bună ziua / Bună seara
-  - eu: Gabon
-    es: Noapte bună
-  - eu: Aspaldiko
-    es: Cât timp a trecut!
-  - eu: Agur
-    es: La revedere
-  - eu: Gero arte
-    es: Pe mai târziu
-  - eu: Bihar arte
-    es: Pe mâine
-  - eu: Ondo ibili
-    es: Să meargă bine
-  - eu: Eskerrik asko
-    es: Mulțumesc mult
-  - eu: Ez horregatik
-    es: Cu plăcere
+  - eu: "Kaixo"
+    es: "Salut"
+  - eu: "Hepa / Aupa"
+    es: "Salut! (informal)"
+  - eu: "Egun on"
+    es: "Bună dimineața"
+  - eu: "Eguerdi on"
+    es: "Bună ziua (la prânz)"
+  - eu: "Arratsalde on"
+    es: "Bună ziua"
+  - eu: "Gabon"
+    es: "Bună seara / Noapte bună"
+  - eu: "Aspaldiko"
+    es: "Cât timp a trecut!"
+  - eu: "Agur"
+    es: "La revedere"
+  - eu: "Gero arte"
+    es: "Pe mai târziu"
+  - eu: "Bihar arte"
+    es: "Pe mâine"
+  - eu: "Ondo ibili"
+    es: "Să meargă bine"
+  - eu: "Eskerrik asko"
+    es: "Mulțumesc mult"
+  - eu: "Ez horregatik"
+    es: "Cu plăcere"
 - id: ex-01-kaixo-mp
   type: match-pairs
   pairs:
-  - eu: Kaixo
-    es: Salut
-  - eu: Agur
-    es: La revedere
-  - eu: Egun on
-    es: Bună dimineața
-  - eu: Gabon
-    es: Noapte bună
-  - eu: Gero arte
-    es: Pe curând
-  - eu: Eskerrik asko
-    es: Mulțumesc mult
+  - eu: "Kaixo"
+    es: "Salut"
+  - eu: "Agur"
+    es: "La revedere"
+  - eu: "Egun on"
+    es: "Bună dimineața"
+  - eu: "Gabon"
+    es: "Bună seara / Noapte bună"
+  - eu: "Gero arte"
+    es: "Pe mai târziu"
+  - eu: "Eskerrik asko"
+    es: "Mulțumesc mult"
 - id: ex-01-kaixo-fb1
   type: fill-in-blank
   prompt: 'Bună ziua (după-amiaza) = Arratsalde ___.'

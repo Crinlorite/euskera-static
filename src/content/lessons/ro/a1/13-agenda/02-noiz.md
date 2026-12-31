@@ -51,32 +51,32 @@ exercises:
 - id: ex-noiz-fc
   type: flashcards
   cards:
-  - eu: atzo
-    es: ieri
-  - eu: gaur
-    es: astăzi
-  - eu: bihar
-    es: mâine
-  - eu: etzi
-    es: poimâine
-  - eu: datorren astean
-    es: săptămâna viitoare
-  - eu: datorren astelehenean
-    es: lunea viitoare
-  - eu: datorren urtean
-    es: anul viitor
-  - eu: asteburuan
-    es: în weekend
-  - eu: aste honetan
-    es: săptămâna aceasta
-  - eu: orain
-    es: acum
-  - eu: gero
-    es: apoi, după
-  - eu: lehen
-    es: înainte
-  - eu: noiz?
-    es: când?
+  - eu: "atzo"
+    es: "ieri"
+  - eu: "gaur"
+    es: "astăzi"
+  - eu: "bihar"
+    es: "mâine"
+  - eu: "etzi"
+    es: "poimâine"
+  - eu: "datorren astean"
+    es: "săptămâna viitoare"
+  - eu: "datorren astelehenean"
+    es: "lunea viitoare"
+  - eu: "datorren urtean"
+    es: "anul viitor"
+  - eu: "asteburuan"
+    es: "în weekend"
+  - eu: "aste honetan"
+    es: "săptămâna aceasta"
+  - eu: "orain"
+    es: "acum"
+  - eu: "gero"
+    es: "apoi, după aceea"
+  - eu: "lehen"
+    es: "înainte"
+  - eu: "noiz?"
+    es: "când?"
 - id: ex-noiz-mp
   type: match-pairs
   pairs:
@@ -104,7 +104,7 @@ Pentru a vorbi despre planuri, trebuie să stăpânești marcatorii temporali. I
 | *gaur* | astăzi |
 | *bihar* | mâine |
 | *etzi* | poimâine |
-| *etzidamu* | "răspoimâine" (puțin folosit) |
+| *etzidamu* | „răspoimâine” (puțin folosit) |
 
 Trei cuvinte scurte (*atzo, gaur, bihar*) și *etzi* — cu acestea rezolvi aproape orice conversație cotidiană despre date.
 

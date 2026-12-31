@@ -13,14 +13,14 @@ covers:
 exercises:
 - id: ex-neur-mc1
   type: multiple-choice
-  prompt: '"كيلو من التفاح" بلغة الباسك هي...'
+  prompt: '"كيلو من التفاح" باللغة الباسكية هي...'
   options:
   - Sagar bat
   - Kilo bat sagar
   - Bat sagar kilo
   - Kiloa bat sagar
   answer: 1
-  explanation: 'في لغة الباسك، تأتي الكمية **أولاً** ويأتي المنتج بدون أداة تعريف: *kilo bat sagar*.'
+  explanation: 'في اللغة الباسكية، تأتي الكمية **أولًا** ويأتي المنتج بدون أداة تعريف: *kilo bat sagar*.'
 - id: ex-neur-mc2
   type: multiple-choice
   prompt: '"دزينة من البيض" تُقال...'
@@ -40,7 +40,7 @@ exercises:
   explanation: '*Kilo erdi* — "نصف كيلو". كلمة *Erdi* (نصف) تأتي **بعد** وحدة القياس، على عكس اللغة العربية.'
 - id: ex-neur-fb2
   type: fill-in-blank
-  prompt: '"أكثر" بلغة الباسك (لطلب المزيد في المتجر) = ___.'
+  prompt: '"أكثر" باللغة الباسكية (لطلب المزيد في المتجر) = ___.'
   answers:
   - gehiago
   - Gehiago
@@ -52,34 +52,34 @@ exercises:
 - id: ex-neur-fc
   type: flashcards
   cards:
-  - eu: kilo bat
-    es: كيلو واحد
-  - eu: kilo erdi
-    es: نصف كيلو
-  - eu: bi kilo
-    es: كيلوان
-  - eu: 200 g (berrehun gramo)
-    es: 200 غرام
-  - eu: litro bat
-    es: لتر واحد
-  - eu: litro erdi
-    es: نصف لتر
-  - eu: dozena bat
-    es: دزينة واحدة
-  - eu: pakete bat
-    es: عبوة واحدة
-  - eu: botila bat
-    es: زجاجة واحدة
-  - eu: lata bat
-    es: علبة واحدة
-  - eu: gehiago
-    es: أكثر
-  - eu: gutxiago
-    es: أقل
-  - eu: pixka bat
-    es: قليلاً
-  - eu: nahikoa
-    es: كافٍ
+  - eu: "kilo bat"
+    es: "كيلو واحد"
+  - eu: "kilo erdi"
+    es: "نصف كيلو"
+  - eu: "bi kilo"
+    es: "كيلوان"
+  - eu: "200 g (berrehun gramo)"
+    es: "200 غرام"
+  - eu: "litro bat"
+    es: "لتر واحد"
+  - eu: "litro erdi"
+    es: "نصف لتر"
+  - eu: "dozena bat"
+    es: "دزينة واحدة"
+  - eu: "pakete bat"
+    es: "عبوة واحدة"
+  - eu: "botila bat"
+    es: "زجاجة واحدة"
+  - eu: "lata bat"
+    es: "علبة واحدة"
+  - eu: "gehiago"
+    es: "أكثر"
+  - eu: "gutxiago"
+    es: "أقل"
+  - eu: "pixka bat"
+    es: "قليلًا"
+  - eu: "nahikoa"
+    es: "كافٍ"
 - id: ex-neur-mp
   type: match-pairs
   pairs:

@@ -24,7 +24,7 @@ exercises:
   explanation: '"Irakurri" (يقرأ) + "dut" (أنا + مفعول به) = "لقد قرأتُ". بدون اللاحقة -tzen، فإنه يدل على الماضي القريب.'
 - id: ex-02-jed-mc2
   type: multiple-choice
-  prompt: "كيف تقول \"تناول ميكيل الفطور في البيت\"؟"
+  prompt: 'كيف تقول "تناول Mikel الفطور في البيت"؟'
   options:
     - "Mikelek etxean gosaldu da"
     - "Mikelek etxean gosaldu du"
@@ -34,13 +34,13 @@ exercises:
   explanation: "في Hegoalde، *gosaldu* فعل متعدٍ (يأخذ مفعولًا به ضمنيًا: الفطور). الفاعل يأتي مع NORK (-k): *Mikelek*؛ والفعل المساعد هو *du*. في Iparralde يأتي مع *da* وبدون -k: *Mikel gosaldu da*."
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: لقد اشترينا خبزًا = Ogia erosi ___.
+  prompt: 'لقد اشترينا خبزًا (اليوم) = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" يأخذ ukan؛ "نحن" → *dugu*. الفاعل: *guk*. النتيجة: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: لقد شربوا نبيذًا = Ardoa edan ___.
+  prompt: 'لقد شربوا نبيذًا (اليوم) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" يأخذ ukan؛ "هم" → *dute*. الفاعل: *haiek*. النتيجة: *haiek ardoa edan dute*.'

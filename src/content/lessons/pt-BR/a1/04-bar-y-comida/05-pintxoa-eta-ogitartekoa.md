@@ -38,7 +38,7 @@ exercises:
   answers:
   - plater konbinatua
   - plater konbinatu
-  explanation: '*plater konbinatua* — tirado do espanhol «plato combinado», quase sem adaptação.'
+  explanation: '*plater konbinatua* — tirado do espanhol "plato combinado", quase sem adaptação.'
 - id: ex-pin-fb2
   type: fill-in-blank
   prompt: "Para mim, uma porção de queijo = Niretzat ___ ___."

@@ -29,7 +29,7 @@ exercises:
   - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
   - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
-  explanation: Naixer → creixer → estudiar → prencipiar a treballar. As atras resucitan u treballan antes de naixer 😄.
+  explanation: 'Naixer → creixer → estudiar → prencipiar a treballar. As atras resucitan u treballan antis de naixer 😄.'
 - id: ex-a2-ko1-fb1
   type: fill-in-blank
   prompt: Se casoron en 2015 = 2015ean ezkondu ___.
@@ -38,7 +38,7 @@ exercises:
   explanation: 'Os dos, NOR plural en pasau: **ziren**. *Ezkondu* = casar-se.'
 - id: ex-a2-ko1-fb2
   type: fill-in-blank
-  prompt: Estudió medicina en Bilbao = medikuntza-ikasketak Bilbon egin ___.
+  prompt: 'Estudió medicina en Bilbau = medikuntza-ikasketak Bilbon egin ___.'
   answers:
   - zituen
   explanation: 'Ikasketak (plural) + él/ella en pasau → NOR-NORK plural: egin **zituen**.'

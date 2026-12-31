@@ -34,17 +34,17 @@ exercises:
   - komuna
   - egongela
   answer: 2
-  explanation: '"Komuna" ist das Badezimmer (das Zimmer mit Dusche, Waschbecken usw.).'
+  explanation: '„Komuna“ ist das Badezimmer (das Zimmer mit Dusche, Waschbecken usw.).'
 - id: ex-09-01-mc2
   type: multiple-choice
-  prompt: '"Egongela" ist...'
+  prompt: '„Egongela“ ist...'
   options:
   - das Schlafzimmer
   - die Küche
   - das Wohnzimmer
   - die Terrasse
   answer: 2
-  explanation: '"Egongela" setzt sich aus "egon" (sein/sich aufhalten) + "gela" (Raum) zusammen – der Raum, in dem man sich aufhält, das Wohnzimmer.'
+  explanation: '„Egongela“ setzt sich aus „egon“ (sein/sich aufhalten) + „gela“ (Raum) zusammen – der Raum, in dem man sich aufhält, das Wohnzimmer.'
 - id: ex-09-01-fb1
   type: fill-in-blank
   prompt: '„Das Schlafzimmer“ auf Baskisch = ___.'
@@ -53,7 +53,7 @@ exercises:
   - gela
   - ganbera
   - lotegia
-  explanation: '"Logela" = "lo" (Schlaf) + "gela" (Raum).'
+  explanation: '„Logela“ = „lo“ (Schlaf) + „gela“ (Raum).'
 - id: ex-09-01-fc
   type: flashcards
   cards:
@@ -128,14 +128,14 @@ Das Baskische ist bei diesen Wörtern sehr transparent. Wenn du dir ansiehst, wi
 
 Um zu sagen, in welchem Stockwerk du wohnst:
 
-- *Hirugarren solairuan bizi naiz.* — Ich wohne im dritten Stock.
-- *Etxeak igogailua du.* — Das Haus hat einen Aufzug.
+- *Hirugarren solairuan bizi naiz.* – Ich wohne im dritten Stock.
+- *Etxeak igogailua du.* – Das Haus hat einen Aufzug.
 
 ## Nützliche Fragen
 
-- **Zenbat gela ditu zure etxeak?** — Wie viele Zimmer hat dein Haus?
-- **Zenbat logela ditu?** — Wie viele Schlafzimmer hat es?
-- **Non dago sukaldea?** — Wo ist die Küche?
-- **Etxeak badu balkoirik?** — Hat das Haus einen Balkon?
+- **Zenbat gela ditu zure etxeak?** – Wie viele Zimmer hat dein Haus?
+- **Zenbat logela ditu?** – Wie viele Schlafzimmer hat es?
+- **Non dago sukaldea?** – Wo ist die Küche?
+- **Etxeak badu balkoirik?** – Hat das Haus einen Balkon?
 
 > **Kultureller Hinweis:** In Navarra und im baskisch-kastilischen Gebiet ist es üblich, *pisua* für eine Stadtwohnung und *etxea* für das Familienhaus/Dorfhaus zu sagen. Im Alltag werden die Begriffe problemlos vermischt.

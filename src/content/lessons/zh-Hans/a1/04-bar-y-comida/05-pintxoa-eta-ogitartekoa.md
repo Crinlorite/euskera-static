@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" 意思是……'
   options:
-  - pintxo
-  - 长棍三明治
-  - 组合套餐
-  - 甜点
+  - 'pintxo'
+  - '三明治'
+  - '套餐'
+  - '甜点'
   answer: 1
   explanation: '*ogitartekoa* 来自 *ogi*（面包）+ *arte*（之间）：“两片面包之间的东西”——也就是三明治。'
 - id: ex-pin-mc2
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "小吃（pintxo）" }
-    - { eu: "ogitartekoa", es: "长棍三明治" }
-    - { eu: "plater konbinatua", es: "组合套餐" }
-    - { eu: "errazioa", es: "一份 (菜)" }
-    - { eu: "txorizoa", es: "西班牙香肠" }
-    - { eu: "txistorra", es: "细香肠（txistorra）" }
-    - { eu: "gazta", es: "奶酪" }
-    - { eu: "tortilla", es: "土豆煎蛋饼" }
+  - eu: "pintxoa"
+    es: "小吃（pintxo）"
+  - eu: "ogitartekoa"
+    es: "三明治"
+  - eu: "plater konbinatua"
+    es: "套餐"
+  - eu: "errazioa"
+    es: "一份 (菜)"
+  - eu: "txorizoa"
+    es: "西班牙香肠"
+  - eu: "txistorra"
+    es: "细香肠（txistorra）"
+  - eu: "gazta"
+    es: "奶酪"
+  - eu: "tortilla"
+    es: "土豆煎蛋饼"
 ---
 
 伟大的巴斯克酒吧文化围绕着三种主要形式：**pintxo**（小份，吧台小吃）、**ogitarteko**（三明治）和 **plater konbinatua**（套餐）。了解如何点不同种类的食物，你就能在任何地方吃饭了。

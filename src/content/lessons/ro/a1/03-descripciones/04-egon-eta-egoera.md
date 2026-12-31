@@ -46,62 +46,62 @@ exercises:
 - id: ex-egon-fc
   type: flashcards
   cards:
-  - eu: nago
-    es: sunt (eu)
-  - eu: zaude
-    es: ești
-  - eu: dago
-    es: este
-  - eu: gaude
-    es: suntem
-  - eu: zaudete
-    es: sunteți
-  - eu: daude
-    es: sunt (ei/ele)
-  - eu: pozik
-    es: mulțumit
-  - eu: triste
-    es: trist
-  - eu: nekatuta
-    es: obosit
-  - eu: haserre
-    es: supărat
-  - eu: lasai
-    es: liniștit (stare)
-  - eu: urduri
-    es: agitat (stare)
-  - eu: gaixorik
-    es: bolnav
-  - eu: ondo
-    es: bine
-  - eu: gaizki
-    es: rău
-  - eu: Nola zaude?
-    es: Cum ești?
-  - eu: Zer moduz zaude?
-    es: Ce mai faci?
+  - eu: "nago"
+    es: "sunt (eu)"
+  - eu: "zaude"
+    es: "ești"
+  - eu: "dago"
+    es: "este"
+  - eu: "gaude"
+    es: "suntem"
+  - eu: "zaudete"
+    es: "sunteți"
+  - eu: "daude"
+    es: "sunt (ei/ele)"
+  - eu: "pozik"
+    es: "mulțumit/ă"
+  - eu: "triste"
+    es: "trist/ă"
+  - eu: "nekatuta"
+    es: "obosit/ă"
+  - eu: "haserre"
+    es: "supărat/ă"
+  - eu: "lasai"
+    es: "liniștit/ă (stare)"
+  - eu: "urduri"
+    es: "agitat/ă (stare)"
+  - eu: "gaixorik"
+    es: "bolnav/ă"
+  - eu: "ondo"
+    es: "bine"
+  - eu: "gaizki"
+    es: "rău"
+  - eu: "Nola zaude?"
+    es: "Cum ești?"
+  - eu: "Zer moduz zaude?"
+    es: "Ce mai faci?"
 - id: ex-egon-mp
   type: match-pairs
   pairs:
-  - eu: pozik
-    es: mulțumit
-  - eu: triste
-    es: trist
-  - eu: nekatuta
-    es: obosit
-  - eu: haserre
-    es: supărat
-  - eu: gaixorik
-    es: bolnav
-  - eu: ondo
-    es: bine
-  - eu: gaizki
-    es: rău
-  - eu: lasai
-    es: liniștit (acum)
+  - eu: "pozik"
+    es: "mulțumit/ă"
+  - eu: "triste"
+    es: "trist/ă"
+  - eu: "nekatuta"
+    es: "obosit/ă"
+  - eu: "haserre"
+    es: "supărat/ă"
+  - eu: "gaixorik"
+    es: "bolnav/ă"
+  - eu: "ondo"
+    es: "bine"
+  - eu: "gaizki"
+    es: "rău"
+  - eu: "lasai"
+    es: "liniștit/ă (acum)"
 ---
 
-În bască există două verbe acolo unde în română folosim unul singur. Cunoști deja **izan** ("a fi" pentru însușiri). Acum urmează **egon**, care se traduce prin "a fi" atunci când vorbim despre **stări trecătoare**: cum se simte cineva azi, chiar acum, în acest moment.
+În bască există două verbe acolo unde în română folosim unul singur. Cunoști deja **izan** („a fi” pentru însușiri). Acum urmează **egon**, care se traduce prin „a fi” atunci când vorbim despre **stări trecătoare**: cum se simte cineva azi, chiar acum, în acest moment.
 
 ## Paradigma lui egon
 
@@ -115,7 +115,7 @@ exercises:
 | zuek | **zaudete** | sunteți |
 | haiek | **daude** | sunt (ei/ele) |
 
-> Cu aceste forme poți deja răspunde la *zer moduz?* cu o propoziție întreagă: *ondo nago* ("sunt bine"). Încep la fel ca cele ale lui *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), dar restul este diferit.
+> Cu aceste forme poți deja răspunde la *zer moduz?* cu o propoziție întreagă: *ondo nago* („sunt bine”). Încep la fel ca cele ale lui *izan* (**n**aiz / **n**ago, **z**ara / **z**aude, **d**a / **d**ago, **g**ara / **g**aude), dar restul este diferit.
 
 ## Stări tipice: fără -a final
 
@@ -136,7 +136,7 @@ Marea capcană: cuvintele de stare care merg cu **egon** (*pozik*, *lasai*…) *
 | *ondo* | bine |
 | *gaizki* | rău |
 
-> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt adjective folosite fără articol, ca adverbe (*haserre*, *triste*, *lasai*, *urduri*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*. Nu este o regulă generală a lui *egon*: cu alte adjective însă vei auzi `-a`, mai ales în Hegoalde (*Gazia dago zopa* — "supa este sărată"; *Oso ona dago* — "este foarte bun").
+> Unele dintre acestea au forme terminate în `-ik` (*pozik*, *gaixorik*) sau `-ta` (*nekatuta*, *ezkonduta*); altele sunt adverbe (*ondo*, *gaizki*); altele sunt adjective folosite fără articol, ca adverbe (*haserre*, *triste*, *lasai*, *urduri*). Niciunul nu are `-a`-ul tipic adjectivelor cu *izan*. Nu este o regulă generală a lui *egon*: cu alte adjective însă vei auzi `-a`, mai ales în Hegoalde (*Gazia dago zopa* — „supa este sărată”; *Oso ona dago* — „este foarte bun”).
 
 ## Propoziții tipice
 
@@ -162,4 +162,4 @@ Pe lângă stări, **egon** se folosește pentru a spune **unde** se află cinev
 - *Maialen lanean dago.* — Maialen este la muncă.
 - *Liburuak mahaian daude.* — Cărțile sunt pe masă.
 
-> Acest lucru se suprapune cu *izan* într-un mod curios: *Ni ikaslea naiz* ("sunt student" = profesie, însușire), dar *Ni ikastetxean nago* ("sunt la școală" = locație). Vom vedea această diferență în lecția următoare.
+> Acest lucru se suprapune cu *izan* într-un mod curios: *Ni ikaslea naiz* („sunt student” = profesie, însușire), dar *Ni ikastetxean nago* („sunt la școală” = locație). Vom vedea această diferență în lecția următoare.

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Igandeetan mendira joan ohi naiz" signifie…'
   options:
-  - Le dimanche, j'irai à la montagne
-  - Le dimanche, j'ai l'habitude d'aller à la montagne
-  - Dimanche dernier, je suis allé à la montagne
-  - Je suis en train d'aller à la montagne
+  - 'Dimanche, j''irai à la montagne'
+  - 'Le dimanche, j''ai l''habitude d''aller à la montagne'
+  - 'Dimanche dernier, je suis allé à la montagne'
+  - 'Je suis en train d''aller à la montagne'
   answer: 1
   explanation: '*Ohi* entre le participe et l''auxiliaire = habitude : joan **ohi** naiz = j''ai l''habitude d''y aller. C''est LE marqueur de l''habitude.'
 - id: ex-a2-et5-mc2

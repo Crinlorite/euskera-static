@@ -5,7 +5,7 @@ code: 02-lana-eta-lanbideak
 unit: 05-bizimodua-eta-kultura
 level: a2
 order: 2
-title: Lana eta lanbideak — Arbeit und Vorstellungsgespräch
+title: Lana eta lanbideak – Arbeit und Vorstellungsgespräch
 estimatedMinutes: 13
 covers:
 - a2-jobs-extended
@@ -13,7 +13,7 @@ covers:
 exercises:
 - id: ex-a2-bz2-mc1
   type: multiple-choice
-  prompt: '"Lan-elkarrizketa" bedeutet …'
+  prompt: '„Lan-elkarrizketa“ bedeutet …'
   options:
   - Konferenz
   - Vorstellungsgespräch
@@ -23,7 +23,7 @@ exercises:
   explanation: '*Elkarrizketa* = Interview. *Lan-elkarrizketa* = Vorstellungsgespräch.'
 - id: ex-a2-bz2-mc2
   type: multiple-choice
-  prompt: '"Soldata" bedeutet …'
+  prompt: '„Soldata“ bedeutet …'
   options:
   - Arbeit
   - Gehalt
@@ -83,7 +83,7 @@ A2 eröffnet dir die Welt der **Arbeit** jenseits von „Ich bin Student / Ich b
 - Lebenslauf und Erfahrung.
 - Eine **Beschreibung der Arbeit**, die du hast oder möchtest.
 
-## Berufe — erweiterte Wiederholung
+## Berufe – erweiterte Wiederholung
 
 In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*). In A2 fügst du hinzu:
 

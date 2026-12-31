@@ -21,7 +21,7 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '"Jarriko al didazu… mesedez?" = "Ndax mën nga ma jox…, ngir Yàlla?". Tëral bu yaru te bu bari.'
+  explanation: '"Jarriko al didazu… mesedez?" = "Ndax mën nga ma jox…, ngir Yàlla?". Tëral bu yaru te bu bare.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" mooy…'
@@ -97,13 +97,20 @@ exercises:
 - id: ex-erostera-mp
   type: match-pairs
   pairs:
-  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Jox ma benn kilo pom, ngir Yàlla' }
-  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Ndax mën nga ma jox benn kilo pom?' }
-  - { eu: 'Hartuko dut kilo bat sagar', es: 'Dinaa jël benn kilo pom' }
-  - { eu: 'Nolakoa nahi duzu?', es: 'Naka nga ko bëggee?' }
-  - { eu: 'Zenbat nahi duzu?', es: 'Ñaata nga bëgg?' }
-  - { eu: 'Pentsatu duzu?', es: 'Xalaat nga ko?' }
-  - { eu: 'Zenbat da dena?', es: 'Ñaata la lépp?' }
+  - eu: "Eman kilo bat sagar, mesedez"
+    es: "Jox ma benn kilo pom, ngir Yàlla"
+  - eu: "Jarriko al didazu kilo bat sagar?"
+    es: "Ndax mën nga ma jox benn kilo pom?"
+  - eu: "Hartuko dut kilo bat sagar"
+    es: "Dinaa jël benn kilo pom"
+  - eu: "Nolakoa nahi duzu?"
+    es: "Naka nga ko bëgg?"
+  - eu: "Zenbat nahi duzu?"
+    es: "Ñaata nga bëgg?"
+  - eu: "Pentsatu duzu?"
+    es: "Xalaat nga ko?"
+  - eu: "Zenbat da dena?"
+    es: "Ñaata la lépp?"
 ---
 
 Njàng bii dafay jàngal kàddu yi ñuy waxaat ci bitik. Ak ñeent walla juróomi kàddu, mën nga taxaw ci mbir bu ne.

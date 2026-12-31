@@ -35,7 +35,7 @@ exercises:
   - Arrandegian
   - Fruta-dendan
   answer: 1
-  explanation: 「*Okindegia*」は *okin* (パン職人) から来ています。接尾辞 *-degi* は「～がある場所」を意味します。
+  explanation: '「*Okindegia*」は *okin* (パン職人) から来ています。接尾辞 *-degi* は「〜がある場所」を意味します。'
 - id: ex-dendak-mc2
   type: multiple-choice
   prompt: '*legatza* (メルルーサ) を買いたいです。どのお店に行きますか？'

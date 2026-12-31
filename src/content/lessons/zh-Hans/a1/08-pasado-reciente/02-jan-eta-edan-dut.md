@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-02-jed-mc1
   type: multiple-choice
-  prompt: '"Egunkaria irakurri dut" 的意思是…'
+  prompt: '"Egunkaria irakurri dut" 的意思是……'
   options:
   - 我每天都读报纸
   - 我读了报纸
@@ -34,13 +34,13 @@ exercises:
   explanation: "在 Hegoalde，*Gosaldu* 是及物动词（带有隐含宾语：早餐）。主语使用 NORK 格 (-k)：*Mikelek*；助动词是 *du*。在 Iparralde 则用 *da* 且不加 -k：*Mikel gosaldu da*。"
 - id: ex-02-jed-fb1
   type: fill-in-blank
-  prompt: 我们买了面包 = Ogia erosi ___.
+  prompt: '我们买了面包（今天） = Ogia erosi ___.'
   answers:
   - dugu
   explanation: '"Erosi" 使用 ukan；“我们” → *dugu*。主语：*guk*。结果：*guk ogia erosi dugu*。'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: 他们喝了酒 = Ardoa edan ___.
+  prompt: '他们喝了酒（今天） = Ardoa edan ___.'
   answers:
   - dute
   explanation: '"Edan" 使用 ukan；“他们” → *dute*。主语：*haiek*。结果：*haiek ardoa edan dute*。'

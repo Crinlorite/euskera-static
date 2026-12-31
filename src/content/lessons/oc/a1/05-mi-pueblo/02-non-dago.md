@@ -21,13 +21,13 @@ exercises:
   - Taberna kaleko dago
   - Taberna kalera dago
   answer: 1
-  explanation: 'Entà "en + lòc" higem -an ara paraula: kale + an = kalean ("en carrèr").'
+  explanation: 'Entà "en + lòc" ahigem -an ara paraula: kale + an = kalean ("en carrèr").'
 - id: ex-nd-fb1
   type: fill-in-blank
   prompt: Donostia + locatiu (en Donostia) = Donostia___.
   answers:
   - n
-  explanation: 'Es paraules acabades en -a organica sonque higen -n: Donostian.'
+  explanation: 'Es paraules acabades en -a organica sonque ahigen -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
   prompt: Madril (Madrid) + locatiu = Madril___.
@@ -44,52 +44,52 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
-  explanation: '"Non" = "a on". Damb "dago" demandes per ua soleta causa; se son diuèrses, s''emplegue "daude": "Non daude?" (a on son?).'
+  explanation: '"Non" = "a on". Damb "dago" demanes per ua soleta causa; se son diuèrses, s''emplegue "daude": "Non daude?" (a on son?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" vò díder…'
   options:
-  - Sò deth banc
-  - Vau ath banc
-  - Sò en banc
-  - Vengui deth banc
+  - 'Sò dera banca'
+  - 'Vau ara banca'
+  - 'Sò ena banca'
+  - 'Vengui dera banca'
   answer: 2
-  explanation: '"-an" indica ubicacion; "nago" ei "jo sò" (egon).'
+  explanation: '"-an" indique ubicacion; "nago" ei "jo sò" (egon).'
 - id: ex-nd-fc
   type: flashcards
   cards:
-  - eu: Non?
-    es: A on?
-  - eu: Non dago?
-    es: A on ei?
-  - eu: Non daude?
-    es: A on son?
-  - eu: Non zaude?
-    es: A on ès?
-  - eu: kalean
-    es: en carrèr
-  - eu: etxean
-    es: a casa
-  - eu: euskaltegian
-    es: en er euskaltegi
-  - eu: tabernan
-    es: en eth bar
-  - eu: parkean
-    es: en eth parc
-  - eu: Bilbon
-    es: en Bilbo
-  - eu: Donostian
-    es: en Donostia
-  - eu: Iruñean
-    es: en Pamplona
-  - eu: Madrilen
-    es: en Madrid
-  - eu: nago
-    es: sò
-  - eu: dago
-    es: ei
-  - eu: daude
-    es: son
+  - eu: "Non?"
+    es: "A on?"
+  - eu: "Non dago?"
+    es: "A on ei?"
+  - eu: "Non daude?"
+    es: "A on son?"
+  - eu: "Non zaude?"
+    es: "A on ès?"
+  - eu: "kalean"
+    es: "en carrèr"
+  - eu: "etxean"
+    es: "a casa"
+  - eu: "euskaltegian"
+    es: "en euskaltegi"
+  - eu: "tabernan"
+    es: "en bar"
+  - eu: "parkean"
+    es: "en parc"
+  - eu: "Bilbon"
+    es: "en Bilbao"
+  - eu: "Donostian"
+    es: "en Donostia"
+  - eu: "Iruñean"
+    es: "en Pampalona"
+  - eu: "Madrilen"
+    es: "en Madrid"
+  - eu: "nago"
+    es: "sò"
+  - eu: "dago"
+    es: "ei"
+  - eu: "daude"
+    es: "son"
 - id: ex-nd-mp
   type: match-pairs
   pairs:

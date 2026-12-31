@@ -33,9 +33,9 @@ exercises:
   explanation: '*Asteburua* — week-end, littéralement "la fin de la semaine".'
 - id: ex-eg-fb1
   type: fill-in-blank
-  prompt: "\"Je vais au complexe sportif le lundi\" = ___ kiroldegira noa."
+  prompt: '"Lundi, je vais au complexe sportif" = ___ kiroldegira noa.'
   answers: ["Astelehenean", "astelehenean"]
-  explanation: "*-(e)an* sur les jours = \"le\". *Astelehenean* — \"le lundi\"."
+  explanation: '*-(e)an* sur les jours indique la date. *Astelehenean* — "lundi".'
 - id: ex-eg-fb2
   type: fill-in-blank
   prompt: '"Tous les lundis" = ___'
@@ -51,30 +51,30 @@ exercises:
 - id: ex-eg-fc
   type: flashcards
   cards:
-  - eu: astelehena
-    es: lundi
-  - eu: asteartea
-    es: mardi
-  - eu: asteazkena
-    es: mercredi
-  - eu: osteguna
-    es: jeudi
-  - eu: ostirala
-    es: vendredi
-  - eu: larunbata
-    es: samedi
-  - eu: igandea
-    es: dimanche
-  - eu: astelehenean
-    es: le lundi
-  - eu: ostiralean
-    es: le vendredi
-  - eu: asteburuan
-    es: le week-end
-  - eu: astelehenero
-    es: tous les lundis
-  - eu: egunero
-    es: chaque jour / tous les jours
+  - eu: "astelehena"
+    es: "lundi"
+  - eu: "asteartea"
+    es: "mardi"
+  - eu: "asteazkena"
+    es: "mercredi"
+  - eu: "osteguna"
+    es: "jeudi"
+  - eu: "ostirala"
+    es: "vendredi"
+  - eu: "larunbata"
+    es: "samedi"
+  - eu: "igandea"
+    es: "dimanche"
+  - eu: "astelehenean"
+    es: "lundi (quand ?)"
+  - eu: "ostiralean"
+    es: "vendredi (quand ?)"
+  - eu: "asteburuan"
+    es: "le week-end"
+  - eu: "astelehenero"
+    es: "tous les lundis"
+  - eu: "egunero"
+    es: "chaque jour / tous les jours"
 - id: ex-eg-mp
   type: match-pairs
   pairs:

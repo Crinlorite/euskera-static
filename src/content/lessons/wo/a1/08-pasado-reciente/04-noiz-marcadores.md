@@ -16,22 +16,22 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo arratsaldean" maanaam mooy…'
   options:
-  - Ëllëg ci ngoon
-  - Démb ci ngoon
-  - Téy ci ngoon
-  - Léegi-léegi
+  - 'Ëllëg ci ngoon'
+  - 'Démb ci ngoon'
+  - 'Tey ci ngoon'
+  - 'Léegi-léegi'
   answer: 1
   explanation: '"Atzo" = démb; "arratsaldean" = ci ngoon. Boole: "démb ci ngoon".'
 - id: ex-04-nm-mc2
   type: multiple-choice
-  prompt: Bëgg nga wax "Téy ci suba ndékki naa ci kër". Naka nga koy waxe?
+  prompt: 'Bëgg nga wax "Tey ci suba ndékki naa ci kër". Naka nga koy waxe?'
   options:
   - Bihar goizean etxean gosaldu dut
   - Gaur goizean etxean gosaldu dut
   - Atzo goizean etxean gosaldu dut
   - Gaur goizean etxean gosaltzen dut
   answer: 1
-  explanation: '"Gaur goizean" = "téy ci suba". Te ndax pase bu jege la, "gosaldu dut" ñàkk -tzen.'
+  explanation: '"Gaur goizean" = "tey ci suba". Te ndax pase bu jege la, "gosaldu dut" ñàkk -tzen.'
 - id: ex-04-nm-mc3
   type: multiple-choice
   prompt: 'Xàjjal: "askotan" ak "behin". Lan lañuy tekki?'
@@ -48,67 +48,67 @@ exercises:
   answers:
   - etzi
   - Etzi
-  explanation: '"Etzi" = gannaaw ëllëg. Yor-yore waxtu: atzo (démb) → gaur (téy) → bihar (ëllëg) → etzi (gannaaw ëllëg).'
+  explanation: '"Etzi" = gannaaw ëllëg. Yor-yore waxtu: atzo (démb) → gaur (tey) → bihar (ëllëg) → etzi (gannaaw ëllëg).'
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
-  - eu: gaur
-    es: téy
-  - eu: atzo
-    es: démb
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw ëllëg
-  - eu: gaur goizean
-    es: téy ci suba
-  - eu: gaur arratsaldean
-    es: téy ci ngoon
-  - eu: atzo gauean
-    es: démb ci guddi
-  - eu: orain
-    es: léegi
-  - eu: lehen
-    es: bu njëkk
+  - eu: "gaur"
+    es: "tey"
+  - eu: "atzo"
+    es: "démb"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw ëllëg"
+  - eu: "gaur goizean"
+    es: "tey ci suba"
+  - eu: "gaur arratsaldean"
+    es: "tey ci ngoon"
+  - eu: "atzo gauean"
+    es: "démb ci guddi"
+  - eu: "orain"
+    es: "léegi"
+  - eu: "lehen"
+    es: "bu njëkk"
 - id: ex-04-nm-fc
   type: flashcards
   cards:
-  - eu: gaur
-    es: téy
-  - eu: atzo
-    es: démb
-  - eu: bihar
-    es: ëllëg
-  - eu: etzi
-    es: gannaaw ëllëg
-  - eu: orain
-    es: léegi
-  - eu: lehen
-    es: bu njëkk
-  - eu: gero
-    es: gannaaw loolu
-  - eu: gaur goizean
-    es: téy ci suba
-  - eu: gaur eguerdian
-    es: téy ci njolloor
-  - eu: gaur arratsaldean
-    es: téy ci ngoon
-  - eu: gaur gauean
-    es: téy ci guddi
-  - eu: atzo goizean
-    es: démb ci suba
-  - eu: atzo arratsaldean
-    es: démb ci ngoon
-  - eu: atzo gauean
-    es: démb ci guddi
-  - eu: aste honetan
-    es: ayubés bii
-  - eu: behin
-    es: benn yoon
-  - eu: bi aldiz
-    es: ñaari yoon
-  - eu: oraintxe
-    es: léegi-léegi
+  - eu: "gaur"
+    es: "tey"
+  - eu: "atzo"
+    es: "démb"
+  - eu: "bihar"
+    es: "ëllëg"
+  - eu: "etzi"
+    es: "gannaaw ëllëg"
+  - eu: "orain"
+    es: "léegi"
+  - eu: "lehen"
+    es: "bu njëkk"
+  - eu: "gero"
+    es: "gannaaw loolu"
+  - eu: "gaur goizean"
+    es: "tey ci suba"
+  - eu: "gaur eguerdian"
+    es: "tey ci njolloor"
+  - eu: "gaur arratsaldean"
+    es: "tey ci ngoon"
+  - eu: "gaur gauean"
+    es: "tey ci guddi"
+  - eu: "atzo goizean"
+    es: "démb ci suba"
+  - eu: "atzo arratsaldean"
+    es: "démb ci ngoon"
+  - eu: "atzo gauean"
+    es: "démb ci guddi"
+  - eu: "aste honetan"
+    es: "ayubés bii"
+  - eu: "behin"
+    es: "benn yoon"
+  - eu: "bi aldiz"
+    es: "ñaari yoon"
+  - eu: "oraintxe"
+    es: "léegi-léegi"
 ---
 
 Ngir nettali bu baax li am, war nga wax **kañ**. Njàng bii di la jox marku yi boole ak pase bu jege (passé récent), ngir takk jëf yi ci waxtu.
@@ -165,7 +165,7 @@ Marku yi dañuy boole ak *goizean*, *arratsaldean*, *gauean* ak moroom yi ci uni
 >
 > *Gaur arratsaldean Mikelekin egon naiz.* — Tey ci ngoon nekk naa ak Mikel.
 >
-> *Gaur oso berandu esnatu naiz.* — Tey dama yeexa yewwu lool.
+> *Gaur oso berandu esnatu naiz.* — Tey dama yeex a yewwu lool.
 >
 > *Gaur eguerdian etxean bazkaldu dut.* — Tey ci njolloor añ naa ci kër.
 >

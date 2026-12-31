@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Zenbat balio du?" signifique…'
   options:
-  - Quant còste?
-  - Quants ans as?
-  - Quant pese?
-  - Quants n'i a?
+  - 'Quant còste?'
+  - 'Quanti ans as?'
+  - 'Quant pese?'
+  - 'Quanti n''i a?'
   answer: 0
-  explanation: '*zenbat* = quant/quants; *balio du* = vau/còste.'
+  explanation: '*zenbat* = quant/quanti; *balio du* = vau/còste.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Com se ditz "vint" en basc?
@@ -51,59 +51,59 @@ exercises:
 - id: ex-zbd-fc
   type: flashcards
   cards:
-  - eu: hamar
-    es: '10'
-  - eu: hamabi
-    es: '12'
-  - eu: hamabost
-    es: '15'
-  - eu: hogei
-    es: '20'
-  - eu: hogeita bost
-    es: '25'
-  - eu: hogeita hamar
-    es: '30'
-  - eu: berrogei
-    es: '40'
-  - eu: berrogeita hamar
-    es: '50'
-  - eu: hirurogei
-    es: '60'
-  - eu: laurogei
-    es: '80'
-  - eu: ehun
-    es: '100'
-  - eu: euroa
-    es: er èuro
-  - eu: zentimo
-    es: centim
-  - eu: Zenbat balio du?
-    es: Quant còste?
-  - eu: Zenbat dira denera?
-    es: Quant ei en totau?
-  - eu: garesti
-    es: car
-  - eu: merke
-    es: barat
+  - eu: "hamar"
+    es: "10"
+  - eu: "hamabi"
+    es: "12"
+  - eu: "hamabost"
+    es: "15"
+  - eu: "hogei"
+    es: "20"
+  - eu: "hogeita bost"
+    es: "25"
+  - eu: "hogeita hamar"
+    es: "30"
+  - eu: "berrogei"
+    es: "40"
+  - eu: "berrogeita hamar"
+    es: "50"
+  - eu: "hirurogei"
+    es: "60"
+  - eu: "laurogei"
+    es: "80"
+  - eu: "ehun"
+    es: "100"
+  - eu: "euroa"
+    es: "er èuro"
+  - eu: "zentimo"
+    es: "cèntim"
+  - eu: "Zenbat balio du?"
+    es: "Quant còste?"
+  - eu: "Zenbat dira denera?"
+    es: "Quant ei en totau?"
+  - eu: "garesti"
+    es: "car"
+  - eu: "merke"
+    es: "barat"
 - id: ex-zbd-mp
   type: match-pairs
   pairs:
-  - eu: hamar
-    es: '10'
-  - eu: hogei
-    es: '20'
-  - eu: hogeita hamar
-    es: '30'
-  - eu: berrogei
-    es: '40'
-  - eu: berrogeita hamar
-    es: '50'
-  - eu: hirurogei
-    es: '60'
-  - eu: ehun
-    es: '100'
-  - eu: euroa
-    es: euro
+  - eu: "hamar"
+    es: "10"
+  - eu: "hogei"
+    es: "20"
+  - eu: "hogeita hamar"
+    es: "30"
+  - eu: "berrogei"
+    es: "40"
+  - eu: "berrogeita hamar"
+    es: "50"
+  - eu: "hirurogei"
+    es: "60"
+  - eu: "ehun"
+    es: "100"
+  - eu: "euroa"
+    es: "èuro"
 ---
 
 Tà demanar prètzi en basc e enténer çò que te diden en cobrar, as de besonh dues causes: era formula **Zenbat balio du?** e es numèros enquia 100. Eth sistèma de numèros deth basc ei **vigesimau** (se base en grops de 20), donc a de besonh un shinhau de costum.

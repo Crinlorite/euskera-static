@@ -94,7 +94,7 @@ exercises:
 
 Această lecție reunește tot ce s-a învățat în unitate: ora, momentele zilei, verbele de rutină și frecvența. Scopul este să poți povesti ziua ta întreagă în bască de la început până la sfârșit.
 
-## Întrebarea cheie: "Zer ordutan…?"
+## Întrebarea cheie: „Zer ordutan…?”
 
 | Întrebare | Română |
 |---|---|
@@ -108,11 +108,11 @@ Această lecție reunește tot ce s-a învățat în unitate: ora, momentele zil
 
 > Atenție la schimbarea auxiliarului: *esnatzen **zara*** (NOR), dar *gosaltzen **duzu*** (NOR-NORK). E momentul să începi să observi perechea verb + auxiliar.
 
-## "La ora X" — cum se spune
+## „La ora X” — cum se spune
 
-Pentru a răspunde "la (ora)", ia ora la plural și schimbă *-ak* cu **-etan** (*hiru* și *lau* își păstrează -r-ul: *hiruretan*, *lauretan*):
+Pentru a răspunde „la (ora)”, ia ora la plural și schimbă *-ak* cu **-etan** (*hiru* și *lau* își păstrează -r-ul: *hiruretan*, *lauretan*):
 
-| Oră | "La…" |
+| Oră | „La…” |
 |---|---|
 | zazpiak (ora șapte) | **zazpietan** |
 | zortziak | **zortzietan** |

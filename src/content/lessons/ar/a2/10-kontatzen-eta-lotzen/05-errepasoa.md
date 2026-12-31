@@ -71,30 +71,30 @@ exercises:
 - id: ex-a2-ko5-fc
   type: flashcards
   cards:
-  - eu: joan nintzen / joaten nintzen / joango naiz
-    es: ذهبتُ / كنت أذهب / سأذهب
-  - eu: eman dizkiot
-    es: أعطيتها له/لها
-  - eu: hartu ohi dut
-    es: أعتاد أن آخذ
-  - eu: ez dakit non dagoen
-    es: لا أعرف أين هو
-  - eu: iritsi nintzenean
-    es: عندما وصلتُ
-  - eu: bazkaldu ondoren
-    es: بعد الأكل
-  - eu: ikasteko / ikastera
-    es: لكي أتعلم / لأتعلم
-  - eu: handiegia
-    es: كبير جدًا
-  - eu: euria egingo du
-    es: ستمطر
-  - eu: merezi izan zuen
-    es: كان يستحق العناء
-  - eu: ondo iruditzen zait
-    es: يبدو لي جيدًا
-  - eu: zorionak, A2 gaindituta!
-    es: تهانينا، لقد تجاوزت المستوى A2!
+  - eu: "joan nintzen / joaten nintzen / joango naiz"
+    es: "ذهبتُ / كنت أذهب / سأذهب"
+  - eu: "eman dizkiot"
+    es: "أعطيتها له/لها"
+  - eu: "hartu ohi dut"
+    es: "أعتاد أن آخذ"
+  - eu: "ez dakit non dagoen"
+    es: "لا أعرف أين هو"
+  - eu: "iritsi nintzenean"
+    es: "عندما وصلتُ"
+  - eu: "bazkaldu ondoren"
+    es: "بعد الأكل"
+  - eu: "ikasteko / ikastera"
+    es: "لكي أتعلم / لأتعلم"
+  - eu: "handiegia"
+    es: "كبير أكثر من اللازم"
+  - eu: "euria egingo du"
+    es: "ستمطر"
+  - eu: "merezi izan zuen"
+    es: "كان يستحق العناء"
+  - eu: "ondo iruditzen zait"
+    es: "يبدو لي جيدًا"
+  - eu: "zorionak, A2 gaindituta!"
+    es: "تهانينا، لقد تجاوزت المستوى A2!"
 - id: ex-a2-ko5-mp
   type: match-pairs
   pairs:

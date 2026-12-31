@@ -32,7 +32,7 @@ exercises:
   explanation: '*Diot* = „(eu) i-l/o (lui/ei)” — -o- din mijloc marchează NORI persoana a 3-a.'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
-  prompt: "I-am cumpărat un cadou Ainarei = Ainarari opari bat erosi ___ ."
+  prompt: 'I-am cumpărat un cadou Ainarei (azi) = Ainarari opari bat erosi ___ .'
   answers: ["diot"]
   explanation: "*Diot* = NOR-NORI-NORK pers. 1 cu NORI=el/ea. Și *Ainarari* poartă marca NORI: *Ainara* + *-ri*."
 - id: ex-a2-ad1-fc

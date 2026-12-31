@@ -27,7 +27,7 @@ exercises:
   prompt: Donostia + locativo (en Donostia) = Donostia___.
   answers:
   - n
-  explanation: 'As palabras rematadas en -a orgánica só engaden -n: Donostian.'
+  explanation: 'As palabras rematadas en -a orgánico só engaden -n: Donostian.'
 - id: ex-nd-fb2
   type: fill-in-blank
   prompt: Madril (Madrid) + locativo = Madril___.
@@ -130,7 +130,7 @@ Para dicir **onde está** algo, engade o sufixo **`-(e)an`** ao lugar:
 
 | Final do lugar | Patrón | Exemplo |
 |---|---|---|
-| -a (orgánica, como *Donostia*) | + n | Donostia → **Donostian** |
+| -a (orgánico, como *Donostia*) | + n | Donostia → **Donostian** |
 | Vogal sen -a final (*mendi*, *kale-*, *Bilbo*) | + an (nomes comúns) / + n (nomes propios) | mendi → **mendian**; Bilbo → **Bilbon** |
 | Consoante (*Madril*, *lur*) | + en (nomes propios) / + ean (nomes comúns) | Madril → **Madrilen**; lur → **lurrean** |
 

@@ -90,22 +90,22 @@ exercises:
 - id: ex-ileg-mp
   type: match-pairs
   pairs:
-  - eu: ile beltza
-    es: 검은 머리
-  - eu: ile horia
-    es: 금발
-  - eu: ile motza
-    es: 짧은 머리
-  - eu: ile luzea
-    es: 긴 머리
-  - eu: begi urdinak
-    es: 파란 눈
-  - eu: begi marroiak
-    es: 갈색 눈
-  - eu: bizarduna
-    es: 수염이 있는
-  - eu: betaurrekoduna
-    es: 안경을 쓴
+  - eu: "ile beltza"
+    es: "검은 머리"
+  - eu: "ile horia"
+    es: "금발 머리"
+  - eu: "ile motza"
+    es: "짧은 머리"
+  - eu: "ile luzea"
+    es: "긴 머리"
+  - eu: "begi urdinak"
+    es: "파란 눈"
+  - eu: "begi marroiak"
+    es: "갈색 눈"
+  - eu: "bizarduna"
+    es: "수염이 있는"
+  - eu: "betaurrekoduna"
+    es: "안경을 쓴"
 ---
 
 바스크어에서 머리카락과 눈을 묘사할 때는 **izan**("~이다")을 사용하지 않고, **ukan**("가지다")을 사용합니다: *나는 검은 머리카락을 가졌어*, *나는 파란 눈을 가졌어*.

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ge2-mc1
   type: multiple-choice
-  prompt: Vous avez besoin du justificatif d'inscription au registre municipal. Vous demandez…
+  prompt: 'Tu as besoin du justificatif d''inscription au registre municipal. Tu demandes…'
   options:
   - Errolda-agiria
   - Gidabaimena
@@ -24,15 +24,15 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" signifie que…'
   options:
-  - 'Vous pouvez y aller sans rendez-vous'
+  - 'Tu peux y aller sans rendez-vous'
   - 'Il faut prendre rendez-vous sur le site web'
   - 'Le site web des rendez-vous ne fonctionne pas'
-  - 'On vous appellera pour vous donner rendez-vous'
+  - 'On t''appellera pour te donner rendez-vous'
   answer: 1
   explanation: '*Hitzordua* = le rendez-vous (hitz + ordu : « heure de la parole ») + *eskatu* = demander. La phrase de notre époque.'
 - id: ex-a2-ge2-mc3
   type: multiple-choice
-  prompt: Quel document vous demandera-t-on presque certainement à n'importe quel guichet ?
+  prompt: 'Quel document te demandera-t-on presque certainement à n''importe quel guichet ?'
   options:
   - Aterkia
   - Bainujantzia
@@ -51,7 +51,7 @@ exercises:
   - zita bat
   - ordua
   - txanda bat
-  explanation: '*Hitzordua eskatu* = prendre rendez-vous. Vous l''entendrez aussi sous la forme *txanda eskatu* (demander son tour).'
+  explanation: '*Hitzordua eskatu* = prendre rendez-vous. Tu l''entendras aussi sous la forme *txanda eskatu* (demander son tour).'
 - id: ex-a2-ge2-fb2
   type: fill-in-blank
   prompt: Quels papiers dois-je apporter ? = zer agiri ekarri behar ___?

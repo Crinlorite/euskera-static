@@ -17,12 +17,12 @@ exercises:
   type: multiple-choice
   prompt: '"esnatzen naiz"는 무슨 뜻일까요?'
   options:
-  - 나는 일어났다
-  - 나는 일어난다
-  - 나는 일어날 것이다
-  - 나는 일어나고 있었다
+  - '나는 잠에서 깼다'
+  - '나는 잠에서 깬다'
+  - '나는 잠에서 깰 것이다'
+  - '나는 잠에서 깨고 있었다'
   answer: 1
-  explanation: '습관상(-tzen + naiz/dut)은 보통 하는 일을 나타냅니다: "나는 일어난다" (매일).'
+  explanation: '습관상(-tzen + naiz/dut)은 보통 하는 일을 나타냅니다: "나는 잠에서 깬다" (매일).'
 - id: ex-04-ee-mc2
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut"의 의미는…'
@@ -35,7 +35,7 @@ exercises:
   explanation: '"Egunero" = 매일; "gosaltzen dut" = 아침을 먹는다 (습관적으로).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
-  prompt: Esnatu (일어나다) → 습관상 형태 ___ (습관상 어미를 붙여서).
+  prompt: 'Esnatu (잠에서 깨다) → 습관상 형태 ___ (습관상 어미를 붙여서).'
   answers:
   - esnatzen
   - esnatzen naiz
@@ -71,38 +71,38 @@ exercises:
 - id: ex-04-ee-fc
   type: flashcards
   cards:
-  - eu: esnatu / esnatzen naiz
-    es: 일어나다 (잠에서 깨다) / 나는 일어난다
-  - eu: jaiki / jaikitzen naiz
-    es: 일어나다 (몸을 일으키다) / 나는 일어난다
-  - eu: dutxatu / dutxatzen naiz
-    es: 샤워하다 / 나는 샤워한다
-  - eu: jantzi / janzten naiz
-    es: 옷을 입다 / 나는 옷을 입는다
-  - eu: gosaldu / gosaltzen dut
-    es: 아침을 먹다 / 나는 아침을 먹는다
-  - eu: bazkaldu / bazkaltzen dut
-    es: 점심을 먹다 / 나는 점심을 먹는다
-  - eu: afaldu / afaltzen dut
-    es: 저녁을 먹다 / 나는 저녁을 먹는다
-  - eu: lan egin / lan egiten dut
-    es: 일하다 / 나는 일한다
-  - eu: lo egin / lo egiten dut
-    es: 자다 / 나는 잔다
-  - eu: oheratu / oheratzen naiz
-    es: 잠자리에 들다 / 나는 잠자리에 든다
-  - eu: lo-kuluxka egin
-    es: 낮잠을 자다
-  - eu: egunero
-    es: 매일
-  - eu: beti
-    es: 항상
-  - eu: askotan
-    es: 자주
-  - eu: batzuetan
-    es: 가끔
-  - eu: inoiz ez
-    es: 절대 ~않다
+  - eu: "esnatu / esnatzen naiz"
+    es: "잠에서 깨다 / 나는 잠에서 깬다"
+  - eu: "jaiki / jaikitzen naiz"
+    es: "일어나다 (몸을 일으키다) / 나는 일어난다"
+  - eu: "dutxatu / dutxatzen naiz"
+    es: "샤워하다 / 나는 샤워한다"
+  - eu: "jantzi / janzten naiz"
+    es: "옷을 입다 / 나는 옷을 입는다"
+  - eu: "gosaldu / gosaltzen dut"
+    es: "아침을 먹다 / 나는 아침을 먹는다"
+  - eu: "bazkaldu / bazkaltzen dut"
+    es: "점심을 먹다 / 나는 점심을 먹는다"
+  - eu: "afaldu / afaltzen dut"
+    es: "저녁을 먹다 / 나는 저녁을 먹는다"
+  - eu: "lan egin / lan egiten dut"
+    es: "일하다 / 나는 일한다"
+  - eu: "lo egin / lo egiten dut"
+    es: "자다 / 나는 잔다"
+  - eu: "oheratu / oheratzen naiz"
+    es: "잠자리에 들다 / 나는 잠자리에 든다"
+  - eu: "lo-kuluxka egin"
+    es: "낮잠을 자다"
+  - eu: "egunero"
+    es: "매일"
+  - eu: "beti"
+    es: "항상"
+  - eu: "askotan"
+    es: "자주"
+  - eu: "batzuetan"
+    es: "가끔"
+  - eu: "inoiz ez"
+    es: "절대 ~않다"
 ---
 
 매일 하는 일을 말하기 위해 바스크어에서는 **습관상**을 사용합니다. 동사(분사형)에 **-tzen** 또는 **-ten**을 붙이고, 그다음에 조동사 **izan**(naiz, zara, da…) 또는 **ukan**(dut, duzu, du…)과 결합합니다.

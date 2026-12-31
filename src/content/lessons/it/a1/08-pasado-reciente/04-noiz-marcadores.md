@@ -52,24 +52,24 @@ exercises:
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
-  - eu: gaur
-    es: oggi
-  - eu: atzo
-    es: ieri
-  - eu: bihar
-    es: domani
-  - eu: etzi
-    es: dopodomani
-  - eu: gaur goizean
-    es: stamattina
-  - eu: gaur arratsaldean
-    es: oggi pomeriggio
-  - eu: atzo gauean
-    es: ieri sera
-  - eu: orain
-    es: adesso
-  - eu: lehen
-    es: prima
+  - eu: "gaur"
+    es: "oggi"
+  - eu: "atzo"
+    es: "ieri"
+  - eu: "bihar"
+    es: "domani"
+  - eu: "etzi"
+    es: "dopodomani"
+  - eu: "gaur goizean"
+    es: "stamattina"
+  - eu: "gaur arratsaldean"
+    es: "questo pomeriggio"
+  - eu: "atzo gauean"
+    es: "ieri sera"
+  - eu: "orain"
+    es: "adesso"
+  - eu: "lehen"
+    es: "prima"
 - id: ex-04-nm-fc
   type: flashcards
   cards:

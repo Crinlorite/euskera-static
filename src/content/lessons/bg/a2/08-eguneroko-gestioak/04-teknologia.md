@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ge4-mc1
   type: multiple-choice
-  prompt: '"Pasahitza ahaztu dut" — какво си забравил?'
+  prompt: '"Pasahitza ahaztu dut" — какво забрави?'
   options:
   - Зарядното
   - Паролата

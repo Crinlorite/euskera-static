@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo arratsaldean" تعني...'
   options:
-  - بعد ظهر الغد
-  - بعد ظهر أمس
-  - بعد ظهر اليوم
-  - الآن حالاً
+  - 'بعد ظهر الغد'
+  - 'بعد ظهر أمس'
+  - 'بعد ظهر اليوم'
+  - 'الآن حالًا'
   answer: 1
   explanation: '"Atzo" = أمس؛ "arratsaldean" = بعد الظهر. معًا: "بعد ظهر أمس".'
 - id: ex-04-nm-mc2
@@ -36,79 +36,79 @@ exercises:
   type: multiple-choice
   prompt: 'ميّز بين: "askotan" و "behin". ماذا تعنيان؟'
   options:
-  - askotan = مرة واحدة؛ behin = غالباً
-  - askotan = أبداً؛ behin = دائماً
-  - askotan = غالباً؛ behin = مرة واحدة
-  - كلاهما يعني نفس الشيء
+  - 'askotan = مرة واحدة؛ behin = غالبًا'
+  - 'askotan = أبدًا؛ behin = دائمًا'
+  - 'askotan = غالبًا؛ behin = مرة واحدة'
+  - 'كلاهما يعني نفس الشيء'
   answer: 2
-  explanation: '"Askotan" = غالباً، مرات عديدة. "Behin" = مرة واحدة (عادة ما ترافق أحداثاً محددة).'
+  explanation: '"Askotan" = غالبًا، مرات عديدة. "Behin" = مرة واحدة (عادة ما ترافق أحداثًا محددة).'
 - id: ex-04-nm-fb1
   type: fill-in-blank
   prompt: بعد غد = ___ (املأ الفراغ بالكلمة).
   answers:
   - etzi
   - Etzi
-  explanation: '"Etzi" = بعد غد. السلسلة الزمنية: atzo (أمس) → gaur (اليوم) → bihar (غداً) → etzi (بعد غد).'
+  explanation: '"Etzi" = بعد غد. السلسلة الزمنية: atzo (أمس) → gaur (اليوم) → bihar (غدًا) → etzi (بعد غد).'
 - id: ex-04-nm-mp
   type: match-pairs
   pairs:
-  - eu: gaur
-    es: اليوم
-  - eu: atzo
-    es: أمس
-  - eu: bihar
-    es: غدًا
-  - eu: etzi
-    es: بعد غد
-  - eu: gaur goizean
-    es: هذا الصباح
-  - eu: gaur arratsaldean
-    es: بعد ظهر اليوم
-  - eu: atzo gauean
-    es: ليلة أمس
-  - eu: orain
-    es: الآن
-  - eu: lehen
-    es: من قبل
+  - eu: "gaur"
+    es: "اليوم"
+  - eu: "atzo"
+    es: "أمس"
+  - eu: "bihar"
+    es: "غدًا"
+  - eu: "etzi"
+    es: "بعد غد"
+  - eu: "gaur goizean"
+    es: "هذا الصباح"
+  - eu: "gaur arratsaldean"
+    es: "بعد ظهر اليوم"
+  - eu: "atzo gauean"
+    es: "الليلة الماضية"
+  - eu: "orain"
+    es: "الآن"
+  - eu: "lehen"
+    es: "من قبل"
 - id: ex-04-nm-fc
   type: flashcards
   cards:
-  - eu: gaur
-    es: اليوم
-  - eu: atzo
-    es: أمس
-  - eu: bihar
-    es: غداً
-  - eu: etzi
-    es: بعد غد
-  - eu: orain
-    es: الآن
-  - eu: lehen
-    es: قبل
-  - eu: gero
-    es: لاحقاً، بعد ذلك
-  - eu: gaur goizean
-    es: هذا الصباح / صباح اليوم
-  - eu: gaur eguerdian
-    es: اليوم ظهراً
-  - eu: gaur arratsaldean
-    es: بعد ظهر اليوم
-  - eu: gaur gauean
-    es: هذه الليلة
-  - eu: atzo goizean
-    es: صباح أمس
-  - eu: atzo arratsaldean
-    es: بعد ظهر أمس
-  - eu: atzo gauean
-    es: الليلة الماضية
-  - eu: aste honetan
-    es: هذا الأسبوع
-  - eu: behin
-    es: مرة واحدة
-  - eu: bi aldiz
-    es: مرتين
-  - eu: oraintxe
-    es: الآن حالاً
+  - eu: "gaur"
+    es: "اليوم"
+  - eu: "atzo"
+    es: "أمس"
+  - eu: "bihar"
+    es: "غدًا"
+  - eu: "etzi"
+    es: "بعد غد"
+  - eu: "orain"
+    es: "الآن"
+  - eu: "lehen"
+    es: "من قبل"
+  - eu: "gero"
+    es: "لاحقًا، بعد ذلك"
+  - eu: "gaur goizean"
+    es: "هذا الصباح / صباح اليوم"
+  - eu: "gaur eguerdian"
+    es: "اليوم ظهرًا"
+  - eu: "gaur arratsaldean"
+    es: "بعد ظهر اليوم"
+  - eu: "gaur gauean"
+    es: "هذه الليلة"
+  - eu: "atzo goizean"
+    es: "صباح أمس"
+  - eu: "atzo arratsaldean"
+    es: "بعد ظهر أمس"
+  - eu: "atzo gauean"
+    es: "الليلة الماضية"
+  - eu: "aste honetan"
+    es: "هذا الأسبوع"
+  - eu: "behin"
+    es: "مرة واحدة"
+  - eu: "bi aldiz"
+    es: "مرتين"
+  - eu: "oraintxe"
+    es: "الآن حالًا"
 ---
 
 لكي تحكي ما حدث بشكل جيد، تحتاج إلى أن تقول **متى**. هذا الدرس يقدم لك الظروف التي تُستخدم مع الماضي القريب لتحديد زمن الأحداث.

@@ -19,7 +19,7 @@ exercises:
   - Moi bonita
   - Demasiado pequena
   answer: 1
-  explanation: 'O *-egi* da unidade 04 (gehiegi/gutxiegi) aplicado á talla: handi**egi**a = demasiado grande; txiki**egi**a = demasiado pequena.'
+  explanation: 'O *-egi* da unidade 04 (gehiegi/gutxiegi) aplicado ao talle: handi**egi**a = demasiado grande; txiki**egi**a = demasiado pequeno.'
 - id: ex-a2-ge5-mc2
   type: multiple-choice
   prompt: "Queres devolver algo e recuperar os cartos. Dis…"
@@ -39,12 +39,12 @@ exercises:
   - Gidabaimena
   - Tiketa
   answer: 3
-  explanation: '*Tiketa* = o tique/recibo. Sen tique non hai paraíso (nin devolución).'
+  explanation: '*Tiketa* = o tícket/recibo. Sen tícket non hai paraíso (nin devolución).'
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Podo probar estes pantalóns? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = probar(se). Con ahalera: proba **ditzaket** ou, coa raíz, **proba ditzaket** (plural: a peza de roupa \"praka\" vai en plural, como en galego)."
+  explanation: '*Probatu* = probar(se). Con ahalera: **proba ditzaket** (plural: a peza de roupa "praka" vai en plural, como en galego).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Quédame pequeno; quero cambialo = txiki geratzen zait; ___ nahi dut.
@@ -56,35 +56,49 @@ exercises:
 - id: ex-a2-ge5-fc
   type: flashcards
   cards:
-    - { eu: "probatu", es: "probar(se)" }
-    - { eu: "probagela", es: "o probador" }
-    - { eu: "neurria", es: "a talla" }
-    - { eu: "ondo geratzen zait", es: "quédame ben" }
-    - { eu: "txikiegia", es: "demasiado pequeno" }
-    - { eu: "handiegia", es: "demasiado grande" }
-    - { eu: "aldatu", es: "cambiar" }
-    - { eu: "itzuli", es: "devolver" }
-    - { eu: "dirua itzuli", es: "devolver os cartos" }
-    - { eu: "tiketa", es: "o tique" }
-    - { eu: "merkealdia", es: "as rebaixas" }
-    - { eu: "deskontua", es: "o desconto" }
-    - { eu: "beste kolore batean", es: "noutra cor" }
-    - { eu: "akats bat dauka", es: "ten un defecto" }
+  - eu: "probatu"
+    es: "probar(se)"
+  - eu: "probagela"
+    es: "o probador"
+  - eu: "neurria"
+    es: "o talle"
+  - eu: "ondo geratzen zait"
+    es: "quédame ben"
+  - eu: "txikiegia"
+    es: "demasiado pequeno"
+  - eu: "handiegia"
+    es: "demasiado grande"
+  - eu: "aldatu"
+    es: "cambiar"
+  - eu: "itzuli"
+    es: "devolver"
+  - eu: "dirua itzuli"
+    es: "devolver os cartos"
+  - eu: "tiketa"
+    es: "o tícket"
+  - eu: "merkealdia"
+    es: "as rebaixas"
+  - eu: "deskontua"
+    es: "o desconto"
+  - eu: "beste kolore batean"
+    es: "noutra cor"
+  - eu: "akats bat dauka"
+    es: "ten un defecto"
 - id: ex-a2-ge5-mp
   type: match-pairs
   pairs:
-  - eu: Proba dezaket?
-    es: Podo probalo?
-  - eu: Ondo geratzen zait
-    es: Quédame ben
-  - eu: Handiegia da
-    es: Quédame grande
-  - eu: Aldatu nahi nuke
-    es: Quería cambialo
-  - eu: Tiketa badaukazu?
-    es: Ten o tique?
-  - eu: Akats bat dauka
-    es: Ten un defecto
+  - eu: "Proba dezaket?"
+    es: "Podo probalo?"
+  - eu: "Ondo geratzen zait"
+    es: "Quédame ben"
+  - eu: "Handiegia da"
+    es: "Quédame grande"
+  - eu: "Aldatu nahi nuke"
+    es: "Quería cambialo"
+  - eu: "Tiketa badaukazu?"
+    es: "Ten o tícket?"
+  - eu: "Akats bat dauka"
+    es: "Ten un defecto"
 ---
 
 Comprar xa sabías desde o A1. Esta lección é o **nivel 2 de tenda**: probar roupa, pelexar cos talles e —o xefe final— **cambiar ou devolver** sen suar. Con dous vellos amigos traballando: o *-egi* (demasiado) e o NOR-NORI (*geratzen zait*).

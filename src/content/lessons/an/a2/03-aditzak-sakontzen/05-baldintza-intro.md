@@ -40,47 +40,47 @@ exercises:
 - id: ex-a2-ad5-fc
   type: flashcards
   cards:
-  - eu: banaiz
-    es: si soi/estoi (yo)
-  - eu: bazara
-    es: si yes/estás (tú)
-  - eu: bada
-    es: si ye/está
-  - eu: badut
-    es: si lo tiengo
-  - eu: baduzu
-    es: si lo tiens
-  - eu: badu
-    es: si lo tiene
-  - eu: banintz
-    es: si yo fuese
-  - eu: banu
-    es: si yo (lo) tenese
-  - eu: balitz
-    es: si fuese
-  - eu: izango nintzateke
-    es: sería (yo)
-  - eu: erosiko nuke
-    es: mercaría (yo)
-  - eu: joango ginateke
-    es: iríanos
-  - eu: lukete
-    es: tendrían
+  - eu: "banaiz"
+    es: "si soi/estoi (yo)"
+  - eu: "bazara"
+    es: "si yes/estás (tu)"
+  - eu: "bada"
+    es: "si ye/está"
+  - eu: "badut"
+    es: "si lo tiengo"
+  - eu: "baduzu"
+    es: "si lo tiens"
+  - eu: "badu"
+    es: "si lo tiene"
+  - eu: "banintz"
+    es: "si yo fuese"
+  - eu: "banu"
+    es: "si yo (lo) tenese"
+  - eu: "balitz"
+    es: "si fuese"
+  - eu: "izango nintzateke"
+    es: "sería (yo)"
+  - eu: "erosiko nuke"
+    es: "mercaría (yo)"
+  - eu: "joango ginateke"
+    es: "iríanos"
+  - eu: "lukete"
+    es: "tendrían"
 - id: ex-a2-ad5-mp
   type: match-pairs
   pairs:
-  - eu: Bihar euria egiten badu
-    es: Si manyana pleve
-  - eu: Astia banu
-    es: Si tenese tiempo
-  - eu: Erosiko nuke
-    es: Lo mercaría
-  - eu: Joango nintzateke
-    es: Iría
-  - eu: Aberatsa banintz
-    es: Si yo fuese rico
-  - eu: Bagenu
-    es: Si tenesemos
+  - eu: "Bihar euria egiten badu"
+    es: "Si manyana pleve"
+  - eu: "Astia banu"
+    es: "Si tenese tiempo"
+  - eu: "Erosiko nuke"
+    es: "Lo mercaría"
+  - eu: "Joango nintzateke"
+    es: "Iría"
+  - eu: "Aberatsa banintz"
+    es: "Si yo fuese rico"
+  - eu: "Bagenu"
+    es: "Si tenésenos"
 ---
 
 O **condicional** (*baldintza*) en basco tiene cuantas formas. En A2 nos quedamos con as **dos más útils**:

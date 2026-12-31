@@ -39,33 +39,53 @@ exercises:
   - handiegi
   - sobera handia
   - lar handia
-  explanation: 'اللاحقة -egi على الصفة + -a ف اللخر: *handi → handiegia* = كبيرة كثر من اللازم.'
+  explanation: 'اللاحقة -egi على الصفة + -a فاللخر: *handi → handiegia* = كبيرة كثر من اللازم.'
 - id: ex-a2-de3-fc
   type: flashcards
   cards:
-    - { eu: "gehiegi", es: "كثر من اللازم" }
-    - { eu: "gutxiegi", es: "قليل كتر من اللازم / ما كافيش" }
-    - { eu: "handiegia", es: "كبير كثر من اللازم" }
-    - { eu: "txikiegia", es: "صغير كثر من اللازم" }
-    - { eu: "garestiegia", es: "غالي كثر من اللازم" }
-    - { eu: "beroegia", es: "سخون كثر من اللازم" }
-    - { eu: "goizegi", es: "بكري كثر من اللازم" }
-    - { eu: "beranduegi", es: "معطّل كثر من اللازم" }
-    - { eu: "gero eta hobea", es: "كل مرة حسن" }
-    - { eu: "gero eta okerragoa", es: "كل مرة كفس" }
-    - { eu: "gero eta gehiago", es: "كل مرة كثر" }
-    - { eu: "gero eta gutxiago", es: "كل مرة قل" }
-    - { eu: "pixka bat", es: "شوية" }
-    - { eu: "askoz", es: "بزاف (كيقوّي)" }
+  - eu: "gehiegi"
+    es: "كثر من اللازم"
+  - eu: "gutxiegi"
+    es: "قليل كثر من اللازم / ما كافيش"
+  - eu: "handiegia"
+    es: "كبير كثر من اللازم"
+  - eu: "txikiegia"
+    es: "صغير كثر من اللازم"
+  - eu: "garestiegia"
+    es: "غالي كثر من اللازم"
+  - eu: "beroegia"
+    es: "سخون كثر من اللازم"
+  - eu: "goizegi"
+    es: "بكري كثر من اللازم"
+  - eu: "beranduegi"
+    es: "معطّل كثر من اللازم"
+  - eu: "gero eta hobea"
+    es: "كل مرة حسن"
+  - eu: "gero eta okerragoa"
+    es: "كل مرة كفس"
+  - eu: "gero eta gehiago"
+    es: "كل مرة كثر"
+  - eu: "gero eta gutxiago"
+    es: "كل مرة قل"
+  - eu: "pixka bat"
+    es: "شوية"
+  - eu: "askoz"
+    es: "بزاف (كيقوّي)"
 - id: ex-a2-de3-mp
   type: match-pairs
   pairs:
-    - { eu: "gehiegi jan", es: "ياكل كثر من اللازم" }
-    - { eu: "gutxiegi lo egin", es: "ينعس قليل كتر من اللازم" }
-    - { eu: "gero eta hotzago", es: "كل مرة كيزيد البرد" }
-    - { eu: "gero eta gutxiago", es: "كل مرة قل" }
-    - { eu: "pixka bat berandu", es: "معطّل شوية" }
-    - { eu: "askoz hobeto", es: "حسن بزاف" }
+  - eu: "gehiegi jan"
+    es: "ياكل كثر من اللازم"
+  - eu: "gutxiegi lo egin"
+    es: "ينعس قليل كثر من اللازم"
+  - eu: "gero eta hotzago"
+    es: "كل مرة كيزيد البرد"
+  - eu: "gero eta gutxiago"
+    es: "كل مرة قل"
+  - eu: "pixka bat berandu"
+    es: "معطّل شوية"
+  - eu: "askoz hobeto"
+    es: "حسن بزاف"
 ---
 
 هاد الدرس كيكمّل المقارنات بجوج حوايج أخرين:

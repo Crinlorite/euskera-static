@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Puc emprovar-me aquests pantalons? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = emprovar-se. Amb l'ahalera: proba **ditzaket** o, amb l'arrel, **proba ditzaket** (plural: la paraula \"praka\" va en plural, com en català)."
+  explanation: '*Probatu* = emprovar-se. Amb l''ahalera: **proba ditzaket** (plural: la paraula "praka" va en plural, com en català).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Em queda petit; vull canviar-ho = txiki geratzen zait; ___ nahi dut.

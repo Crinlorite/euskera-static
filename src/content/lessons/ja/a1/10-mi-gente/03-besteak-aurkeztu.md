@@ -44,18 +44,18 @@ exercises:
 - id: ex-10-03-mp
   type: match-pairs
   pairs:
-  - eu: hau
-    es: これ（近く）
-  - eu: hori
-    es: それ（中くらいの距離）
-  - eu: hura
-    es: あれ（遠く）
-  - eu: bera
-    es: 彼/彼女
-  - eu: haiek
-    es: 彼ら／彼女ら
-  - eu: Nor da hau?
-    es: この人は誰ですか？
+  - eu: "hau"
+    es: "これ（近く）"
+  - eu: "hori"
+    es: "それ（中くらいの距離）"
+  - eu: "hura"
+    es: "あれ（遠く）"
+  - eu: "bera"
+    es: "彼/彼女"
+  - eu: "haiek"
+    es: "彼ら/彼女ら"
+  - eu: "Nor da hau?"
+    es: "この人は誰ですか？"
 - id: ex-10-03-fc
   type: flashcards
   cards:

@@ -45,10 +45,10 @@ exercises:
   - Nor da azkenengoa
   - Zein da azkena
   - Azkena nor da
-  explanation: '*Azkena, mesedez?* ye a formula universal pa preguntar qui ye o zaguero en una ringlera.'
+  explanation: '*Azkena, mesedez?* ye a formula universal pa preguntar quí ye o zaguero en una ringlera.'
 - id: ex-erostera-fb2
   type: fill-in-blank
-  prompt: 'Vendedor: "Bella cosa mas?" en basco = "___?"'
+  prompt: 'Vendedor: "Bella cosa más?" en basco = "___?"'
   answers:
   - Besterik
   - besterik
@@ -70,30 +70,30 @@ exercises:
   - Beste ezer nahi al duzu
   - Besterik behar duzu
   - Besterik behar al duzu
-  explanation: '*Besterik?* u *Besterik nahi duzu?* — "bella cosa mas?" / "quiers bella cosa mas?"'
+  explanation: '*Besterik?* u *Besterik nahi duzu?* — "bella cosa más?" / "quiers bella cosa más?"'
 - id: ex-erostera-fc
   type: flashcards
   cards:
-  - eu: Azkena, mesedez?
-    es: O zaguero, por favor? (en a ringlera)
-  - eu: Zer nahi duzu?
-    es: Qué quiers?
-  - eu: Jarriko al didazu...?
-    es: Me metes...?
-  - eu: Hartuko dut
-    es: Lo pillaré / Me'n levo
-  - eu: 'Eman ogia, mesedez'
-    es: 'Da-me o pan, por favor'
-  - eu: Besterik?
-    es: Bella cosa mas?
-  - eu: Ez, besterik ez
-    es: No, brenca mas
-  - eu: Tori!
-    es: Prene!
-  - eu: Eskerrik asko!
-    es: Muitas gracias!
-  - eu: Zuri!
-    es: A tu! (respuesta a as gracias)
+  - eu: "Azkena, mesedez?"
+    es: "O zaguero, por favor? (en a ringlera)"
+  - eu: "Zer nahi duzu?"
+    es: "Qué quiers?"
+  - eu: "Jarriko al didazu...?"
+    es: "Me metes...?"
+  - eu: "Hartuko dut"
+    es: "Lo pillaré / Me'n levo"
+  - eu: "Eman ogia, mesedez"
+    es: "Da-me o pan, por favor"
+  - eu: "Besterik?"
+    es: "Bella cosa más?"
+  - eu: "Ez, besterik ez"
+    es: "No, brenca más"
+  - eu: "Tori!"
+    es: "Prene!"
+  - eu: "Eskerrik asko!"
+    es: "Muitas gracias!"
+  - eu: "Zuri!"
+    es: "A tu! (respuesta a as gracias)"
 - id: ex-erostera-mp
   type: match-pairs
   pairs:

@@ -27,7 +27,7 @@ exercises:
   - 'A la fin, dezaga d''o auxiliar'
   - 'Dezaga d''o participio y sin auxiliar'
   - 'Entre o participio y o auxiliar'
-  - 'A o principio, devant d''o subchecto'
+  - 'A o prencipio, devant d''o subchecto'
   answer: 2
   explanation: 'Participio + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ni devant ni a la fin.'
 - id: ex-a2-et5-mc3
@@ -39,13 +39,13 @@ exercises:
   - Kirola egin ohi nuen
   - Kirola egin dut gaur
   answer: 2
-  explanation: '*Egin ohi nuen* = soleba fer (ohi + auxiliar en pasau). As atras: feré / foi / he feito hue.'
+  explanation: '*Egin ohi nuen* = soleba fer (ohi + auxiliar en pasau). As atras: feré / faigo / he feito hue.'
 - id: ex-a2-et5-fb1
   type: fill-in-blank
   prompt: Solemos minchar en casa d'a güela = amonaren etxean bazkaldu ___ dugu.
   answers:
   - ohi
-  explanation: 'A palabreta machica de l''habito, entre participio y auxiliar: bazkaldu **ohi** dugu.'
+  explanation: 'A paroleta machica de l''habito, entre participio y auxiliar: bazkaldu **ohi** dugu.'
 - id: ex-a2-et5-fb2
   type: fill-in-blank
   prompt: 'Antes soleba fumar, agora no fumo y manyana tampoco no fumaré: lehen erre ohi ___, orain ez dut erretzen, eta bihar ere ez dut erreko.'
@@ -55,34 +55,34 @@ exercises:
 - id: ex-a2-et5-fc
   type: flashcards
   cards:
-  - eu: joan ohi naiz
-    es: suelo ir
-  - eu: egin ohi dut
-    es: suelo fer
-  - eu: bazkaldu ohi dugu
-    es: solemos minchar
-  - eu: etorri ohi da
-    es: suele vinir
-  - eu: erre ohi nuen
-    es: soleba fumar
-  - eu: joan ohi ginen
-    es: solebanos ir
-  - eu: normalean
-    es: normalment
-  - eu: gehienetan
-    es: a mayoría d'as vegadas
-  - eu: batzuetan
-    es: a vegadas
-  - eu: ia beti
-    es: cuasi siempre
-  - eu: ia inoiz ez
-    es: cuasi nunca
-  - eu: igandeetan
-    es: os domingos
-  - eu: goizero
-    es: cada maitín
-  - eu: urtero
-    es: cada anyo
+  - eu: "joan ohi naiz"
+    es: "suelo ir"
+  - eu: "egin ohi dut"
+    es: "suelo fer"
+  - eu: "bazkaldu ohi dugu"
+    es: "solemos minchar"
+  - eu: "etorri ohi da"
+    es: "suele venir"
+  - eu: "erre ohi nuen"
+    es: "soleba fumar"
+  - eu: "joan ohi ginen"
+    es: "solébanos ir"
+  - eu: "normalean"
+    es: "normalment"
+  - eu: "gehienetan"
+    es: "a mayoría d'as vegadas"
+  - eu: "batzuetan"
+    es: "a vegadas"
+  - eu: "ia beti"
+    es: "cuasi siempre"
+  - eu: "ia inoiz ez"
+    es: "cuasi nunca"
+  - eu: "igandeetan"
+    es: "os domingos"
+  - eu: "goizero"
+    es: "cada maitín"
+  - eu: "urtero"
+    es: "cada anyo"
 - id: ex-a2-et5-mp
   type: match-pairs
   pairs:

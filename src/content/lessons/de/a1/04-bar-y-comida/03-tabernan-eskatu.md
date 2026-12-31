@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-tab-mc1
   type: multiple-choice
-  prompt: '"Mesedez" bedeutet …'
+  prompt: '„Mesedez“ bedeutet …'
   options:
   - danke
   - bitte
@@ -31,10 +31,10 @@ exercises:
   - Kafe nahi dut
   - Kafea da mesedez
   answer: 1
-  explanation: '*Kafe bat, mesedez* — „Ein Kaffee, bitte“. Das Substantiv verliert das `-a`, wenn es mit *bat* steht.'
+  explanation: '*Kafe bat, mesedez* – „Ein Kaffee, bitte“. Das Substantiv verliert das `-a`, wenn es mit *bat* steht.'
 - id: ex-tab-fb1
   type: fill-in-blank
-  prompt: '"Ich nehme einen Cortado" = Ebakia ___ ___.'
+  prompt: '„Ich nehme einen Cortado“ = Ebakia ___ ___.'
   answers:
   - hartuko dut
   - edango dut
@@ -42,7 +42,7 @@ exercises:
   explanation: '*hartuko dut* = „ich werde nehmen“. Das ist eine sehr gebräuchliche Art zu bestellen.'
 - id: ex-tab-fb2
   type: fill-in-blank
-  prompt: '"Möchtest du Kaffee?" = ___ ___ kafea?'
+  prompt: '„Möchtest du Kaffee?“ = ___ ___ kafea?'
   answers:
   - Nahi duzu
   - Nahi al duzu
@@ -101,7 +101,7 @@ In der Bar zu bestellen ist eine der nützlichsten Sachen, die du auf Baskisch s
 
 ## Die Minimalformel
 
-> *Kafe bat, mesedez.* — Ein Kaffee, bitte.
+> *Kafe bat, mesedez.* – Ein Kaffee, bitte.
 
 Das löst 80 % der Situationen für dich. Achte auf zwei Dinge:
 
@@ -120,46 +120,46 @@ Das löst 80 % der Situationen für dich. Achte auf zwei Dinge:
 
 Um etwas natürlicher und weniger wie ein „Roboter“ zu klingen, gibt es andere, ebenso korrekte Möglichkeiten:
 
-- **Hartuko dut...** — *Ich nehme...* (wörtlich: „ich werde nehmen“). Sehr gebräuchlich.
-  - *Ebakia hartuko dut.* — Ich nehme einen Cortado.
-  - *Garagardo bat hartuko dut.* — Ich nehme ein Bier.
-- **Niretzat...** — *Für mich...* (wenn ihr zu mehreren bestellt).
-  - *Niretzat kafe hutsa, mesedez.* — Für mich einen schwarzen Kaffee, bitte.
-- **Nahi dut...** — *Ich will...* (direkter, kann in manchen Kontexten abrupt klingen; *hartuko dut* ist besser).
+- **Hartuko dut...** – *Ich nehme...* (wörtlich: „ich werde nehmen“). Sehr gebräuchlich.
+  - *Ebakia hartuko dut.* – Ich nehme einen Cortado.
+  - *Garagardo bat hartuko dut.* – Ich nehme ein Bier.
+- **Niretzat...** – *Für mich...* (wenn ihr zu mehreren bestellt).
+  - *Niretzat kafe hutsa, mesedez.* – Für mich einen schwarzen Kaffee, bitte.
+- **Nahi dut...** – *Ich will...* (direkter, kann in manchen Kontexten abrupt klingen; *hartuko dut* ist besser).
 
 ## Anbieten und annehmen
 
 Wenn dir jemand etwas anbietet:
 
-- **Nahi duzu kafea?** — Möchtest du Kaffee?
-- **Bai, mesedez.** — Ja, bitte.
-- **Ez, eskerrik asko.** — Nein, danke.
-- **Beste bat?** — Noch einen?
-- **Bai, beste bat hartuko dut.** — Ja, ich nehme noch einen.
+- **Nahi duzu kafea?** – Möchtest du Kaffee?
+- **Bai, mesedez.** – Ja, bitte.
+- **Ez, eskerrik asko.** – Nein, danke.
+- **Beste bat?** – Noch einen?
+- **Bai, beste bat hartuko dut.** – Ja, ich nehme noch einen.
 
 ## Den Kellner rufen
 
 Auf Baskisch ist das typische „Hallo! / Entschuldigung!“, um Aufmerksamkeit zu erregen, **Aizu!** (informell und sehr gebräuchlich) oder **Mesedez!** (etwas formeller):
 
-> *Aizu, ebakia mesedez!* — Hallo, einen Cortado bitte!
+> *Aizu, ebakia mesedez!* – Hallo, einen Cortado bitte!
 
 ## Kommentieren und danken
 
-- *Oso ona dago.* — Es schmeckt sehr gut.
-- *Goxoa da.* — Es ist lecker / schmackhaft.
-- *Eskerrik asko!* — Vielen Dank!
-- *Ez horregatik.* — Gern geschehen.
+- *Oso ona dago.* – Es schmeckt sehr gut.
+- *Goxoa da.* – Es ist lecker / schmackhaft.
+- *Eskerrik asko!* – Vielen Dank!
+- *Ez horregatik.* – Gern geschehen.
 
 ## Mini-Dialog in der Bar
 
-> — *Kaixo! Zer nahi duzu?* — Hallo, was möchtest du?
+> — *Kaixo! Zer nahi duzu?* – Hallo, was möchtest du?
 >
-> — *Kafesnea hartuko dut, mesedez.* — Ich nehme einen Milchkaffee, bitte.
+> — *Kafesnea hartuko dut, mesedez.* – Ich nehme einen Milchkaffee, bitte.
 >
-> — *Eta jateko? Ogitarteko bat?* — Und zum Essen? Ein belegtes Brötchen?
+> — *Eta jateko? Ogitarteko bat?* – Und zum Essen? Ein belegtes Brötchen?
 >
-> — *Ez, eskerrik asko. Kafea bakarrik.* — Nein, danke. Nur den Kaffee.
+> — *Ez, eskerrik asko. Kafea bakarrik.* – Nein, danke. Nur den Kaffee.
 >
-> — *Ederki!* — Ausgezeichnet!
+> — *Ederki!* – Ausgezeichnet!
 
-> **Kultureller Hinweis:** In einer baskischen Bar ist es normal, an der Theke zu bestellen, im Stehen zu trinken und laut zu sprechen. *Mesedez* und *eskerrik asko* sind grundlegend, aber nicht in jedem Satz obligatorisch — anders als im Deutschen gilt ein trockenes „*ebakia*“ nicht als unhöflich, solange der Ton freundlich ist.
+> **Kultureller Hinweis:** In einer baskischen Bar ist es normal, an der Theke zu bestellen, im Stehen zu trinken und laut zu sprechen. *Mesedez* und *eskerrik asko* sind grundlegend, aber nicht in jedem Satz obligatorisch – anders als im Deutschen gilt ein trockenes „*ebakia*“ nicht als unhöflich, solange der Ton freundlich ist.

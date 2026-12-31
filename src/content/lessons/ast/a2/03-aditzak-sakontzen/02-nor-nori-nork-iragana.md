@@ -5,7 +5,7 @@ code: 02-nor-nori-nork-iragana
 unit: 03-aditzak-sakontzen
 level: a2
 order: 2
-title: NOR-NORI-NORK pasáu — díxi-ylo, diomo
+title: 'NOR-NORI-NORK pasáu — díxi-ylo, diómelo'
 estimatedMinutes: 13
 covers:
 - a2-nor-nori-nork-past
@@ -15,15 +15,15 @@ exercises:
   type: multiple-choice
   prompt: '"Eman zion liburua" quier dicir…'
   options:
-  - Da-y el llibru
-  - Tien-y dao el llibru
-  - Dio-y el llibru
-  - Diote'l llibru
+  - 'Da-y el llibru'
+  - 'Va da-y el llibru'
+  - 'Dio-y el llibru'
+  - 'Diote''l llibru'
   answer: 2
   explanation: '*Zion* = NOR-NORI-NORK pasáu: "él/ella a él/ella". Pasáu completu: "dio-y".'
 - id: ex-a2-ad2-mc2
   type: multiple-choice
-  prompt: ¿Cómo se diz "Díxitelo"?
+  prompt: '¿Cómo se diz "Díxitelo" (ayeri)?'
   options:
   - Esan dizut
   - Esan nizun
@@ -33,7 +33,7 @@ exercises:
   explanation: '*Nizun* = "yo a ti (pasáu)". *Esan nizun* = "díxitelo".'
 - id: ex-a2-ad2-fb1
   type: fill-in-blank
-  prompt: Diome un llibru = Liburu bat eman ___ .
+  prompt: 'Diome un llibru (ayeri) = Liburu bat eman ___ .'
   answers:
   - zidan
   explanation: '*Zidan* = "él/ella a min (pasáu)".'

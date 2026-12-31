@@ -47,7 +47,7 @@ exercises:
   - edango dut
   - edanen ditut
   - edanen dut
-  explanation: 'ملي كتكون "بزاف ديال الحوايج" غالباً كنستعملو *ditut*، و*dut* حتى هي صحيحة.'
+  explanation: 'ملي كتكون "بزاف ديال الحوايج" غالبا كنستعملو *ditut*، و*dut* حتى هي صحيحة.'
 - id: ex-zbd-fc
   type: flashcards
   cards:

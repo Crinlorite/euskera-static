@@ -20,7 +20,7 @@ exercises:
   - 신경질적인
   - 말수가 적은
   answer: 1
-  explanation: '*alaia*는 "쾌활한"이라는 뜻입니다. 가장 흔한 성격 형용사 중 하나예요.'
+  explanation: '*alaia*는 "쾌활한"이라는 뜻입니다. 가장 흔한 성격 형용사 중 하나입니다.'
 - id: ex-iza-mc2
   type: multiple-choice
   prompt: '"아버지는 부지런하시다"라고 말하고 싶습니다. 올바른 형태는 무엇일까요?'
@@ -103,22 +103,22 @@ exercises:
 - id: ex-iza-mp
   type: match-pairs
   pairs:
-  - eu: alaia
-    es: 쾌활한
-  - eu: isila
-    es: 말수가 적은
-  - eu: berritsua
-    es: 수다스러운
-  - eu: lasaia
-    es: 차분한
-  - eu: urduria
-    es: 예민한
-  - eu: langilea
-    es: 부지런한
-  - eu: alferra
-    es: 게으른
-  - eu: jatorra
-    es: 상냥한
+  - eu: "alaia"
+    es: "쾌활한"
+  - eu: "isila"
+    es: "과묵한"
+  - eu: "berritsua"
+    es: "수다스러운"
+  - eu: "lasaia"
+    es: "차분한"
+  - eu: "urduria"
+    es: "예민한"
+  - eu: "langilea"
+    es: "부지런한"
+  - eu: "alferra"
+    es: "게으른"
+  - eu: "jatorra"
+    es: "상냥한"
 ---
 
 누군가의 외모를 묘사한 후에는, 그 사람의 **내면이 어떤지**, 즉 성격이나 사람됨을 이야기하는 것이 자연스럽습니다. 바스크어에서는 이러한 성격 형용사도 외모 형용사와 마찬가지로 **izan** + 형용사 + `-a` 형태로 만듭니다.

@@ -24,7 +24,7 @@ exercises:
   explanation: "\"Ospitalean\" = في المستشفى (ospitale + حالة المكان -an)، \"lan egiten du\" = يعمل (صيغة الغائب)."
 - id: ex-10-04-fb1
   type: fill-in-blank
-  prompt: يعيش في Pamplona = Iruñean ___ da.
+  prompt: 'يعيش في بنبلونة = Iruñean ___ da.'
   answers:
   - bizi
   explanation: '"Bizi da" = يعيش. للمتكلم تكون "bizi naiz".'
@@ -37,10 +37,10 @@ exercises:
     - "mekanikaria"
     - "zerbitzaria"
   answer: 1
-  explanation: "إذا كان يعمل في euskaltegi (أكاديمية لغة الباسك)، فالأرجح أنه مُدرّس/ة (irakaslea)."
+  explanation: 'إذا كان يعمل في euskaltegi (أكاديمية اللغة الباسكية)، فالأرجح أنه أستاذ/ة (irakaslea).'
 - id: ex-10-04-fb2
   type: fill-in-blank
-  prompt: عمره 40 عاماً = Berrogei urte ___.
+  prompt: 'عمره 40 عامًا = Berrogei urte ___.'
   answers:
   - ditu
   - dauzka
@@ -50,36 +50,36 @@ exercises:
 - id: ex-10-04-fc
   type: flashcards
   cards:
-  - eu: Zer egiten du?
-    es: ماذا يفعل؟
-  - eu: Non bizi da?
-    es: أين يعيش؟
-  - eu: Non lan egiten du?
-    es: أين يعمل؟
-  - eu: Bera medikua da
-    es: هو/هي طبيب/ة
-  - eu: Ospitalean lan egiten du
-    es: يعمل في المستشفى
-  - eu: Eskolan lan egiten du
-    es: يعمل في المدرسة
-  - eu: Tabernan lan egiten du
-    es: يعمل في الحانة
-  - eu: Bulegoan lan egiten du
-    es: يعمل في المكتب
-  - eu: Iruñean bizi da
-    es: يعيش في Pamplona
-  - eu: Hogeita hamar urte ditu
-    es: عمره 30 عاماً
-  - eu: Ezkonduta dago
-    es: متزوج/ة
-  - eu: Ezkongabea da
-    es: أعزب/عزباء
-  - eu: Bi seme-alaba ditu
-    es: لديه طفلان
-  - eu: Bakarrik bizi da
-    es: يعيش وحده / تعيش وحدها
-  - eu: Lagunekin bizi da
-    es: يعيش مع أصدقائه
+  - eu: "Zer egiten du?"
+    es: "ماذا يفعل؟"
+  - eu: "Non bizi da?"
+    es: "أين يعيش؟"
+  - eu: "Non lan egiten du?"
+    es: "أين يعمل؟"
+  - eu: "Bera medikua da"
+    es: "هو/هي طبيب/ة"
+  - eu: "Ospitalean lan egiten du"
+    es: "يعمل في المستشفى"
+  - eu: "Eskolan lan egiten du"
+    es: "يعمل في المدرسة"
+  - eu: "Tabernan lan egiten du"
+    es: "يعمل في الحانة"
+  - eu: "Bulegoan lan egiten du"
+    es: "يعمل في المكتب"
+  - eu: "Iruñean bizi da"
+    es: "يعيش في بنبلونة"
+  - eu: "Hogeita hamar urte ditu"
+    es: "عمره 30 عامًا"
+  - eu: "Ezkonduta dago"
+    es: "متزوج/ة"
+  - eu: "Ezkongabea da"
+    es: "أعزب/عزباء"
+  - eu: "Bi seme-alaba ditu"
+    es: "لديه طفلان"
+  - eu: "Bakarrik bizi da"
+    es: "يعيش وحده / تعيش وحدها"
+  - eu: "Lagunekin bizi da"
+    es: "يعيش مع أصدقائه"
 - id: ex-10-04-mp
   type: match-pairs
   pairs:

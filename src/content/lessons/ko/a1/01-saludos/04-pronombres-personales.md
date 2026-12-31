@@ -5,7 +5,7 @@ code: 04-pronombres-personales
 unit: 01-saludos
 level: a1
 order: 4
-title: 인칭 대명사
+title: '인칭대명사'
 estimatedMinutes: 12
 covers:
 - personal-pronouns

@@ -47,49 +47,49 @@ exercises:
 - id: ex-a2-ir1-fc
   type: flashcards
   cards:
-  - eu: nintzen
-    es: 私は〜だった／いた
-  - eu: zinen
-    es: 君は〜だった／いた
-  - eu: zen
-    es: 彼／彼女は〜だった／いた
-  - eu: ginen
-    es: 私たちは〜だった／いた
-  - eu: zineten
-    es: 君たちは〜だった／いた
-  - eu: ziren
-    es: 彼ら／彼女らは〜だった／いた
-  - eu: nengoen
-    es: 私はいた (*egon*の統合形)
-  - eu: zegoen
-    es: 彼／彼女はいた (統合形)
-  - eu: zeuden
-    es: 彼ら／彼女らはいた (統合形)
-  - eu: atzo
-    es: 昨日
-  - eu: bart
-    es: 昨夜
-  - eu: joan den astean
-    es: 先週
-  - eu: duela bi urte
-    es: 2年前
-  - eu: orduan
-    es: その時
+  - eu: "nintzen"
+    es: "私は〜だった／いた"
+  - eu: "zinen"
+    es: "あなたは〜だった／いた"
+  - eu: "zen"
+    es: "彼/彼女は〜だった／いた"
+  - eu: "ginen"
+    es: "私たちは〜だった／いた"
+  - eu: "zineten"
+    es: "あなたたちは〜だった／いた"
+  - eu: "ziren"
+    es: "彼ら/彼女らは〜だった／いた"
+  - eu: "nengoen"
+    es: "私はいた (*egon*の統合形)"
+  - eu: "zegoen"
+    es: "彼/彼女はいた (統合形)"
+  - eu: "zeuden"
+    es: "彼ら/彼女らはいた (統合形)"
+  - eu: "atzo"
+    es: "昨日"
+  - eu: "bart"
+    es: "昨夜"
+  - eu: "joan den astean"
+    es: "先週"
+  - eu: "duela bi urte"
+    es: "2年前"
+  - eu: "orduan"
+    es: "その時"
 - id: ex-a2-ir1-mp
   type: match-pairs
   pairs:
-  - eu: Atzo etxean nintzen
-    es: 昨日は家にいた
-  - eu: Joan den astean Donostian
-    es: 先週、サン・セバスティアンで
-  - eu: Ikasleak ginen
-    es: 私たちは学生でした
-  - eu: Bart pozik nengoen
-    es: 昨夜はうれしかった
-  - eu: Zergatik zineten han?
-    es: なぜ君たちはそこにいたのですか？
-  - eu: Duela urtebete
-    es: 1年前
+  - eu: "Atzo etxean nintzen"
+    es: "昨日は家にいた"
+  - eu: "Joan den astean Donostian"
+    es: "先週、ドノスティアで"
+  - eu: "Ikasleak ginen"
+    es: "私たちは学生でした"
+  - eu: "Bart pozik nengoen"
+    es: "昨夜はうれしかった"
+  - eu: "Zergatik zineten han?"
+    es: "なぜあなたたちはそこにいたのですか？"
+  - eu: "Duela urtebete"
+    es: "1年前"
 ---
 
 A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはすでに学びましたね。A2では、決定的な一歩として**完了過去**（*iragan burutua*）を学びます。これは、時間的に完結した、遠い、あるいはすでに隔たりのある出来事を語る際に使う「私は〜だった／いた／した／言った」に相当します。

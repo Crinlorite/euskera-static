@@ -34,17 +34,17 @@ exercises:
   explanation: "Estat passatgèr → *egon* + paraula sense `-a`. *pozik* ei era opcion naturau."
 - id: ex-ive-fb1
   type: fill-in-blank
-  prompt: Mèn pair ei nerviós (ei atau) = Nire aita urduria ___.
+  prompt: 'Eth mèn pair ei nerviós (ei atau) = Nire aita urduria ___.'
   answers:
   - da
   explanation: 'Qualitat → *izan*: *da*.'
 - id: ex-ive-fb2
   type: fill-in-blank
-  prompt: Aué mèn pair ei nerviós (estat d'aué) = Gaur nire aita urduri ___.
+  prompt: 'Aué eth mèn pair ei nerviós (estat d''aué) = Gaur nire aita urduri ___.'
   answers:
   - dago
   - dabil
-  explanation: 'Estat passatgèr → *egon*: *dago*. E nòta com er adjectiu pèrd eth `-a`.'
+  explanation: 'Estat passatgèr → *egon*: *dago*. E nòta com er adjectiu pèrd era `-a`.'
 - id: ex-ive-fb3
   type: fill-in-blank
   prompt: Èm cansadi = Nekatuta ___.
@@ -54,26 +54,26 @@ exercises:
 - id: ex-ive-fc
   type: flashcards
   cards:
-  - eu: Nolakoa zara?
-    es: Com ès? (qualitat)
-  - eu: Nola zaude?
-    es: Com te tròbes? (estat)
-  - eu: alaia naiz
-    es: sò alègre (tostemp)
-  - eu: pozik nago
-    es: sò contenta (ara)
-  - eu: lasaia da
-    es: ei tranquille (caractèr)
-  - eu: lasai dago
-    es: ei tranquille (en aguest moment)
-  - eu: urduria naiz
-    es: sò nerviosa (caractèr)
-  - eu: urduri nago
-    es: sò nerviosa (ara)
-  - eu: gaztea da
-    es: ei joen
-  - eu: nekatuta dago
-    es: ei cansat
+  - eu: "Nolakoa zara?"
+    es: "Com ès? (qualitat)"
+  - eu: "Nola zaude?"
+    es: "Com te tròbes? (estat)"
+  - eu: "alaia naiz"
+    es: "sò alègre (tostemp)"
+  - eu: "pozik nago"
+    es: "sò contenta (ara)"
+  - eu: "lasaia da"
+    es: "ei tranquil (caractèr)"
+  - eu: "lasai dago"
+    es: "ei tranquil (en aguest moment)"
+  - eu: "urduria naiz"
+    es: "sò nerviosa (caractèr)"
+  - eu: "urduri nago"
+    es: "sò nerviosa (ara)"
+  - eu: "gaztea da"
+    es: "ei joen"
+  - eu: "nekatuta dago"
+    es: "ei cansat"
 - id: ex-ive-mp
   type: match-pairs
   pairs:

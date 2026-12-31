@@ -16,7 +16,7 @@ exercises:
   options:
   - 'وجبة الفطور'
   - 'وجبة الغداء'
-  - 'وجبة العصر الخفيفة'
+  - 'الوجبة الخفيفة بعد الظهر'
   - 'وجبة العشاء'
   answer: 1
   explanation: '*bazkaria* هي وجبة الغداء الرئيسية في منتصف النهار.'
@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "يأكل (فعل) = ___."
   answers: ["jan", "bazkaldu"]
-  explanation: "*jan* = يأكل (بشكل عام). صيغة المصدر الأساسية. لوجبة الظهيرة تصلح أيضًا *bazkaldu*."
+  explanation: '*jan* = يأكل (بشكل عام). الصيغة الأساسية. لوجبة الظهيرة تصلح أيضًا *bazkaldu*.'
 - id: ex-otr-fb2
   type: fill-in-blank
   prompt: يشرب (فعل) = ___.
@@ -73,20 +73,20 @@ exercises:
 - id: ex-otr-mp
   type: match-pairs
   pairs:
-  - eu: gosaria
-    es: فطور
-  - eu: hamaiketakoa
-    es: وجبة منتصف الصباح
-  - eu: bazkaria
-    es: وجبة منتصف النهار
-  - eu: askaria
-    es: وجبة العصر الخفيفة
-  - eu: afaria
-    es: عشاء
-  - eu: jan
-    es: يأكل
-  - eu: edan
-    es: يشرب
+  - eu: "gosaria"
+    es: "فطور"
+  - eu: "hamaiketakoa"
+    es: "وجبة منتصف الصباح"
+  - eu: "bazkaria"
+    es: "وجبة منتصف النهار"
+  - eu: "askaria"
+    es: "وجبة خفيفة بعد الظهر"
+  - eu: "afaria"
+    es: "عشاء"
+  - eu: "jan"
+    es: "يأكل"
+  - eu: "edan"
+    es: "يشرب"
 ---
 
 لكل وجبة من وجبات اليوم اسمها في اللغة الباسكية، ومعرفتها ستساعدك على التحدث عن روتينك اليومي. هناك أيضًا وجبة خاصة بالباسكيين ليس لها مقابل مباشر في العربية: **hamaiketako**.

@@ -56,18 +56,18 @@ exercises:
 - id: ex-a2-eg2-mp
   type: match-pairs
   pairs:
-  - eu: Zer duzu?
-    es: Какво ви има?
-  - eu: Noiztik?
-    es: Откога?
-  - eu: Min ematen dizu?
-    es: Боли ли ви?
-  - eu: Hartu hau
-    es: Вземете това
-  - eu: Itzuli astebete barru
-    es: Елате отново след седмица
-  - eu: Atseden hartu
-    es: Почивам
+  - eu: "Zer duzu?"
+    es: "Какво Ви има?"
+  - eu: "Noiztik?"
+    es: "Откога?"
+  - eu: "Min ematen dizu?"
+    es: "Боли ли Ви?"
+  - eu: "Hartu hau"
+    es: "Вземете това"
+  - eu: "Itzuli astebete barru"
+    es: "Елате отново след седмица"
+  - eu: "Atseden hartu"
+    es: "Почивам"
 ---
 
 Този урок е **пълна симулация на медицински преглед**. Той съчетава речника от предишния урок с изрази за време (колко често, преди/след) и чести формули. Кабинетът на лекаря е една от най-полезните ситуации за A2: появява се на всеки официален изпит.

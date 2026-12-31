@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" significa…'
   options:
-  - Hoxe estou en Bilbao
-  - Mañá estarei en Bilbao
-  - Onte estiven en Bilbao
-  - Teño estado en Bilbao
+  - 'Hoxe estou en Bilbao'
+  - 'Mañá estarei en Bilbao'
+  - 'Onte estiven en Bilbao'
+  - 'Hoxe estiven en Bilbao'
   answer: 2
   explanation: '*Atzo* = onte. *Egon nintzen* = estiven. Pasado completo: feito concreto e pechado.'
 - id: ex-a2-ir1-fb1

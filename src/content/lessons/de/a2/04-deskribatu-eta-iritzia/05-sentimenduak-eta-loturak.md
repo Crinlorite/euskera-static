@@ -5,7 +5,7 @@ code: 05-sentimenduak-eta-loturak
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 5
-title: Sentimenduak eta loturak — Gefühle und Konnektoren
+title: Sentimenduak eta loturak – Gefühle und Konnektoren
 estimatedMinutes: 13
 covers:
 - a2-feelings
@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-de5-mc1
   type: multiple-choice
-  prompt: '"Beldur naiz" bedeutet...'
+  prompt: '„Beldur naiz“ bedeutet...'
   options:
   - Ich bin wütend
   - Mir ist kalt
@@ -24,7 +24,7 @@ exercises:
   explanation: '*Beldur* = Angst. *Beldur naiz* = „ich habe Angst“ (wörtlich: „ich bin Angst“). Im Baskischen werden viele Gefühle mit *izan* gebildet.'
 - id: ex-a2-de5-mc2
   type: multiple-choice
-  prompt: '"Hala ere, etorriko naiz" bedeutet...'
+  prompt: '„Hala ere, etorriko naiz“ bedeutet...'
   options:
   - Deshalb werde ich kommen
   - Trotzdem werde ich kommen
@@ -126,7 +126,7 @@ Einige tiefgreifende Gefühle werden mit *izan* gebildet:
 | Ich habe Lust | *Gogoa dut* / *Gogoz nago* |
 | Ich habe keine Lust | *Gogorik ez dut* |
 
-> *Beldur naiz autoz joateko.* — Ich habe Angst, mit dem Auto zu fahren.
+> *Beldur naiz autoz joateko.* – Ich habe Angst, mit dem Auto zu fahren.
 
 ## Gefühle mit *eman* (NOR-NORI-NORK): *lotsa ematen dit*
 
@@ -139,9 +139,9 @@ Eine sehr baskische Formel: Etwas „gibt“ dir ein Gefühl:
 | Es macht mich wütend | *Amorrua ematen dit* |
 | Es macht mir Angst | *Beldurra ematen dit* |
 
-> *Hori esateak **lotsa ematen dit**.* — Es ist mir peinlich, das zu sagen.
+> *Hori esateak **lotsa ematen dit**.* – Es ist mir peinlich, das zu sagen.
 >
-> *Albiste horrek **pena handia ematen dit**.* — Diese Nachricht macht mich sehr traurig.
+> *Albiste horrek **pena handia ematen dit**.* – Diese Nachricht macht mich sehr traurig.
 
 ## *Jartzen naiz / jarri naiz*
 
@@ -169,9 +169,9 @@ Um den **Zustandswechsel** auszudrücken („nervös/froh/traurig werden“):
 | *triste jarri* / *atsekabetu* | traurig werden |
 | *kezkatu* | sich Sorgen machen |
 
-> *Asko **maite ditut** nire gurasoak.* — Ich liebe meine Eltern sehr.
+> *Asko **maite ditut** nire gurasoak.* – Ich liebe meine Eltern sehr.
 >
-> *Ez **kezkatu**, dena ondo aterako da.* — Mach dir keine Sorgen, alles wird gut werden.
+> *Ez **kezkatu**, dena ondo aterako da.* – Mach dir keine Sorgen, alles wird gut werden.
 
 ## Diskurskonnektoren
 
@@ -185,7 +185,7 @@ Um Meinungen und Argumente zu verknüpfen:
 | Und auch | *eta baita ere* / *...ere* |
 | Vor allem | *batez ere* |
 
-> *Gainera, prezioa ere ona da.* — Außerdem ist der Preis auch gut.
+> *Gainera, prezioa ere ona da.* – Außerdem ist der Preis auch gut.
 
 ### Ursache / Folge
 
@@ -195,7 +195,7 @@ Um Meinungen und Argumente zu verknüpfen:
 | Deswegen | *horregatik* |
 | Aus diesem Grund | *arrazoi horregatik* |
 
-> *Berandu da; **beraz**, joango naiz.* — Es ist spät, deshalb gehe ich.
+> *Berandu da; **beraz**, joango naiz.* – Es ist spät, deshalb gehe ich.
 
 ### Kontrast / Gegensatz
 
@@ -206,7 +206,7 @@ Um Meinungen und Argumente zu verknüpfen:
 | Andererseits | *bestetik* |
 | Dagegen / Im Gegensatz dazu | *aldiz* / *berriz* |
 
-> *Berandu da; **hala ere**, etorriko naiz.* — Es ist spät, trotzdem werde ich kommen.
+> *Berandu da; **hala ere**, etorriko naiz.* – Es ist spät, trotzdem werde ich kommen.
 
 ### Den Diskurs organisieren
 
@@ -228,9 +228,9 @@ Dies sind Konstruktionen, die in jeder A2-Prüfung vorkommen:
 | Nicht nur..., sondern auch... | *Ez bakarrik..., baita ... ere* |
 | ...auch (inbegriffen) | *...ere bai* |
 
-> *Ez Anboto, ez Olatz ez dira etorri.* — Weder Anboto noch Olatz sind gekommen.
+> *Ez Anboto, ez Olatz ez dira etorri.* – Weder Anboto noch Olatz sind gekommen.
 >
-> *Bai goizean, bai arratsaldean, lan egin behar dut.* — Sowohl morgens als auch nachmittags muss ich arbeiten.
+> *Bai goizean, bai arratsaldean, lan egin behar dut.* – Sowohl morgens als auch nachmittags muss ich arbeiten.
 
 ## Mini-Text Meinungsäußerung
 

@@ -24,12 +24,12 @@ exercises:
   type: multiple-choice
   prompt: Qué signifique "Ahaztu zait"?
   options:
-  - "Ac desbrembarè"
-  - M'èi desbrembat
-  - L'èi desbrembat (a eth/era)
-  - M'a desbrembat (eth a jo)
+  - 'Ac desbrembarè'
+  - 'M''è desbrembat'
+  - 'L''è desbrembat (a eth/era)'
+  - 'M''a desbrembat (eth a jo)'
   answer: 1
-  explanation: '*Ahaztu zait* = "m''èi desbrembat" — eth subjècte gramaticau ei era causa desbrembada, e a jo (zait) "m''arribe" eth desbrembe.'
+  explanation: '*Ahaztu zait* = "m''è desbrembat" — eth subjècte gramaticau ei era causa desbrembada, e a jo (zait) "m''arribe" eth desbrembe.'
 - id: ex-a2-ad3-fb1
   type: fill-in-blank
   prompt: A Lander li agraden es cans = Landerri txakurrak gustatzen ___ .
@@ -39,47 +39,47 @@ exercises:
 - id: ex-a2-ad3-fc
   type: flashcards
   cards:
-  - eu: zait
-    es: me (a jo, sing.)
-  - eu: zaizu
-    es: te (a tu, sing.)
-  - eu: zaio
-    es: li (a eth/era, sing.)
-  - eu: zaigu
-    es: mos (sing.)
-  - eu: zaizue
-    es: vos (sing.)
-  - eu: zaie
-    es: les (sing.)
-  - eu: zaizkit
-    es: me (pl.)
-  - eu: zaizkio
-    es: li (pl.)
-  - eu: gustatu zait
-    es: m'a agradat
-  - eu: iruditzen zait
-    es: me semble
-  - eu: ahaztu zait
-    es: m'èi desbrembat
-  - eu: erori zaio
-    es: li a cadut
-  - eu: gertatu zait
-    es: m'a passat
+  - eu: "zait"
+    es: "me (a jo, sing.)"
+  - eu: "zaizu"
+    es: "te (a tu, sing.)"
+  - eu: "zaio"
+    es: "li (a eth/era, sing.)"
+  - eu: "zaigu"
+    es: "mos (sing.)"
+  - eu: "zaizue"
+    es: "vos (sing.)"
+  - eu: "zaie"
+    es: "les (sing.)"
+  - eu: "zaizkit"
+    es: "me (pl.)"
+  - eu: "zaizkio"
+    es: "li (pl.)"
+  - eu: "gustatu zait"
+    es: "m'a agradat"
+  - eu: "iruditzen zait"
+    es: "me semble"
+  - eu: "ahaztu zait"
+    es: "m'è desbrembat"
+  - eu: "erori zaio"
+    es: "li a queigut"
+  - eu: "gertatu zait"
+    es: "m'a passat"
 - id: ex-a2-ad3-mp
   type: match-pairs
   pairs:
-  - eu: gustatzen zait
-    es: m'agrade
-  - eu: gustatzen zaizkit
-    es: m'agraden
-  - eu: iruditzen zait
-    es: me semble
-  - eu: ahaztu zait
-    es: m'èi desbrembat
-  - eu: erori zait
-    es: m'a cadut
-  - eu: gertatu zait
-    es: m'a passat
+  - eu: "gustatzen zait"
+    es: "m'agrade"
+  - eu: "gustatzen zaizkit"
+    es: "m'agraden"
+  - eu: "iruditzen zait"
+    es: "me semble"
+  - eu: "ahaztu zait"
+    es: "m'è desbrembat"
+  - eu: "erori zait"
+    es: "m'a queigut"
+  - eu: "gertatu zait"
+    es: "m'a passat"
 ---
 
 Es vèrbs **NOR-NORI** son aqueri a on quauquarren (NOR) "li succedís a quauquarrés" (NORI). Eth subjècte gramaticau ei **era causa**, non era persona — exactament coma *agradar* en aranés: *m'agrade eth cinèma* (a jo m'agrade eth, eth cinèma).

@@ -71,12 +71,18 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "J'y suis allé (une fois)" }
-    - { eu: "Joaten nintzen", es: "J'allais (habitude)" }
-    - { eu: "Joan naiz", es: "Je suis allé" }
-    - { eu: "Joaten ari nintzen", es: "J'étais en route" }
-    - { eu: "Bizi nintzen Bilbon", es: "Je vivais à Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Je suis allé à Bilbao hier" }
+  - eu: "Joan nintzen"
+    es: "J'y suis allé (une fois)"
+  - eu: "Joaten nintzen"
+    es: "J'allais (habitude)"
+  - eu: "Joan naiz"
+    es: "Je suis allé (aujourd'hui)"
+  - eu: "Joaten ari nintzen"
+    es: "J'étais en route"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Je vivais à Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Je suis allé à Bilbao hier"
 ---
 
 L'**imparfait** du basque (*iragan ez-burutua*) correspond, en gros, au « je mangeais / je vivais / j'allais / je travaillais » du français. Il sert à raconter :

@@ -14,30 +14,30 @@ exercises:
 - id: ex-09-02-mp
   type: match-pairs
   pairs:
-  - eu: mahaia
-    es: taula
-  - eu: aulkia
-    es: cadièra
-  - eu: ohea
-    es: lheit
-  - eu: armairua
-    es: armari
-  - eu: sofa
-    es: sofà
-  - eu: telebista
-    es: television
-  - eu: hozkailua
-    es: frigorific
+  - eu: "mahaia"
+    es: "taula"
+  - eu: "aulkia"
+    es: "cagira"
+  - eu: "ohea"
+    es: "lhet"
+  - eu: "armairua"
+    es: "armari"
+  - eu: "sofa"
+    es: "sofà"
+  - eu: "telebista"
+    es: "television"
+  - eu: "hozkailua"
+    es: "gelèra"
 - id: ex-09-02-mc1
   type: multiple-choice
-  prompt: En quina pèça ei eth "hozkailua"?
+  prompt: 'En quina abitacion ei eth "hozkailua"?'
   options:
   - logelan
   - sukaldean
   - komunean
   - egongelan
   answer: 1
-  explanation: '"Hozkailua" (frigorific) ei tostemp ena codina (sukaldean).'
+  explanation: '"Hozkailua" (gelèra) ei tostemp ena codina (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '"Gau-mahaia" signifique…'
@@ -50,7 +50,7 @@ exercises:
   explanation: '"Gau" = net, "mahaia" = taula. Literaument "taula de net".'
 - id: ex-09-02-fb1
   type: fill-in-blank
-  prompt: È dus lheits en mèn ostau = Bi ohe ___ etxean.
+  prompt: 'È dus lhets en mèn ostau = Bi ohe ___ etxean.'
   answers:
   - ditut
   - dauzkat
@@ -64,46 +64,46 @@ exercises:
 - id: ex-09-02-fc
   type: flashcards
   cards:
-  - eu: altzaria
-    es: mòble
-  - eu: mahaia
-    es: taula
-  - eu: aulkia
-    es: cadièra
-  - eu: besaulkia
-    es: poltrona / butaca
-  - eu: sofa
-    es: sofà
-  - eu: ohea
-    es: lheit
-  - eu: gau-mahaia
-    es: tauleta de net
-  - eu: armairua
-    es: armari
-  - eu: apalategia
-    es: estantèra
-  - eu: lanpara
-    es: lampa
-  - eu: kuxina
-    es: coishin
-  - eu: telebista
-    es: television
-  - eu: ordenagailua
-    es: ordinador
-  - eu: hozkailua
-    es: frigorific
-  - eu: labea
-    es: horn
-  - eu: mikrouhina
-    es: microones
-  - eu: garbigailua
-    es: lauadora
-  - eu: ispilua
-    es: espilh
-  - eu: dutxa
-    es: docha
-  - eu: bainuontzia
-    es: banhèra
+  - eu: "altzaria"
+    es: "mòble"
+  - eu: "mahaia"
+    es: "taula"
+  - eu: "aulkia"
+    es: "cagira"
+  - eu: "besaulkia"
+    es: "fautulh / butaca"
+  - eu: "sofa"
+    es: "sofà"
+  - eu: "ohea"
+    es: "lhet"
+  - eu: "gau-mahaia"
+    es: "tauleta de net"
+  - eu: "armairua"
+    es: "armari"
+  - eu: "apalategia"
+    es: "estatgeria"
+  - eu: "lanpara"
+    es: "lampa"
+  - eu: "kuxina"
+    es: "coishin"
+  - eu: "telebista"
+    es: "television"
+  - eu: "ordenagailua"
+    es: "ordenador"
+  - eu: "hozkailua"
+    es: "gelèra"
+  - eu: "labea"
+    es: "horn"
+  - eu: "mikrouhina"
+    es: "microones"
+  - eu: "garbigailua"
+    es: "lauadora"
+  - eu: "ispilua"
+    es: "miralh"
+  - eu: "dutxa"
+    es: "docha"
+  - eu: "bainuontzia"
+    es: "banhèra"
 ---
 
 Cada abitacion a eth sòn mobiliari. Eth mot generau entà "mòble" ei **altzaria** (en plurau *altzariak*). Vam a percórrer er ostau per pèces.

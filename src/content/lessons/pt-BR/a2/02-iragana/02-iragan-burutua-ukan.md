@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "eles o" (sing.), passado. *Zituzten* seria plural.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Comprei os ingressos = Sarrerak erosi ___ .
+  prompt: 'Comprei os ingressos (ontem) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Como o objeto é plural (*sarrerak*), o auxiliar vai no plural: *nituen*.'

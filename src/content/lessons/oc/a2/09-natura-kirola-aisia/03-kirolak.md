@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-na3-mc1
   type: multiple-choice
-  prompt: '"Partida irabazi dugu!" — cossí a anat?'
+  prompt: '"Partida irabazi dugu!" — com a anat?'
   options:
   - Auetz perdut
   - Auetz empatat
@@ -29,7 +29,7 @@ exercises:
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota* (pelòta basca) se jògue en *frontoia*. Es autes: natacion, ciclisme e rèm.'
+  explanation: '*Pilota* (pilòta basca) se jògue en *frontoia*. Es autes: natacion, ciclisme e rem.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "M'entreni dus còps per setmana = astean bitan ___ naiz."
@@ -37,40 +37,40 @@ exercises:
   explanation: "*Entrenatu* = entrenar-se; va damb NOR: entrenatzen naiz. *Astean bitan* = dus còps per setmana."
 - id: ex-a2-na3-fb2
   type: fill-in-blank
-  prompt: "Sèi nadar pro ben = nahiko ondo ___ dakit."
+  prompt: 'Sabi nadar pro ben = nahiko ondo ___ dakit.'
   answers: ["igeri", "igerian", igeri egiten, igerian egiten, igerika]
-  explanation: "*Igeri egin* = nadar; damb *jakin*: igeri dakit (sèi nadar); tanben *igerian dakit*. Com *hitz egiten dakit* — abilitats damb JAKIN."
+  explanation: '*Igeri egin* = nadar; damb *jakin*: igeri dakit (sabi nadar); tanben *igerian dakit*. Coma *hitz egiten dakit* — abilitats damb JAKIN.'
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
-  - eu: kirola
-    es: er espòrt
-  - eu: futbola
-    es: eth fotbòl
-  - eu: saskibaloia
-    es: eth basquetbòl
-  - eu: igeriketa
-    es: era natacion
-  - eu: txirrindularitza
-    es: eth ciclisme
-  - eu: korrika egin
-    es: córrer
-  - eu: pilota
-    es: era pelòta basca
-  - eu: arrauna
-    es: eth rèm
-  - eu: mendi-ibilia
-    es: eth senderisme
-  - eu: taldea
-    es: era equipa
-  - eu: partida
-    es: eth partit
-  - eu: irabazi
-    es: guanhar
-  - eu: galdu
-    es: pèrder
-  - eu: entrenatu
-    es: entrenar-se
+  - eu: "kirola"
+    es: "er espòrt"
+  - eu: "futbola"
+    es: "eth fotbòl"
+  - eu: "saskibaloia"
+    es: "eth basquetbòl"
+  - eu: "igeriketa"
+    es: "era natacion"
+  - eu: "txirrindularitza"
+    es: "eth ciclisme"
+  - eu: "korrika egin"
+    es: "córrer"
+  - eu: "pilota"
+    es: "era pilòta basca"
+  - eu: "arrauna"
+    es: "eth rem"
+  - eu: "mendi-ibilia"
+    es: "eth senderisme"
+  - eu: "taldea"
+    es: "era equipa"
+  - eu: "partida"
+    es: "eth partit"
+  - eu: "irabazi"
+    es: "guanhar"
+  - eu: "galdu"
+    es: "pèrder"
+  - eu: "entrenatu"
+    es: "entrenar-se"
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:

@@ -33,7 +33,7 @@ exercises:
   explanation: '*Zuten* = "ők azt" (egyes számú tárggyal), múlt idő. A *Zituzten* többes számú lenne.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Megvettem a jegyeket = Sarrerak erosi ___ .
+  prompt: 'Megvettem a jegyeket (tegnap) = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Mivel a tárgy többes számú (sarrerak), a segédige is többes számba kerül: *nituen*.'
@@ -41,7 +41,7 @@ exercises:
   type: fill-in-blank
   prompt: "Landernek piros autója volt = Landerrek auto gorri bat ___ ."
   answers: ["zeukan", "zuen"]
-  explanation: "Az *Eduki* szintetikus múlt ideje, egyes szám harmadik személy = *zeukan*. Helyes a *zuen* is (az *ukan*ból)."
+  explanation: 'Az *Eduki* szintetikus múlt ideje, egyes szám harmadik személy = *zeukan*. Helyes a *zuen* is (az *ukan*-ból).'
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:

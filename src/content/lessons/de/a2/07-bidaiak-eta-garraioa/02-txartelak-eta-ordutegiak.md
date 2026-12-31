@@ -5,14 +5,14 @@ code: 02-txartelak-eta-ordutegiak
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 2
-title: Txartelak eta ordutegiak — Fahrkarten und Fahrpläne
+title: Txartelak eta ordutegiak – Fahrkarten und Fahrpläne
 estimatedMinutes: 13
 covers:
 - a2-tickets-schedules
 exercises:
 - id: ex-a2-bi2-mc1
   type: multiple-choice
-  prompt: Du möchtest eine Hin- und Rückfahrkarte. Du fragst...
+  prompt: 'Du möchtest eine Hin- und Rückfahrkarte. Du verlangst...'
   options:
   - 'Joaneko txartel bat'
   - 'Joan-etorriko txartel bat'
@@ -22,17 +22,17 @@ exercises:
   explanation: '*Joan-etorria* = Hin- und Rückfahrt (wörtlich „gehen-kommen“). *Joaneko txartela* wäre nur für die Hinfahrt.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
-  prompt: '"Zenbat balio du Bilborako txartelak?" fragt...'
+  prompt: '„Zenbat balio du Bilborako txartelak?“ fragt...'
   options:
   - Um wie viel Uhr der Zug nach Bilbao abfährt
   - Wie lange es nach Bilbao dauert
   - Was die Fahrkarte nach Bilbao kostet
   - Von welchem Bahnsteig der Zug nach Bilbao abfährt
   answer: 2
-  explanation: '*Zenbat balio du?* = wie viel kostet es? — die Frage nach dem Preis, die du schon beim Einkaufen verwendet hast, jetzt am Schalter.'
+  explanation: '*Zenbat balio du?* = wie viel kostet es? – die Frage nach dem Preis, die du schon beim Einkaufen verwendet hast, jetzt am Schalter.'
 - id: ex-a2-bi2-mc3
   type: multiple-choice
-  prompt: '"Trena nasatik aterako da" — was ist die „nasa“?'
+  prompt: '„Trena nasatik aterako da“ – was ist die „nasa“?'
   options:
   - Der Schalter
   - Das Gleis
@@ -101,7 +101,7 @@ exercises:
     es: Wir sind pünktlich angekommen
 ---
 
-Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwendest du zwei Werkzeuge aus A1 wieder — *zenbat balio du?* (Preise) und die Uhrzeiten — und setzt sie am Schalter ein.
+Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwendest du zwei Werkzeuge aus A1 wieder – *zenbat balio du?* (Preise) und die Uhrzeiten – und setzt sie am Schalter ein.
 
 ## Am Schalter
 
@@ -115,21 +115,21 @@ Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwend
 | Der Fahrplan | *ordutegia* |
 | Der Bahnsteig | *nasa* |
 
-> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* — Hallo, eine Hin- und Rückfahrkarte nach Bilbao, bitte.
+> *Kaixo, **joan-etorriko txartel bat** Bilbora, mesedez.* – Hallo, eine Hin- und Rückfahrkarte nach Bilbao, bitte.
 >
-> *— **Zenbat balio du**?* — Was kostet sie?
+> *— **Zenbat balio du**?* – Was kostet sie?
 >
-> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* — 8,50 €. Der Zug fährt von Bahnsteig 2 um Viertel nach zehn ab.
+> *— 8,50 euro. Trena **2. nasatik** aterako da, **hamarrak eta laurdenetan**.* – 8,50 €. Der Zug fährt von Bahnsteig 2 um Viertel nach zehn ab.
 
 ## Fragen zum Fahrplan
 
-> ***Zer ordutan ateratzen da** hurrengo trena?* — Um wie viel Uhr fährt der nächste Zug ab?
+> ***Zer ordutan ateratzen da** hurrengo trena?* – Um wie viel Uhr fährt der nächste Zug ab?
 >
-> ***Noiz iritsiko gara** Gasteizera?* — Wann kommen wir in Gasteiz an?
+> ***Noiz iritsiko gara** Gasteizera?* – Wann kommen wir in Gasteiz an?
 >
-> ***Zenbat denbora** behar da Iruñera?* — Wie lange dauert es nach Pamplona?
+> ***Zenbat denbora** behar da Iruñera?* – Wie lange dauert es nach Pamplona?
 >
-> *Azken autobusa **gaueko hamaiketan** ateratzen da.* — Der letzte Bus fährt um elf Uhr abends ab.
+> *Azken autobusa **gaueko hamaiketan** ateratzen da.* – Der letzte Bus fährt um elf Uhr abends ab.
 
 ## Verspätungen und Pünktlichkeit
 
@@ -140,9 +140,9 @@ Zweiter Halt: **die Fahrkarte kaufen und den Zug nicht verpassen**. Hier verwend
 | Er/Sie/Es wurde gestrichen | *bertan behera geratu da* |
 | Es wird gestreikt | *greba dago* |
 
-> *Trena **hamar minutu berandu** dabil.* — Der Zug hat zehn Minuten Verspätung.
+> *Trena **hamar minutu berandu** dabil.* – Der Zug hat zehn Minuten Verspätung.
 >
-> *Gaur **greba dago**; autobus gutxiago daude.* — Heute wird gestreikt; es fahren weniger Busse.
+> *Gaur **greba dago**; autobus gutxiago daude.* – Heute wird gestreikt; es fahren weniger Busse.
 
 ## Dialog: in Eile am Bahnhof
 

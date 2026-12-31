@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: « Kobratuko al didazu? » signifie…
   options:
-  - Combien ça coûte ?
-  - Tu peux m'encaisser ?
-  - As-tu de la monnaie ?
-  - Tu en veux plus ?
+  - 'Combien ça coûte ?'
+  - 'Vous pouvez m''encaisser ?'
+  - 'Avez-vous de la monnaie ?'
+  - 'Vous en voulez plus ?'
   answer: 1
   explanation: '*Kobratu* — encaisser ; *al* — particule d''interrogation ; *didazu* — « (tu) me/à moi ». Forme polie.'
 - id: ex-kont-fb1
@@ -44,30 +44,30 @@ exercises:
 - id: ex-kont-fc
   type: flashcards
   cards:
-  - eu: kontua
-    es: l'addition
-  - eu: Kontua, mesedez
-    es: L'addition, s'il vous plaît
-  - eu: Atera kontua, mesedez
-    es: Apportez-moi l'addition, s'il vous plaît
-  - eu: Kobratuko al didazu?
-    es: Vous pouvez m'encaisser ?
-  - eu: Zenbat da dena?
-    es: Ça fait combien en tout ?
-  - eu: Txartelaz ordain dezaket?
-    es: Je peux payer par carte ?
-  - eu: dirua
-    es: l'argent
-  - eu: txartela
-    es: la carte
-  - eu: kanbioa
-    es: la monnaie
-  - eu: Ez daukat kanbiorik
-    es: Je n'ai pas de monnaie
-  - eu: Tori!
-    es: Tiens !
-  - eu: Eskerrik asko, oso goxo zegoen
-    es: Merci beaucoup, c'était très bon
+  - eu: "kontua"
+    es: "l'addition"
+  - eu: "Kontua, mesedez"
+    es: "L'addition, s'il vous plaît"
+  - eu: "Atera kontua, mesedez"
+    es: "Apportez-moi l'addition, s'il vous plaît"
+  - eu: "Kobratuko al didazu?"
+    es: "Vous pouvez m'encaisser ?"
+  - eu: "Zenbat da dena?"
+    es: "Ça fait combien en tout ?"
+  - eu: "Txartelaz ordain dezaket?"
+    es: "Je peux payer par carte ?"
+  - eu: "dirua"
+    es: "l'argent"
+  - eu: "txartela"
+    es: "la carte"
+  - eu: "kanbioa"
+    es: "la monnaie"
+  - eu: "Ez daukat kanbiorik"
+    es: "Je n'ai pas de monnaie"
+  - eu: "Tori!"
+    es: "Tenez !"
+  - eu: "Eskerrik asko, oso goxo zegoen"
+    es: "Merci beaucoup, c'était très bon"
 - id: ex-kont-mp
   type: match-pairs
   pairs:

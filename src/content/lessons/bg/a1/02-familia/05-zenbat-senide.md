@@ -63,13 +63,20 @@ exercises:
 - id: ex-zs-mp
   type: match-pairs
   pairs:
-  - { eu: 'Anaia bat dut', es: 'Имам един брат' }
-  - { eu: 'Bi anaia ditut', es: 'Имам двама братя' }
-  - { eu: 'Ez dut anaiarik', es: 'Нямам братя' }
-  - { eu: 'Hiru seme ditut', es: 'Имам трима сина' }
-  - { eu: 'Familia handi bat dut', es: 'Имам голямо семейство' }
-  - { eu: 'Zure familia handia da?', es: 'Голямо ли е семейството ти?' }
-  - { eu: 'Hogeita hamar urte ditut', es: 'На тридесет години съм' }
+  - eu: "Anaia bat dut"
+    es: "Имам един брат"
+  - eu: "Bi anaia ditut"
+    es: "Имам двама братя"
+  - eu: "Ez dut anaiarik"
+    es: "Нямам братя"
+  - eu: "Hiru seme ditut"
+    es: "Имам трима синове"
+  - eu: "Familia handi bat dut"
+    es: "Имам голямо семейство"
+  - eu: "Zure familia handia da?"
+    es: "Голямо ли е семейството ти?"
+  - eu: "Hogeita hamar urte ditut"
+    es: "На тридесет години съм"
 ---
 
 За да говорим колко членове има едно семейство, използваме:

@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Vous êtes chez le marchand de fruits et légumes. Comment demandez-vous un demi-kilo de pommes ?
+  prompt: 'Tu es chez le marchand de fruits et légumes. Comment demandes-tu un demi-kilo de pommes ?'
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez

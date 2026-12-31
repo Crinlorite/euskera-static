@@ -52,18 +52,30 @@ exercises:
 - id: ex-esk-fc
   type: flashcards
   cards:
-    - { eu: "Zer nahi duzu?", es: "Какво искаш?" }
-    - { eu: "Zer hartuko duzu?", es: "Какво ще вземеш?" }
-    - { eu: "Hartuko dut...", es: "Ще взема..." }
-    - { eu: "Niretzat...", es: "За мен..." }
-    - { eu: "Eta zuretzat?", es: "А за теб?" }
-    - { eu: "Hasteko...", es: "За начало..." }
-    - { eu: "Bigarrenerako...", es: "За второ..." }
-    - { eu: "Postrerako...", es: "За десерт..." }
-    - { eu: "Edateko, ardo beltza", es: "За пиене — червено вино" }
-    - { eu: "Nahiago dut...", es: "Предпочитам..." }
-    - { eu: "Ez dut nahi", es: "Не искам" }
-    - { eu: "Ez zait gustatzen", es: "Не ми харесва" }
+  - eu: "Zer nahi duzu?"
+    es: "Какво желаете?"
+  - eu: "Zer hartuko duzu?"
+    es: "Какво ще вземете?"
+  - eu: "Hartuko dut..."
+    es: "Ще взема..."
+  - eu: "Niretzat..."
+    es: "За мен..."
+  - eu: "Eta zuretzat?"
+    es: "А за теб?"
+  - eu: "Hasteko..."
+    es: "За начало..."
+  - eu: "Bigarrenerako..."
+    es: "За второ..."
+  - eu: "Postrerako..."
+    es: "За десерт..."
+  - eu: "Edateko, ardo beltza"
+    es: "За пиене — червено вино"
+  - eu: "Nahiago dut..."
+    es: "Предпочитам..."
+  - eu: "Ez dut nahi"
+    es: "Не искам"
+  - eu: "Ez zait gustatzen"
+    es: "Не ми харесва"
 - id: ex-esk-mp
   type: match-pairs
   pairs:

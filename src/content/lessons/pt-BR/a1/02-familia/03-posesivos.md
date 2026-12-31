@@ -13,18 +13,18 @@ exercises:
 - id: ex-pos-mp
   type: match-pairs
   pairs:
-  - eu: nire
-    es: meu/minha
-  - eu: zure
-    es: teu/seu
-  - eu: bere
-    es: dele/dela
-  - eu: gure
-    es: nosso
-  - eu: zuen
-    es: de vocês
-  - eu: beren
-    es: deles/delas
+  - eu: "nire"
+    es: "meu/minha"
+  - eu: "zure"
+    es: "seu/sua"
+  - eu: "bere"
+    es: "dele/dela"
+  - eu: "gure"
+    es: "nosso"
+  - eu: "zuen"
+    es: "de vocês"
+  - eu: "beren"
+    es: "deles/delas"
 - id: ex-pos-fb1
   type: fill-in-blank
   prompt: Minha mãe = ___ ama.

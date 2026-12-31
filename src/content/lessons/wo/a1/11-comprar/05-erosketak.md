@@ -16,14 +16,14 @@ covers:
 exercises:
 - id: ex-eros-mc1
   type: multiple-choice
-  prompt: Yaa ngi ci bitiku meeñ. Naka nga laaj genn-wàll kilo pom?
+  prompt: 'Yaa ngi ci bitiku meeñ. Naka nga laaj genn-wàllu kilo pom?'
   options:
   - Sagar erdi kilo bat, mesedez
   - Kilo erdi sagar, mesedez
   - Erdia bat kilo sagar
   - Sagarra erdi mesedez
   answer: 1
-  explanation: 'Modeel lim + njaay mu amul artikul: **kilo erdi sagar** (genn-wàll kilo pom).'
+  explanation: 'Modeel lim + njaay mu amul artikul: **kilo erdi sagar** (genn-wàllu kilo pom).'
 - id: ex-eros-mc2
   type: multiple-choice
   prompt: '"Amul mburu" dees na ko wax…'

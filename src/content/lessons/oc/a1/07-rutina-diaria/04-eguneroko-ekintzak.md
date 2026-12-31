@@ -17,10 +17,10 @@ exercises:
   type: multiple-choice
   prompt: Qué signifique "esnatzen naiz"?
   options:
-  - m'è despertat
-  - me desvelhi
-  - m'anarè a despertar
-  - m'èri en tot despertar
+  - 'm''è desvelhat'
+  - 'me desvelhi'
+  - 'm''anarè a desvelhar'
+  - 'm''èra en tot desvelhar'
   answer: 1
   explanation: 'Er aspècte abituau (-tzen + naiz/dut) exprimís çò que hès normaument: "me desvelhi" (cada dia).'
 - id: ex-04-ee-mc2
@@ -35,18 +35,18 @@ exercises:
   explanation: '"Egunero" = toti es dies; "gosaltzen dut" = esdejoi (abituaument).'
 - id: ex-04-ee-fb1
   type: fill-in-blank
-  prompt: Esnatu (despertar-se) → forma abituau ___ (damb era -n der aspècte abituau).
+  prompt: 'Esnatu (desvelhar-se) → forma abituau ___ (damb era -n der aspècte abituau).'
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Es vèrbs acabadi en -tu/-du cambien aguesta terminacion per "-tzen" entar aspècte abituau: esna**tu** → esna**tzen**.'
+  explanation: 'Es vèrbs acabadi en -tu/-du càmbien aguesta terminacion per "-tzen" entar aspècte abituau: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (minjar) → forma abituau ___ (damb era terminacion der aspècte abituau).
   answers:
   - jaten
   - jaten dut
-  explanation: 'Es vèrbs acabadi en -n cambien: ja**n** → ja**ten** (non "janten"). Era règla: -n finau → "-ten".'
+  explanation: 'Es vèrbs acabadi en -n càmbien: ja**n** → ja**ten** (non "janten"). Era règla: -n finau → "-ten".'
 - id: ex-04-ee-mp
   type: match-pairs
   pairs:
@@ -71,38 +71,38 @@ exercises:
 - id: ex-04-ee-fc
   type: flashcards
   cards:
-  - eu: esnatu / esnatzen naiz
-    es: desvelhar-se / me desvelhi
-  - eu: jaiki / jaikitzen naiz
-    es: lheuar-se / me lhèui
-  - eu: dutxatu / dutxatzen naiz
-    es: dochar-se / me dochi
-  - eu: jantzi / janzten naiz
-    es: vestir-se / me vestissi
-  - eu: gosaldu / gosaltzen dut
-    es: esdejoar / esdejoi
-  - eu: bazkaldu / bazkaltzen dut
-    es: dinar / dini
-  - eu: afaldu / afaltzen dut
-    es: sopar / sopi
-  - eu: lan egin / lan egiten dut
-    es: trabalhar / trabalhi
-  - eu: lo egin / lo egiten dut
-    es: dromir / dromi
-  - eu: oheratu / oheratzen naiz
-    es: gitar-se / me giti
-  - eu: lo-kuluxka egin
-    es: hèr era becada
-  - eu: egunero
-    es: cada dia / toti es dies
-  - eu: beti
-    es: tostemps
-  - eu: askotan
-    es: soent
-  - eu: batzuetan
-    es: de viatges
-  - eu: inoiz ez
-    es: jamès
+  - eu: "esnatu / esnatzen naiz"
+    es: "desvelhar-se / me desvelhi"
+  - eu: "jaiki / jaikitzen naiz"
+    es: "lheuar-se / me lhèui"
+  - eu: "dutxatu / dutxatzen naiz"
+    es: "dochar-se / me dochi"
+  - eu: "jantzi / janzten naiz"
+    es: "vestir-se / me vestisqui"
+  - eu: "gosaldu / gosaltzen dut"
+    es: "esdejoar / esdejoi"
+  - eu: "bazkaldu / bazkaltzen dut"
+    es: "dinar / dini"
+  - eu: "afaldu / afaltzen dut"
+    es: "sopar / sopi"
+  - eu: "lan egin / lan egiten dut"
+    es: "trabalhar / trabalhi"
+  - eu: "lo egin / lo egiten dut"
+    es: "dromir / dormisqui"
+  - eu: "oheratu / oheratzen naiz"
+    es: "gitar-se / me giti"
+  - eu: "lo-kuluxka egin"
+    es: "hèr era becada"
+  - eu: "egunero"
+    es: "cada dia / toti es dies"
+  - eu: "beti"
+    es: "tostemp"
+  - eu: "askotan"
+    es: "soent"
+  - eu: "batzuetan"
+    es: "a viatges"
+  - eu: "inoiz ez"
+    es: "jamès"
 ---
 
 Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**: prenes eth vèrb (participi) e li ahiges **-tzen** o **-ten**, dempús combines damb eth vèrb auxiliar **izan** (naiz, zara, da…) o **ukan** (dut, duzu, du…).

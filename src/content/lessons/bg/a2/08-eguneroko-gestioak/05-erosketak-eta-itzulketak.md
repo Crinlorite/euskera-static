@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "Мога ли да пробвам този панталон? = praka hauek ___ ditzaket?"
   answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
-  explanation: "*Probatu* = пробвам. С ahalera: proba **ditzaket** или, с корена, **proba ditzaket** (множествено число: \"praka\" е в множествено число, както българското „панталони“)."
+  explanation: '*Probatu* = пробвам. С ahalera: **proba ditzaket** (множествено число: "praka" е в множествено число, както българското "панталони").'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
   prompt: Малко ми е; искам да го сменя = txiki geratzen zait; ___ nahi dut.

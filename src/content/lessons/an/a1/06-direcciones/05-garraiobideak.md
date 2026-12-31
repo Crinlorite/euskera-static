@@ -48,12 +48,12 @@ exercises:
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" significa…'
   options:
-  - Vienen de Bilbao en avión
-  - Van ta Bilbao en avión
-  - Ye en l'avión ta Bilbao
-  - Bilbao tiene aeropuerto
+  - 'Vienen de Bilbau en avión'
+  - 'Van ta Bilbau en avión'
+  - 'Ye en l''avión ta Bilbau'
+  - 'Bilbau tiene aeropuerto'
   answer: 1
-  explanation: Bilbo + ra = ta Bilbao; hegazkin + -ez = en avión; doaz = van.
+  explanation: 'Bilbo + ra = ta Bilbau; hegazkin + -ez = en avión; doaz = van.'
 - id: ex-ga-mc3
   type: multiple-choice
   prompt: ¿Cómo preguntas "¿Cómo vas ta la escuela?"

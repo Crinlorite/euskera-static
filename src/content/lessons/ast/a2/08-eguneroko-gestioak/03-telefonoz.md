@@ -34,7 +34,7 @@ exercises:
   type: fill-in-blank
   prompt: "¿Puedo dexar un mensaxe? = mezu bat ___ dezaket?"
   answers: ["utz", utzi, laga, utz al, utzi al, laga al]
-  explanation: "*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de la ahalera que yá conoces, el verbu va en raigañu: **utz** dezaket."
+  explanation: '*Mezua utzi* = dexar un mensaxe. Col *dezaket* (puedo) de l''ahalera que yá conoces, el verbu va en raíz: **utz** dezaket.'
 - id: ex-a2-ge3-fb2
   type: fill-in-blank
   prompt: Voi llamate más tarde = geroago ___ dizut.
@@ -48,49 +48,49 @@ exercises:
 - id: ex-a2-ge3-fc
   type: flashcards
   cards:
-  - eu: deitu
-    es: llamar
-  - eu: deia
-    es: la llamada
-  - eu: mezua
-    es: el mensaxe
-  - eu: mezua utzi
-    es: dexar un mensaxe
-  - eu: mezua bidali
-    es: unviar un mensaxe
-  - eu: hartu
-    es: coyer (el teléfonu)
-  - eu: eseki
-    es: colgar
-  - eu: okerreko zenbakia
-    es: númberu equivocáu
-  - eu: komunikatzen ari da
-    es: ta comunicando
-  - eu: estaldurarik ez
-    es: ensin cobertura
-  - eu: bateria gabe geratu naiz
-    es: quedé ensin batería
-  - eu: gero deituko dizut
-    es: llámote depués
-  - eu: nor da?
-    es: ¿quién ye?
-  - eu: une batez
-    es: un momentu
+  - eu: "deitu"
+    es: "llamar"
+  - eu: "deia"
+    es: "la llamada"
+  - eu: "mezua"
+    es: "el mensaxe"
+  - eu: "mezua utzi"
+    es: "dexar un mensaxe"
+  - eu: "mezua bidali"
+    es: "unviar un mensaxe"
+  - eu: "hartu"
+    es: "coyer (el teléfonu)"
+  - eu: "eseki"
+    es: "colgar"
+  - eu: "okerreko zenbakia"
+    es: "númberu equivocáu"
+  - eu: "komunikatzen ari da"
+    es: "ta comunicando"
+  - eu: "estaldurarik ez"
+    es: "ensin cobertura"
+  - eu: "bateria gabe geratu naiz"
+    es: "quedé ensin batería"
+  - eu: "gero deituko dizut"
+    es: "llámote dempués"
+  - eu: "nor da?"
+    es: "¿quién ye?"
+  - eu: "une batez"
+    es: "un momentu"
 - id: ex-a2-ge3-mp
   type: match-pairs
   pairs:
-  - eu: Bai, esan?
-    es: ¿Sí? ¿Diga?
-  - eu: Nor da?
-    es: ¿Quién ye?
-  - eu: Ane dago?
-    es: ¿Ta Ane?
-  - eu: Une batez, orain jarriko da
-    es: Un momentu, agora ponse
-  - eu: Mezu bat utziko diot
-    es: Voi dexa-y un mensaxe
-  - eu: Gero deituko dizut
-    es: Llámote depués
+  - eu: "Bai, esan?"
+    es: "¿Sí? ¿Diga?"
+  - eu: "Nor da?"
+    es: "¿Quién ye?"
+  - eu: "Ane dago?"
+    es: "¿Ta Ane?"
+  - eu: "Une batez, orain jarriko da"
+    es: "Un momentu, agora ponse"
+  - eu: "Mezu bat utziko diot"
+    es: "Voi dexa-y un mensaxe"
+  - eu: "Gero deituko dizut"
+    es: "Llámote dempués"
 ---
 
 Falar per teléfonu n'otru idioma impón — nun ves la cara, nun hai xestos. Por eso esta lleición ye **pura fórmula fecha**: frases fixes que funcionen siempre, de la llamada formal al audiu de WhatsApp.

@@ -70,12 +70,18 @@ exercises:
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "Am mers (o dată)" }
-    - { eu: "Joaten nintzen", es: "Mergeam (obicei)" }
-    - { eu: "Joan naiz", es: "Am mers" }
-    - { eu: "Joaten ari nintzen", es: "Eram pe drum" }
-    - { eu: "Bizi nintzen Bilbon", es: "Locuiam în Bilbao" }
-    - { eu: "Bilbora joan nintzen atzo", es: "Ieri am fost la Bilbao" }
+  - eu: "Joan nintzen"
+    es: "Am mers (o dată)"
+  - eu: "Joaten nintzen"
+    es: "Mergeam (obicei)"
+  - eu: "Joan naiz"
+    es: "Am mers (azi)"
+  - eu: "Joaten ari nintzen"
+    es: "Eram pe drum"
+  - eu: "Bizi nintzen Bilbon"
+    es: "Locuiam în Bilbao"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "Ieri am fost la Bilbao"
 ---
 
 **Imperfectul** din limba bască (*iragan ez-burutua*) corespunde, în linii mari, cu „mâncam / locuiam / mergeam / lucram” din română. Se folosește pentru a povesti:

@@ -5,14 +5,14 @@ code: 03-gonbidapenak
 unit: 06-etorkizuna-eta-planak
 level: a2
 order: 3
-title: Gonbidapenak — einladen, sich verabreden und antworten
+title: Gonbidapenak – einladen, sich verabreden und antworten
 estimatedMinutes: 13
 covers:
 - a2-invitations
 exercises:
 - id: ex-a2-et3-mc1
   type: multiple-choice
-  prompt: '"Nirekin afaldu nahi duzu?" ist eine Art, um…'
+  prompt: '„Nirekin afaldu nahi duzu?“ ist eine Art, um…'
   options:
   - sich zu entschuldigen
   - einen Plan abzulehnen
@@ -32,7 +32,7 @@ exercises:
   explanation: '*Ondo iruditzen zait* = das finde ich gut. Die anderen lehnen ab oder verschieben: ich kann nicht / ein andermal / das gefällt mir gar nicht.'
 - id: ex-a2-et3-mc3
   type: multiple-choice
-  prompt: '"Warum gehen wir nicht auf den Berg?" (einen Plan vorschlagen) = …'
+  prompt: '„Warum gehen wir nicht auf den Berg?“ (einen Plan vorschlagen) = …'
   options:
   - Zergatik ez goaz mendira?
   - Zergatik joan zinen mendira?
@@ -105,7 +105,7 @@ exercises:
     es: Das Abendessen geht auf mich
 ---
 
-Das Futur zu kennen ist schön und gut, aber das soziale Leben verlangt nach etwas Konkreterem: **einladen, Pläne vorschlagen, sich verabreden und antworten** — zusagen, absagen, auf einen anderen Tag verschieben. Diese Lektion ist pures Konversationstraining.
+Das Futur zu kennen ist schön und gut, aber das soziale Leben verlangt nach etwas Konkreterem: **einladen, Pläne vorschlagen, sich verabreden und antworten** – zusagen, absagen, auf einen anderen Tag verschieben. Diese Lektion ist pures Konversationstraining.
 
 ## Einladen und vorschlagen
 
@@ -133,21 +133,21 @@ Das Futur zu kennen ist schön und gut, aber das soziale Leben verlangt nach etw
 
 ## Zusagen
 
-> ***Ondo iruditzen zait!*** — Das finde ich gut!
+> ***Ondo iruditzen zait!*** – Das finde ich gut!
 >
-> ***Primeran!*** — Super!
+> ***Primeran!*** – Super!
 >
-> ***Ados.*** — Einverstanden.
+> ***Ados.*** – Einverstanden.
 >
-> *Bai, noski. **Han egongo naiz**.* — Ja, natürlich. Ich werde da sein.
+> *Bai, noski. **Han egongo naiz**.* – Ja, natürlich. Ich werde da sein.
 
 ## Absagen (mit Stil)
 
-> ***Ezin dut**, sentitzen dut. Lana daukat.* — Ich kann nicht, tut mir leid. Ich muss arbeiten.
+> ***Ezin dut**, sentitzen dut. Lana daukat.* – Ich kann nicht, tut mir leid. Ich muss arbeiten.
 >
-> *Gaur ezin dut, baina **beste egun batean** bai?* — Heute kann ich nicht, aber an einem anderen Tag?
+> *Gaur ezin dut, baina **beste egun batean** bai?* – Heute kann ich nicht, aber an einem anderen Tag?
 >
-> *Eskerrik asko, baina **beste plan bat daukat**.* — Danke, aber ich habe schon etwas anderes vor.
+> *Eskerrik asko, baina **beste plan bat daukat**.* – Danke, aber ich habe schon etwas anderes vor.
 
 > **Kultureller Hinweis:** Im Baskenland ist der gesellige Brauch schlechthin der ***poteo*** (*poteoa*): mit der Clique von Bar zu Bar ziehen und *potes* trinken. Wenn man dich fragt *«Poteoa egingo dugu?»*, weißt du jetzt, wie du zusagen kannst: *Primeran!*
 
@@ -170,5 +170,5 @@ Das Futur zu kennen ist schön und gut, aber das soziale Leben verlangt nach etw
 Drei Bausteine und du meisterst jedes Gespräch über Pläne:
 
 1. **Vorschlagen**: *…nahi duzu?* / *Zergatik ez…?* / Futur als Frage.
-2. **Konkretisieren**: *Non? Zer ordutan? — X-etan, Y-n.*
+2. **Konkretisieren**: *Non? Zer ordutan? – X-etan, Y-n.*
 3. **Antworten**: *Ondo iruditzen zait / Ezin dut, sentitzen dut.*

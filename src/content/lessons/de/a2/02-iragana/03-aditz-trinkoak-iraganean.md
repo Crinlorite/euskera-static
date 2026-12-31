@@ -5,14 +5,14 @@ code: 03-aditz-trinkoak-iraganean
 unit: 02-iragana
 level: a2
 order: 3
-title: Aditz trinkoak iraganean — synthetische Verben in der Vergangenheit
+title: Aditz trinkoak iraganean – synthetische Verben in der Vergangenheit
 estimatedMinutes: 12
 covers:
 - a2-past-trinkoak
 exercises:
 - id: ex-a2-ir3-mc1
   type: multiple-choice
-  prompt: '"Lanera nindoan goizeko zortzietan" bedeutet …'
+  prompt: '„Lanera nindoan goizeko zortzietan“ bedeutet …'
   options:
   - Ich gehe um acht zur Arbeit
   - Ich werde um acht zur Arbeit kommen
@@ -22,7 +22,7 @@ exercises:
   explanation: '*Nindoan* ist das synthetische Imperfekt von *joan*: Es beschreibt eine andauernde oder gewohnheitsmäßige Handlung in der Vergangenheit, kein punktuelles, abgeschlossenes Ereignis.'
 - id: ex-a2-ir3-mc2
   type: multiple-choice
-  prompt: Welche Form ist die synthetische Vergangenheit von "etorri" für "ich"?
+  prompt: 'Welche Form ist die synthetische Vergangenheit von „etorri“ für „ich“?'
   options:
   - nator
   - etorri nintzen
@@ -123,7 +123,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | zuek | **zindoazten** | ihr gingt |
 | haiek | **zihoazen** | sie gingen |
 
-> *Egunero zortzietan lanera **nindoan**.* — Jeden Tag ging ich um acht zur Arbeit.
+> *Egunero zortzietan lanera **nindoan**.* – Jeden Tag ging ich um acht zur Arbeit.
 
 ## *Etorri* (kommen)
 
@@ -136,7 +136,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | zuek | **zentozten** | ihr kamt |
 | haiek | **zetozen** | sie kamen |
 
-> *Lagunak Donostiatik **zetozen**.* — Die Freunde kamen aus Donostia.
+> *Lagunak Donostiatik **zetozen**.* – Die Freunde kamen aus Donostia.
 
 ## *Ibili* (umhergehen)
 
@@ -147,7 +147,7 @@ Für die sechs wichtigsten synthetischen Verben sieht die Vergangenheit in der 1
 | gu | **genbiltzan** | wir gingen umher |
 | haiek | **zebiltzan** | sie gingen umher |
 
-> *Garazi mendian **zebilen** lagunekin.* — Garazi ging mit ihren Freunden im Gebirge umher.
+> *Garazi mendian **zebilen** lagunekin.* – Garazi ging mit ihren Freunden im Gebirge umher.
 
 ## Wann verwende ich *nindoan* und wann *joan nintzen*?
 
@@ -164,9 +164,9 @@ Das ist die Schlüsselfrage. Ungefähr:
 
 An diese beiden erinnern wir uns aus der vorherigen Lektion, da sie ebenfalls zur *trinkoak*-Familie gehören:
 
-> *Egoitzek bizikleta gorri bat **zeukan**.* — Egoitz hatte ein rotes Fahrrad.
+> *Egoitzek bizikleta gorri bat **zeukan**.* – Egoitz hatte ein rotes Fahrrad.
 >
-> *Inork ez **zekien** zergatik etorri zen.* — Niemand wusste, warum er/sie kam.
+> *Inork ez **zekien** zergatik etorri zen.* – Niemand wusste, warum er/sie kam.
 
 Andere synthetische NOR-NORK-Verben (*ekarri/zekarren*, *eraman/zeraman*) kommen im A2-Alltag seltener vor; es genügt, sie zu erkennen.
 

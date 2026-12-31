@@ -75,18 +75,18 @@ exercises:
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:
-  - eu: Pozik nago
-    es: Я доволен
-  - eu: Triste dago
-    es: Он(а) грустит
-  - eu: Beldur naiz
-    es: Мне страшно
-  - eu: Haserre dago
-    es: Он(а) сердится
-  - eu: Lotsa ematen dit
-    es: Мне стыдно
-  - eu: Urduri jartzen naiz
-    es: Я нервничаю
+  - eu: "Pozik nago"
+    es: "Я доволен/довольна"
+  - eu: "Triste dago"
+    es: "Он/она грустит"
+  - eu: "Beldur naiz"
+    es: "Я боюсь"
+  - eu: "Haserre dago"
+    es: "Он/она сердится"
+  - eu: "Lotsa ematen dit"
+    es: "Мне стыдно"
+  - eu: "Urduri jartzen naiz"
+    es: "Я нервничаю"
 ---
 
 Этот урок объединяет два очень продуктивных блока уровня A2:

@@ -78,18 +78,18 @@ exercises:
 - id: ex-a2-ge4-mp
   type: match-pairs
   pairs:
-  - eu: piztu
-    es: a porni
-  - eu: itzali
-    es: a opri
-  - eu: gorde
-    es: a salva
-  - eu: ezabatu
-    es: a șterge
-  - eu: deskargatu
-    es: a descărca
-  - eu: partekatu
-    es: a distribui
+  - eu: "piztu"
+    es: "a porni"
+  - eu: "itzali"
+    es: "a opri"
+  - eu: "gorde"
+    es: "a salva"
+  - eu: "ezabatu"
+    es: "a șterge"
+  - eu: "deskargatu"
+    es: "a descărca"
+  - eu: "partekatu"
+    es: "a partaja"
 ---
 
 De la hârtie la pixel: lecția de **tehnologie cotidiană**. Vocabular pe care îl folosești de o sută de ori pe zi — acum în bască, care se mândrește și cu cuvinte transparente și bine construite (*pasahitza* = cuvânt de trecere; *sakelakoa* = „cel de buzunar”).

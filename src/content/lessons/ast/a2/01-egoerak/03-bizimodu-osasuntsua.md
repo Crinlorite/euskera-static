@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Kirola egiten dut astean hiru aldiz" quier dicir…'
   options:
-  - Fago deporte tres hores a la selmana
-  - Fago tres deportes
-  - Fago deporte tres vegaes a la selmana
-  - Tres selmanes faciendo deporte
+  - 'Faigo deporte tres hores a la selmana'
+  - 'Faigo tres deportes'
+  - 'Faigo deporte tres vegaes a la selmana'
+  - 'Tres selmanes faciendo deporte'
   answer: 2
   explanation: '*X aldiz* = X vegaes. *Astean hiru aldiz* = tres vegaes a la selmana.'
 - id: ex-a2-eg3-fb1
@@ -41,46 +41,46 @@ exercises:
 - id: ex-a2-eg3-fc
   type: flashcards
   cards:
-  - eu: bizimodu osasuntsua
-    es: vida saludable
-  - eu: kirola egin
-    es: facer deporte
-  - eu: paseatu
-    es: pasiar
-  - eu: ondo lo egin
-    es: dormir bien
-  - eu: erre
-    es: fumar
-  - eu: alkohola edan
-    es: beber alcohol
-  - eu: dieta orekatua
-    es: dieta equilibrada
-  - eu: barazkiak
-    es: verdures
-  - eu: fruta
-    es: fruta
-  - eu: ingurumena
-    es: mediu ambiente
-  - eu: kutsadura
-    es: contaminación
-  - eu: zaborra
-    es: basoria
-  - eu: birziklatu
-    es: reciclar
-  - eu: edukiontzia
-    es: contenedor
-  - eu: berreskuratu
-    es: recuperar
-  - eu: klima-aldaketa
-    es: cambiu climáticu
-  - eu: energia berriztagarria
-    es: enerxía anovable
-  - eu: auzoa
-    es: el barriu
-  - eu: jaiak
-    es: les fiestes
-  - eu: boluntariotza
-    es: voluntariáu
+  - eu: "bizimodu osasuntsua"
+    es: "vida saludable"
+  - eu: "kirola egin"
+    es: "facer deporte"
+  - eu: "paseatu"
+    es: "pasiar"
+  - eu: "ondo lo egin"
+    es: "dormir bien"
+  - eu: "erre"
+    es: "fumar"
+  - eu: "alkohola edan"
+    es: "beber alcohol"
+  - eu: "dieta orekatua"
+    es: "dieta equilibrada"
+  - eu: "barazkiak"
+    es: "verdures"
+  - eu: "fruta"
+    es: "fruta"
+  - eu: "ingurumena"
+    es: "mediu ambiente"
+  - eu: "kutsadura"
+    es: "contaminación"
+  - eu: "zaborra"
+    es: "basura"
+  - eu: "birziklatu"
+    es: "reciclar"
+  - eu: "edukiontzia"
+    es: "contenedor"
+  - eu: "berreskuratu"
+    es: "recuperar"
+  - eu: "klima-aldaketa"
+    es: "cambiu climáticu"
+  - eu: "energia berriztagarria"
+    es: "enerxía anovable"
+  - eu: "auzoa"
+    es: "el barriu"
+  - eu: "jaiak"
+    es: "les fiestes"
+  - eu: "boluntariotza"
+    es: "voluntariáu"
 - id: ex-a2-eg3-mp
   type: match-pairs
   pairs:

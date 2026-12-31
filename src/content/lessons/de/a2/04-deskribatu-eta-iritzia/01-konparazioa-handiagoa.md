@@ -5,14 +5,14 @@ code: 01-konparazioa-handiagoa
 unit: 04-deskribatu-eta-iritzia
 level: a2
 order: 1
-title: Konparazioa — Der Komparativ der Überlegenheit
+title: Konparazioa – Der Komparativ der Überlegenheit
 estimatedMinutes: 12
 covers:
 - a2-comp-superiority
 exercises:
 - id: ex-a2-de1-mc1
   type: multiple-choice
-  prompt: '"Lander Olatz baino altuagoa da" bedeutet …'
+  prompt: '„Lander Olatz baino altuagoa da“ bedeutet …'
   options:
   - Lander ist so groß wie Olatz
   - Lander ist größer als Olatz
@@ -121,9 +121,9 @@ Einige Adjektive folgen nicht der regelmäßigen Regel und sollten auswendig gel
 | Schlecht → schlechter | *txarra → **okerragoa** / **txarragoa*** |
 | Viel → mehr | *asko → **gehiago*** |
 
-> *Liburu hau hura **baino hobea** da.* — Dieses Buch ist besser als jenes.
+> *Liburu hau hura **baino hobea** da.* – Dieses Buch ist besser als jenes.
 >
-> *Garazik nik **baino gehiago** ikasten du.* — Garazi lernt mehr als ich.
+> *Garazik nik **baino gehiago** ikasten du.* – Garazi lernt mehr als ich.
 
 ## Komparativ mit Verben
 
@@ -148,21 +148,21 @@ Wenn du **Handlungen** oder **Mengen** vergleichst, fungieren *gehiago / gutxiag
 | *berandu* (spät) | *beranduago* |
 | *goiz* (früh) | *goizago* |
 
-> *Hobeto egiten duzu lan.* — Du arbeitest besser.
+> *Hobeto egiten duzu lan.* – Du arbeitest besser.
 >
-> *Goizago etorriko naiz bihar.* — Ich werde morgen früher kommen.
+> *Goizago etorriko naiz bihar.* – Ich werde morgen früher kommen.
 
 ## Verneinung: „weniger als“
 
 Für „weniger als“ lautet die natürliche Formel **baino + gutxiago**:
 
-> *Landerrek nik baino **gutxiago** lan egiten du.* — Lander arbeitet weniger als ich.
+> *Landerrek nik baino **gutxiago** lan egiten du.* – Lander arbeitet weniger als ich.
 
 Oder mit umgekehrtem Komparativ:
 
 > *Olatz Lander baino **txikiagoa** da.* (= Lander ist größer als Olatz, umgekehrt formuliert.)
 
-## Verneinungen mit *hain* — „nicht so“
+## Verneinungen mit *hain* – „nicht so“
 
 Eine sehr produktive Formel:
 

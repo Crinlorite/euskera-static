@@ -14,14 +14,14 @@ covers:
 exercises:
 - id: ex-nz-mc1
   type: multiple-choice
-  prompt: كيف تقول "أنا ذاهب إلى Bilbao"؟
+  prompt: 'كيف تقول "أنا ذاهب إلى بلباو"؟'
   options:
   - Bilbon noa
   - Bilbora noa
   - Bilbotik noa
   - Bilboan noa
   answer: 1
-  explanation: '"Bilbo" + اللاحقة -ra (حالة NORA) = "Bilbora"، "إلى Bilbao".'
+  explanation: '"Bilbo" + اللاحقة -ra (حالة NORA) = "Bilbora"، "إلى بلباو".'
 - id: ex-nz-fb1
   type: fill-in-blank
   prompt: أنا ذاهب إلى المنزل = Etxe___ noa.
@@ -31,7 +31,7 @@ exercises:
   explanation: '"Etxe" + ra = "etxera" (إلى المنزل). اللاحقة -ra هي حالة NORA.'
 - id: ex-nz-fb2
   type: fill-in-blank
-  prompt: أنا ذاهب إلى Madrid = Madril___ noa.
+  prompt: 'أنا ذاهب إلى مدريد = Madril___ noa.'
   answers:
   - era
   - a
@@ -67,53 +67,53 @@ exercises:
 - id: ex-nz-fc
   type: flashcards
   cards:
-  - eu: Nora?
-    es: إلى أين؟
-  - eu: Nora zoaz?
-    es: إلى أين تذهب؟
-  - eu: Nora doa?
-    es: إلى أين يذهب/تذهب؟
-  - eu: etxera
-    es: إلى المنزل
-  - eu: eskolara
-    es: إلى المدرسة
-  - eu: euskaltegira
-    es: إلى الـ euskaltegi
-  - eu: tabernara
-    es: إلى الحانة
-  - eu: lanera
-    es: إلى العمل
-  - eu: hondartzara
-    es: إلى الشاطئ
-  - eu: mendira
-    es: إلى الجبل
-  - eu: Bilbora
-    es: إلى Bilbao
-  - eu: Iruñera
-    es: إلى Pamplona
-  - eu: Madrilera
-    es: إلى Madrid
-  - eu: Zertara?
-    es: لأي غرض؟
-  - eu: erostera
-    es: للشراء
-  - eu: bazkaltzera
-    es: للأكل
-  - eu: ikastera
-    es: للدراسة
+  - eu: "Nora?"
+    es: "إلى أين؟"
+  - eu: "Nora zoaz?"
+    es: "إلى أين تذهب؟"
+  - eu: "Nora doa?"
+    es: "إلى أين يذهب/تذهب؟"
+  - eu: "etxera"
+    es: "إلى المنزل"
+  - eu: "eskolara"
+    es: "إلى المدرسة"
+  - eu: "euskaltegira"
+    es: "إلى الـ euskaltegi"
+  - eu: "tabernara"
+    es: "إلى الحانة"
+  - eu: "lanera"
+    es: "إلى العمل"
+  - eu: "hondartzara"
+    es: "إلى الشاطئ"
+  - eu: "mendira"
+    es: "إلى الجبل"
+  - eu: "Bilbora"
+    es: "إلى بلباو"
+  - eu: "Iruñera"
+    es: "إلى بنبلونة"
+  - eu: "Madrilera"
+    es: "إلى مدريد"
+  - eu: "Zertara?"
+    es: "لأي غرض؟"
+  - eu: "erostera"
+    es: "للشراء"
+  - eu: "bazkaltzera"
+    es: "للأكل"
+  - eu: "ikastera"
+    es: "للدراسة"
 - id: ex-nz-mp
   type: match-pairs
   pairs:
-  - eu: Nora zoaz?
-    es: إلى أين تذهب؟
-  - eu: Etxera noa
-    es: أنا ذاهب إلى البيت
-  - eu: Eskolara noa
-    es: أنا ذاهب إلى المدرسة
-  - eu: Zertara zoaz?
-    es: لأي غرض تذهب؟
-  - eu: Erostera
-    es: للتسوّق
+  - eu: "Nora zoaz?"
+    es: "إلى أين تذهب؟"
+  - eu: "Etxera noa"
+    es: "أنا ذاهب إلى البيت"
+  - eu: "Eskolara noa"
+    es: "أنا ذاهب إلى المدرسة"
+  - eu: "Zertara zoaz?"
+    es: "لأي غرض تذهب؟"
+  - eu: "Erostera"
+    es: "للشراء"
 ---
 
 تُستخدم **حالة NORA** (تُسمى أيضًا *adlatiboa*) لتحديد **وجهة** الحركة: إلى أين تذهب. وتقابلها في العربية **«إلى»** («إلى البيت»، «إلى بلباو»، «إلى الحديقة»).

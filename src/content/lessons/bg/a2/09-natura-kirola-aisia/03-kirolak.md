@@ -5,7 +5,7 @@ code: 03-kirolak
 unit: 09-natura-kirola-aisia
 level: a2
 order: 3
-title: Kirolak — спорт, от фронтона до устието
+title: 'Kirolak — спорт, от игрището за пелота до устието'
 estimatedMinutes: 13
 covers:
 - a2-sports
@@ -22,14 +22,14 @@ exercises:
   explanation: '*Irabazi* = печеля; вечният му съперник е *galdu* = губя. Равенството е *berdindu*.'
 - id: ex-a2-na3-mc2
   type: multiple-choice
-  prompt: Кой е спортът на фронтона?
+  prompt: 'Кой е спортът на "frontoia"?'
   options:
   - Igeriketa
   - Pilota
   - Txirrindularitza
   - Arrauna
   answer: 1
-  explanation: '*Pilota* (баската топка) се играе във *frontoia*. Останалите: плуване, колоездене и гребане.'
+  explanation: '*Pilota* (баската пелота) се играе във *frontoia*. Останалите: плуване, колоездене и гребане.'
 - id: ex-a2-na3-fb1
   type: fill-in-blank
   prompt: "Тренирам два пъти седмично = astean bitan ___ naiz."
@@ -43,34 +43,34 @@ exercises:
 - id: ex-a2-na3-fc
   type: flashcards
   cards:
-  - eu: kirola
-    es: спортът
-  - eu: futbola
-    es: футболът
-  - eu: saskibaloia
-    es: баскетболът
-  - eu: igeriketa
-    es: плуването
-  - eu: txirrindularitza
-    es: колоезденето
-  - eu: korrika egin
-    es: тичам
-  - eu: pilota
-    es: баската топка (pilota)
-  - eu: arrauna
-    es: гребането
-  - eu: mendi-ibilia
-    es: туризмът (пешеходен)
-  - eu: taldea
-    es: отборът
-  - eu: partida
-    es: мачът
-  - eu: irabazi
-    es: печеля
-  - eu: galdu
-    es: губя
-  - eu: entrenatu
-    es: тренирам
+  - eu: "kirola"
+    es: "спортът"
+  - eu: "futbola"
+    es: "футболът"
+  - eu: "saskibaloia"
+    es: "баскетболът"
+  - eu: "igeriketa"
+    es: "плуването"
+  - eu: "txirrindularitza"
+    es: "колоезденето"
+  - eu: "korrika egin"
+    es: "тичам"
+  - eu: "pilota"
+    es: "баската пелота (pilota)"
+  - eu: "arrauna"
+    es: "гребането"
+  - eu: "mendi-ibilia"
+    es: "туризмът (пешеходен)"
+  - eu: "taldea"
+    es: "отборът"
+  - eu: "partida"
+    es: "мачът"
+  - eu: "irabazi"
+    es: "печеля"
+  - eu: "galdu"
+    es: "губя"
+  - eu: "entrenatu"
+    es: "тренирам"
 - id: ex-a2-na3-mp
   type: match-pairs
   pairs:
@@ -111,7 +111,7 @@ exercises:
 | *arrauna* | гребането — лодките *traineras* и знамето на La Concha |
 | *herri kirolak* | селски спортове: *aizkora* (брадва), *harri-jasotzea* (вдигане на камък), *sokatira* |
 
-> *Herriko frontoian **pilota partida** dago larunbatean.* — В събота има мач по пелота във фронтона на селото.
+> *Herriko frontoian **pilota partida** dago larunbatean.* — В събота има мач на игрището за пелота в селото.
 >
 > *Irailean **estropadak** ikusten ditugu: gure herriko trainerua animatzera!* — През септември гледаме регатите: да подкрепим лодката на нашето село!
 

@@ -90,14 +90,14 @@ Cafeaua este probabil ceea ce vei comanda cel mai des. Are mai multe forme:
 | Bască | Română |
 |---|---|
 | *kafea* | cafeaua (generic) |
-| *kafe hutsa* | cafea simplă (literal: "cafea pură/goală") |
+| *kafe hutsa* | cafea simplă (literal: „cafea pură/goală”) |
 | *kafesnea* | cafea cu lapte (din *kafe* + *esne*) |
-| *kafe ebakia* | cafea scurtă cu puțin lapte (*ebaki* = "tăiat") |
+| *kafe ebakia* | cafea scurtă cu puțin lapte (*ebaki* = „tăiat”) |
 | *kafe deskafeinatua* | cafea decofeinizată |
 | *infusioa* | infuzie |
 | *tea* | ceai |
 
-> *Kafesne* înseamnă literal "cafea-lapte". Limba bască formează multe cuvinte compuse astfel, fără cratimă și cu cuvântul principal la final.
+> *Kafesne* înseamnă literal „cafea-lapte”. Limba bască formează multe cuvinte compuse astfel, fără cratimă și cu cuvântul principal la final.
 
 ## Alte băuturi
 
@@ -133,12 +133,12 @@ Pentru a acompania ceea ce bei:
 
 ## Articolul `-a`
 
-Aproape toate aceste cuvinte poartă **`-a`** la final când apar în formă "neutră" într-o propoziție: este articolul hotărât.
+Aproape toate aceste cuvinte poartă **`-a`** la final când apar în formă „neutră” într-o propoziție: este articolul hotărât.
 
 - *Ardoa gustatzen zait.* — Îmi place vinul.
 - *Ura nahi dut.* — Vreau apă.
 
-Când ceri "unul/una", `-a` dispare și apare **bat** ("un/o"):
+Când ceri „unul/una”, `-a` dispare și apare **bat** („un/o”):
 
 - *Kafe **bat**, mesedez.* — O cafea, vă rog.
 - *Garagardo **bat**.* — O bere.

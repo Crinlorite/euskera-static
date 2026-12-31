@@ -5,7 +5,7 @@ code: 05-bidaia-kontatzen
 unit: 07-bidaiak-eta-garraioa
 level: a2
 order: 5
-title: Bidaia kontatzen — Recounting the trip
+title: 'Bidaia kontatzen — recounting the trip'
 estimatedMinutes: 14
 covers:
 - a2-travel-narrative
@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = I slept on the plane (past). The others: future, habit, and an opinion in the present.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: We missed the return train = itzulerako trena galdu ___.
+  prompt: 'We missed the return train (yesterday) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK in the past, we: **genuen**. The classic anecdote of any self-respecting trip.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: We had a very good time = oso ondo pasatu ___.
+  prompt: 'We had a very good time (yesterday) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = to have a good time. In the past, we: oso ondo pasatu **genuen**. The phrase that sums up any good trip.'

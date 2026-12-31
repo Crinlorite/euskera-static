@@ -31,7 +31,7 @@ exercises:
   - Porque vendré
   - Si vendré
   answer: 1
-  explanation: '*Hala ere* = manimenos, encara asinas. Ye un connector adversativo muito útil.'
+  explanation: '*Hala ere* = manimenos, encara asinas. Ye un conector adversativo muito útil.'
 - id: ex-a2-de5-fb1
   type: fill-in-blank
   prompt: Estoi nervioso por l'examen = Azterketagatik urduri ___ .
@@ -42,36 +42,36 @@ exercises:
 - id: ex-a2-de5-fc
   type: flashcards
   cards:
-  - eu: pozik
-    es: contento/a
-  - eu: triste
-    es: triste
-  - eu: haserre
-    es: enfadau/ada
-  - eu: urduri
-    es: nervioso/a
-  - eu: lasai
-    es: tranquilo/a
-  - eu: aspertuta
-    es: aburriu/ida
-  - eu: nekatuta
-    es: cansau/ada
-  - eu: beldur naiz
-    es: tiengo medrana
-  - eu: lotsatuta
-    es: avergoñau/ada
-  - eu: maitemindurik
-    es: enamorau/ada
-  - eu: beraz
-    es: por tanto
-  - eu: hala ere
-    es: manimenos
-  - eu: gainera
-    es: amás
-  - eu: azkenik
-    es: finalment
-  - eu: alde batetik / bestetik
-    es: d'una man / d'atra
+  - eu: "pozik"
+    es: "contento/a"
+  - eu: "triste"
+    es: "triste"
+  - eu: "haserre"
+    es: "enfadau/ada"
+  - eu: "urduri"
+    es: "nervioso/a"
+  - eu: "lasai"
+    es: "tranquilo/a"
+  - eu: "aspertuta"
+    es: "aburriu/ida"
+  - eu: "nekatuta"
+    es: "cansau/ada"
+  - eu: "beldur naiz"
+    es: "tiengo medrana"
+  - eu: "lotsatuta"
+    es: "avergonyau/ada"
+  - eu: "maitemindurik"
+    es: "enamorau/ada"
+  - eu: "beraz"
+    es: "por tanto"
+  - eu: "hala ere"
+    es: "manimenos"
+  - eu: "gainera"
+    es: "amás"
+  - eu: "azkenik"
+    es: "finalment"
+  - eu: "alde batetik / bestetik"
+    es: "d'una man / d'atra"
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:

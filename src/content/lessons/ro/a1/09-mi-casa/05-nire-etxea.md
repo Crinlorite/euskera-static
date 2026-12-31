@@ -153,4 +153,4 @@ Construiește-ți propriul paragraf răspunzând în această ordine:
 | *erdigunea* | centru (al orașului) |
 | *aldiriak* | periferie / suburbii |
 
-> **Sfat:** când vorbești despre casa ta la clasă, nu încerca să traduci fiecare detaliu. Rămâi la propoziții scurte și bine făcute. *"Bi logela ditut, sukalde txiki bat eta egongela handia"* este o descriere mai bună decât o propoziție lungă plină de greșeli.
+> **Sfat:** când vorbești despre casa ta la clasă, nu încerca să traduci fiecare detaliu. Rămâi la propoziții scurte și bine făcute. *„Bi logela ditut, sukalde txiki bat eta egongela handia”* este o descriere mai bună decât o propoziție lungă plină de greșeli.

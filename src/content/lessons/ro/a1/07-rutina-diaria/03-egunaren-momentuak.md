@@ -57,57 +57,57 @@ exercises:
 - id: ex-03-em-mp
   type: match-pairs
   pairs:
-  - eu: goizean
-    es: dimineața
-  - eu: eguerdian
-    es: la amiază
-  - eu: arratsaldean
-    es: după-amiaza
-  - eu: iluntzean
-    es: la apus
-  - eu: gauean
-    es: noaptea
-  - eu: gaur
-    es: azi
-  - eu: bihar
-    es: mâine (ziua următoare)
-  - eu: atzo
-    es: ieri
+  - eu: "goizean"
+    es: "dimineața"
+  - eu: "eguerdian"
+    es: "la amiază"
+  - eu: "arratsaldean"
+    es: "după-amiaza"
+  - eu: "iluntzean"
+    es: "la înserat"
+  - eu: "gauean"
+    es: "seara / noaptea"
+  - eu: "gaur"
+    es: "azi"
+  - eu: "bihar"
+    es: "mâine (ziua următoare)"
+  - eu: "atzo"
+    es: "ieri"
 - id: ex-03-em-fc
   type: flashcards
   cards:
-  - eu: goiza
-    es: dimineața (partea zilei)
-  - eu: eguerdia
-    es: amiaza
-  - eu: arratsaldea
-    es: după-amiaza (partea zilei)
-  - eu: iluntzea
-    es: înserarea
-  - eu: gaua
-    es: noaptea (partea zilei)
-  - eu: goizean
-    es: dimineața (când?)
-  - eu: eguerdian
-    es: la amiază
-  - eu: arratsaldean
-    es: după-amiaza (când?)
-  - eu: iluntzean
-    es: la înserat
-  - eu: gauean
-    es: noaptea (când?)
-  - eu: goizeko zortziak
-    es: ora opt dimineața
-  - eu: arratsaldeko hirurak
-    es: ora trei după-amiaza
-  - eu: gaueko hamarrak
-    es: ora zece seara
-  - eu: gaur
-    es: azi
-  - eu: atzo
-    es: ieri
-  - eu: bihar
-    es: mâine (ziua următoare)
+  - eu: "goiza"
+    es: "dimineața (partea zilei)"
+  - eu: "eguerdia"
+    es: "amiaza"
+  - eu: "arratsaldea"
+    es: "după-amiaza (partea zilei)"
+  - eu: "iluntzea"
+    es: "înserarea"
+  - eu: "gaua"
+    es: "seara / noaptea (partea zilei)"
+  - eu: "goizean"
+    es: "dimineața (când?)"
+  - eu: "eguerdian"
+    es: "la amiază"
+  - eu: "arratsaldean"
+    es: "după-amiaza (când?)"
+  - eu: "iluntzean"
+    es: "la înserat"
+  - eu: "gauean"
+    es: "seara / noaptea (când?)"
+  - eu: "goizeko zortziak"
+    es: "ora opt dimineața"
+  - eu: "arratsaldeko hirurak"
+    es: "ora trei după-amiaza"
+  - eu: "gaueko hamarrak"
+    es: "ora zece seara"
+  - eu: "gaur"
+    es: "azi"
+  - eu: "atzo"
+    es: "ieri"
+  - eu: "bihar"
+    es: "mâine (ziua următoare)"
 ---
 
 Părțile zilei în limba bască funcționează cu două sufixe cheie: **`-(e)an`** („în/pe”) și **`-(e)ko`** („de”) în funcție de cum le folosești. Partea bună este că se combină în mod regulat cu toate cuvintele.

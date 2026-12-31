@@ -30,7 +30,7 @@ exercises:
   - Autobusez noa
   - Autobusetik noa
   answer: 2
-  explanation: „Autobus” + sufiks -ez (narzędnik) = „autobusez” (autobusem, sposób poruszania się).
+  explanation: '„Autobus” + przyrostek -ez (narzędnik) = „autobusez” (autobusem, sposób poruszania się).'
 - id: ex-ga-fb1
   type: fill-in-blank
   prompt: Idę pieszo = ___ noa.

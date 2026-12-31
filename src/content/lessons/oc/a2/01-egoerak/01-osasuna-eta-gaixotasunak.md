@@ -15,22 +15,22 @@ exercises:
   type: multiple-choice
   prompt: Qué vò díder "Sukarra daukat"?
   options:
-  - Èi calentura
-  - Èi tòs
-  - Èi hami
-  - Èi heired
+  - 'È fèbre'
+  - 'È tòs'
+  - 'È hame'
+  - 'È heired'
   answer: 0
-  explanation: '*Sukarra* ei era calentura. Era estructura *X daukat* (èi X) servís entà quasi quinsevolh simptòma.'
+  explanation: '*Sukarra* ei era fèbre. Era estructura *X daukat* (è X) servís entà quasi quinsevolh simptòma.'
 - id: ex-a2-eg1-mc2
   type: multiple-choice
-  prompt: Ena consulta eth metge te ditz "Zer duzu?". Qué te demane?
+  prompt: 'Ena consulta eth mètge te ditz "Zer duzu?". Qué te demane?'
   options:
   - 'Qué te passe?'
   - 'A on te hè mau?'
   - 'Com te dides?'
   - 'Quanti ans as?'
   answer: 0
-  explanation: '*Zer duzu?* ei era qüestion classica deth metge entà daurir era consulta — literaument "qué as".'
+  explanation: '*Zer duzu?* ei era qüestion classica deth mètge entà daurir era consulta — literaument "qué as".'
 - id: ex-a2-eg1-fb1
   type: fill-in-blank
   prompt: M'hè mau eth cap = Buruko ___ daukat.
@@ -40,61 +40,61 @@ exercises:
 - id: ex-a2-eg1-fc
   type: flashcards
   cards:
-  - eu: osasuna
-    es: era salut
-  - eu: gaixotasuna
-    es: era malautia
-  - eu: gaixorik
-    es: malaut/a
-  - eu: sukarra
-    es: calentura
-  - eu: eztula
-    es: tòs
-  - eu: doministikua
-    es: esternut
-  - eu: marranta
-    es: raquera / refredat
-  - eu: katarroa
-    es: refredat
-  - eu: gripea
-    es: era grip
-  - eu: buruko mina
-    es: dolor de cap
-  - eu: eztarriko mina
-    es: mau de garganta
-  - eu: sabeleko mina
-    es: dolor de ventre
-  - eu: hortzeko mina
-    es: dolor de queishaus
-  - eu: bizkarreko mina
-    es: dolor d'esquia
-  - eu: zauria
-    es: era herida
-  - eu: hanka apurtu
-    es: trincar-se era cama
-  - eu: errezeta
-    es: era recèpta
-  - eu: sendagaia / botika
-    es: eth medicament
-  - eu: pilula
-    es: pastilha
-  - eu: txertoa
-    es: eth vaccin
+  - eu: "osasuna"
+    es: "era salut"
+  - eu: "gaixotasuna"
+    es: "era malautia"
+  - eu: "gaixorik"
+    es: "malaut/a"
+  - eu: "sukarra"
+    es: "fèbre"
+  - eu: "eztula"
+    es: "tòs"
+  - eu: "doministikua"
+    es: "esternut"
+  - eu: "marranta"
+    es: "roguèra / costupat"
+  - eu: "katarroa"
+    es: "costupat"
+  - eu: "gripea"
+    es: "era gripa"
+  - eu: "buruko mina"
+    es: "dolor de cap"
+  - eu: "eztarriko mina"
+    es: "mau de garganta"
+  - eu: "sabeleko mina"
+    es: "dolor de vrente"
+  - eu: "hortzeko mina"
+    es: "dolor de caishaus"
+  - eu: "bizkarreko mina"
+    es: "dolor d'esquia"
+  - eu: "zauria"
+    es: "era herida"
+  - eu: "hanka apurtu"
+    es: "trincar-se era cama"
+  - eu: "errezeta"
+    es: "era recèpta"
+  - eu: "sendagaia / botika"
+    es: "eth medicament"
+  - eu: "pilula"
+    es: "pastilha"
+  - eu: "txertoa"
+    es: "eth vaccin"
 - id: ex-a2-eg1-mp
   type: match-pairs
   pairs:
-  - eu: ospitalea
-    es: er espitau
-  - eu: anbulatorioa
-    es: eth centre de salut
-  - eu: medikua
-    es: metge/ssa
-  - eu: erizaina
-    es: infermèr/a
-  - eu: botikaria
-    es: farmacian/a
-  - eu: botika / farmazia
-    es: era farmacia
+  - eu: "ospitalea"
+    es: "er espitau"
+  - eu: "anbulatorioa"
+    es: "eth centre de salut"
+  - eu: "medikua"
+    es: "mètge/metgessa"
+  - eu: "erizaina"
+    es: "infermèr/a"
+  - eu: "botikaria"
+    es: "farmaceutic/a"
+  - eu: "botika / farmazia"
+    es: "era farmàcia"
 ---
 
 A2 te daurís era pòrta a parlar de com te sentes fisicament: quan ès malaut, qué te hè mau e qué t'a manat eth mètge. Era estructura basica que ja coneishes d'A1 (*mina daukat*) s'amplie damb vocabulari especific, professionaus sanitaris e dialògs de consulta.

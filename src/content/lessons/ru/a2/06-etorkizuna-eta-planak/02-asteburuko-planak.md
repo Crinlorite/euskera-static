@@ -33,7 +33,7 @@ exercises:
   explanation: '*-tzeko asmoa dut* = я намереваюсь... Остальные варианты — это прошедшее время (*nuen*, *dut*) и настоящее длительное (*ari naiz*).'
 - id: ex-a2-et2-mc3
   type: multiple-choice
-  prompt: '"На следующей неделе" — это...'
+  prompt: '«На следующей неделе» — это...'
   options:
   - joan den astean
   - aste honetan
@@ -60,34 +60,34 @@ exercises:
 - id: ex-a2-et2-fc
   type: flashcards
   cards:
-  - eu: bihar
-    es: завтра
-  - eu: etzi
-    es: послезавтра
-  - eu: datorren astean
-    es: на следующей неделе
-  - eu: datorren hilean
-    es: в следующем месяце
-  - eu: datorren urtean
-    es: в следующем году
-  - eu: hurrengo egunean
-    es: на следующий день
-  - eu: laster
-    es: скоро
-  - eu: aurten
-    es: в этом году
-  - eu: asteburuan
-    es: на выходных
-  - eu: oporretan
-    es: в отпуске
-  - eu: asmoa dut
-    es: я намереваюсь
-  - eu: erabaki dut
-    es: я решил
-  - eu: plana
-    es: план
-  - eu: gogoa daukat
-    es: мне хочется
+  - eu: "bihar"
+    es: "завтра"
+  - eu: "etzi"
+    es: "послезавтра"
+  - eu: "datorren astean"
+    es: "на следующей неделе"
+  - eu: "datorren hilean"
+    es: "в следующем месяце"
+  - eu: "datorren urtean"
+    es: "в следующем году"
+  - eu: "hurrengo egunean"
+    es: "на следующий день"
+  - eu: "laster"
+    es: "скоро"
+  - eu: "aurten"
+    es: "в этом году"
+  - eu: "asteburuan"
+    es: "на выходных"
+  - eu: "oporretan"
+    es: "в отпуске"
+  - eu: "asmoa dut"
+    es: "я намереваюсь"
+  - eu: "erabaki dut"
+    es: "я решил(а)"
+  - eu: "plana"
+    es: "план"
+  - eu: "gogoa daukat"
+    es: "мне хочется"
 - id: ex-a2-et2-mp
   type: match-pairs
   pairs:

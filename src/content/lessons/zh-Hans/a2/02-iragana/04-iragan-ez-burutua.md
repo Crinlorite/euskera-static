@@ -46,37 +46,43 @@ exercises:
 - id: ex-a2-ir4-fc
   type: flashcards
   cards:
-  - eu: lan egiten nuen
-    es: 我过去常工作
-  - eu: ikusten zuen
-    es: 他/她过去常看
-  - eu: jaten genuen
-    es: 我们过去常吃
-  - eu: bizi nintzen
-    es: 我过去常住
-  - eu: joaten ginen
-    es: 我们过去常去（习惯性地）
-  - eu: irakasle nintzen
-    es: 曾是老师
-  - eu: jaten ari nintzen
-    es: 当时正在吃饭
-  - eu: lanean ari ginen
-    es: 我们当时正在工作
-  - eu: txikitan
-    es: 小时候
-  - eu: garai hartan
-    es: 在那个时代
-  - eu: lehen
-    es: 以前
+  - eu: "lan egiten nuen"
+    es: "我过去常工作"
+  - eu: "ikusten zuen"
+    es: "他/她过去常看"
+  - eu: "jaten genuen"
+    es: "我们过去常吃"
+  - eu: "bizi nintzen"
+    es: "我过去住在……"
+  - eu: "joaten ginen"
+    es: "我们过去常去（习惯性地）"
+  - eu: "irakasle nintzen"
+    es: "曾是老师"
+  - eu: "jaten ari nintzen"
+    es: "当时正在吃饭"
+  - eu: "lanean ari ginen"
+    es: "我们当时正在工作"
+  - eu: "txikitan"
+    es: "小时候"
+  - eu: "garai hartan"
+    es: "在那个时代"
+  - eu: "lehen"
+    es: "以前"
 - id: ex-a2-ir4-mp
   type: match-pairs
   pairs:
-    - { eu: "Joan nintzen", es: "我去了（一次）" }
-    - { eu: "Joaten nintzen", es: "我过去常去（习惯）" }
-    - { eu: "Joan naiz", es: "我去过了" }
-    - { eu: "Joaten ari nintzen", es: "我正在去的路上" }
-    - { eu: "Bizi nintzen Bilbon", es: "我过去住在毕尔巴鄂" }
-    - { eu: "Bilbora joan nintzen atzo", es: "我昨天去了毕尔巴鄂" }
+  - eu: "Joan nintzen"
+    es: "我去了（一次）"
+  - eu: "Joaten nintzen"
+    es: "我过去常去（习惯）"
+  - eu: "Joan naiz"
+    es: "我（今天）去了"
+  - eu: "Joaten ari nintzen"
+    es: "我当时正在去的路上"
+  - eu: "Bizi nintzen Bilbon"
+    es: "我过去住在毕尔巴鄂"
+  - eu: "Bilbora joan nintzen atzo"
+    es: "我昨天去了毕尔巴鄂"
 ---
 
 巴斯克语的**未完成过去时** (*iragan ez-burutua*) 大致对应于中文的“（以前）常吃 / 住 / 去 / 工作”。它用于描述：

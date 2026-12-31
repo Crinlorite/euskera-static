@@ -63,60 +63,60 @@ exercises:
 - id: ex-hl-fc
   type: flashcards
   cards:
-  - eu: taberna
-    es: 바
-  - eu: kafetegia
-    es: 카페
-  - eu: jatetxea
-    es: 식당
-  - eu: okindegia
-    es: 빵집
-  - eu: harategia
-    es: 정육점
-  - eu: arrandegia
-    es: 생선 가게
-  - eu: fruta-denda
-    es: 과일 가게
-  - eu: botika
-    es: 약국
-  - eu: merkatua
-    es: 시장
-  - eu: supermerkatua
-    es: 슈퍼마켓
-  - eu: banketxea
-    es: 은행
-  - eu: kutxazain automatikoa
-    es: 현금 자동 입출금기
-  - eu: liburutegia
-    es: 도서관
-  - eu: liburu-denda
-    es: 서점
-  - eu: ile-apaindegia
-    es: 미용실
-  - eu: postetxea
-    es: 우체국
-  - eu: udaletxea
-    es: 시청
-  - eu: osasun-etxea
-    es: 보건소
-  - eu: ospitalea
-    es: 병원
-  - eu: eliza
-    es: 교회
-  - eu: eskola
-    es: 학교
-  - eu: euskaltegia
-    es: 바스크어 학원
-  - eu: kiroldegia
-    es: 종합 체육관
-  - eu: parkea
-    es: 공원
-  - eu: autobus-geltokia
-    es: 버스 정류장
-  - eu: tren-geltokia
-    es: 기차역
-  - eu: gasolindegia
-    es: 주유소
+  - eu: "taberna"
+    es: "바"
+  - eu: "kafetegia"
+    es: "카페"
+  - eu: "jatetxea"
+    es: "식당"
+  - eu: "okindegia"
+    es: "빵집"
+  - eu: "harategia"
+    es: "정육점"
+  - eu: "arrandegia"
+    es: "생선 가게"
+  - eu: "fruta-denda"
+    es: "과일 가게"
+  - eu: "botika"
+    es: "약국"
+  - eu: "merkatua"
+    es: "시장"
+  - eu: "supermerkatua"
+    es: "슈퍼마켓"
+  - eu: "banketxea"
+    es: "은행"
+  - eu: "kutxazain automatikoa"
+    es: "현금 자동 입출금기"
+  - eu: "liburutegia"
+    es: "도서관"
+  - eu: "liburu-denda"
+    es: "서점"
+  - eu: "ile-apaindegia"
+    es: "미용실"
+  - eu: "postetxea"
+    es: "우체국"
+  - eu: "udaletxea"
+    es: "시청"
+  - eu: "osasun-etxea"
+    es: "보건소"
+  - eu: "ospitalea"
+    es: "병원"
+  - eu: "eliza"
+    es: "교회"
+  - eu: "eskola"
+    es: "학교"
+  - eu: "euskaltegia"
+    es: "바스크어 학원"
+  - eu: "kiroldegia"
+    es: "종합체육관"
+  - eu: "parkea"
+    es: "공원"
+  - eu: "autobus-geltokia"
+    es: "버스 정류장"
+  - eu: "tren-geltokia"
+    es: "기차역"
+  - eu: "gasolindegia"
+    es: "주유소"
 ---
 
 길을 알려주기 전에, 동네(**auzoa**)와 마을(**herria**)에 대해 이야기하기 위한 기본 어휘가 필요합니다. 이번 과에서는 가장 일반적인 장소와 편의 시설을 모아 보았습니다.

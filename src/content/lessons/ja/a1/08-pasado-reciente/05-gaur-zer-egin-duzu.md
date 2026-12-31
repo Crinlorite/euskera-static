@@ -16,7 +16,7 @@ covers:
 exercises:
 - id: ex-05-gze-mc1
   type: multiple-choice
-  prompt: 「今朝、私は遅く起きました」の正しい翻訳はどれですか？
+  prompt: '「今朝、私は遅く目が覚めました」の正しい翻訳はどれですか？'
   options:
   - Gaur goizean berandu esnatu dut
   - Gaur goizean berandu esnatu naiz
@@ -36,12 +36,12 @@ exercises:
   explanation: バスク語では、他動詞の主語にはNORK格（-k）のマークが付きます。*Mikel**ek***（ミケルが）新聞を読んだ。
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: "「トーストとコーヒーで朝食をとった」= *Tostadak eta kafea* ___ ___ （空欄を埋めてください：分詞 + 「私」の助動詞）。"
+  prompt: '「トーストとコーヒーで朝食をとった」（今日）= *Tostadak eta kafea* ___ ___ （空欄を埋めてください：分詞 + 「私」の助動詞）。'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "「複数のものを食べる/飲む」には、*ditut*（*ukan*の複数形助動詞）を使います：*hartu ditut*。*gosaldu ditut* も使えます。"
 - id: ex-05-gze-fb2
   type: fill-in-blank
-  prompt: 「*euskaltegi*に歩いて行った」= *Euskaltegira oinez* ___ ___ （空欄を埋めてください：分詞 + 助動詞）。
+  prompt: '「バスク語学校に歩いて行った」（今日）= *Euskaltegira oinez* ___ ___ （空欄を埋めてください：分詞 + 助動詞）。'
   answers:
   - joan naiz
   explanation: 自動詞の*Joan* + 1人称の*naiz* = *joan naiz*。

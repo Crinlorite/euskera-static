@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Lan mooy maanaa "Birziklatu behar dugu"?
   options:
-  - War nañu resikle
-  - War nañu togg
-  - War nañu daw
-  - War nañu noppaliku
+  - 'War nanu resikle'
+  - 'War nanu togg'
+  - 'War nanu daw'
+  - 'War nanu noppaliku'
   answer: 0
   explanation: '*Birziklatu* mooy resikle. *Behar dugu* mooy war nanu.'
 - id: ex-a2-eg3-mc2
@@ -84,18 +84,18 @@ exercises:
 - id: ex-a2-eg3-mp
   type: match-pairs
   pairs:
-  - eu: papera
-    es: këyit
-  - eu: plastikoa
-    es: plastik
-  - eu: beira
-    es: weer
-  - eu: organikoa
-    es: organig
-  - eu: pila
-    es: pil
-  - eu: olioa
-    es: diw
+  - eu: "papera"
+    es: "kayit"
+  - eu: "plastikoa"
+    es: "plastik"
+  - eu: "beira"
+    es: "weer"
+  - eu: "organikoa"
+    es: "organig"
+  - eu: "pila"
+    es: "pil"
+  - eu: "olioa"
+    es: "diw"
 ---
 
 Wax **anu dundu** ak **mbiru àll** mooy xaaj bu bare ci A2: kos bu bees dafay bokk ak kàddu yu war ak digal (*behar dugu*, *komeni da*, *garrantzitsua da*) yi nga xam ba A1.

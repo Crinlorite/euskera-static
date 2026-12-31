@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: '"Ogitarteko" oznacza…'
   options:
-  - pintxo
-  - kanapka (bagietka)
-  - danie zestawowe
-  - deser
+  - 'pintxo'
+  - 'kanapka (bagietka)'
+  - 'danie kombinowane'
+  - 'deser'
   answer: 1
   explanation: '*ogitartekoa* pochodzi od *ogi* (chleb) + *arte* (między): „to, co między dwoma chlebami” — kanapka.'
 - id: ex-pin-mc2
@@ -64,14 +64,22 @@ exercises:
 - id: ex-pin-mp
   type: match-pairs
   pairs:
-    - { eu: "pintxoa", es: "pintxo" }
-    - { eu: "ogitartekoa", es: "kanapka (bagietka)" }
-    - { eu: "plater konbinatua", es: "danie zestawowe" }
-    - { eu: "errazioa", es: "porcja" }
-    - { eu: "txorizoa", es: "chorizo" }
-    - { eu: "txistorra", es: "txistorra" }
-    - { eu: "gazta", es: "ser" }
-    - { eu: "tortilla", es: "tortilla" }
+  - eu: "pintxoa"
+    es: "pintxo"
+  - eu: "ogitartekoa"
+    es: "kanapka (bagietka)"
+  - eu: "plater konbinatua"
+    es: "danie kombinowane"
+  - eu: "errazioa"
+    es: "porcja"
+  - eu: "txorizoa"
+    es: "chorizo"
+  - eu: "txistorra"
+    es: "txistorra"
+  - eu: "gazta"
+    es: "ser"
+  - eu: "tortilla"
+    es: "tortilla"
 ---
 
 Wspaniała kultura baskijskich barów kręci się wokół trzech głównych formatów: **pintxo** (małe, barowe), **ogitarteko** (kanapka) oraz **plater konbinatua** (danie kombinowane). Wiedza o tym, jak zamawiać ich warianty, pozwoli ci zjeść w każdym miejscu.

@@ -85,18 +85,18 @@ exercises:
 - id: ex-a2-ko4-mp
   type: match-pairs
   pairs:
-  - eu: Zertarako da hau?
-    es: ¿Pa qué ye esto?
-  - eu: Idazteko da
-    es: Ye pa escribir
-  - eu: Nora zoaz?
-    es: ¿A ónde vas?
-  - eu: Ogia erostera
-    es: A comprar pan
-  - eu: Zertara etorri da?
-    es: ¿A qué vino?
-  - eu: Agur esatera
-    es: A dicir adiós
+  - eu: "Zertarako da hau?"
+    es: "¿Pa qué ye esto?"
+  - eu: "Idazteko da"
+    es: "Ye pa escribir"
+  - eu: "Nora zoaz?"
+    es: "¿A ónde vas?"
+  - eu: "Ogia erostera"
+    es: "A comprar pan"
+  - eu: "Zertara etorri da?"
+    es: "¿A qué vieno?"
+  - eu: "Agur esatera"
+    es: "A dicir adiós"
 ---
 
 Penúltima lleición del nivel: espresar **el propósitu** — pa qué val daqué y a qué vas. Dos sufixos hermanos, una regla de repartu clarísima.

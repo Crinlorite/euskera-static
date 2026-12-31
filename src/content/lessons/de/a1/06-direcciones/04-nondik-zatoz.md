@@ -5,7 +5,7 @@ code: 04-nondik-zatoz
 unit: 06-direcciones
 level: a1
 order: 4
-title: Woher kommst du? — der Fall NONDIK
+title: Woher kommst du? – der Fall NONDIK
 estimatedMinutes: 12
 covers:
 - nondik-ablative
@@ -14,40 +14,40 @@ covers:
 exercises:
 - id: ex-nzt-mc1
   type: multiple-choice
-  prompt: '"Ich komme aus Bilbao" heißt:'
+  prompt: '„Ich komme aus Bilbao“ heißt:'
   options:
   - Bilbon nator
   - Bilbora nator
   - Bilbotik nator
   - Bilboko nator
   answer: 2
-  explanation: '"Bilbo" + Suffix -tik = "Bilbotik" (aus Bilbao, Ursprung der Bewegung).'
+  explanation: '„Bilbo“ + Suffix -tik = „Bilbotik“ (aus Bilbao, Ursprung der Bewegung).'
 - id: ex-nzt-fb1
   type: fill-in-blank
   prompt: Ich komme von zu Hause = Etxe___ nator.
   answers:
   - tik
-  explanation: '"Etxe" + tik = "etxetik" (von zu Hause, Ursprung).'
+  explanation: '„Etxe“ + tik = „etxetik“ (von zu Hause, Ursprung).'
 - id: ex-nzt-fb2
   type: fill-in-blank
   prompt: Sie kommen aus Madrid = Madril___ datoz.
   answers:
   - dik
   - etik
-  explanation: 'Nach einem Konsonanten passt sich das Suffix an: "Madril" → "Madrildik" oder "Madriletik" (beide Formen werden akzeptiert).'
+  explanation: 'Nach einem Konsonanten passt sich das Suffix an: „Madril“ → „Madrildik“ oder „Madriletik“ (beide Formen werden akzeptiert).'
 - id: ex-nzt-mc2
   type: multiple-choice
-  prompt: Was bedeutet "Lanetik nator"?
+  prompt: 'Was bedeutet „Lanetik nator“?'
   options:
   - Ich gehe zur Arbeit
   - Ich bin bei der Arbeit
   - Ich komme von der Arbeit
   - Die Arbeit ist hier
   answer: 2
-  explanation: '"Lan" + etik = "lanetik" (von der Arbeit, Ursprung). "Nator" = ich komme (synthetisches etorri).'
+  explanation: '„Lan“ + etik = „lanetik“ (von der Arbeit, Ursprung). „Nator“ = ich komme (synthetisches etorri).'
 - id: ex-nzt-mc3
   type: multiple-choice
-  prompt: 'Kombiniere Herkunft und Ziel: "Ich komme von der Bank und gehe zum Supermarkt":'
+  prompt: 'Kombiniere Herkunft und Ziel: „Ich komme von der Bank und gehe zum Supermarkt“:'
   options:
   - Bankuan nator eta supermerkatuan noa
   - Bankutik nator eta supermerkatura noa
@@ -65,7 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
-  explanation: '"Nondik" = „woher“: Es fragt nach der Herkunft. Verwechsle es nicht mit "nora" (wohin), das nach dem Ziel fragt: "Nora zoaz?" (wohin gehst du?).'
+  explanation: '„Nondik“ = „woher“: Es fragt nach der Herkunft. Verwechsle es nicht mit „nora“ (wohin), das nach dem Ziel fragt: „Nora zoaz?“ (wohin gehst du?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:
@@ -112,7 +112,7 @@ exercises:
     es: Von Bilbao nach Donostia
 ---
 
-Wenn wir in der vorherigen Lektion **NORA** (wohin du gehst) gelernt haben, kommt jetzt sein Gegenstück: **NONDIK** — *woher* du kommst. Das Suffix ist **`-tik`**. Für sich allein ist es nicht schwierig; wichtig ist, es **nicht** mit NORA **zu verwechseln**.
+Wenn wir in der vorherigen Lektion **NORA** (wohin du gehst) gelernt haben, kommt jetzt sein Gegenstück: **NONDIK** – *woher* du kommst. Das Suffix ist **`-tik`**. Für sich allein ist es nicht schwierig; wichtig ist, es **nicht** mit NORA **zu verwechseln**.
 
 ## Die Frage: Nondik?
 
@@ -139,20 +139,20 @@ Es wird an den Herkunftsort angehängt. Das Muster passt sich je nach Endung an:
 
 ## Beispiele
 
-- **Etxetik nator.** — Ich komme von zu Hause.
-- **Lanetik dator.** — Er/Sie kommt von der Arbeit.
-- **Eskolatik gatoz.** — Wir kommen aus der Schule.
-- **Tabernatik datoz.** — Sie kommen aus der Bar.
-- **Bilbotik etorri da.** — Er/Sie ist aus Bilbao gekommen.
-- **Iruñetik Donostiara doa.** — Er/Sie fährt von Pamplona nach Donostia.
+- **Etxetik nator.** – Ich komme von zu Hause.
+- **Lanetik dator.** – Er/Sie kommt von der Arbeit.
+- **Eskolatik gatoz.** – Wir kommen aus der Schule.
+- **Tabernatik datoz.** – Sie kommen aus der Bar.
+- **Bilbotik etorri da.** – Er/Sie ist aus Bilbao gekommen.
+- **Iruñetik Donostiara doa.** – Er/Sie fährt von Pamplona nach Donostia.
 
 ## NORA und NONDIK zusammen: nondik nora?
 
 Es ist sehr üblich, beide in einem Satz zu kombinieren: **„von wo nach wo“**.
 
-- **Hegazkina Bilbotik Madrilera doa.** — Das Flugzeug fliegt von Bilbao nach Madrid.
-- **Autobusa Iruñetik Tuterara doa.** — Der Bus fährt von Pamplona nach Tudela.
-- **Idoia bankutik supermerkatura doa.** — Idoia geht von der Bank zum Supermarkt.
+- **Hegazkina Bilbotik Madrilera doa.** – Das Flugzeug fliegt von Bilbao nach Madrid.
+- **Autobusa Iruñetik Tuterara doa.** – Der Bus fährt von Pamplona nach Tudela.
+- **Idoia bankutik supermerkatura doa.** – Idoia geht von der Bank zum Supermarkt.
 
 Die allgemeine Frage lautet **Nondik nora?**: „von wo nach wo?“.
 
@@ -162,9 +162,9 @@ Die allgemeine Frage lautet **Nondik nora?**: „von wo nach wo?“.
 
 | Frage | Suffix | Typisches Verb | Beispiel |
 |---|---|---|---|
-| **Non?** (wo?) | **-an** | egon (sein) | *Etxe**an** nago.* — Ich bin zu Hause. |
-| **Nora?** (wohin?) | **-ra** | joan (gehen/fahren) | *Etxe**ra** noa.* — Ich gehe nach Hause. |
-| **Nondik?** (woher?) | **-tik** | etorri (kommen) | *Etxe**tik** nator.* — Ich komme von zu Hause. |
+| **Non?** (wo?) | **-an** | egon (sein) | *Etxe**an** nago.* – Ich bin zu Hause. |
+| **Nora?** (wohin?) | **-ra** | joan (gehen/fahren) | *Etxe**ra** noa.* – Ich gehe nach Hause. |
+| **Nondik?** (woher?) | **-tik** | etorri (kommen) | *Etxe**tik** nator.* – Ich komme von zu Hause. |
 
 ## Adverbien und Demonstrativpronomen NONDIK
 
@@ -176,18 +176,18 @@ Die drei Entfernungen haben auch ihre NONDIK-Form:
 | hor | horra | **hortik** | von da |
 | han | hara | **handik** | von dort |
 
-- **Hemendik gertu dago.** — Es ist in der Nähe von hier.
-- **Handik nator.** — Ich komme von dort.
-- **Hortik aurrera, jo eskuinera.** — Biege von dort aus rechts ab.
+- **Hemendik gertu dago.** – Es ist in der Nähe von hier.
+- **Handik nator.** – Ich komme von dort.
+- **Hortik aurrera, jo eskuinera.** – Biege von dort aus rechts ab.
 
 ## Mini-Dialog
 
-> — *Aupa, **nondik zatoz**?* — Hallo! Woher kommst du?
+> — *Aupa, **nondik zatoz**?* – Hallo! Woher kommst du?
 >
-> — *Lanetik nator. Eta zu, **nora zoaz**?* — Ich komme von der Arbeit. Und du, wohin gehst du?
+> — *Lanetik nator. Eta zu, **nora zoaz**?* – Ich komme von der Arbeit. Und du, wohin gehst du?
 >
-> — *Supermerkatura noa, afaria erostera.* — Ich gehe zum Supermarkt, um das Abendessen zu kaufen.
+> — *Supermerkatura noa, afaria erostera.* – Ich gehe zum Supermarkt, um das Abendessen zu kaufen.
 >
-> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Ich gehe auch zum Supermarkt! Gehen wir zusammen.
+> — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* – Ich gehe auch zum Supermarkt! Gehen wir zusammen.
 
 > **Typische Fehler, die man vermeiden sollte:** Verwechsle nicht *Bilbon* (in Bilbao) mit *Bilbora* (nach Bilbao) oder *Bilbotik* (aus Bilbao). Und vergiss bei NONDIK nicht, dass nach einem Vokal `-tik` steht und nach einem Konsonanten ein `-e-` eingefügt wird (bei Ortsnamen auf -n oder -l ist auch `-dik` zulässig: *Madrildik*). Übe, indem du die drei Suffixe mit demselben Wort verkettest: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Wenn es automatisch geht, hast du es geschafft.

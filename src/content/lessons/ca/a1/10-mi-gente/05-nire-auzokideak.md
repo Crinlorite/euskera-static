@@ -57,40 +57,40 @@ exercises:
 - id: ex-10-05-fc
   type: flashcards
   cards:
-  - eu: nire bizilaguna
-    es: el meu veí / la meva veïna
-  - eu: nire bizilagunak
-    es: els meus veïns
-  - eu: nire ondoko bizilaguna
-    es: el meu veí / la meva veïna del costat
-  - eu: lehenengo solairukoa
-    es: del primer pis
-  - eu: bigarren solairukoa
-    es: del segon pis
-  - eu: jatorra
-    es: simpàtic/a
-  - eu: atsegina
-    es: agradable
-  - eu: alaia
-    es: alegre
-  - eu: lasaia
-    es: tranquil/tranquil·la
-  - eu: berritsua
-    es: xerraire
-  - eu: zaratatsua
-    es: sorollós/a
-  - eu: jubilatua
-    es: jubilat/da
-  - eu: gaztea
-    es: jove
-  - eu: zaharra
-    es: gran
-  - eu: Asko hitz egiten du
-    es: Parla molt
-  - eu: Ez dut askotan ikusten
-    es: No la veig sovint
-  - eu: Beti pozik dago
-    es: Sempre està content/a
+  - eu: "nire bizilaguna"
+    es: "el meu veí / la meva veïna"
+  - eu: "nire bizilagunak"
+    es: "els meus veïns"
+  - eu: "nire ondoko bizilaguna"
+    es: "el meu veí / la meva veïna del costat"
+  - eu: "lehenengo solairukoa"
+    es: "del primer pis"
+  - eu: "bigarren solairukoa"
+    es: "del segon pis"
+  - eu: "jatorra"
+    es: "simpàtic/a"
+  - eu: "atsegina"
+    es: "agradable"
+  - eu: "alaia"
+    es: "alegre"
+  - eu: "lasaia"
+    es: "tranquil/tranquil·la"
+  - eu: "berritsua"
+    es: "xerraire"
+  - eu: "zaratatsua"
+    es: "sorollós/osa"
+  - eu: "jubilatua"
+    es: "jubilat/ada"
+  - eu: "gaztea"
+    es: "jove"
+  - eu: "zaharra"
+    es: "gran"
+  - eu: "Asko hitz egiten du"
+    es: "Parla molt"
+  - eu: "Ez dut askotan ikusten"
+    es: "No la veig sovint"
+  - eu: "Beti pozik dago"
+    es: "Sempre està content/a"
 ---
 
 Aquesta lliçó integra tot el que hem vist al tema 10. Aquí practicaràs una cosa concreta i útil: **descriure tres veïns teus** amb frases simples però connectades. És la prova de foc de l'A1 — i és exactament el que es treballa a les primeres presentacions a l'aula.

@@ -15,12 +15,12 @@ exercises:
   type: multiple-choice
   prompt: '"Liburua irakurri nuen" signifique…'
   options:
-  - Sò en tot liéger eth libre
-  - Èi legit eth libre
-  - Ligí eth libre
-  - Vau a liéger eth libre
+  - 'Sò en tot liéger eth libre'
+  - 'È liejut eth libre'
+  - 'Liegí eth libre'
+  - 'Vau a liéger eth libre'
   answer: 2
-  explanation: '*Nuen* ei eth passat de *dut* (jo l''). *Irakurri nuen* = "ligí" (passat complet).'
+  explanation: '*Nuen* ei eth passat de *dut* (jo l''). *Irakurri nuen* = "liegí" (passat complèt).'
 - id: ex-a2-ir2-mc2
   type: multiple-choice
   prompt: Quina forma de "ukan" en passat correspon a "eri/eres l'"?
@@ -33,63 +33,63 @@ exercises:
   explanation: '*Zuten* = "eri/eres l''" (sing.), passat. *Zituzten* serie plurau.'
 - id: ex-a2-ir2-fb1
   type: fill-in-blank
-  prompt: Crompèri es entrades = Sarrerak erosi ___ .
+  prompt: 'Crompè es entrades = Sarrerak erosi ___ .'
   answers:
   - nituen
   explanation: 'Com qu''er objècte ei plurau (sarrerak), er auxiliar va en plurau: *nituen*.'
 - id: ex-a2-ir2-fb2
   type: fill-in-blank
-  prompt: "Lander auie un auto arroi = Landerrek auto gorri bat ___ ."
+  prompt: 'Lander auie un auto ròi = Landerrek auto gorri bat ___ .'
   answers: ["zeukan", "zuen"]
   explanation: "*Eduki* en passat sintetic, 3au persona singular = *zeukan*. Tanben ei corrècte *zuen* (de *ukan*)."
 - id: ex-a2-ir2-fc
   type: flashcards
   cards:
-  - eu: nuen
-    es: jo l' (passat)
-  - eu: zenuen
-    es: tu l' (passat)
-  - eu: zuen
-    es: eth/era l' (passat)
-  - eu: genuen
-    es: nosati l' (passat)
-  - eu: zenuten
-    es: vosati l' (passat)
-  - eu: zuten
-    es: eri/eres l' (passat)
-  - eu: nituen
-    es: jo es (passat, objècte pl.)
-  - eu: zenituen
-    es: tu es (passat)
-  - eu: zituen
-    es: eth/era es (passat)
-  - eu: genituen
-    es: nosati es (passat)
-  - eu: zituzten
-    es: eri/eres es (passat)
-  - eu: neukan
-    es: jo auia (sintetic, eduki)
-  - eu: zeukan
-    es: eth/era auie
-  - eu: nekien
-    es: jo sabia (jakin)
-  - eu: zekien
-    es: eth/era sabie
+  - eu: "nuen"
+    es: "jo l' (passat)"
+  - eu: "zenuen"
+    es: "tu l' (passat)"
+  - eu: "zuen"
+    es: "eth/era l' (passat)"
+  - eu: "genuen"
+    es: "nosati l' (passat)"
+  - eu: "zenuten"
+    es: "vosati l' (passat)"
+  - eu: "zuten"
+    es: "eri/eres l' (passat)"
+  - eu: "nituen"
+    es: "jo les (passat, objècte pl.)"
+  - eu: "zenituen"
+    es: "tu les (passat)"
+  - eu: "zituen"
+    es: "eth/era les (passat)"
+  - eu: "genituen"
+    es: "nosati les (passat)"
+  - eu: "zituzten"
+    es: "eri/eres les (passat)"
+  - eu: "neukan"
+    es: "jo auia (sintetic, eduki)"
+  - eu: "zeukan"
+    es: "eth/era auie"
+  - eu: "nekien"
+    es: "jo sabia (jakin)"
+  - eu: "zekien"
+    es: "eth/era sabie"
 - id: ex-a2-ir2-mp
   type: match-pairs
   pairs:
-  - eu: Liburua irakurri nuen
-    es: Ligí eth libre
-  - eu: Filma ikusi genuen
-    es: Vedérem eth filme
-  - eu: Sarrerak erosi nituen
-    es: Crompèri es entrades
-  - eu: Egia jakin zuten
-    es: Saberen era vertat
-  - eu: Nik bizikleta neukan
-    es: Jo auia bicicleta
-  - eu: Zer esan zenuen?
-    es: Qué diguères?
+  - eu: "Liburua irakurri nuen"
+    es: "Liegí eth libre"
+  - eu: "Filma ikusi genuen"
+    es: "Vedérem eth film"
+  - eu: "Sarrerak erosi nituen"
+    es: "Crompè es entrades"
+  - eu: "Egia jakin zuten"
+    es: "Saberen era vertat"
+  - eu: "Nik bizikleta neukan"
+    es: "Jo auia bicicleta"
+  - eu: "Zer esan zenuen?"
+    es: "Qué digueres?"
 ---
 
 Aguesta leçon amplie eth passat as vèrbs **NOR-NORK** (transitius: jo l', tu l', eth/era l'). Ei era basa entà narrar totes es accions qu'an objècte: *mingè, vedí, hí, diguí, crompè, cridè...*

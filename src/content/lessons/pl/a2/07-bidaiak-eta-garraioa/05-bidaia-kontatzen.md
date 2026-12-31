@@ -32,14 +32,14 @@ exercises:
   explanation: '*Hegazkinean lo egin nuen* = spałem/spałam w samolocie (czas przeszły). Pozostałe to: czas przyszły, czynność zwyczajowa i opinia w czasie teraźniejszym.'
 - id: ex-a2-bi5-fb1
   type: fill-in-blank
-  prompt: Spóźniliśmy się na pociąg powrotny = itzulerako trena galdu ___.
+  prompt: 'Spóźniliśmy się na pociąg powrotny (wczoraj) = itzulerako trena galdu ___.'
   answers:
   - genuen
   - egin genuen
   explanation: 'NOR-NORK w czasie przeszłym, my: **genuen**. Klasyczna anegdota z każdej szanującej się podróży.'
 - id: ex-a2-bi5-fb2
   type: fill-in-blank
-  prompt: Bardzo dobrze się bawiliśmy = oso ondo pasatu ___.
+  prompt: 'Bardzo dobrze się bawiliśmy (wczoraj) = oso ondo pasatu ___.'
   answers:
   - genuen
   explanation: '*Ondo pasatu* = dobrze się bawić. W czasie przeszłym, my: oso ondo pasatu **genuen**. Zdanie, które podsumowuje każdą udaną podróż.'

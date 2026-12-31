@@ -26,12 +26,12 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" تعني…'
   options:
-  - 'سابقاً كنا نعيش في المزرعة، والآن نعيش في المدينة'
-  - 'سابقاً كنا نعيش في المدينة، والآن نعيش في المزرعة'
+  - 'سابقًا كنا نعيش في المزرعة، والآن نعيش في المدينة'
+  - 'سابقًا كنا نعيش في المدينة، والآن نعيش في المزرعة'
   - 'نعيش في المزرعة، لكننا نعمل في المدينة'
-  - 'سابقاً كنا نذهب إلى المزرعة، والآن نذهب إلى المدينة'
+  - 'سابقًا كنا نذهب إلى المزرعة، والآن نذهب إلى المدينة'
   answer: 0
-  explanation: '*Lehen... orain...* هي صيغة المقارنة الزمنية "قبل... الآن..." وهي شائعة جداً للحديث عن التغيرات الثقافية.'
+  explanation: '*Lehen... orain...* هي صيغة المقارنة الزمنية "قبل... الآن..." وهي شائعة جدًا للحديث عن التغيرات الثقافية.'
 - id: ex-a2-bz3-mc3
   type: multiple-choice
   prompt: كيف نقول «سواء في الصيف أو في الشتاء»؟
@@ -45,22 +45,38 @@ exercises:
 - id: ex-a2-bz3-fc
   type: flashcards
   cards:
-    - { eu: "jaia", es: "العيد / المهرجان" }
-    - { eu: "ospakizuna", es: "الاحتفال" }
-    - { eu: "tradizioa", es: "التقليد" }
-    - { eu: "ohitura", es: "العادة" }
-    - { eu: "sua", es: "النار / الشعلة" }
-    - { eu: "sukaldaritza", es: "فن الطهي" }
-    - { eu: "dantza", es: "الرقص" }
-    - { eu: "kantua", es: "الأغنية" }
-    - { eu: "bertsolaria", es: "الـ bertsolari (مرتجل الشعر)" }
-    - { eu: "San Joan sua", es: "شعلة سان خوان" }
-    - { eu: "Olentzero", es: "Olentzero (بائع الفحم في عيد الميلاد)" }
-    - { eu: "Korrika", es: "Korrika (سباق من أجل اللغة الباسكية)" }
-    - { eu: "aratusteak / inauteriak", es: "الكرنفالات" }
-    - { eu: "lehen", es: "قبل / سابقاً" }
-    - { eu: "orain", es: "الآن" }
-    - { eu: "aldatu", es: "يغير / يتغير" }
+  - eu: "jaia"
+    es: "العيد / المهرجان"
+  - eu: "ospakizuna"
+    es: "الاحتفال"
+  - eu: "tradizioa"
+    es: "التقليد"
+  - eu: "ohitura"
+    es: "العادة"
+  - eu: "sua"
+    es: "النار / الشعلة"
+  - eu: "sukaldaritza"
+    es: "فن الطهي"
+  - eu: "dantza"
+    es: "الرقص"
+  - eu: "kantua"
+    es: "الأغنية"
+  - eu: "bertsolaria"
+    es: "الـ bertsolari (مرتجل الشعر)"
+  - eu: "San Joan sua"
+    es: "شعلة سان خوان"
+  - eu: "Olentzero"
+    es: "Olentzero (بائع الفحم في عيد الميلاد)"
+  - eu: "Korrika"
+    es: "Korrika (سباق من أجل اللغة الباسكية)"
+  - eu: "aratusteak / inauteriak"
+    es: "الكرنفالات"
+  - eu: "lehen"
+    es: "قبل / سابقًا"
+  - eu: "orain"
+    es: "الآن"
+  - eu: "aldatu"
+    es: "يغير / يتغير"
 - id: ex-a2-bz3-mp
   type: match-pairs
   pairs:

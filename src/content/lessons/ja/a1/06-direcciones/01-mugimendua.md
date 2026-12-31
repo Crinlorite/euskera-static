@@ -35,7 +35,7 @@ exercises:
   - noa
   - banoa
   - joaten naiz
-  explanation: '*joan* の *ni* (私) に対する総合形は *noa* です。*Nora noa?* → 「私はどこへ行きますか？」のような質問でよく使われます。'
+  explanation: '*joan* の *ni* (私) に対する統合形は *noa* です。*Nora noa?* → 「私はどこへ行きますか？」のような質問でよく使われます。'
 - id: ex-mu-fb2
   type: fill-in-blank
   prompt: あなたは来ます = Zu ___.
@@ -43,7 +43,7 @@ exercises:
   - zatoz
   - bazatoz
   - etortzen zara
-  explanation: '*zatoz* は *etorri* の *zu* (あなた) に対する総合形です。'
+  explanation: '*zatoz* は *etorri* の *zu* (あなた) に対する統合形です。'
 - id: ex-mu-mc1
   type: multiple-choice
   prompt: '*Nora zoaz?* の意味は…'
@@ -53,7 +53,7 @@ exercises:
   - どこにいますか？
   - どの辺りをうろついていますか？
   answer: 1
-  explanation: '*Nora* = どこへ、*zoaz* = 行きます (*joan* の *zu* に対する総合形)。'
+  explanation: '*Nora* = どこへ、*zoaz* = 行きます (*joan* の *zu* に対する統合形)。'
 - id: ex-mu-mc2
   type: multiple-choice
   prompt: '*sartu* とその反対語 *irten* は、それぞれ次の意味です：'
@@ -63,7 +63,7 @@ exercises:
   - 行く／来る
   - 開ける／閉める
   answer: 0
-  explanation: '*Sartu* = 入る、*irten* = 出る。「上がる / 下りる」は *igo / jaitsi*、「行く / 来る」は *joan / etorri* です。'
+  explanation: '*Sartu* = 入る、*irten* = 出る。「上る / 下りる」は *igo / jaitsi*、「行く / 来る」は *joan / etorri* です。'
 - id: ex-mu-fc
   type: flashcards
   cards:
@@ -172,7 +172,7 @@ exercises:
 
 > — *Aupa, nora zoaz?* — やあ！どこへ行くの？
 >
-> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — 銀行へ行くんだ。君はどこから来たの？
+> — *Banketxera **noa**. Eta zu, nondik **zatoz**?* — 銀行へ行くんだ。あなたはどこから来たの？
 >
 > — *Lanetik **nator**.* — 仕事帰りだよ。
 >

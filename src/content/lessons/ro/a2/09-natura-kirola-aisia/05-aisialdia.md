@@ -44,7 +44,7 @@ exercises:
   type: fill-in-blank
   prompt: "La ce oră începe reprezentația? = zer ordutan ___ da emanaldia?"
   answers: ["hasten", "hasiko", abiatzen, abiatuko]
-  explanation: "*Hasi* (a începe) la prezentul obișnuit: hasten da. *Emanaldia* = reprezentația/spectacolul."
+  explanation: '*Hasi* (a începe) la prezentul habitual: hasten da. *Emanaldia* = reprezentația/spectacolul.'
 - id: ex-a2-na5-fc
   type: flashcards
   cards:
