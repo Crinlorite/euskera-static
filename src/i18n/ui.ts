@@ -3479,7 +3479,7 @@ const STRINGS: Record<LocaleCode, Partial<Record<StringKey, string>>> = {
     "app.title": "Télécharger l'app",
     "site.name": "Basque",
     "site.tagline": "Apprenez le basque, gratuitement et pour tous.",
-    "site.description": "Cours de basque gratuit à partir de zéro : niveaux A1 et A2 complets, chaque leçon en basque et en français, avec voix réelle et exercices. Sans compte ni publicité.",
+    "site.description": "Cours de basque gratuit à partir de zéro : niveaux A1 et A2 complets, chaque leçon en basque et en français, voix réelle et exercices. Sans compte ni publicité.",
     "hiz.title": "Hiztegia",
     "hiz.sub": "Le vocabulaire du cours, mot par mot",
     "hiz.lead": "Tout vient des leçons de Kaixo : rien n’est inventé. C’est une bêta, alors si quelque chose cloche, dites-le-nous.",
