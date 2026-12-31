@@ -42,7 +42,7 @@ exercises:
   - id: ex-b1-ul-04-fb1
     type: fill-in-blank
     prompt: 'Encabezamiento típico de carta formal: "Jaun/Andre ___," (estimado señor / estimada señora)'
-    answers: [agurgarria, Agurgarria, agurgarri hori]
+    answers: [agurgarria, Agurgarria, agurgarri hori, estimatua, preziatua, estimagarria]
     explanation: '*Jaun agurgarria* / *Andre agurgarria* = Estimado señor / Estimada señora. En euskera el adjetivo va detrás del nombre; con apellido, *Etxeberria jaun agurgarria*. Es la apertura estándar de cartas formales.'
   - id: ex-b1-ul-04-fc
     type: flashcards
@@ -51,7 +51,7 @@ exercises:
       - { eu: iritzi-artikulua, es: artículo de opinión }
       - { eu: erreportajea, es: reportaje }
       - { eu: gutuna / eskutitza, es: carta }
-      - { eu: posta elektronikoa, es: correo electrónico }
+      - { eu: posta elektronikoa, es: 'correo electrónico (el sistema; el mensaje es mezu elektronikoa)' }
       - { eu: txostena, es: informe }
       - { eu: iragarkia, es: anuncio }
       - { eu: kartela, es: cartel }
@@ -91,9 +91,9 @@ Estructura típica:
 
 - **Atzo gertatu zen…** — ayer ocurrió…
 - **Iturri ofizialen arabera…** — según fuentes oficiales…
-- **Gaur jakinarazi denez…** — según se ha sabido hoy…
+- **Gaur jakinarazi denez…** — según se ha comunicado hoy…
 - **X-(e)k jakinarazi du…** — X ha informado…
-- **Pasa den astean ezagutu zen…** — la pasada semana se conoció…
+- **Joan den astean jakin zen…** — la pasada semana se conoció…
 
 ### Ejemplo (titular + entradilla, ficticio)
 
@@ -119,7 +119,7 @@ Estructura:
 - *Hala ere, batzuek diote…*
 - *Laburbilduz, …*
 
-> En B1 esta es **la** tipología que se te puede pedir escribir. Domina la plantilla.
+> Aprende a reconocerlo al leer. Al escribir, en el B1 de HABE lo normal son mensajes, descripciones, cartas y narraciones breves; estas fórmulas te sirven para dar tu opinión en ellos.
 
 ## 3. Erreportajea (reportaje)
 
@@ -171,13 +171,13 @@ Para administración, empresa, autoridad.
 | Egunero idazten dizut | Eskutitz hau idazten dizut … aurkezteko |
 | Eskerrik asko! | Eskerrik asko aldez aurretik |
 | Laster arte | Adeitasunez |
-| Hi, lasai egon | Mesedez, kontuan har dezala |
+| Hi, lasai egon | Mesedez, kontuan har ezazu |
 
-## 5. Posta elektronikoa (correo electrónico)
+## 5. Mezu elektronikoa (correo electrónico)
 
 Funciona como una carta, pero más breve. Estructura:
 
-1. **Gaia / asuntoa**: claro y específico.
+1. **Gaia** (asunto): claro y específico.
 2. **Agurra**: *Kaixo, X*, *Jaun/andre agurgarria*…
 3. **Cuerpo**: 1-2 párrafos máximo.
 4. **Cierre**: *Eskerrik asko, agur, adeitasunez*.
@@ -192,7 +192,7 @@ Funciona como una carta, pero más breve. Estructura:
 
 ## 6. Iragarkia / kartela
 
-Texto breve, directo, con datos clave. Suele aparecer en las pruebas de mediación oral o en preguntas de comprensión rápida.
+Texto breve, directo, con datos clave. Sirve para practicar la comprensión rápida.
 
 ### Lenguaje típico
 
@@ -201,7 +201,7 @@ Texto breve, directo, con datos clave. Suele aparecer en las pruebas de mediaci�
 - **Zer?** Euskal Dantza Tradizionalen Erakusketa.
 - **Sarrera doan / 5 € / izen-emateak…**
 
-> Las cuatro w's básicas: *Zer, Non, Noiz, Nork* y, si procede, *Zenbat balio du* / *Zenbat sarrera*.
+> Las cuatro w's básicas: *Zer, Non, Noiz, Nork* y, si procede, *Zenbat balio du sarrerak*.
 
 ## Relación texto / tarea
 
@@ -210,7 +210,7 @@ Texto breve, directo, con datos clave. Suele aparecer en las pruebas de mediaci�
 | Mediar un anuncio | iragarkia, kartela |
 | Resumir información | albistea, txostena |
 | Argumentar | iritzi-artikulua |
-| Escribir una solicitud | gutun formala, posta elektronikoa |
+| Escribir una solicitud | gutun formala, mezu elektronikoa |
 | Contar una experiencia | gutun informala, blog-sarrera |
 
 Identificar el tipo te dice qué fórmulas y qué tono debes usar. Esa es media batalla del B1 escrito.

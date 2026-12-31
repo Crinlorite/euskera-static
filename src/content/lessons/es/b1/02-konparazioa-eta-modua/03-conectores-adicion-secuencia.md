@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-kn-03-fb1
     type: fill-in-blank
     prompt: 'Para empezar... → ___, garrantzitsua da hau aipatzea.'
-    answers: [Lehenik, Hasteko, Lehen-lehenik, Lehenik eta behin, lehenengo, lehenbizi, Lehendabizi, Aurrena, Lehenengo eta behin]
+    answers: [Lehenik, Hasteko, Hasteko eta behin, Ezer baino lehen, Lehen-lehenik, Lehenik eta behin, lehenengo, lehenbizi, Lehendabizi, Aurrena, Lehenengo eta behin]
     explanation: '*Lehenik* o *Hasteko* abren una enumeración o argumentación. Ambos válidos en B1; también valen las formas reforzadas *lehen-lehenik* y *lehenik eta behin*.'
   - id: ex-b1-kn-03-fc
     type: flashcards
@@ -57,7 +57,7 @@ exercises:
       - { eu: hau da, es: es decir }
       - { eu: alegia, es: es decir / a saber }
       - { eu: adibidez, es: por ejemplo }
-      - { eu: esate baterako, es: por ejemplo (escrito) }
+      - { eu: esate baterako, es: por ejemplo }
 ---
 
 Una de las cosas que más diferencia a un B1 sólido de un A2 alto es la **densidad de conectores**. Con los mismos verbos y vocabulario, un texto bien conectado parece de nivel mucho más alto.
@@ -80,7 +80,7 @@ Es muy típico del B1:
 
 > **A ez ezik, B ere** = no solo A, sino también B
 
-- *Lana ez ezik, ikasketak ere egiten ditu.* — No solo trabaja, sino que también estudia.
+- *Lan egin ez ezik, ikasi ere egiten du.* — No solo trabaja, sino que también estudia.
 - *Bilbon ez ezik, Donostian ere bizi izan da.* — No solo ha vivido en Bilbao, sino también en Donostia.
 - *Liburu hau interesgarria ez ezik, dibertigarria ere bada.* — Este libro no solo es interesante, sino también divertido.
 
@@ -117,8 +117,8 @@ Para reformular o aclarar lo dicho:
 
 Cuando das ejemplos:
 
-- **adibidez** — por ejemplo (más usado oral)
-- **esate baterako** — por ejemplo (escrito)
+- **adibidez** — por ejemplo
+- **esate baterako** — por ejemplo
 - **esaterako** — por ejemplo
 - **hala nola** — tales como, así como
 - **besteak beste** — entre otros

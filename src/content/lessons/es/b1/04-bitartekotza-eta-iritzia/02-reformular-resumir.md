@@ -12,9 +12,9 @@ exercises:
   - id: ex-b1-bi-02-mc1
     type: multiple-choice
     prompt: '"Esan nahi du" significa…'
-    options: [Querer decir / significa, He dicho, Diré, Quiero]
+    options: [Quiere decir / significa, He dicho, Diré, Quiero]
     answer: 0
-    explanation: '*Esan nahi du* = "quiere decir, significa". Sirve para reformular: "esan nahi du, …".'
+    explanation: '*Esan nahi du* = "quiere decir, significa". Sirve para reformular: *horrek esan nahi du … -(e)la* ("eso quiere decir que…").'
   - id: ex-b1-bi-02-mc2
     type: multiple-choice
     prompt: '¿Cuál es una buena fórmula para abrir un resumen?'
@@ -38,7 +38,7 @@ exercises:
   - id: ex-b1-bi-02-fb1
     type: fill-in-blank
     prompt: 'Completa la fórmula sinonímica: "Hau da, ___ ___ ___ esanda…" (con otras palabras).'
-    answers: [beste hitz batzuekin, beste hitz batzuetan, beste hitz batzuez, beste berba batzuekin, beste era batera, beste modu batera]
+    answers: [beste hitz batzuekin, beste hitz batzuetan, beste hitz batzuez, beste berba batzuekin, beste era batera, beste modu batera, beste modu batean, beste berba batzuetan, beste hitzetan]
     explanation: '*Beste hitz batzuekin esanda* es una fórmula muy frecuente en mediación escrita. También vale *beste hitz batzuetan esanda*.'
   - id: ex-b1-bi-02-fc
     type: flashcards
@@ -80,7 +80,7 @@ En mediación tienes que combinar ambas: extraes lo esencial y lo dices con tus 
 - **beste hitz batzuekin esanda** — dicho con otras palabras
 - **bestela esanda** — de otro modo
 
-> *Auzoan auto gehiegi daude, **hau da**, kutsadura mailak gora egin du.*
+> *Auzoan auto gehiegi daude, **hau da**, behar baino auto gehiago.*
 > *Klima lehen baino ezegonkorragoa da; **alegia**, klimak ez du lehengo egonkortasuna mantentzen.*
 
 ### "Significa"
@@ -127,7 +127,7 @@ Para resumir un texto, sigue estos pasos:
 
 ## Estructuras de reformulación
 
-### De pasiva a activa
+### De impersonal a activa
 
 - *Erabakia hartu zen* → *(udalak) erabakia hartu zuen*
 
@@ -140,12 +140,12 @@ Para resumir un texto, sigue estos pasos:
 
 - *Ekonomia-jardueren berraktibazioa* → *negozioak berriz martxan jartzea*
 
-### Sinónimos clave en B1
+### Sinónimos clave en B1 (mira que encajen en la frase)
 
 | Original | Sinónimo |
 |---|---|
 | garrantzitsua | funtsezkoa, nagusia |
-| arazoa | gatazka, zailtasuna |
+| arazoa | zailtasuna |
 | aukera | egokiera |
 | jendea | herritarrak, biztanleak |
 | asko | hainbat, ugari |

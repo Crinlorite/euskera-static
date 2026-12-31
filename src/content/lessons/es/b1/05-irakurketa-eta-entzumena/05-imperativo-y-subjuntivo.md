@@ -34,7 +34,7 @@ exercises:
   - id: ex-b1-ul-05-fb1
     type: fill-in-blank
     prompt: '¡Di la verdad! (tú) → ___ egia!'
-    answers: [Esan, Esan ezazu, Esazu, Esan egizu]
+    answers: [Esan, Esan ezazu, Esazu, Esan egizu, Erran, Erran ezazu]
     explanation: 'El imperativo más común usa el participio: *esan* (di). Forma cuidada: *esan ezazu*. También existe la forma sintética *esazu*.'
   - id: ex-b1-ul-05-fc
     type: flashcards
@@ -50,7 +50,7 @@ exercises:
       - { eu: dadin, es: 'que (3ª pers., subjuntivo)' }
       - { eu: nadin, es: que yo (subjuntivo) }
       - { eu: izan dadila, es: que sea }
-      - { eu: -tzeko, es: para que (mandato) }
+      - { eu: -tzeko, es: 'que… (al pedir o mandar: egiteko eskatu dit, me ha pedido que lo haga)' }
       - { eu: ez ezazu egin, es: no lo hagas }
       - { eu: ez egin, es: no hagas }
 ---
@@ -100,7 +100,7 @@ Cuando quieres dar más cuerpo al mandato (registro escrito, instrucciones, form
 
 > Si hay un «a mí» (dativo), ya no es NOR-NORK sino NOR-NORI-NORK: *eman iezadazu* (dámelo), *esan iezadazu* (dímelo).
 
-> Para coger varios objetos: -**itzazu** en lugar de -**ezazu**: *eros **itzazu*** = "cómpralos".
+> Si los objetos son varios, **itzazu** en lugar de **ezazu**: *eros **itzazu*** = "cómpralos".
 
 ## El imperativo negativo
 

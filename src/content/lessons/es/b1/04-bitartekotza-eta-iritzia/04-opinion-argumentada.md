@@ -41,13 +41,13 @@ exercises:
     explanation: '*Batere* refuerza la negación: "nada en absoluto". *Ez nago batere ados* = no estoy nada de acuerdo.'
   - id: ex-b1-bi-04-fb1
     type: fill-in-blank
-    prompt: '"Estoy a favor de" → ___ nago.'
+    prompt: '"Estoy a favor" → ___ nago.'
     answers: [Alde]
     explanation: '*Alde nago* = "estoy a favor". *Kontra nago* = "estoy en contra".'
   - id: ex-b1-bi-04-fb2
     type: fill-in-blank
     prompt: 'Completa: "Por un lado..., por otro..." → Alde batetik..., ___...'
-    answers: [bestetik, bestalde, beste alde batetik, beste aldetik, bertzalde, bertzetik]
+    answers: [bestetik, bestalde, beste alde batetik, beste aldetik, bertzalde, bertzetik, bestaldetik, eta bestetik]
     explanation: '*Alde batetik..., bestetik...* es estructura clásica de argumentación equilibrada. También vale *bestalde*.'
   - id: ex-b1-bi-04-fc
     type: flashcards
@@ -69,7 +69,7 @@ exercises:
       - { eu: laburbilduz, es: en resumen }
 ---
 
-En la prueba escrita y oral del B1, una de las tareas estrella es la **opinión argumentada**: presentas una postura, das razones, contemplas otros puntos de vista y concluyes. Esta lección te da el esqueleto para hacerlo bien en cualquier tema.
+En B1 aprendes a dar una **opinión argumentada**: presentas una postura, das razones, contemplas otros puntos de vista y concluyes. Esta lección te da el esqueleto para hacerlo bien en cualquier tema.
 
 ## Posicionarse: a favor / en contra / matizado
 
@@ -85,7 +85,7 @@ En la prueba escrita y oral del B1, una de las tareas estrella es la **opinión 
 
 ## Estructura "5 párrafos" para opinión escrita
 
-Esta plantilla funciona en cualquier examen:
+Esta plantilla sirve para un texto de opinión largo; si te piden 100 o 140 palabras, junta los argumentos en un párrafo:
 
 1. **Introducción** (2-3 frases): contexto + tu postura.
 2. **Argumento 1**: a favor de tu postura, con un ejemplo.
@@ -104,8 +104,8 @@ Esta plantilla funciona en cualquier examen:
 ### Para tu postura
 
 - *Nire ustez, [POSTURA].*
-- *Niretzat argi dago [POSTURA].*
-- *Pertsonalki, [POSTURA] iruditzen zait egokia.*
+- *Niretzat argi dago [POSTURA]-(e)la.*
+- *Niri neuri, [POSTURA] iruditzen zait egokia.*
 
 ### Para introducir argumentos
 
@@ -118,10 +118,10 @@ Esta plantilla funciona en cualquier examen:
 
 ### Para contrargumentar
 
-- *Egia da [KONTRARGUDIOA], baina ...*
-- *Batzuek esaten dute [X], hala ere, …*
+- *Egia da [KONTRAKO ARGUDIOA]-(e)la, baina ...*
+- *Batzuek esaten dute [X]-(e)la; hala ere, …*
 - *Bestalde, ezin dugu ahaztu …*
-- *Aitortu behar dugu [Y], baina horrek ez du esan nahi …*
+- *Aitortu behar dugu [Y]-(e)la, baina horrek ez du esan nahi …*
 
 ### Para concluir
 
@@ -167,7 +167,7 @@ Los ejemplos son **oro** en una opinión B1. Usa:
 
 A veces hay que refutar sin chocar. Ahí es donde brillan los matizadores:
 
-- *Egia da [X], baina ...*
+- *Egia da [X]-(e)la, baina ...*
 - *Ulertzen dut zergatik dioten hori, hala ere ...*
 - *Errespetu osoz, ez nago erabat ados ...*
 - *Akaso ez da egokiena ...*

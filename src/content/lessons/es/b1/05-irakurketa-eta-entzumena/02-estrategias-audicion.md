@@ -18,7 +18,7 @@ exercises:
       - "Memorizar palabra por palabra"
       - "Escoger la opción correcta entre varias"
     answer: 2
-    explanation: 'No tienes que memorizar literalmente: tomar notas, identificar actitud y elegir entre opciones sí son destrezas evaluadas.'
+    explanation: 'No tienes que memorizar literalmente: tomar notas te ayuda, y sí te pueden pedir que identifiques la actitud o que elijas entre opciones.'
   - id: ex-b1-ul-02-mc2
     type: multiple-choice
     prompt: '¿Cuál es la mejor estrategia ANTES de la primera audición?'
@@ -41,14 +41,14 @@ exercises:
     explanation: 'Igual que en lectura: en audio no te puedes parar. Sigue. La idea principal suele ser comprensible aunque pierdas alguna palabra suelta.'
   - id: ex-b1-ul-02-fb1
     type: fill-in-blank
-    prompt: '"El tono del hablante" → Hizlariaren ___.'
-    answers: [tonua, doinua, ahots-tonua, ahots tonua, intonazioa]
+    prompt: '"El tono del orador" → Hizlariaren ___.'
+    answers: [tonua, doinua, ahots-tonua, ahots tonua, intonazioa, ahotsaren tonua]
     explanation: '*Tonua* o *doinua* (tono / entonación) son piezas léxicas habituales en preguntas de actitud.'
   - id: ex-b1-ul-02-fc
     type: flashcards
     cards:
       - { eu: entzumena, es: comprensión oral }
-      - { eu: hizlaria, es: hablante }
+      - { eu: hizlaria, es: orador / quien da la charla }
       - { eu: elkarrizketa, es: conversación }
       - { eu: irratsaioa, es: programa de radio }
       - { eu: albistegia, es: noticiario }
@@ -63,23 +63,23 @@ exercises:
       - { eu: argi entzun, es: oír claramente }
 ---
 
-La **entzumena** (comprensión oral) es la prueba que más estresa al candidato medio. La buena noticia: con técnica y dos audiciones bien aprovechadas se gestiona mejor de lo que parece. Esta lección te da el método.
+La **entzumena** (comprensión oral) es la prueba que más estresa al candidato medio. La buena noticia: con técnica y cada escucha bien aprovechada se gestiona mejor de lo que parece. Esta lección te da el método.
 
 ## La estructura típica de la prueba
 
-En la mayoría de exámenes B1 (HABE, EOI, IVAP):
+En el B1 de HABE (si te presentas a otro, mira su convocatoria):
 
-- **2 audios**, normalmente uno más corto y otro más largo.
-- **2 audiciones** por cada audio (a veces 1 o 3, lee las instrucciones).
+- **Un audio largo o varios breves**. La prueba entera dura unos 25 minutos.
+- **1 o 2 audiciones** por cada audio: lee las instrucciones.
 - Tipos de tarea:
   - elegir entre opciones,
   - completar huecos,
-  - V/F con justificación,
+  - verdadero o falso,
   - relacionar afirmaciones con hablantes (en diálogos).
 
 ## Las tres fases del audio
 
-### 1. Antes de escuchar (60-90 segundos)
+### 1. Antes de escuchar (el tiempo que te den para leer las preguntas)
 
 Es el momento más decisivo. **No esperes**. Haz esto:
 
@@ -88,7 +88,7 @@ Es el momento más decisivo. **No esperes**. Haz esto:
 3. Predice mentalmente **de qué tratará** el audio.
 4. Anticipa qué tipo de información buscas en cada pregunta (fecha, opinión, número…).
 
-> **Truco crítico**: si la pregunta dice "¿Por qué Garazi cambió de trabajo?", busca en el audio frases como *"…lana aldatu nuelako", "…zergatik utzi nuen", "…erabakia hartu nuen…"*. Te diriges al fragmento esperando esa estructura.
+> **Truco crítico**: si la pregunta dice "¿Por qué Garazi cambió de trabajo?", busca en el audio frases como *"…ordutegi hobea nahi nuelako", "…zergatik utzi nuen", "…erabakia hartu nuen…"*. Te diriges al fragmento esperando esa estructura.
 
 ### 2. Durante la primera audición
 
@@ -99,7 +99,7 @@ Es el momento más decisivo. **No esperes**. Haz esto:
 
 > Las notas no son literales. Son palabras sueltas: "Bilbo / aut. / 2024 / lan berri".
 
-### 3. Durante la segunda audición
+### 3. Durante la segunda audición, si la hay
 
 - Foco en las **preguntas que aún no tienes resueltas**.
 - Comprueba las que tenías marcadas en lápiz: confirmas o cambias.
@@ -181,7 +181,7 @@ En el euskera oficial del audio te puedes encontrar:
 
 ## Errores frecuentes
 
-1. **No leer las preguntas antes**. Pierdes el 50% de la prueba.
+1. **No leer las preguntas antes**. En HABE te dan un tiempo para eso: aprovéchalo.
 2. **Tomar notas largas** durante el audio. Te pierdes la siguiente frase.
 3. **Apostar por la primera opción que suena**. Confirma siempre con el contexto.
 4. **Bloquearse con una palabra**. Suelta y sigue.
@@ -201,4 +201,4 @@ En el euskera oficial del audio te puedes encontrar:
 | **gaitasuna** | capacidad |
 | **erantzukizuna** | responsabilidad |
 
-Memoriza estos diez. Aparecen en cualquier audio del B1.
+Memoriza estos diez: sirven para muchos temas.

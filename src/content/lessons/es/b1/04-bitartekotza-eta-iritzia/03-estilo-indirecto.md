@@ -106,7 +106,7 @@ Cuando pasas de estilo directo a indirecto, **cambian** estos cuatro elementos:
 
 - *Eskatu zigun **goiz iristeko**.* — Nos pidió que llegáramos pronto.
 - *Gomendatu zidan **liburu hau irakurtzeko**.* — Me recomendó leer este libro.
-- *Aginduko zion **lasai egoteko**.* — Le mandaría que estuviera tranquilo.
+- *Agindu zion **lasai egoteko**.* — Le mandó que estuviera tranquilo.
 
 ## Concordancia de tiempos
 

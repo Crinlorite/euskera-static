@@ -34,12 +34,12 @@ exercises:
   - id: ex-b1-bi-05-fb1
     type: fill-in-blank
     prompt: '"Aquí no se permite fumar" → Hemen ezin da ___ (fumar).'
-    answers: [erre, pipatu, tabakorik erre]
+    answers: [erre, pipatu, tabakorik erre, tabakoa erre]
     explanation: '*Ezin da erre* = "no se puede fumar". *Erre* es el infinitivo/participio de fumar.'
   - id: ex-b1-bi-05-fb2
     type: fill-in-blank
     prompt: '"La puerta está abierta" → Atea ___ dago.'
-    answers: [irekita, irekirik, irekia, zabalik, zabalduta, zabaldurik, zabaldua]
+    answers: [irekita, irekirik, irekia, zabalik, zabalduta, zabaldurik, zabaldua, zabal]
     explanation: '*Irekita dago* = "está abierta". Resultativo con -ta. También valen *irekirik*, *irekia* y *zabalik*.'
   - id: ex-b1-bi-05-fc
     type: flashcards
@@ -86,12 +86,16 @@ Es la más usada y la más útil en B1. Equivale al "se + verbo" castellano.
 
 > verbo + -**tzen / -ten** + **zen / ziren**
 
-- *Lehen, jende gehiagok hitz egiten zuen euskaraz.* (más natural NOR-NORK pasado)
+- *Lehen, jende gehiagok hitz egiten zuen euskaraz.* — Antes hablaba euskera más gente. (No es impersonal: dice quién.)
 - *Lehen, euskara askoz gehiago erabiltzen zen.* — Antes se usaba mucho más el euskera.
+
+Si pasó una vez y está terminado, participio + **zen / ziren**:
+
+- *Erabakia hartu zen.* — Se tomó la decisión.
 
 ## Pasiva clásica: -a izan + auxiliar
 
-> partizipioa + -**a** + **izan** + auxiliar
+> partizipioa + -**a** (plural, -**ak**) + **izan** + auxiliar: *eraikia izan zen*, *eraikiak izan ziren*
 
 Es pasiva "fuerte" — más típica de textos escritos, periodismo, textos institucionales.
 
@@ -103,7 +107,7 @@ Es pasiva "fuerte" — más típica de textos escritos, periodismo, textos insti
 
 ## Resultativo con -ta
 
-> partizipioa + -**ta** (-**da** tras *-n*: *egin → eginda*) + **egon**
+> partizipioa + -**ta** (-**da** tras *-n* o *-l*: *egin → eginda*, *hil → hilda*) + **egon**
 
 Expresa **el estado resultante** de una acción. No la acción en sí, sino el "resultado" que queda.
 
@@ -121,7 +125,7 @@ Algunas zonas usan -**(r)ik** en lugar de -ta. Es perfectamente correcto:
 - *Atea itxi**rik** dago.*
 - *Itzali**rik** zegoen telebista.*
 
-> En B1 estándar puedes usar cualquiera; -**ta** es la más común en Hegoalde y -**(r)ik** es propia de Iparralde y mantiene presencia clara en escrito y poesía. La mayoría de manuales prefieren -**ta**.
+> Con *egon* valen las tres: *itxi**ta** dago*, *itxi**rik** dago* e *itxi**a** dago*. La forma en -**ta** viene del oeste; en el centro y en casi todo el este se dice *itxia*.
 
 ## Comparación entre las tres
 

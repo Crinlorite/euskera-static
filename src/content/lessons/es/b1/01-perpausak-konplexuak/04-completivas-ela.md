@@ -28,7 +28,7 @@ exercises:
       - "Porque el sujeto es plural"
       - "Porque el tiempo es futuro"
     answer: 1
-    explanation: 'Cuando la oración principal es **negativa** se prefiere -(e)**nik** en lugar de -(e)**la**. *Ez dut uste etorriko de**nik*** = no creo que venga.'
+    explanation: 'Cuando se **niega** un verbo de opinión como *uste izan*, se usa -(e)**nik** en lugar de -(e)**la**. *Ez dut uste etorriko de**nik*** = no creo que venga.'
   - id: ex-b1-pk-04-mc3
     type: multiple-choice
     prompt: 'Transforma: "Ainara: «Asko gustatzen zait»." en estilo indirecto.'
@@ -38,7 +38,7 @@ exercises:
       - "Ainarak esan zuen asko gustatzen zaiok"
       - "Ainarak esan zuen asko gustatu zaiola"
     answer: 0
-    explanation: 'Con *esan zuen* (pasado), la completiva pasa también al pasado: *gustatzen zait* → *gustatzen zitzaion* + -**la** → *gustatzen zitzaio**la***.'
+    explanation: 'Con *esan zuen* (pasado), la completiva pasa también al pasado, y «me gusta» se vuelve «le gustaba»: *gustatzen zait* → *gustatzen zitzaion* + -**la** → *gustatzen zitzaio**la***.'
   - id: ex-b1-pk-04-fb1
     type: fill-in-blank
     prompt: 'Completa: "Pienso que tienes razón" → Uste dut arrazoia ___.'
@@ -48,12 +48,12 @@ exercises:
     type: fill-in-blank
     prompt: 'No creo que llueva mañana → Ez dut uste bihar euria egingo ___.'
     answers: [duenik]
-    explanation: 'Principal negativa → -**nik**. *Egingo du* + -**enik** → *egingo du**enik***.'
+    explanation: 'Opinión negada (*ez dut uste*) → -**nik**. *Egingo du* + -**enik** → *egingo du**enik***.'
   - id: ex-b1-pk-04-fc
     type: flashcards
     cards:
-      - { eu: -(e)la, es: que (completiva afirmativa) }
-      - { eu: -(e)nik, es: que (tras principal negativa) }
+      - { eu: -(e)la, es: que (creo que / dice que…) }
+      - { eu: -(e)nik, es: que (tras negar una opinión) }
       - { eu: uste dut, es: creo / pienso }
       - { eu: ez dut uste, es: no creo }
       - { eu: badakit, es: ya sé / sé }
@@ -66,7 +66,7 @@ exercises:
       - { eu: ea -(e)n, es: si (interrogativa indirecta) }
 ---
 
-Las **oraciones completivas** son las que funcionan como objeto de un verbo de pensamiento, comunicación o percepción: *creo que…, dice que…, sé que…*. En euskera tienes dos sufijos para construirlas: **-(e)la** (afirmativas) y **-(e)nik** (tras una principal negativa).
+Las **oraciones completivas** son las que funcionan como objeto de un verbo de pensamiento, comunicación o percepción: *creo que…, dice que…, sé que…*. En euskera tienes dos sufijos para construirlas: **-(e)la** (la general) y **-(e)nik** (al negar una opinión, como en *ez dut uste*).
 
 ## El sufijo -(e)la
 
@@ -99,11 +99,11 @@ Pega -(e)la al verbo auxiliar (o sintético): *da* + -**la** → *dela*; *dut* +
 Cuando se niega un verbo de opinión (*ez dut uste*, *ez dirudi*), lo habitual es **-(e)nik**. Con *ez da egia* se usa **-(e)la**:
 
 - *Ez dut uste **etorriko denik**.* — No creo **que venga**.
-- *Ez da egia **denik** frogatu.* — No se ha demostrado que sea verdad.
+- *Ez da frogatu egia **denik**.* — No se ha demostrado que sea verdad.
 - *Ez du esan **gustatzen zaionik**.* — No ha dicho que le guste.
 - *Ez dirudi hori **horrela denik**.* — No parece que sea así.
 
-> En el habla rápida, mucha gente usa -**(e)la** también con principales negativas. Es comprensible, pero en B1 conviene saber producir -**(e)nik** para textos cuidados.
+> Con verbos como *esan*, *entzun* o *jakin* en negativo valen las dos, con un matiz: *ez du esan etorriko **dela*** (no ha dicho que vendrá) y *ez du esan etorriko **denik*** (no ha dicho si vendrá o no).
 
 ## Verbos que rigen completiva
 
@@ -128,7 +128,7 @@ Para "si…" en estilo indirecto:
 - *Galdetu dit **ea etorriko naizen**.* — Me ha preguntado **si vendré**.
 - *Ez dakit **etorriko den ala ez**.* — No sé **si vendrá o no**.
 
-> Dos opciones:
+> Basta con verbo + -(e)n (*galdetu dit etorriko naizen*). Para reforzarlo, dos opciones:
 > - **ea** + verbo + -(e)n
 > - verbo + -(e)n **ala ez**
 
@@ -142,7 +142,7 @@ Imagina que Olatz te dice "Bihar etorriko naiz". Para reportarlo:
 | *Ez dut denborarik.* | *Olatzek esan zuen ez zuela denborarik.* |
 | *Asko gustatu zait.* | *Olatzek esan zuen asko gustatu zitzaiola.* |
 
-> Cuando el verbo principal está en pasado (*esan zuen*), el reportado **se mueve también al pasado**: *naiz → nintzen*, *dut → nuen*. Esto es la **concordancia de tiempos**, igual que en castellano.
+> Cuando el verbo principal está en pasado (*esan zuen*), el reportado **se mueve también al pasado**, y la persona cambia: *etorriko naiz → etorriko zela*, *ez dut → ez zuela*. Esto es la **concordancia de tiempos**, igual que en castellano. Si lo dicho aún está por ocurrir, también vale el presente: *etorriko dela esan zuen*.
 
 ## Marcadores de probabilidad
 

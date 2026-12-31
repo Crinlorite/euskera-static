@@ -24,7 +24,7 @@ exercises:
     prompt: '¿Cómo se forma el condicional real "si tienes tiempo"?'
     options: [denbora baduzu, denbora dut bada, denbora baduzula, denbora ba-zenuke]
     answer: 0
-    explanation: '*Ba-* + auxiliar conjugado: *baduzu* = "si tienes". Va siempre soldado al verbo.'
+    explanation: '*Ba-* + verbo conjugado: *baduzu* = "si tienes". Va siempre soldado al verbo.'
   - id: ex-b1-ir-04-mc3
     type: multiple-choice
     prompt: '"Asko ikasten baduzu, gainditu egingo duzu". El verbo "ikasten" indica…'
@@ -43,7 +43,7 @@ exercises:
   - id: ex-b1-ir-04-fb2
     type: fill-in-blank
     prompt: '"Si tengo dinero, lo compraré" → Dirua ___, erosiko dut.'
-    answers: [badut, badaukat, baldin badut, baldin badaukat, izanez gero, edukiz gero]
+    answers: [badut, badaukat, baldin badut, baldin badaukat, izanez gero, edukiz gero, izaten badut, edukitzen badut]
     explanation: '*Ba-* + *dut* (tengo) = *badut* (si tengo). Sin guion intermedio. También vale *badaukat*.'
   - id: ex-b1-ir-04-fc
     type: flashcards
@@ -62,7 +62,7 @@ exercises:
       - { eu: aukerarik izanez gero, es: si hay oportunidad }
 ---
 
-El **condicional real** (baldintza erreala) expresa una condición que se considera **posible**: "si llueve…, si vienes…, si tengo tiempo…". En euskera se construye con el prefijo **ba-** soldado al verbo auxiliar.
+El **condicional real** (baldintza erreala) expresa una condición que se considera **posible**: "si llueve…, si vienes…, si tengo tiempo…". En euskera se construye con el prefijo **ba-** soldado al verbo conjugado.
 
 ## La fórmula
 
@@ -70,7 +70,7 @@ El **condicional real** (baldintza erreala) expresa una condición que se consid
 
 | Subordinada (condición) | Principal (consecuencia) |
 |---|---|
-| **ba-** + auxiliar | -**ko** + auxiliar (futuro) o **agintera** (mandato) |
+| **ba-** + verbo conjugado | -**ko** + auxiliar (futuro) o **agintera** (mandato) |
 
 ### Ejemplos
 
@@ -80,7 +80,7 @@ El **condicional real** (baldintza erreala) expresa una condición que se consid
 
 ## Cómo soldar ba-
 
-`Ba-` se pega directamente al auxiliar **sin guion**:
+`Ba-` se pega directamente a la forma conjugada, **sin guion**:
 
 | Verbo | + ba- |
 |---|---|
@@ -92,7 +92,7 @@ El **condicional real** (baldintza erreala) expresa una condición que se consid
 | dator | badator |
 
 > *Ba- + d*  → la *d* se mantiene: *bada, badago, badaki*.
-> *Ba- + n* (auxiliares en -n iniciales): *naiz → banaiz, nago → banago, nuen → banuen*.
+> *Ba- + n* (formas que empiezan por n-): *naiz → banaiz, nago → banago, nuen → banuen*.
 
 ## Aspecto en la condicional
 
@@ -102,7 +102,7 @@ En la condicional real, el participio y la forma en -tzen/-ten no oponen "una ve
 |---|---|
 | **Etorri bada**, deituko diot. | Si ha venido (ya), le llamaré. |
 | **Etortzen bada**, deituko diot. | Si viene (hoy, mañana o cuando sea), le llamaré. |
-| **Etorriko bada**, deituko diot. | Si va a venir, le llamaré. |
+| **Etorriko bada**, deitu beharko diot. | Para que venga, tendré que llamarle (la otra parte lleva *behar*). |
 
 ## Mandatos en la principal
 
@@ -117,7 +117,7 @@ La principal puede ser una orden o sugerencia:
 Para la condición negativa o alternativa:
 
 - *Bestela* (de lo contrario) — abre la frase principal alternativa.
-   > *Eros ezazu sarrera lehenbailehen; **bestela**, agortuko dira.*
+   > *Eros itzazu sarrerak lehenbailehen; **bestela**, agortuko dira.*
 - Participio + *ezean* (si no…) — más cuidado, escrito. No va nunca solo: va detrás de un participio o de una palabra con *-ik* (*hoberik ezean*, a falta de algo mejor).
    > *Garaiz **iritsi ezean**, ez sartu.* — Si no llegas a tiempo, no entres.
 - *Ez ba-* — "si no…":
@@ -125,7 +125,7 @@ Para la condición negativa o alternativa:
 
 ## Locuciones útiles
 
-Para introducir condiciones suavizadas o formuladas con verbo nominal:
+Para introducir condiciones suavizadas:
 
 | Locución | Sentido |
 |---|---|
@@ -133,7 +133,7 @@ Para introducir condiciones suavizadas o formuladas con verbo nominal:
 | **behar izanez gero** | si hace falta |
 | **aukerarik izanez gero** | si hay oportunidad |
 | **gauzak ondo bidean** | si todo va bien |
-| **agian** + futuro | quizá + futuro |
+| **agian** | quizá (con cualquier tiempo) |
 
 > *Nahi izanez gero, lagunduko dizut.* — Si lo deseas, te ayudaré.
 > *Behar izanez gero, deitu lasai.* — Si hace falta, llama tranquilo.

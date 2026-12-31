@@ -34,20 +34,20 @@ exercises:
   - id: ex-b1-ir-03-fb1
     type: fill-in-blank
     prompt: 'Se me olvidó el paraguas → Aterkia ahaztu ___.'
-    answers: [zitzaidan, nuen]
-    explanation: '*Ahaztu* admite dos construcciones: NOR-NORI (*ahaztu zitzaidan*, "se me olvidó") y NOR-NORK (*ahaztu nuen*, "olvidé"). La más habitual aquí es la primera: *aterkia* (NOR sing.) + a mí (NORI 1ª) = *zitzaidan*.'
+    answers: [zitzaidan, nuen, egin zitzaidan, egin nuen]
+    explanation: '*Ahaztu* admite dos construcciones: NOR-NORI (*ahaztu zitzaidan*, "se me olvidó") y NOR-NORK (*ahaztu nuen*, "olvidé"). En la primera, *aterkia* (NOR sing.) + a mí (NORI 1ª) = *zitzaidan*.'
   - id: ex-b1-ir-03-fc
     type: flashcards
     cards:
-      - { eu: zitzaidan, es: 'me (singular, pasado)' }
-      - { eu: zitzaizun, es: 'te (singular, pasado)' }
-      - { eu: zitzaion, es: 'le (singular, pasado)' }
-      - { eu: zitzaigun, es: 'nos (singular, pasado)' }
-      - { eu: zitzaizuen, es: 'os (singular, pasado)' }
-      - { eu: zitzaien, es: 'les (singular, pasado)' }
-      - { eu: zitzaizkidan, es: me (plural) }
-      - { eu: zitzaizkion, es: le (plural) }
-      - { eu: zitzaizkien, es: les (plural) }
+      - { eu: zitzaidan, es: 'me (una cosa, pasado)' }
+      - { eu: zitzaizun, es: 'te (una cosa, pasado)' }
+      - { eu: zitzaion, es: 'le (una cosa, pasado)' }
+      - { eu: zitzaigun, es: 'nos (una cosa, pasado)' }
+      - { eu: zitzaizuen, es: 'os (una cosa, pasado)' }
+      - { eu: zitzaien, es: 'les (una cosa, pasado)' }
+      - { eu: zitzaizkidan, es: 'me (varias cosas, pasado)' }
+      - { eu: zitzaizkion, es: 'le (varias cosas, pasado)' }
+      - { eu: zitzaizkien, es: 'les (varias cosas, pasado)' }
       - { eu: gustatu zitzaidan, es: me gustó }
       - { eu: ahaztu zitzaidan, es: se me olvidó }
       - { eu: gertatu zitzaion, es: le ocurrió }
@@ -105,13 +105,13 @@ En NOR-NORI **el sujeto gramatical (NOR) es lo que gusta, se olvida o se cae**: 
 
 > Comparado con castellano: "**los libros** me gustaron" — el sujeto en castellano también es "los libros". Misma lógica.
 
-## Pasado puntual vs habitual con NORI
+## Pasado terminado vs habitual con NORI
 
 Igual que NOR y NOR-NORK, la oposición burutua / ez-burutua se mantiene:
 
 | Forma | Aspecto |
 |---|---|
-| *gustatu zitzaidan* | me gustó (puntual) |
+| *gustatu zitzaidan* | me gustó (terminado) |
 | *gustatzen zitzaidan* | me gustaba (habitual) |
 | *gertatu zitzaion* | le ocurrió |
 | *gertatzen zitzaion* | le ocurría |
@@ -121,18 +121,18 @@ Igual que NOR y NOR-NORK, la oposición burutua / ez-burutua se mantiene:
 
 ## Ahaztu: ¿NORI o NORK?
 
-`Ahaztu` ("olvidar") tiene dos construcciones:
+Cuando te dejas algo, `ahaztu` ("olvidar") tiene dos construcciones:
 
 1. **NOR-NORI** (algo se me olvida): *Aterkia ahaztu **zitzaidan**.* (= se me olvidó)
 2. **NOR-NORK** (yo olvido algo): *Aterkia ahaztu **nuen**.* (= olvidé)
 
-La primera es más natural en euskera: la "culpa" no recae explícitamente en la persona; el objeto "se le olvida".
+Las dos son correctas y corrientes, y las dos valen para un despiste.
 
 ## Frases típicas de B1
 
 > *Garaziri ez zitzaion gustatu pelikula, baina niri asko gustatu zitzaidan.* — A Garazi no le gustó la película, pero a mí me gustó mucho.
 
-> *Atzo Landerri pasaportea ahaztu zitzaion etxean.* — Ayer Lander se olvidó del pasaporte en casa.
+> *Atzo Landerri pasaportea ahaztu zitzaion etxean.* — Ayer Lander se dejó el pasaporte en casa.
 
 > *Ainarari ideia ona iruditu zitzaion.* — A Ainara le pareció buena idea.
 

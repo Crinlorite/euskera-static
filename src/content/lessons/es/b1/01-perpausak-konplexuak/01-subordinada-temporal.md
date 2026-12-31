@@ -53,7 +53,7 @@ exercises:
       - { eu: orduko, es: para cuando / nada más }
       - { eu: aurretik, es: antes de }
       - { eu: bezain laster, es: en cuanto / tan pronto como }
-      - { eu: noiz eta, es: cuándo precisamente }
+      - { eu: noiz eta, es: cuando (con el verbo en -(e)n o con bait-) }
       - { eu: aldi berean, es: al mismo tiempo }
 ---
 
@@ -61,7 +61,7 @@ Una de las grandes diferencias entre el A2 y el B1 es la capacidad de **encadena
 
 ## El sufijo estrella: -(e)nean
 
-Es la forma más usada de "cuando" con un verbo conjugado. Se pega al verbo auxiliar:
+Es la forma más usada de "cuando" con un verbo conjugado. Se pega al verbo conjugado:
 
 | Frase principal | Subordinada con -(e)nean |
 |---|---|
@@ -93,7 +93,7 @@ Para "antes de + infinitivo", tienes dos opciones equivalentes:
 - *Bazkaldu **ondoren**, kafe bat hartuko dugu.*
 - *Pelikula amaitu **eta gero**, taberna batera joango gara.*
 
-`Eta gero` es más coloquial; `ondoren` es algo más cuidado y aparece mucho en textos escritos.
+Las dos significan lo mismo y las dos son correctas, también por escrito.
 
 ## Simultaneidad: bitartean / aldi berean
 
@@ -105,7 +105,7 @@ Para "antes de + infinitivo", tienes dos opciones equivalentes:
 ## Inmediatez: bezain laster, orduko
 
 - *Iritsi **bezain laster**, deituko dizut.* — Te llamaré en cuanto llegue.
-- *Etxera heldu **orduko**, neka-neka eginda nago.* — Nada más llegar a casa, estoy agotado.
+- *Etxera heldu **orduko**, neka-neka eginda nago.* — Para cuando llego a casa, ya estoy agotado.
 
 ## Origen temporal: -(e)netik
 
@@ -116,7 +116,7 @@ Para "antes de + infinitivo", tienes dos opciones equivalentes:
 
 ## Truco para el examen
 
-En los exámenes B1 (HABE / EOI) suelen pedirte **transformar dos frases simples en una compleja**. La estrategia:
+Para preparar el B1, practica **transformar dos frases simples en una compleja**. La estrategia:
 
 1. Identifica el verbo principal y el verbo subordinado.
 2. Decide la relación temporal: anterior, simultáneo o posterior.

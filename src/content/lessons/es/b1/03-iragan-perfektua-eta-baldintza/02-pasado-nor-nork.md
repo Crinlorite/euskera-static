@@ -34,7 +34,7 @@ exercises:
       - "El primero es un hecho completo (lo traje), el segundo no (lo traía)"
       - "El primero es transitivo, el segundo intransitivo"
     answer: 2
-    explanation: 'Partizipioa + auxiliar = puntual; -tzen/-ten + auxiliar = habitual. *Ekarri nuen* (lo traje, una vez) vs *ekartzen nuen* (lo traía, habitualmente).'
+    explanation: 'Partizipioa + auxiliar = hecho terminado; -tzen/-ten + auxiliar = habitual o sin terminar. *Ekarri nuen* (lo traje, y ya está) vs *ekartzen nuen* (lo traía, habitualmente).'
   - id: ex-b1-ir-02-fb1
     type: fill-in-blank
     prompt: '"Tú compraste un libro" → Liburu bat erosi ___.'
@@ -112,7 +112,7 @@ Aquí entra una de las distinciones más importantes del B1:
 
 ### Comparación lado a lado
 
-| Burutua (puntual) | Ez-burutua (habitual / continuo) |
+| Burutua (terminado) | Ez-burutua (habitual / continuo) |
 |---|---|
 | *erosi nuen* (compré) | *erosten nuen* (compraba) |
 | *jan zuen* (comió) | *jaten zuen* (comía) |
@@ -121,7 +121,7 @@ Aquí entra una de las distinciones más importantes del B1:
 
 ### Ejemplos contrastados
 
-> *Atzo pelikula bat ikusi nuen* — Ayer vi una película (acción puntual).
+> *Atzo pelikula bat ikusi nuen* — Ayer vi una película (acción terminada).
 > *Lehen astero zinera joaten nintzen* — Antes iba al cine cada semana (hábito).
 
 > *Iaz Italian egon ginen* — El año pasado estuvimos en Italia.
@@ -129,7 +129,7 @@ Aquí entra una de las distinciones más importantes del B1:
 
 ## El pluscuamperfecto: participio + -a / -ta + pasado
 
-Para "**había + participio**", lo más natural es el participio resultativo:
+Para "**había + participio**" suele bastar el pasado simple. Si quieres destacar el resultado, usa el participio resultativo:
 
 > participio + **-a** + *zen / zuen* (*joana zen*, *prestatua zuen*) · participio + **-ta** + *zegoen / zeukan* (*joanda zegoen*, *prestatuta zeukan*)
 
@@ -139,7 +139,7 @@ Para "**había + participio**", lo más natural es el participio resultativo:
 
 > En la mayoría de contextos B1 se usa simplemente el pasado simple. El pluscuamperfecto aparece sobre todo en narraciones de cierta complejidad.
 >
-> Ojo: *ikusi izan dut* no es un pluscuamperfecto. Esa forma (*partizipioa + izan + auxiliar*) indica experiencia o costumbre: «lo he visto alguna vez», «solía decírmelo».
+> Ojo: *ikusi izan dut* no es un pluscuamperfecto. Esa forma (*partizipioa + izan + auxiliar*) indica experiencia o costumbre: «lo he visto alguna vez»; *askotan esan izan zidan*, «solía decírmelo».
 
 ## Verbos sintéticos en pasado
 
@@ -174,10 +174,10 @@ Algunos verbos transitivos también tienen formas sintéticas en pasado:
 Lee con atención los aspectos:
 - *bizi nintzen* (ez-burutua: vivía)
 - *joaten nintzen* (ez-burutua: iba)
-- *ezagutu nuen* (burutua: conocí, hito puntual)
-- *ibili gara* (presente: pasado reciente con consecuencia actual)
+- *ezagutu nuen* (burutua: conocí, hecho terminado)
+- *ibili gara* (auxiliar de presente: desde entonces hasta hoy)
 
-Esa coreografía aspectual es lo que un examinador busca en B1.
+Combinar bien estos tiempos es lo que hace que un relato se siga sin esfuerzo.
 
 ## Errores frecuentes
 

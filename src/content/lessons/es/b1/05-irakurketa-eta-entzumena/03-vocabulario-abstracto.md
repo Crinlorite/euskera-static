@@ -17,7 +17,7 @@ exercises:
     explanation: 'Forma: *erantzun* (responder) + -**kizun** (acción/contenido) + -**a** = "responsabilidad". El sufijo -kizun marca asunto/cuestión.'
   - id: ex-b1-ul-03-mc2
     type: multiple-choice
-    prompt: '¿Cómo formas "felicidad" desde "zorion" (felicitación, felicidad)?'
+    prompt: '¿Cómo formas "felicidad" desde "zorion" (felicidad, dicha)?'
     options: [zoriongarri, zoriontsu, zoriontasun, zorionez]
     answer: 2
     explanation: '*Zorion* + -**tasun** = *zoriontasun* (felicidad como cualidad). El sufijo -**tasun** crea sustantivos abstractos a partir de adjetivos o nombres.'
@@ -64,13 +64,13 @@ A partir del B1 el léxico abstracto explota: aparecen palabras como *erantzukiz
 
 ## Léxico abstracto B1 imprescindible
 
-Memoriza este bloque: cubre el 70% del vocabulario abstracto que aparece en exámenes.
+Memoriza este bloque: son palabras que te servirán para muchos temas.
 
 | Euskera | Castellano | Familia léxica |
 |---|---|---|
 | **gaitasuna** | capacidad | gai (apto) + tasun |
 | **erantzukizuna** | responsabilidad | erantzun + kizun |
-| **ondorioa** | consecuencia | ondoren + io |
+| **ondorioa** | consecuencia | ondorio |
 | **eragina** | influencia / impacto | eragin |
 | **helburua** | objetivo | hel- + buru |
 | **arriskua** | riesgo | arrisku |
@@ -121,7 +121,7 @@ Equivale al castellano "-dad / -idad / -tud".
 | ikertu | iker**keta** (investigación) |
 | garbitu | garbi**keta** (limpieza) |
 
-### -**kuntza** / -**pen** : acción más abstracta
+### -**kuntza**, -**pen**, -**duria**, -**tza** : acción o resultado
 
 | Verbo | Sufijo | Resultado |
 |---|---|---|
@@ -131,7 +131,7 @@ Equivale al castellano "-dad / -idad / -tud".
 | eraiki | -kuntza | erai**kuntza** (construcción) |
 | lagundu | -tza | lagun**tza** (ayuda) |
 
-### -**garri** : "digno de" o "que provoca"
+### -**garri** : "digno de", "que provoca" o "que se puede"
 
 Crea adjetivos.
 
@@ -155,9 +155,9 @@ Crea adjetivos.
 | lan (trabajo) | lan**tegi** (taller, fábrica) |
 | bildu (reunir) | bil**tegi** (almacén) |
 
-### -**le** / -**gile** : agente
+### -**le** / -**tzaile** : agente
 
-| Verbo | + -le |
+| Verbo | + -le / -tzaile |
 |---|---|
 | irakurri | irakur**le** (lector) |
 | idatzi | idaz**le** (escritor) |
@@ -173,7 +173,7 @@ Crea adjetivos.
 | diru | diru**dun** (rico, con dinero) |
 | baso | baso**dun** (con bosque) |
 | etxe | etxe**dun** (con casa, propietario) |
-| hizkuntza | hizkuntza**dun** (hablante de un idioma) |
+| errusiera (ruso) | errusiera**dun** (hablante de ruso) |
 
 > *Euskaldun* = "el que tiene euskera", la auto-denominación de los vascohablantes.
 
@@ -222,4 +222,4 @@ Cuando veas una palabra desconocida, descomponla mentalmente:
 >
 > *erantzunbide* → *erantzun* (responder) + -**bide** (camino, vía) = vía de respuesta → "manera de responder, de corresponder".
 
-Con 8 sufijos (-tasun, -keta, -kuntza, -pen, -garri, -tegi, -le, -dun) y unas 50 raíces básicas, lees el 70% del vocabulario abstracto sin diccionario.
+Con estos 8 sufijos (-tasun, -keta, -kuntza, -pen, -garri, -tegi, -le, -dun) y las raíces que ya conoces, podrás deducir muchas palabras nuevas sin diccionario.

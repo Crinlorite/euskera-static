@@ -34,16 +34,16 @@ exercises:
       - "Hace demasiado calor"
       - "Está caliente"
     answer: 2
-    explanation: 'El sufijo -**egi** marca exceso: "demasiado". *Bero* (calor) + -**egi** = *beroegi* (demasiado calor / demasiado caliente).'
+    explanation: 'El sufijo -**egi** marca exceso: "demasiado". *Bero* (caliente) + -**egi** = *beroegi* (demasiado calor / demasiado caliente).'
   - id: ex-b1-kn-02-fb1
     type: fill-in-blank
     prompt: 'Forma el superlativo de "polita": ___'
-    answers: [politena]
+    answers: [politena, politen]
     explanation: '*Polit* + -**en** + -**a** = *politena* (el/la más bonito/a).'
   - id: ex-b1-kn-02-fb2
     type: fill-in-blank
     prompt: '"Demasiado caro" → ___'
-    answers: [garestiegi, garestiegia, karioegi, karioegia, karuegi, sobera garestia, lar garestia]
+    answers: [garestiegi, garestiegia, karioegi, karioegia, karuegi, karuegia, sobera garestia, lar garestia]
     explanation: '*Garesti* + -**egi** = *garestiegi* (demasiado caro). Con artículo: *garestiegia*.'
   - id: ex-b1-kn-02-fc
     type: flashcards
@@ -83,13 +83,13 @@ Tras dominar "más que", toca completar el cuadro: **igualdad** (tan...como), **
 Para "como" en sentido de modo, no de cantidad:
 
 - *Esan **bezala**, hemen nago.* — Como dije, aquí estoy.
-- *Berak egiten **duen bezala**, egingo dut nik ere.* — Lo haré como lo hace ella.
+- *Berak egiten **duen bezala**, egingo dut nik ere.* — Yo también lo haré como lo hace ella.
 - *Aitak erakutsi **zidan moduan**, zerbait egiten ari naiz.* — Estoy haciendo algo del modo en que mi padre me enseñó.
 
 | Construcción | Uso |
 |---|---|
-| **bezala** | tras nombre o tras verbo conjugado + -en |
-| **-en moduan** | igual, más cuidado, frecuente en B1 |
+| **bezala** | tras nombre, tras verbo conjugado + -en o tras participio (*esan bezala*) |
+| **-en moduan** | lo mismo, tras verbo conjugado; con personas, *zure moduan* (como tú) |
 | **-en eran** | "a la manera de" |
 | **-en gisa** | "a modo de" |
 
@@ -103,7 +103,7 @@ Para "como" en sentido de modo, no de cantidad:
 
 ### Concretar el grupo
 
-Para decir "el más X **de Y**", el grupo de referencia se pone en genitivo o con **artean** (entre):
+Para decir "el más X **de Y**", el grupo de referencia lleva **-ko**, **-etan** (*guztietan altuena*, el más alto de todos) o **artean** (entre):
 
 - *Familia**ko** altuena.* — El más alto **de la familia**.
 - *Klase**ko** ikasle**rik** onena.* — El mejor alumno de la clase.
@@ -163,7 +163,8 @@ Para "demasiado/-a/-os/-as" + nombre, se usa **gehiegi** detrás del nombre:
 | Tipo | Marcador | Ejemplo |
 |---|---|---|
 | Superioridad | baino + -ago | *baino altuagoa* (más alto que) |
-| Inferioridad | baino + gutxiago | *baino diru gutxiago* (menos dinero que) |
+| Inferioridad (cantidad) | baino + nombre + gutxiago | *baino diru gutxiago* (menos dinero que) |
+| Inferioridad (cualidad) | ez … bezain | *ez da hura bezain altua* (es menos alto que aquel) |
 | Igualdad | bezain | *bezain altua* (tan alto como) |
 | Superlativo | -en + -a | *altuena* (el más alto) |
 | Exceso | -egi | *altuegi* (demasiado alto) |

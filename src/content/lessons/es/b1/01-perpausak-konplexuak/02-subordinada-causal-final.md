@@ -48,7 +48,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Completa: "No quiero salir porque hace frío" (con *-(e)lako*) → Ez dut atera nahi hotz egiten ___.'
     answers: [duelako]
-    explanation: '*Hotz egiten duelako* (porque hace frío). También es válido *hotz dagoelako*.'
+    explanation: '*Hotz egiten duelako* (porque hace frío). También se dice *hotz dagoelako*, sin *egiten*.'
   - id: ex-b1-pk-02-fc
     type: flashcards
     cards:
@@ -70,7 +70,7 @@ Tras dominar el "cuándo", el siguiente paso es el "**por qué**" y el "**para q
 
 ## Causa con -(e)lako
 
-> verbo auxiliar + -**(e)la** + -**ko** → -**elako**
+> verbo conjugado + -**(e)la** + -**ko** → -**(e)lako**
 
 Responde a *zergatik?* ("¿por qué?"). Se pega al verbo igual que -**enean**, pero con sentido causal.
 
@@ -103,7 +103,7 @@ Responde a *zertarako?* ("¿para qué?"). El verbo subordinado va en forma nomin
 | joan | joa**teko** |
 | etorri | etor**tzeko** |
 
-Para verbos en -**tu**: cae -**tu** y se añade -**tzeko**: *bukatu → bukatzeko*, *gainditu → gainditzeko*. Es -**teko** cuando la raíz acaba en sibilante (s, z, x, ts, tz, tx) o en -n, que se pierde: *ahaztu → ahazteko*, *ikasi → ikasteko*, *egin → egiteko*.
+Para verbos en -**tu**: cae -**tu** y se añade -**tzeko**: *bukatu → bukatzeko*, *gainditu → gainditzeko*. Es -**teko** cuando la raíz acaba en sibilante (s, z, x, ts, tz, tx): *ahaztu → ahazteko*, *ikasi → ikasteko*. Las que acaban en ts, tz, tx pierden además la *t*: *hautsi → hausteko*, *utzi → uzteko*. También es -**teko** cuando el participio acaba en -n, que se pierde: *egin → egiteko*.
 
 ## Finalidad con movimiento: -tzera
 
@@ -139,6 +139,6 @@ Para reforzar la causa, especialmente al inicio de la oración explicativa:
 
 ## Ejemplos de B1 (argumentación)
 
-> *Nire ustez, bizikletak askoz osasuntsuagoak dira **autoak baino**, eta **horregatik** auzoan errei berde gehiago jartzea proposatu nahi nuke. **Izan ere**, gero eta kutsadura gehiago dago, eta zerbait egin behar dugu **etorkizuna hobetzeko**.*
+> *Nire ustez, bizikletak askoz osasuntsuagoak dira **autoak baino**, eta **horregatik** auzoan bidegorri gehiago jartzea proposatu nahi nuke. **Izan ere**, gero eta kutsadura gehiago dago, eta zerbait egin behar dugu **etorkizuna hobetzeko**.*
 
 Fíjate cómo encadena: comparación → consecuencia (*horregatik*) → propuesta → causa (*izan ere*) → finalidad (*hobetzeko*). Ese es el músculo discursivo del B1.

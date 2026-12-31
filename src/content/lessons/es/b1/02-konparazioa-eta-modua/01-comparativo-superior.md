@@ -44,7 +44,7 @@ exercises:
   - id: ex-b1-kn-01-fc
     type: flashcards
     cards:
-      - { eu: -ago, es: -er / más (sufijo comparativo) }
+      - { eu: -ago, es: más (sufijo comparativo) }
       - { eu: baino, es: que (en comparaciones) }
       - { eu: askoz -ago, es: mucho más }
       - { eu: are -ago, es: aún más }
@@ -60,7 +60,7 @@ exercises:
       - { eu: beranduago, es: más tarde }
 ---
 
-El comparativo de superioridad en euskera se forma con un esquema fijo: el término con que comparas va **antes**, marcado por **baino**, y el adjetivo o adverbio lleva el sufijo **-ago**.
+El comparativo de superioridad en euskera se forma con un esquema muy regular: el término con que comparas va justo **antes** de **baino**, y el adjetivo o adverbio lleva el sufijo **-ago**.
 
 ## Estructura básica
 
@@ -140,7 +140,7 @@ Cuando comparas cantidades, usa **gehiago** (más) o **gutxiago** (menos), siemp
 
 A veces el contexto deja claro con qué se compara, y omites el complemento *baino*:
 
-- *Hobeto nago.* — Estoy mejor (que antes, que estaba).
+- *Hobeto nago.* — Estoy mejor (que antes).
 - *Gehiago hartuko dut.* — Cogeré más.
 - *Beranduago iritsiko da.* — Llegará más tarde.
 
@@ -148,6 +148,7 @@ A veces el contexto deja claro con qué se compara, y omites el complemento *bai
 
 1. **Orden**: el término de comparación va **delante** de *baino*, no detrás.
    > Correcto: *Bilbo **Gasteiz baino** handiagoa da.*
+   > También correcto, con todo el grupo al final: *Bilbo handiagoa da **Gasteiz baino**.*
    > Incorrecto: *Bilbo handiagoa da **baino Gasteiz**.*
 2. **Artículo -a**: el comparativo suele llevarla también: *altua → altuagoa*. Con *izan*, *altuago da* es igual de correcto.
 3. **Hobea / hobeto**: *hobea* es adjetivo (mejor); *hobeto* es adverbio (mejor, referido al modo: *hobeto nago*).

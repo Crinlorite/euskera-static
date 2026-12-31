@@ -24,7 +24,7 @@ exercises:
       - "Ayer estuvimos en Bilbao"
       - "Estábamos siempre en Bilbao"
     answer: 2
-    explanation: '*Egon ginen* = estuvimos. Pasado puntual NOR (intransitivo, sin objeto).'
+    explanation: '*Egon ginen* = estuvimos. Pasado NOR de algo ya terminado (intransitivo, sin objeto).'
   - id: ex-b1-ir-01-mc3
     type: multiple-choice
     prompt: 'Conjuga: "ellos vinieron" → ___'
@@ -58,7 +58,7 @@ exercises:
       - { eu: gertatu zen, es: ocurrió }
 ---
 
-El pasado NOR es la primera de las tres conjugaciones de pasado que tienes que dominar en B1: una para verbos intransitivos (esta), otra para transitivos NOR-NORK (*nuen*), y otra para verbos con dativo NOR-NORI (*zitzaidan*).
+El pasado NOR es la primera de las tres conjugaciones de pasado de esta unidad: una para verbos intransitivos (esta), otra para transitivos NOR-NORK (*nuen*), y otra para verbos con dativo NOR-NORI (*zitzaidan*).
 
 ## La conjugación
 
@@ -87,23 +87,23 @@ Con verbos **intransitivos** (los que en presente llevan *naiz, zara, da*):
 - *Egon ginen* — estuvimos.
 - *Geratu zen* — se quedó.
 
-## Pasado puntual vs habitual
+## Pasado terminado vs habitual
 
 El mismo verbo puede expresar dos cosas distintas según lleve **partizipioa** o **-tzen / -ten**:
 
 | Forma | Aspecto | Ejemplo |
 |---|---|---|
-| partizipioa + nintzen | puntual / completo | *Atzo joan nintzen* (ayer fui) |
+| partizipioa + nintzen | terminado, dure lo que dure | *Atzo joan nintzen* (ayer fui) |
 | -tzen / -ten + nintzen | habitual / continuo | *Egunero joaten nintzen* (iba todos los días) |
 
-> *Atzo Bilbora **joan zen**.* — Ayer fue a Bilbao. (puntual)
+> *Atzo Bilbora **joan zen**.* — Ayer fue a Bilbao. (terminado)
 > *Lehen Bilbora **joaten zen** astero.* — Antes iba a Bilbao todas las semanas. (habitual)
 
-Esta distinción es **clave** y aparece en todos los exámenes B1.
+Esta distinción es **clave**.
 
 ## Marcadores típicos
 
-| Pasado puntual | Pasado habitual |
+| Hecho terminado | Pasado habitual |
 |---|---|
 | atzo (ayer) | lehen (antes) |
 | joan den astean (la semana pasada) | garai hartan (en aquella época) |
@@ -127,11 +127,11 @@ Algunos verbos comunes tienen formas sintéticas también en pasado:
 | *dabil* (anda) | *zebilen* (andaba) |
 
 > *Lander Bilbon zegoen orduan.* — Lander estaba en Bilbao entonces.
-> *Mendira nindoan, baina euri zaparrada hasi zen.* — Iba al monte, pero empezó a llover.
+> *Mendira nindoan, baina euri zaparrada hasi zen.* — Iba al monte, pero empezó a caer un chaparrón.
 
 ## Negación
 
-Igual que en presente: **ez** delante del verbo.
+Igual que en presente: **ez** delante de la forma conjugada, y el participio pasa detrás (*joan nintzen* → *ez nintzen joan*).
 
 - *Ez nintzen joan.* — No fui.
 - *Lander ez zen etorri.* — Lander no vino.
@@ -142,7 +142,7 @@ Igual que en presente: **ez** delante del verbo.
 > *Iaz oporretan Galiziara joan nintzen lagun batzuekin. Bost egun egon ginen Coruñan; eguraldia ona zen, eta hondartzara askotan joaten ginen. Itzuli ginenean, denok pozik geunden.*
 
 Combina:
-- pasado puntual: *joan nintzen, egon ginen, itzuli ginen*
+- hechos terminados: *joan nintzen, egon ginen (bost egun), itzuli ginen*
 - pasado habitual: *joaten ginen* (íbamos a menudo)
 - descripción: *eguraldia ona zen* (el tiempo era bueno)
 

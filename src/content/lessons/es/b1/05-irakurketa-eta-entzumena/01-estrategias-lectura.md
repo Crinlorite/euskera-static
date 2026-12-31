@@ -77,7 +77,7 @@ La prueba de **irakurmena** del B1 evalúa varias subdestrezas: localizar inform
 
 ## Skimming: la primera lectura
 
-Antes de leer las preguntas, haz una pasada rápida (2-3 minutos):
+Antes de leer las preguntas, haz una pasada rápida (un par de minutos por texto):
 
 1. Lee el **título** y el **subtítulo**.
 2. Lee la **primera frase de cada párrafo**.
@@ -124,11 +124,11 @@ Muchas palabras del B1 derivan de raíces que ya conoces:
 |---|---|---|
 | -**tasun** | -dad (cualidad) | *zorion* + tasun = *zoriontasun* (felicidad) |
 | -**keta** | acción / proceso | *ikas* + keta = *ikasketa* (estudio) |
-| -**garri** | que provoca / digno de | *interes* + garri = *interesgarri* (interesante) |
+| -**garri** | que provoca / digno de / que se puede | *interes* + garri = *interesgarri* (interesante) |
 | -**tegi** | lugar | *liburu* + tegi = *liburutegi* (biblioteca) |
 | -**gile** / -**le** | agente | *idaz* + le = *idazle* (escritor) |
 
-> Si ves *ikergarri*, sin saber *iker*, puedes deducir: -**garri** = "digno de" → "investigable / digno de investigación".
+> Si ves *ikergarri* y te suena *ikertu* (investigar), puedes deducir: -**garri** = "digno de" → "investigable / digno de investigación".
 
 ## Detectar actitud e intención del autor
 
@@ -150,7 +150,7 @@ En B1 te suelen preguntar cosas como:
 ### Vocabulario para tipos de tono
 
 - **kritikoa** — crítico
-- **goraipatzailea** — elogioso
+- **gorazarrezkoa** — elogioso
 - **objektiboa** — objetivo
 - **subjektiboa** — subjetivo
 - **ironikoa** — irónico
@@ -194,12 +194,12 @@ Te preguntan algo que **no está dicho literalmente**. Tienes que deducirlo.
 
 ## Plan de tiempo recomendado
 
-Para una prueba de irakurmena de 60 minutos con dos textos:
+La prueba de irakurmena del B1 de HABE dura unos 35 minutos. Con dos textos, reparte así:
 
-- **5 min**: skimming de los dos textos.
+- **4 min**: skimming de los dos textos.
 - **3 min**: lectura de todas las preguntas.
-- **20 min**: texto 1 — scanning + responder.
-- **20 min**: texto 2 — scanning + responder.
-- **10 min**: revisión y dudas.
+- **12 min**: texto 1 — scanning + responder.
+- **12 min**: texto 2 — scanning + responder.
+- **4 min**: revisión y dudas.
 
 Repetir esto en simulacros es la mejor forma de afianzar el método.

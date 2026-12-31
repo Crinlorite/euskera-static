@@ -84,7 +84,7 @@ Es la concesiva más usada en lengua hablada y en exámenes.
 
 > verbo conjugado + -**(e)n** + **arren**
 
-Equivalente, pero con un matiz algo más formal o escrito.
+Equivalente a la anterior, y también muy usada.
 
 - *Berandu iritsi nintzen arren, sartzen utzi zidaten.* — Aunque llegué tarde, me dejaron entrar.
 - *Asko jakin arren, ez du erakutsi nahi.* — Aunque sabe mucho, no quiere mostrarlo.
@@ -93,9 +93,9 @@ Equivalente, pero con un matiz algo más formal o escrito.
 
 ### 3. Partizipioa + -ta ere / -(r)ik ere
 
-> partizipioa + -**ta ere** (o -**(r)ik ere**: *saiaturik ere*)
+> partizipioa + -**ta ere** (-**da ere** tras *n* o *l*: *eginda ere*), o -**(r)ik ere** (*saiaturik ere*)
 
-Más coloquial. Útil para frases cortas.
+Se usa muchísimo. Útil para frases cortas.
 
 - *Saiatuta ere, ez dut lortu.* — Aun esforzándome, no lo he conseguido.
 - *Etorrita ere, alferrik izango da.* — Aunque venga, será en vano.
@@ -107,10 +107,10 @@ Cuando no quieres meter una subordinada, puedes usar conectores que enlazan dos 
 | Conector | Posición | Significado |
 |---|---|---|
 | **baina** | inicio de la 2.ª frase | pero |
-| **hala ere** | inicio (preferido) o medio | aun así, sin embargo |
+| **hala ere** | inicio (preferido), medio o, pocas veces, final | aun así, sin embargo |
 | **hala eta guztiz ere** | inicio | a pesar de todo |
 | **dena den** | inicio | en cualquier caso |
-| **ordea** | tras la 1.ª palabra | sin embargo (más cuidado) |
+| **ordea** | dentro de la frase o al final | sin embargo (más cuidado) |
 | **aitzitik** | inicio | por el contrario |
 | **aldiz** | tras el primer elemento (preferido) o inicio | en cambio |
 | **bestalde** | inicio | por otra parte |
@@ -119,9 +119,9 @@ Cuando no quieres meter una subordinada, puedes usar conectores que enlazan dos 
 - *Ainarak ez du nahi. Lander, **aldiz**, prest dago.* — Ainara no quiere. Lander, en cambio, está dispuesto.
 - *Ez dirudi erraza. **Aitzitik**, oso konplexua iruditzen zait.* — No parece fácil. Al contrario, me parece muy complejo.
 
-## Atención: "ordea" va en segundo lugar
+## Atención: "ordea" no suele abrir la frase
 
-A diferencia del castellano, donde "sin embargo" abre la frase, **ordea** se coloca **tras la primera palabra o sintagma**:
+A diferencia del castellano, donde "sin embargo" abre la frase, **ordea** se coloca normalmente **tras la primera palabra o sintagma** (a veces, al final):
 
 - *Garazi, **ordea**, ez zen ados egon.* — Garazi, sin embargo, no estuvo de acuerdo.
 - *Liburua, **ordea**, oso interesgarria zen.* — El libro, sin embargo, era muy interesante.
@@ -155,4 +155,4 @@ Comparte estructura con la causal, pero con sentido opuesto:
 | Causa | -(e)**lako** | *euria egiten **duelako*** = porque llueve |
 | Concesión | -(e)**n arren** | *euria egiten **duen arren*** = aunque llueve |
 
-Lo único que cambia es el sufijo final. Eso es lo que tienes que tener controlado en el examen.
+Lo único que cambia es el final: *-lako* va pegado al verbo y *arren* es una palabra aparte. Eso es lo que tienes que tener controlado en el examen.

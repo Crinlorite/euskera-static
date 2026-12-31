@@ -63,7 +63,7 @@ exercises:
       - { eu: laburbilduz / labur esanda, es: en resumen }
 ---
 
-La **bitartekotza** ("mediación") es la gran novedad de los exámenes B1 actuales (HABE, EOI, IVAP). No la había en los modelos antiguos, y para muchos candidatos es la prueba más extraña al principio. Esta unidad te prepara para producirla con soltura.
+La **bitartekotza** ("mediación") es contarle a otra persona, a su medida, lo que has leído u oído. En el B1 de HABE no hay una prueba aparte de mediación; en otros exámenes sí puede haberla, así que mira tu convocatoria. En todos los casos es muy buena práctica para escribir y hablar.
 
 ## ¿Qué es exactamente?
 
@@ -120,10 +120,10 @@ Una mediación bien estructurada suele tener tres bloques:
 | Fase | Fórmulas |
 |---|---|
 | **Resumir** | *labur esanda, laburbilduz, hitz batean* |
-| **Citar** | *autoreak dio... -ela, idazleak aipatzen du... -ela* |
+| **Citar** | *autoreak dio... -(e)la, idazleak aipatzen du... -(e)la* |
 | **Reformular** | *hau da, alegia, beste hitz batzuekin esateko* |
 | **Adaptar** | *zuretzat hori interesgarria izango da, kontuan hartu behar duzu* |
-| **Recomendar** | *gomendatuko nizuke, hobe izango zenuke* |
+| **Recomendar** | *gomendatuko nizuke, hobe zenuke* |
 | **Comparar** | *X bezain garrantzitsua da, baina X-en aldean* |
 
 ## Ejemplo trabajado

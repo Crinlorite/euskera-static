@@ -42,12 +42,12 @@ exercises:
   - id: ex-b1-pk-03-fb1
     type: fill-in-blank
     prompt: 'Transforma: "Lander ha venido. Ese chico es mi primo." → "El chico que ha venido es mi primo." → ___ mutila nire lehengusua da.'
-    answers: [Etorri den]
+    answers: [Etorri den, Etorritako]
     explanation: '*Etorri da* (ha venido) + -en → *etorri den*. Este modifica a *mutila*. Resultado: *Etorri den mutila nire lehengusua da*.'
   - id: ex-b1-pk-03-fb2
     type: fill-in-blank
     prompt: 'Completa: "La película que vimos era buena" → ___ pelikula ona zen.'
-    answers: [Ikusi genuen, Guk ikusi genuen]
+    answers: [Ikusi genuen, Guk ikusi genuen, Ikusitako, Guk ikusitako]
     explanation: '*Ikusi genuen* (vimos) + nombre → "que vimos". Sujeto plural "nosotros" lleva ergativo, pero en pasado NOR-NORK con objeto singular: *genuen*.'
   - id: ex-b1-pk-03-fc
     type: flashcards
@@ -77,7 +77,7 @@ Las oraciones de relativo en euskera funcionan al revés que en castellano: el "
 | El libro **que estoy leyendo** | **irakurtzen ari naizen** liburua |
 | La casa **donde vivo** | **bizi naizen** etxea |
 
-Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando). Pegado solo, marca **relativo**.
+Es exactamente el mismo sufijo -**(e)n** que ya viste en *-(e)nean* (cuando). Solo, y delante de un nombre, marca **relativo**.
 
 ## Pasos para construir un relativo
 
@@ -86,7 +86,7 @@ Imagina que quieres decir "el coche que compré ayer es rojo".
 1. Identifica las dos frases:
    - *Atzo autoa erosi nuen.* (ayer compré el coche)
    - *Autoa gorria da.* (el coche es rojo)
-2. Coge el verbo de la frase relativa y añade -**en**: *erosi nuen* → *erosi nu**en***.
+2. Coge el verbo de la frase relativa y añade -**(e)n**. Si ya acaba en -n, como aquí, no cambia: *erosi nuen* → *erosi nuen*.
 3. Pon todo el bloque relativo delante del nombre:
    > *atzo erosi nuen autoa*
 4. Engánchalo a la frase principal:
@@ -105,7 +105,7 @@ A veces el auxiliar ya termina en -**n** (*nuen*, *zuen*, *ginen*, *zen*). En es
 
 > *bizi naizen herria* = el pueblo en (el) que vivo.
 
-El nombre toma el caso que pediría la frase principal, no el relativo. *Herria* va en absolutivo si es sujeto, pero internamente el relativo "donde vivo" se construye igual.
+El nombre toma el caso que pediría la frase principal, no el relativo. El relativo "donde vivo" no cambia: *bizi naizen **herria** txikia da*, *bizi naizen **herriak** bi auzo ditu*, *bizi naizen **herrian** jaio nintzen*.
 
 - *Lan egiten dudan enpresa Bilbon dago.* — La empresa donde trabajo está en Bilbao.
 - *Jaio nintzen herria txikia da.* — El pueblo donde nací es pequeño.
@@ -125,7 +125,7 @@ Lo único que cambia es la conjugación del verbo: *dudan* (yo lo conozco) vs *n
 
 ## Relativos con verbos sintéticos
 
-Si el verbo va en forma sintética (*dakit, dator, dabil*), añadimos -**en** directamente:
+Si el verbo va en forma sintética (*dakit, dator, dabil*), añadimos -**(e)n** al propio verbo, a veces con un pequeño cambio (*dakit → dakidan*, *dator → datorren*):
 
 | Sintético | Relativo |
 |---|---|
