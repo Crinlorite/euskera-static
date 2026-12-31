@@ -15,7 +15,7 @@
   import { haptic } from '../../lib/platform';
   import { t, tf } from '../../i18n/ui';
   import { esRtl, type LocaleCode } from '../../i18n/config';
-  import { euskeraEnLinea } from '../../lib/euskera-rtl';
+  import { euskeraEnLinea, euskeraEnTexto } from '../../lib/euskera-rtl';
 
   export let locale: LocaleCode = 'es';
 
@@ -363,7 +363,7 @@
               <li class:ok>
                 <span class="w-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
                 <span class="sr-only">{t(locale, ok ? 'sim.write.met' : 'sim.write.unmet')}:</span>
-                <span><bdi>{c.label}</bdi></span>
+                <span><bdi>{esRtl(locale) ? euskeraEnTexto(c.label) : c.label}</bdi></span>
               </li>
             {/each}
           </ul>

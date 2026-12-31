@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, tf, type StringKey } from '../../i18n/ui';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { euskeraEnTexto } from '../../lib/euskera-rtl';
   import { onMount } from 'svelte';
   import { buildCatalog, evaluate, type Achievement, type AchievementCategory } from '../../lib/achievements';
   import { achievementDesc, achievementTitle } from '../../lib/achievement-text';
@@ -128,8 +129,9 @@
     const v = t(loc, key as StringKey);
     return v === key ? fallback : v;
   }
-  const titleOf = (a: Achievement) => achievementTitle(loc, a.id, unitTitles);
-  const descOf = (a: Achievement) => achievementDesc(loc, a.id, unitTitles);
+  const conDireccion = (x: string) => (esRtl(loc) ? euskeraEnTexto(x) : x);
+  const titleOf = (a: Achievement) => conDireccion(achievementTitle(loc, a.id, unitTitles));
+  const descOf = (a: Achievement) => conDireccion(achievementDesc(loc, a.id, unitTitles));
   const groupTitle = (e: Extract<Entry, { kind: 'mastery' }>) =>
     e.group === 'perfect' ? tf(loc, 'ach.perfect.t', e.level.toUpperCase()) : `${t(loc, 'ach.f.mastery')} · ${e.level.toUpperCase()}`;
 

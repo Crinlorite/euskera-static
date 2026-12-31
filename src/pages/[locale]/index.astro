@@ -10,6 +10,7 @@ import { LOCKED_PATHS } from '../../lib/gate';
 import AppBadges from '../../components/layout/AppBadges.astro';
 import WebOnly from '../../components/platform/WebOnly.astro';
 import MasApps from '../../components/home/MasApps.astro';
+import Euskera from '../../components/ui/Euskera.astro';
 
 export async function getStaticPaths() {
   return ACTIVE_LOCALES.map((locale) => ({ params: { locale } }));
@@ -73,7 +74,7 @@ const descripcion = t(locale, 'site.description');
             <a class={cardClass} href={`/${locale}/${level.data.code}/`}>
               <span class="level-code display">{level.data.name.split(' ')[0]}</span>
               <span class="level-status">{inReview ? t(locale, 'levels.upcoming') : t(locale, 'levels.available')}</span>
-              <span class="level-desc">{level.data.description}</span>
+              <span class="level-desc"><Euskera locale={locale}>{level.data.description}</Euskera></span>
               <span class="level-arrow icon-direction-aware" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </span>

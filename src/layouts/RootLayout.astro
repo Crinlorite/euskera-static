@@ -10,6 +10,7 @@ import { ClientRouter } from 'astro:transitions';
 import { LANGUAGES, DEFAULT_LOCALE, type LocaleCode } from '../i18n/config';
 import { alternativasDe } from '../lib/alternates';
 import { t } from '../i18n/ui';
+import { euskeraEnTexto } from '../lib/euskera-rtl';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 import BetaBanner from '../components/layout/BetaBanner.astro';
@@ -34,8 +35,10 @@ const {
 } = Astro.props;
 
 const info = LANGUAGES[locale];
-const fullTitle = `${title} · ${t(locale, 'site.name')}`;
-const desc = description ?? t(locale, 'site.tagline');
+// En árabe, cada trozo de euskera con su dirección también en la pestaña y en la descripción.
+const conDireccion = (x: string) => (info.dir === 'rtl' ? euskeraEnTexto(x) : x);
+const fullTitle = conDireccion(`${title} · ${t(locale, 'site.name')}`);
+const desc = conDireccion(description ?? t(locale, 'site.tagline'));
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const alternativas = await alternativasDe(Astro.url.pathname);
 ---

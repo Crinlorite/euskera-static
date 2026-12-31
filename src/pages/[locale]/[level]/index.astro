@@ -99,7 +99,7 @@ const descripcion = ajusta(level.data.description, t(locale, 'site.tagline'), mi
         <span>{level.data.name.split(' ')[0]}</span>
         <span class="text-grad level-subtitle">{level.data.name.split(' ').slice(1).join(' ') || 'Maila'}</span>
       </h1>
-      <p class="level-desc">{level.data.description}</p>
+      <p class="level-desc"><Euskera locale={locale}>{level.data.description}</Euskera></p>
       <LevelProgress locale={locale} index={levelIndex} />
     </header>
 

@@ -102,9 +102,12 @@ const graded = (l: SidebarLesson) => l.data.exercises.filter((e) => GRADED_TYPES
           const link = next ? els.find((el) => el.dataset.lessonId === next.id)?.closest('a') : null;
           if (next && link) {
             btn.setAttribute('href', link.getAttribute('href') ?? link.href);
-            btn.textContent = next.reason === 'first'
-              ? (btn.dataset.lStart ?? '')
-              : `${btn.dataset.lContinue ?? ''} · ${link.querySelector('.title')?.textContent?.trim() ?? ''}`;
+            // Se copian los nodos del título, no su texto: en árabe llevan la dirección del euskera.
+            btn.textContent = '';
+            btn.append(...(next.reason === 'first'
+              ? [btn.dataset.lStart ?? '']
+              : [`${btn.dataset.lContinue ?? ''} · `,
+                ...[...(link.querySelector('.title')?.childNodes ?? [])].map((n) => n.cloneNode(true))]));
             cta.dataset.state = 'on';
           } else {
             cta.dataset.state = 'none';

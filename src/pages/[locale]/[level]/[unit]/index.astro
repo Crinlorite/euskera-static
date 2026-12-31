@@ -63,7 +63,7 @@ const conRepaso = !LOCKED_PATHS.includes(levelCode);
         <span class="unit-num display">{unit.data.order.toString().padStart(2, '0')}</span>
         <h1 class="display unit-title"><Euskera locale={locale}>{unit.data.title}</Euskera></h1>
       </div>
-      <p class="unit-desc">{unit.data.description}</p>
+      <p class="unit-desc"><Euskera locale={locale}>{unit.data.description}</Euskera></p>
       <p class="unit-meta">
         {lessons.length} {t(locale, 'unit.lessons').toLowerCase()} · ~{unit.data.estimatedMinutes} min<span data-unit-summary hidden></span>{conRepaso && <ReviewLink locale={locale} unitId={unit.data.id} />}
       </p>

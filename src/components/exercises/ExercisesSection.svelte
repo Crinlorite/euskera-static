@@ -13,7 +13,8 @@
   import { haptic, requestReview } from '../../lib/platform';
   import { sitiosCorrecta } from '../../lib/opciones';
   import { onMount, tick } from 'svelte';
-  import type { LocaleCode } from '../../i18n/config';
+  import { esRtl, type LocaleCode } from '../../i18n/config';
+  import { euskeraEnTexto } from '../../lib/euskera-rtl';
 
   type ExerciseShape =
     | { type: 'multiple-choice'; id: string; prompt: string; options: string[]; answer: number; explanation?: string }
@@ -27,6 +28,7 @@
   /** Siguiente lección (o unidad) para el botón de la tarjeta de cierre. */
   export let nextHref: string | undefined = undefined;
   export let nextTitle: string | undefined = undefined;
+  const conDireccion = (x: string) => (esRtl(locale) ? euskeraEnTexto(x) : x);
   /** Unidad de la lección: logros en contexto. Sus lecciones llegan en el índice embebido (LessonIndexData). */
   export let unitId: string = '';
   export let unitTitle: string = '';
@@ -82,7 +84,7 @@
     freshAchievements = [
       ...freshAchievements,
       ...ids.filter((id) => !QUIET.has(id))
-        .map((id) => ({ id, icon: achievementIcon(id), title: achievementTitle(locale, id, { [unitId]: unitTitle }) })),
+        .map((id) => ({ id, icon: achievementIcon(id), title: conDireccion(achievementTitle(locale, id, { [unitId]: unitTitle })) })),
     ];
   }
 
@@ -230,7 +232,7 @@
           <button class="btn btn-primary" type="button" on:click={startRetry}>{tf(locale, 'lesson.retry', info.toReview.length)}</button>
         {/if}
         {#if nextHref}
-          <a class="btn {info.toReview.length && !inRound ? 'btn-secondary' : 'btn-primary'}" href={nextHref}>{t(locale, 'lesson.next')}{nextTitle ? ` · ${nextTitle}` : ''}</a>
+          <a class="btn {info.toReview.length && !inRound ? 'btn-secondary' : 'btn-primary'}" href={nextHref}>{t(locale, 'lesson.next')}{nextTitle ? ` · ${conDireccion(nextTitle)}` : ''}</a>
         {/if}
       </div>
     </div>

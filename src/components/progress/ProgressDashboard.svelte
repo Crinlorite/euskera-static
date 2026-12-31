@@ -284,7 +284,7 @@
 
 {#if next}
   <section class="next-card" aria-labelledby="next-title">
-    <p class="next-ctx"><span class="eyebrow">{next.level} · {next.unitOrder}</span> <span class="next-unit">{next.unitTitle}</span></p>
+    <p class="next-ctx"><span class="eyebrow">{next.level} · {next.unitOrder}</span> <span class="next-unit">{@html inlineMd(next.unitTitle, esRtl(locale))}</span></p>
     <h2 id="next-title" class="next-title">{@html inlineMd(next.title, esRtl(locale))}</h2>
     {#if nextMeta}<p class="next-meta">{nextMeta}</p>{/if}
     <div class="next-actions">
