@@ -44,7 +44,7 @@ const descripcion = t(locale, 'site.description');
       </h1>
       <p class="hero-sub">{t(locale, 'home.hero.sub')}</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href={primeraHref} data-empezar={`/${locale}/a1/`}>{t(locale, 'home.cta.start')}</a>
+        <a class="btn btn-primary" href={primeraHref} data-empezar={`/${locale}/a1/`} data-primera={primeraHref}>{t(locale, 'home.cta.start')}</a>
         <a class="btn btn-secondary" href={`/${locale}/sobre/`}>{t(locale, 'about.title')}</a>
       </div>
       {LANGUAGES[locale].sinRevisionNativa && (
@@ -97,16 +97,29 @@ const descripcion = t(locale, 'site.description');
 <script>
   import { STORAGE_KEY } from '../../stores/progress';
 
+  // Quien llega nuevo entra directo en la primera lección; con progreso, en la lista del A1.
   function prepara() {
     const a = document.querySelector<HTMLAnchorElement>('a[data-empezar]');
-    if (!a?.dataset.empezar) return;
+    const lista = a?.dataset.empezar, primera = a?.dataset.primera;
+    if (!a || !lista || !primera) return;
+    let conProgreso = false;
     try {
-      const lecciones = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').lessons;
-      if (lecciones && Object.keys(lecciones).length > 0) a.href = a.dataset.empezar;
+      conProgreso = Object.keys(JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').lessons ?? {}).length > 0;
     } catch { /* sin almacén o ilegible: como quien llega nuevo */ }
+    a.href = conProgreso ? lista : primera;
+    // Sin conexión, a lo que esté guardado: quien entró directo en la lección puede no tener la
+    // lista ni la unidad, que son el camino para volver a ella.
+    if (navigator.onLine || !('caches' in window)) return;
+    Promise.all([primera, lista, new URL('..', new URL(primera, location.href)).pathname].map((u) => caches.match(u)))
+      .then(([p, l, u]) => {
+        if (p && !(conProgreso && l && u)) a.href = primera;
+        else if (!p && l) a.href = lista;
+      }).catch(() => {});
   }
   prepara();
   document.addEventListener('astro:page-load', prepara);
+  window.addEventListener('offline', prepara);
+  window.addEventListener('online', prepara);
 </script>
 
 <style>

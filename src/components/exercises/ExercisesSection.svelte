@@ -5,7 +5,7 @@
   import Flashcards from './Flashcards.svelte';
   import MatchPairs from './MatchPairs.svelte';
   import SaveWarning from '../progress/SaveWarning.svelte';
-  import { recordExerciseResult, recordLessonRead, recordLessonCompleted, getProgress, unlockAchievements } from '../../stores/progress';
+  import { recordExerciseResult, recordLessonRead, recordLessonCompleted, getProgress, unlockAchievements, PROGRESS_EVENT } from '../../stores/progress';
   import { lessonAchievements } from '../../lib/achievements';
   import { achievementIcon, achievementTitle } from '../../lib/achievement-text';
   import { readIndex, type LessonIndex } from '../../lib/lesson-index';
@@ -14,6 +14,7 @@
   import { sitiosCorrecta } from '../../lib/opciones';
   import { formatDayOrToday, todayKey } from '../../lib/dates';
   import { reviewDay } from '../../lib/review';
+  import { LOCKED_PATHS } from '../../lib/locked.mjs';
   import { onMount, tick } from 'svelte';
   import { esRtl, type LocaleCode } from '../../i18n/config';
   import { euskeraEnTexto } from '../../lib/euskera-rtl';
@@ -102,8 +103,14 @@
 
   /** Estado de la lección recalculado sobre el store (mismo cálculo que la barra lateral). */
   function refreshInfo() {
+    info = lessonState(getProgress().lessons[lessonKey], allIds, gradedIds);
+    refreshRepaso();
+  }
+
+  /** El repaso puede hacerse en otra pestaña, o pasar el día con la lección abierta. */
+  function refreshRepaso() {
+    if (LOCKED_PATHS.includes(lessonKey.split('-')[0])) return; // la página de repaso no los incluye
     const p = getProgress(), today = todayKey();
-    info = lessonState(p.lessons[lessonKey], allIds, gradedIds);
     const dia = reviewDay(p, { [lessonKey]: { u: unitId, ex: allIds, g: gradedIds } }, { kind: 'lesson', lessonId: lessonKey }, today);
     repaso = dia ? tf(locale, 'review.next', formatDayOrToday(locale, dia, today)) : '';
   }
@@ -136,6 +143,14 @@
     // guardado antiguo): se completa ya, sin celebrarlo como nuevo.
     if (lessonDone && getProgress().lessons[lessonKey]?.status !== 'completed') recordLessonCompleted(lessonKey);
     refreshInfo();
+    window.addEventListener(PROGRESS_EVENT, refreshRepaso);
+    window.addEventListener('storage', refreshRepaso);
+    document.addEventListener('visibilitychange', refreshRepaso);
+    return () => {
+      window.removeEventListener(PROGRESS_EVENT, refreshRepaso);
+      window.removeEventListener('storage', refreshRepaso);
+      document.removeEventListener('visibilitychange', refreshRepaso);
+    };
   });
 
   function onResult(event: CustomEvent<{ exerciseId: string; score: number; finished: boolean }>) {
