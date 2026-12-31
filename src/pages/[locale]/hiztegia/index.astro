@@ -1,5 +1,6 @@
 ---
 import Euskera from '../../../components/ui/Euskera.astro';
+import Buscador from '../../../components/ui/Buscador.svelte';
 import RootLayout from '../../../layouts/RootLayout.astro';
 import { ACTIVE_LOCALES, type LocaleCode } from '../../../i18n/config';
 import { t } from '../../../i18n/ui';
@@ -42,6 +43,8 @@ const descripcion = ajusta(
       <p class="hiz-lead">{t(locale, 'hiz.lead')}</p>
       <p class="hiz-meta">{totalPalabras} {t(locale, 'hiz.words')} · {temas.length} {t(locale, 'hiz.themes').toLowerCase()}</p>
     </header>
+
+    {locale === LOCALE_ENTRADAS && <Buscador client:load fuente={`/${locale}/hiztegia/buscador.json`} />}
 
     <section>
       <h2 class="display section-title">{t(locale, 'hiz.themes')}</h2>

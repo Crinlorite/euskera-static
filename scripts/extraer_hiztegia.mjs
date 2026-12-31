@@ -20,6 +20,7 @@
  *
  * Uso: node scripts/extraer_hiztegia.mjs [--informe]
  */
+import { load as leeYaml } from 'js-yaml';
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -232,7 +233,59 @@ function frasesDe(front, cuerpo, locale) {
   return frases;
 }
 
+/**
+ * Ejercicios de emparejar cuyos pares NO son una traduccion: lugar <-> deporte, animal <->
+ * lo que hace, verbo <-> su futuro, fiesta <-> definicion... Revisados a mano los 94 del
+ * castellano el 31-dic-2026. Al anadir uno asi, apuntarlo: el buscador lo daria por traduccion.
+ */
+const NO_TRADUCEN = new Set(['ex-a2-et1-mp', 'ex-a2-et5-mp', 'ex-a2-bz3-mp', 'ex-a2-bi4-mp', 'ex-a2-na2-mp',
+  'ex-a2-na3-mp', 'ex-a2-na5-mp', 'ex-a2-ko2-mp', 'ex-a2-ko5-mp']);
+
+/** Lineas con forma de par que explican en vez de traducir (revisadas a mano el 31-dic-2026). */
+const EXPLICAN = new Set(['Zure izena zein da?', 'Detalle propio', 'ez-burutua', 'burutua',
+  'bizi zen, zituen, zegoen, ikasten zuen, lan egiten zuen']);
+
+/** Pares y frases CON traduccion de una leccion, para el buscador, sin el limite de longitud de las fichas. */
+function paraBuscar(front, cuerpo, locale) {
+  // Con el lector de YAML: el de vocabulario corta en la primera coma («Mahai bat, mesedez»).
+  const pares = (leeYaml(front).exercises ?? []).filter((ej) => !NO_TRADUCEN.has(ej.id))
+    .flatMap((ej) => (ej.type === 'flashcards' ? ej.cards : ej.type === 'match-pairs' ? ej.pairs : []))
+    .map((c) => ({ eu: String(c.eu), tr: String(c.es) }));
+  // «**Bai, mesedez** — Sí, por favor»: la frase va a veces en negrita y no en cursiva.
+  // Y los dialogos empiezan por raya: «— *Zenbat lagunentzat?* — ¿Para cuantas personas?».
+  const enCursiva = cuerpo.replace(/^(\s*(?:>\s*)*(?:[-+*]\s+|\d+[.)]\s+)?)—\s*(?=\*)/gm, '$1').replace(/^(\s*(?:>\s*)*(?:[-+*]\s+|\d+[.)]\s+)?(?:—\s*)?)\*\*([^*\n]+)\*\*(?=\s*(?:—|–|→|=)\s)/gm, '$1*$2*');
+  return [...pares, ...deTablas(cuerpo, locale).filter((f) => !EXPLICAN.has(limpiaCelda(f.eu))),
+    ...frasesDe('', enCursiva, locale).filter((f) => f.traduccion && !EXPLICAN.has(limpiaCelda(f.texto).replace(/\.$/, ''))).map((f) => ({ eu: f.texto, tr: f.traduccion }))];
+}
+
+/** Indice del buscador (castellano): cada palabra o frase con todas sus acepciones y la leccion de cada una. */
+function indiceDeBusqueda(bruto, entradas) {
+  const quita = (s) => limpiaCelda(String(s ?? '')).replace(/^[—–-]\s*/, '').replace(/\s+/g, ' ').trim();
+  const clave = (s) => normal(s).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const fichas = new Map(), lecciones = [];
+  for (const { ruta, titulo, pares } of bruto) {
+    const n = lecciones.push([ruta, titulo]) - 1;
+    for (const p of pares) {
+      const eu = quita(p.eu), tr = quita(p.tr), k = clave(eu) && clave(eu) + (eu.includes('?') ? '?' : '');
+      if (!k || !clave(tr) || tr.length > 90 || eu.length > 80) continue;
+      if (/_{2,}|…|\.\.\.|→|^-|-$|[()]/.test(eu) || /→|_{2,}|,.*,.*,.*,/.test(tr) || !/\p{L}{2}/u.test(eu)) continue;
+      if (!fichas.has(k)) fichas.set(k, [eu, []]);
+      const acepciones = fichas.get(k)[1];
+      if (!acepciones.some(([t]) => clave(t) === clave(tr))) acepciones.push([tr, n]);
+    }
+  }
+  // Palabras del diccionario que dan nombre a una leccion o unidad («altzariak») y no salen en ningun
+  // par: sin traduccion, solo con su leccion.
+  const deRuta = new Map(lecciones.map(([ruta], n) => [ruta, n]));
+  for (const e of entradas) {
+    const tema = e.traducciones.find((t) => t.fuente === 'leccion' && deRuta.has(t.leccion));
+    if (tema && !fichas.has(clave(e.hitza)) && !fichas.has(`${clave(e.hitza)}?`)) fichas.set(clave(e.hitza), [e.hitza, [['', deRuta.get(tema.leccion)]]]);
+  }
+  return { lecciones, fichas: [...fichas.values()] };
+}
+
 function extrae(locale) {
+  const bruto = [];
   const entradas = new Map();
   const porUnidad = new Map();
   const frasesGlobales = [];
@@ -258,6 +311,7 @@ function extrae(locale) {
         const titulo = (front.match(/^title:\s*(.+)$/m)?.[1] ?? '').trim().replace(/^["']|["']$/g, '');
 
         for (const f of frasesDe(front, cuerpo, locale)) frasesGlobales.push({ ...f, leccion: ruta });
+        if (locale === 'es') bruto.push({ ruta, titulo, pares: paraBuscar(front, cuerpo, locale) });
 
         const codigo = (front.match(/^code:\s*(.+)$/m)?.[1] ?? '').trim().replace(/^["']|["']$/g, '');
         const delSlug = deSlug(codigo, titulo);
@@ -326,7 +380,7 @@ function extrae(locale) {
     }
   }
 
-  return { entradas, porUnidad };
+  return { entradas, porUnidad, bruto };
 }
 
 /**
@@ -363,7 +417,8 @@ for (const m of readFileSync('public/_redirects', 'utf8').matchAll(/^\/es\/hizte
 mkdirSync(SALIDA, { recursive: true });
 const informe = [];
 for (const locale of LOCALES) {
-  const { entradas, porUnidad } = extrae(locale);
+  const { entradas, porUnidad, bruto } = extrae(locale);
+  if (locale === 'es') writeFileSync('src/data/buscador-es.json', JSON.stringify(indiceDeBusqueda(bruto, entradas.values())));
   const lista = [...entradas.values()];
 
   // 🔴 Hay ejercicios de emparejar donde LOS DOS lados son euskera (lugar <->
