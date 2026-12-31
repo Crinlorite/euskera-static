@@ -33,6 +33,15 @@ exercises:
   - الحمو
   answer: 1
   explanation: '"Biloba" تعني حفيد/حفيدة. ليس لها علامة جنس (مذكر/مؤنث).'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'الإخوة والأخوات' }
+  - { eu: 'aitona-amonak', es: 'الأجداد' }
+  - { eu: 'seme-alabak', es: 'الأبناء والبنات' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'جدي هو Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'الجدة لطيفة جدًا' }
+  - { eu: 'Bi biloba ditu', es: 'لديه/لديها حفيدان' }
 ---
 
 الأجداد في اللغة الباسكية هم **aitona** (الجد) و **amona** (الجدة). في صيغة الجمع، تُفضل الصيغة المدمجة **aitona-amonak**، والتي تعني "الأجداد" (كلاهما معًا). سترى أيضًا *aiton-amonak*، الصيغة التقليدية؛ ومعجم Euskaltzaindia يعطي *aitona-amonak*.

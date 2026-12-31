@@ -73,6 +73,15 @@ exercises:
     es: sòs
   - eu: kanbioa
     es: retorn
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Era botelha vau 4 èuros' }
+  - { eu: 'Hau garestia da!', es: 'Açò ei car!' }
+  - { eu: 'Merkeak ere ez!', es: 'Tanpòc son abaradi!' }
+  - { eu: 'Zenbat da dena?', es: 'Quant ei tot?' }
+  - { eu: 'Tori!', es: 'Tè!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aciu auetz eth cambi' }
 ---
 
 Tà anar a crompar que cau saber demandar eth prètz e enténer era responsa. En basc i a dues qüestions basiques, segontes se guardes un producte en mostrador o se ja vòs pagar.

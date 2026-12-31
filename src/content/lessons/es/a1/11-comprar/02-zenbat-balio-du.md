@@ -47,6 +47,15 @@ exercises:
       - { eu: 'Txartelaz ordain dezaket?', es: '¿Puedo pagar con tarjeta?'}
       - { eu: dirua, es: dinero }
       - { eu: kanbioa, es: cambio (vuelta) }
+  - id: ex-prec-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Botilak lau euro balio du', es: 'La botella vale 4 euros' }
+    - { eu: 'Hau garestia da!', es: '¡Esto es caro!' }
+    - { eu: 'Merkeak ere ez!', es: '¡Tampoco son baratos!' }
+    - { eu: 'Zenbat da dena?', es: '¿Cuánto es todo?' }
+    - { eu: 'Tori!', es: '¡Toma!' }
+    - { eu: 'Hemen daukazu kanbioa', es: 'Aquí tiene el cambio' }
 ---
 
 Para hacer la compra hace falta saber preguntar el precio y entender la respuesta. En euskera hay dos preguntas básicas, según si miras un producto en el mostrador o ya quieres pagar.

@@ -45,6 +45,7 @@ exercises:
   prompt: Al meu poble no hi ha hospital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"No hi ha" = "ez dago" + substantiu amb "-rik": "ospitalerik". En canvi, per dir que n''hi ha un es fa servir "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Quina pregunta fa algú que vol saber on és el forn de pa?

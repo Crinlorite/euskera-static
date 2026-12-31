@@ -91,6 +91,15 @@ exercises:
     es: 我生病了
   - eu: egon naiz
     es: 我待过 / 我在过
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: '我去了' }
+  - { eu: 'Joan zara', es: '你去了' }
+  - { eu: 'Joan da', es: '他/她去了' }
+  - { eu: 'Joan gara', es: '我们去了' }
+  - { eu: 'Joan zarete', es: '你们去了' }
+  - { eu: 'Joan dira', es: '他们/她们去了' }
 ---
 
 **不及物动词**是**不带宾语**的动词：没有人会*去某物*——一个人只是*醒来*、*去*、*来*。在巴斯克语中，这些动词使用助动词 **izan** (naiz, zara, da…)。最近过去时的公式是：

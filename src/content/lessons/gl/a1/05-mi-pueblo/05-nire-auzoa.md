@@ -45,6 +45,7 @@ exercises:
   prompt: Na miña vila non hai hospital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Non hai" = "ez dago" + substantivo con "-rik": "ospitalerik". En cambio, para dicir que hai un úsase "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Que pregunta fai alguén que quere saber onde está a panadaría?

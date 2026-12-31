@@ -43,6 +43,7 @@ exercises:
   prompt: 팜플로나에 기차로 갑니다 = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (기차로): 교통수단에는 "-z"가 붙고, 자음 뒤에서는 "-ez"가 붙습니다. "Iruñera"는 목적지입니다 (팜플로나로).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz"는 무슨 뜻일까요?'

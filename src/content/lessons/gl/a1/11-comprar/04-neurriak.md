@@ -80,6 +80,17 @@ exercises:
     es: un pouco
   - eu: nahikoa
     es: abondo
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un quilo de mazás' }
+  - { eu: 'bi kilo tomate', es: 'dous quilos de tomate' }
+  - { eu: 'kilo erdi piper', es: 'medio quilo de pementos' }
+  - { eu: 'litro bat ur', es: 'un litro de auga' }
+  - { eu: 'litro erdi esne', es: 'medio litro de leite' }
+  - { eu: 'pakete bat makarroi', es: 'un paquete de macarróns' }
+  - { eu: 'botila bat ardo', es: 'unha botella de viño' }
+  - { eu: 'lata bat tomate', es: 'unha lata de tomate' }
 ---
 
 Saber pedir cantidades concretas é a diferenza entre "unha mazá" e "un quilo de mazás". O patrón en éuscaro é moi regular e sempre o mesmo.

@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "В баскском языке схема отрицания: ПОДЛЕЖАЩЕЕ + ez + ГЛАГОЛ + именная часть сказуемого."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Я студент' }
+  - { eu: 'Zu irakaslea zara', es: 'Ты преподаватель' }
+  - { eu: 'Hura medikua da', es: 'Он/она врач' }
+  - { eu: 'Gu lagunak gara', es: 'Мы друзья' }
+  - { eu: 'Zuek anaiak zarete', es: 'Вы братья' }
+  - { eu: 'Haiek umeak dira', es: 'Они дети' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Я не Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Это не моя улица' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Мы не студенты' }
 ---
 
 В стандартном баскском языке (*euskara batua*) есть семь личных местоимений:

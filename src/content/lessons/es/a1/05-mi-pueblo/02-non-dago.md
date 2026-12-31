@@ -29,6 +29,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Pregunta: "¿Dónde está la farmacia?" = ___ dago botika?'
     answers: [Non, non, Zein lekutan, Zein tokitan, Zer lekutan, Zer tokitan]
+    explanation: '"Non" = "dónde". Con "dago" preguntas por una sola cosa; si son varias, se usa "daude": "Non daude?" (¿dónde están?).'
   - id: ex-nd-mc2
     type: multiple-choice
     prompt: '"Banketxean nago" significa…'
@@ -54,6 +55,16 @@ exercises:
       - { eu: nago, es: estoy }
       - { eu: dago, es: está }
       - { eu: daude, es: están }
+  - id: ex-nd-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Botika kalean dago', es: 'La farmacia está en la calle' }
+    - { eu: 'Liburuak mahaian daude', es: 'Los libros están en la mesa' }
+    - { eu: 'Ikaslea ikasgelan dago', es: 'El alumno está en el aula' }
+    - { eu: 'Aita tabernan dago', es: 'Papá está en el bar' }
+    - { eu: 'Ni euskaltegian nago', es: 'Yo estoy en el euskaltegi' }
+    - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao está en Bizkaia' }
+    - { eu: 'Non nago?', es: '¿Dónde estoy?' }
 ---
 
 Ya conoces el sufijo **`-(e)n`** de la lección "Donde vives" (*Bilbon bizi naiz*). Aquí lo aplicamos al barrio: dónde está cada cosa.

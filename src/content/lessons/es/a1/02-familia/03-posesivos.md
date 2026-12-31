@@ -22,12 +22,26 @@ exercises:
     type: fill-in-blank
     prompt: 'Mi madre = ___ ama.'
     answers: [nire, Nire, ene, neure, gure]
+    explanation: '"Nire" = "mi", el posesivo de "ni" (yo), y va delante del sustantivo: "nire ama". No lo confundas con "zure" (tu) ni con "bere" (su).'
   - id: ex-pos-mc1
     type: multiple-choice
     prompt: ¿Cómo dices "nuestra casa" en euskera?
     options: [nire etxea, zure etxea, gure etxea, beren etxea]
     answer: 2
     explanation: '"Gure" es el posesivo de "nosotros".'
+  - id: ex-pos-fc
+    type: flashcards
+    cards:
+    - { eu: 'Nire ama', es: 'mi madre' }
+    - { eu: 'Zure aita', es: 'tu padre' }
+    - { eu: 'Bere arreba', es: 'su hermana (de él)' }
+    - { eu: 'Gure etxea', es: 'nuestra casa' }
+    - { eu: 'Zuen lagunak', es: 'vuestros amigos' }
+    - { eu: 'Beren autoa', es: 'su coche (de ellos)' }
+    - { eu: 'Nire aita Mattin da', es: 'Mi padre es Mattin' }
+    - { eu: 'Zure ama nongoa da?', es: '¿De dónde es tu madre?' }
+    - { eu: 'Bere arreba Donostiakoa da', es: 'Su hermana es de Donostia' }
+    - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Nuestros abuelos viven en Bilbao' }
 ---
 
 Los posesivos en euskera se colocan **antes del sustantivo**, igual que en castellano. No cambian de forma según el género del objeto poseído (no hay "mío/mía", solo *nire*).

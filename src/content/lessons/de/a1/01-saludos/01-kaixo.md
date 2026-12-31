@@ -85,6 +85,11 @@ exercises:
     es: Bis später
   - eu: Eskerrik asko
     es: Vielen Dank
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Guten Nachmittag = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" bedeutet „gut“ und kommt in vielen Grüßen vor: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 Im Baskischen ändern sich die Grüße je nach Tageszeit. Die universelle und gebräuchlichste Formel ist **Kaixo**, das zu jeder Zeit und mit fast jedem verwendet wird – genau wie "Hallo" auf Deutsch. **Hepa** oder **Aupa** sind noch informellere Alternativen, besonders unter jungen Leuten und Freunden.

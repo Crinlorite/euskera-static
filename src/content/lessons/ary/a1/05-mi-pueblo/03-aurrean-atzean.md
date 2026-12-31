@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = فوق؛ والعكس ديالها هو "azpian"، يعني تحت. كلمة البلاصة كتجي من بعد الاسم، ماشي قبل منو بحال الدارجة: "mahaiaren gainean" (فوق الطبلة).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen"، "hor"، "han" معناهم بالترتيب:'

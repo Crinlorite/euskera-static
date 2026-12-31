@@ -72,6 +72,16 @@ exercises:
     es: Tuvi tranquilu/a
   - eu: Asko ikasi dut
     es: Deprendí muncho
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada día espiértome a les siete' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Davezu tomo café' }
+  - { eu: 'Gaur tea hartu dut', es: 'Güei tomé té' }
+  - { eu: 'Etxetik atera naiz', es: 'Salí de casa' }
+  - { eu: 'Tostadak jan ditut', es: 'Comí tostaes' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Falé con amigos' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Eché la siesta' }
 ---
 
 Esta lleición axunta tol material de la unidá: pasáu reciente colos dos auxiliares, marcadores temporales, partes del día y verbos cotidianos. L'oxetivu ye que puedas contar el to día completu.

@@ -65,6 +65,16 @@ exercises:
     es: Visqui en Donostia
   - eu: Madrilen bizi naiz
     es: Visqui en Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Sò de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Viui en Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Sò de Pampalona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Viui en Pampalona' }
+  - { eu: 'Norekin bizi zara?', es: 'Damb qui viues?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Viui solet' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Viui damb es mèns pairs' }
 ---
 
 Aguesta leccion tracte dues qüestions que se confonen soent: **d'on ès** (origina) e **on vius** (residéncia actuau). En basc se bastissen damb sufixes diferenti.

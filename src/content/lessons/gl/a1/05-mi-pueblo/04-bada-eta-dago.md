@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negación: Aquí non hai panadaría = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Con "ez dago" (non hai), o substantivo leva "-rik" tras vogal: "okindegi" + rik = "okindegirik". Tras consoante é "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferenza clave entre \"dago\" e \"badago\":"

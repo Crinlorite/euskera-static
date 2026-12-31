@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "Große Woche von Bilbao" }
     - { eu: "Aratusteak", es: "Karneval" }
     - { eu: "Santa Agata", es: "Gesänge von Haus zu Haus" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Nicht nur in Donostia, sondern auch in Bilbao = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = „nicht nur X, sondern auch Y“: *baita* steht vor dem, was hinzukommt, und *ere* dahinter.'
 ---
 
 Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu sprechen und um **Zeiten und Orte zu vergleichen** ("früher... heute", "sowohl in X als auch in Y"). Das ist der unentbehrliche Wortschatz für jedes kulturelle Gespräch auf A2-Niveau.

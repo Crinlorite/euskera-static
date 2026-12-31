@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "En basc la negació va així: SUBJECTE + ez + VERB + atribut."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Jo soc estudiant' }
+  - { eu: 'Zu irakaslea zara', es: 'Tu ets professor/a' }
+  - { eu: 'Hura medikua da', es: 'Ell/ella és metge' }
+  - { eu: 'Gu lagunak gara', es: 'Nosaltres som amics' }
+  - { eu: 'Zuek anaiak zarete', es: 'Vosaltres sou germans' }
+  - { eu: 'Haiek umeak dira', es: 'Ells són nens' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Jo no soc Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Aquest no és el meu carrer' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nosaltres no som estudiants' }
 ---
 
 En basc estàndard (*euskara batua*) hi ha set pronoms personals:

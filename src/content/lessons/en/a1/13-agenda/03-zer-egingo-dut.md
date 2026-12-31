@@ -74,6 +74,17 @@ exercises:
     es: it will be
   - eu: ekarriko dut
     es: I will bring it
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'I will go to Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'He/she will come tomorrow' }
+  - { eu: 'Pizza jango dugu', es: 'We will eat pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'I will order coffee' }
+  - { eu: 'Filma ikusiko dut', es: 'I will see the film' }
+  - { eu: 'Filma ez dut ikusiko', es: 'I will not see the film' }
+  - { eu: 'Joango al gara mendira?', es: 'Shall we go to the mountains?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'On Saturday I will work' }
 ---
 
 The **future tense** in Basque is very regular: you add a particle to the verb's base form and keep the auxiliary verb conjugated in the present. With this lesson, you'll be able to form almost any "I will do, I will go, I will see...".

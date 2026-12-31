@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (do parku): cel ruchu dostaje "-ra" (przypadek NORA). Nie myl tego z "parkean", czyli "w parku".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Co oznacza "Zertara zoaz tabernara?"

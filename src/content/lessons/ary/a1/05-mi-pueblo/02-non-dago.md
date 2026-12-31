@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "فين". مع "dago" كتسول على حاجة وحدة؛ وإلا كانو جوج ولا كتر، كنستعملو "daude": "Non daude?" (فين كاينين؟).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" معناها…'
@@ -89,6 +90,16 @@ exercises:
     es: كاين
   - eu: daude
     es: كاينين
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'الفارماسيان كاينة فالزنقة' }
+  - { eu: 'Liburuak mahaian daude', es: 'الكتوبا كاينين فوق الطبلة' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'التلميذ كاين فالقسم' }
+  - { eu: 'Aita tabernan dago', es: 'بابا فالبار' }
+  - { eu: 'Ni euskaltegian nago', es: 'أنا فال euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'بيلباو كاينة ف Bizkaia' }
+  - { eu: 'Non nago?', es: 'فين أنا؟' }
 ---
 
 دابا راك كتعرف اللاحقة **`-(e)n`** من الدرس "فين ساكن" (*Bilbon bizi naiz*). هنا غادي نستعملوها فالحومة: فين كاين كل حاجة.

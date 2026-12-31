@@ -82,6 +82,14 @@ exercises:
     es: acasă
   - eu: ohera
     es: la culcare
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'La ce oră te scoli?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'La ce oră iei micul dejun?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'La ce oră iei prânzul?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'La ce oră pleci de acasă?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'La ce oră cinezi?' }
 ---
 
 Această lecție reunește tot ce s-a învățat în unitate: ora, momentele zilei, verbele de rutină și frecvența. Scopul este să poți povesti ziua ta întreagă în bască de la început până la sfârșit.

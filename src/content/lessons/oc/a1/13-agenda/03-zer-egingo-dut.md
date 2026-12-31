@@ -74,6 +74,17 @@ exercises:
     es: serà
   - eu: ekarriko dut
     es: ac portarèi
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Anarè tà Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Vierà deman' }
+  - { eu: 'Pizza jango dugu', es: 'Minjaram pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Demanarè cafè' }
+  - { eu: 'Filma ikusiko dut', es: 'Veirè eth film' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Non veirè eth film' }
+  - { eu: 'Joango al gara mendira?', es: 'Anaram tara montanha?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Eth dissabte trabalharè' }
 ---
 
 Eth **futur** en basc ei plan regular: ahiges ua particula ath vèrb ena sua forma de basa e mantengues er auxiliar conjugat en present. Damb aguesta leccion desblòques quasi quinsevolh "harèi, anarèi, veirèi...".

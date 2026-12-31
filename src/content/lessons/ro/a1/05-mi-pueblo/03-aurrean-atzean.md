@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '„Gainean” = deasupra; „azpian” este opusul, dedesubt. Poziția vine după reper: „mahaiaren gainean” (deasupra mesei, pe masă).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" înseamnă, respectiv:'

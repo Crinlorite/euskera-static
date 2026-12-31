@@ -48,6 +48,17 @@ exercises:
       - { eu: gutxiago, es: menos }
       - { eu: pixka bat, es: un poco }
       - { eu: nahikoa, es: suficiente }
+  - id: ex-neur-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'kilo bat sagar', es: 'un kilo de manzanas' }
+    - { eu: 'bi kilo tomate', es: 'dos kilos de tomate' }
+    - { eu: 'kilo erdi piper', es: 'medio kilo de pimientos' }
+    - { eu: 'litro bat ur', es: 'un litro de agua' }
+    - { eu: 'litro erdi esne', es: 'medio litro de leche' }
+    - { eu: 'pakete bat makarroi', es: 'un paquete de macarrones' }
+    - { eu: 'botila bat ardo', es: 'una botella de vino' }
+    - { eu: 'lata bat tomate', es: 'una lata de tomate' }
 ---
 
 Saber pedir cantidades concretas es la diferencia entre "una manzana" y "un kilo de manzanas". El patrón en euskera es muy regular y siempre el mismo.

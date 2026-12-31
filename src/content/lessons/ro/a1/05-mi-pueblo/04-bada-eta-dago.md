@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negație: Aici nu există brutărie = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Cu „ez dago” (nu există), substantivul primește „-rik” după vocală: „okindegi” + rik = „okindegirik”. După consoană este „-ik”.'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferența cheie între \"dago\" și \"badago\":"

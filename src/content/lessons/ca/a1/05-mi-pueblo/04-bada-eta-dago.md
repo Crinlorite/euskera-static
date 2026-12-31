@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negació: Aquí no hi ha fleca = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Amb "ez dago" (no hi ha), el substantiu porta "-rik" després de vocal: "okindegi" + rik = "okindegirik". Després de consonant és "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferència clau entre \"dago\" i \"badago\":"

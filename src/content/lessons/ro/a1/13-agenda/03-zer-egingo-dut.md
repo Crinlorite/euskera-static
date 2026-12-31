@@ -74,6 +74,17 @@ exercises:
     es: va fi
   - eu: ekarriko dut
     es: îl voi aduce
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Voi merge la Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Va veni mâine' }
+  - { eu: 'Pizza jango dugu', es: 'Vom mânca pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Voi cere o cafea' }
+  - { eu: 'Filma ikusiko dut', es: 'Voi vedea filmul' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Nu voi vedea filmul' }
+  - { eu: 'Joango al gara mendira?', es: 'Vom merge la munte?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Sâmbătă voi lucra' }
 ---
 
 **Viitorul** în limba bască este foarte regulat: adaugi o particulă la verb în forma sa de bază și păstrezi auxiliarul conjugat la prezent. Cu această lecție vei putea forma aproape orice „voi face, voi merge, voi vedea...”.

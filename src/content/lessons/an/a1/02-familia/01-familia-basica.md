@@ -51,6 +51,11 @@ exercises:
     es: pais (os)
   - eu: anai-arrebak
     es: chirmans y chirmanas
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz ye un hombre y diz: "Mi chirmana ye Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'A chirmana d''un hombre ye "arreba"; a d''una muller, "ahizpa".'
 ---
 
 O basco tien una particularidat muito interesant en o vocabulario familiar: **a parola pa "chirmana" depende de si ye chirmana d'un hombre u d'una muller**.

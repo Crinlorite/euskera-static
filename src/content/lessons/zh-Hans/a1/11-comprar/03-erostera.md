@@ -94,6 +94,16 @@ exercises:
     es: 非常感谢！
   - eu: Zuri!
     es: 也谢谢你！（回答“谢谢”时说）
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: '请给我一公斤苹果' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: '能给我来一公斤苹果吗？' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: '我拿一公斤苹果' }
+  - { eu: 'Nolakoa nahi duzu?', es: '你想要什么样的？' }
+  - { eu: 'Zenbat nahi duzu?', es: '你想要多少？' }
+  - { eu: 'Pentsatu duzu?', es: '你想好了吗？' }
+  - { eu: 'Zenbat da dena?', es: '一共多少钱？' }
 ---
 
 这节课教你在商店里反复使用的句子。用四五个句式，你几乎可以应对任何情况。

@@ -51,6 +51,11 @@ exercises:
     es: Eltern (die)
   - eu: anai-arrebak
     es: Brüder und Schwestern
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz ist ein Mann und sagt: „Meine Schwester ist Maialen“ = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Die Schwester eines Mannes ist "arreba", die einer Frau "ahizpa".'
 ---
 
 Das Baskische hat eine sehr interessante Besonderheit im Familienwortschatz: **Das Wort für „Schwester“ hängt davon ab, ob sie die Schwester eines Mannes oder einer Frau ist**.

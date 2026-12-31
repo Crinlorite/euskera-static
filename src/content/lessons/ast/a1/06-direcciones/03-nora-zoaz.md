@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (al parque): el destín lleva "-ra" (casu NORA). Nun lu confundas con "parkean", que ye "nel parque".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: ¿Qué quier dicir «Zertara zoaz tabernara»?

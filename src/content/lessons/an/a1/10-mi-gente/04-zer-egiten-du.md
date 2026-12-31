@@ -80,6 +80,14 @@ exercises:
     es: Vive solo/a
   - eu: Lagunekin bizi da
     es: Vive con os suyos amigos
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **contar qué fa ixa persona**: an vive, an treballa, cuantos anyos tien, cómo ye o suyo día a día. Tota la conchugación va en **tercera persona**, asinas que aquí practicamos ixo.

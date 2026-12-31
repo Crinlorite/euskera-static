@@ -68,6 +68,14 @@ exercises:
     es: Toma!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Moitas grazas, estaba moi bo
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quince euros con vinte céntimos' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagarei en efectivo' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí ten o cambio' }
+  - { eu: 'Zuri! Agur!', es: 'A ti! Adeus!' }
+  - { eu: 'Hurrengora arte!', es: 'Ata a próxima!' }
 ---
 
 O peche da comida ten o seu pequeno guión: pedir a conta, pagar e despedirse.

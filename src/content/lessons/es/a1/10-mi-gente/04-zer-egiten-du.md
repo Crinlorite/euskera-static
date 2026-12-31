@@ -49,6 +49,14 @@ exercises:
       - { eu: 'Bi seme-alaba ditu', es: 'Tiene dos hijos' }
       - { eu: 'Bakarrik bizi da', es: 'Vive solo/a' }
       - { eu: 'Lagunekin bizi da', es: 'Vive con sus amigos' }
+  - id: ex-10-04-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+    - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+    - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+    - { eu: 'Zer da bera?', es: 'Medikua da' }
+    - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Una vez sabes presentar a alguien (*Hau X da*), el siguiente paso natural es **contar qué hace esa persona**: dónde vive, dónde trabaja, cuántos años tiene, cómo es su día a día. Toda la conjugación va en **tercera persona**, así que aquí practicamos eso.

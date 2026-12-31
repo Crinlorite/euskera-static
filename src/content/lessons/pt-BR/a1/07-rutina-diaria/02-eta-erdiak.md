@@ -81,6 +81,17 @@ exercises:
     es: São dez para as oito
   - eu: Sei eta erdiak dira
     es: São seis e meia
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 Para os minutos em basco, há três construções que dominam quase tudo: **eta erdiak** (e meia), **eta laurden** (e um quarto) e **gutxi** (menos). O truque está em saber onde se coloca cada coisa.

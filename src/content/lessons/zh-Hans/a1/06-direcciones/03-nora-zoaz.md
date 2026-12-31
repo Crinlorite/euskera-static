@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '“Parke” + ra = “parkera”（去公园）：目的地要加“-ra”（NORA格）。不要与“parkean”混淆，后者意为“在公园里”。'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: “Zertara zoaz tabernara?”是什么意思？

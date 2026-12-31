@@ -85,6 +85,11 @@ exercises:
     es: À plus tard
   - eu: Eskerrik asko
     es: Merci beaucoup
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Bon après-midi = Arratsalde ___.'
+  answers: ['on']
+  explanation: '« On » signifie « bon » et apparaît dans de nombreuses salutations : « egun on », « eguerdi on », « arratsalde on ».'
 ---
 
 En basque, les salutations changent selon le moment de la journée. La formule universelle et la plus courante est **Kaixo**, qui s'utilise à toute heure avec presque n'importe qui — un peu comme « bonjour » ou « salut » en français. **Hepa** ou **Aupa** sont des alternatives encore plus informelles, surtout entre jeunes et amis.

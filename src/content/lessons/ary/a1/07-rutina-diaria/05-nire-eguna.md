@@ -82,6 +82,14 @@ exercises:
     es: للدار
   - eu: ohera
     es: للناموسية
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'فوقاش كتناض؟' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'فوقاش كتفطر؟' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'فوقاش كتغدا؟' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'فوقاش كتخرج من الدار؟' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'فوقاش كتعشا؟' }
 ---
 
 هاد الدرس كيجمع كلشي ديال الوحدة: الساعة، أوقات النهار، أفعال الروتين والتكرار. الهدف هو تقدر تعاود نهارك كامل بالباسكية من الأول حتى للخر.

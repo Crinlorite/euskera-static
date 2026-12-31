@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = sopra; "azpian" è il contrario, sotto. La posizione va dopo il riferimento: "mahaiaren gainean" (sopra il tavolo).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" significano, rispettivamente:'

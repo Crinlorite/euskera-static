@@ -68,6 +68,14 @@ exercises:
     es: Tieni!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Grazie mille, era molto buono
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quindici euro e venti centesimi' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagherò in contanti' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Ecco il resto' }
+  - { eu: 'Zuri! Agur!', es: 'Grazie a te! Ciao!' }
+  - { eu: 'Hurrengora arte!', es: 'Alla prossima!' }
 ---
 
 La conclusione del pasto ha il suo piccolo copione: chiedere il conto, pagare e congedarsi.

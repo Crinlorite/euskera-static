@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "sama", moomeelu "ni" (man), te dafay jiitu tur bi: "nire ama" (sama yaay). Bul ko jaxase ak "zure" (sa) walla "bere" (-am).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Naka lañuy waxe "sunu kër" ci euskera?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" mooy moomeelu "nun".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'sama yaay' }
+  - { eu: 'Zure aita', es: 'sa baay' }
+  - { eu: 'Bere arreba', es: 'rakkam bu jigéen (rakku góor)' }
+  - { eu: 'Gure etxea', es: 'sunu kër' }
+  - { eu: 'Zuen lagunak', es: 'seen xarit yi (yeen)' }
+  - { eu: 'Beren autoa', es: 'seen wotoor (ñoom)' }
+  - { eu: 'Nire aita Mattin da', es: 'Sama baay mooy Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'Fan la sa yaay jóge?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Rakkam bu jigéen Donostia la jóge' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Sunu maam yi dëkk nañu ci Bilbao' }
 ---
 
 Moomeel yi ci euskera, nga teg leen **ci kanam tur bi** (nom), ni ci wolof. Soppeekuwuñu ci góor walla jigéen bu li ñu moom (amul "bu góor" ak "bu jigéen", *nire* rekk).

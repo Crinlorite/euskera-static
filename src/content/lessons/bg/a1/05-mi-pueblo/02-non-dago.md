@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "къде". С "dago" питаш за едно нещо; ако са няколко, се използва "daude": "Non daude?" (къде са?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" означава…'
@@ -89,6 +90,16 @@ exercises:
     es: е (някъде)
   - eu: daude
     es: са (някъде)
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Аптеката е на улицата' }
+  - { eu: 'Liburuak mahaian daude', es: 'Книгите са на масата' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Ученикът е в класната стая' }
+  - { eu: 'Aita tabernan dago', es: 'Татко е в бара' }
+  - { eu: 'Ni euskaltegian nago', es: 'Аз съм в euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Билбао е в Биская' }
+  - { eu: 'Non nago?', es: 'Къде съм?' }
 ---
 
 Вече познаваш наставката **`-(e)n`** от урока "Къде живееш" (*Bilbon bizi naiz*). Тук я прилагаме към квартала: къде се намира всяко нещо.

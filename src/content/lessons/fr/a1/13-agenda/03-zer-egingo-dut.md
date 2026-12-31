@@ -74,6 +74,17 @@ exercises:
     es: ce sera
   - eu: ekarriko dut
     es: je l'apporterai
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'J''irai à Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Il/Elle viendra demain' }
+  - { eu: 'Pizza jango dugu', es: 'Nous mangerons de la pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Je commanderai un café' }
+  - { eu: 'Filma ikusiko dut', es: 'Je verrai le film' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Je ne verrai pas le film' }
+  - { eu: 'Joango al gara mendira?', es: 'Irons-nous à la montagne ?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Samedi, je travaillerai' }
 ---
 
 Le **futur** en basque est très régulier : on ajoute une particule au verbe à sa forme de base et on garde l'auxiliaire conjugué au présent. Avec cette leçon, vous débloquerez presque tous les "je ferai, j'irai, je verrai...".

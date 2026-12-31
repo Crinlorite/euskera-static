@@ -45,6 +45,7 @@ exercises:
   prompt: In my town there is no hospital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"There is no" = "ez dago" + noun with "-rik": "ospitalerik". To say that there is one, on the other hand, use "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: What question does someone ask to find out where the bakery is?

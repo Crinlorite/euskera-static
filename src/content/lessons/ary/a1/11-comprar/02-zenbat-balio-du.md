@@ -73,6 +73,15 @@ exercises:
     es: الفلوس
   - eu: kanbioa
     es: الصرف (الباقي)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'القرعة كتسوا 4 أورو' }
+  - { eu: 'Hau garestia da!', es: 'هادشي غالي!' }
+  - { eu: 'Merkeak ere ez!', es: 'حتى هوما ماشي رخاص!' }
+  - { eu: 'Zenbat da dena?', es: 'شحال كلشي؟' }
+  - { eu: 'Tori!', es: 'هاك!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'ها الصرف ديالك' }
 ---
 
 باش تقضي، خاصك تعرف تسول على الثمن وتفهم الجواب. فالباسكية كاينين جوج ديال الأسئلة الأساسية، على حساب واش كتشوف شي حاجة فالكونطوار ولا بغيتي تخلص.

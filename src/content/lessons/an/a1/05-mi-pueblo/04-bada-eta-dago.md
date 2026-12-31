@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negación: Aquí no bi ha panadería = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Con "ez dago" (no bi ha), o substantivo leva "-rik" dezaga de vocal: "okindegi" + rik = "okindegirik". Dezaga de consonant ye "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferencia clau entre \"dago\" y \"badago\":"

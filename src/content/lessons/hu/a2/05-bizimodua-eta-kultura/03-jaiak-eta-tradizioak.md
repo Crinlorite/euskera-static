@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "a bilbaói Nagy Hét" }
     - { eu: "Aratusteak", es: "farsang" }
     - { eu: "Santa Agata", es: "házról házra éneklés" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Nemcsak Donostiában, hanem Bilbaóban is = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "nemcsak X, hanem Y is": a *baita* a hozzátett elem előtt áll, az *ere* pedig mögötte, mint a magyar "is".'
 ---
 
 Ez a lecke megadja az eszközöket ahhoz, hogy **ünnepekről és szokásokról** beszélj, és hogy **korokat és helyeket hasonlíts össze** ("régen... most", "X-ben is, Y-ban is"). Ez a nélkülözhetetlen szókincs bármilyen A2-es kulturális beszélgetéshez.

@@ -73,6 +73,15 @@ exercises:
     es: 돈
   - eu: kanbioa
     es: 거스름돈
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: '그 병은 4유로입니다' }
+  - { eu: 'Hau garestia da!', es: '이거 비싸요!' }
+  - { eu: 'Merkeak ere ez!', es: '싸지도 않아요!' }
+  - { eu: 'Zenbat da dena?', es: '전부 얼마예요?' }
+  - { eu: 'Tori!', es: '여기요!' }
+  - { eu: 'Hemen daukazu kanbioa', es: '여기 거스름돈 있습니다' }
 ---
 
 쇼핑을 하려면 가격을 묻고 답을 이해하는 방법을 알아야 합니다. 바스크어에는 진열대에서 특정 상품을 보고 있을 때와 계산할 때, 상황에 따라 두 가지 기본 질문이 있습니다.

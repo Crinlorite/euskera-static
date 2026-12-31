@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = فوق؛ وعكسها "azpian"، أي تحت. تأتي كلمة الموضع بعد الاسم، لا قبله كما في العربية: "mahaiaren gainean" (فوق الطاولة).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen"، "hor"، "han" تعني على التوالي:'

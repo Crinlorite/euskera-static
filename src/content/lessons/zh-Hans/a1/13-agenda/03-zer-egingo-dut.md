@@ -74,6 +74,17 @@ exercises:
     es: 它将会是
   - eu: ekarriko dut
     es: 我会带它来
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: '我会去毕尔巴鄂' }
+  - { eu: 'Bihar etorriko da', es: '他/她明天会来' }
+  - { eu: 'Pizza jango dugu', es: '我们会吃披萨' }
+  - { eu: 'Kafea eskatuko dut', es: '我会点咖啡' }
+  - { eu: 'Filma ikusiko dut', es: '我会看这部电影' }
+  - { eu: 'Filma ez dut ikusiko', es: '我不会看这部电影' }
+  - { eu: 'Joango al gara mendira?', es: '我们会去山里吗？' }
+  - { eu: 'Larunbatean lan egingo dut', es: '星期六我会工作' }
 ---
 
 巴斯克语中的**将来时**非常规则：你只需在动词的基本形式后加上一个助词，助动词则保持现在时形式。学完这一课，你几乎能解锁所有的“我会做、我会去、我会看……”。

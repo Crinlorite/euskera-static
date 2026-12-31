@@ -63,6 +63,7 @@ exercises:
   - iść / przychodzić
   - otwierać / zamykać
   answer: 0
+  explanation: '"Sartu" = wchodzić (do środka); "irten" = wychodzić. "Wchodzić na górę / schodzić" to "igo / jaitsi", a "iść / przychodzić" to "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

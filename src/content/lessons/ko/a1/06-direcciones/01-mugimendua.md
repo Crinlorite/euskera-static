@@ -63,6 +63,7 @@ exercises:
   - 가다 / 오다
   - 열다 / 닫다
   answer: 0
+  explanation: '"Sartu" = 들어가다; "irten" = 나가다. "올라가다 / 내려가다"는 "igo / jaitsi"이고, "가다 / 오다"는 "joan / etorri"입니다.'
 - id: ex-mu-fc
   type: flashcards
   cards:

@@ -22,6 +22,7 @@ exercises:
     prompt: '"Lehengusu" es...'
     options: [primo, hermano, abuelo, suegro]
     answer: 0
+    explanation: '"Lehengusu" = "primo"; "lehengusina" es "prima". "Suegro" se dice "aitaginarreba".'
   - id: ex-fe-fc
     type: flashcards
     cards:
@@ -34,6 +35,11 @@ exercises:
       - { eu: amaginarreba, es: suegra }
       - { eu: koinatu, es: cuñado }
       - { eu: koinata, es: cuñada }
+  - id: ex-fe-fb1
+    type: fill-in-blank
+    prompt: '"Nire ___ Bilbon bizi da" = Mi tío vive en Bilbao. (La palabra acaba en "-ba", como "izeba".)'
+    answers: ['osaba']
+    explanation: '"Osaba" = tío; "izeba" es "tía".'
 ---
 
 Más allá de padres, hermanos e hijos, la familia se extiende con tíos, primos, sobrinos y la familia política. Aquí tienes el vocabulario más usado.

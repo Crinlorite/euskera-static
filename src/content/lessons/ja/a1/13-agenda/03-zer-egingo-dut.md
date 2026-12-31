@@ -74,6 +74,17 @@ exercises:
     es: 〜でしょう
   - eu: ekarriko dut
     es: それを持ってきます
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'ビルバオへ行きます' }
+  - { eu: 'Bihar etorriko da', es: '明日来ます' }
+  - { eu: 'Pizza jango dugu', es: 'ピザを食べます' }
+  - { eu: 'Kafea eskatuko dut', es: 'コーヒーを注文します' }
+  - { eu: 'Filma ikusiko dut', es: 'その映画を見ます' }
+  - { eu: 'Filma ez dut ikusiko', es: 'その映画は見ません' }
+  - { eu: 'Joango al gara mendira?', es: '山へ行きますか？' }
+  - { eu: 'Larunbatean lan egingo dut', es: '土曜日に働きます' }
 ---
 
 バスク語の**未来**は非常に規則的です。動詞の原形に特定の語尾をつけ、助動詞は現在形のまま使います。このレッスンを終えれば、「〜します」「行きます」「見ます」といった、ほとんどの未来表現が使えるようになります。

@@ -68,6 +68,14 @@ exercises:
     es: Proszę!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Dziękuję bardzo, było bardzo dobre
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Piętnaście euro i dwadzieścia centów' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Zapłacę gotówką' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Oto reszta' }
+  - { eu: 'Zuri! Agur!', es: 'To ja dziękuję! Do widzenia!' }
+  - { eu: 'Hurrengora arte!', es: 'Do następnego razu!' }
 ---
 
 Zakończenie posiłku ma swój mały scenariusz: prośba o rachunek, płacenie i pożegnanie.

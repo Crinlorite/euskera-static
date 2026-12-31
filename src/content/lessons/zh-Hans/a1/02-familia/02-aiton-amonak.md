@@ -33,6 +33,15 @@ exercises:
   - 岳父/公公
   answer: 1
   explanation: “Biloba” 是孙子/孙女。它没有性别标记。
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: '兄弟姐妹' }
+  - { eu: 'aitona-amonak', es: '祖父母' }
+  - { eu: 'seme-alabak', es: '子女' }
+  - { eu: 'Nire aitona Ekaitz da', es: '我的祖父是 Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: '祖母非常和蔼' }
+  - { eu: 'Bi biloba ditu', es: '他/她有两个孙辈' }
 ---
 
 在巴斯克语中，祖父母是 **aitona** (祖父) 和 **amona** (祖母)。复数形式更常用组合词 **aitona-amonak**，意思是“祖父母”（指祖父祖母两人）。你也会看到 *aiton-amonak*，这是传统形式；Euskaltzaindia 词典给出的是 *aitona-amonak*。

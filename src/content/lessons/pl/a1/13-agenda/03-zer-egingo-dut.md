@@ -74,6 +74,17 @@ exercises:
     es: będzie
   - eu: ekarriko dut
     es: przyniosę to
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Pojadę do Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Przyjdzie jutro' }
+  - { eu: 'Pizza jango dugu', es: 'Zjemy pizzę' }
+  - { eu: 'Kafea eskatuko dut', es: 'Poproszę o kawę' }
+  - { eu: 'Filma ikusiko dut', es: 'Obejrzę film' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Nie obejrzę filmu' }
+  - { eu: 'Joango al gara mendira?', es: 'Pójdziemy w góry?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'W sobotę będę pracować' }
 ---
 
 **Czas przyszły** w języku baskijskim jest bardzo regularny: dodajesz partykułę do formy podstawowej czasownika i zachowujesz czasownik posiłkowy odmieniony w czasie teraźniejszym. Dzięki tej lekcji odblokujesz niemal każde "zrobię, pójdę, zobaczę...".

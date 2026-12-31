@@ -74,6 +74,17 @@ exercises:
     es: dina nekk
   - eu: ekarriko dut
     es: dinaa ko indi
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Dinaa dem Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Dina ñëw ëllëg' }
+  - { eu: 'Pizza jango dugu', es: 'Dinanu lekk pisa' }
+  - { eu: 'Kafea eskatuko dut', es: 'Dinaa laaj kafe' }
+  - { eu: 'Filma ikusiko dut', es: 'Dinaa seetaan film bi' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Duma seetaan film bi' }
+  - { eu: 'Joango al gara mendira?', es: 'Ndax dinanu dem tund?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Gaawu dinaa liggéey' }
 ---
 
 **Futir** ci euskera dafa topp benn yoon rekk: nga yokk partikil ci jëf (verbe) bi ci meloom bu njëkk, te nga denc jëf ju taxaw (auxiliaire) bi ci prezan. Ak njàng bii mën nga ubbi lu nekk ci "dinaa def, dinaa dem, dinaa gis...".

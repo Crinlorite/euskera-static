@@ -42,6 +42,16 @@ exercises:
     es: مزيان، شكرا
   - eu: Ni ere ondo
     es: حتى أنا مزيان
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'أنا Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'واش نتا Hodei؟' }
+  - { eu: 'Hura Hodei da', es: 'هو Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'أنا Maialen' }
+  - { eu: 'Hura Maialen da', es: 'هي Maialen' }
+  - { eu: 'Zer moduz?', es: 'لاباس؟' }
+  - { eu: 'Ni ere ondo', es: 'حتى أنا مزيان' }
 ---
 
 باش تقدّم راسك بالباسكية كتكفيك صيغة ساهلة بزاف: **Ni** (أنا) + سميتك + **naiz** (كنكون).

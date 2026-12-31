@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "Selmana Grande de Bilbao" }
     - { eu: "Aratusteak", es: "antroxu" }
     - { eu: "Santa Agata", es: "cánticos peles cases" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Non solo en Donostia, tamién en Bilbao = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "non solo X, tamién Y": *baita* va delantre de lo que s''amiesta y *ere*, detrás.'
 ---
 
 Esta lleición date les ferramientes pa falar de **fiestes y costumes** y pa **comparar dómines y llugares** ("antes... agora", "tantu en X como n'Y"). Ye'l vocabulariu imprescindible pa cualquier conversación cultural n'A2.

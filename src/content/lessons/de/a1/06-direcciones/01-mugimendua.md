@@ -63,6 +63,7 @@ exercises:
   - gehen / kommen
   - öffnen / schließen
   answer: 0
+  explanation: '„Sartu“ = hineingehen; „irten“ = hinausgehen. „Hinaufgehen / hinuntergehen“ ist „igo / jaitsi“, und „gehen / kommen“ ist „joan / etorri“.'
 - id: ex-mu-fc
   type: flashcards
   cards:

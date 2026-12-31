@@ -80,6 +80,14 @@ exercises:
     es: Mieszka sam/sama
   - eu: Lagunekin bizi da
     es: Mieszka ze swoimi przyjaciółmi
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Kiedy już potrafisz kogoś przedstawić (*Hau X da*), naturalnym kolejnym krokiem jest **opowiedzenie, co ta osoba robi**: gdzie mieszka, gdzie pracuje, ile ma lat, jak wygląda jej dzień. Cała koniugacja jest w **trzeciej osobie**, więc właśnie to tutaj ćwiczymy.

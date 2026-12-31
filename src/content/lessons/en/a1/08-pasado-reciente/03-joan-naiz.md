@@ -91,6 +91,15 @@ exercises:
     es: I have gotten sick
   - eu: egon naiz
     es: I have been
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'I have gone' }
+  - { eu: 'Joan zara', es: 'You (sg.) have gone' }
+  - { eu: 'Joan da', es: 'He/She has gone' }
+  - { eu: 'Joan gara', es: 'We have gone' }
+  - { eu: 'Joan zarete', es: 'You (pl.) have gone' }
+  - { eu: 'Joan dira', es: 'They have gone' }
 ---
 
 **Intransitive verbs** are those that **don't take an object**: you don't *go something* — you simply *wake up*, *go*, *come*. In Basque, these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:

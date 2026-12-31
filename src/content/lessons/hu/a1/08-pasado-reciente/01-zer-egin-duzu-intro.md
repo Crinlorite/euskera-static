@@ -73,6 +73,17 @@ exercises:
     es: reggeliztem
   - eu: esnatu naiz
     es: felébredtem
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'megyek' }
+  - { eu: 'Joan naiz', es: 'elmentem' }
+  - { eu: 'Jaten dut', es: 'eszem' }
+  - { eu: 'Jan dut', es: 'ettem' }
+  - { eu: 'Etortzen naiz', es: 'jövök' }
+  - { eu: 'Etorri naiz', es: 'eljöttem' }
+  - { eu: 'Ikusten dut', es: 'látok' }
+  - { eu: 'Ikusi dut', es: 'láttam' }
 ---
 
 Baszkul ahhoz, hogy elmondd, mit csináltál nemrég — főleg ma —, az **orainaldi burutua** (szó szerint "befejezett jelen") alakot használjuk, amely a magyar múlt időnek felel meg (*ettem / elmentem*). Ezt nevezzük **közelmúltnak**.

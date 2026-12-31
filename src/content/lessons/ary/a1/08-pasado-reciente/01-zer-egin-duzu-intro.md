@@ -73,6 +73,17 @@ exercises:
     es: فطرت
   - eu: esnatu naiz
     es: فقت
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'كنمشي' }
+  - { eu: 'Joan naiz', es: 'مشيت' }
+  - { eu: 'Jaten dut', es: 'كناكل' }
+  - { eu: 'Jan dut', es: 'كليت' }
+  - { eu: 'Etortzen naiz', es: 'كنجي' }
+  - { eu: 'Etorri naiz', es: 'جيت' }
+  - { eu: 'Ikusten dut', es: 'كنشوف' }
+  - { eu: 'Ikusi dut', es: 'شفت' }
 ---
 
 فالباسكية، باش تحكي شنو درتي من قريب — خصوصا اليوم — كنستعملو **orainaldi burutua** (حرفيا "الحاضر التام")، اللي كيقابل *كليت / مشيت* فالدارجة. هادا هو اللي كنسميوه **الماضي القريب**.

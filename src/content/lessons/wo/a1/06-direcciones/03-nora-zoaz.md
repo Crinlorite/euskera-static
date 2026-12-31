@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (jëm parkk bi): barab bi ngay jëm dafay am "-ra" (kas NORA). Bul ko jaxase ak "parkean", maanaam "ci parkk bi".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Lan mooy maanaa "Zertara zoaz tabernara?"

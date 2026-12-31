@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. The first four numbers are: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: I don't have any brothers (negation with -rik)
   - eu: Zenbat urte dituzu?
     es: How old are you?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'I have one brother' }
+  - { eu: 'Bi anaia ditut', es: 'I have two brothers' }
+  - { eu: 'Ez dut anaiarik', es: 'I don''t have any brothers' }
+  - { eu: 'Hiru seme ditut', es: 'I have three sons' }
+  - { eu: 'Familia handi bat dut', es: 'I have a big family' }
+  - { eu: 'Zure familia handia da?', es: 'Is your family big?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'I am thirty years old' }
 ---
 
 To talk about how many members a family has, we use:

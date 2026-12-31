@@ -63,6 +63,7 @@ exercises:
   - a merge / a veni
   - a deschide / a închide
   answer: 0
+  explanation: '„Sartu” = a intra; „irten” = a ieși. „A urca / a coborî” este „igo / jaitsi”, iar „a merge / a veni” este „joan / etorri”.'
 - id: ex-mu-fc
   type: flashcards
   cards:

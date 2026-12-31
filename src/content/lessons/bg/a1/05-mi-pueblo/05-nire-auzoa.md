@@ -45,6 +45,7 @@ exercises:
   prompt: В моето село няма болница = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Няма" = "ez dago" + съществително с "-rik": "ospitalerik". А за да кажеш, че има болница, се използва "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Какво пита човек, който иска да знае къде е пекарната?

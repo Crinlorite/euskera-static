@@ -46,6 +46,16 @@ exercises:
       - { eu: 'Nahiago dut...', es: 'Prefiero...' }
       - { eu: 'Ez dut nahi', es: 'No quiero' }
       - { eu: 'Ez zait gustatzen', es: 'No me gusta' }
+  - id: ex-esk-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Hasteko, entsalada', es: 'Para empezar, ensalada' }
+    - { eu: 'Bigarrenerako, legatza', es: 'De segundo, merluza' }
+    - { eu: 'Postrerako, izozkia', es: 'De postre, helado' }
+    - { eu: 'Edateko, ardo zuria', es: 'Para beber, vino blanco' }
+    - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Para mí, merluza, ¿y para ti?' }
+    - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Para mí merluza y para él/ella carne' }
+    - { eu: 'Nahiago dut arraina haragia baino', es: 'Prefiero el pescado a la carne' }
 ---
 
 Esta lección reúne las fórmulas para pedir en mesa: estructurar lehen/bigarren/postrea, decir "para mí" y mostrar preferencias.

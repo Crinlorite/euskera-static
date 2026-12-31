@@ -36,6 +36,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Mahaiaren ___ daude liburuak (los libros están encima de la mesa).'
     answers: [gainean, gainaldean]
+    explanation: '"Gainean" = encima; "azpian" es lo contrario, debajo. La posición va detrás de la referencia: "mahaiaren gainean" (encima de la mesa).'
   - id: ex-aatz-mc3
     type: multiple-choice
     prompt: '"Hemen", "hor", "han" significan, respectivamente:'

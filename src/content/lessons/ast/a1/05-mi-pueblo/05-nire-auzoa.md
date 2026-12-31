@@ -45,6 +45,7 @@ exercises:
   prompt: Nel mio pueblu nun hai hospital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Nun hai" = "ez dago" + sustantivu con "-rik": "ospitalerik". Sicasí, pa dicir qu''hai ún úsase "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: ¿Qué entruga fai daquién que quier saber ónde ta la panadería?

@@ -32,6 +32,7 @@ exercises:
   - güelu
   - suegru
   answer: 0
+  explanation: '"Lehengusu" = "primu"; "lehengusina" ye "prima". "Suegru" dizse "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cuñáu
   - eu: koinata
     es: cuñada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = El mio tíu vive en Bilbao. (La pallabra acaba en "-ba", como "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = tíu; "izeba" ye "tía".'
 ---
 
 Más allá de padres, hermanos y fíos, la familia estiéndese con tíos, primos, sobrinos y la familia política. Equí tienes el vocabulariu más usáu.

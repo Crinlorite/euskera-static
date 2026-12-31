@@ -32,6 +32,7 @@ exercises:
   - grandfather
   - father-in-law
   answer: 0
+  explanation: '"Lehengusu" = "cousin (male)"; a female cousin is "lehengusina". "Father-in-law" is "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: brother-in-law
   - eu: koinata
     es: sister-in-law
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = My uncle lives in Bilbao. (The word ends in "-ba", like "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = uncle; "izeba" is "aunt".'
 ---
 
 Beyond parents, siblings, and children, the family extends to aunts and uncles, cousins, nephews/nieces, and in-laws. Here is the most common vocabulary.

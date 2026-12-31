@@ -68,6 +68,14 @@ exercises:
     es: Tiens !
   - eu: Eskerrik asko, oso goxo zegoen
     es: Merci beaucoup, c'était très bon
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quinze euros et vingt centimes' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Je paierai en espèces' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Voici votre monnaie' }
+  - { eu: 'Zuri! Agur!', es: 'À vous ! Au revoir !' }
+  - { eu: 'Hurrengora arte!', es: 'À la prochaine !' }
 ---
 
 La fin du repas a son petit scénario : demander l'addition, payer et prendre congé.

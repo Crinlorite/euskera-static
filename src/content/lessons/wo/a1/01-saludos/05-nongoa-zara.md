@@ -65,6 +65,16 @@ exercises:
     es: Dëkk naa ci Donostia
   - eu: Madrilen bizi naiz
     es: Dëkk naa ci Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Donostia laa jóge' }
+  - { eu: 'Donostian bizi naiz', es: 'Dëkk naa ci Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Pamplona laa jóge' }
+  - { eu: 'Iruñean bizi naiz', es: 'Dëkk naa ci Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Ak kan nga dëkk?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Dëkk naa man rekk' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Dëkk naa ak sama waajur yi' }
 ---
 
 Njàng bii, ñaari laaj yu ñuy faral a jaxase lañu: **fan nga jóge** (jóge) ak **fan nga dëkk** (fan nga dëkk léegi). Ci euskera, dañu leen di defar ak sufiks (suffixe) yu wuute.

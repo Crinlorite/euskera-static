@@ -43,6 +43,7 @@ exercises:
   prompt: Merg la Pamplona cu trenul = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '„Tren” + ez = „trenez” (cu trenul): mijlocul de transport primește „-z”, iar după consoană „-ez”. „Iruñera” este destinația (la Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: „Bilbora hegazkinez doaz” înseamnă…

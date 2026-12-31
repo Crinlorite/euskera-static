@@ -73,6 +73,17 @@ exercises:
     es: 我吃过早餐了
   - eu: esnatu naiz
     es: 我醒了
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: '我去' }
+  - { eu: 'Joan naiz', es: '我去了' }
+  - { eu: 'Jaten dut', es: '我吃' }
+  - { eu: 'Jan dut', es: '我吃过了' }
+  - { eu: 'Etortzen naiz', es: '我来' }
+  - { eu: 'Etorri naiz', es: '我来了' }
+  - { eu: 'Ikusten dut', es: '我看' }
+  - { eu: 'Ikusi dut', es: '我看过了' }
 ---
 
 在巴斯克语中，要讲述不久前——尤其是今天——做过的事情，我们会使用 **orainaldi burutua**（字面意思是“现在完成时”），它相当于中文的“（今天）吃了 / 去了”。这就是所谓的**最近过去时**。

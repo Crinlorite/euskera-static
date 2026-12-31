@@ -72,6 +72,16 @@ exercises:
     es: Я был(а) спокоен/спокойна
   - eu: Asko ikasi dut
     es: Я многому научился/научилась
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Каждый день я просыпаюсь в семь' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Обычно я пью кофе' }
+  - { eu: 'Gaur tea hartu dut', es: 'Сегодня я пил(а) чай' }
+  - { eu: 'Etxetik atera naiz', es: 'Я вышел/вышла из дома' }
+  - { eu: 'Tostadak jan ditut', es: 'Я съел(а) тосты' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Я поговорил(а) с друзьями' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Я вздремнул(а) после обеда' }
 ---
 
 Этот урок объединяет весь материал раздела: недавнее прошлое с двумя вспомогательными глаголами, временные маркеры, части дня и повседневные глаголы. Цель — чтобы вы могли рассказать о своём дне целиком.

@@ -94,6 +94,16 @@ exercises:
     es: どうもありがとうございます！
   - eu: Zuri!
     es: こちらこそ！（ありがとうへの返事）
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'りんごを1キロください' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'りんごを1キロいただけますか？' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'りんごを1キロいただきます' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'どのようなものがよろしいですか？' }
+  - { eu: 'Zenbat nahi duzu?', es: 'どれくらいご入用ですか？' }
+  - { eu: 'Pentsatu duzu?', es: 'お決まりですか？' }
+  - { eu: 'Zenbat da dena?', es: '全部でおいくらですか？' }
 ---
 
 このレッスンでは、お店で何度も繰り返されるフレーズを学びます。4つか5つの決まり文句で、ほとんどの状況に対応できます。

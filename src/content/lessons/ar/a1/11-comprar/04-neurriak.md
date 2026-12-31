@@ -80,6 +80,17 @@ exercises:
     es: قليلاً
   - eu: nahikoa
     es: كافٍ
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'كيلو من التفاح' }
+  - { eu: 'bi kilo tomate', es: 'كيلوان من الطماطم' }
+  - { eu: 'kilo erdi piper', es: 'نصف كيلو من الفلفل' }
+  - { eu: 'litro bat ur', es: 'لتر من الماء' }
+  - { eu: 'litro erdi esne', es: 'نصف لتر من الحليب' }
+  - { eu: 'pakete bat makarroi', es: 'عبوة من المعكرونة' }
+  - { eu: 'botila bat ardo', es: 'زجاجة من النبيذ' }
+  - { eu: 'lata bat tomate', es: 'علبة من الطماطم' }
 ---
 
 معرفة كيفية طلب كميات محددة هي الفرق بين "تفاحة واحدة" و"كيلو من التفاح". النمط في لغة الباسك منتظم جداً وهو نفسه دائماً.

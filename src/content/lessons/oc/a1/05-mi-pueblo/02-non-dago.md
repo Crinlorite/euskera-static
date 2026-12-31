@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "a on". Damb "dago" demandes per ua soleta causa; se son diuèrses, s''emplegue "daude": "Non daude?" (a on son?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" vò díder…'
@@ -89,6 +90,16 @@ exercises:
     es: ei
   - eu: daude
     es: son
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Era farmàcia ei en carrèr' }
+  - { eu: 'Liburuak mahaian daude', es: 'Es libres son ena taula' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Er alumne ei ena aula' }
+  - { eu: 'Aita tabernan dago', es: 'Eth pair ei en bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Jo sò en euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao ei en Bizkaia' }
+  - { eu: 'Non nago?', es: 'A on sò?' }
 ---
 
 Ja coneishes eth sufix **`-(e)n`** dera leccion "A on viues" (*Bilbon bizi naiz*). Aciu l'apliquem ath barri: a on ei cada causa.

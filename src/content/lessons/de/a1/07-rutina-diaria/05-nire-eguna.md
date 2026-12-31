@@ -82,6 +82,14 @@ exercises:
     es: nach Hause
   - eu: ohera
     es: ins Bett
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'Um wie viel Uhr stehst du auf?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'Um wie viel Uhr frühstückst du?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'Um wie viel Uhr isst du zu Mittag?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'Um wie viel Uhr verlässt du das Haus?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'Um wie viel Uhr isst du zu Abend?' }
 ---
 
 Diese Lektion verbindet alles aus dieser Einheit: Uhrzeit, Tageszeiten, Verben für den Tagesablauf und Häufigkeit. Das Ziel ist, dass du deinen ganzen Tag von Anfang bis Ende auf Baskisch erzählen kannst.

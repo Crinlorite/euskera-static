@@ -42,6 +42,16 @@ exercises:
     es: Bien, gracies
   - eu: Ni ere ondo
     es: Yo tamién bien
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Soi Hodei' }
+  - { eu: 'Zu Hodei zara?', es: '¿Yes Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Él ye Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Soi Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ella ye Maialen' }
+  - { eu: 'Zer moduz?', es: '¿Qué tal?' }
+  - { eu: 'Ni ere ondo', es: 'Yo tamién bien' }
 ---
 
 Pa presentase n'eusquera abonda una fórmula bien cenciella: **Ni** (yo) + el to nome + **naiz** (soi).

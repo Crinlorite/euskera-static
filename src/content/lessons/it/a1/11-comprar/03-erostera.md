@@ -94,6 +94,16 @@ exercises:
     es: Grazie mille!
   - eu: Zuri!
     es: A Lei! (risposta a grazie)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dammi un chilo di mele, per favore' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Mi dà un chilo di mele?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Prendo un chilo di mele' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Come lo vuole?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Quanto ne vuole?' }
+  - { eu: 'Pentsatu duzu?', es: 'Ci ha pensato?' }
+  - { eu: 'Zenbat da dena?', es: 'Quant''è in tutto?' }
 ---
 
 Questa lezione insegna le frasi che si ripetono continuamente in negozio. Con quattro o cinque formule puoi risolvere quasi ogni situazione.

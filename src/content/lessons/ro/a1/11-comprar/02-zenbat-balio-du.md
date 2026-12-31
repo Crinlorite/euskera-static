@@ -73,6 +73,15 @@ exercises:
     es: bani
   - eu: kanbioa
     es: rest
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Sticla costă 4 euro' }
+  - { eu: 'Hau garestia da!', es: 'Asta este scump!' }
+  - { eu: 'Merkeak ere ez!', es: 'Nici ieftini nu sunt!' }
+  - { eu: 'Zenbat da dena?', es: 'Cât costă totul?' }
+  - { eu: 'Tori!', es: 'Poftim!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aici aveți restul' }
 ---
 
 Pentru a face cumpărături, trebuie să știi cum să întrebi prețul și să înțelegi răspunsul. În bască există două întrebări de bază, în funcție de faptul dacă te uiți la un produs pe tejghea sau vrei deja să plătești.

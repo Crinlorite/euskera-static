@@ -43,6 +43,7 @@ exercises:
   prompt: 'Отрицание: Здесь нет пекарни = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'С "ez dago" (нет) существительное получает "-rik", если оканчивается на гласную: "okindegi" + rik = "okindegirik". Если на согласную — "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Ключевое различие между \"dago\" и \"badago\":"

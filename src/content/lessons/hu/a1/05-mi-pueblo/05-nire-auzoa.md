@@ -45,6 +45,7 @@ exercises:
   prompt: A falumban nincs kórház = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Nincs" = "ez dago" + főnév "-rik" toldalékkal: "ospitalerik". Ha viszont azt mondjuk, hogy van egy, a "bat" szót használjuk: "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Mit kérdez az, aki tudni szeretné, hol van a pékség?

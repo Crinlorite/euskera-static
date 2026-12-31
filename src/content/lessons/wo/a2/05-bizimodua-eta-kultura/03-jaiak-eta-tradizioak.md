@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "Ayubés bu Mag ci Bilbao" }
     - { eu: "Aratusteak", es: "karnawal" }
     - { eu: "Santa Agata", es: "woy ci kër yi" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Du ci Donostia rekk, ci Bilbao itam = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "du X rekk, Y itam": *baita* dafay jiitu li ñuy yokk, te *ere* dafa koy topp.'
 ---
 
 Njàng bii jox na la jumtukaay ngir wax **xew ak aada**, ak ngir **méngale jamono ak bérab** ("bu njëkk... léegi", "ci X ak ci Y, ñoom ñaar"). Kos bi la soxla ci bépp waxtaan ci aada ci A2.

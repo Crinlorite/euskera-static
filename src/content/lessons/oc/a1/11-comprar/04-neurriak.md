@@ -80,6 +80,17 @@ exercises:
     es: un shinhau
   - eu: nahikoa
     es: pro
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un quilò de pomes' }
+  - { eu: 'bi kilo tomate', es: 'dus quilòs de tomata' }
+  - { eu: 'kilo erdi piper', es: 'miei quilò de peberòts' }
+  - { eu: 'litro bat ur', es: 'un litre d''aigua' }
+  - { eu: 'litro erdi esne', es: 'miei litre de lèt' }
+  - { eu: 'pakete bat makarroi', es: 'un paquet de macarrons' }
+  - { eu: 'botila bat ardo', es: 'ua botelha de vin' }
+  - { eu: 'lata bat tomate', es: 'ua lata de tomata' }
 ---
 
 Saber demanar quantitats concrètes ei era diferéncia entre "ua poma" e "un quilò de pomes". Eth patron en basc ei fòrça regular e tostemp eth madeish.

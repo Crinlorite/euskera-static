@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "منين": كتسول على المكان اللي جاي منو. ما تخلطهاش مع "nora" (لفين)، اللي كتسول على الوجهة: "Nora zoaz?" (فين غادي؟).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

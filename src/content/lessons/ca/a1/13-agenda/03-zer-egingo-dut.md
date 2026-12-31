@@ -74,6 +74,17 @@ exercises:
     es: serà
   - eu: ekarriko dut
     es: ho portaré
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Aniré a Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Vindrà demà' }
+  - { eu: 'Pizza jango dugu', es: 'Menjarem pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Demanaré cafè' }
+  - { eu: 'Filma ikusiko dut', es: 'Veuré la pel·lícula' }
+  - { eu: 'Filma ez dut ikusiko', es: 'No veuré la pel·lícula' }
+  - { eu: 'Joango al gara mendira?', es: 'Anirem a la muntanya?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Dissabte treballaré' }
 ---
 
 El **futur** en basc és molt regular: afegeixes una partícula al verb en la seva forma base i mantens l'auxiliar conjugat en present. Amb aquesta lliçó desbloqueges gairebé qualsevol "faré, aniré, veuré...".

@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "在巴斯克语中，否定的语序是：主语 + ez + 动词 + 表语。"
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: '我是学生' }
+  - { eu: 'Zu irakaslea zara', es: '你是老师' }
+  - { eu: 'Hura medikua da', es: '他/她是医生' }
+  - { eu: 'Gu lagunak gara', es: '我们是朋友' }
+  - { eu: 'Zuek anaiak zarete', es: '你们是兄弟' }
+  - { eu: 'Haiek umeak dira', es: '他们是孩子' }
+  - { eu: 'Ni ez naiz Egoitz', es: '我不是 Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: '这不是我的街道' }
+  - { eu: 'Gu ez gara ikasleak', es: '我们不是学生' }
 ---
 
 在标准巴斯克语 (*euskara batua*) 中，有七个人称代词：

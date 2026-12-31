@@ -63,6 +63,7 @@ exercises:
   - dir / venir
   - abrir / zarrar
   answer: 0
+  explanation: '"Sartu" = entrar; "irten" = salir. "Xubir / baxar" ye "igo / jaitsi", y "dir / venir" ye "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

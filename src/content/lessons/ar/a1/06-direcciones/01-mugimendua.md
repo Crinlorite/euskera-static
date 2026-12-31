@@ -63,6 +63,7 @@ exercises:
   - يذهب / يأتي
   - يفتح / يغلق
   answer: 0
+  explanation: '"Sartu" = يدخل؛ "irten" = يخرج. أما "يصعد / ينزل" فهما "igo / jaitsi"، و"يذهب / يأتي" هما "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

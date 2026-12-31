@@ -41,6 +41,15 @@ exercises:
     es: ¿Cómo te llames?
   - eu: Nire izena Egoitz da
     es: El mio nome ye Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: '¿Cuál ye''l to nome?' }
+  - { eu: 'Zein da bere izena?', es: '¿Cuál ye''l so nome? (d''él/ella)' }
+  - { eu: 'Nire izena Egoitz da', es: 'El mio nome ye Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: '¿El to nome ye Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'El so nome ye Egoitz (d''él/ella)' }
+  - { eu: 'Egoitz naiz', es: 'Soi Egoitz' }
 ---
 
 Hai dos maneres igualmente correutes d'entrugar el nome:

@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = 上に。"azpian" はその反対で「下に」です。位置を表す語は、基準になるものの後ろに置きます："mahaiaren gainean"（テーブルの上に）。'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen"、"hor"、"han"は、それぞれ何を意味しますか：'

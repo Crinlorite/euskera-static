@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '「Parke」+ ra =「parkera」（公園へ）：行き先には「-ra」（NORA格）が付きます。「parkean」（公園で、公園に）と混同しないようにしましょう。'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: 「Zertara zoaz tabernara?」はどういう意味ですか？

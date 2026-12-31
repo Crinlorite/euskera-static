@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Preferisco..." }
     - { eu: "Ez dut nahi", es: "Non voglio" }
     - { eu: "Ez zait gustatzen", es: "Non mi piace" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Per cominciare, un''insalata' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Come secondo, nasello' }
+  - { eu: 'Postrerako, izozkia', es: 'Come dessert, gelato' }
+  - { eu: 'Edateko, ardo zuria', es: 'Da bere, vino bianco' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Per me, nasello, e per te?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Per me nasello e per lui/lei carne' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Preferisco il pesce alla carne' }
 ---
 
 Questa lezione presenta le formule per ordinare al ristorante: come strutturare lehen/bigarren/postrea, dire "per me" ed esprimere le proprie preferenze.

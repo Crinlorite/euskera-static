@@ -91,6 +91,15 @@ exercises:
     es: ich bin krank geworden
   - eu: egon naiz
     es: ich bin gewesen
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Ich bin gegangen' }
+  - { eu: 'Joan zara', es: 'Du bist gegangen' }
+  - { eu: 'Joan da', es: 'Er/Sie/Es ist gegangen' }
+  - { eu: 'Joan gara', es: 'Wir sind gegangen' }
+  - { eu: 'Joan zarete', es: 'Ihr seid gegangen' }
+  - { eu: 'Joan dira', es: 'Sie sind gegangen' }
 ---
 
 **Intransitive Verben** sind solche, die **kein Objekt haben**: niemand *geht etwas* — man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:

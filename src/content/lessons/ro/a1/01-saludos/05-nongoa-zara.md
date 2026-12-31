@@ -65,6 +65,16 @@ exercises:
     es: Locuiesc în Donostia
   - eu: Madrilen bizi naiz
     es: Locuiesc în Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Sunt din Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Locuiesc în Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Sunt din Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Locuiesc în Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Cu cine locuiești?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Locuiesc singur/singură' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Locuiesc cu părinții mei' }
 ---
 
 Această lecție acoperă două întrebări care se confundă adesea: **de unde ești** (originea) și **unde locuiești** (reședința actuală). În bască se construiesc cu sufixe diferite.

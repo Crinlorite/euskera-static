@@ -46,6 +46,17 @@ exercises:
       - { eu: 'egongo gara', es: estaremos }
       - { eu: 'izango da', es: será }
       - { eu: 'ekarriko dut', es: lo traeré }
+  - id: ex-fut-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Bilbora joango naiz', es: 'Iré a Bilbao' }
+    - { eu: 'Bihar etorriko da', es: 'Vendrá mañana' }
+    - { eu: 'Pizza jango dugu', es: 'Comeremos pizza' }
+    - { eu: 'Kafea eskatuko dut', es: 'Pediré café' }
+    - { eu: 'Filma ikusiko dut', es: 'Veré la película' }
+    - { eu: 'Filma ez dut ikusiko', es: 'No veré la película' }
+    - { eu: 'Joango al gara mendira?', es: '¿Iremos al monte?' }
+    - { eu: 'Larunbatean lan egingo dut', es: 'El sábado trabajaré' }
 ---
 
 El **futuro** en euskera es muy regular: añades una partícula al verbo en su forma base y mantienes el auxiliar conjugado en presente. Con esta lección desbloqueas casi cualquier "haré, iré, veré...".

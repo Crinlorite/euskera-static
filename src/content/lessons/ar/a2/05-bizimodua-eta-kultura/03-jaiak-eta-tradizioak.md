@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "الأسبوع الكبير في بلباو" }
     - { eu: "Aratusteak", es: "الكرنفال" }
     - { eu: "Santa Agata", es: "أناشيد عند البيوت" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'ليس فقط في دونوستيا، بل في بلباو أيضًا = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "ليس فقط X، بل Y أيضًا": تأتي *baita* قبل العنصر المضاف، وتأتي *ere* بعده.'
 ---
 
 يمنحك هذا الدرس الأدوات اللازمة للحديث عن **الاحتفالات والعادات** و**لمقارنة الأزمنة والأماكن** ("قبل... الآن"، "سواء في س أو في ص"). إنها المفردات الأساسية لأي محادثة ثقافية في المستوى A2.

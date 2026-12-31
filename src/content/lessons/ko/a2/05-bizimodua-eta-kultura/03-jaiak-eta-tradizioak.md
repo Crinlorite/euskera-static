@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "빌바오 대축제 주간" }
     - { eu: "Aratusteak", es: "카니발" }
     - { eu: "Santa Agata", es: "집집마다 부르는 노래" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: '도노스티아에서뿐만 아니라 빌바오에서도 = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = ''X뿐만 아니라 Y도'': *baita*는 덧붙이는 말의 앞에, *ere*는 뒤에 옵니다.'
 ---
 
 이 강의에서는 **축제와 관습**에 대해 이야기하고 **시대와 장소를 비교**('이전에는... 지금은...', 'X와 Y 모두에서')하는 데 필요한 표현들을 배웁니다. A2 레벨의 문화 관련 대화에 필수적인 어휘입니다.

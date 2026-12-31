@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '„Nire” = „meu/mea”, posesivul lui „ni” (eu), dar stă înaintea substantivului, nu după el ca în română: „nire ama” (mama mea). Nu îl confunda cu „zure” (tău/ta) sau cu „bere” (său/sa).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Cum spui "casa noastră" în bască?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" este posesivul pentru "noi".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'mama mea' }
+  - { eu: 'Zure aita', es: 'tatăl tău' }
+  - { eu: 'Bere arreba', es: 'sora lui' }
+  - { eu: 'Gure etxea', es: 'casa noastră' }
+  - { eu: 'Zuen lagunak', es: 'prietenii voștri' }
+  - { eu: 'Beren autoa', es: 'mașina lor' }
+  - { eu: 'Nire aita Mattin da', es: 'Tatăl meu este Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'De unde este mama ta?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Sora sa este din Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Bunicii noștri locuiesc în Bilbao' }
 ---
 
 În bască, posesivele se plasează **înaintea substantivului**, spre deosebire de română. Nu își schimbă forma în funcție de genul obiectului posedat (nu există „al meu/a mea”, ci doar *nire*).

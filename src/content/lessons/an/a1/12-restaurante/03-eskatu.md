@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "M'estimo mas..." }
     - { eu: "Ez dut nahi", es: "No quiero" }
     - { eu: "Ez zait gustatzen", es: "No me fa goyo" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Pa prencipiar, ensalada' }
+  - { eu: 'Bigarrenerako, legatza', es: 'De segundo, merluza' }
+  - { eu: 'Postrerako, izozkia', es: 'De postre, chelau' }
+  - { eu: 'Edateko, ardo zuria', es: 'Pa beber, vin blanco' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Pa yo, merluza, ¿y pa tu?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Pa yo merluza y pa él/ella carne' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimo mas o peix que a carne' }
 ---
 
 Ista lección aplega as formulas pa demandar en a mesa: estructurar *lehen/bigarren/postrea*, decir "pa mí" y amostrar preferencias.

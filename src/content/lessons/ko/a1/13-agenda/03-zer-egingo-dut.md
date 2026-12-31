@@ -74,6 +74,17 @@ exercises:
     es: 일 거예요 / 될 거예요
   - eu: ekarriko dut
     es: 가져올 거예요
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: '빌바오에 갈 거예요' }
+  - { eu: 'Bihar etorriko da', es: '내일 올 거예요' }
+  - { eu: 'Pizza jango dugu', es: '피자를 먹을 거예요' }
+  - { eu: 'Kafea eskatuko dut', es: '커피를 주문할 거예요' }
+  - { eu: 'Filma ikusiko dut', es: '영화를 볼 거예요' }
+  - { eu: 'Filma ez dut ikusiko', es: '그 영화는 보지 않을 거예요' }
+  - { eu: 'Joango al gara mendira?', es: '우리 산에 갈까요?' }
+  - { eu: 'Larunbatean lan egingo dut', es: '토요일에 일할 거예요' }
 ---
 
 바스크어의 **미래** 시제는 매우 규칙적입니다. 동사 원형에 특정 어미를 붙이고, 보조 동사는 현재 시제를 그대로 사용합니다. 이 과를 배우고 나면 '...할 것이다'라는 거의 모든 표현을 만들 수 있게 될 거예요.

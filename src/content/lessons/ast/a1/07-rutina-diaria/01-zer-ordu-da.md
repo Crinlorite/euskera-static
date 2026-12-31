@@ -78,6 +78,17 @@ exercises:
     es: Son les doce
   - eu: ordu
     es: hora
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 N'eusquera la hora constrúyese col verbu **izan** (ser) y, sacante nel casu de "la una", la hora va siempre **en plural**. Lliteralmente: *"son les cincos"*, *"son les ochos"*. Suena raro al principiu, pero'l patrón ye perregular.

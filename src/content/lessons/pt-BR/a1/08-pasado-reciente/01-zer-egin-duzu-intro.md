@@ -73,6 +73,17 @@ exercises:
     es: tomei café da manhã
   - eu: esnatu naiz
     es: acordei
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'vou' }
+  - { eu: 'Joan naiz', es: 'fui' }
+  - { eu: 'Jaten dut', es: 'como' }
+  - { eu: 'Jan dut', es: 'comi' }
+  - { eu: 'Etortzen naiz', es: 'venho' }
+  - { eu: 'Etorri naiz', es: 'vim' }
+  - { eu: 'Ikusten dut', es: 'vejo' }
+  - { eu: 'Ikusi dut', es: 'vi' }
 ---
 
 No basco, para contar o que você fez há pouco tempo — principalmente hoje — usa-se o **orainaldi burutua** (literalmente "presente perfeito"), que em português equivale a *comi / fui*. É o que conhecemos como **passado recente**.

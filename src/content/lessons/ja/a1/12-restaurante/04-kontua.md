@@ -68,6 +68,14 @@ exercises:
     es: はい、どうぞ！
   - eu: Eskerrik asko, oso goxo zegoen
     es: ありがとうございました、とても美味しかったです
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: '15ユーロ20セントです' }
+  - { eu: 'Eskudirutan ordainduko dut', es: '現金で払います' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'お釣りです' }
+  - { eu: 'Zuri! Agur!', es: 'こちらこそ！さようなら！' }
+  - { eu: 'Hurrengora arte!', es: 'また次回！' }
 ---
 
 食事の締めくくりには、お会計、支払い、別れの挨拶という決まった流れがあります。

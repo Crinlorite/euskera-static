@@ -94,6 +94,16 @@ exercises:
     es: Moitas grazas!
   - eu: Zuri!
     es: A ti! (resposta ás grazas)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dáme un quilo de mazás, por favor' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Posme un quilo de mazás?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Levo un quilo de mazás' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Como o queres?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Canto queres?' }
+  - { eu: 'Pentsatu duzu?', es: 'Pensáchelo?' }
+  - { eu: 'Zenbat da dena?', es: 'Canto é todo?' }
 ---
 
 Esta lección ensina as frases que se repiten unha e outra vez na tenda. Con catro ou cinco fórmulas podes resolver case calquera situación.

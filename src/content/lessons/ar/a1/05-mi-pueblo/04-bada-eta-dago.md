@@ -43,6 +43,7 @@ exercises:
   prompt: 'النفي: هنا لا يوجد مخبز = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'مع "ez dago" (لا يوجد)، يأخذ الاسم اللاحقة "-rik" بعد حرف علة: "okindegi" + rik = "okindegirik". وبعد حرف ساكن تكون "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "الفرق الرئيسي بين \"dago\" و \"badago\":"

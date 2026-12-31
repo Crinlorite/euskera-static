@@ -42,6 +42,16 @@ exercises:
     es: 元気です、ありがとう
   - eu: Ni ere ondo
     es: 私も元気です
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: '私はHodeiです' }
+  - { eu: 'Zu Hodei zara?', es: 'あなたはHodeiですか？' }
+  - { eu: 'Hura Hodei da', es: '彼はHodeiです' }
+  - { eu: 'Ni Maialen naiz', es: '私はMaialenです' }
+  - { eu: 'Hura Maialen da', es: '彼女はMaialenです' }
+  - { eu: 'Zer moduz?', es: '調子はどう？' }
+  - { eu: 'Ni ere ondo', es: '私も元気です' }
 ---
 
 バスク語で自己紹介するには、とてもシンプルな型で十分です。**Ni**（私）＋ 自分の名前 ＋ **naiz**（です）。

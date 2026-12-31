@@ -73,6 +73,17 @@ exercises:
     es: 나는 아침을 먹었다
   - eu: esnatu naiz
     es: 나는 일어났다
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: '간다' }
+  - { eu: 'Joan naiz', es: '갔다' }
+  - { eu: 'Jaten dut', es: '먹는다' }
+  - { eu: 'Jan dut', es: '먹었다' }
+  - { eu: 'Etortzen naiz', es: '온다' }
+  - { eu: 'Etorri naiz', es: '왔다' }
+  - { eu: 'Ikusten dut', es: '본다' }
+  - { eu: 'Ikusi dut', es: '봤다' }
 ---
 
 바스크어에서는 최근에, 특히 오늘 한 일에 대해 말할 때 **orainaldi burutua**(문자 그대로 '현재 완료')를 사용합니다. 이는 한국어의 "(오늘) 먹었다 / 갔다"에 해당하며, **최근 과거** 시제로 알려져 있습니다.

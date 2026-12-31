@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "d''an": pregunta por l''orichen. No lo confundas con "nora" (t''an), que pregunta por o destín: "Nora zoaz?" (t''an vas?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

@@ -81,6 +81,17 @@ exercises:
     es: 8時10分前です
   - eu: Sei eta erdiak dira
     es: 6時半です
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 バスク語で時刻の「分」を表すには、ほぼ全てをカバーする3つの言い方があります：**eta erdiak**（〜時半）、**eta laurden**（〜時15分）、**gutxi**（〜分前）。コツは、それぞれをどこに置くかを知ることです。

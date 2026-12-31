@@ -28,6 +28,15 @@ exercises:
     options: [el sobrino, el nieto, el primo, el suegro]
     answer: 1
     explanation: '"Biloba" es nieto/nieta. No tiene marca de género.'
+  - id: ex-aa-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'anai-arrebak', es: 'hermanos y hermanas' }
+    - { eu: 'aitona-amonak', es: 'abuelos' }
+    - { eu: 'seme-alabak', es: 'hijos e hijas' }
+    - { eu: 'Nire aitona Ekaitz da', es: 'Mi abuelo es Ekaitz' }
+    - { eu: 'Amona oso atsegina da', es: 'La abuela es muy amable' }
+    - { eu: 'Bi biloba ditu', es: 'Tiene dos nietos' }
 ---
 
 Los abuelos en euskera son **aitona** (abuelo) y **amona** (abuela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "abuelos" (los dos juntos). Verás también *aiton-amonak*, la forma tradicional; el diccionario de Euskaltzaindia da *aitona-amonak*.

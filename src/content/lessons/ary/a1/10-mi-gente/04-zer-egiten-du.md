@@ -80,6 +80,14 @@ exercises:
     es: ساكن بوحدو
   - eu: Lagunekin bizi da
     es: ساكن مع صحابو
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 ملي كتعرف تقدم شي واحد (*Hau X da*)، الخطوة الجاية هي **تحكي شنو كيدير هاد الشخص**: فين ساكن، فين كيخدم، شحال عندو من عام، كيفاش داير نهارو. التصريف كامل كيكون **بالشخص الثالث**، داكشي علاش غادي نتمرنو عليه هنا.

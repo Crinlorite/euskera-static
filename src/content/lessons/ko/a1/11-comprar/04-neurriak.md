@@ -80,6 +80,17 @@ exercises:
     es: 조금
   - eu: nahikoa
     es: 충분히
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: '사과 1킬로' }
+  - { eu: 'bi kilo tomate', es: '토마토 2킬로' }
+  - { eu: 'kilo erdi piper', es: '피망 반 킬로' }
+  - { eu: 'litro bat ur', es: '물 1리터' }
+  - { eu: 'litro erdi esne', es: '우유 반 리터' }
+  - { eu: 'pakete bat makarroi', es: '마카로니 한 봉지' }
+  - { eu: 'botila bat ardo', es: '와인 한 병' }
+  - { eu: 'lata bat tomate', es: '토마토 한 캔' }
 ---
 
 구체적인 수량을 주문할 줄 아는 것이 "사과 한 개"와 "사과 1킬로"의 차이입니다. 바스크어의 패턴은 매우 규칙적이며 항상 동일합니다.

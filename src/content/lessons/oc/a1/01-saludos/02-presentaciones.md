@@ -42,6 +42,16 @@ exercises:
     es: Plan, mercés
   - eu: Ni ere ondo
     es: Jo tanben plan
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Sò Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Ès Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Eth ei Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Sò Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Era ei Maialen' }
+  - { eu: 'Zer moduz?', es: 'Quin va?' }
+  - { eu: 'Ni ere ondo', es: 'Jo tanben plan' }
 ---
 
 Entà presentar-te en basc n'i a pro damb ua formula plan simpla: **Ni** (jo) + ton nòm + **naiz** (sò).

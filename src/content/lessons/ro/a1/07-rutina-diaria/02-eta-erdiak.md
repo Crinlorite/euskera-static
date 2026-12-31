@@ -81,6 +81,17 @@ exercises:
     es: Este opt fără zece
   - eu: Sei eta erdiak dira
     es: Este șase și jumătate
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 Pentru minutele în bască există trei construcții care acoperă aproape totul: **eta erdiak** (și jumătate), **eta laurden** (și un sfert) și **gutxi** (fără). Trucul stă în a ști unde se așază fiecare.

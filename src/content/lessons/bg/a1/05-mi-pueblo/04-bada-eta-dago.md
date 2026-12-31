@@ -43,6 +43,7 @@ exercises:
   prompt: 'Отрицание: Тук няма пекарна = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'С "ez dago" (няма) съществителното получава "-rik" след гласна: "okindegi" + rik = "okindegirik". След съгласна е "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Ключовата разлика между \"dago\" и \"badago\":"

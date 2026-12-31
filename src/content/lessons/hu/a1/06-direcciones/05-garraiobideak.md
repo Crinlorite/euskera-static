@@ -43,6 +43,7 @@ exercises:
   prompt: Vonattal megyek Pamplonába = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (vonattal): a közlekedési eszköz "-z" toldalékot kap, mássalhangzó után pedig "-ez"-t. Az "Iruñera" az úti cél (Pamplonába).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: A "Bilbora hegazkinez doaz" jelentése…

@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = на; "azpian" — наоборот, под. Слово, указывающее положение, ставится после существительного, к которому оно относится: "mahaiaren gainean" (на столе).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" означают соответственно:'

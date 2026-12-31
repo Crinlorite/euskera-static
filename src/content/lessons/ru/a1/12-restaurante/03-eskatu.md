@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Я предпочитаю..." }
     - { eu: "Ez dut nahi", es: "Я не хочу" }
     - { eu: "Ez zait gustatzen", es: "Мне не нравится" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Для начала — салат' }
+  - { eu: 'Bigarrenerako, legatza', es: 'На второе — мерлуза' }
+  - { eu: 'Postrerako, izozkia', es: 'На десерт — мороженое' }
+  - { eu: 'Edateko, ardo zuria', es: 'Из напитков — белое вино' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Мне мерлузу, а тебе?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Мне мерлузу, а ему/ей мясо' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Я предпочитаю рыбу мясу' }
 ---
 В этом уроке собраны фразы для заказа еды в ресторане: как структурировать заказ (*lehen/bigarren/postrea*), как сказать «для меня» и как выражать предпочтения.
 

@@ -72,6 +72,16 @@ exercises:
     es: Бях спокоен/спокойна
   - eu: Asko ikasi dut
     es: Научих много
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Всеки ден се събуждам в седем' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Обикновено пия кафе' }
+  - { eu: 'Gaur tea hartu dut', es: 'Днес пих чай' }
+  - { eu: 'Etxetik atera naiz', es: 'Излязох от вкъщи' }
+  - { eu: 'Tostadak jan ditut', es: 'Ядох препечени филийки' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Говорих с приятели' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Подремнах след обяда' }
 ---
 
 Този урок обединява целия материал от раздела: близкото минало с двата спомагателни глагола, думите за време, частите на деня и ежедневните глаголи. Целта е да можеш да разкажеш целия си ден.

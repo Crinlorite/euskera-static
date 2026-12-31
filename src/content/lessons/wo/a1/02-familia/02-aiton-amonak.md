@@ -33,6 +33,15 @@ exercises:
   - goro
   answer: 1
   explanation: '"Biloba" mooy sët bu góor walla sët bu jigéen. Amul màndargam góor walla jigéen.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'mag yi ak rakk yi' }
+  - { eu: 'aitona-amonak', es: 'maam yi' }
+  - { eu: 'seme-alabak', es: 'doom yi' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Sama maam bu góor mooy Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Maam bu jigéen ku baax la lool' }
+  - { eu: 'Bi biloba ditu', es: 'Am na ñaari sët' }
 ---
 
 Maam yi ci euskera ñooy **aitona** (maam bu góor) ak **amona** (maam bu jigéen). Ci plireer (pluriel), mbind bu boole **aitona-amonak** lañu gën a taamu, te maanaam mooy "maam yi" (ñaar yépp). Dinga gis itam *aiton-amonak*, melo bu cosaan; diksoneer bu Euskaltzaindia jox na *aitona-amonak*.

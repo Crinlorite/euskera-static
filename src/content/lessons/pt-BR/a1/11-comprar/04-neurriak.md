@@ -80,6 +80,17 @@ exercises:
     es: um pouco
   - eu: nahikoa
     es: suficiente
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'um quilo de maçãs' }
+  - { eu: 'bi kilo tomate', es: 'dois quilos de tomate' }
+  - { eu: 'kilo erdi piper', es: 'meio quilo de pimentões' }
+  - { eu: 'litro bat ur', es: 'um litro de água' }
+  - { eu: 'litro erdi esne', es: 'meio litro de leite' }
+  - { eu: 'pakete bat makarroi', es: 'um pacote de macarrão' }
+  - { eu: 'botila bat ardo', es: 'uma garrafa de vinho' }
+  - { eu: 'lata bat tomate', es: 'uma lata de tomate' }
 ---
 
 Saber pedir quantidades concretas é a diferença entre "uma maçã" e "um quilo de maçãs". O padrão em basco é muito regular e sempre o mesmo.

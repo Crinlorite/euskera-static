@@ -82,6 +82,14 @@ exercises:
     es: вкъщи (натам)
   - eu: ohera
     es: в леглото (натам)
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'В колко часа ставаш?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'В колко часа закусваш?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'В колко часа обядваш?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'В колко часа излизаш от вкъщи?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'В колко часа вечеряш?' }
 ---
 
 Този урок обединява всичко от раздела: часа, частите на деня, глаголите за ежедневието и честотата. Целта е да можеш да разкажеш целия си ден на баски от начало до край.

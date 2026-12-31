@@ -32,6 +32,7 @@ exercises:
   - nagyapa
   - após
   answer: 0
+  explanation: '"Lehengusu" = "unokatestvér (fiú)"; a "lehengusina" jelentése "unokatestvér (lány)". Az "após" baszkul "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: sógor
   - eu: koinata
     es: sógornő
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = A nagybátyám Bilbaóban él. (A szó "-ba" végű, mint az "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = nagybácsi; az "izeba" jelentése "nagynéni".'
 ---
 
 A szülőkön, testvéreken és gyerekeken túl a család nagybácsikkal és nagynénikkel, unokatestvérekkel, unokaöcsökkel és unokahúgokkal, valamint a házasság révén szerzett rokonokkal bővül. Íme a leggyakrabban használt szókincs.

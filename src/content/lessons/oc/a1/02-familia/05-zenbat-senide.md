@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. Es quate prumèri numèros son: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: non è cap de frair (negacion damb -rik)
   - eu: Zenbat urte dituzu?
     es: Quanti ans as?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'È un frair' }
+  - { eu: 'Bi anaia ditut', es: 'È dus frairs' }
+  - { eu: 'Ez dut anaiarik', es: 'Non è cap de frair' }
+  - { eu: 'Hiru seme ditut', es: 'È tres hilhs' }
+  - { eu: 'Familia handi bat dut', es: 'È ua familha grana' }
+  - { eu: 'Zure familia handia da?', es: 'Era tua familha ei grana?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'È trenta ans' }
 ---
 
 Entà parlar de quanti membres a ua familha, emplegam:

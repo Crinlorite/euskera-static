@@ -32,6 +32,7 @@ exercises:
   - nonno
   - suocero
   answer: 0
+  explanation: '"Lehengusu" = "cugino"; "lehengusina" è "cugina". "Suocero" si dice "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cognato
   - eu: koinata
     es: cognata
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Mio zio vive a Bilbao. (La parola finisce in "-ba", come "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = zio; "izeba" è "zia".'
 ---
 
 Oltre a genitori, fratelli e figli, la famiglia si estende a zii, cugini, nipoti e parenti acquisiti. Ecco il vocabolario più usato.

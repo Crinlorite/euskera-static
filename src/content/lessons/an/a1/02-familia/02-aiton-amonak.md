@@ -33,6 +33,15 @@ exercises:
   - o suegro
   answer: 1
   explanation: '"Biloba" ye nieto/nieta. No tien marca de chenero.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'chirmans y chirmanas' }
+  - { eu: 'aitona-amonak', es: 'güelos' }
+  - { eu: 'seme-alabak', es: 'fillos y fillas' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'O mío güelo ye Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'A güela ye muito amable' }
+  - { eu: 'Bi biloba ditu', es: 'Tien dos nietos' }
 ---
 
 Os güelos en basco son **aitona** (güelo) y **amona** (güela). En plural, se prefiere la forma combinada **aitona-amonak**, que significa "güelos" (os dos chuntos). Tamién veyerás *aiton-amonak*, a forma tradicional; o diccionario d'Euskaltzaindia da *aitona-amonak*.

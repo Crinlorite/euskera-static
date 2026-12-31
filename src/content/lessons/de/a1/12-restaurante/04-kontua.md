@@ -68,6 +68,14 @@ exercises:
     es: Hier, bitte!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Vielen Dank, es war sehr lecker
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Fünfzehn Euro und zwanzig Cent' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Ich zahle bar' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Hier ist Ihr Wechselgeld' }
+  - { eu: 'Zuri! Agur!', es: 'Ich danke Ihnen! Tschüss!' }
+  - { eu: 'Hurrengora arte!', es: 'Bis zum nächsten Mal!' }
 ---
 
 Der Abschluss des Essens hat sein eigenes kleines Drehbuch: nach der Rechnung fragen, bezahlen und sich verabschieden.

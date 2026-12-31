@@ -74,6 +74,17 @@ exercises:
     es: lesz
   - eu: ekarriko dut
     es: elhozom
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Bilbaóba megyek' }
+  - { eu: 'Bihar etorriko da', es: 'Holnap jön' }
+  - { eu: 'Pizza jango dugu', es: 'Pizzát eszünk' }
+  - { eu: 'Kafea eskatuko dut', es: 'Kávét kérek' }
+  - { eu: 'Filma ikusiko dut', es: 'Megnézem a filmet' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Nem nézem meg a filmet' }
+  - { eu: 'Joango al gara mendira?', es: 'Elmegyünk a hegyekbe?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Szombaton dolgozni fogok' }
 ---
 
 A baszk **jövő idő** nagyon szabályos: az ige alapalakjához egy partikulát teszel, a segédigét pedig jelen időben ragozod. Ezzel a leckével szinte bármilyen "csinálni fogok, menni fogok, látni fogok…" kifejezés a tiéd.

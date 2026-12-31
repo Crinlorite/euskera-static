@@ -43,6 +43,7 @@ exercises:
   prompt: أذهب إلى بامبلونا بالقطار = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (بالقطار): وسيلة النقل تأخذ "-z"، و"-ez" بعد حرف ساكن. أما "Iruñera" فهي الوجهة (إلى بامبلونا).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" تعني…'

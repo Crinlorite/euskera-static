@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "d''on": pregunta per l''origen. No ho confonguis amb "nora" (a on), que pregunta per la destinació: "Nora zoaz?" (a on vas?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

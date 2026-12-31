@@ -78,6 +78,17 @@ exercises:
     es: 12시입니다
   - eu: ordu
     es: 시간
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 바스크어에서는 시간을 **izan**('이다') 동사로 표현해요. 그리고 '1시'를 제외하고 시간은 항상 **복수형**으로 써요. 직역하면 *"5시들이다"*, *"8시들이다"* 같은 식이죠. 처음에는 이상하게 들리지만, 패턴은 매우 규칙적이에요.

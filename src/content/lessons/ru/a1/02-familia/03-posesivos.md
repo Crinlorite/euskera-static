@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = «мой, моя» — притяжательное местоимение от "ni" (я); оно ставится перед существительным: "nire ama". Не путайте его с "zure" (твой) и "bere" (его/её).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Как сказать "наш дом" на баскском?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" — это притяжательное местоимение от "мы".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'моя мама' }
+  - { eu: 'Zure aita', es: 'твой папа' }
+  - { eu: 'Bere arreba', es: 'его сестра' }
+  - { eu: 'Gure etxea', es: 'наш дом' }
+  - { eu: 'Zuen lagunak', es: 'ваши друзья' }
+  - { eu: 'Beren autoa', es: 'их машина' }
+  - { eu: 'Nire aita Mattin da', es: 'Мой папа — Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'Откуда твоя мама?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Его сестра из Доностии' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Наши дедушка и бабушка живут в Бильбао' }
 ---
 
 В баскском языке притяжательные местоимения ставятся **перед существительным**, так же, как и в русском. Они не изменяются по роду обладаемого предмета (нет форм типа "мой/моя", только *nire*).

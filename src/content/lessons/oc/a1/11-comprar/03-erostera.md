@@ -94,6 +94,16 @@ exercises:
     es: Plan mercés!
   - eu: Zuri!
     es: A tu! (responsa as gràcies)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Da''m un quilò de pomes, se te platz' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Me botatz un quilò de pomes?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'M''emportarè un quilò de pomes' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Com lo vòs?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Quant ne vòs?' }
+  - { eu: 'Pentsatu duzu?', es: 'Ac as pensat?' }
+  - { eu: 'Zenbat da dena?', es: 'Quant ei tot?' }
 ---
 
 Aguesta leccion ensenhe es frases que se repetissen un còp e un aute ena botiga. Damb quate o cinc formules pòs resòlver quasi quina situacion que sia.

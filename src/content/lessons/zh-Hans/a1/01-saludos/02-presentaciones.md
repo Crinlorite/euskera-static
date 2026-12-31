@@ -42,6 +42,16 @@ exercises:
     es: 很好，谢谢
   - eu: Ni ere ondo
     es: 我也很好
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: '我是 Hodei' }
+  - { eu: 'Zu Hodei zara?', es: '你是 Hodei 吗？' }
+  - { eu: 'Hura Hodei da', es: '他是 Hodei' }
+  - { eu: 'Ni Maialen naiz', es: '我是 Maialen' }
+  - { eu: 'Hura Maialen da', es: '她是 Maialen' }
+  - { eu: 'Zer moduz?', es: '怎么样？' }
+  - { eu: 'Ni ere ondo', es: '我也很好' }
 ---
 
 要用巴斯克语做自我介绍，只需一个非常简单的公式：**Ni**（我）+ 你的名字 + **naiz**（是）。

@@ -85,6 +85,11 @@ exercises:
     es: Dica luego
   - eu: Eskerrik asko
     es: Muitas gracias
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Buenas tardis = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" significa "bueno" y amaneix en muitos saludos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 En basco, os saludos cambian seguntes o momento d'o día. A formula universal y a mas común ye **Kaixo**, que s'emplega a cualsiquier hora con cuasi cualsiquier persona — igual que o "ola" en aragonés. **Hepa** u **Aupa** son alternativas encara mas informals, sobre tot entre chent choven y amigos.

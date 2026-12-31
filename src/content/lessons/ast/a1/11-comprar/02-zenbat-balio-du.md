@@ -73,6 +73,15 @@ exercises:
     es: dineru
   - eu: kanbioa
     es: cambiu (vuelta)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'La botella val 4 euros' }
+  - { eu: 'Hau garestia da!', es: '¡Esto ye caro!' }
+  - { eu: 'Merkeak ere ez!', es: '¡Tampoco son baratos!' }
+  - { eu: 'Zenbat da dena?', es: '¿Cuánto ye too?' }
+  - { eu: 'Tori!', es: '¡Toma!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Equí tien el cambiu' }
 ---
 
 Pa facer la compra fai falta saber entrugar pol preciu y entender la respuesta. N'eusquera hai dos entrugues básiques, según si mires un productu nel mostrador o yá quies pagar.

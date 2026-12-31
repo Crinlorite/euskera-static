@@ -68,6 +68,14 @@ exercises:
     es: Возьмите!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Большое спасибо, было очень вкусно
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Пятнадцать евро и двадцать центов' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Я заплачу наличными' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Вот ваша сдача' }
+  - { eu: 'Zuri! Agur!', es: 'Вам спасибо! До свидания!' }
+  - { eu: 'Hurrengora arte!', es: 'До следующего раза!' }
 ---
 
 Завершение трапезы проходит по своему небольшому сценарию: попросить счёт, заплатить и попрощаться.

@@ -42,6 +42,16 @@ exercises:
     es: Gut, danke
   - eu: Ni ere ondo
     es: Mir geht es auch gut
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Ich bin Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Bist du Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Er ist Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Ich bin Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Sie ist Maialen' }
+  - { eu: 'Zer moduz?', es: 'Wie geht es?' }
+  - { eu: 'Ni ere ondo', es: 'Mir geht es auch gut' }
 ---
 
 Um dich auf Baskisch vorzustellen, genügt eine sehr einfache Formel: **Ni** (ich) + dein Name + **naiz** (bin).

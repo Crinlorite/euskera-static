@@ -42,6 +42,16 @@ exercises:
     es: Bem, obrigado(a)
   - eu: Ni ere ondo
     es: Eu também estou bem
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Eu sou Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Você é Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Ele é Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Eu sou Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ela é Maialen' }
+  - { eu: 'Zer moduz?', es: 'Tudo bem?' }
+  - { eu: 'Ni ere ondo', es: 'Eu também estou bem' }
 ---
 
 Para se apresentar em basco, basta uma fórmula muito simples: **Ni** (eu) + seu nome + **naiz** (sou).

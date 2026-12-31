@@ -29,6 +29,15 @@ exercises:
       - { eu: bere, es: său (al lui/al ei) }
       - { eu: 'Zein da zure izena?', es: Cum te cheamă? }
       - { eu: Nire izena Egoitz da, es: Numele meu este Egoitz }
+  - id: ex-03-pn-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Zein da zure izena?', es: 'Cum te cheamă?' }
+    - { eu: 'Zein da bere izena?', es: 'Cum îl/o cheamă?' }
+    - { eu: 'Nire izena Egoitz da', es: 'Numele meu este Egoitz' }
+    - { eu: 'Zure izena Egoitz da?', es: 'Numele tău este Egoitz?' }
+    - { eu: 'Bere izena Egoitz da', es: 'Numele lui/ei este Egoitz' }
+    - { eu: 'Egoitz naiz', es: 'Sunt Egoitz' }
 ---
 
 Există două moduri la fel de corecte de a întreba numele:

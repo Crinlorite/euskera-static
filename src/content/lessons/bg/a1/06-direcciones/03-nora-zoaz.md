@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (към парка): целта на движението получава "-ra" (падеж NORA). Не го бъркай с "parkean", което е "в парка" като местоположение.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Какво означава "Zertara zoaz tabernara?"

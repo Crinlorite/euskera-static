@@ -68,6 +68,14 @@ exercises:
     es: Jëlal!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Jërejëf bu bare, neexoon na lool
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Fukk ak juróomi euro ak ñaar-fukki santiim' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Dinaa fey ak xaalis bu loxo' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Sa weccit a ngii' }
+  - { eu: 'Zuri! Agur!', es: 'Yow itam, jërëjëf! Ba beneen!' }
+  - { eu: 'Hurrengora arte!', es: 'Ba beneen yoon!' }
 ---
 
 Jeexitalu lekk bi am na anamam bu tuuti: laaj kont bi, fey, te tàggu.

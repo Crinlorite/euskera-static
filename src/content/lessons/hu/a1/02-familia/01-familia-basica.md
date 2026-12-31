@@ -51,6 +51,11 @@ exercises:
     es: a szülők
   - eu: anai-arrebak
     es: fiú- és lánytestvérek
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz férfi, és ezt mondja: "A lánytestvérem Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Egy férfi lánytestvére "arreba", egy nőé "ahizpa".'
 ---
 
 A baszk családi szókincsnek van egy nagyon érdekes sajátossága: **a "lánytestvér" szó attól függ, hogy férfi vagy nő lánytestvére-e**.

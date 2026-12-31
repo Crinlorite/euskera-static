@@ -43,6 +43,7 @@ exercises:
   prompt: Отивам в Памплона с влак = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (с влак): превозното средство получава "-z", а след съгласна — "-ez". "Iruñera" е целта на движението (към Памплона).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" означава…'

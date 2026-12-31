@@ -48,6 +48,14 @@ exercises:
       - { eu: 'Lau lagunentzat', es: 'Para cuatro personas' }
       - { eu: 'Noren izenean?', es: '¿A nombre de quién?' }
       - { eu: 'Bihar gauerako', es: 'Para mañana por la noche' }
+  - id: ex-jat1-mp
+    type: match-pairs
+    pairs:
+    - { eu: '"Kutixi" jatetxea al da?', es: 'Bai, hala da' }
+    - { eu: 'Zer nahi duzu?', es: 'Erreserba bat egin nahi dut, bihar gauerako' }
+    - { eu: 'Zenbat lagunentzat?', es: 'Lau lagun izango gara' }
+    - { eu: 'Zer ordutan afaldu nahi duzue?', es: 'Bederatziak aldera' }
+    - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
 El primer paso al ir a un restaurante: entrar, saludar, pedir mesa o confirmar la reserva. Aquí tienes las fórmulas básicas.

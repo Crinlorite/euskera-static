@@ -72,6 +72,16 @@ exercises:
     es: Sono stato/a tranquillo/a
   - eu: Asko ikasi dut
     es: Ho imparato molto
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Ogni giorno mi sveglio alle sette' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Di solito prendo il caffè' }
+  - { eu: 'Gaur tea hartu dut', es: 'Oggi ho preso il tè' }
+  - { eu: 'Etxetik atera naiz', es: 'Sono uscito/a di casa' }
+  - { eu: 'Tostadak jan ditut', es: 'Ho mangiato delle fette tostate' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Ho parlato con gli amici' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Ho fatto un pisolino' }
 ---
 
 Questa lezione raccoglie tutto il materiale dell'unità: passato prossimo con i due ausiliari, espressioni di tempo, parti della giornata e verbi quotidiani. L'obiettivo è che tu possa raccontare tutta la tua giornata.

@@ -85,6 +85,11 @@ exercises:
     es: Enquia après
   - eu: Eskerrik asko
     es: Fòrça gràcies
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Bona tarde = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" signifique "bon" e apareish en fòrça salutacions: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 En basc, es salutacions cambien segontes eth moment deth dia. Era formula universau e era mès comuna ei **Kaixo**, que s'emplegue a quinsevolh ora damb gaireben quinsevolh persona — parièr coma "adiu" en aranés. **Hepa** o **Aupa** son alternatives encara mès informaus, sustot entre joeni e amics.

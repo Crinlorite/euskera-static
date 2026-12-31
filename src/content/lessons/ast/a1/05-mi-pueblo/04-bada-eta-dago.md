@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negación: Equí nun hai panadería = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Con "ez dago" (nun hai), el sustantivu lleva "-rik" tres vocal: "okindegi" + rik = "okindegirik". Tres consonante ye "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferencia clave ente \"dago\" y \"badago\":"

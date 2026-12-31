@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "Setmana Grana de Bilbao" }
     - { eu: "Aratusteak", es: "carnavaus" }
     - { eu: "Santa Agata", es: "cants pes cases" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Non sonque en Donostia, tanben en Bilbao = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "non sonque X, tanben Y": *baita* va deuant de çò que s''ahig e *ere*, darrèr.'
 ---
 
 Aguesta leccion te da es esturments entà parlar de **hèstes e costums** e entà **comparar epòques e lòcs** ("abans... ara", "tant en X coma en Y"). Ei eth vocabulari imprescindible entà quinsevolha conversacion culturau en A2.

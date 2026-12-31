@@ -73,6 +73,15 @@ exercises:
     es: xaalis
   - eu: kanbioa
     es: weccit
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Butéel bi 4 euro la jar' }
+  - { eu: 'Hau garestia da!', es: 'Lii seer na!' }
+  - { eu: 'Merkeak ere ez!', es: 'Yombuñu itam!' }
+  - { eu: 'Zenbat da dena?', es: 'Ñaata la lépp?' }
+  - { eu: 'Tori!', es: 'Jëlal!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Sa weccit a ngii' }
 ---
 
 Ngir jëndi, war nga xam laaj njëg te dégg tontu bi. Ci euskera am na ñaari laaj yu ñu miin, su fekkee yaa ngi xool njaay ci taabal walla danga bëgg a fey.

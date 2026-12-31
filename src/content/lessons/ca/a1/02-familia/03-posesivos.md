@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "el meu/la meva", el possessiu de "ni" (jo), i va davant del substantiu: "nire ama". No el confonguis amb "zure" (el teu/la teva) ni amb "bere" (el seu/la seva).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Com dius "la nostra casa" en basc?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" és el possessiu de "nosaltres".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'la meva mare' }
+  - { eu: 'Zure aita', es: 'el teu pare' }
+  - { eu: 'Bere arreba', es: 'la seva germana (d''ell)' }
+  - { eu: 'Gure etxea', es: 'la nostra casa' }
+  - { eu: 'Zuen lagunak', es: 'els vostres amics' }
+  - { eu: 'Beren autoa', es: 'el seu cotxe (d''ells)' }
+  - { eu: 'Nire aita Mattin da', es: 'El meu pare és Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'D''on és la teva mare?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'La seva germana és de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Els nostres avis viuen a Bilbao' }
 ---
 
 Els possessius en basc es col·loquen **davant del substantiu**, igual que en català. No canvien de forma segons el gènere de l'objecte posseït (no hi ha "meu/meva", només *nire*).

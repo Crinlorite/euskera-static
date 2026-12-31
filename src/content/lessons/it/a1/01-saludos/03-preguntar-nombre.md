@@ -41,6 +41,15 @@ exercises:
     es: Come ti chiami?
   - eu: Nire izena Egoitz da
     es: Il mio nome è Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Come ti chiami?' }
+  - { eu: 'Zein da bere izena?', es: 'Come si chiama? (lui/lei)' }
+  - { eu: 'Nire izena Egoitz da', es: 'Il mio nome è Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Il tuo nome è Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Il suo nome è Egoitz (di lui/lei)' }
+  - { eu: 'Egoitz naiz', es: 'Sono Egoitz' }
 ---
 
 Ci sono due modi ugualmente corretti per chiedere il nome:

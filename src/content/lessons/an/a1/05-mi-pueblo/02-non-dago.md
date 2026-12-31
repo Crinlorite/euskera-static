@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "an". Con "dago" preguntas por una sola cosa; si en son cuantas, se fa servir "daude": "Non daude?" (an son?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" significa…'
@@ -89,6 +90,16 @@ exercises:
     es: ye
   - eu: daude
     es: son
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'A farmacia ye en a carrera' }
+  - { eu: 'Liburuak mahaian daude', es: 'Os libros son en a mesa' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'L''alumno ye en l''aula' }
+  - { eu: 'Aita tabernan dago', es: 'O pai ye en o bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Yo soi en l''euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbau ye en Bizkaia' }
+  - { eu: 'Non nago?', es: 'An soi?' }
 ---
 
 Ya conoixes o sufixo **`-(e)n`** d'a lección "An vives" (*Bilbon bizi naiz*). Aquí l'aplicamos a o barrio: an ye cada cosa.

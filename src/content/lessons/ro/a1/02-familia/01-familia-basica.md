@@ -51,6 +51,11 @@ exercises:
     es: părinți
   - eu: anai-arrebak
     es: frați și surori
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz este bărbat și spune: „Sora mea este Maialen” = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Sora unui bărbat este „arreba”; a unei femei, „ahizpa”.'
 ---
 
 Limba bască are o particularitate foarte interesantă în vocabularul familiei: **cuvântul pentru „soră” depinde dacă este sora unui bărbat sau a unei femei**.

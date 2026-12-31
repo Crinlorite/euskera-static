@@ -45,6 +45,7 @@ exercises:
   prompt: 「私の町には病院がありません」 = *Nire herrian ez dago ospitale___.*
   answers:
   - rik
+  explanation: '「ありません」 = "ez dago" + "-rik" の付いた名詞："ospitalerik"。一方、「（一つ）あります」と言うときは "bat" を使います："ospitale bat dago"。'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: パン屋がどこにあるか知りたい人は、何と質問しますか？

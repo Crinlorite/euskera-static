@@ -72,6 +72,16 @@ exercises:
     es: He estat tranquil/tranquil·la
   - eu: Asko ikasi dut
     es: He après molt
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada dia em desperto a les set' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normalment prenc cafè' }
+  - { eu: 'Gaur tea hartu dut', es: 'Avui he pres te' }
+  - { eu: 'Etxetik atera naiz', es: 'He sortit de casa' }
+  - { eu: 'Tostadak jan ditut', es: 'He menjat torrades' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'He parlat amb amics' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'He fet la migdiada' }
 ---
 
 Aquesta lliçó reuneix tot el material de la unitat: el passat recent amb els dos auxiliars, els marcadors temporals, les parts del dia i els verbs quotidians. L'objectiu és que puguis explicar el teu dia complet.

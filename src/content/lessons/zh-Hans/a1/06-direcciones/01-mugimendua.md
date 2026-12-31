@@ -63,6 +63,7 @@ exercises:
   - 去 / 来
   - 打开 / 关上
   answer: 0
+  explanation: '"Sartu" = 进入；"irten" = 出去。“上去/下去”是 "igo / jaitsi"，“去/来”是 "joan / etorri"。'
 - id: ex-mu-fc
   type: flashcards
   cards:

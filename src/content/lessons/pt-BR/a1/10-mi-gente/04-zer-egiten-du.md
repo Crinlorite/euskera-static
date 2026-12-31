@@ -80,6 +80,14 @@ exercises:
     es: Mora sozinho(a)
   - eu: Lagunekin bizi da
     es: Mora com os amigos
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Depois de aprender a apresentar alguém (*Hau X da*), o próximo passo natural é **contar o que essa pessoa faz**: onde mora, onde trabalha, quantos anos tem, como é o seu dia a dia. Toda a conjugação vai na **terceira pessoa**, então é isso que praticamos aqui.

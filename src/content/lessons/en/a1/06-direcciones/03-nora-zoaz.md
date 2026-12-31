@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (to the park): the destination takes "-ra" (NORA case). Don''t confuse it with "parkean", which is "in the park".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: What does "Zertara zoaz tabernara?" mean?

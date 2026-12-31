@@ -80,6 +80,14 @@ exercises:
     es: Viu solet/a
   - eu: Lagunekin bizi da
     es: Viu damb es sòns amics
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Un còp sabes presentar a quauquarrés (*Hau X da*), eth pas següent naturau ei **condar qué hè aguesta persona**: on viu, on trabalhe, quanti ans a, com ei eth sòn dia a dia. Tota era conjugacion va ena **tresau persona**, atau qu'ací practicam aquerò.

@@ -47,6 +47,14 @@ exercises:
       - { eu: euskaltegira, es: al euskaltegi (escuela de euskera) }
       - { eu: etxera, es: a casa }
       - { eu: ohera, es: a la cama }
+  - id: ex-05-ne-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Zer ordutan jaikitzen zara?', es: '¿A qué hora te levantas?' }
+    - { eu: 'Zer ordutan gosaltzen duzu?', es: '¿A qué hora desayunas?' }
+    - { eu: 'Zer ordutan bazkaltzen duzu?', es: '¿A qué hora comes?' }
+    - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '¿A qué hora sales de casa?' }
+    - { eu: 'Zer ordutan afaltzen duzu?', es: '¿A qué hora cenas?' }
 ---
 
 Esta lección une todo lo de la unidad: hora, momentos del día, verbos de rutina y frecuencia. El objetivo es que puedas contar tu día completo en euskera de principio a fin.

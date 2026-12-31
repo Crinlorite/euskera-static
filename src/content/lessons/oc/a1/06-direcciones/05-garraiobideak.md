@@ -43,6 +43,7 @@ exercises:
   prompt: Vau a Pamplona en tren = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (en tren): eth miei de transpòrt pòrte "-z", e "-ez" darrèr de consonanta. "Iruñera" ei era destinacion (tà Pampalona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" signifique…'

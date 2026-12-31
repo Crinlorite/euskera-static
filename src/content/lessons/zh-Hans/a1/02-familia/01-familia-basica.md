@@ -51,6 +51,11 @@ exercises:
     es: 父母
   - eu: anai-arrebak
     es: 兄弟姐妹
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz 是男性，他说：“我的姐妹是 Maialen” = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: '男性的姐妹是 "arreba"；女性的姐妹是 "ahizpa"。'
 ---
 
 巴斯克语在家庭词汇方面有一个非常有趣的特点：**表示“姐妹”的词取决于她是男人的姐妹还是女人的姐妹**。

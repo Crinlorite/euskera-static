@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "ónde". Con "dago" preguntes por una sola cosa; si son varies, úsase "daude": "Non daude?" (¿ónde tán?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" quier dicir…'
@@ -89,6 +90,16 @@ exercises:
     es: ta
   - eu: daude
     es: tán
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'La farmacia ta na cai' }
+  - { eu: 'Liburuak mahaian daude', es: 'Los llibros tán na mesa' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'L''alumnu ta na aula' }
+  - { eu: 'Aita tabernan dago', es: 'Pá ta nel chigre' }
+  - { eu: 'Ni euskaltegian nago', es: 'Yo toi nel euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao ta en Bizkaia' }
+  - { eu: 'Non nago?', es: '¿Ónde toi?' }
 ---
 
 Yá conoces el sufixu **`-(e)n`** de la lleición "Ónde vives" (*Bilbon bizi naiz*). Equí aplicámoslu al barriu: ónde ta cada cosa.

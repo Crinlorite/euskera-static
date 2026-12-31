@@ -68,6 +68,14 @@ exercises:
     es: Here you go!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Thank you very much, it was delicious
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Fifteen euros and twenty cents' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'I''ll pay in cash' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Here is your change' }
+  - { eu: 'Zuri! Agur!', es: 'Thank you! Goodbye!' }
+  - { eu: 'Hurrengora arte!', es: 'Until next time!' }
 ---
 
 The end of the meal has its own little script: asking for the bill, paying, and saying goodbye.

@@ -94,6 +94,16 @@ exercises:
     es: Muito obrigado!
   - eu: Zuri!
     es: A você! (resposta ao agradecimento)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Me dê um quilo de maçãs, por favor' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Você me dá um quilo de maçãs?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Vou levar um quilo de maçãs' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Como você quer?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Quanto você quer?' }
+  - { eu: 'Pentsatu duzu?', es: 'Já decidiu?' }
+  - { eu: 'Zenbat da dena?', es: 'Quanto é tudo?' }
 ---
 
 Esta lição ensina as frases que se repetem sempre na loja. Com quatro ou cinco fórmulas, você consegue resolver quase qualquer situação.

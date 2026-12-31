@@ -41,6 +41,15 @@ exercises:
     es: Com te clames?
   - eu: Nire izena Egoitz da
     es: Eth mèn nòm ei Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Quin ei eth tòn nòm?' }
+  - { eu: 'Zein da bere izena?', es: 'Quin ei eth sòn nòm? (d''eth/era)' }
+  - { eu: 'Nire izena Egoitz da', es: 'Eth mèn nòm ei Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Eth tòn nòm ei Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Eth sòn nòm ei Egoitz (d''eth/era)' }
+  - { eu: 'Egoitz naiz', es: 'Sò Egoitz' }
 ---
 
 I a dues manères igualment corrèctes de demandar eth nòm:

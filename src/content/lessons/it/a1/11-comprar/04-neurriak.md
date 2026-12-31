@@ -80,6 +80,17 @@ exercises:
     es: un po'
   - eu: nahikoa
     es: sufficiente
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un chilo di mele' }
+  - { eu: 'bi kilo tomate', es: 'due chili di pomodori' }
+  - { eu: 'kilo erdi piper', es: 'mezzo chilo di peperoni' }
+  - { eu: 'litro bat ur', es: 'un litro d''acqua' }
+  - { eu: 'litro erdi esne', es: 'mezzo litro di latte' }
+  - { eu: 'pakete bat makarroi', es: 'un pacchetto di maccheroni' }
+  - { eu: 'botila bat ardo', es: 'una bottiglia di vino' }
+  - { eu: 'lata bat tomate', es: 'una lattina di pomodoro' }
 ---
 
 Saper chiedere quantità precise è la differenza tra "una mela" e "un chilo di mele". Lo schema in basco è molto regolare e sempre lo stesso.

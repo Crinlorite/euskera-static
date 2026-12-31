@@ -33,6 +33,15 @@ exercises:
   - 義父
   answer: 1
   explanation: 「Biloba」は孫（男女問わず）です。性別の区別はありません。
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: '兄弟姉妹' }
+  - { eu: 'aitona-amonak', es: '祖父母' }
+  - { eu: 'seme-alabak', es: '息子と娘' }
+  - { eu: 'Nire aitona Ekaitz da', es: '私の祖父はEkaitzです' }
+  - { eu: 'Amona oso atsegina da', es: 'おばあさんはとても親切です' }
+  - { eu: 'Bi biloba ditu', es: '彼/彼女には孫が2人います' }
 ---
 
 バスク語で祖父母は**aitona** (祖父) と **amona** (祖母) です。複数形では、**aitona-amonak** という組み合わせた形が好まれます。これは「祖父母」（両方）を意味します。伝統的な形 *aiton-amonak* も見かけます。Euskaltzaindia の辞書が載せるのは *aitona-amonak* です。

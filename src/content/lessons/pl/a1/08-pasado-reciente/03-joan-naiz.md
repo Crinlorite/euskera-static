@@ -91,6 +91,15 @@ exercises:
     es: zachorowałem/zachorowałam
   - eu: egon naiz
     es: byłem/byłam
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Poszedłem/Poszłam' }
+  - { eu: 'Joan zara', es: 'Poszedłeś/Poszłaś' }
+  - { eu: 'Joan da', es: 'Poszedł/Poszła/Poszło' }
+  - { eu: 'Joan gara', es: 'Poszliśmy/Poszłyśmy' }
+  - { eu: 'Joan zarete', es: 'Poszliście/Poszłyście' }
+  - { eu: 'Joan dira', es: 'Poszli/Poszły' }
 ---
 
 **Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:

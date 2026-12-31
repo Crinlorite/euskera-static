@@ -42,6 +42,16 @@ exercises:
     es: Ben, grazas
   - eu: Ni ere ondo
     es: Eu tamén ben
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Son Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Es Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'El é Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Son Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ela é Maialen' }
+  - { eu: 'Zer moduz?', es: 'Que tal?' }
+  - { eu: 'Ni ere ondo', es: 'Eu tamén ben' }
 ---
 
 Para te presentar en éuscaro abonda cunha fórmula moi sinxela: **Ni** (eu) + o teu nome + **naiz** (son).

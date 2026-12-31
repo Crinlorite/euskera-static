@@ -44,6 +44,16 @@ exercises:
       - { eu: 'Tori!', es: '¡Toma!'}
       - { eu: 'Eskerrik asko!', es: '¡Muchas gracias!'}
       - { eu: 'Zuri!', es: '¡A ti! (respuesta a las gracias)'}
+  - id: ex-erostera-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dame un kilo de manzanas, por favor' }
+    - { eu: 'Jarriko al didazu kilo bat sagar?', es: '¿Me pones un kilo de manzanas?' }
+    - { eu: 'Hartuko dut kilo bat sagar', es: 'Me llevo un kilo de manzanas' }
+    - { eu: 'Nolakoa nahi duzu?', es: '¿Cómo lo quieres?' }
+    - { eu: 'Zenbat nahi duzu?', es: '¿Cuánto quieres?' }
+    - { eu: 'Pentsatu duzu?', es: '¿Lo has pensado?' }
+    - { eu: 'Zenbat da dena?', es: '¿Cuánto es todo?' }
 ---
 
 Esta lección enseña las frases que se repiten una y otra vez en la tienda. Con cuatro o cinco fórmulas puedes resolver casi cualquier situación.

@@ -91,6 +91,15 @@ exercises:
     es: m'è malautida/malautit
   - eu: egon naiz
     es: è estada/estat
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'È anat' }
+  - { eu: 'Joan zara', es: 'As anat' }
+  - { eu: 'Joan da', es: 'A anat' }
+  - { eu: 'Joan gara', es: 'Auem anat' }
+  - { eu: 'Joan zarete', es: 'Auetz anat' }
+  - { eu: 'Joan dira', es: 'An anat' }
 ---
 
 Es **vèrbs intransitius** son aqueri que **non an objècte**: arrés non *va quauquarren* — un simplament *se desvelhe*, *va*, *ven*. En basc, aguesti vèrbs empleguen er auxiliar **izan** (naiz, zara, da…). En passat recent era formula ei:

@@ -30,6 +30,7 @@ exercises:
     type: fill-in-blank
     prompt: 'En mi pueblo no hay hospital = Nire herrian ez dago ospitale___.'
     answers: [rik]
+    explanation: '"No hay" = "ez dago" + sustantivo con "-rik": "ospitalerik". En cambio, para decir que hay uno se usa "bat": "ospitale bat dago".'
   - id: ex-na-mc3
     type: multiple-choice
     prompt: '¿Qué pregunta hace alguien que quiere saber dónde está la panadería?'

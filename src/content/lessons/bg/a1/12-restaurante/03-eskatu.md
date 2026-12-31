@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Предпочитам..." }
     - { eu: "Ez dut nahi", es: "Не искам" }
     - { eu: "Ez zait gustatzen", es: "Не ми харесва" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'За начало — салата' }
+  - { eu: 'Bigarrenerako, legatza', es: 'За второ — мерлуза' }
+  - { eu: 'Postrerako, izozkia', es: 'За десерт — сладолед' }
+  - { eu: 'Edateko, ardo zuria', es: 'За пиене — бяло вино' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'За мен мерлуза, а за теб?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'За мен мерлуза, а за него/нея месо' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Предпочитам рибата пред месото' }
 ---
 
 Този урок събира формулите за поръчване на масата: как да подредиш lehen/bigarren/postrea, как да кажеш "за мен" и как да изразиш предпочитания.

@@ -78,6 +78,17 @@ exercises:
     es: Són les dotze
   - eu: ordu
     es: hora
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 En basc l'hora es construeix amb el verb **izan** (ser) i, llevat del cas de "la una", l'hora va sempre **en plural**. Literalment: *"són les cincs"*, *"són les vuits"*. Sona estrany al principi, però el patró és molt regular.

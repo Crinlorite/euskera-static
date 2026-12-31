@@ -41,6 +41,15 @@ exercises:
     es: Naka nga tudd?
   - eu: Nire izena Egoitz da
     es: Sama tur mooy Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Naka nga tudd?' }
+  - { eu: 'Zein da bere izena?', es: 'Naka la tudd?' }
+  - { eu: 'Nire izena Egoitz da', es: 'Sama tur mooy Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Ndax sa tur mooy Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Turam mooy Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'Egoitz laa' }
 ---
 
 Ñaari yoon a ngi, ñaar yépp baax nañu, ngir laaj tur:

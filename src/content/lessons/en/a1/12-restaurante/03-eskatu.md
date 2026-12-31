@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "I prefer..." }
     - { eu: "Ez dut nahi", es: "I don't want..." }
     - { eu: "Ez zait gustatzen", es: "I don't like it" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'To start, salad' }
+  - { eu: 'Bigarrenerako, legatza', es: 'For the main course, hake' }
+  - { eu: 'Postrerako, izozkia', es: 'For dessert, ice cream' }
+  - { eu: 'Edateko, ardo zuria', es: 'To drink, white wine' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'For me, hake, and for you?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'For me hake and for him/her meat' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'I prefer fish to meat' }
 ---
 
 This lesson brings together the phrases for ordering at a table: structuring your order with lehen/bigarren/postrea, saying "for me," and expressing preferences.

@@ -80,6 +80,17 @@ exercises:
     es: a little
   - eu: nahikoa
     es: enough
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'a kilo of apples' }
+  - { eu: 'bi kilo tomate', es: 'two kilos of tomatoes' }
+  - { eu: 'kilo erdi piper', es: 'half a kilo of peppers' }
+  - { eu: 'litro bat ur', es: 'a litre of water' }
+  - { eu: 'litro erdi esne', es: 'half a litre of milk' }
+  - { eu: 'pakete bat makarroi', es: 'a packet of macaroni' }
+  - { eu: 'botila bat ardo', es: 'a bottle of wine' }
+  - { eu: 'lata bat tomate', es: 'a can of tomatoes' }
 ---
 
 Knowing how to ask for specific quantities is the difference between "an apple" and "a kilo of apples". The pattern in Basque is very regular and always the same.

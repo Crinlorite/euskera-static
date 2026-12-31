@@ -32,6 +32,7 @@ exercises:
   - 祖父
   - 義父
   answer: 0
+  explanation: '「Lehengusu」=「いとこ（男）」、「lehengusina」は「いとこ（女）」です。「義父」は「aitaginarreba」と言います。'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: 義理の兄弟
   - eu: koinata
     es: 義理の姉妹
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '「Nire ___ Bilbon bizi da」 = 私のおじはビルバオに住んでいます。（「izeba」と同じく「-ba」で終わる単語です。）'
+  answers: ['osaba']
+  explanation: '「Osaba」=「おじ」。「izeba」は「おば」です。'
 ---
 
 両親、兄弟、子供の他にも、おじ、いとこ、甥・姪、義理の家族など、親戚はたくさんいます。ここでは、よく使われる語彙を紹介します。

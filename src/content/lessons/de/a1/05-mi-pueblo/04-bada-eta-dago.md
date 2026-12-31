@@ -43,6 +43,7 @@ exercises:
   prompt: 'Verneinung: Hier gibt es keine Bäckerei = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Bei "ez dago" (es gibt kein/e/n) erhält das Substantiv nach einem Vokal "-rik": "okindegi" + rik = "okindegirik". Nach einem Konsonanten ist es "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Hauptunterschied zwischen „dago“ und „badago“:"

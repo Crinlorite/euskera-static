@@ -68,6 +68,14 @@ exercises:
     es: تفضل!
   - eu: Eskerrik asko, oso goxo zegoen
     es: شكرًا جزيلًا، كان لذيذًا جدًا
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'خمسة عشر يورو وعشرون سنتًا' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'سأدفع نقدًا' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'تفضل الباقي' }
+  - { eu: 'Zuri! Agur!', es: 'الشكر لك! وداعًا!' }
+  - { eu: 'Hurrengora arte!', es: 'إلى اللقاء في المرة القادمة!' }
 ---
 
 نهاية الوجبة لها سيناريو صغير: طلب الحساب، الدفع، والتوديع.

@@ -33,6 +33,15 @@ exercises:
   - свекърът/тъстът
   answer: 1
   explanation: '"Biloba" означава внук или внучка. Няма граматически род.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'братя и сестри' }
+  - { eu: 'aitona-amonak', es: 'баба и дядо' }
+  - { eu: 'seme-alabak', es: 'синове и дъщери' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Дядо ми е Екайц' }
+  - { eu: 'Amona oso atsegina da', es: 'Баба е много мила' }
+  - { eu: 'Bi biloba ditu', es: 'Той/тя има двама внуци' }
 ---
 
 На баски дядото е **aitona**, а бабата — **amona**. В множествено число се предпочита съчетаната форма **aitona-amonak**, която означава "баба и дядо" (двамата заедно). Ще срещнеш и *aiton-amonak*, традиционната форма; речникът на Euskaltzaindia дава *aitona-amonak*.

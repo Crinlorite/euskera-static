@@ -72,6 +72,16 @@ exercises:
     es: Estiven tranquilo/a
   - eu: Asko ikasi dut
     es: Aprendín moito
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada día esperto ás sete' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normalmente tomo café' }
+  - { eu: 'Gaur tea hartu dut', es: 'Hoxe tomei té' }
+  - { eu: 'Etxetik atera naiz', es: 'Saín da casa' }
+  - { eu: 'Tostadak jan ditut', es: 'Comín torradas' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Falei con amigos' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Botei a sesta' }
 ---
 
 Esta lección reúne todo o material da unidade: pasado recente cos dous auxiliares, marcadores temporais, partes do día e verbos cotiáns. O obxectivo é que poidas contar o teu día completo.

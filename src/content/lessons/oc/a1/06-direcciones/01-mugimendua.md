@@ -63,6 +63,7 @@ exercises:
   - anar / vier
   - daurir / barrar
   answer: 0
+  explanation: '"Sartu" = entrar; "irten" = gésser. "Pujar / baishar" ei "igo / jaitsi", e "anar / vier" ei "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

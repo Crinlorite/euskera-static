@@ -33,6 +33,15 @@ exercises:
   - el suegru
   answer: 1
   explanation: «Biloba» ye nietu/nieta. Nun tien marca de xéneru.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'hermanos y hermanes' }
+  - { eu: 'aitona-amonak', es: 'güelos' }
+  - { eu: 'seme-alabak', es: 'fíos y fíes' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'El mio güelu ye Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'La güela ye peramable' }
+  - { eu: 'Bi biloba ditu', es: 'Tien dos nietos' }
 ---
 
 Los güelos n'eusquera son **aitona** (güelu) y **amona** (güela). En plural, prefierse la forma combinada **aitona-amonak**, que significa «güelos» (los dos xuntos). Tamién vas ver *aiton-amonak*, la forma tradicional; el diccionariu d'Euskaltzaindia da *aitona-amonak*.

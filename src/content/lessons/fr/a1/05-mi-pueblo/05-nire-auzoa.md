@@ -30,6 +30,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Dans mon village il n''y a pas d''hôpital = Nire herrian ez dago ospitale___.'
     answers: [rik]
+    explanation: '« Il n''y a pas » = « ez dago » + nom avec « -rik » : « ospitalerik ». En revanche, pour dire qu''il y en a un, on utilise « bat » : « ospitale bat dago ».'
   - id: ex-na-mc3
     type: multiple-choice
     prompt: 'Quelle question pose quelqu''un qui veut savoir où se trouve la boulangerie ?'

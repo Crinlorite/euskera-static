@@ -32,6 +32,7 @@ exercises:
   - جدّ
   - حمو
   answer: 0
+  explanation: '"Lehengusu" = "ابن العم/الخال"؛ أما "lehengusina" فهي "ابنة العم/الخال". و"الحمو" يُقال له "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: أخو الزوج/الزوجة أو زوج الأخت
   - eu: koinata
     es: أخت الزوج/الزوجة أو زوجة الأخ
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = عمي/خالي يعيش في بلباو. (تنتهي الكلمة بـ "-ba"، مثل "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = عم / خال؛ أما "izeba" فهي "عمة / خالة".'
 ---
 
 إلى جانب الآباء والإخوة والأبناء، تمتد العائلة لتشمل الأعمام وأبناء العمومة وأبناء الإخوة والأصهار. إليك المفردات الأكثر استخدامًا.

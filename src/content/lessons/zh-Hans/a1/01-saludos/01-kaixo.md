@@ -85,6 +85,11 @@ exercises:
     es: 回头见
   - eu: Eskerrik asko
     es: 非常感谢
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: '下午好 = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" 的意思是“好”，出现在许多问候语中："egun on"、"eguerdi on"、"arratsalde on"。'
 ---
 
 在巴斯克语中，问候语会根据一天中的不同时间而变化。最通用、最常见的表达是 **Kaixo**，它可以在任何时间对几乎任何人使用——就像中文的“你好”一样。**Hepa** 或 **Aupa** 是更非正式的说法，尤其在年轻人和朋友之间使用。

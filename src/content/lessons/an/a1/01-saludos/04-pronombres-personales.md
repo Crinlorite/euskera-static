@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "En basco la negación va: SUBCHECTO + ez + VERBO + atributo."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Yo soi estudiant' }
+  - { eu: 'Zu irakaslea zara', es: 'Tu yes mayestro/a' }
+  - { eu: 'Hura medikua da', es: 'Él/ella ye medico' }
+  - { eu: 'Gu lagunak gara', es: 'Nusatros somos amigos' }
+  - { eu: 'Zuek anaiak zarete', es: 'Vusatros soz chirmans' }
+  - { eu: 'Haiek umeak dira', es: 'Éls son ninos' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Yo no soi Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Ista no ye la mía carrera' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nusatros no somos estudiants' }
 ---
 
 En basco estándar (*euskara batua*) bi ha siet pronombres personals:

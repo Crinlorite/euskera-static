@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "바스크어에서 부정문은 주어 + ez + 동사 + 보어 순서입니다."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: '나는 학생입니다' }
+  - { eu: 'Zu irakaslea zara', es: '당신은 선생님입니다' }
+  - { eu: 'Hura medikua da', es: '그/그녀는 의사입니다' }
+  - { eu: 'Gu lagunak gara', es: '우리는 친구입니다' }
+  - { eu: 'Zuek anaiak zarete', es: '너희는 형제입니다' }
+  - { eu: 'Haiek umeak dira', es: '그들은 아이들입니다' }
+  - { eu: 'Ni ez naiz Egoitz', es: '나는 Egoitz가 아닙니다' }
+  - { eu: 'Hau ez da nire kalea', es: '여기는 제 거리가 아닙니다' }
+  - { eu: 'Gu ez gara ikasleak', es: '우리는 학생이 아닙니다' }
 ---
 
 표준 바스크어(*euskara batua*)에는 7개의 인칭 대명사가 있습니다:

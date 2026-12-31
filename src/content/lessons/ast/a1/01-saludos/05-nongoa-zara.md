@@ -65,6 +65,16 @@ exercises:
     es: Vivo en Donostia
   - eu: Madrilen bizi naiz
     es: Vivo en Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Soi de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Vivo en Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Soi de Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Vivo en Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: '¿Con quién vives?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Vivo solu' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Vivo colos mios padres' }
 ---
 
 Esta lleición cubre dos preguntes que s'entemecen de cutiu: **d'ónde yes** (orixe) y **ónde vives** (residencia actual). N'eusquera constrúinse con sufixos distintos.

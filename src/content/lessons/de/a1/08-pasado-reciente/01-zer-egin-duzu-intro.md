@@ -73,6 +73,17 @@ exercises:
     es: ich habe gefrühstückt
   - eu: esnatu naiz
     es: ich bin aufgewacht
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'ich gehe' }
+  - { eu: 'Joan naiz', es: 'ich bin gegangen' }
+  - { eu: 'Jaten dut', es: 'ich esse' }
+  - { eu: 'Jan dut', es: 'ich habe gegessen' }
+  - { eu: 'Etortzen naiz', es: 'ich komme' }
+  - { eu: 'Etorri naiz', es: 'ich bin gekommen' }
+  - { eu: 'Ikusten dut', es: 'ich sehe' }
+  - { eu: 'Ikusi dut', es: 'ich habe gesehen' }
 ---
 
 Im Baskischen verwendet man, um zu erzählen, was man vor Kurzem – vor allem heute – gemacht hat, das **orainaldi burutua** (wörtlich „vollendete Gegenwart“), was dem deutschen Perfekt (*ich habe gegessen / ich bin gegangen*) entspricht. Man nennt diese Zeitform auch die **nahe Vergangenheit**.

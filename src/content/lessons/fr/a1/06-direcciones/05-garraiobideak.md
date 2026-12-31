@@ -43,6 +43,7 @@ exercises:
   prompt: Je vais à Pampelune en train = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '« Tren » + ez = « trenez » (en train) : le moyen de transport prend « -z », et « -ez » après une consonne. « Iruñera » est la destination (à Pampelune).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: « Bilbora hegazkinez doaz » signifie…

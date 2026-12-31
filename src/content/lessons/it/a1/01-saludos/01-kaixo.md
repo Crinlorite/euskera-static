@@ -85,6 +85,11 @@ exercises:
     es: A dopo
   - eu: Eskerrik asko
     es: Grazie mille
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Buon pomeriggio = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" significa "buono" e compare in molti saluti: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 In basco, i saluti cambiano a seconda del momento della giornata. La formula universale e più comune è **Kaixo**, che si usa a qualsiasi ora con quasi chiunque — proprio come "ciao" in italiano. **Hepa** o **Aupa** sono alternative ancora più informali, soprattutto tra giovani e amici.

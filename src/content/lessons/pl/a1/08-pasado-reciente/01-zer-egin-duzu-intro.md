@@ -73,6 +73,17 @@ exercises:
     es: zjadłem śniadanie
   - eu: esnatu naiz
     es: obudziłem się
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'chodzę' }
+  - { eu: 'Joan naiz', es: 'poszedłem/poszłam' }
+  - { eu: 'Jaten dut', es: 'jem' }
+  - { eu: 'Jan dut', es: 'zjadłem/zjadłam' }
+  - { eu: 'Etortzen naiz', es: 'przychodzę' }
+  - { eu: 'Etorri naiz', es: 'przyszedłem/przyszłam' }
+  - { eu: 'Ikusten dut', es: 'widzę' }
+  - { eu: 'Ikusi dut', es: 'zobaczyłem/zobaczyłam' }
 ---
 
 W języku baskijskim, aby opowiedzieć o tym, co zrobiłeś niedawno — zwłaszcza dzisiaj — używa się **orainaldi burutua** (dosłownie "teraźniejszy dokonany"), który odpowiada polskiemu *zjadłem / poszedłem*. Jest to tak zwany **czas przeszły niedawny**.

@@ -80,6 +80,17 @@ exercises:
     es: tuuti
   - eu: nahikoa
     es: doy na
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'benn kilo pom' }
+  - { eu: 'bi kilo tomate', es: 'ñaari kilo tamaate' }
+  - { eu: 'kilo erdi piper', es: 'genn-wàllu kilo kaani-salaat' }
+  - { eu: 'litro bat ur', es: 'benn litir ndox' }
+  - { eu: 'litro erdi esne', es: 'genn-wàllu litir meew' }
+  - { eu: 'pakete bat makarroi', es: 'benn paake makaroni' }
+  - { eu: 'botila bat ardo', es: 'benn butéelu biiñ' }
+  - { eu: 'lata bat tomate', es: 'benn bwatu tamaate' }
 ---
 
 Xam laaj lim bu wóor mooy wuute gi ci diggante "benn pom" ak "benn kilo pom". Modeel bi ci euskera dafa dëpp, te benn rekk la.

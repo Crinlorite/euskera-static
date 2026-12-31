@@ -63,6 +63,7 @@ exercises:
   - ir / vinir
   - ubrir / zarrar
   answer: 0
+  explanation: '"Sartu" = dentrar; "irten" = salir. "Puyar / baixar" ye "igo / jaitsi", y "ir / venir" ye "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

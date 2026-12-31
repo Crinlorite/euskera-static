@@ -65,6 +65,16 @@ exercises:
     es: Donostiában élek
   - eu: Madrilen bizi naiz
     es: Madridban élek
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Donostiai vagyok' }
+  - { eu: 'Donostian bizi naiz', es: 'Donostiában élek' }
+  - { eu: 'Iruñekoa naiz', es: 'Pamplonai vagyok' }
+  - { eu: 'Iruñean bizi naiz', es: 'Pamplonában élek' }
+  - { eu: 'Norekin bizi zara?', es: 'Kivel élsz?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Egyedül élek' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'A szüleimmel élek' }
 ---
 
 Ez a lecke két kérdéssel foglalkozik, amelyeket gyakran összekevernek: **honnan származol** (eredet) és **hol élsz** (jelenlegi lakóhely). Baszkul ezeket különböző toldalékokkal képezzük.

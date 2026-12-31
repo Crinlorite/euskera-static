@@ -68,6 +68,14 @@ exercises:
     es: Té!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Moltes gràcies, estava molt bo
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quinze euros amb vint cèntims' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagaré en efectiu' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí té el canvi' }
+  - { eu: 'Zuri! Agur!', es: 'A tu! Adeu!' }
+  - { eu: 'Hurrengora arte!', es: 'Fins a la pròxima!' }
 ---
 
 El final de l'àpat té el seu petit guió: demanar el compte, pagar i acomiadar-se.

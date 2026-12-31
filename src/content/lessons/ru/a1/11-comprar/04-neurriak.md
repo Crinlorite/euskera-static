@@ -80,6 +80,17 @@ exercises:
     es: немного
   - eu: nahikoa
     es: достаточно
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'килограмм яблок' }
+  - { eu: 'bi kilo tomate', es: 'два килограмма томатов' }
+  - { eu: 'kilo erdi piper', es: 'полкило перцев' }
+  - { eu: 'litro bat ur', es: 'литр воды' }
+  - { eu: 'litro erdi esne', es: 'пол-литра молока' }
+  - { eu: 'pakete bat makarroi', es: 'пачка макарон' }
+  - { eu: 'botila bat ardo', es: 'бутылка вина' }
+  - { eu: 'lata bat tomate', es: 'банка томатов' }
 ---
 
 Умение просить конкретное количество — это разница между «одним яблоком» и «килограммом яблок». Схема в баскском языке очень регулярна и всегда одна и та же.

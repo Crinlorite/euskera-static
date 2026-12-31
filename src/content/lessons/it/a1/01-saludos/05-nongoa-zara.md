@@ -65,6 +65,16 @@ exercises:
     es: Vivo a Donostia
   - eu: Madrilen bizi naiz
     es: Vivo a Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Sono di Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Vivo a Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Sono di Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Vivo a Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Con chi vivi?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Vivo da solo/a' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Vivo con i miei genitori' }
 ---
 
 Questa lezione tratta due domande che spesso si confondono: **di dove sei** (origine) e **dove vivi** (residenza attuale). In basco si costruiscono con suffissi diversi.

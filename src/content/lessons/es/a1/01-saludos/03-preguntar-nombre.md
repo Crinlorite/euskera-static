@@ -29,6 +29,15 @@ exercises:
       - { eu: bere, es: su (de él/ella) }
       - { eu: 'Zein da zure izena?', es: '¿Cómo te llamas?'}
       - { eu: Nire izena Egoitz da, es: Mi nombre es Egoitz }
+  - id: ex-03-pn-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Zein da zure izena?', es: '¿Cuál es tu nombre?' }
+    - { eu: 'Zein da bere izena?', es: '¿Cuál es su nombre? (de él/ella)' }
+    - { eu: 'Nire izena Egoitz da', es: 'Mi nombre es Egoitz' }
+    - { eu: 'Zure izena Egoitz da?', es: '¿Tu nombre es Egoitz?' }
+    - { eu: 'Bere izena Egoitz da', es: 'Su nombre es Egoitz (de él/ella)' }
+    - { eu: 'Egoitz naiz', es: 'Soy Egoitz' }
 ---
 
 Hay dos maneras igualmente correctas de preguntar el nombre:

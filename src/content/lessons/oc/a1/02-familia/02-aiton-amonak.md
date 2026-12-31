@@ -33,6 +33,15 @@ exercises:
   - eth sògre
   answer: 1
   explanation: '"Biloba" ei neth/neta. Non a cap de marca de genre.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'frairs e fraies' }
+  - { eu: 'aitona-amonak', es: 'pairins' }
+  - { eu: 'seme-alabak', es: 'hilhs e hilhes' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Eth mèn pairin ei Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Era mairia ei fòrça amabla' }
+  - { eu: 'Bi biloba ditu', es: 'A dus arrehilhs' }
 ---
 
 Es pairins en basc son **aitona** (pairin) e **amona** (pairia). En plurau, se preferís era forma combinada **aitona-amonak**, que vò díder "pairins" (es dus amassa). Tanben veiràs *aiton-amonak*, era forma tradicionau; eth diccionari d'Euskaltzaindia da *aitona-amonak*.

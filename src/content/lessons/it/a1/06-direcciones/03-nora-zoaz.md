@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (al parco, moto a luogo): la destinazione prende "-ra" (caso NORA). Non confonderlo con "parkean", che è "nel parco", dove ci si trova già.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Cosa vuol dire "Zertara zoaz tabernara?"

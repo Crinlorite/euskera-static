@@ -79,6 +79,14 @@ exercises:
     es: Na jakie nazwisko?
   - eu: Bihar gauerako
     es: Na jutro wieczór
+- id: ex-jat1-mp
+  type: match-pairs
+  pairs:
+  - { eu: '"Kutixi" jatetxea al da?', es: 'Bai, hala da' }
+  - { eu: 'Zer nahi duzu?', es: 'Erreserba bat egin nahi dut, bihar gauerako' }
+  - { eu: 'Zenbat lagunentzat?', es: 'Lau lagun izango gara' }
+  - { eu: 'Zer ordutan afaldu nahi duzue?', es: 'Bederatziak aldera' }
+  - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
 Pierwszy krok po przyjściu do restauracji: wejść, przywitać się, poprosić o stolik lub potwierdzić rezerwację. Oto podstawowe zwroty.

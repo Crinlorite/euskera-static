@@ -32,6 +32,7 @@ exercises:
   - Großvater
   - Schwiegervater
   answer: 0
+  explanation: '"Lehengusu" = „Cousin“; "lehengusina" ist „Cousine“. „Schwiegervater“ heißt "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: Schwager
   - eu: koinata
     es: Schwägerin
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Mein Onkel lebt in Bilbao. (Das Wort endet auf "-ba", wie "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = Onkel; "izeba" ist „Tante“.'
 ---
 
 Neben Eltern, Geschwistern und Kindern umfasst die erweiterte Familie auch Onkel, Tanten, Cousins, Cousinen, Neffen, Nichten und die angeheiratete Familie. Hier sind die gebräuchlichsten Vokabeln.

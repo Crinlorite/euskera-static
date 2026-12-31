@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Prefiro..." }
     - { eu: "Ez dut nahi", es: "Não quero" }
     - { eu: "Ez zait gustatzen", es: "Não gosto" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Para começar, uma salada' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Como prato principal, merluza' }
+  - { eu: 'Postrerako, izozkia', es: 'De sobremesa, sorvete' }
+  - { eu: 'Edateko, ardo zuria', es: 'Para beber, vinho branco' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Para mim, merluza, e para você?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Para mim merluza e para ele/ela carne' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Prefiro peixe a carne' }
 ---
 
 Esta lição reúne as fórmulas para fazer seu pedido em um restaurante: estruturar *lehen/bigarren/postrea*, dizer "para mim" e expressar preferências.

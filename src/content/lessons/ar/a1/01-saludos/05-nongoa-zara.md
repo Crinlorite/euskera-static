@@ -65,6 +65,16 @@ exercises:
     es: أعيش في دونوستيا
   - eu: Madrilen bizi naiz
     es: أعيش في مدريد
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'أنا من دونوستيا' }
+  - { eu: 'Donostian bizi naiz', es: 'أعيش في دونوستيا' }
+  - { eu: 'Iruñekoa naiz', es: 'أنا من بنبلونة' }
+  - { eu: 'Iruñean bizi naiz', es: 'أعيش في بنبلونة' }
+  - { eu: 'Norekin bizi zara?', es: 'مع من تعيش؟' }
+  - { eu: 'Bakarrik bizi naiz', es: 'أعيش وحدي' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'أعيش مع والديّ' }
 ---
 
 يغطي هذا الدرس سؤالين غالبًا ما يتم الخلط بينهما: **من أين أنت** (الأصل) و**أين تعيش** (مكان الإقامة الحالي). في اللغة الباسكية، يتم بناؤهما بلواحق مختلفة.

@@ -42,6 +42,16 @@ exercises:
     es: Хорошо, спасибо
   - eu: Ni ere ondo
     es: У меня тоже хорошо
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Я Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Ты Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Он — Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Я Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Она — Maialen' }
+  - { eu: 'Zer moduz?', es: 'Как дела?' }
+  - { eu: 'Ni ere ondo', es: 'У меня тоже хорошо' }
 ---
 
 Чтобы представиться по-баскски, достаточно очень простой формулы: **Ni** (я) + ваше имя + **naiz** (есть).

@@ -65,6 +65,15 @@ exercises:
       - { eu: atera naiz, es: he salido }
       - { eu: gaixotu naiz, es: he caído enfermo / me he puesto malo }
       - { eu: egon naiz, es: he estado }
+  - id: ex-03-jn-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Joan naiz', es: 'He ido' }
+    - { eu: 'Joan zara', es: 'Has ido' }
+    - { eu: 'Joan da', es: 'Ha ido' }
+    - { eu: 'Joan gara', es: 'Hemos ido' }
+    - { eu: 'Joan zarete', es: 'Habéis ido' }
+    - { eu: 'Joan dira', es: 'Han ido' }
 ---
 
 Los **verbos intransitivos** son los que **no llevan objeto**: nadie *va algo* — uno simplemente *se despierta*, *va*, *viene*. En euskera, estos verbos usan el auxiliar **izan** (naiz, zara, da…). En el pasado reciente la fórmula es:

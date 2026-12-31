@@ -33,6 +33,15 @@ exercises:
   - свёкор/тесть
   answer: 1
   explanation: «Biloba» означает «внук/внучка». Это слово не имеет родовой принадлежности.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'братья и сёстры' }
+  - { eu: 'aitona-amonak', es: 'дедушка и бабушка' }
+  - { eu: 'seme-alabak', es: 'сыновья и дочери' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Мой дедушка — Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Бабушка очень добрая' }
+  - { eu: 'Bi biloba ditu', es: 'У него/неё двое внуков' }
 ---
 
 Дедушка и бабушка на баскском — это **aitona** (дедушка) и **amona** (бабушка). Во множественном числе предпочтительна объединённая форма **aitona-amonak**, которая означает «дедушка и бабушка» (оба вместе). Вам встретится и *aiton-amonak*, традиционная форма; словарь Euskaltzaindia даёт *aitona-amonak*.

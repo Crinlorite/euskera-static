@@ -43,6 +43,7 @@ exercises:
   prompt: '부정문: 여기에는 빵집이 없어요 = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: '"Ez dago"(없다)와 함께 쓰는 명사에는 모음 뒤에서 "-rik"이 붙습니다: "okindegi" + rik = "okindegirik". 자음 뒤에서는 "-ik"이 됩니다.'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "\"dago\"와 \"badago\"의 핵심적인 차이점:"

@@ -43,6 +43,7 @@ exercises:
   prompt: Vaig a Pamplona en tren = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (en tren): el mitjà de transport porta "-z", i "-ez" rere consonant. "Iruñera" és la destinació (a Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" vol dir…'

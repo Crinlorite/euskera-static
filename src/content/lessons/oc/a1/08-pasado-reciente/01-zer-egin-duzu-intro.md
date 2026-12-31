@@ -73,6 +73,17 @@ exercises:
     es: è esdejoat
   - eu: esnatu naiz
     es: m'è desvelhat
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'vau' }
+  - { eu: 'Joan naiz', es: 'è anat' }
+  - { eu: 'Jaten dut', es: 'minji' }
+  - { eu: 'Jan dut', es: 'è minjat' }
+  - { eu: 'Etortzen naiz', es: 'vengui' }
+  - { eu: 'Etorri naiz', es: 'è vengut' }
+  - { eu: 'Ikusten dut', es: 'veigui' }
+  - { eu: 'Ikusi dut', es: 'è vist' }
 ---
 
 En basc, entà condar çò qu'as hèt hè pòc — sustot aué — s'emplegue eth **orainaldi burutua** (literaument "present perfèt"), qu'equival ath *è minjat / è anat* der aranés. Ei çò que se coneish coma **passat recent**.

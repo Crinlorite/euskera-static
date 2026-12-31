@@ -40,6 +40,7 @@ exercises:
     prompt: '"Sartu" y su opuesto "irten" significan, respectivamente:'
     options: ["entrar / salir", "subir / bajar", "ir / venir", "abrir / cerrar"]
     answer: 0
+    explanation: '"Sartu" = entrar; "irten" = salir. "Subir / bajar" es "igo / jaitsi", e "ir / venir" es "joan / etorri".'
   - id: ex-mu-fc
     type: flashcards
     cards:

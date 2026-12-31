@@ -43,6 +43,7 @@ exercises:
   prompt: 否定：ここにパン屋はありません = Hemen ez dago okindegi___.
   answers:
   - rik
+  explanation: '「Ez dago」（ありません）と一緒に使う名詞には、母音の後では「-rik」が付きます：「okindegi」+ rik =「okindegirik」。子音の後では「-ik」になります。'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "「dago」と「badago」の主な違い："

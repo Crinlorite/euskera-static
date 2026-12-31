@@ -91,6 +91,15 @@ exercises:
     es: je suis tombé malade
   - eu: egon naiz
     es: j'ai été / je suis resté
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Je suis allé(e)' }
+  - { eu: 'Joan zara', es: 'Tu es allé(e)' }
+  - { eu: 'Joan da', es: 'Il/Elle est allé(e)' }
+  - { eu: 'Joan gara', es: 'Nous sommes allés/allées' }
+  - { eu: 'Joan zarete', es: 'Vous êtes allé(e)s' }
+  - { eu: 'Joan dira', es: 'Ils/Elles sont allés/allées' }
 ---
 
 Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :

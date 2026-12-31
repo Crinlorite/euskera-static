@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (in den Park): Das Ziel erhält "-ra" (Fall NORA). Verwechsle es nicht mit "parkean", das „im Park“ bedeutet.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Was bedeutet „Zertara zoaz tabernara?“

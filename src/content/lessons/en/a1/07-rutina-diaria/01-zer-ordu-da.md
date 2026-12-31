@@ -78,6 +78,17 @@ exercises:
     es: It's twelve o'clock
   - eu: ordu
     es: hour
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 In Basque, the time is constructed with the verb **izan** (to be) and, except for 'one o'clock', the hour is always **in the plural**. Literally: *"they are the fives"*, *"they are the eights"*. It sounds strange at first, but the pattern is very regular.

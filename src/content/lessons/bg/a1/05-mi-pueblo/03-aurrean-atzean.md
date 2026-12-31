@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = върху; "azpian" е обратното, под. Думата за положение стои след предмета, спрямо който се определя: "mahaiaren gainean" (върху масата).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" означават съответно:'

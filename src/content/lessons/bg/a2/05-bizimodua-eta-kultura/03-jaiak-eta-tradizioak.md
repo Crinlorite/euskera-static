@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "Голямата седмица в Билбао" }
     - { eu: "Aratusteak", es: "карнавал" }
     - { eu: "Santa Agata", es: "песни от къща на къща" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'Не само в Доностия, но и в Билбао = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "не само X, но и Y": *baita* стои пред това, което се добавя, а *ere* — след него.'
 ---
 
 Този урок ти дава инструментите да говориш за **празници и обичаи** и да **сравняваш епохи и места** ("преди... сега", "и в X, и в Y"). Това е незаменимият речник за всеки културен разговор на ниво A2.

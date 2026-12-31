@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Estimi mès..." }
     - { eu: "Ez dut nahi", es: "Non vòi" }
     - { eu: "Ez zait gustatzen", es: "Non me shaute" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Entà començar, enciam' }
+  - { eu: 'Bigarrenerako, legatza', es: 'De dusau, merlan' }
+  - { eu: 'Postrerako, izozkia', es: 'De pòstre, gelat' }
+  - { eu: 'Edateko, ardo zuria', es: 'Entà béuer, vin blanc' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Entà jo, merlan, e entà tu?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Entà jo merlan e entà eth/era carn' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'M''estimi mès eth peish qu''era carn' }
 ---
 
 Aguesta leccion recuelh es formules entà demanar ena taula: estructurar lehen/bigarren/postrea, díder "entà jo" e mostrar preferéncies.

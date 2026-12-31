@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "In basco la negazione segue questo schema: SOGGETTO + ez + VERBO + attributo."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Io sono studente' }
+  - { eu: 'Zu irakaslea zara', es: 'Tu sei insegnante' }
+  - { eu: 'Hura medikua da', es: 'Lui/lei è medico' }
+  - { eu: 'Gu lagunak gara', es: 'Noi siamo amici' }
+  - { eu: 'Zuek anaiak zarete', es: 'Voi siete fratelli' }
+  - { eu: 'Haiek umeak dira', es: 'Loro sono bambini' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Io non sono Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Questa non è la mia via' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Noi non siamo studenti' }
 ---
 
 In basco standard (*euskara batua*) ci sono sette pronomi personali:

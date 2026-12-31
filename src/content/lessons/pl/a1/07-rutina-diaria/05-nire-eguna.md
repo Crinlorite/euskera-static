@@ -82,6 +82,14 @@ exercises:
     es: do domu
   - eu: ohera
     es: do łóżka
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'O której godzinie wstajesz?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'O której godzinie jesz śniadanie?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'O której godzinie jesz obiad?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'O której godzinie wychodzisz z domu?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'O której godzinie jesz kolację?' }
 ---
 
 Ta lekcja łączy wszystko z tego rozdziału: godziny, pory dnia, czasowniki związane z codziennymi czynnościami i określenia częstotliwości. Celem jest, abyś potrafił/a opowiedzieć o całym swoim dniu po baskijsku, od początku do końca.

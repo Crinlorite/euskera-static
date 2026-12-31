@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Je préfère..." }
     - { eu: "Ez dut nahi", es: "Je ne veux pas" }
     - { eu: "Ez zait gustatzen", es: "Je n'aime pas" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Pour commencer, une salade' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Comme plat principal, du merlu' }
+  - { eu: 'Postrerako, izozkia', es: 'En dessert, une glace' }
+  - { eu: 'Edateko, ardo zuria', es: 'Pour boire, du vin blanc' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Pour moi, du merlu, et pour toi ?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Pour moi du merlu et pour lui/elle de la viande' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Je préfère le poisson à la viande' }
 ---
 
 Cette leçon présente les formules pour commander à table : structurer *lehen/bigarren/postrea*, dire « pour moi » et exprimer ses préférences.

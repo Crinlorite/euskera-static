@@ -82,6 +82,14 @@ exercises:
     es: 回家
   - eu: ohera
     es: 上床
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: '你几点起床？' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: '你几点吃早餐？' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: '你几点吃午饭？' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '你几点出门？' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: '你几点吃晚餐？' }
 ---
 
 这一课整合了本单元的所有内容：时间、一天中的时段、日常动词和频率。目标是让你能用巴斯克语从头到尾讲述你完整的一天。

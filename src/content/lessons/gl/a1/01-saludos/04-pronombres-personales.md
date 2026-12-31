@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "En éuscaro a negación vai: SUXEITO + ez + VERBO + atributo."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Eu son estudante' }
+  - { eu: 'Zu irakaslea zara', es: 'Ti es profesor/a' }
+  - { eu: 'Hura medikua da', es: 'El/ela é médico/a' }
+  - { eu: 'Gu lagunak gara', es: 'Nós somos amigos' }
+  - { eu: 'Zuek anaiak zarete', es: 'Vós sodes irmáns' }
+  - { eu: 'Haiek umeak dira', es: 'Eles son nenos' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Eu non son Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Esta non é a miña rúa' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nós non somos estudantes' }
 ---
 
 En éuscaro estándar (*euskara batua*) hai sete pronomes persoais:

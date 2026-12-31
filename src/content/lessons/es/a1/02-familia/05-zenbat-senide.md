@@ -19,6 +19,7 @@ exercises:
     prompt: '¿Cómo se dice "tres" en euskera?'
     options: [bat, bi, hiru, lau]
     answer: 2
+    explanation: '"Hiru" = 3. Los cuatro primeros números son: bat (1), bi (2), hiru (3), lau (4).'
   - id: ex-zs-fc
     type: flashcards
     cards:
@@ -34,6 +35,16 @@ exercises:
       - { eu: ditut, es: tengo (varias cosas) }
       - { eu: ez dut anaiarik, es: no tengo hermanos (negación con -rik) }
       - { eu: 'Zenbat urte dituzu?', es: '¿Cuántos años tienes?' }
+  - id: ex-zs-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Anaia bat dut', es: 'Tengo un hermano' }
+    - { eu: 'Bi anaia ditut', es: 'Tengo dos hermanos' }
+    - { eu: 'Ez dut anaiarik', es: 'No tengo hermanos' }
+    - { eu: 'Hiru seme ditut', es: 'Tengo tres hijos' }
+    - { eu: 'Familia handi bat dut', es: 'Tengo una familia grande' }
+    - { eu: 'Zure familia handia da?', es: '¿Tu familia es grande?' }
+    - { eu: 'Hogeita hamar urte ditut', es: 'Tengo treinta años' }
 ---
 
 Para hablar de cuántos miembros tiene una familia, usamos:

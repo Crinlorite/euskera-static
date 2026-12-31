@@ -82,6 +82,14 @@ exercises:
     es: jëm kër
   - eu: ohera
     es: jëm lal
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'Ban waxtu ngay jóg?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'Ban waxtu ngay ndékki?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'Ban waxtu ngay añ?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'Ban waxtu ngay génn kër?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'Ban waxtu ngay reer?' }
 ---
 
 Njàng bii dafay boole lépp ci unite bi: waxtu, jamonoy bés bi, jëf yu yoonu bés ak yoon. Li ñuy wut mooy nga mën nettali sa bés bu mat ci euskera, dale ci njëkk ba ci muj.

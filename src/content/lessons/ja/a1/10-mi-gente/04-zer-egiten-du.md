@@ -80,6 +80,14 @@ exercises:
     es: 一人で暮らしています
   - eu: Lagunekin bizi da
     es: 友人たちと暮らしています
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 誰かを紹介できるようになったら（*Hau X da*）、次の自然なステップは**その人が何をしているかを話すこと**です。どこに住んでいるか、どこで働いているか、何歳か、日々の生活はどんなものか。活用はすべて**三人称**で行うので、ここではそれを練習します。

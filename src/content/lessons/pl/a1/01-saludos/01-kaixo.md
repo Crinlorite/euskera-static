@@ -85,6 +85,11 @@ exercises:
     es: Do zobaczenia
   - eu: Eskerrik asko
     es: Dziękuję bardzo
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Dzień dobry (po południu) = Arratsalde ___.'
+  answers: ['on']
+  explanation: '„On” znaczy „dobry” i pojawia się w wielu powitaniach: „egun on”, „eguerdi on”, „arratsalde on”.'
 ---
 
 W języku baskijskim powitania zmieniają się w zależności od pory dnia. Uniwersalną i najczęstszą formułą jest **Kaixo**, używaną o każdej porze i w stosunku do niemal każdej osoby — tak jak „cześć” po polsku. **Hepa** lub **Aupa** to jeszcze bardziej nieformalne alternatywy, szczególnie wśród młodych ludzi i przyjaciół.

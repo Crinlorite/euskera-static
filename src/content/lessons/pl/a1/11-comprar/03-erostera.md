@@ -94,6 +94,16 @@ exercises:
     es: Dziękuję bardzo!
   - eu: Zuri!
     es: Proszę! (w odpowiedzi na podziękowanie)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Poproszę kilogram jabłek' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Czy poda mi Pan/Pani kilogram jabłek?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Wezmę kilogram jabłek' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Jakie Pan/Pani chce?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Ile Pan/Pani chce?' }
+  - { eu: 'Pentsatu duzu?', es: 'Zdecydował/a się Pan/Pani?' }
+  - { eu: 'Zenbat da dena?', es: 'Ile za wszystko?' }
 ---
 
 Ta lekcja uczy zwrotów, które powtarzają się w sklepie. Za pomocą czterech lub pięciu formułek poradzisz sobie w prawie każdej sytuacji.

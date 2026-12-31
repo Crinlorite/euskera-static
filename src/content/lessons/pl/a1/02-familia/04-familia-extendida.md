@@ -32,6 +32,7 @@ exercises:
   - dziadek
   - teść
   answer: 0
+  explanation: '"Lehengusu" = "kuzyn"; "lehengusina" to "kuzynka". "Teść" to "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: szwagier
   - eu: koinata
     es: szwagierka
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Mój wujek mieszka w Bilbao. (Słowo kończy się na "-ba", tak jak "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = wujek; "izeba" to "ciocia".'
 ---
 
 Oprócz rodziców, rodzeństwa i dzieci, rodzina obejmuje również wujków, ciocie, kuzynów i powinowatych. Oto najczęściej używane słownictwo.

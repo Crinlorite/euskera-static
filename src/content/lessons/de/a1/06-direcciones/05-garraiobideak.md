@@ -43,6 +43,7 @@ exercises:
   prompt: Ich fahre mit dem Zug nach Pamplona = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '„Tren“ + ez = „trenez“ (mit dem Zug): Das Verkehrsmittel erhält „-z“, nach einem Konsonanten „-ez“. „Iruñera“ ist das Ziel (nach Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: „Bilbora hegazkinez doaz“ bedeutet …

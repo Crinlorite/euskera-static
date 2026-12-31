@@ -45,6 +45,7 @@ exercises:
   prompt: În satul meu nu există spital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '„Nu există” = „ez dago” + substantiv cu „-rik”: „ospitalerik”. În schimb, ca să spui că există unul, folosești „bat”: „ospitale bat dago”.'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Ce întrebare pune cineva care vrea să știe unde este brutăria?

@@ -51,6 +51,11 @@ exercises:
     es: الوالدان
   - eu: anai-arrebak
     es: إخوة وأخوات
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz رجل ويقول: "أختي هي Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'أخت الرجل هي "arreba"، وأخت المرأة هي "ahizpa".'
 ---
 
 اللغة الباسكية لديها خصوصية مثيرة للاهتمام في مفردات العائلة: **كلمة "أخت" تعتمد على ما إذا كانت أخت رجل أو أخت امرأة**.

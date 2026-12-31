@@ -45,6 +45,7 @@ exercises:
   prompt: Nel mio paese non c'è un ospedale = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Non c''è" = "ez dago" + sostantivo con "-rik": "ospitalerik". Invece, per dire che ce n''è uno si usa "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Che domanda fa qualcuno che vuole sapere dov'è il panificio?

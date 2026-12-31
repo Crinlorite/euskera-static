@@ -51,6 +51,11 @@ exercises:
     es: 부모님
   - eu: anai-arrebak
     es: 형제자매
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz는 남자이고, "제 여자 형제는 Maialen이에요"라고 말합니다 = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: '남자의 여자 형제는 "arreba"이고, 여자의 여자 형제는 "ahizpa"입니다.'
 ---
 
 바스크어 가족 어휘에는 매우 흥미로운 특징이 있습니다. **'여자 형제'를 뜻하는 단어가 남자의 여자 형제인지 여자의 여자 형제인지에 따라 달라집니다**.

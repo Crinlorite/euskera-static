@@ -45,6 +45,7 @@ exercises:
   prompt: Ci sama dëkk amul opitaal = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Amul" = "ez dago" + tur bu am "-rik": "ospitalerik". Waaye ngir wax ne am na benn, "bat" lañuy jëfandikoo: "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Ban laaj lay def ku bëgg xam fan bitiku mburu bi nekk?

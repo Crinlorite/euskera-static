@@ -43,6 +43,7 @@ exercises:
   prompt: Voi a Pamplona en tren = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (en tren): el mediu de tresporte lleva "-z", y "-ez" tres consonante. "Iruñera" ye''l destín (a Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" quier dicir…'

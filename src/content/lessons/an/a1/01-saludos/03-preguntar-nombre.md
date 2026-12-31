@@ -41,6 +41,15 @@ exercises:
     es: Cómo te clamas?
   - eu: Nire izena Egoitz da
     es: O mío nombre ye Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Cuál ye o tuyo nombre?' }
+  - { eu: 'Zein da bere izena?', es: 'Cuál ye o suyo nombre? (d''él/ella)' }
+  - { eu: 'Nire izena Egoitz da', es: 'O mío nombre ye Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'O tuyo nombre ye Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'O suyo nombre ye Egoitz (d''él/ella)' }
+  - { eu: 'Egoitz naiz', es: 'Soi Egoitz' }
 ---
 
 Bi ha dos trazas igualment correctas de preguntar o nombre:

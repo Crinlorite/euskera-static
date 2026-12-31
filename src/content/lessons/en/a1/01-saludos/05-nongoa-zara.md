@@ -65,6 +65,16 @@ exercises:
     es: I live in Donostia
   - eu: Madrilen bizi naiz
     es: I live in Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'I''m from Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'I live in Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'I''m from Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'I live in Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Who do you live with?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'I live alone' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'I live with my parents' }
 ---
 
 This lesson covers two questions that are often confused: **where you're from** (origin) and **where you live** (current residence). In Basque, they are constructed with different suffixes.

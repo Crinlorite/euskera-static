@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '«Parke» + ra = «parkera» (в парк): место назначения получает «-ra» (падеж NORA). Не путайте с «parkean» — «в парке».'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Что означает «Zertara zoaz tabernara?»

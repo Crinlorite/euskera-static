@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "Im Baskischen ist die Wortstellung für die Verneinung: SUBJEKT + ez + VERB + Prädikatsnomen."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Ich bin Student/in' }
+  - { eu: 'Zu irakaslea zara', es: 'Du bist Lehrer/in' }
+  - { eu: 'Hura medikua da', es: 'Er/Sie ist Arzt/Ärztin' }
+  - { eu: 'Gu lagunak gara', es: 'Wir sind Freunde' }
+  - { eu: 'Zuek anaiak zarete', es: 'Ihr seid Brüder' }
+  - { eu: 'Haiek umeak dira', es: 'Sie sind Kinder' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Ich bin nicht Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Das ist nicht meine Straße' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Wir sind keine Studenten' }
 ---
 
 Im Standardbaskischen (*euskara batua*) gibt es sieben Personalpronomen:

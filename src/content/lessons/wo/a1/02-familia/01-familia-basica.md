@@ -51,6 +51,11 @@ exercises:
     es: waajur yi
   - eu: anai-arrebak
     es: mag yi ak rakk yi
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz góor la, te mu ne: "Sama rakk bu jigéen mooy Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Rakk bu jigéen bu góor am mooy "arreba"; bu jigéen am mooy "ahizpa".'
 ---
 
 Euskera am na lu am solo ci kosu njaboot: **baat bu "rakk bu jigéen" dafa aju ci ndax góor moo am rakk bu jigéen bi walla jigéen**.

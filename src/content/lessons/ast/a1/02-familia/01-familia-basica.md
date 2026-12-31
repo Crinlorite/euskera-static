@@ -51,6 +51,11 @@ exercises:
     es: padres (los)
   - eu: anai-arrebak
     es: hermanos y hermanes
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz ye un home y diz: "La mio hermana ye Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'La hermana d''un home ye "arreba"; la d''una muyer, "ahizpa".'
 ---
 
 L'eusquera tien una particularidá mui interesante nel vocabulariu familiar: **la pallabra pa "hermana" depende de si ye hermana d'un home o d'una muyer**.

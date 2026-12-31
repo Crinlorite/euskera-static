@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Inkább…" }
     - { eu: "Ez dut nahi", es: "Nem kérek" }
     - { eu: "Ez zait gustatzen", es: "Nem szeretem" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Kezdésnek salátát' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Második fogásnak hekket' }
+  - { eu: 'Postrerako, izozkia', es: 'Desszertnek fagylaltot' }
+  - { eu: 'Edateko, ardo zuria', es: 'Innivalónak fehérbort' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Nekem hekket, és neked?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Nekem hekket, neki húst' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Jobban szeretem a halat, mint a húst' }
 ---
 
 Ez a lecke az asztalnál rendelés formuláit gyűjti össze: hogyan építsd fel a lehen/bigarren/postrea sorrendet, hogyan mondd, hogy "nekem", és hogyan fejezd ki, mit szeretsz jobban.

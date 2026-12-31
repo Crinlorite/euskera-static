@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negacion: Ací non i a forn de pan = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Damb "ez dago" (non i a), eth substantiu pòrte "-rik" darrèr de vocau: "okindegi" + rik = "okindegirik". Darrèr de consonanta ei "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferéncia clau entre \"dago\" e \"badago\":"

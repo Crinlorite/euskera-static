@@ -63,6 +63,7 @@ exercises:
   - идти / приходить
   - открывать / закрывать
   answer: 0
+  explanation: '"Sartu" = входить; "irten" = выходить. «Подниматься / спускаться» — "igo / jaitsi", а «идти / приходить» — "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

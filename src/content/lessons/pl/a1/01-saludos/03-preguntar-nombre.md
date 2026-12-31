@@ -41,6 +41,15 @@ exercises:
     es: Jak masz na imię?
   - eu: Nire izena Egoitz da
     es: Moje imię to Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Jakie jest twoje imię?' }
+  - { eu: 'Zein da bere izena?', es: 'Jakie jest jego/jej imię?' }
+  - { eu: 'Nire izena Egoitz da', es: 'Moje imię to Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Czy twoje imię to Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Jego/jej imię to Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'Jestem Egoitz' }
 ---
 
 Są dwa równie poprawne sposoby, by zapytać o imię:

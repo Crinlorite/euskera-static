@@ -41,6 +41,15 @@ exercises:
     es: شنو سميتك؟
   - eu: Nire izena Egoitz da
     es: سميتي Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'شنو سميتك؟' }
+  - { eu: 'Zein da bere izena?', es: 'شنو سميتو/سميتها؟' }
+  - { eu: 'Nire izena Egoitz da', es: 'سميتي Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'واش سميتك Egoitz؟' }
+  - { eu: 'Bere izena Egoitz da', es: 'سميتو/سميتها Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'أنا Egoitz' }
 ---
 
 كاينين جوج طرق صحاح بجوج باش تسول على السمية:

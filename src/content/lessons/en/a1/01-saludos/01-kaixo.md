@@ -85,6 +85,11 @@ exercises:
     es: See you later
   - eu: Eskerrik asko
     es: Thank you very much
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Good afternoon = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" means "good" and appears in many greetings: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 In Basque, greetings change depending on the time of day. The universal and most common formula is **Kaixo**, which is used at any time with almost anyone — just like "hi" in English. **Hepa** or **Aupa** are even more informal alternatives, especially among young people and friends.

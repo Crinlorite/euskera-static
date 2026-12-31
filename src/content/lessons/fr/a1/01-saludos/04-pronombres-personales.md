@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "En basque, la négation se construit ainsi : SUJET + ez + VERBE + attribut."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Je suis étudiant(e)' }
+  - { eu: 'Zu irakaslea zara', es: 'Tu es professeur(e)' }
+  - { eu: 'Hura medikua da', es: 'Il/elle est médecin' }
+  - { eu: 'Gu lagunak gara', es: 'Nous sommes amis' }
+  - { eu: 'Zuek anaiak zarete', es: 'Vous êtes frères' }
+  - { eu: 'Haiek umeak dira', es: 'Ce sont des enfants' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Je ne suis pas Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Ce n''est pas ma rue' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nous ne sommes pas étudiants' }
 ---
 
 En basque standard (*euskara batua*), il y a sept pronoms personnels :

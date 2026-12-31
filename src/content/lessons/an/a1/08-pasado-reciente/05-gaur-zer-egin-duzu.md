@@ -72,6 +72,16 @@ exercises:
     es: He estau tranquilo/a
   - eu: Asko ikasi dut
     es: He aprendiu muito
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada día me despierto a as siet' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normalment prengo café' }
+  - { eu: 'Gaur tea hartu dut', es: 'Hue he preso te' }
+  - { eu: 'Etxetik atera naiz', es: 'He saliu de casa' }
+  - { eu: 'Tostadak jan ditut', es: 'He minchau tostadas' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'He charrau con amigos' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'He feito a siesta' }
 ---
 
 Ista lección achunta tot o material d'a unidat: pasau recient con os dos auxiliars, marcadors temporals, partis d'o día y verbos cutianos. L'obchectivo ye que puedas contar o teu día completo.

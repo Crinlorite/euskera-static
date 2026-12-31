@@ -32,6 +32,7 @@ exercises:
   - bunic
   - socru
   answer: 0
+  explanation: '„Lehengusu” = „văr”; „lehengusina” este „verișoară”. „Socru” se spune „aitaginarreba”.'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cumnat
   - eu: koinata
     es: cumnată
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '„Nire ___ Bilbon bizi da” = Unchiul meu locuiește în Bilbao. (Cuvântul se termină în „-ba”, ca „izeba”.)'
+  answers: ['osaba']
+  explanation: '„Osaba” = unchi; „izeba” este „mătușă”.'
 ---
 
 Dincolo de părinți, frați și copii, familia se extinde cu unchi, veri, nepoți și familia prin alianță. Iată vocabularul cel mai des folosit.

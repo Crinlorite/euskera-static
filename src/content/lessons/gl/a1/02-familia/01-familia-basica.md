@@ -51,6 +51,11 @@ exercises:
     es: pais (os)
   - eu: anai-arrebak
     es: irmáns e irmás
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz é un home e di: "A miña irmá é Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'A irmá dun home é "arreba"; a dunha muller, "ahizpa".'
 ---
 
 O éuscaro ten unha particularidade moi interesante no vocabulario familiar: **a palabra para "irmá" depende de se é irmá dun home ou dunha muller**.

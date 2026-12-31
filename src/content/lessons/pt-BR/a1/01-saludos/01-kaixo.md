@@ -85,6 +85,11 @@ exercises:
     es: Até logo
   - eu: Eskerrik asko
     es: Muito obrigado
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Boa tarde = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" significa "bom" e aparece em muitos cumprimentos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 Em basco, os cumprimentos mudam dependendo do momento do dia. A fórmula universal e a mais comum é **Kaixo**, que se usa a qualquer hora com quase qualquer pessoa — assim como o "olá" em português. **Hepa** ou **Aupa** são alternativas ainda mais informais, especialmente entre jovens e amigos.

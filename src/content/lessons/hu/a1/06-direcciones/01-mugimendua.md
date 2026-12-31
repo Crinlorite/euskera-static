@@ -63,6 +63,7 @@ exercises:
   - menni / jönni
   - kinyitni / bezárni
   answer: 0
+  explanation: '"Sartu" = bemenni; "irten" = kimenni. A "felmenni / lemenni" baszkul "igo / jaitsi", a "menni / jönni" pedig "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

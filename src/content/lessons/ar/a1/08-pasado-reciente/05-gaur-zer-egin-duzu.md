@@ -72,6 +72,16 @@ exercises:
     es: كنت هادئًا/هادئة
   - eu: Asko ikasi dut
     es: تعلمت الكثير
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'كل يوم أستيقظ في السابعة' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'عادةً أشرب القهوة' }
+  - { eu: 'Gaur tea hartu dut', es: 'اليوم شربت الشاي' }
+  - { eu: 'Etxetik atera naiz', es: 'خرجت من المنزل' }
+  - { eu: 'Tostadak jan ditut', es: 'أكلت خبزًا محمصًا' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'تحدثت مع أصدقاء' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'أخذت قيلولة' }
 ---
 
 يجمع هذا الدرس كل مواد الوحدة: الماضي القريب مع الفعلين المساعدين، علامات الزمن، أجزاء اليوم والأفعال اليومية. الهدف هو أن تتمكن من حكاية يومك بالكامل.

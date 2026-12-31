@@ -45,6 +45,7 @@ exercises:
   prompt: في بلدتي لا يوجد مستشفى = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"لا يوجد" = "ez dago" + اسم مع "-rik": "ospitalerik". أما للقول إنه يوجد واحد، فتُستخدم "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: ما السؤال الذي يطرحه شخص يريد أن يعرف أين يقع المخبز؟

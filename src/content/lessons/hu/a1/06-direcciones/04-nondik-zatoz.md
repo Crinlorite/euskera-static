@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "honnan": a kiindulópontra kérdez. Ne keverd össze a "nora" (hová) szóval, amely a célra kérdez: "Nora zoaz?" (hová mész?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

@@ -45,6 +45,7 @@ exercises:
   prompt: В моём городе нет больницы = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '«Нет» = «ez dago» + существительное с «-rik»: «ospitalerik». А чтобы сказать, что больница есть, используется «bat»: «ospitale bat dago».'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Какой вопрос задаст тот, кто хочет узнать, где находится пекарня?

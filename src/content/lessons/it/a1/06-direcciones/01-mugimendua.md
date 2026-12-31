@@ -63,6 +63,7 @@ exercises:
   - andare / venire
   - aprire / chiudere
   answer: 0
+  explanation: '"Sartu" = entrare; "irten" = uscire. "Salire / scendere" è "igo / jaitsi", e "andare / venire" è "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

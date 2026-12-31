@@ -43,6 +43,7 @@ exercises:
   prompt: I'm going to Pamplona by train = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (by train): the means of transport takes "-z", or "-ez" after a consonant. "Iruñera" is the destination (to Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" means…'

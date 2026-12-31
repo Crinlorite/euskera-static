@@ -68,6 +68,14 @@ exercises:
     es: هاك!
   - eu: Eskerrik asko, oso goxo zegoen
     es: شكرا بزاف، كان بنين بزاف
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'خمسطاش أورو و عشرين سنتيم' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'غادي نخلّص كاش' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'هاهو الصرف ديالك' }
+  - { eu: 'Zuri! Agur!', es: 'الشكر ليك! بسلامة!' }
+  - { eu: 'Hurrengora arte!', es: 'حتى لمرة جاية!' }
 ---
 
 سالية ديال الماكلة عندها واحد السيناريو صغير: تطلب الحساب، تخلّص وتسلّم.

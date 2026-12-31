@@ -49,6 +49,17 @@ exercises:
       - { eu: Hamaikak dira, es: Son las once }
       - { eu: Hamabiak dira, es: Son las doce }
       - { eu: ordu, es: hora }
+  - id: ex-01-zod-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Ordu bata da', es: '1:00' }
+    - { eu: 'Ordu biak dira', es: '2:00' }
+    - { eu: 'Hirurak dira', es: '3:00' }
+    - { eu: 'Seiak dira', es: '6:00' }
+    - { eu: 'Zazpiak dira', es: '7:00' }
+    - { eu: 'Hamarrak dira', es: '10:00' }
+    - { eu: 'Hamaikak dira', es: '11:00' }
+    - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 En euskera la hora se construye con el verbo **izan** (ser) y, salvo en el caso de "la una", la hora va siempre **en plural**. Literalmente: *"son las cincos"*, *"son las ochos"*. Suena raro al principio, pero el patrón es muy regular.

@@ -63,6 +63,7 @@ exercises:
   - 行く／来る
   - 開ける／閉める
   answer: 0
+  explanation: '*Sartu* = 入る、*irten* = 出る。「上がる / 下りる」は *igo / jaitsi*、「行く / 来る」は *joan / etorri* です。'
 - id: ex-mu-fc
   type: flashcards
   cards:

@@ -91,6 +91,15 @@ exercises:
     es: m-am îmbolnăvit
   - eu: egon naiz
     es: am fost
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Eu am mers' }
+  - { eu: 'Joan zara', es: 'Ai mers' }
+  - { eu: 'Joan da', es: 'A mers' }
+  - { eu: 'Joan gara', es: 'Noi am mers' }
+  - { eu: 'Joan zarete', es: 'Ați mers' }
+  - { eu: 'Joan dira', es: 'Au mers' }
 ---
 
 **Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La perfect compus, formula este:

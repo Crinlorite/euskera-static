@@ -80,6 +80,14 @@ exercises:
     es: Vive solu/a
   - eu: Lagunekin bizi da
     es: Vive colos sos amigos
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Una vez sabes presentar a daquién (*Hau X da*), el siguiente pasu natural ye **cuntar qué fai esa persona**: ónde vive, ónde trabaya, cuántos años tien, cómo ye'l so día a día. Tola conxugación va en **tercera persona**, asina qu'equí prauticamos eso.

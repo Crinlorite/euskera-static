@@ -73,6 +73,15 @@ exercises:
     es: نقود
   - eu: kanbioa
     es: الباقي (الفكة)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'الزجاجة سعرها 4 يورو' }
+  - { eu: 'Hau garestia da!', es: 'هذا غالٍ!' }
+  - { eu: 'Merkeak ere ez!', es: 'وليست رخيصة أيضًا!' }
+  - { eu: 'Zenbat da dena?', es: 'كم حساب كل شيء؟' }
+  - { eu: 'Tori!', es: 'تفضل!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'تفضل الباقي' }
 ---
 
 للتسوق، تحتاج إلى معرفة كيفية السؤال عن السعر وفهم الإجابة. في اللغة الباسكية، هناك سؤالان أساسيان، حسب ما إذا كنت تنظر إلى منتج على المنضدة أو تريد الدفع بالفعل.

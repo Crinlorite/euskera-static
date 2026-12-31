@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '„Nire” = „mój, moja”, zaimek dzierżawczy od „ni” (ja); stoi przed rzeczownikiem: „nire ama”. Nie myl go z „zure” (twój) ani z „bere” (jego/jej).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Jak powiesz „nasz dom” po baskijsku?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: „Gure” to zaimek dzierżawczy dla „my”.
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'moja matka' }
+  - { eu: 'Zure aita', es: 'twój ojciec' }
+  - { eu: 'Bere arreba', es: 'jego siostra' }
+  - { eu: 'Gure etxea', es: 'nasz dom' }
+  - { eu: 'Zuen lagunak', es: 'wasi przyjaciele' }
+  - { eu: 'Beren autoa', es: 'ich samochód' }
+  - { eu: 'Nire aita Mattin da', es: 'Mój ojciec to Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'Skąd jest twoja matka?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Jego siostra jest z Donostii' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Nasi dziadkowie mieszkają w Bilbao' }
 ---
 
 W języku baskijskim zaimki dzierżawcze stawia się **przed rzeczownikiem**, tak jak w polskim. Nie odmieniają się przez rodzaj posiadanego obiektu (nie ma „mój/moja”, jest tylko *nire*).

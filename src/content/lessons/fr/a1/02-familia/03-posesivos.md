@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "mon/ma", le possessif de "ni" (je) ; il se place devant le nom : "nire ama". Ne le confonds pas avec "zure" (ton/ta) ni avec "bere" (son/sa).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Comment dit-on "notre maison" en basque ?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" est le possessif pour "nous".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'ma mère' }
+  - { eu: 'Zure aita', es: 'ton père' }
+  - { eu: 'Bere arreba', es: 'sa sœur (à lui)' }
+  - { eu: 'Gure etxea', es: 'notre maison' }
+  - { eu: 'Zuen lagunak', es: 'vos amis' }
+  - { eu: 'Beren autoa', es: 'leur voiture (à eux)' }
+  - { eu: 'Nire aita Mattin da', es: 'Mon père est Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'D''où vient ta mère ?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Sa sœur est de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Nos grands-parents vivent à Bilbao' }
 ---
 
 En basque, les possessifs se placent **avant le nom**, comme en français. Ils ne changent pas de forme selon le genre de l'objet possédé (il n'y a pas de "mon/ma", seulement *nire*).

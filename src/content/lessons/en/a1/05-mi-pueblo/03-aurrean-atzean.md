@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = on, on top of; "azpian" is the opposite, under. The position word goes after the reference point, not before it as in English: "mahaiaren gainean" (on the table).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" mean, respectively:'

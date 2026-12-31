@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "…のほうが好きです" }
     - { eu: "Ez dut nahi", es: "いりません" }
     - { eu: "Ez zait gustatzen", es: "好きではありません" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'まず、サラダを' }
+  - { eu: 'Bigarrenerako, legatza', es: 'メインにはメルルーサを' }
+  - { eu: 'Postrerako, izozkia', es: 'デザートにはアイスクリームを' }
+  - { eu: 'Edateko, ardo zuria', es: '飲み物には白ワインを' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: '私にはメルルーサ、では、あなたには？' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: '私にはメルルーサ、彼／彼女には肉を' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: '肉より魚のほうが好きです' }
 ---
 
 このレッスンでは、テーブルで注文するための表現をまとめます。lehen/bigarren/postrea（前菜・メイン・デザート）の組み立て方、「私には」の言い方、そして好みの伝え方です。

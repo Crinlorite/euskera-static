@@ -78,6 +78,17 @@ exercises:
     es: إنها الثانية عشرة
   - eu: ordu
     es: ساعة
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 في اللغة الباسكية يتم التعبير عن الساعة باستخدام الفعل **izan** (فعل الكينونة)، وباستثناء حالة "الساعة الواحدة"، تأتي الساعة دائمًا **بصيغة الجمع**. حرفيًا: *"تكون الخمسات"*، *"تكون الثمانيات"*. قد يبدو الأمر غريبًا في البداية، لكن القاعدة منتظمة جدًا.

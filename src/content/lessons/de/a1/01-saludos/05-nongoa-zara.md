@@ -65,6 +65,16 @@ exercises:
     es: Ich wohne in Donostia
   - eu: Madrilen bizi naiz
     es: Ich wohne in Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Ich komme aus Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Ich wohne in Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Ich komme aus Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Ich wohne in Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Mit wem wohnst du?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Ich wohne allein' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Ich wohne bei meinen Eltern' }
 ---
 
 Diese Lektion behandelt zwei Fragen, die oft verwechselt werden: **woher du kommst** (Herkunft) und **wo du wohnst** (aktueller Wohnsitz). Im Baskischen werden sie mit unterschiedlichen Suffixen gebildet.

@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "Em basco, a negação é formada assim: SUJEITO + ez + VERBO + atributo."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Eu sou estudante' }
+  - { eu: 'Zu irakaslea zara', es: 'Você é professor/a' }
+  - { eu: 'Hura medikua da', es: 'Ele/ela é médico/a' }
+  - { eu: 'Gu lagunak gara', es: 'Nós somos amigos' }
+  - { eu: 'Zuek anaiak zarete', es: 'Vocês são irmãos' }
+  - { eu: 'Haiek umeak dira', es: 'Eles são crianças' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Eu não sou Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Esta não é minha rua' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nós não somos estudantes' }
 ---
 
 No basco padrão (*euskara batua*) há sete pronomes pessoais:

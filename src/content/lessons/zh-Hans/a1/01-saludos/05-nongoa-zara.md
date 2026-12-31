@@ -65,6 +65,16 @@ exercises:
     es: 我住在多诺斯蒂亚
   - eu: Madrilen bizi naiz
     es: 我住在马德里
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: '我来自多诺斯蒂亚' }
+  - { eu: 'Donostian bizi naiz', es: '我住在多诺斯蒂亚' }
+  - { eu: 'Iruñekoa naiz', es: '我来自潘普洛纳' }
+  - { eu: 'Iruñean bizi naiz', es: '我住在潘普洛纳' }
+  - { eu: 'Norekin bizi zara?', es: '你和谁一起住？' }
+  - { eu: 'Bakarrik bizi naiz', es: '我一个人住' }
+  - { eu: 'Gurasoekin bizi naiz', es: '我和父母一起住' }
 ---
 
 这节课涵盖了两个经常被混淆的问题：**你来自哪里** (出身) 和 **你住在哪里** (当前住所)。在巴斯克语中，它们用不同的后缀来构成。

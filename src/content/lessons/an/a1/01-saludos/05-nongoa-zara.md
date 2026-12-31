@@ -65,6 +65,16 @@ exercises:
     es: Vivo en Donostia
   - eu: Madrilen bizi naiz
     es: Vivo en Madrit
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Soi de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Vivo en Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Soi de Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Vivo en Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Con quí vives?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Vivo solo' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Vivo con mis pais' }
 ---
 
 Ista lección cubre dos preguntas que se confunden a sobén: **d'an yes** (orichen) y **an vives** (residencia actual). En basco se construyen con sufixos diferents.

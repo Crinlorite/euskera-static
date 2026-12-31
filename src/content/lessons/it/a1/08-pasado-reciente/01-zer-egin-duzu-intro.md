@@ -73,6 +73,17 @@ exercises:
     es: ho fatto colazione
   - eu: esnatu naiz
     es: mi sono svegliato
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'vado' }
+  - { eu: 'Joan naiz', es: 'sono andato/a' }
+  - { eu: 'Jaten dut', es: 'mangio' }
+  - { eu: 'Jan dut', es: 'ho mangiato' }
+  - { eu: 'Etortzen naiz', es: 'vengo' }
+  - { eu: 'Etorri naiz', es: 'sono venuto/a' }
+  - { eu: 'Ikusten dut', es: 'vedo' }
+  - { eu: 'Ikusi dut', es: 'ho visto' }
 ---
 
 In basco, per raccontare ciò che hai fatto da poco — soprattutto oggi — si usa l'**orainaldi burutua** (letteralmente "presente perfetto"), che equivale al *ho mangiato / sono andato* dell'italiano. È ciò che si conosce come **passato prossimo**.

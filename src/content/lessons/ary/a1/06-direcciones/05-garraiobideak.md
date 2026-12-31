@@ -43,6 +43,7 @@ exercises:
   prompt: غادي لبامبلونا فالتران = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (فالتران): وسيلة النقل كتاخد "-z"، و"-ez" من بعد حرف ساكن. أما "Iruñera" فهي الوجهة (لبامبلونا).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" كتعني…'

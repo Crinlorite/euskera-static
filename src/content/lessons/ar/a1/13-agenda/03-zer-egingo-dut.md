@@ -74,6 +74,17 @@ exercises:
     es: سيكون
   - eu: ekarriko dut
     es: سأحضره
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'سأذهب إلى بلباو' }
+  - { eu: 'Bihar etorriko da', es: 'سيأتي غدًا' }
+  - { eu: 'Pizza jango dugu', es: 'سنأكل بيتزا' }
+  - { eu: 'Kafea eskatuko dut', es: 'سأطلب قهوة' }
+  - { eu: 'Filma ikusiko dut', es: 'سأشاهد الفيلم' }
+  - { eu: 'Filma ez dut ikusiko', es: 'لن أشاهد الفيلم' }
+  - { eu: 'Joango al gara mendira?', es: 'هل سنذهب إلى الجبل؟' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'يوم السبت سأعمل' }
 ---
 
 صيغة **المستقبل** في اللغة الباسكية قياسية جدًا: تُضاف لاحقة إلى مصدر الفعل، ويبقى الفعل المساعد مُصَرَّفًا في زمن المضارع. مع هذا الدرس، ستتمكن من صياغة أي فعل في المستقبل تقريبًا مثل "سأفعل، سأذهب، سأرى...".

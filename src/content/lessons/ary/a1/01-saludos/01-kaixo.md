@@ -85,6 +85,11 @@ exercises:
     es: نتشاوفو من بعد
   - eu: Eskerrik asko
     es: شكرا بزاف
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'مسا الخير = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" كتعني "مزيان"، وكتبان فبزاف ديال التحيات: "egun on"، "eguerdi on"، "arratsalde on".'
 ---
 
 فالباسكية، التحيات كتبدل على حسب الوقت ديال النهار. التحية اللي كتصلح لكلشي وكتستعمل بزاف هي **Kaixo**، كتقولها فأي وقت ومع تقريبا أي واحد — بحال "السلام" أو "salut". **Hepa** ولا **Aupa** عاديين كثر، خصوصا بين الشباب والصحاب.

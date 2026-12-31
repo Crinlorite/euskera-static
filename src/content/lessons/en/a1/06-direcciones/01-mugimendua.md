@@ -63,6 +63,7 @@ exercises:
   - to go / to come
   - to open / to close
   answer: 0
+  explanation: '"Sartu" = to go in; "irten" = to go out. "To go up / to go down" is "igo / jaitsi", and "to go / to come" is "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

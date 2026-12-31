@@ -85,6 +85,11 @@ exercises:
     es: Ata logo
   - eu: Eskerrik asko
     es: Moitas grazas
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Boas tardes = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" significa "bo" e aparece en moitos saúdos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 En éuscaro, os saúdos cambian segundo o momento do día. A fórmula universal e a máis común é **Kaixo**, que se usa a calquera hora con case calquera persoa — igual que o "ola" en galego. **Hepa** ou **Aupa** son alternativas aínda máis informais, sobre todo entre xente nova e amigos.

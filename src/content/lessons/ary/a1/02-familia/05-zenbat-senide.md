@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. الأعداد الربعة اللولين هوما: bat (1)، bi (2)، hiru (3)، lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: ما عنديش خوت (النفي ب -rik)
   - eu: Zenbat urte dituzu?
     es: شحال فعمرك؟
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'عندي خو واحد' }
+  - { eu: 'Bi anaia ditut', es: 'عندي جوج خوت' }
+  - { eu: 'Ez dut anaiarik', es: 'ما عنديش خوت' }
+  - { eu: 'Hiru seme ditut', es: 'عندي تلاتة ديال الولاد' }
+  - { eu: 'Familia handi bat dut', es: 'عندي عائلة كبيرة' }
+  - { eu: 'Zure familia handia da?', es: 'واش العائلة ديالك كبيرة؟' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'عندي تلاتين عام' }
 ---
 
 باش تهضر على شحال من واحد كاين فالعائلة، كانستعملو:

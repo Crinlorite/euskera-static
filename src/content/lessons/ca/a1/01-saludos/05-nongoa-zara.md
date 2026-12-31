@@ -65,6 +65,16 @@ exercises:
     es: Visc a Donostia
   - eu: Madrilen bizi naiz
     es: Visc a Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Soc de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Visc a Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Soc de Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Visc a Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Amb qui vius?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Visc sol' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Visc amb els meus pares' }
 ---
 
 Aquesta lliçó cobreix dues preguntes que es confonen sovint: **d'on ets** (origen) i **on vius** (residència actual). En basc es construeixen amb sufixos diferents.

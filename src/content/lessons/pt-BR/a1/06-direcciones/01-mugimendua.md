@@ -63,6 +63,7 @@ exercises:
   - ir / vir
   - abrir / fechar
   answer: 0
+  explanation: '"Sartu" = entrar; "irten" = sair. "Subir / descer" é "igo / jaitsi", e "ir / vir" é "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

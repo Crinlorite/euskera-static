@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "Baszkul a tagadás sorrendje: ALANY + ez + IGE + állítmány."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Én diák vagyok' }
+  - { eu: 'Zu irakaslea zara', es: 'Te tanár vagy' }
+  - { eu: 'Hura medikua da', es: 'Ő orvos' }
+  - { eu: 'Gu lagunak gara', es: 'Mi barátok vagyunk' }
+  - { eu: 'Zuek anaiak zarete', es: 'Ti fiútestvérek vagytok' }
+  - { eu: 'Haiek umeak dira', es: 'Ők gyerekek' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Én nem vagyok Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Ez nem az én utcám' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Mi nem vagyunk diákok' }
 ---
 
 A baszk sztenderd nyelvben (*euskara batua*) hét személyes névmás van:

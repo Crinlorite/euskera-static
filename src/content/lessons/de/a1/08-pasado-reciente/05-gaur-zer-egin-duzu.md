@@ -72,6 +72,16 @@ exercises:
     es: Ich war ruhig/entspannt
   - eu: Asko ikasi dut
     es: Ich habe viel gelernt
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Jeden Tag wache ich um sieben auf' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normalerweise trinke ich Kaffee' }
+  - { eu: 'Gaur tea hartu dut', es: 'Heute habe ich Tee getrunken' }
+  - { eu: 'Etxetik atera naiz', es: 'Ich habe das Haus verlassen' }
+  - { eu: 'Tostadak jan ditut', es: 'Ich habe Toasts gegessen' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Ich habe mit Freunden gesprochen' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Ich habe ein Nickerchen gemacht' }
 ---
 
 Diese Lektion fasst den gesamten Stoff der Einheit zusammen: die nahe Vergangenheit mit beiden Hilfsverben, Zeitangaben, Tageszeiten und Alltagsverben. Ziel ist es, dass du von deinem ganzen Tag erzählen kannst.

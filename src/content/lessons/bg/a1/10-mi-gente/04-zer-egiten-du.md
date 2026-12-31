@@ -80,6 +80,14 @@ exercises:
     es: Живее сам/сама
   - eu: Lagunekin bizi da
     es: Живее с приятелите си
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 След като вече можеш да представиш някого (*Hau X da*), следващата естествена стъпка е да разкажеш **какво прави този човек**: къде живее, къде работи, на колко години е, какво е ежедневието му. Цялото спрежение е в **трето лице**, така че тук упражняваме това.

@@ -72,6 +72,16 @@ exercises:
     es: Sò estat tranquil/a
   - eu: Asko ikasi dut
     es: Èi aprés fòrça
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada dia me desvelhi as sèt' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normaument prengui cafè' }
+  - { eu: 'Gaur tea hartu dut', es: 'Aué è pres tè' }
+  - { eu: 'Etxetik atera naiz', es: 'È gessut de casa' }
+  - { eu: 'Tostadak jan ditut', es: 'È minjat torrades' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'È parlat damb amics' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'È hèt era becada' }
 ---
 
 Aguesta leccion amasse tot eth materiau dera unitat: passat recent damb es dus auxiliars, marcaires temporaus, parts deth dia e vèrbs quotidians. Er objectiu ei que pogues condar eth tòn dia complet.

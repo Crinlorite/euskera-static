@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "In Basque, negation follows the pattern: SUBJECT + ez + VERB + attribute."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'I am a student' }
+  - { eu: 'Zu irakaslea zara', es: 'You are a teacher' }
+  - { eu: 'Hura medikua da', es: 'He/she is a doctor' }
+  - { eu: 'Gu lagunak gara', es: 'We are friends' }
+  - { eu: 'Zuek anaiak zarete', es: 'You (plural) are brothers' }
+  - { eu: 'Haiek umeak dira', es: 'They are children' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'I am not Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'This is not my street' }
+  - { eu: 'Gu ez gara ikasleak', es: 'We are not students' }
 ---
 
 In standard Basque (*euskara batua*) there are seven personal pronouns:

@@ -80,6 +80,14 @@ exercises:
     es: Живёт один/одна
   - eu: Lagunekin bizi da
     es: Живёт с друзьями
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Когда вы уже умеете представить кого-то (*Hau X da*), следующий естественный шаг — **рассказать, чем этот человек занимается**: где он живёт, где работает, сколько ему лет, как проходит его день. Все глаголы здесь стоят в **третьем лице**, так что именно это мы и будем практиковать.

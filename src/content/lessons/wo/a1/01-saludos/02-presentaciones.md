@@ -42,6 +42,16 @@ exercises:
     es: Jàmm rekk, jërejëf
   - eu: Ni ere ondo
     es: Man itam, jàmm rekk
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Hodei laa' }
+  - { eu: 'Zu Hodei zara?', es: 'Ndax Hodei nga?' }
+  - { eu: 'Hura Hodei da', es: 'Moom, Hodei la' }
+  - { eu: 'Ni Maialen naiz', es: 'Maialen laa' }
+  - { eu: 'Hura Maialen da', es: 'Moom, Maialen la' }
+  - { eu: 'Zer moduz?', es: 'Nanga def?' }
+  - { eu: 'Ni ere ondo', es: 'Man itam, jàmm rekk' }
 ---
 
 Ngir wax sa bopp ci euskera, benn kàddu bu yomb doy na: **Ni** (man) + sa tur + **naiz** (laa).

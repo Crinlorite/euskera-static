@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "În limba bască, negația se formează astfel: SUBIECT + ez + VERB + nume predicativ."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Eu sunt student' }
+  - { eu: 'Zu irakaslea zara', es: 'Tu ești profesor/profesoară' }
+  - { eu: 'Hura medikua da', es: 'El/ea este medic' }
+  - { eu: 'Gu lagunak gara', es: 'Noi suntem prieteni' }
+  - { eu: 'Zuek anaiak zarete', es: 'Voi sunteți frați' }
+  - { eu: 'Haiek umeak dira', es: 'Ei sunt copii' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Eu nu sunt Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Aceasta nu este strada mea' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Noi nu suntem studenți' }
 ---
 
 În basca standard (*euskara batua*) există șapte pronume personale:

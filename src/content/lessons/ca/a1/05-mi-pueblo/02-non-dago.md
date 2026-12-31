@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "on". Amb "dago" preguntes per una sola cosa; si n''hi ha diverses, es fa servir "daude": "Non daude?" (on són?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" vol dir…'
@@ -89,6 +90,16 @@ exercises:
     es: és
   - eu: daude
     es: són
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'La farmàcia és al carrer' }
+  - { eu: 'Liburuak mahaian daude', es: 'Els llibres són a la taula' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'L''alumne és a l''aula' }
+  - { eu: 'Aita tabernan dago', es: 'El pare és al bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Jo soc a l''euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao és a Bizkaia' }
+  - { eu: 'Non nago?', es: 'On soc?' }
 ---
 
 Ja coneixes el sufix **`-(e)n`** de la lliçó "On vius" (*Bilbon bizi naiz*). Aquí l'apliquem al barri: on és cada cosa.

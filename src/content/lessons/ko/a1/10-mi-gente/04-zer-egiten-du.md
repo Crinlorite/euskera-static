@@ -80,6 +80,14 @@ exercises:
     es: 혼자 삽니다
   - eu: Lagunekin bizi da
     es: 친구들과 삽니다
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 누군가를 소개하는 법(*Hau X da*)을 알고 나면, 자연스러운 다음 단계는 **그 사람이 무엇을 하는지 이야기하는 것**입니다. 예를 들어 어디에 사는지, 어디에서 일하는지, 몇 살인지, 일상이 어떤지 등이요. 모든 동사 활용은 **3인칭**으로 이루어지므로, 여기서 집중적으로 연습해 보겠습니다.

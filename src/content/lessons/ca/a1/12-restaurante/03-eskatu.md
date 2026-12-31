@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Prefereixo..." }
     - { eu: "Ez dut nahi", es: "No vull" }
     - { eu: "Ez zait gustatzen", es: "No m'agrada" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Per començar, amanida' }
+  - { eu: 'Bigarrenerako, legatza', es: 'De segon, lluç' }
+  - { eu: 'Postrerako, izozkia', es: 'De postres, gelat' }
+  - { eu: 'Edateko, ardo zuria', es: 'Per beure, vi blanc' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Per a mi, lluç, i per a tu?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Per a mi lluç i per a ell/ella carn' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Prefereixo el peix a la carn' }
 ---
 
 Aquesta lliçó reuneix les fórmules per demanar a taula: estructurar lehen/bigarren/postrea, dir "per a mi" i mostrar preferències.

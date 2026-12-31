@@ -73,6 +73,15 @@ exercises:
     es: 钱
   - eu: kanbioa
     es: 零钱（找零）
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: '这瓶值4欧元' }
+  - { eu: 'Hau garestia da!', es: '这个太贵了！' }
+  - { eu: 'Merkeak ere ez!', es: '也不便宜！' }
+  - { eu: 'Zenbat da dena?', es: '一共多少钱？' }
+  - { eu: 'Tori!', es: '给你！' }
+  - { eu: 'Hemen daukazu kanbioa', es: '这是找您的零钱' }
 ---
 
 购物时，你需要知道如何询问价格并听懂回答。在巴斯克语中，有两个基本问法，具体用哪个取决于你是在看柜台上的某个商品，还是准备付款。

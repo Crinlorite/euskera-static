@@ -33,6 +33,15 @@ exercises:
   - le beau-père
   answer: 1
   explanation: « Biloba » signifie petit-fils/petite-fille. Il n'a pas de marque de genre.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'frères et sœurs' }
+  - { eu: 'aitona-amonak', es: 'grands-parents' }
+  - { eu: 'seme-alabak', es: 'fils et filles' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Mon grand-père est Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'La grand-mère est très gentille' }
+  - { eu: 'Bi biloba ditu', es: 'Il/Elle a deux petits-enfants' }
 ---
 
 En basque, les grands-parents sont **aitona** (grand-père) et **amona** (grand-mère). Au pluriel, on préfère la forme combinée **aitona-amonak**, qui signifie « grands-parents » (les deux ensemble). On voit aussi *aiton-amonak*, la forme traditionnelle ; le dictionnaire d'Euskaltzaindia donne *aitona-amonak*.

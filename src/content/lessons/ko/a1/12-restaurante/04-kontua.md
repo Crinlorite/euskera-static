@@ -68,6 +68,14 @@ exercises:
     es: 여기요!
   - eu: Eskerrik asko, oso goxo zegoen
     es: 정말 감사합니다, 아주 맛있었어요
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: '15유로 20센트입니다' }
+  - { eu: 'Eskudirutan ordainduko dut', es: '현금으로 낼게요' }
+  - { eu: 'Hemen daukazu kanbioa', es: '여기 거스름돈입니다' }
+  - { eu: 'Zuri! Agur!', es: '저야말로 감사합니다! 안녕히 가세요!' }
+  - { eu: 'Hurrengora arte!', es: '다음에 또 뵐게요!' }
 ---
 
 식사를 마무리하는 데는 작은 순서가 있습니다: 계산서 요청하기, 지불하기, 그리고 작별 인사하기.

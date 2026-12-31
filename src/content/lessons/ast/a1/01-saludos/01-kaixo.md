@@ -85,6 +85,11 @@ exercises:
     es: Hasta llueu
   - eu: Eskerrik asko
     es: Munches gracies
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Bones tardes = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" quier dicir "bonu" y apaez en munchos saludos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 N'eusquera, los saludos camuden según el momentu del día. La fórmula universal y la más común ye **Kaixo**, que s'usa a cualquier hora con cuasi cualquier persona — igual que'l "hola" n'asturianu. **Hepa** o **Aupa** son alternatives entá más informales, sobre too ente la xente moza y los amigos.

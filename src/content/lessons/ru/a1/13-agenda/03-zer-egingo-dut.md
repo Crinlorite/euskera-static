@@ -74,6 +74,17 @@ exercises:
     es: будет
   - eu: ekarriko dut
     es: я это принесу
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Я поеду в Бильбао' }
+  - { eu: 'Bihar etorriko da', es: 'Он/она придёт завтра' }
+  - { eu: 'Pizza jango dugu', es: 'Мы поедим пиццу' }
+  - { eu: 'Kafea eskatuko dut', es: 'Я закажу кофе' }
+  - { eu: 'Filma ikusiko dut', es: 'Я посмотрю фильм' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Я не посмотрю фильм' }
+  - { eu: 'Joango al gara mendira?', es: 'Мы пойдём в горы?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'В субботу я буду работать' }
 ---
 
 **Будущее время** в баскском языке образуется очень просто: вы добавляете частицу к глаголу в его основной форме и оставляете вспомогательный глагол в настоящем времени. С этим уроком вы сможете сказать почти любое «сделаю, пойду, увижу...».

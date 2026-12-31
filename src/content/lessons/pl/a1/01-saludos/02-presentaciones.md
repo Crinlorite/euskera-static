@@ -42,6 +42,16 @@ exercises:
     es: Dobrze, dziękuję
   - eu: Ni ere ondo
     es: Ja też dobrze
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Jestem Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Czy jesteś Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'On to Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Jestem Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ona to Maialen' }
+  - { eu: 'Zer moduz?', es: 'Co słychać?' }
+  - { eu: 'Ni ere ondo', es: 'Ja też dobrze' }
 ---
 
 Aby przedstawić się po baskijsku, wystarczy bardzo prosta formuła: **Ni** (ja) + twoje imię + **naiz** (jestem).

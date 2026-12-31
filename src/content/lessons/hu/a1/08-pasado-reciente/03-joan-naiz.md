@@ -91,6 +91,15 @@ exercises:
     es: megbetegedtem
   - eu: egon naiz
     es: voltam (valahol/valahogy)
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Elmentem' }
+  - { eu: 'Joan zara', es: 'Elmentél' }
+  - { eu: 'Joan da', es: 'Elment' }
+  - { eu: 'Joan gara', es: 'Elmentünk' }
+  - { eu: 'Joan zarete', es: 'Elmentetek' }
+  - { eu: 'Joan dira', es: 'Elmentek' }
 ---
 
 A **tárgyatlan igéknek** **nincs tárgyuk**: senki sem *megy valamit* — az ember egyszerűen *felébred*, *megy*, *jön*. Baszkul ezek az igék az **izan** segédigét használják (naiz, zara, da…). A közelmúltban a formula:

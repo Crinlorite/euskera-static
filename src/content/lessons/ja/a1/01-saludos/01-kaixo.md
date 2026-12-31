@@ -85,6 +85,11 @@ exercises:
     es: またね
   - eu: Eskerrik asko
     es: どうもありがとう
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'こんにちは（午後） = Arratsalde ___.'
+  answers: ['on']
+  explanation: '「On」は「良い」という意味で、多くの挨拶に出てきます：「egun on」、「eguerdi on」、「arratsalde on」。'
 ---
 
 バスク語では、挨拶は時間帯によって変わります。最も一般的でいつでも使える表現は**Kaixo**で、時間や相手をほとんど問わず使えます（日本語の「こんにちは」にあたります）。**Hepa**や**Aupa**はさらにカジュアルな言い方で、特に若者や友人の間で使われます。

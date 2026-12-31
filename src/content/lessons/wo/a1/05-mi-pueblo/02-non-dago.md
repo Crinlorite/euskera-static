@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "fan". Ak "dago", dangay laaj fan la benn mbir rekk nekk; su ñu baree, "daude" lañuy jëfandikoo: "Non daude?" (fan lañu nekk?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" maanaam mooy…'
@@ -89,6 +90,16 @@ exercises:
     es: mu ngi
   - eu: daude
     es: ñu ngi
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Farmasi bi nekk na ci mbedd mi' }
+  - { eu: 'Liburuak mahaian daude', es: 'Téere yi nekk nañu ci taabal bi' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Ndongo bi nekk na ci néegu njàng bi' }
+  - { eu: 'Aita tabernan dago', es: 'Baay bi nekk na ci bar bi' }
+  - { eu: 'Ni euskaltegian nago', es: 'Maa ngi ci euskaltegi bi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao nekk na ci Bizkaia' }
+  - { eu: 'Non nago?', es: 'Fan laa nekk?' }
 ---
 
 Xam nga sufiks (suffixe) **`-(e)n`** ci njàng "Fan nga dëkk" (*Bilbon bizi naiz*). Fii danu koy jëfandikoo ci gox gi: fan la nekk lu nekk.

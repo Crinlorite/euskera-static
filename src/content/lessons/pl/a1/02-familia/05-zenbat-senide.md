@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. Pierwsze cztery liczby to: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: nie mam braci (przeczenie z -rik)
   - eu: Zenbat urte dituzu?
     es: Ile masz lat?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Mam jednego brata' }
+  - { eu: 'Bi anaia ditut', es: 'Mam dwóch braci' }
+  - { eu: 'Ez dut anaiarik', es: 'Nie mam braci' }
+  - { eu: 'Hiru seme ditut', es: 'Mam trzech synów' }
+  - { eu: 'Familia handi bat dut', es: 'Mam dużą rodzinę' }
+  - { eu: 'Zure familia handia da?', es: 'Czy twoja rodzina jest duża?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'Mam trzydzieści lat' }
 ---
 
 Aby powiedzieć, ilu członków liczy rodzina, używamy:

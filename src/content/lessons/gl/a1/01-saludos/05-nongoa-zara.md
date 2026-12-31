@@ -65,6 +65,16 @@ exercises:
     es: Vivo en Donostia
   - eu: Madrilen bizi naiz
     es: Vivo en Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Son de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Vivo en Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Son de Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Vivo en Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Con quen vives?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Vivo só' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Vivo cos meus pais' }
 ---
 
 Esta lección abrangue dúas preguntas que se confunden a miúdo: **de onde es** (orixe) e **onde vives** (residencia actual). En éuscaro constrúense con sufixos distintos.

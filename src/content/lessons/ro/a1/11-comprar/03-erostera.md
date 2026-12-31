@@ -94,6 +94,16 @@ exercises:
     es: Mulțumesc mult!
   - eu: Zuri!
     es: Ție! (răspuns la mulțumiri)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dă-mi un kilogram de mere, te rog' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Îmi pui un kilogram de mere?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Voi lua un kilogram de mere' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Cum îl dorești?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Cât dorești?' }
+  - { eu: 'Pentsatu duzu?', es: 'Te-ai gândit?' }
+  - { eu: 'Zenbat da dena?', es: 'Cât costă totul?' }
 ---
 
 Această lecție te învață frazele care se repetă mereu la magazin. Cu patru sau cinci formule poți rezolva aproape orice situație.

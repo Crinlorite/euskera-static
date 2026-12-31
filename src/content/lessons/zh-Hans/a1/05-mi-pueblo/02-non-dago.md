@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '“Non” = “哪里”。用“dago”问的是单个人或事物；如果是多个，就用“daude”：“Non daude?”（他们/它们在哪里？）。'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" 的意思是……'
@@ -89,6 +90,16 @@ exercises:
     es: 他/她/它（正）在
   - eu: daude
     es: 他们/她们/它们（正）在
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: '药店在街上' }
+  - { eu: 'Liburuak mahaian daude', es: '书在桌子上' }
+  - { eu: 'Ikaslea ikasgelan dago', es: '学生在教室里' }
+  - { eu: 'Aita tabernan dago', es: '爸爸在酒吧里' }
+  - { eu: 'Ni euskaltegian nago', es: '我在巴斯克语学校' }
+  - { eu: 'Bilbo Bizkaian dago', es: '毕尔巴鄂在比斯开省' }
+  - { eu: 'Non nago?', es: '我在哪里？' }
 ---
 
 在“你住在哪里”这一课中，你已经学过后缀 **`-(e)n`** (*Bilbon bizi naiz*)。在这里，我们把它应用到街区上：说明各个东西在哪里。

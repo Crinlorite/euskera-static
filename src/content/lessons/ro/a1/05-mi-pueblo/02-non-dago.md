@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '„Non” = „unde”. Cu „dago” întrebi despre un singur lucru; dacă sunt mai multe, se folosește „daude”: „Non daude?” (unde sunt?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: „Banketxean nago” înseamnă…
@@ -89,6 +90,16 @@ exercises:
     es: este
   - eu: daude
     es: sunt (ei/ele)
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Farmacia este pe stradă' }
+  - { eu: 'Liburuak mahaian daude', es: 'Cărțile sunt pe masă' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Elevul este în clasă' }
+  - { eu: 'Aita tabernan dago', es: 'Tata este la bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Eu sunt la euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao se află în Bizkaia' }
+  - { eu: 'Non nago?', es: 'Unde sunt eu?' }
 ---
 
 Cunoști deja sufixul **`-(e)n`** din lecția „Unde locuiești” (*Bilbon bizi naiz*). Aici îl aplicăm la cartier: unde se află fiecare lucru.

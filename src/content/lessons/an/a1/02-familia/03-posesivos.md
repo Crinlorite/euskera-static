@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "mi", o posesivo de "ni" (yo), y va devant d''o substantivo: "nire ama". No lo confundas con "zure" (tu) ni con "bere" (su).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Cómo dices "nuestra casa" en basco?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" ye o posesivo de "nusatros".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'mi mai' }
+  - { eu: 'Zure aita', es: 'tu pai' }
+  - { eu: 'Bere arreba', es: 'su chirmana (d''él)' }
+  - { eu: 'Gure etxea', es: 'nuestra casa' }
+  - { eu: 'Zuen lagunak', es: 'vuestros amigos' }
+  - { eu: 'Beren autoa', es: 'su auto (d''éls/ellas)' }
+  - { eu: 'Nire aita Mattin da', es: 'Mi pai ye Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'D''an ye tu mai?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Su chirmana ye de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Nuestros güelos viven en Bilbau' }
 ---
 
 Os posesivos en basco se colocan **antes d'o substantivo**, igual que en aragonés. No cambian de forma seguntes o chenero de l'obchecto poseyiu (no bi ha "mío/mía", solo *nire*).

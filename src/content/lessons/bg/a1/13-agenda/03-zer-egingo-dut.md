@@ -74,6 +74,17 @@ exercises:
     es: ще бъде
   - eu: ekarriko dut
     es: ще го донеса
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Ще отида в Билбао' }
+  - { eu: 'Bihar etorriko da', es: 'Ще дойде утре' }
+  - { eu: 'Pizza jango dugu', es: 'Ще ядем пица' }
+  - { eu: 'Kafea eskatuko dut', es: 'Ще поръчам кафе' }
+  - { eu: 'Filma ikusiko dut', es: 'Ще гледам филма' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Няма да гледам филма' }
+  - { eu: 'Joango al gara mendira?', es: 'Ще отидем ли в планината?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'В събота ще работя' }
 ---
 
 **Бъдещето време** на баски е много правилно: добавяш частица към основната форма на глагола и запазваш спомагателния глагол в сегашно време. С този урок отключваш почти всяко "ще направя, ще отида, ще видя...".

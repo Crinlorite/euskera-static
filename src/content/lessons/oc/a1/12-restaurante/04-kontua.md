@@ -68,6 +68,14 @@ exercises:
     es: Tè!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Fòrça gràcies, ère fòrça bon
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quinze èuros damb vint centims' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagarè en efectiu' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Ací auetz eth cambi' }
+  - { eu: 'Zuri! Agur!', es: 'A tu! Adiu!' }
+  - { eu: 'Hurrengora arte!', es: 'Enquiara pròplèu!' }
 ---
 
 Era fin deth minjar a eth sòn petit guion: demanar era nòta, pagar e díder-se adiu.

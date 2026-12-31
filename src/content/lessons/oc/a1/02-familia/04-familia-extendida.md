@@ -32,6 +32,7 @@ exercises:
   - pairin
   - sògre
   answer: 0
+  explanation: '"Lehengusu" = "cosin"; "lehengusina" ei "cosia". "Sògre" se ditz "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: conhat
   - eu: koinata
     es: conhada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Eth mèn oncle viu en Bilbao. (Era paraula acabe en "-ba", coma "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = oncle; "izeba" ei "tia".'
 ---
 
 Ath delà de pairs, frairs e hilhs, era familha s'esten damb oncles, cosins, nebots e era familha politica. Ací as eth vocabulari mès utilizat.

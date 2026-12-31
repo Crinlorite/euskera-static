@@ -42,6 +42,16 @@ exercises:
     es: Jól, köszönöm
   - eu: Ni ere ondo
     es: Én is jól
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Hodei vagyok' }
+  - { eu: 'Zu Hodei zara?', es: 'Te Hodei vagy?' }
+  - { eu: 'Hura Hodei da', es: 'Ő Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Maialen vagyok' }
+  - { eu: 'Hura Maialen da', es: 'Ő Maialen' }
+  - { eu: 'Zer moduz?', es: 'Hogy vagy?' }
+  - { eu: 'Ni ere ondo', es: 'Én is jól' }
 ---
 
 A baszk bemutatkozáshoz egy nagyon egyszerű formula is elég: **Ni** (én) + a neved + **naiz** (vagyok).

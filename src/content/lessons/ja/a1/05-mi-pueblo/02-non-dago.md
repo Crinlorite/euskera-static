@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '「Non」=「どこ」。「dago」を使うと、一つのもの（一人の人）について尋ねます。複数の場合は「daude」を使います：「Non daude?」（〜はどこにありますか／いますか？）。'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: 「Banketxean nago」は…という意味です。
@@ -89,6 +90,16 @@ exercises:
     es: あります、います
   - eu: daude
     es: あります、います（複数）
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: '薬局は通りにあります' }
+  - { eu: 'Liburuak mahaian daude', es: '本はテーブルの上にあります' }
+  - { eu: 'Ikaslea ikasgelan dago', es: '生徒は教室にいます' }
+  - { eu: 'Aita tabernan dago', es: 'お父さんはバルにいます' }
+  - { eu: 'Ni euskaltegian nago', es: '私はエウスカルテギ（バスク語学校）にいます' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'ビルバオはビスカヤにあります' }
+  - { eu: 'Non nago?', es: '（私は）どこにいますか？' }
 ---
 
 「どこに住んでいますか」のレッスンで、接尾辞<strong>`-(e)n`</strong>はもう学びましたね (*Bilbon bizi naiz*)。ここでは、それを近隣の場所に応用して、物がどこにあるかを表現します。

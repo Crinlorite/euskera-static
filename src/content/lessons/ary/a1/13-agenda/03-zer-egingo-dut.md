@@ -74,6 +74,17 @@ exercises:
     es: غادي يكون
   - eu: ekarriko dut
     es: غادي نجيبه
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'غادي نمشي لبلباو' }
+  - { eu: 'Bihar etorriko da', es: 'غادي يجي غدا' }
+  - { eu: 'Pizza jango dugu', es: 'غادي ناكلو بيتزا' }
+  - { eu: 'Kafea eskatuko dut', es: 'غادي نطلب قهوة' }
+  - { eu: 'Filma ikusiko dut', es: 'غادي نشوف الفيلم' }
+  - { eu: 'Filma ez dut ikusiko', es: 'ما غاديش نشوف الفيلم' }
+  - { eu: 'Joango al gara mendira?', es: 'واش غادي نمشيو للجبل؟' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'نهار السبت غادي نخدم' }
 ---
 
 **المستقبل** فالباسكية منظم بزاف: كاتزيد أداة للفعل فشكلو الأساسي وكاتخلي الفعل المساعد مصرف فالحاضر. بهاد الدرس غادي تقدر تقول تقريبا أي "غادي ندير، غادي نمشي، غادي نشوف...".

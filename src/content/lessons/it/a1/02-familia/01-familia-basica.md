@@ -51,6 +51,11 @@ exercises:
     es: i genitori
   - eu: anai-arrebak
     es: fratelli e sorelle
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz è un uomo e dice: "Mia sorella è Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'La sorella di un uomo è "arreba"; quella di una donna, "ahizpa".'
 ---
 
 Il basco ha una particolarità molto interessante nel vocabolario familiare: **la parola per "sorella" dipende dal fatto che sia sorella di un uomo o di una donna**.

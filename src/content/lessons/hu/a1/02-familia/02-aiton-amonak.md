@@ -33,6 +33,15 @@ exercises:
   - az após
   answer: 1
   explanation: A "Biloba" jelentése unoka (fiú vagy lány). Nincs nyelvtani neme.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'fiú- és lánytestvérek' }
+  - { eu: 'aitona-amonak', es: 'nagyszülők' }
+  - { eu: 'seme-alabak', es: 'fiai és lányai (valakinek)' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'A nagyapám Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'A nagymama nagyon kedves' }
+  - { eu: 'Bi biloba ditu', es: 'Két unokája van' }
 ---
 
 A nagyszülők baszkul **aitona** (nagyapa) és **amona** (nagymama). Többes számban az összevont **aitona-amonak** alakot részesítik előnyben, amelynek jelentése "nagyszülők" (a kettő együtt). Találkozol az *aiton-amonak* alakkal is, ez a hagyományos forma; az Euskaltzaindia szótára az *aitona-amonak* alakot adja.

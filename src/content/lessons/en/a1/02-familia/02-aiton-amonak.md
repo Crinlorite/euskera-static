@@ -33,6 +33,15 @@ exercises:
   - the father-in-law
   answer: 1
   explanation: '"Biloba" is grandson/granddaughter. It has no gender marker.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'brothers and sisters' }
+  - { eu: 'aitona-amonak', es: 'grandparents' }
+  - { eu: 'seme-alabak', es: 'sons and daughters' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'My grandfather is Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'The grandmother is very kind' }
+  - { eu: 'Bi biloba ditu', es: 'He/She has two grandchildren' }
 ---
 
 Grandparents in Basque are **aitona** (grandfather) and **amona** (grandmother). In the plural, the combined form **aitona-amonak** is preferred, which means "grandparents" (both together). You will also see *aiton-amonak*, the traditional form; the Euskaltzaindia dictionary gives *aitona-amonak*.

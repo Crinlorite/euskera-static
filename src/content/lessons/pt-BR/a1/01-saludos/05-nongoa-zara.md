@@ -65,6 +65,16 @@ exercises:
     es: Moro em Donostia
   - eu: Madrilen bizi naiz
     es: Moro em Madri
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Sou de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'Moro em Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Sou de Pamplona' }
+  - { eu: 'Iruñean bizi naiz', es: 'Moro em Pamplona' }
+  - { eu: 'Norekin bizi zara?', es: 'Com quem você mora?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Moro sozinho/a' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Moro com meus pais' }
 ---
 
 Esta lição aborda duas perguntas que costumam ser confundidas: **de onde você é** (origem) e **onde você mora** (residência atual). Em basco, elas são construídas com sufixos diferentes.

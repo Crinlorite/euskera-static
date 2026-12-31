@@ -82,6 +82,14 @@ exercises:
     es: tà casa
   - eu: ohera
     es: ath lieit
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'A quina ora te lhèues?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'A quina ora esdejoes?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'A quina ora dines?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'A quina ora gesses de casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'A quina ora sopes?' }
 ---
 
 Aguesta leccion amasse tot çò dera unitat: era ora, es moments deth dia, es vèrbs de rutina e era frequéncia. Er objectiu ei que pogues contar eth tòn dia complet en basc deth principi ara fin.

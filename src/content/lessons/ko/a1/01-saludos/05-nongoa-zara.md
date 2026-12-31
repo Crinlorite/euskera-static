@@ -65,6 +65,16 @@ exercises:
     es: 도노스티아에 살아요
   - eu: Madrilen bizi naiz
     es: 마드리드에 살아요
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: '저는 도노스티아 출신입니다' }
+  - { eu: 'Donostian bizi naiz', es: '도노스티아에 살아요' }
+  - { eu: 'Iruñekoa naiz', es: '저는 팜플로나 출신입니다' }
+  - { eu: 'Iruñean bizi naiz', es: '팜플로나에 살아요' }
+  - { eu: 'Norekin bizi zara?', es: '누구와 사나요?' }
+  - { eu: 'Bakarrik bizi naiz', es: '혼자 살아요' }
+  - { eu: 'Gurasoekin bizi naiz', es: '부모님과 함께 살아요' }
 ---
 
 이번 과에서는 자주 헷갈리는 두 가지 질문, 즉 **어디 출신인지**(출신)와 **어디에 사는지**(현재 거주지)를 다룹니다. 바스크어에서는 이 두 질문을 서로 다른 접미사를 사용해 만듭니다.

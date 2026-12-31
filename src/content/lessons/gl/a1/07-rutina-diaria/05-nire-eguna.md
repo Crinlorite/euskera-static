@@ -82,6 +82,14 @@ exercises:
     es: á casa
   - eu: ohera
     es: á cama
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'A que hora te ergues?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'A que hora almorzas?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'A que hora xantas?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'A que hora saes da casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'A que hora ceas?' }
 ---
 
 Esta lección une todo o da unidade: hora, momentos do día, verbos de rutina e frecuencia. O obxectivo é que poidas contar o teu día completo en éuscaro de principio a fin.

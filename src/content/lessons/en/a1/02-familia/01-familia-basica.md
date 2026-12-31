@@ -51,6 +51,11 @@ exercises:
     es: parents
   - eu: anai-arrebak
     es: brothers and sisters
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz is a man and says: "My sister is Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'A man''s sister is "arreba"; a woman''s sister is "ahizpa".'
 ---
 
 Basque has a very interesting feature in its family vocabulary: **the word for "sister" depends on whether she is a man's sister or a woman's**.

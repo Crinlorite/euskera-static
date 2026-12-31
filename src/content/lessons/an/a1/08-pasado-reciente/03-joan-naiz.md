@@ -91,6 +91,15 @@ exercises:
     es: he cayiu malauto / m'he posau malauto
   - eu: egon naiz
     es: he estau
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'He iu' }
+  - { eu: 'Joan zara', es: 'Has iu' }
+  - { eu: 'Joan da', es: 'Ha iu' }
+  - { eu: 'Joan gara', es: 'Hemos iu' }
+  - { eu: 'Joan zarete', es: 'Hez iu' }
+  - { eu: 'Joan dira', es: 'Han iu' }
 ---
 
 Os **verbos intransitivos** son os que **no levan obchecto**: dengún *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:

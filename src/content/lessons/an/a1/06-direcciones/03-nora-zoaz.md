@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (ta o parque): o destín leva "-ra" (caso NORA). No lo confundas con "parkean", que ye "en o parque".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: ¿Qué quier decir "Zertara zoaz tabernara?"

@@ -42,6 +42,16 @@ exercises:
     es: Bé, gràcies
   - eu: Ni ere ondo
     es: Jo també bé
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Soc Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Ets Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'Ell és Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Soc Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ella és Maialen' }
+  - { eu: 'Zer moduz?', es: 'Com va?' }
+  - { eu: 'Ni ere ondo', es: 'Jo també bé' }
 ---
 
 Per presentar-te en basc n'hi ha prou amb una fórmula molt senzilla: **Ni** (jo) + el teu nom + **naiz** (soc).

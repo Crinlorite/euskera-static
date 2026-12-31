@@ -33,6 +33,15 @@ exercises:
   - el sogre
   answer: 1
   explanation: '"Biloba" és net/neta. No té marca de gènere.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'germans i germanes' }
+  - { eu: 'aitona-amonak', es: 'avis' }
+  - { eu: 'seme-alabak', es: 'fills i filles' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'El meu avi és l''Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'L''àvia és molt amable' }
+  - { eu: 'Bi biloba ditu', es: 'Té dos nets' }
 ---
 
 Els avis en basc són **aitona** (avi) i **amona** (àvia). En plural, es prefereix la forma combinada **aitona-amonak**, que significa "avis" (tots dos junts). També veuràs *aiton-amonak*, la forma tradicional; el diccionari d'Euskaltzaindia dona *aitona-amonak*.

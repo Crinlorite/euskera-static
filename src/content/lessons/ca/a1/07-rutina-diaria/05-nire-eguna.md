@@ -82,6 +82,14 @@ exercises:
     es: a casa
   - eu: ohera
     es: al llit
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'A quina hora t''aixeques?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'A quina hora esmorzes?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'A quina hora dines?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'A quina hora surts de casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'A quina hora sopes?' }
 ---
 
 Aquesta lliçó uneix tot el que hem après en aquesta unitat: l'hora, els moments del dia, els verbs de rutina i la freqüència. L'objectiu és que puguis explicar el teu dia complet en basc de principi a fi.

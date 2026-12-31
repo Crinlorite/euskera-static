@@ -81,6 +81,17 @@ exercises:
     es: Sono le otto meno dieci
   - eu: Sei eta erdiak dira
     es: Sono le sei e mezza
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 Per i minuti in basco ci sono tre costruzioni che coprono quasi tutto: **eta erdiak** (e mezza), **eta laurden** (e un quarto) e **gutxi** (meno). Il trucco sta nel sapere dove si colloca ciascuna cosa.

@@ -80,6 +80,14 @@ exercises:
     es: يعيش وحده / تعيش وحدها
   - eu: Lagunekin bizi da
     es: يعيش مع أصدقائه
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 بمجرد أن تعرف كيف تُقدّم شخصاً ما (*Hau X da*)، تكون الخطوة الطبيعية التالية هي **الحديث عمّا يفعله ذلك الشخص**: أين يعيش، أين يعمل، كم عمره، كيف يبدو يومه. كل التصريفات تأتي في **صيغة الغائب**، لذا نتدرّب هنا على ذلك.

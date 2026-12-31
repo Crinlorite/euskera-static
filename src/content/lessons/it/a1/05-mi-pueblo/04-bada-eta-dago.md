@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negazione: Qui non c''è un panificio = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Con "ez dago" (non c''è), il sostantivo prende "-rik" dopo una vocale: "okindegi" + rik = "okindegirik". Dopo una consonante è "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Differenza chiave tra \"dago\" e \"badago\":"

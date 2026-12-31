@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = 위에; "azpian"은 그 반대말로 "아래에"입니다. 위치를 나타내는 말은 기준이 되는 말 뒤에 옵니다: "mahaiaren gainean" (책상 위에).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han"은 각각 무슨 뜻일까요:'

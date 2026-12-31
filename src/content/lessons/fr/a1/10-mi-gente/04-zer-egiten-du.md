@@ -80,6 +80,14 @@ exercises:
     es: Il/elle vit seul(e)
   - eu: Lagunekin bizi da
     es: Il/elle vit avec ses amis
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Une fois que tu sais présenter quelqu'un (*Hau X da*), l'étape naturelle suivante est de **raconter ce que fait cette personne** : où elle vit, où elle travaille, quel âge elle a, comment se déroule son quotidien. Toute la conjugaison se fait à la **troisième personne**, c'est donc cela que nous travaillons ici.

@@ -63,6 +63,7 @@ exercises:
   - مشى / جا
   - حل / سد
   answer: 0
+  explanation: '"Sartu" = دخل؛ "irten" = خرج. أما "طلع / هبط" فهوما "igo / jaitsi"، و"مشى / جا" هوما "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

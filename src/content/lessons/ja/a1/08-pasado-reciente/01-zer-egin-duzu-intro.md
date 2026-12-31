@@ -73,6 +73,17 @@ exercises:
     es: 私は朝食をとりました
   - eu: esnatu naiz
     es: 私は目が覚めました
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: '行く' }
+  - { eu: 'Joan naiz', es: '行った' }
+  - { eu: 'Jaten dut', es: '食べる' }
+  - { eu: 'Jan dut', es: '食べた' }
+  - { eu: 'Etortzen naiz', es: '来る' }
+  - { eu: 'Etorri naiz', es: '来た' }
+  - { eu: 'Ikusten dut', es: '見る' }
+  - { eu: 'Ikusi dut', es: '見た' }
 ---
 
 バスク語では、最近したこと、特に今日したことを話すときには、**orainaldi burutua**（文字通りには「現在完了」）が使われます。これは日本語の「（今日）食べた／行った」に相当します。これは**最近の過去**として知られています。

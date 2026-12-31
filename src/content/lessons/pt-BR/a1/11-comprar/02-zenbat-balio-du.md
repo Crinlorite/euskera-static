@@ -73,6 +73,15 @@ exercises:
     es: dinheiro
   - eu: kanbioa
     es: troco
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'A garrafa vale 4 euros' }
+  - { eu: 'Hau garestia da!', es: 'Isto é caro!' }
+  - { eu: 'Merkeak ere ez!', es: 'Também não são baratos!' }
+  - { eu: 'Zenbat da dena?', es: 'Quanto é tudo?' }
+  - { eu: 'Tori!', es: 'Toma!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aqui está o troco' }
 ---
 
 Para fazer compras, é preciso saber perguntar o preço e entender a resposta. Em basco, há duas perguntas básicas, dependendo se você está olhando um produto no balcão ou se já quer pagar.

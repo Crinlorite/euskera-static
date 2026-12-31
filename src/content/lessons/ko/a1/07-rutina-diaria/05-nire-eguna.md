@@ -82,6 +82,14 @@ exercises:
     es: 집으로
   - eu: ohera
     es: 침대로
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: '몇 시에 일어나세요?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: '몇 시에 아침 식사하세요?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: '몇 시에 점심 식사하세요?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '몇 시에 집에서 나가세요?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: '몇 시에 저녁 식사하세요?' }
 ---
 
 이번 과에서는 시간, 하루의 때, 일과 동사, 빈도 등 이 단원의 모든 내용을 종합합니다. 목표는 여러분이 바스크어로 하루 전체를 처음부터 끝까지 이야기할 수 있게 되는 것입니다.

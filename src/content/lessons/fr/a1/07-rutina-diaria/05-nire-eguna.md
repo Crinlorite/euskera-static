@@ -82,6 +82,14 @@ exercises:
     es: à la maison
   - eu: ohera
     es: au lit
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'À quelle heure te lèves-tu ?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'À quelle heure prends-tu ton petit-déjeuner ?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'À quelle heure déjeunes-tu ?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'À quelle heure sors-tu de chez toi ?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'À quelle heure dînes-tu ?' }
 ---
 
 Cette leçon rassemble tout le contenu de l'unité : l'heure, les moments de la journée, les verbes de routine et la fréquence. L'objectif est que tu puisses raconter ta journée complète en basque, du début à la fin.

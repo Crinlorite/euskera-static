@@ -68,6 +68,14 @@ exercises:
     es: Toma!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Muitas gracias, yera muito bueno
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quince euros con vint centimos' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagaré en efectivo' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí tien o cambio' }
+  - { eu: 'Zuri! Agur!', es: 'A tu! Adiós!' }
+  - { eu: 'Hurrengora arte!', es: 'Dica a proxima!' }
 ---
 
 O final d'a chenta tien o suyo chicot guión: demandar a cuenta, pagar y despedir-se.

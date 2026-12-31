@@ -51,6 +51,11 @@ exercises:
     es: الوالدين
   - eu: anai-arrebak
     es: الخوت والخواتات
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz راجل وكيقول: "ختي هي Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'خت الراجل هي "arreba"، وخت المرا هي "ahizpa".'
 ---
 
 الباسكية عندها حاجة زوينة بزاف فكلمات العائلة: **الكلمة ديال "خت" كتبدل على حساب واش هي خت راجل ولا خت مرا**.

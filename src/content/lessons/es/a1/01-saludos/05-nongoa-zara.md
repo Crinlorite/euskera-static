@@ -42,6 +42,16 @@ exercises:
       - { eu: Bilbon bizi naiz, es: Vivo en Bilbao }
       - { eu: Donostian bizi naiz, es: Vivo en Donostia }
       - { eu: Madrilen bizi naiz, es: Vivo en Madrid }
+  - id: ex-05-nz-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Donostiakoa naiz', es: 'Soy de Donostia' }
+    - { eu: 'Donostian bizi naiz', es: 'Vivo en Donostia' }
+    - { eu: 'Iruñekoa naiz', es: 'Soy de Pamplona' }
+    - { eu: 'Iruñean bizi naiz', es: 'Vivo en Pamplona' }
+    - { eu: 'Norekin bizi zara?', es: '¿Con quién vives?' }
+    - { eu: 'Bakarrik bizi naiz', es: 'Vivo solo' }
+    - { eu: 'Gurasoekin bizi naiz', es: 'Vivo con mis padres' }
 ---
 
 Esta lección cubre dos preguntas que se confunden a menudo: **de dónde eres** (origen) y **dónde vives** (residencia actual). En euskera se construyen con sufijos distintos.

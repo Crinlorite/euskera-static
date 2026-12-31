@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (للجردة): الوجهة كتاخد "-ra" (الحالة NORA). ما تخلطهاش مع "parkean"، اللي معناها "فالجردة".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: شنو معنى "Zertara zoaz tabernara?"

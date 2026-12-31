@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "d''on": demane pera origina. Non ac confones damb "nora" (tà on), que demane pera destinacion: "Nora zoaz?" (tà on vas?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

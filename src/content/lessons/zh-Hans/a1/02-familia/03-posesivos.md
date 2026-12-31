@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '“Nire” = “我的”，是“ni”（我）的所有格，放在名词前面：“nire ama”。不要与“zure”（你的）或“bere”（他/她的）混淆。'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: “我们的房子”用巴斯克语怎么说？
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: “Gure”是“我们”的所有格。
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: '我的妈妈' }
+  - { eu: 'Zure aita', es: '你的爸爸' }
+  - { eu: 'Bere arreba', es: '他的姐姐或妹妹' }
+  - { eu: 'Gure etxea', es: '我们的房子' }
+  - { eu: 'Zuen lagunak', es: '你们的朋友' }
+  - { eu: 'Beren autoa', es: '他们的车' }
+  - { eu: 'Nire aita Mattin da', es: '我的爸爸是 Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: '你的妈妈是哪里人？' }
+  - { eu: 'Bere arreba Donostiakoa da', es: '他的姐姐或妹妹是 Donostia 人' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: '我们的祖父母住在毕尔巴鄂' }
 ---
 
 巴斯克语的所有格放在**名词之前**，和中文一样。它不根据所拥有物品的性别而改变形式（只有 *nire* 一种形式）。

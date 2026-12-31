@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = rajta, fölött; az "azpian" az ellentéte: alatt. A helyet jelölő szó a viszonyítási pont után áll, mint a magyar névutó: "mahaiaren gainean" (az asztalon).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: 'A "Hemen", "hor", "han" jelentése sorrendben:'

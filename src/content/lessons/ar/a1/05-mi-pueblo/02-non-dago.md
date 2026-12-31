@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "أين". مع "dago" تسأل عن شيء واحد؛ وإذا كانا شيئين أو أكثر، تُستخدم "daude": "Non daude?" (أين هي؟ / أين هم؟).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" تعني...'
@@ -89,6 +90,16 @@ exercises:
     es: هو/هي يكون/تكون
   - eu: daude
     es: هم/هن يكونون/يكن
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'الصيدلية في الشارع' }
+  - { eu: 'Liburuak mahaian daude', es: 'الكتب على الطاولة' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'الطالب في الفصل الدراسي' }
+  - { eu: 'Aita tabernan dago', es: 'أبي في الحانة' }
+  - { eu: 'Ni euskaltegian nago', es: 'أنا في الـ euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'بلباو تقع في بسكاي' }
+  - { eu: 'Non nago?', es: 'أين أنا؟' }
 ---
 
 أنت تعرف بالفعل اللاحقة **`-(e)n`** من درس "أين تعيش" (*Bilbon bizi naiz*). هنا نطبقها على الحي: أين يوجد كل شيء.

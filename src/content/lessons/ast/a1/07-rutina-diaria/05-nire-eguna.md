@@ -82,6 +82,14 @@ exercises:
     es: a casa
   - eu: ohera
     es: a la cama
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: '¿A qué hora te llevantes?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: '¿A qué hora almuerces?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: '¿A qué hora comes?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '¿A qué hora sales de casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: '¿A qué hora cenes?' }
 ---
 
 Esta lleición xunta too lo de la unidá: hora, momentos del día, verbos de rutina y frecuencia. L'oxetivu ye que puedas contar el to día completu n'eusquera de principiu a fin.

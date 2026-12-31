@@ -33,6 +33,15 @@ exercises:
   - der Schwiegervater
   answer: 1
   explanation: '"Biloba" ist Enkel/Enkelin. Es hat keine Geschlechtskennzeichnung.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'Brüder und Schwestern' }
+  - { eu: 'aitona-amonak', es: 'Großeltern' }
+  - { eu: 'seme-alabak', es: 'Söhne und Töchter' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Mein Großvater ist Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Die Großmutter ist sehr nett' }
+  - { eu: 'Bi biloba ditu', es: 'Er/Sie hat zwei Enkelkinder' }
 ---
 
 Die Großeltern sind auf Baskisch **aitona** (Großvater) und **amona** (Großmutter). Im Plural wird die kombinierte Form **aitona-amonak** bevorzugt, was „Großeltern“ (beide zusammen) bedeutet. Du wirst auch *aiton-amonak* sehen, die traditionelle Form; das Wörterbuch der Euskaltzaindia gibt *aitona-amonak* an.

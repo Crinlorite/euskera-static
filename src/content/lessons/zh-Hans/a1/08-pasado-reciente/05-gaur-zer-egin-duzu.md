@@ -72,6 +72,16 @@ exercises:
     es: 我过得很平静
   - eu: Asko ikasi dut
     es: 我学到了很多
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: '我每天七点醒' }
+  - { eu: 'Normalean kafea hartzen dut', es: '我通常喝咖啡' }
+  - { eu: 'Gaur tea hartu dut', es: '今天我喝了茶' }
+  - { eu: 'Etxetik atera naiz', es: '我出门了' }
+  - { eu: 'Tostadak jan ditut', es: '我吃了烤面包片' }
+  - { eu: 'Lagunekin hitz egin dut', es: '我和朋友们聊了天' }
+  - { eu: 'Lo-kuluxka egin dut', es: '我睡了个午觉' }
 ---
 
 这节课汇集了本单元的所有内容：最近过去时和两个助动词、时间标记、一天中的不同时段和日常动词。目标是让你能够完整地讲述你的一天。

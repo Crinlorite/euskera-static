@@ -80,6 +80,17 @@ exercises:
     es: un poquet
   - eu: nahikoa
     es: prou
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un quilo de mazanas' }
+  - { eu: 'bi kilo tomate', es: 'dos quilos de tomate' }
+  - { eu: 'kilo erdi piper', es: 'meyo quilo de pimientos' }
+  - { eu: 'litro bat ur', es: 'un litro d''augua' }
+  - { eu: 'litro erdi esne', es: 'meyo litro de leit' }
+  - { eu: 'pakete bat makarroi', es: 'un paquet de macarrons' }
+  - { eu: 'botila bat ardo', es: 'una botella de vin' }
+  - { eu: 'lata bat tomate', es: 'una lata de tomate' }
 ---
 
 Saber demandar cantidatz concretas ye a diferencia entre "una mazana" y "un quilo de mazanas". O patrón en basco ye muit regular y siempre o mesmo.

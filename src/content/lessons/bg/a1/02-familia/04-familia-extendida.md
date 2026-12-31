@@ -32,6 +32,7 @@ exercises:
   - дядо
   - свекър/тъст
   answer: 0
+  explanation: '"Lehengusu" = "братовчед", а "lehengusina" е "братовчедка". "Свекър" и "тъст" се казват "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: зет (съпруг на сестра) / девер / шурей
   - eu: koinata
     es: снаха (съпруга на брат) / зълва / балдъза
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Чичо ми живее в Билбао. (Думата завършва на "-ba", като "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = чичо или вуйчо; "izeba" е "леля".'
 ---
 
 Освен родители, братя и сестри и деца, семейството включва чичовци и лели, братовчеди, племенници и роднините по сватовство. Ето най-използваните думи.

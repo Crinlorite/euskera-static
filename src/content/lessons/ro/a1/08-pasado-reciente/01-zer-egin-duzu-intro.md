@@ -73,6 +73,17 @@ exercises:
     es: am luat micul dejun
   - eu: esnatu naiz
     es: m-am trezit
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'merg' }
+  - { eu: 'Joan naiz', es: 'am mers' }
+  - { eu: 'Jaten dut', es: 'mănânc' }
+  - { eu: 'Jan dut', es: 'am mâncat' }
+  - { eu: 'Etortzen naiz', es: 'vin' }
+  - { eu: 'Etorri naiz', es: 'am venit' }
+  - { eu: 'Ikusten dut', es: 'văd' }
+  - { eu: 'Ikusi dut', es: 'am văzut' }
 ---
 
 În limba bască, pentru a povesti ce ai făcut de curând — mai ales azi — se folosește **orainaldi burutua** (literal „prezent perfect”), care echivalează cu *am mâncat / m-am dus* din română. Este ceea ce se cunoaște ca **trecutul recent**.

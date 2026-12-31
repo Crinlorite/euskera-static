@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Prefer..." }
     - { eu: "Ez dut nahi", es: "Nu vreau" }
     - { eu: "Ez zait gustatzen", es: "Nu îmi place" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Pentru a începe, salată' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Ca felul doi, merluciu' }
+  - { eu: 'Postrerako, izozkia', es: 'Ca desert, înghețată' }
+  - { eu: 'Edateko, ardo zuria', es: 'De băut, vin alb' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Pentru mine, merluciu, și pentru tine?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Pentru mine merluciu și pentru el/ea carne' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Prefer peștele în locul cărnii' }
 ---
 
 Această lecție reunește formulele pentru a comanda la masă: cum să structurezi felurile (*lehen/bigarren/postrea*), cum să spui „pentru mine” și cum să îți exprimi preferințele.

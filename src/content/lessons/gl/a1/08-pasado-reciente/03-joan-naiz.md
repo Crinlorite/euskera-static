@@ -91,6 +91,15 @@ exercises:
     es: enfermei / púxenme enfermo
   - eu: egon naiz
     es: estiven
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Fun' }
+  - { eu: 'Joan zara', es: 'Fuches' }
+  - { eu: 'Joan da', es: 'Foi' }
+  - { eu: 'Joan gara', es: 'Fomos' }
+  - { eu: 'Joan zarete', es: 'Fostes' }
+  - { eu: 'Joan dira', es: 'Foron' }
 ---
 
 Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:

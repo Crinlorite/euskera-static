@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "어디에". "dago"를 쓰면 하나(한 사람)에 대해 묻는 것이고, 여럿이면 "daude"를 씁니다: "Non daude?" (그들은/그것들은 어디에 있나요?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago"는 무슨 뜻일까요?'
@@ -89,6 +90,16 @@ exercises:
     es: 있다 (3인칭 단수)
   - eu: daude
     es: 있다 (3인칭 복수)
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: '약국은 거리에 있습니다' }
+  - { eu: 'Liburuak mahaian daude', es: '책들은 책상 위에 있습니다' }
+  - { eu: 'Ikaslea ikasgelan dago', es: '학생은 교실에 있습니다' }
+  - { eu: 'Aita tabernan dago', es: '아빠는 바에 있습니다' }
+  - { eu: 'Ni euskaltegian nago', es: '저는 바스크어 학원에 있습니다' }
+  - { eu: 'Bilbo Bizkaian dago', es: '빌바오는 비스카야에 있습니다' }
+  - { eu: 'Non nago?', es: '(나는) 어디에 있나요?' }
 ---
 
 "어디에 사나요" 강의에서 접미사 <strong>`-(e)n`</strong>을 이미 배웠습니다 (*Bilbon bizi naiz*). 여기서는 동네에 적용하여 각 사물이 어디에 있는지 표현하는 법을 배웁니다.

@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "Ci euskera, negasooŋ bi tëralu na nii: SIJE + ez + JËF + KONPLEMAA."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Man, ndongo laa' }
+  - { eu: 'Zu irakaslea zara', es: 'Yow, jàngalekat nga' }
+  - { eu: 'Hura medikua da', es: 'Moom, doktoor la' }
+  - { eu: 'Gu lagunak gara', es: 'Nun, ay xarit lanu' }
+  - { eu: 'Zuek anaiak zarete', es: 'Yeen, ay doomi-ndey yu góor ngeen' }
+  - { eu: 'Haiek umeak dira', es: 'Ñoom, ay xale lañu' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Man, duma Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'Lii du sama mbedd' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Nun, dunu ay ndongo' }
 ---
 
 Ci euskera estandaar (*euskara batua*), am na juróom-ñaari wuutu-tur yu bopp (pronom personnel):

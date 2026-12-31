@@ -80,6 +80,17 @@ exercises:
     es: un poco
   - eu: nahikoa
     es: abondo
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un quilu de mazanes' }
+  - { eu: 'bi kilo tomate', es: 'dos quilos de tomate' }
+  - { eu: 'kilo erdi piper', es: 'mediu quilu de pimientos' }
+  - { eu: 'litro bat ur', es: 'un litru d''agua' }
+  - { eu: 'litro erdi esne', es: 'mediu litru de lleche' }
+  - { eu: 'pakete bat makarroi', es: 'un paquete de macarrones' }
+  - { eu: 'botila bat ardo', es: 'una botella de vinu' }
+  - { eu: 'lata bat tomate', es: 'una llata de tomate' }
 ---
 
 Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilu de mazanes". El patrón n'eusquera ye perregular y siempre'l mesmu.

@@ -80,6 +80,17 @@ exercises:
     es: малко
   - eu: nahikoa
     es: достатъчно
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'един килограм ябълки' }
+  - { eu: 'bi kilo tomate', es: 'два килограма домати' }
+  - { eu: 'kilo erdi piper', es: 'половин килограм чушки' }
+  - { eu: 'litro bat ur', es: 'един литър вода' }
+  - { eu: 'litro erdi esne', es: 'половин литър мляко' }
+  - { eu: 'pakete bat makarroi', es: 'един пакет макарони' }
+  - { eu: 'botila bat ardo', es: 'една бутилка вино' }
+  - { eu: 'lata bat tomate', es: 'една консерва домати' }
 ---
 
 Да можеш да поискаш конкретни количества е разликата между "една ябълка" и "един килограм ябълки". Моделът на баски е много правилен и винаги един и същ.

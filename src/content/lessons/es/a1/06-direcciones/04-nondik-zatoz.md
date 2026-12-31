@@ -45,6 +45,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Pregunta: ¿De dónde vienes? = ___ zatoz?'
     answers: [Nondik, nondik, Zer lekutatik, Zein lekutatik, Zer tokitatik, Zein tokitatik]
+    explanation: '"Nondik" = "de dónde": pregunta por el origen. No lo confundas con "nora" (adónde), que pregunta por el destino: "Nora zoaz?" (¿adónde vas?).'
   - id: ex-nzt-fc
     type: flashcards
     cards:

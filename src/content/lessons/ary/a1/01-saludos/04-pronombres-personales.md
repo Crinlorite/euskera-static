@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "فالباسكية النفي كيجي هكا: الفاعل + ez + الفعل + الصفة/الاسم."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'أنا طالب' }
+  - { eu: 'Zu irakaslea zara', es: 'نتا أستاذ/نتي أستاذة' }
+  - { eu: 'Hura medikua da', es: 'هو طبيب/هي طبيبة' }
+  - { eu: 'Gu lagunak gara', es: 'حنا صحاب' }
+  - { eu: 'Zuek anaiak zarete', es: 'نتوما خوت' }
+  - { eu: 'Haiek umeak dira', es: 'هوما دراري صغار' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'أنا ماشي Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'هادي ماشي الزنقة ديالي' }
+  - { eu: 'Gu ez gara ikasleak', es: 'حنا ماشي طلبة' }
 ---
 
 فالباسكية الموحدة (*euskara batua*) كاينين سبعة ديال الضمائر الشخصية:

@@ -68,6 +68,14 @@ exercises:
     es: ¡Toma!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Munches gracies, taba perbono
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quince euros con venti céntimos' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Pagaré n''efeutivu' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Equí tien el cambiu' }
+  - { eu: 'Zuri! Agur!', es: '¡A ti! ¡Adiós!' }
+  - { eu: 'Hurrengora arte!', es: '¡Hasta la próxima!' }
 ---
 
 El zarru de la comida tien el so pequeñu guión: pidir la cuenta, pagar y despidise.

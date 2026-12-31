@@ -94,6 +94,16 @@ exercises:
     es: Merci beaucoup !
   - eu: Zuri!
     es: À vous ! (réponse à merci)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Donnez-moi un kilo de pommes, s''il vous plaît' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Vous me mettez un kilo de pommes ?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Je vais prendre un kilo de pommes' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Comment le voulez-vous ?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Combien en voulez-vous ?' }
+  - { eu: 'Pentsatu duzu?', es: 'Vous avez choisi ?' }
+  - { eu: 'Zenbat da dena?', es: 'Ça fait combien en tout ?' }
 ---
 
 Cette leçon enseigne les phrases qui se répètent sans cesse dans un magasin. Avec quatre ou cinq formules, vous pouvez vous sortir de presque toutes les situations.

@@ -65,6 +65,16 @@ exercises:
     es: Живея в Доностия
   - eu: Madrilen bizi naiz
     es: Живея в Мадрид
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'От Доностия съм' }
+  - { eu: 'Donostian bizi naiz', es: 'Живея в Доностия' }
+  - { eu: 'Iruñekoa naiz', es: 'От Памплона съм' }
+  - { eu: 'Iruñean bizi naiz', es: 'Живея в Памплона' }
+  - { eu: 'Norekin bizi zara?', es: 'С кого живееш?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Живея сам/сама' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Живея с родителите си' }
 ---
 
 Този урок обхваща два въпроса, които често се бъркат: **откъде си** (произход) и **къде живееш** (сегашно местоживеене). На баски те се образуват с различни наставки.

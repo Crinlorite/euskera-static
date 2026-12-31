@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = enriba; "azpian" é o contrario, debaixo. A posición vai detrás da referencia: "mahaiaren gainean" (enriba da mesa).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" significan, respectivamente:'

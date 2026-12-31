@@ -68,6 +68,14 @@ exercises:
     es: 给你！
   - eu: Eskerrik asko, oso goxo zegoen
     es: 非常感谢，非常好吃
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: '十五欧元二十欧分' }
+  - { eu: 'Eskudirutan ordainduko dut', es: '我付现金' }
+  - { eu: 'Hemen daukazu kanbioa', es: '这是找您的零钱' }
+  - { eu: 'Zuri! Agur!', es: '也谢谢你！再见！' }
+  - { eu: 'Hurrengora arte!', es: '下次见！' }
 ---
 
 用餐的结尾有一套小小的流程：要账单、付款和告别。

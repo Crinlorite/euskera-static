@@ -94,6 +94,16 @@ exercises:
     es: Muitas gracias!
   - eu: Zuri!
     es: A tu! (respuesta a as gracias)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Da-me un kilo de mazanas, por favor' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Me metes un kilo de mazanas?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Me''n levo un kilo de mazanas' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Cómo lo quiers?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Cuánto quiers?' }
+  - { eu: 'Pentsatu duzu?', es: 'L''has pensau?' }
+  - { eu: 'Zenbat da dena?', es: 'Cuánto ye tot?' }
 ---
 
 Ista lección amostra as frases que se repiten una y unatra vegada en a botiga. Con cuatre u cinco formulas puez resolver cuasi cualsiquier situación.

@@ -85,6 +85,11 @@ exercises:
     es: Ba ci kanam
   - eu: Eskerrik asko
     es: Jërejëf bu bare
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Nanga yendoo = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" maanaam mooy "baax", te feeñ na ci ay nuyu yu bare: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 Ci euskera, nuyu yi soppeeku nañu ci jamonoy bés bi. Kàddu bi gën a yaatu te gën a bari mooy **Kaixo**. Dees na ko wax ci bépp waxtu ak daanaka ñépp — ni "Nanga def" ci wolof. **Hepa** walla **Aupa** ay kàddu yu gën a ñàkkar lañu, rawatina ci ndaw yi ak xarit yi.

@@ -45,6 +45,7 @@ exercises:
   prompt: 我的村里没有医院 = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '“没有” = “ez dago” + 带“-rik”的名词：“ospitalerik”。而要说“有一个”时，则用“bat”：“ospitale bat dago”（有一家医院）。'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: 如果有人想知道面包店在哪里，他会问什么问题？

@@ -65,6 +65,16 @@ exercises:
     es: ドノスティアに住んでいます
   - eu: Madrilen bizi naiz
     es: マドリードに住んでいます
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'ドノスティア出身です' }
+  - { eu: 'Donostian bizi naiz', es: 'ドノスティアに住んでいます' }
+  - { eu: 'Iruñekoa naiz', es: 'パンプローナ出身です' }
+  - { eu: 'Iruñean bizi naiz', es: 'パンプローナに住んでいます' }
+  - { eu: 'Norekin bizi zara?', es: '誰と住んでいますか？' }
+  - { eu: 'Bakarrik bizi naiz', es: '一人で住んでいます' }
+  - { eu: 'Gurasoekin bizi naiz', es: '両親と住んでいます' }
 ---
 
 このレッスンでは、よく混同される2つの質問、**どこの出身か**（出身）と**どこに住んでいるか**（現在の居住地）について学びます。バスク語では、これらは異なる接尾辞を使って表現されます。

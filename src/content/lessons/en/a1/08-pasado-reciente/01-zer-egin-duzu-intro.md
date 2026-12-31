@@ -73,6 +73,17 @@ exercises:
     es: I have had breakfast
   - eu: esnatu naiz
     es: I have woken up
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'I go' }
+  - { eu: 'Joan naiz', es: 'I have gone' }
+  - { eu: 'Jaten dut', es: 'I eat' }
+  - { eu: 'Jan dut', es: 'I have eaten' }
+  - { eu: 'Etortzen naiz', es: 'I come' }
+  - { eu: 'Etorri naiz', es: 'I have come' }
+  - { eu: 'Ikusten dut', es: 'I see' }
+  - { eu: 'Ikusi dut', es: 'I have seen' }
 ---
 
 In Basque, to talk about what you've done recently — especially today — the **orainaldi burutua** (literally "perfect present") is used, which is equivalent to *I have eaten / I have gone*. This is what's known as the **recent past**.

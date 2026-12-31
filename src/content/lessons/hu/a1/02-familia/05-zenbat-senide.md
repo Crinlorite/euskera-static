@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. Az első négy szám: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: nincs fiútestvérem (tagadás -rik végződéssel)
   - eu: Zenbat urte dituzu?
     es: Hány éves vagy?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Van egy fiútestvérem' }
+  - { eu: 'Bi anaia ditut', es: 'Két fiútestvérem van' }
+  - { eu: 'Ez dut anaiarik', es: 'Nincs fiútestvérem' }
+  - { eu: 'Hiru seme ditut', es: 'Három fiam van' }
+  - { eu: 'Familia handi bat dut', es: 'Nagy családom van' }
+  - { eu: 'Zure familia handia da?', es: 'Nagy a családod?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'Harmincéves vagyok' }
 ---
 
 Ha arról beszélünk, hány tagú egy család, ezt használjuk:

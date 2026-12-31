@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "...을/를 더 좋아해요" }
     - { eu: "Ez dut nahi", es: "원하지 않아요" }
     - { eu: "Ez zait gustatzen", es: "좋아하지 않아요" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: '먼저, 샐러드' }
+  - { eu: 'Bigarrenerako, legatza', es: '메인 요리로는 메를루사' }
+  - { eu: 'Postrerako, izozkia', es: '후식으로는 아이스크림' }
+  - { eu: 'Edateko, ardo zuria', es: '음료는 화이트 와인으로요' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: '저는 메를루사, 당신은요?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: '저는 메를루사, 그/그녀는 고기' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: '저는 고기보다 생선을 더 좋아해요' }
 ---
 
 이번 과에서는 식탁에서 주문할 때 쓰는 표현들을 배웁니다. *lehen/bigarren/postrea* 순서로 주문하는 법, '저에게는'이라고 말하는 법, 그리고 선호를 표현하는 법을 다룹니다.

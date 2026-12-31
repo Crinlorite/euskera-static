@@ -94,6 +94,16 @@ exercises:
     es: Много благодаря!
   - eu: Zuri!
     es: И аз на теб! (отговор на благодарността)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Дайте ми един килограм ябълки, моля' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Ще ми сложите ли един килограм ябълки?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Ще взема един килограм ябълки' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Какъв го искате?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Колко искате?' }
+  - { eu: 'Pentsatu duzu?', es: 'Избрахте ли?' }
+  - { eu: 'Zenbat da dena?', es: 'Колко е всичко?' }
 ---
 
 Този урок учи изразите, които се повтарят отново и отново в магазина. С четири-пет формули можеш да се справиш почти с всяка ситуация.

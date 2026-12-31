@@ -32,6 +32,7 @@ exercises:
   - grand-père
   - beau-père
   answer: 0
+  explanation: '"Lehengusu" = "cousin" ; "lehengusina", c''est "cousine". "Beau-père" se dit "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: beau-frère
   - eu: koinata
     es: belle-sœur
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Mon oncle vit à Bilbao. (Le mot se termine par "-ba", comme "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = oncle ; "izeba", c''est "tante".'
 ---
 
 Au-delà des parents, frères, sœurs et enfants, la famille s'étend aux oncles, cousins, neveux et à la belle-famille. Voici le vocabulaire le plus courant.

@@ -73,6 +73,15 @@ exercises:
     es: diners
   - eu: kanbioa
     es: cambeo (torna)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'A botella vale 4 euros' }
+  - { eu: 'Hau garestia da!', es: 'Isto ye caro!' }
+  - { eu: 'Merkeak ere ez!', es: 'Tampoco no son baratos!' }
+  - { eu: 'Zenbat da dena?', es: 'Cuánto ye tot?' }
+  - { eu: 'Tori!', es: 'Toma!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí tien o cambeo' }
 ---
 
 Pa fer a compra cal saber preguntar o precio y entender a respuesta. En basco bi ha dos preguntas basicas, seguntes si miras un producto en o mostrador u ya quiers pagar.

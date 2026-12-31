@@ -41,6 +41,15 @@ exercises:
     es: 이름이 뭐예요?
   - eu: Nire izena Egoitz da
     es: 제 이름은 Egoitz입니다
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: '이름이 뭐예요?' }
+  - { eu: 'Zein da bere izena?', es: '그/그녀의 이름이 뭐예요?' }
+  - { eu: 'Nire izena Egoitz da', es: '제 이름은 Egoitz입니다' }
+  - { eu: 'Zure izena Egoitz da?', es: '당신의 이름은 Egoitz입니까?' }
+  - { eu: 'Bere izena Egoitz da', es: '그/그녀의 이름은 Egoitz입니다' }
+  - { eu: 'Egoitz naiz', es: '저는 Egoitz입니다' }
 ---
 
 이름을 묻는 두 가지 올바른 방법이 있습니다:

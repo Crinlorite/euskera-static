@@ -43,6 +43,7 @@ exercises:
   prompt: Voi ta Pamplona en tren = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (en tren): o medio de transporte leva "-z", y "-ez" dezaga de consonant. "Iruñera" ye o destín (ta Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" significa…'

@@ -30,6 +30,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Negación: Aquí no hay panadería = Hemen ez dago okindegi___.'
     answers: [rik]
+    explanation: 'Con "ez dago" (no hay), el sustantivo lleva "-rik" tras vocal: "okindegi" + rik = "okindegirik". Tras consonante es "-ik".'
   - id: ex-bd-mc3
     type: multiple-choice
     prompt: 'Diferencia clave entre "dago" y "badago":'

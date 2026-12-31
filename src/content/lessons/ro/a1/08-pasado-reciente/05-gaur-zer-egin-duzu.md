@@ -72,6 +72,16 @@ exercises:
     es: Am stat liniștit/ă
   - eu: Asko ikasi dut
     es: Am învățat mult
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'În fiecare zi mă trezesc la șapte' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'De obicei beau cafea' }
+  - { eu: 'Gaur tea hartu dut', es: 'Azi am băut ceai' }
+  - { eu: 'Etxetik atera naiz', es: 'Am ieșit din casă' }
+  - { eu: 'Tostadak jan ditut', es: 'Am mâncat pâine prăjită' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Am vorbit cu prietenii' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Am tras un pui de somn' }
 ---
 
 Această lecție adună tot materialul unității: trecutul recent cu cele două auxiliare, marcatorii temporali, părțile zilei și verbele de zi cu zi. Scopul este să poți povesti întreaga ta zi.

@@ -43,6 +43,7 @@ exercises:
   prompt: Jadę do Pampeluny pociągiem = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '„Tren” + ez = „trenez” (pociągiem): środek transportu dostaje „-z”, a po spółgłosce „-ez”. „Iruñera” to cel podróży (do Pampeluny).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: „Bilbora hegazkinez doaz” oznacza…

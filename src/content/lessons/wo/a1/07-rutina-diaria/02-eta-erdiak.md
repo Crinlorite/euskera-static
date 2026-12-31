@@ -81,6 +81,17 @@ exercises:
     es: Juróom-ñetti waxtu des fukk la
   - eu: Sei eta erdiak dira
     es: Juróom-benni waxtu ak digg la
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 Ci minit yi ci euskera, am na ñetti tabax yu ëpp ci lépp: **eta erdiak** (ak digg), **eta laurden** (ak ñeenteel) ak **gutxi** (des). Mbóot mi mooy xam fan la bu nekk di toog.

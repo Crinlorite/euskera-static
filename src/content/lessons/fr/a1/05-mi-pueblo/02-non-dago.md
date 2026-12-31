@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = « où ». Avec "dago", tu demandes où se trouve une seule chose ; s''il y en a plusieurs, on utilise "daude" : "Non daude?" (« où sont-ils ? »).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" signifie...'
@@ -89,6 +90,16 @@ exercises:
     es: il/elle est
   - eu: daude
     es: ils/elles sont
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'La pharmacie est dans la rue' }
+  - { eu: 'Liburuak mahaian daude', es: 'Les livres sont sur la table' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'L''élève est dans la salle de classe' }
+  - { eu: 'Aita tabernan dago', es: 'Papa est au bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Je suis à l''euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao est en Biscaye' }
+  - { eu: 'Non nago?', es: 'Où suis-je ?' }
 ---
 
 Vous connaissez déjà le suffixe **`-(e)n`** de la leçon « Où habites-tu ? » (*Bilbon bizi naiz*). Ici, nous l'appliquons au quartier : où se trouve chaque chose.

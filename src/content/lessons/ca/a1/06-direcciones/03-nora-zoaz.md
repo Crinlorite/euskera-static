@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (al parc, quan hi vas): la destinació porta "-ra" (cas NORA). No ho confonguis amb "parkean", que és "al parc" quan ja hi ets.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Què vol dir "Zertara zoaz tabernara?"

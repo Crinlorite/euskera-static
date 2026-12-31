@@ -79,6 +79,14 @@ exercises:
     es: どなた様のお名前ですか？
   - eu: Bihar gauerako
     es: 明日の夜に
+- id: ex-jat1-mp
+  type: match-pairs
+  pairs:
+  - { eu: '"Kutixi" jatetxea al da?', es: 'Bai, hala da' }
+  - { eu: 'Zer nahi duzu?', es: 'Erreserba bat egin nahi dut, bihar gauerako' }
+  - { eu: 'Zenbat lagunentzat?', es: 'Lau lagun izango gara' }
+  - { eu: 'Zer ordutan afaldu nahi duzue?', es: 'Bederatziak aldera' }
+  - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
 レストランに行くときの最初のステップは、入店して挨拶し、テーブルを頼むか予約を確認することです。ここでは基本的な表現を紹介します。

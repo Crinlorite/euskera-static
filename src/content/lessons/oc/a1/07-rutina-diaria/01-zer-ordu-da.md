@@ -78,6 +78,17 @@ exercises:
     es: Son es dotze
   - eu: ordu
     es: ora
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 En basc era ora se bastís damb eth vèrb **izan** (èster) e, exceptat en cas de "la ua", era ora va tostemp **en plurau**. Literaument: *"son es cincs"*, *"son es ueits"*. Sòne estranh ath començament, mès eth patron ei plan regular.

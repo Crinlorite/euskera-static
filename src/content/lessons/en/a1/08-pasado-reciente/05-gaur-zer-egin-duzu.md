@@ -72,6 +72,16 @@ exercises:
     es: I've had a quiet day
   - eu: Asko ikasi dut
     es: I learned a lot
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Every day I wake up at seven' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'I normally have coffee' }
+  - { eu: 'Gaur tea hartu dut', es: 'Today I had tea' }
+  - { eu: 'Etxetik atera naiz', es: 'I left home' }
+  - { eu: 'Tostadak jan ditut', es: 'I had toast' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'I talked with friends' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'I took a nap' }
 ---
 
 This lesson brings together all the material from the unit: the recent past with both auxiliaries, time markers, parts of the day, and everyday verbs. The goal is for you to be able to recount your entire day.

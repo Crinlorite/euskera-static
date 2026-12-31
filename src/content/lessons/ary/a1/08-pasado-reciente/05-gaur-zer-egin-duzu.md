@@ -72,6 +72,16 @@ exercises:
     es: كنت مرتاح/مرتاحة
   - eu: Asko ikasi dut
     es: تعلمت بزاف
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'كل نهار كنفيق مع السبعة' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'عادة كنشرب القهوة' }
+  - { eu: 'Gaur tea hartu dut', es: 'اليوم شربت أتاي' }
+  - { eu: 'Etxetik atera naiz', es: 'خرجت من الدار' }
+  - { eu: 'Tostadak jan ditut', es: 'كليت الخبز المحمص' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'هضرت مع صحابي' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'نعست شوية فالقايلة' }
 ---
 
 هاد الدرس كيجمع كلشي ديال الوحدة: الماضي القريب بجوج ديال الأفعال المساعدة، كلمات الوقت، أوقات النهار والأفعال اليومية. الهدف هو تقدر تعاود نهارك كامل.

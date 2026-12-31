@@ -73,6 +73,15 @@ exercises:
     es: pieniądze
   - eu: kanbioa
     es: reszta
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Butelka kosztuje 4 euro' }
+  - { eu: 'Hau garestia da!', es: 'To jest drogie!' }
+  - { eu: 'Merkeak ere ez!', es: 'Tanie też nie są!' }
+  - { eu: 'Zenbat da dena?', es: 'Ile za wszystko?' }
+  - { eu: 'Tori!', es: 'Proszę!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Tutaj ma pan/pani resztę' }
 ---
 
 Robiąc zakupy, trzeba umieć zapytać o cenę i zrozumieć odpowiedź. W języku baskijskim istnieją dwa podstawowe pytania, w zależności od tego, czy oglądasz produkt na ladzie, czy chcesz już zapłacić.

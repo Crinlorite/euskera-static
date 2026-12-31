@@ -46,6 +46,14 @@ exercises:
       - { eu: 'Ez daukat kanbiorik', es: No tengo cambio }
       - { eu: 'Tori!', es: '¡Toma!' }
       - { eu: 'Eskerrik asko, oso goxo zegoen', es: 'Muchas gracias, estaba muy bueno' }
+  - id: ex-kont-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quince euros con veinte céntimos' }
+    - { eu: 'Eskudirutan ordainduko dut', es: 'Pagaré en efectivo' }
+    - { eu: 'Hemen daukazu kanbioa', es: 'Aquí tiene el cambio' }
+    - { eu: 'Zuri! Agur!', es: '¡A ti! ¡Adiós!' }
+    - { eu: 'Hurrengora arte!', es: '¡Hasta la próxima!' }
 ---
 
 El cierre de la comida tiene su pequeño guion: pedir la cuenta, pagar y despedirse.

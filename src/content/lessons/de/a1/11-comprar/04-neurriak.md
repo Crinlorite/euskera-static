@@ -80,6 +80,17 @@ exercises:
     es: ein bisschen
   - eu: nahikoa
     es: genug
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'ein Kilo Äpfel' }
+  - { eu: 'bi kilo tomate', es: 'zwei Kilo Tomaten' }
+  - { eu: 'kilo erdi piper', es: 'ein halbes Kilo Paprika' }
+  - { eu: 'litro bat ur', es: 'ein Liter Wasser' }
+  - { eu: 'litro erdi esne', es: 'ein halber Liter Milch' }
+  - { eu: 'pakete bat makarroi', es: 'eine Packung Makkaroni' }
+  - { eu: 'botila bat ardo', es: 'eine Flasche Wein' }
+  - { eu: 'lata bat tomate', es: 'eine Dose Tomaten' }
 ---
 
 Konkrete Mengen bestellen zu können, macht den Unterschied zwischen "einem Apfel" und "einem Kilo Äpfel". Das Muster im Baskischen ist sehr regelmäßig und immer dasselbe.

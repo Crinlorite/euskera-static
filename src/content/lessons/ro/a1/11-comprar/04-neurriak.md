@@ -80,6 +80,17 @@ exercises:
     es: un pic
   - eu: nahikoa
     es: suficient
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un kilogram de mere' }
+  - { eu: 'bi kilo tomate', es: 'două kilograme de roșii' }
+  - { eu: 'kilo erdi piper', es: 'jumătate de kilogram de ardei' }
+  - { eu: 'litro bat ur', es: 'un litru de apă' }
+  - { eu: 'litro erdi esne', es: 'jumătate de litru de lapte' }
+  - { eu: 'pakete bat makarroi', es: 'un pachet de macaroane' }
+  - { eu: 'botila bat ardo', es: 'o sticlă de vin' }
+  - { eu: 'lata bat tomate', es: 'o conservă de roșii' }
 ---
 
 A ști să ceri cantități concrete este diferența dintre "un măr" și "un kilogram de mere". Tiparul în bască este foarte regulat și mereu același.

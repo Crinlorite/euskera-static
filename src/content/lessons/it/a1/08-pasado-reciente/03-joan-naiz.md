@@ -91,6 +91,15 @@ exercises:
     es: mi sono ammalato/a
   - eu: egon naiz
     es: sono stato/a
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Sono andato/a' }
+  - { eu: 'Joan zara', es: 'Sei andato/a' }
+  - { eu: 'Joan da', es: 'È andato/a' }
+  - { eu: 'Joan gara', es: 'Siamo andati/e' }
+  - { eu: 'Joan zarete', es: 'Siete andati/e' }
+  - { eu: 'Joan dira', es: 'Sono andati/e' }
 ---
 
 I **verbi intransitivi** sono quelli che **non hanno un complemento oggetto**: nessuno *va qualcosa* — semplicemente ci si *sveglia*, si *va*, si *viene*. In basco, questi verbi usano l'ausiliare **izan** (naiz, zara, da…). Nel passato prossimo la formula è:

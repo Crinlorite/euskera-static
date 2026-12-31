@@ -85,6 +85,11 @@ exercises:
     es: Viszlát később
   - eu: Eskerrik asko
     es: Köszönöm szépen
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Jó napot (délután) = Arratsalde ___.'
+  answers: ['on']
+  explanation: 'Az "On" jelentése "jó", és sok köszönésben előfordul: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 Baszkul a köszönés a napszaktól függően változik. Az univerzális és leggyakoribb formula a **Kaixo**, amelyet a nap bármely szakában szinte bárkinek mondhatsz — hasonlít a magyar "szia" köszönéshez, csak annál tágabb körben (idegenekkel is) használható. A **Hepa** és az **Aupa** még közvetlenebb változatok, főleg fiatalok és barátok között.

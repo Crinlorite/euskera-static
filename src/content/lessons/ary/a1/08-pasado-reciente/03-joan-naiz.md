@@ -91,6 +91,15 @@ exercises:
     es: مرضت
   - eu: egon naiz
     es: كنت
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'مشيت' }
+  - { eu: 'Joan zara', es: 'مشيتي' }
+  - { eu: 'Joan da', es: 'مشى' }
+  - { eu: 'Joan gara', es: 'مشينا' }
+  - { eu: 'Joan zarete', es: 'مشيتو' }
+  - { eu: 'Joan dira', es: 'مشاو' }
 ---
 
 **الأفعال اللازمة** هوما اللي **ما عندهومش مفعول به**: حتى واحد ما *كيمشي شي حاجة* — الواحد غير *كيفيق*، *كيمشي*، *كيجي*. فالباسكية، هاد الأفعال كتستعمل المساعد **izan** (naiz، zara، da…). فالماضي القريب القاعدة هي:

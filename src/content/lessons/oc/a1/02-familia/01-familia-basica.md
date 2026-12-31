@@ -51,6 +51,11 @@ exercises:
     es: pairs (es)
   - eu: anai-arrebak
     es: frairs e sòrs
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz ei un òme e ditz: "Era mia fraia ei Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Era fraia d''un òme ei "arreba"; era d''ua hemna, "ahizpa".'
 ---
 
 Eth basc a ua particularitat fòrça interessanta en vocabulari familiar: **era paraula entà "sòr" depen de s'ei sòr d'un òme o d'ua hemna**.

@@ -94,6 +94,16 @@ exercises:
     es: 정말 감사합니다!
   - eu: Zuri!
     es: 천만에요! (감사에 대한 답)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: '사과 1킬로 주세요' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: '사과 1킬로 주시겠어요?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: '사과 1킬로 가져갈게요' }
+  - { eu: 'Nolakoa nahi duzu?', es: '어떤 걸로 드릴까요?' }
+  - { eu: 'Zenbat nahi duzu?', es: '얼마나 원하세요?' }
+  - { eu: 'Pentsatu duzu?', es: '생각해 보셨어요?' }
+  - { eu: 'Zenbat da dena?', es: '전부 얼마예요?' }
 ---
 
 이 단원에서는 가게에서 계속 반복해서 사용되는 표현들을 배웁니다. 4~5가지 표현만으로 거의 모든 상황을 해결할 수 있습니다.

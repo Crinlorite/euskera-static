@@ -80,6 +80,14 @@ exercises:
     es: Viu sol/a
   - eu: Lagunekin bizi da
     es: Viu amb els amics
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Un cop saps presentar algú (*Hau X da*), el següent pas natural és **explicar què fa aquesta persona**: on viu, on treballa, quants anys té, com és el seu dia a dia. Tota la conjugació va en **tercera persona**, així que aquí ho practiquem.

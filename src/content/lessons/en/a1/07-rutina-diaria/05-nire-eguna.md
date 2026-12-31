@@ -82,6 +82,14 @@ exercises:
     es: home
   - eu: ohera
     es: to bed
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'What time do you get up?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'What time do you have breakfast?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'What time do you have lunch?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'What time do you leave home?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'What time do you have dinner?' }
 ---
 
 This lesson brings together everything from the unit: time, times of the day, routine verbs, and frequency. The goal is for you to be able to describe your entire day in Basque from start to finish.

@@ -41,6 +41,15 @@ exercises:
     es: ما اسمك؟
   - eu: Nire izena Egoitz da
     es: اسمي Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'ما اسمك؟' }
+  - { eu: 'Zein da bere izena?', es: 'ما اسمه/اسمها؟' }
+  - { eu: 'Nire izena Egoitz da', es: 'اسمي Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'هل اسمك Egoitz؟' }
+  - { eu: 'Bere izena Egoitz da', es: 'اسمه/اسمها Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'أنا Egoitz' }
 ---
 
 هناك طريقتان صحيحتان على حد سواء للسؤال عن الاسم:

@@ -80,6 +80,14 @@ exercises:
     es: Er/sie wohnt allein
   - eu: Lagunekin bizi da
     es: Er/sie wohnt mit seinen/ihren Freunden
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Sobald du jemanden vorstellen kannst (*Hau X da*), ist der nächste natürliche Schritt, **zu erzählen, was diese Person macht**: wo sie wohnt, wo sie arbeitet, wie alt sie ist, wie ihr Alltag aussieht. Die gesamte Konjugation steht in der **dritten Person**, also üben wir genau das hier.

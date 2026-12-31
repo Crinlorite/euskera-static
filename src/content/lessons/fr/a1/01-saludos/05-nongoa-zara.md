@@ -65,6 +65,16 @@ exercises:
     es: J'habite à Donostia
   - eu: Madrilen bizi naiz
     es: J'habite à Madrid
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Je suis de Donostia' }
+  - { eu: 'Donostian bizi naiz', es: 'J''habite à Donostia' }
+  - { eu: 'Iruñekoa naiz', es: 'Je suis de Pampelune' }
+  - { eu: 'Iruñean bizi naiz', es: 'J''habite à Pampelune' }
+  - { eu: 'Norekin bizi zara?', es: 'Avec qui habites-tu ?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'J''habite seul(e)' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'J''habite avec mes parents' }
 ---
 
 Cette leçon aborde deux questions que l'on confond souvent : **d'où viens-tu** (origine) et **où habites-tu** (résidence actuelle). En basque, elles se construisent avec des suffixes différents.

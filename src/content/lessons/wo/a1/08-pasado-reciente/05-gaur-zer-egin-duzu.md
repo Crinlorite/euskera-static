@@ -72,6 +72,16 @@ exercises:
     es: Dal naa
   - eu: Asko ikasi dut
     es: Jàng naa lu bare
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Bés bu ne damay yewwu ci juróom-ñaari waxtu' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Damay faral di naan kafe' }
+  - { eu: 'Gaur tea hartu dut', es: 'Téy naan naa àttaaya' }
+  - { eu: 'Etxetik atera naiz', es: 'Génn naa kër gi' }
+  - { eu: 'Tostadak jan ditut', es: 'Lekk naa mburu mu ñu lakk' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Wax naa ak ay xarit' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Nelaw naa tuuti ci njolloor' }
 ---
 
 Njàng bii dafay dajale lépp ci unite bi: pase bu jege (passé récent) ak ñaari jëf yu taxaw (auxiliaire), marku yu waxtu, jamonoy bés bi ak jëf yu bés bi. Li ñuy wut mooy nga mën nettali sa bés bu mat.

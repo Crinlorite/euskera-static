@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "meu/miña", o posesivo de "ni" (eu), e vai diante do substantivo: "nire ama". Non o confundas con "zure" (teu/túa) nin con "bere" (seu/súa).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Como se di "a nosa casa" en éuscaro?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" é o posesivo de "nós".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'a miña nai' }
+  - { eu: 'Zure aita', es: 'o teu pai' }
+  - { eu: 'Bere arreba', es: 'a súa irmá (del)' }
+  - { eu: 'Gure etxea', es: 'a nosa casa' }
+  - { eu: 'Zuen lagunak', es: 'os vosos amigos' }
+  - { eu: 'Beren autoa', es: 'o seu coche (deles/delas)' }
+  - { eu: 'Nire aita Mattin da', es: 'O meu pai é Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'De onde é a túa nai?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'A súa irmá é de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Os nosos avós viven en Bilbao' }
 ---
 
 Os posesivos en éuscaro colócanse **antes do substantivo**, igual que en galego. Non cambian de forma segundo o xénero do obxecto posuído (non hai "meu/miña", só *nire*).

@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "في اللغة الباسكية، يأتي النفي بالترتيب التالي: الفاعل + ez + الفعل + الصفة/الخبر."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'أنا طالب' }
+  - { eu: 'Zu irakaslea zara', es: 'أنت أستاذ/ة' }
+  - { eu: 'Hura medikua da', es: 'هو طبيب / هي طبيبة' }
+  - { eu: 'Gu lagunak gara', es: 'نحن أصدقاء' }
+  - { eu: 'Zuek anaiak zarete', es: 'أنتم إخوة' }
+  - { eu: 'Haiek umeak dira', es: 'هم أطفال' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'أنا لست Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'هذا ليس شارعي' }
+  - { eu: 'Gu ez gara ikasleak', es: 'نحن لسنا طلابًا' }
 ---
 
 في اللغة الباسكية القياسية (*euskara batua*)، هناك سبعة ضمائر شخصية:

@@ -32,6 +32,7 @@ exercises:
   - 祖父
   - 岳父/公公
   answer: 0
+  explanation: '"Lehengusu" = 堂/表兄弟；"lehengusina" 是堂/表姐妹。“岳父/公公”是 "aitaginarreba"。'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: 内兄/弟，夫兄/弟，姐/妹夫
   - eu: koinata
     es: 夫姐/夫妹，妻姐/妻妹，嫂/弟媳
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = 我的叔叔住在毕尔巴鄂。（这个词以 "-ba" 结尾，和 "izeba" 一样。）'
+  answers: ['osaba']
+  explanation: '"Osaba" = 叔叔/伯伯/舅舅；"izeba" 则是“阿姨/姑姑”。'
 ---
 
 除了父母、兄弟姐妹和子女，家庭成员还包括叔伯、堂表亲、侄甥和姻亲。以下是一些最常用的词汇。

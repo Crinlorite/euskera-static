@@ -73,6 +73,15 @@ exercises:
     es: denaro
   - eu: kanbioa
     es: resto
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'La bottiglia vale 4 euro' }
+  - { eu: 'Hau garestia da!', es: 'Questo è caro!' }
+  - { eu: 'Merkeak ere ez!', es: 'Non sono neanche economici!' }
+  - { eu: 'Zenbat da dena?', es: 'Quant''è in tutto?' }
+  - { eu: 'Tori!', es: 'Tieni!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Ecco il resto' }
 ---
 
 Per fare la spesa bisogna saper chiedere il prezzo e capire la risposta. In basco ci sono due domande fondamentali, a seconda che tu stia guardando un prodotto sul bancone o che tu voglia già pagare.

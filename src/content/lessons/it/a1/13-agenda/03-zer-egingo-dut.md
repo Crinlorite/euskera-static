@@ -74,6 +74,17 @@ exercises:
     es: sarà
   - eu: ekarriko dut
     es: lo porterò
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Andrò a Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Verrà domani' }
+  - { eu: 'Pizza jango dugu', es: 'Mangeremo la pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Ordinerò un caffè' }
+  - { eu: 'Filma ikusiko dut', es: 'Vedrò il film' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Non vedrò il film' }
+  - { eu: 'Joango al gara mendira?', es: 'Andremo in montagna?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Sabato lavorerò' }
 ---
 
 Il **futuro** in basco è molto regolare: si aggiunge una particella al verbo nella sua forma base e si mantiene l'ausiliare coniugato al presente. Con questa lezione sbloccherai quasi qualsiasi "farò, andrò, vedrò...".

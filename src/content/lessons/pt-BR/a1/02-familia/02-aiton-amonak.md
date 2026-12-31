@@ -33,6 +33,15 @@ exercises:
   - o sogro
   answer: 1
   explanation: '"Biloba" é neto/neta. Não tem marcação de gênero.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'irmãos e irmãs' }
+  - { eu: 'aitona-amonak', es: 'avós' }
+  - { eu: 'seme-alabak', es: 'filhos e filhas' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Meu avô é Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'A avó é muito amável' }
+  - { eu: 'Bi biloba ditu', es: 'Tem dois netos' }
 ---
 
 Os avós em basco são **aitona** (avô) e **amona** (avó). No plural, prefere-se a forma combinada **aitona-amonak**, que significa "avós" (os dois juntos). Você também verá *aiton-amonak*, a forma tradicional; o dicionário da Euskaltzaindia dá *aitona-amonak*.

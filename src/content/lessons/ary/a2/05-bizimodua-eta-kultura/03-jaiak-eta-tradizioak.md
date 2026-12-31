@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "الأسبوع الكبير ديال بلباو" }
     - { eu: "Aratusteak", es: "الكرنفال" }
     - { eu: "Santa Agata", es: "غناء فالديور" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'ماشي غير فدونوستيا، حتى فبلباو = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = "ماشي غير X، حتى Y": *baita* كتجي قبل من الحاجة اللي كنزيدو، و*ere* كتجي من بعدها.'
 ---
 
 هاد الدرس كيعطيك الأدوات باش تهضر على **الأعياد والعادات** وباش **تقارن بين الأزمنة والبلايص** ("قبل... دابا"، "سواء فـ X ولا فـ Y"). هادي هي المفردات اللي ضرورية لأي هضرة ثقافية فمستوى A2.

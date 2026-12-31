@@ -80,6 +80,17 @@ exercises:
     es: شوية
   - eu: nahikoa
     es: كافي
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'كيلو ديال التفاح' }
+  - { eu: 'bi kilo tomate', es: 'جوج كيلو ديال الطماطم' }
+  - { eu: 'kilo erdi piper', es: 'نص كيلو ديال الفلفل' }
+  - { eu: 'litro bat ur', es: 'لتر ديال الما' }
+  - { eu: 'litro erdi esne', es: 'نص لتر ديال الحليب' }
+  - { eu: 'pakete bat makarroi', es: 'باكية ديال المقرونة' }
+  - { eu: 'botila bat ardo', es: 'قرعة ديال الشراب' }
+  - { eu: 'lata bat tomate', es: 'علبة ديال الطماطم' }
 ---
 
 إلا عرفتي تطلب كميات محددة، غادي تفرق بين "تفاحة" و"كيلو ديال التفاح". القاعدة فالباسكية منظمة بزاف وديما هي هي.

@@ -73,6 +73,17 @@ exercises:
     es: закусих
   - eu: esnatu naiz
     es: събудих се
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'отивам' }
+  - { eu: 'Joan naiz', es: 'отидох' }
+  - { eu: 'Jaten dut', es: 'ям' }
+  - { eu: 'Jan dut', es: 'ядох' }
+  - { eu: 'Etortzen naiz', es: 'идвам' }
+  - { eu: 'Etorri naiz', es: 'дойдох' }
+  - { eu: 'Ikusten dut', es: 'виждам' }
+  - { eu: 'Ikusi dut', es: 'видях' }
 ---
 
 На баски, за да разкажеш какво си направил наскоро — особено днес — се използва **orainaldi burutua** (буквално "свършено сегашно"), което съответства на българското минало време (*ядох / отидох*, *ял съм / ходил съм*). Това е така нареченото **близко минало**.

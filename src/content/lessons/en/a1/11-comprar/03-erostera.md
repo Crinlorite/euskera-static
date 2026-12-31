@@ -94,6 +94,16 @@ exercises:
     es: Thank you very much!
   - eu: Zuri!
     es: Thank you! (lit. 'To you!', reply to 'thank you')
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Give me a kilo of apples, please' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Can you give me a kilo of apples?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'I''ll take a kilo of apples' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'What kind do you want?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'How much do you want?' }
+  - { eu: 'Pentsatu duzu?', es: 'Have you decided?' }
+  - { eu: 'Zenbat da dena?', es: 'How much is it all together?' }
 ---
 
 This lesson teaches the phrases that are repeated over and over again in a shop. With four or five formulas, you can handle almost any situation.

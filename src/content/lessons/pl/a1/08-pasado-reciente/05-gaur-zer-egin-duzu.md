@@ -72,6 +72,16 @@ exercises:
     es: Byłem/am spokojny/a
   - eu: Asko ikasi dut
     es: Dużo się nauczyłem/am
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Codziennie budzę się o siódmej' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Zazwyczaj piję kawę' }
+  - { eu: 'Gaur tea hartu dut', es: 'Dzisiaj wypiłem/wypiłam herbatę' }
+  - { eu: 'Etxetik atera naiz', es: 'Wyszedłem/Wyszłam z domu' }
+  - { eu: 'Tostadak jan ditut', es: 'Zjadłem/Zjadłam tosty' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Rozmawiałem/Rozmawiałam z przyjaciółmi' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Zdrzemnąłem/Zdrzemnęłam się po obiedzie' }
 ---
 
 Ta lekcja zbiera cały materiał z tego rozdziału: czas przeszły niedawny z dwoma czasownikami posiłkowymi, określenia czasu, pory dnia i czasowniki związane z codziennymi czynnościami. Celem jest, abyś potrafił/a opowiedzieć o całym swoim dniu.

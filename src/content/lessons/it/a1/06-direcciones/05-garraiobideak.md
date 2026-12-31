@@ -43,6 +43,7 @@ exercises:
   prompt: Vado a Pamplona in treno = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (in treno): il mezzo di trasporto prende "-z", e "-ez" dopo una consonante. "Iruñera" è la destinazione (a Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: '"Bilbora hegazkinez doaz" significa…'

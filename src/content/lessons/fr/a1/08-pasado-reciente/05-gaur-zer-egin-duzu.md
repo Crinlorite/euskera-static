@@ -72,6 +72,16 @@ exercises:
     es: J'ai été tranquille
   - eu: Asko ikasi dut
     es: J'ai beaucoup appris
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Chaque jour, je me réveille à sept heures' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Normalement, je prends un café' }
+  - { eu: 'Gaur tea hartu dut', es: 'Aujourd''hui, j''ai pris un thé' }
+  - { eu: 'Etxetik atera naiz', es: 'Je suis sorti(e) de la maison' }
+  - { eu: 'Tostadak jan ditut', es: 'J''ai mangé des tartines' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'J''ai parlé avec des amis' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'J''ai fait la sieste' }
 ---
 
 Cette leçon rassemble tout le contenu de l'unité : le passé récent avec les deux auxiliaires, les marqueurs temporels, les moments de la journée et les verbes du quotidien. L'objectif est que tu puisses raconter ta journée complète.

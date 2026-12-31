@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Ich mag lieber..." }
     - { eu: "Ez dut nahi", es: "Ich möchte nicht" }
     - { eu: "Ez zait gustatzen", es: "Ich mag das nicht" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Als Vorspeise Salat' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Als Hauptgang Seehecht' }
+  - { eu: 'Postrerako, izozkia', es: 'Als Nachtisch Eis' }
+  - { eu: 'Edateko, ardo zuria', es: 'Zum Trinken Weißwein' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Für mich Seehecht, und für dich?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Für mich Seehecht und für ihn/sie Fleisch' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Ich mag Fisch lieber als Fleisch' }
 ---
 
 In dieser Lektion lernst du die Redewendungen, um am Tisch zu bestellen: wie du deine Bestellung in lehen/bigarren/postrea gliederst, „für mich“ sagst und Vorlieben äußerst.

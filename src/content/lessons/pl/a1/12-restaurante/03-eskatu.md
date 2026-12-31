@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Wolę..." }
     - { eu: "Ez dut nahi", es: "Nie chcę" }
     - { eu: "Ez zait gustatzen", es: "Nie lubię" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Na początek sałatkę' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Na drugie morszczuka' }
+  - { eu: 'Postrerako, izozkia', es: 'Na deser lody' }
+  - { eu: 'Edateko, ardo zuria', es: 'Do picia białe wino' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Dla mnie morszczuk, a dla ciebie?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Dla mnie morszczuk, a dla niego/niej mięso' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Wolę rybę od mięsa' }
 ---
 
 W tej lekcji poznasz zwroty używane przy zamawianiu jedzenia: jak uporządkować zamówienie (*lehen/bigarren/postrea*), powiedzieć „dla mnie” i wyrazić swoje preferencje.

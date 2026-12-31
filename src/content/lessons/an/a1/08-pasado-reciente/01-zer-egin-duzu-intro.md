@@ -73,6 +73,17 @@ exercises:
     es: he almorzau
   - eu: esnatu naiz
     es: m'he dispertau
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'voi' }
+  - { eu: 'Joan naiz', es: 'he iu' }
+  - { eu: 'Jaten dut', es: 'mincho' }
+  - { eu: 'Jan dut', es: 'he minchau' }
+  - { eu: 'Etortzen naiz', es: 'viengo' }
+  - { eu: 'Etorri naiz', es: 'he veniu' }
+  - { eu: 'Ikusten dut', es: 'veigo' }
+  - { eu: 'Ikusi dut', es: 'he visto' }
 ---
 
 En o basco, pa contar lo que has feito fa poco —sobre tot hue— s'emplega o **orainaldi burutua** (literalment "present perfecto"), que equivale a o *he minchau / he iu* de l'aragonés. Ye lo que se conoixe como **pasau recient**.

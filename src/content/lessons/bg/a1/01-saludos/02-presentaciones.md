@@ -42,6 +42,16 @@ exercises:
     es: Добре, благодаря
   - eu: Ni ere ondo
     es: И аз съм добре
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Аз съм Одей' }
+  - { eu: 'Zu Hodei zara?', es: 'Ти Одей ли си?' }
+  - { eu: 'Hura Hodei da', es: 'Той е Одей' }
+  - { eu: 'Ni Maialen naiz', es: 'Аз съм Маялен' }
+  - { eu: 'Hura Maialen da', es: 'Тя е Маялен' }
+  - { eu: 'Zer moduz?', es: 'Как си?' }
+  - { eu: 'Ni ere ondo', es: 'И аз съм добре' }
 ---
 
 За да се представиш на баски, е достатъчна една много проста формула: **Ni** (аз) + името ти + **naiz** (съм).

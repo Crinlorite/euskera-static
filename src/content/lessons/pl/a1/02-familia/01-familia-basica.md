@@ -51,6 +51,11 @@ exercises:
     es: rodzice
   - eu: anai-arrebak
     es: bracia i siostry
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz jest mężczyzną i mówi: "Moją siostrą jest Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'Siostra mężczyzny to "arreba", a siostra kobiety to "ahizpa".'
 ---
 
 Język baskijski ma bardzo interesującą cechę w słownictwie dotyczącym rodziny: **słowo oznaczające "siostrę" zależy od tego, czy jest siostrą mężczyzny, czy kobiety**.

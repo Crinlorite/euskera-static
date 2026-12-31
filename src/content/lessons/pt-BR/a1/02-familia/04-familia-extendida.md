@@ -32,6 +32,7 @@ exercises:
   - avô
   - sogro
   answer: 0
+  explanation: '"Lehengusu" = "primo"; "lehengusina" é "prima". "Sogro" se diz "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cunhado
   - eu: koinata
     es: cunhada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Meu tio mora em Bilbao. (A palavra termina em "-ba", como "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = tio; "izeba" é "tia".'
 ---
 
 Além de pais, irmãos e filhos, a família se estende com tios, primos, sobrinhos e a família por afinidade. Aqui está o vocabulário mais usado.

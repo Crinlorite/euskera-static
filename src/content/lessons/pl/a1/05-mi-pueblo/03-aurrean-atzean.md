@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = na; "azpian" to przeciwieństwo, pod. Słowo określające położenie stoi po rzeczowniku, do którego się odnosi: "mahaiaren gainean" (na stole).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" oznaczają odpowiednio:'

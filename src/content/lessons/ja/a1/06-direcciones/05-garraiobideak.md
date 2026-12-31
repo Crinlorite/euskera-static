@@ -43,6 +43,7 @@ exercises:
   prompt: 私はパンプローナへ電車で行きます = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '「Tren」+ ez =「trenez」（電車で）：交通手段には「-z」が付き、子音の後では「-ez」になります。「Iruñera」は行き先（パンプローナへ）です。'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: 「Bilbora hegazkinez doaz」の意味は…

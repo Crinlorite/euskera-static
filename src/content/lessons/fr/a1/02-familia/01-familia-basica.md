@@ -51,6 +51,11 @@ exercises:
     es: parents (les)
   - eu: anai-arrebak
     es: frères et sœurs
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz est un homme et il dit : "Ma sœur, c''est Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'La sœur d''un homme se dit "arreba" ; celle d''une femme, "ahizpa".'
 ---
 
 Le basque a une particularité très intéressante dans le vocabulaire de la famille : **le mot pour « sœur » varie selon qu'il s'agit de la sœur d'un homme ou d'une femme**.

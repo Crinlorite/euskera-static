@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" هي صيغة الملكية من "ni" (أنا)، وتقابل ياء المتكلم في "أمي". لكنها كلمة مستقلة تأتي قبل الاسم: "nire ama". لا تخلط بينها وبين "zure" (ـكَ/ـكِ) أو "bere" (ـهُ/ـها).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: كيف تقول "بيتنا" في اللغة الباسكية؟
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" هي صفة الملكية لـ "نحن".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'أمي' }
+  - { eu: 'Zure aita', es: 'أبوك' }
+  - { eu: 'Bere arreba', es: 'أخته (له)' }
+  - { eu: 'Gure etxea', es: 'بيتنا' }
+  - { eu: 'Zuen lagunak', es: 'أصدقاؤكم' }
+  - { eu: 'Beren autoa', es: 'سيارتهم' }
+  - { eu: 'Nire aita Mattin da', es: 'أبي هو Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'من أين والدتك؟' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'أخته من Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'أجدادنا يعيشون في Bilbao' }
 ---
 
 تأتي صفات الملكية في اللغة الباسكية **قبل الاسم**، على عكس العربية التي تُلحق الضمير بآخر الاسم («بيتي»). لا يتغير شكلها حسب جنس الشيء المملوك (لا يوجد فرق بين "ملكي/ملكتي"، فقط *nire*).

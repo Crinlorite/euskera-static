@@ -79,6 +79,14 @@ exercises:
     es: 누구 이름으로 해드릴까요?
   - eu: Bihar gauerako
     es: 내일 저녁으로
+- id: ex-jat1-mp
+  type: match-pairs
+  pairs:
+  - { eu: '"Kutixi" jatetxea al da?', es: 'Bai, hala da' }
+  - { eu: 'Zer nahi duzu?', es: 'Erreserba bat egin nahi dut, bihar gauerako' }
+  - { eu: 'Zenbat lagunentzat?', es: 'Lau lagun izango gara' }
+  - { eu: 'Zer ordutan afaldu nahi duzue?', es: 'Bederatziak aldera' }
+  - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
 식당에 갈 때의 첫 단계: 들어가서 인사하고, 자리를 요청하거나 예약을 확인하는 것입니다. 기본적인 표현은 다음과 같습니다.

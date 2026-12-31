@@ -63,6 +63,7 @@ exercises:
   - отивам / идвам
   - отварям / затварям
   answer: 0
+  explanation: '"Sartu" = влизам; "irten" = излизам. "Качвам се / слизам" е "igo / jaitsi", а "отивам / идвам" е "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

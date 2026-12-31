@@ -65,6 +65,16 @@ exercises:
     es: Я живу в Доностии
   - eu: Madrilen bizi naiz
     es: Я живу в Мадриде
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Я из Доностии' }
+  - { eu: 'Donostian bizi naiz', es: 'Я живу в Доностии' }
+  - { eu: 'Iruñekoa naiz', es: 'Я из Памплоны' }
+  - { eu: 'Iruñean bizi naiz', es: 'Я живу в Памплоне' }
+  - { eu: 'Norekin bizi zara?', es: 'С кем ты живёшь?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Я живу один/одна' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Я живу с родителями' }
 ---
 
 В этом уроке рассматриваются два вопроса, которые часто путают: **откуда ты** (происхождение) и **где ты живёшь** (текущее место жительства). В баскском языке они образуются с помощью разных суффиксов.

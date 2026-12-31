@@ -45,6 +45,7 @@ exercises:
   prompt: فالدوار ديالي ما كاينش سبيطار = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"ما كاينش" = "ez dago" + اسم مع "-rik": "ospitalerik". أما باش تقول بلي كاين واحد، كنستعملو "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: شنو هو السؤال اللي كيطرحو شي واحد بغا يعرف فين كاينة المخبزة؟

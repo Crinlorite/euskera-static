@@ -85,6 +85,11 @@ exercises:
     es: 나중에 봐
   - eu: Eskerrik asko
     es: 정말 고마워요
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: '좋은 오후입니다 = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On"은 "좋은"이라는 뜻으로, 많은 인사말에 나옵니다: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 바스크어에서는 시간에 따라 인사말이 달라집니다. 가장 보편적이고 일반적인 표현은 **Kaixo**이며, 한국어의 "안녕하세요"처럼 시간이나 상대에 상관없이 거의 항상 사용할 수 있습니다. **Hepa**나 **Aupa**는 더 비격식적인 표현으로, 주로 젊은 사람들이나 친구들 사이에서 사용됩니다.

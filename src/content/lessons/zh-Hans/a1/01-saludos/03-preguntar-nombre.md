@@ -41,6 +41,15 @@ exercises:
     es: 你叫什么名字？
   - eu: Nire izena Egoitz da
     es: 我的名字是 Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: '你叫什么名字？' }
+  - { eu: 'Zein da bere izena?', es: '他/她叫什么名字？' }
+  - { eu: 'Nire izena Egoitz da', es: '我的名字是 Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: '你的名字是 Egoitz 吗？' }
+  - { eu: 'Bere izena Egoitz da', es: '他/她的名字是 Egoitz' }
+  - { eu: 'Egoitz naiz', es: '我是 Egoitz' }
 ---
 
 询问名字有两种同样正确的方式：

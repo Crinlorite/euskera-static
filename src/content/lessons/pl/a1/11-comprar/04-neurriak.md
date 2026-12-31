@@ -80,6 +80,17 @@ exercises:
     es: trochę
   - eu: nahikoa
     es: wystarczająco
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'kilogram jabłek' }
+  - { eu: 'bi kilo tomate', es: 'dwa kilogramy pomidorów' }
+  - { eu: 'kilo erdi piper', es: 'pół kilo papryki' }
+  - { eu: 'litro bat ur', es: 'litr wody' }
+  - { eu: 'litro erdi esne', es: 'pół litra mleka' }
+  - { eu: 'pakete bat makarroi', es: 'paczka makaronu' }
+  - { eu: 'botila bat ardo', es: 'butelka wina' }
+  - { eu: 'lata bat tomate', es: 'puszka pomidorów' }
 ---
 
 Umiejętność proszenia o konkretne ilości to różnica między "jednym jabłkiem" a "kilogramem jabłek". Wzorzec w języku baskijskim jest bardzo regularny i zawsze taki sam.

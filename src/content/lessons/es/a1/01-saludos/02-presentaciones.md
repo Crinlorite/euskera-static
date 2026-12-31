@@ -29,6 +29,16 @@ exercises:
       - { eu: 'Zer moduz?', es: '¿Qué tal?' }
       - { eu: 'Ondo, eskerrik asko', es: 'Bien, gracias' }
       - { eu: Ni ere ondo, es: Yo también bien }
+  - id: ex-02-pres-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Ni Hodei naiz', es: 'Soy Hodei' }
+    - { eu: 'Zu Hodei zara?', es: '¿Eres Hodei?' }
+    - { eu: 'Hura Hodei da', es: 'Él es Hodei' }
+    - { eu: 'Ni Maialen naiz', es: 'Soy Maialen' }
+    - { eu: 'Hura Maialen da', es: 'Ella es Maialen' }
+    - { eu: 'Zer moduz?', es: '¿Qué tal?' }
+    - { eu: 'Ni ere ondo', es: 'Yo también bien' }
 ---
 
 Para presentarte en euskera basta una fórmula muy simple: **Ni** (yo) + tu nombre + **naiz** (soy).

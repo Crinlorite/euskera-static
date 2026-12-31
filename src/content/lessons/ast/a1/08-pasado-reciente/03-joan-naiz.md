@@ -91,6 +91,15 @@ exercises:
     es: enfermé / púnxeme malu
   - eu: egon naiz
     es: estuvi
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Fui' }
+  - { eu: 'Joan zara', es: 'Fuisti' }
+  - { eu: 'Joan da', es: 'Foi' }
+  - { eu: 'Joan gara', es: 'Fuimos' }
+  - { eu: 'Joan zarete', es: 'Fuistis' }
+  - { eu: 'Joan dira', es: 'Foron' }
 ---
 
 Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:

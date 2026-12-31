@@ -94,6 +94,16 @@ exercises:
     es: Vielen Dank!
   - eu: Zuri!
     es: Danke ebenfalls! (Antwort auf Danke)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Gib mir ein Kilo Äpfel, bitte' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Könntest du mir ein Kilo Äpfel geben?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Ich nehme ein Kilo Äpfel' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Wie möchtest du es?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Wie viel möchtest du?' }
+  - { eu: 'Pentsatu duzu?', es: 'Hast du dich schon entschieden?' }
+  - { eu: 'Zenbat da dena?', es: 'Wie viel macht das zusammen?' }
 ---
 
 In dieser Lektion lernst du die Sätze, die im Laden immer wieder vorkommen. Mit vier oder fünf Formulierungen kannst du fast jede Situation meistern.

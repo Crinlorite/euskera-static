@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negasooŋ: Fii amul bitiku mburu = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Ak "ez dago" (amul), tur bi dafay am "-rik" gannaaw vokàl: "okindegi" + rik = "okindegirik". Gannaaw konsonan, "-ik" la.'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Wuute bu am solo ci diggante \"dago\" ak \"badago\":"

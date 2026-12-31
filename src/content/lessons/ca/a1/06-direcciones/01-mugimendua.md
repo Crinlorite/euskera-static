@@ -63,6 +63,7 @@ exercises:
   - anar / venir
   - obrir / tancar
   answer: 0
+  explanation: '"Sartu" = entrar; "irten" = sortir. "Pujar / baixar" és "igo / jaitsi", i "anar / venir" és "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

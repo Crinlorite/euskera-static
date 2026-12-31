@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "откъде": пита за началната точка. Не го бъркай с "nora" (накъде), което пита за посоката: "Nora zoaz?" (накъде отиваш?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

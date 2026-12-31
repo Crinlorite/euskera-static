@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '“Gainean” = 上面；它的反义词是“azpian”（下面）。方位词放在参照物后面：“mahaiaren gainean”（在桌子上面）。'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: “Hemen”、“hor”、“han”分别表示：

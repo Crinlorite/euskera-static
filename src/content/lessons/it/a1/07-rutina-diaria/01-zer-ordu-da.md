@@ -78,6 +78,17 @@ exercises:
     es: Sono le dodici
   - eu: ordu
     es: ora
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 In basco l'ora si costruisce con il verbo **izan** (essere) e, tranne nel caso di "l'una", l'ora va sempre **al plurale**. Letteralmente: *"sono le cinque"*, *"sono le otto"* (con il numero stesso al plurale). All'inizio suona strano, ma lo schema è molto regolare.

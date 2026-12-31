@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "На баски отрицанието е: ПОДЛОГ + ez + ГЛАГОЛ + сказуемно определение."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Аз съм студент' }
+  - { eu: 'Zu irakaslea zara', es: 'Ти си учител/ка' }
+  - { eu: 'Hura medikua da', es: 'Той/тя е лекар' }
+  - { eu: 'Gu lagunak gara', es: 'Ние сме приятели' }
+  - { eu: 'Zuek anaiak zarete', es: 'Вие сте братя' }
+  - { eu: 'Haiek umeak dira', es: 'Те са деца' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Аз не съм Егойц' }
+  - { eu: 'Hau ez da nire kalea', es: 'Това не е моята улица' }
+  - { eu: 'Gu ez gara ikasleak', es: 'Ние не сме студенти' }
 ---
 
 В стандартния баски (*euskara batua*) има седем лични местоимения:

@@ -41,6 +41,15 @@ exercises:
     es: What's your name?
   - eu: Nire izena Egoitz da
     es: My name is Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'What''s your name?' }
+  - { eu: 'Zein da bere izena?', es: 'What''s his/her name?' }
+  - { eu: 'Nire izena Egoitz da', es: 'My name is Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Is your name Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'His/Her name is Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'I am Egoitz' }
 ---
 
 There are two equally correct ways to ask for someone's name:

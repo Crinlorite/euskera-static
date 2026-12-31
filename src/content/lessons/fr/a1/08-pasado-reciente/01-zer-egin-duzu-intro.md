@@ -73,6 +73,17 @@ exercises:
     es: j'ai pris le petit-déjeuner
   - eu: esnatu naiz
     es: je me suis réveillé
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'je vais' }
+  - { eu: 'Joan naiz', es: 'je suis allé' }
+  - { eu: 'Jaten dut', es: 'je mange' }
+  - { eu: 'Jan dut', es: 'j''ai mangé' }
+  - { eu: 'Etortzen naiz', es: 'je viens' }
+  - { eu: 'Etorri naiz', es: 'je suis venu' }
+  - { eu: 'Ikusten dut', es: 'je vois' }
+  - { eu: 'Ikusi dut', es: 'j''ai vu' }
 ---
 
 En basque, pour raconter ce que tu as fait récemment — surtout aujourd'hui — on utilise l'**orainaldi burutua** (littéralement « présent parfait »), qui équivaut au *j'ai mangé / je suis allé* du français. C'est ce qu'on appelle le **passé récent**.

@@ -45,6 +45,7 @@ exercises:
   prompt: 우리 마을에는 병원이 없어 = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"없다" = "ez dago" + "-rik"이 붙은 명사: "ospitalerik". 반대로 하나가 있다고 말할 때는 "bat"을 씁니다: "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: 빵집이 어디 있는지 알고 싶을 때 어떤 질문을 할까요?

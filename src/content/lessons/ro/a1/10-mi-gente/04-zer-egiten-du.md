@@ -80,6 +80,14 @@ exercises:
     es: Locuiește singur/ă
   - eu: Lagunekin bizi da
     es: Locuiește cu prietenii săi
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Odată ce știi să prezinți pe cineva (*Hau X da*), următorul pas natural este să **povestești ce face persoana respectivă**: unde locuiește, unde lucrează, câți ani are, cum este viața ei de zi cu zi. Toată conjugarea este la **persoana a treia**, așa că aici exersăm exact acest lucru.

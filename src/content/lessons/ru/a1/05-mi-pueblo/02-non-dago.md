@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '«Non» = «где». С «dago» вы спрашиваете об одном предмете; если их несколько, используется «daude»: «Non daude?» (где они находятся?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: «Banketxean nago» означает…
@@ -89,6 +90,16 @@ exercises:
     es: он/она/оно находится
   - eu: daude
     es: они находятся
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Аптека находится на улице' }
+  - { eu: 'Liburuak mahaian daude', es: 'Книги лежат на столе' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Ученик находится в классе' }
+  - { eu: 'Aita tabernan dago', es: 'Папа в баре' }
+  - { eu: 'Ni euskaltegian nago', es: 'Я в эускальтеги' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Бильбао находится в Бискайе' }
+  - { eu: 'Non nago?', es: 'Где я?' }
 ---
 
 Вы уже знаете суффикс **`-(e)n`** из урока «Где ты живёшь» (*Bilbon bizi naiz*). Здесь мы применим его к району: где что находится.

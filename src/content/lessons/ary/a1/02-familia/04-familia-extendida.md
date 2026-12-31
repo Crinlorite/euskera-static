@@ -32,6 +32,7 @@ exercises:
   - جدّ
   - الحمو (بّا د الراجل/المرا)
   answer: 0
+  explanation: '"Lehengusu" = "ولد العم/الخال"؛ أما "lehengusina" فهي "بنت العم/الخال". و"الحمو" كيتقال "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: النسيب (خو الراجل/المرا)
   - eu: koinata
     es: النسيبة (خت الراجل/المرا)
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = عمي/خالي ساكن فبلباو. (الكلمة كتسالي بـ "-ba"، بحال "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = عمّ / خال؛ أما "izeba" فهي "عمّة / خالة".'
 ---
 
 من غير الوالدين والخوت والولاد، العائلة كتكبر بالعمام والخوال، ولاد العم، ولاد الخوت والنسابة. هنا عندك الكلمات اللي كتستعمل بزاف.

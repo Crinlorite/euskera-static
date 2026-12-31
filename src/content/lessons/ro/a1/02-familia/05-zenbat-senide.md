@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '„Hiru” = 3. Primele patru numere sunt: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: nu am frați (negație cu -rik)
   - eu: Zenbat urte dituzu?
     es: Câți ani ai?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Am un frate' }
+  - { eu: 'Bi anaia ditut', es: 'Am doi frați' }
+  - { eu: 'Ez dut anaiarik', es: 'Nu am frați' }
+  - { eu: 'Hiru seme ditut', es: 'Am trei fii' }
+  - { eu: 'Familia handi bat dut', es: 'Am o familie mare' }
+  - { eu: 'Zure familia handia da?', es: 'Familia ta este mare?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'Am treizeci de ani' }
 ---
 
 Pentru a vorbi despre câți membri are o familie, folosim:

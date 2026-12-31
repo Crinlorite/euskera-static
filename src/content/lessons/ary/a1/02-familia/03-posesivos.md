@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "ديالي"، كلمة الملكية ديال "ni" (أنا). ولكن "nire" كتجي قبل من الاسم، ماشي من بعدو: "nire ama" (مّي). ما تخلطهاش مع "zure" (ديالك) ولا مع "bere" (ديالو/ديالها).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: كيفاش تقول "الدار ديالنا" بالباسكية؟
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" هي كلمة الملكية ديال "حنا".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'مّي' }
+  - { eu: 'Zure aita', es: 'باك' }
+  - { eu: 'Bere arreba', es: 'ختو (ديالو)' }
+  - { eu: 'Gure etxea', es: 'الدار ديالنا' }
+  - { eu: 'Zuen lagunak', es: 'صحابكم' }
+  - { eu: 'Beren autoa', es: 'الطوموبيل ديالهم' }
+  - { eu: 'Nire aita Mattin da', es: 'بّا سميتو Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'منين مّك؟' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'ختو من Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'جدودنا ساكنين فـ Bilbao' }
 ---
 
 كلمات الملكية فالباسكية كاتجي **قبل الاسم**، بحال "ma maison" فالفرنسية. وما كاتبدلش على حساب المذكر والمؤنث ديال الحاجة اللي مملوكة (ما كاينش "mon/ma"، غير *nire*).

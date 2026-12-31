@@ -74,6 +74,17 @@ exercises:
     es: es wird sein
   - eu: ekarriko dut
     es: ich werde es mitbringen
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Ich werde nach Bilbao gehen' }
+  - { eu: 'Bihar etorriko da', es: 'Er/Sie wird morgen kommen' }
+  - { eu: 'Pizza jango dugu', es: 'Wir werden Pizza essen' }
+  - { eu: 'Kafea eskatuko dut', es: 'Ich werde Kaffee bestellen' }
+  - { eu: 'Filma ikusiko dut', es: 'Ich werde den Film sehen' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Ich werde den Film nicht sehen' }
+  - { eu: 'Joango al gara mendira?', es: 'Werden wir auf den Berg gehen?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'Am Samstag werde ich arbeiten' }
 ---
 
 Das **Futur** im Baskischen ist sehr regelmäßig: Du hängst eine Partikel an die Grundform des Verbs an und behältst das im Präsens konjugierte Hilfsverb bei. Mit dieser Lektion schaltest du fast jedes „ich werde machen, ich werde gehen, ich werde sehen ...“ frei.

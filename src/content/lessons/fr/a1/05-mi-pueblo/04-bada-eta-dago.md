@@ -43,6 +43,7 @@ exercises:
   prompt: 'Négation : Ici, il n''y a pas de boulangerie = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Avec "ez dago" (il n''y a pas), le nom prend "-rik" après une voyelle : "okindegi" + rik = "okindegirik". Après une consonne, c''est "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Différence clé entre \"dago\" et \"badago\" :"

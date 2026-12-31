@@ -32,6 +32,7 @@ exercises:
   - avó
   - sogro
   answer: 0
+  explanation: '"Lehengusu" = "curmán"; "lehengusina" é "curmá". "Sogro" dise "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cuñado
   - eu: koinata
     es: cuñada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = O meu tío vive en Bilbao. (A palabra remata en "-ba", coma "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = tío; "izeba" é "tía".'
 ---
 
 Máis aló de pais, irmáns e fillos, a familia esténdese con tíos, curmáns, sobriños e a familia política. Aquí tes o vocabulario máis usado.

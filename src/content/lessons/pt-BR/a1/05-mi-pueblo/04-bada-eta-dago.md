@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negação: Aqui não há padaria = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Com "ez dago" (não há), o substantivo leva "-rik" depois de vogal: "okindegi" + rik = "okindegirik". Depois de consoante é "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Diferença principal entre \"dago\" e \"badago\":"

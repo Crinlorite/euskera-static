@@ -73,6 +73,17 @@ exercises:
     es: tengo almorzao
   - eu: esnatu naiz
     es: esperté
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'voi' }
+  - { eu: 'Joan naiz', es: 'fui' }
+  - { eu: 'Jaten dut', es: 'como' }
+  - { eu: 'Jan dut', es: 'comí' }
+  - { eu: 'Etortzen naiz', es: 'vengo' }
+  - { eu: 'Etorri naiz', es: 'vini' }
+  - { eu: 'Ikusten dut', es: 'veo' }
+  - { eu: 'Ikusi dut', es: 'vi' }
 ---
 
 N'eusquera, pa cuntar lo que tienes fecho hai poco —sobremanera güei— úsase l'**orainaldi burutua** (lliteralmente «presente perfeutu»), qu'equival al *tengo comío / tengo dío* del asturianu. Ye lo que se conoz como **pasáu recién**.

@@ -63,6 +63,7 @@ exercises:
   - dem / ñëw
   - ubbi / tëj
   answer: 0
+  explanation: '"Sartu" = dugg; "irten" = génn. "Yéeg / wàcc" mooy "igo / jaitsi", te "dem / ñëw" mooy "joan / etorri".'
 - id: ex-mu-fc
   type: flashcards
   cards:

@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = dessus ; "azpian", c''est le contraire : dessous. Le mot de position se place après le repère : "mahaiaren gainean" (sur la table).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifient, respectivement :'

@@ -72,6 +72,16 @@ exercises:
     es: のんびり過ごしました
   - eu: Asko ikasi dut
     es: たくさん学びました
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: '毎日7時に目が覚めます' }
+  - { eu: 'Normalean kafea hartzen dut', es: '普段はコーヒーを飲みます' }
+  - { eu: 'Gaur tea hartu dut', es: '今日は紅茶を飲みました' }
+  - { eu: 'Etxetik atera naiz', es: '家を出ました' }
+  - { eu: 'Tostadak jan ditut', es: 'トーストを食べました' }
+  - { eu: 'Lagunekin hitz egin dut', es: '友達と話しました' }
+  - { eu: 'Lo-kuluxka egin dut', es: '昼寝をしました' }
 ---
 
 このレッスンでは、このユニットで学んだ内容（2つの助動詞を使った最近の過去、時を表すマーカー、一日の各時間帯、日常的な動詞）をすべてまとめます。目標は、あなたの一日を丸ごと語れるようになることです。

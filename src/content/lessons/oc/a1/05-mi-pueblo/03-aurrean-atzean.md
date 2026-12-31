@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = dessús; "azpian" ei eth contrari, dejós. Era posicion va darrèr dera referéncia: "mahaiaren gainean" (dessús dera taula).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" signifiquen, respectivament:'

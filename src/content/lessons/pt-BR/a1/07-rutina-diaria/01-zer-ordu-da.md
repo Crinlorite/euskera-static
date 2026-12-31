@@ -78,6 +78,17 @@ exercises:
     es: São doze horas
   - eu: ordu
     es: hora
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 Em basco, as horas são formadas com o verbo **izan** (ser) e, com exceção de "uma hora", a hora vai sempre **no plural**. Literalmente: *"são as cincos"*, *"são as oitos"*. Soa estranho no começo, mas o padrão é bem regular.

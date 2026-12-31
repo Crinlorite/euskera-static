@@ -51,6 +51,11 @@ exercises:
     es: 両親
   - eu: anai-arrebak
     es: 兄弟姉妹
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitzは男性で、「私の姉妹はMaialenです」と言っています = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: '男性の姉妹は「arreba」、女性の姉妹は「ahizpa」です。'
 ---
 
 バスク語の家族に関する語彙には、とても面白い特徴があります。**「姉妹」を表す言葉が、男性の姉妹か女性の姉妹かによって変わる**のです。

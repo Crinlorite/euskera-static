@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Prefiero..." }
     - { eu: "Ez dut nahi", es: "Nun quiero" }
     - { eu: "Ez zait gustatzen", es: "Nun me presta" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Pa entamar, ensalada' }
+  - { eu: 'Bigarrenerako, legatza', es: 'De segundu, merluza' }
+  - { eu: 'Postrerako, izozkia', es: 'De postre, xeláu' }
+  - { eu: 'Edateko, ardo zuria', es: 'Pa beber, vinu blancu' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Pa min, merluza, ¿y pa ti?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Pa min merluza y pa él/ella carne' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Prefiero''l pescáu a la carne' }
 ---
 
 Esta lleición axunta les fórmules pa pidir na mesa: estructurar lehen/bigarren/postrea, dicir "pa min" y amosar preferencies.

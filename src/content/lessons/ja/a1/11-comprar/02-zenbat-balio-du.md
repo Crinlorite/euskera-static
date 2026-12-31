@@ -73,6 +73,15 @@ exercises:
     es: お金
   - eu: kanbioa
     es: お釣り
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'そのボトルは4ユーロです' }
+  - { eu: 'Hau garestia da!', es: 'これは高い！' }
+  - { eu: 'Merkeak ere ez!', es: '安くもないですよ！' }
+  - { eu: 'Zenbat da dena?', es: '全部でいくらですか？' }
+  - { eu: 'Tori!', es: 'はい、どうぞ！' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'お釣りです' }
 ---
 
 買い物をするには、値段の尋ね方と答えの聞き取り方を知る必要があります。バスク語には、カウンターの商品を見ている時か、もう支払いをしたい時かによって使い分ける、基本的な質問が2つあります。

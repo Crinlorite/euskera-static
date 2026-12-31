@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '„Parke” + ra = „parkera” (la parc, ca destinație): destinația primește „-ra” (cazul NORA). Nu îl confunda cu „parkean”, care arată unde ești deja: „în parc”.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Ce înseamnă „Zertara zoaz tabernara?”

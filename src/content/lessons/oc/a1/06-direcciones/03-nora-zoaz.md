@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (tath parc): era destinacion pòrte "-ra" (cas NORA). Non ac confones damb "parkean", que ei "en parc".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Qué vò díder "Zertara zoaz tabernara?"

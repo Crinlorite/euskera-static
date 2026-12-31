@@ -80,6 +80,17 @@ exercises:
     es: 一点
   - eu: nahikoa
     es: 足够
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: '一公斤苹果' }
+  - { eu: 'bi kilo tomate', es: '两公斤西红柿' }
+  - { eu: 'kilo erdi piper', es: '半公斤甜椒' }
+  - { eu: 'litro bat ur', es: '一升水' }
+  - { eu: 'litro erdi esne', es: '半升牛奶' }
+  - { eu: 'pakete bat makarroi', es: '一包通心粉' }
+  - { eu: 'botila bat ardo', es: '一瓶葡萄酒' }
+  - { eu: 'lata bat tomate', es: '一罐西红柿' }
 ---
 
 懂得如何表达具体的数量，是“一个苹果”和“一公斤苹果”之间的区别。巴斯克语的模式非常规律，而且始终如一。

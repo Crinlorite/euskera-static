@@ -41,6 +41,15 @@ exercises:
     es: Com et dius?
   - eu: Nire izena Egoitz da
     es: El meu nom és Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Quin és el teu nom?' }
+  - { eu: 'Zein da bere izena?', es: 'Quin és el seu nom? (d''ell/ella)' }
+  - { eu: 'Nire izena Egoitz da', es: 'El meu nom és Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'El teu nom és Egoitz?' }
+  - { eu: 'Bere izena Egoitz da', es: 'El seu nom és Egoitz (d''ell/ella)' }
+  - { eu: 'Egoitz naiz', es: 'Soc Egoitz' }
 ---
 
 Hi ha dues maneres igualment correctes de demanar el nom:

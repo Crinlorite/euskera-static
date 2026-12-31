@@ -79,6 +79,14 @@ exercises:
     es: على سمية شكون؟
   - eu: Bihar gauerako
     es: لغدا فالليل
+- id: ex-jat1-mp
+  type: match-pairs
+  pairs:
+  - { eu: '"Kutixi" jatetxea al da?', es: 'Bai, hala da' }
+  - { eu: 'Zer nahi duzu?', es: 'Erreserba bat egin nahi dut, bihar gauerako' }
+  - { eu: 'Zenbat lagunentzat?', es: 'Lau lagun izango gara' }
+  - { eu: 'Zer ordutan afaldu nahi duzue?', es: 'Bederatziak aldera' }
+  - { eu: 'Noren izenean?', es: 'Mikelen izenean' }
 ---
 
 أول خطوة ملي تمشي لريسطوران: تدخل، تسلم، تطلب طابلة ولا تأكد الحجز. هادي هي العبارات الأساسية.

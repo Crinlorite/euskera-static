@@ -43,6 +43,7 @@ exercises:
   prompt: Я еду в Памплону на поезде = Iruñera ___ noa.
   answers:
   - trenez
+  explanation: '"Tren" + ez = "trenez" (на поезде): вид транспорта получает "-z", а после согласной — "-ez". "Iruñera" — это место назначения (в Памплону).'
 - id: ex-ga-mc2
   type: multiple-choice
   prompt: «Bilbora hegazkinez doaz» означает…

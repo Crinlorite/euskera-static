@@ -74,6 +74,17 @@ exercises:
     es: será
   - eu: ekarriko dut
     es: traereino
+- id: ex-fut-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Bilbora joango naiz', es: 'Irei a Bilbao' }
+  - { eu: 'Bihar etorriko da', es: 'Virá mañá' }
+  - { eu: 'Pizza jango dugu', es: 'Comeremos pizza' }
+  - { eu: 'Kafea eskatuko dut', es: 'Pedirei café' }
+  - { eu: 'Filma ikusiko dut', es: 'Verei a película' }
+  - { eu: 'Filma ez dut ikusiko', es: 'Non verei a película' }
+  - { eu: 'Joango al gara mendira?', es: 'Iremos ao monte?' }
+  - { eu: 'Larunbatean lan egingo dut', es: 'O sábado traballarei' }
 ---
 
 O **futuro** en éuscaro é moi regular: engades unha partícula ao verbo na súa forma base e mantés o auxiliar conxugado en presente. Con esta lección dominarás case calquera "farei, irei, verei...".

@@ -32,6 +32,7 @@ exercises:
   - güelo
   - suegro
   answer: 0
+  explanation: '"Lehengusu" = "primo"; "lehengusina" ye "prima". "Suegro" se diz "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cunyau
   - eu: koinata
     es: cunyada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Mi tío vive en Bilbau. (A parola remata en "-ba", como "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = tío; "izeba" ye "tía".'
 ---
 
 Dillá de pais, chirmans y fillos, a familia s'estendilla con tíos, primos, sobrins y a familia politica. Aquí tiens o vocabulario mas emplegau.

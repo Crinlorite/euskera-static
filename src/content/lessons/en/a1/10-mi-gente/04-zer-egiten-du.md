@@ -80,6 +80,14 @@ exercises:
     es: He/she lives alone
   - eu: Lagunekin bizi da
     es: He/she lives with their friends
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Once you know how to introduce someone (*Hau X da*), the next natural step is to **talk about what that person does**: where they live, where they work, how old they are, and what their day-to-day life is like. All the conjugation is in the **third person**, so that's what we'll practice here.

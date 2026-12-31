@@ -42,6 +42,16 @@ exercises:
     es: 잘 지내요, 고맙습니다
   - eu: Ni ere ondo
     es: 저도 잘 지내요
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: '저는 Hodei예요' }
+  - { eu: 'Zu Hodei zara?', es: '당신은 Hodei예요?' }
+  - { eu: 'Hura Hodei da', es: '그는 Hodei예요' }
+  - { eu: 'Ni Maialen naiz', es: '저는 Maialen이에요' }
+  - { eu: 'Hura Maialen da', es: '그녀는 Maialen이에요' }
+  - { eu: 'Zer moduz?', es: '잘 지내요?' }
+  - { eu: 'Ni ere ondo', es: '저도 잘 지내요' }
 ---
 
 바스크어로 자기소개를 할 때는 아주 간단한 공식 하나면 충분해요. **Ni**(저) + 이름 + **naiz**(이에요/예요).

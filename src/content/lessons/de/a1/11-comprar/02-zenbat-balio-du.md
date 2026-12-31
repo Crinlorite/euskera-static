@@ -73,6 +73,15 @@ exercises:
     es: Geld
   - eu: kanbioa
     es: Wechselgeld (Rückgeld)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Die Flasche kostet 4 Euro' }
+  - { eu: 'Hau garestia da!', es: 'Das ist teuer!' }
+  - { eu: 'Merkeak ere ez!', es: 'Sie sind auch nicht billig!' }
+  - { eu: 'Zenbat da dena?', es: 'Wie viel macht das alles zusammen?' }
+  - { eu: 'Tori!', es: 'Hier!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Hier haben Sie das Wechselgeld' }
 ---
 
 Um einzukaufen, muss man wissen, wie man nach dem Preis fragt und die Antwort versteht. Im Baskischen gibt es zwei grundlegende Fragen, je nachdem, ob du ein Produkt an der Theke ansiehst oder schon bezahlen möchtest.

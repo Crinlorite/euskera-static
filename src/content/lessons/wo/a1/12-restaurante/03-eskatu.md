@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "Gën a bëgg..." }
     - { eu: "Ez dut nahi", es: "Bëgguma" }
     - { eu: "Ez zait gustatzen", es: "Neexu ma" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'Ngir tàmbali, salaad' }
+  - { eu: 'Bigarrenerako, legatza', es: 'Ci plaat bu ñaareel, merluus' }
+  - { eu: 'Postrerako, izozkia', es: 'Ci deseer, glaas' }
+  - { eu: 'Edateko, ardo zuria', es: 'Ngir naan, biiñ bu weex' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'Ngir man, merluus, yow nag?' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'Ngir man merluus, ngir moom yàpp' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'Jën laa gën a bëgg yàpp' }
 ---
 
 Njàng bii boole na kàddu yi ngir laaj ci taabal: dogal lehen/bigarren/postrea, wax "ngir man" ak wone li nga gën a bëgg.

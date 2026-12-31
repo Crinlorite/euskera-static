@@ -32,6 +32,7 @@ exercises:
   - avi
   - sogre
   answer: 0
+  explanation: '"Lehengusu" = "cosí"; "lehengusina" és "cosina". "Sogre" es diu "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: cunyat
   - eu: koinata
     es: cunyada
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = El meu oncle viu a Bilbao. (La paraula acaba en "-ba", com "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = oncle; "izeba" és "tia".'
 ---
 
 Més enllà de pares, germans i fills, la família s'estén amb oncles, cosins, nebots i la família política. Aquí tens el vocabulari més utilitzat.

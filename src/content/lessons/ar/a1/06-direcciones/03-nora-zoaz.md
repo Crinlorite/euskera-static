@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (إلى الحديقة): الوجهة تأخذ "-ra" (حالة NORA). لا تخلط بينها وبين "parkean"، التي تعني "في الحديقة".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: ماذا تعني "Zertara zoaz tabernara؟"

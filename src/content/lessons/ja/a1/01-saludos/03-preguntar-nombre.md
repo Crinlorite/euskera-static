@@ -41,6 +41,15 @@ exercises:
     es: お名前は何ですか？
   - eu: Nire izena Egoitz da
     es: 私の名前はEgoitzです
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'お名前は何ですか？' }
+  - { eu: 'Zein da bere izena?', es: '彼/彼女の名前は何ですか？' }
+  - { eu: 'Nire izena Egoitz da', es: '私の名前はEgoitzです' }
+  - { eu: 'Zure izena Egoitz da?', es: 'あなたの名前はEgoitzですか？' }
+  - { eu: 'Bere izena Egoitz da', es: '彼/彼女の名前はEgoitzです' }
+  - { eu: 'Egoitz naiz', es: '私はEgoitzです' }
 ---
 
 名前をたずねるには、同じくらい正しい言い方が二つあります。

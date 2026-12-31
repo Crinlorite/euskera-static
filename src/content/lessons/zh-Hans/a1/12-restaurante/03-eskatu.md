@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "我更喜欢……" }
     - { eu: "Ez dut nahi", es: "我不想要" }
     - { eu: "Ez zait gustatzen", es: "我不喜欢" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: '前菜，沙拉' }
+  - { eu: 'Bigarrenerako, legatza', es: '主菜，无须鳕' }
+  - { eu: 'Postrerako, izozkia', es: '甜点，冰淇淋' }
+  - { eu: 'Edateko, ardo zuria', es: '饮品，白葡萄酒' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: '我点无须鳕，那你呢？' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: '我点无须鳕，给他/她点肉' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: '比起肉，我更喜欢鱼' }
 ---
 
 本课汇集了在餐桌上点餐的句式：如何组织*lehen*（前菜）、*bigarren*（主菜）、*postrea*（甜点）这几部分，如何说“我这边要……”，以及如何表达个人偏好。

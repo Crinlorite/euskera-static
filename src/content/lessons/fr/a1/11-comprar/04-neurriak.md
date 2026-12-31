@@ -80,6 +80,17 @@ exercises:
     es: un peu
   - eu: nahikoa
     es: assez / suffisant
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un kilo de pommes' }
+  - { eu: 'bi kilo tomate', es: 'deux kilos de tomates' }
+  - { eu: 'kilo erdi piper', es: 'un demi-kilo de poivrons' }
+  - { eu: 'litro bat ur', es: 'un litre d''eau' }
+  - { eu: 'litro erdi esne', es: 'un demi-litre de lait' }
+  - { eu: 'pakete bat makarroi', es: 'un paquet de macaronis' }
+  - { eu: 'botila bat ardo', es: 'une bouteille de vin' }
+  - { eu: 'lata bat tomate', es: 'une boîte de tomates' }
 ---
 
 Savoir demander des quantités précises, c'est ce qui fait la différence entre « une pomme » et « un kilo de pommes ». Le schéma en basque est très régulier et toujours le même.

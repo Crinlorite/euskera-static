@@ -73,6 +73,17 @@ exercises:
     es: لقد أفطرت
   - eu: esnatu naiz
     es: لقد استيقظت
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'أذهب' }
+  - { eu: 'Joan naiz', es: 'لقد ذهبت' }
+  - { eu: 'Jaten dut', es: 'آكل' }
+  - { eu: 'Jan dut', es: 'لقد أكلت' }
+  - { eu: 'Etortzen naiz', es: 'آتي' }
+  - { eu: 'Etorri naiz', es: 'لقد أتيت' }
+  - { eu: 'Ikusten dut', es: 'أرى' }
+  - { eu: 'Ikusi dut', es: 'لقد رأيت' }
 ---
 
 في اللغة الباسكية، للتعبير عما فعلته مؤخرًا — خاصة اليوم — يُستخدم **orainaldi burutua** (حرفيًا "المضارع التام")، ويقابله في العربية الماضي القريب: «قد أكلتُ»، «قد ذهبتُ». وهو ما يُعرف بـ **الماضي القريب**.

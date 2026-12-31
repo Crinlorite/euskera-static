@@ -94,6 +94,16 @@ exercises:
     es: Moltes gràcies!
   - eu: Zuri!
     es: A tu! (resposta a les gràcies)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Dona''m un quilo de pomes, si us plau' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Em poses un quilo de pomes?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'M''emporto un quilo de pomes' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Com el vols?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Quant en vols?' }
+  - { eu: 'Pentsatu duzu?', es: 'Ja ho has pensat?' }
+  - { eu: 'Zenbat da dena?', es: 'Quant és tot?' }
 ---
 
 Aquesta lliçó ensenya les frases que es repeteixen una vegada i una altra a la botiga. Amb quatre o cinc fórmules pots resoldre gairebé qualsevol situació.

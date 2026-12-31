@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "ビルバオのセマナ・グランデ（大週間）" }
     - { eu: "Aratusteak", es: "カーニバル" }
     - { eu: "Santa Agata", es: "家々を回る聖歌" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: 'ドノスティアだけでなく、ビルバオでも = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = 「XだけでなくYも」。*baita* は付け加えるものの前に、*ere* は後ろに置きます。'
 ---
 
 このレッスンでは、**祭りや習慣**について話したり、**時代や場所を比較**したりする（「以前は...今は」、「XでもYでも」）ためのツールを学びます。A2レベルの文化的な会話に欠かせない語彙です。

@@ -32,6 +32,7 @@ exercises:
   - maam bu góor
   - goro
   answer: 0
+  explanation: '"Lehengusu" = "doomu nijaay / doomu bàjjen" (bu góor); bu jigéen mooy "lehengusina". "Goro" (bu góor) mooy "aitaginarreba".'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: magu walla rakku jëkkër
   - eu: koinata
     es: njëkke
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = Sama nijaay dëkk na ci Bilbao. (Baat bi dafay jeexee ci "-ba", ni "izeba".)'
+  answers: ['osaba']
+  explanation: '"Osaba" = nijaay; "izeba" mooy "bàjjen".'
 ---
 
 Lu weesu waajur, rakk ak doom, njaboot bi yaatu na ak nijaay, doomu nijaay / doomu bàjjen, doomu rakk, ak njabootu jëkkër walla jabar. Kos bi ñu gën a jëfandikoo, fii la.

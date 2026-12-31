@@ -80,6 +80,14 @@ exercises:
     es: Egyedül él
   - eu: Lagunekin bizi da
     es: A barátaival él
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Ha már tudsz valakit bemutatni (*Hau X da*), a következő természetes lépés elmondani, **mit csinál az illető**: hol él, hol dolgozik, hány éves, milyenek a hétköznapjai. Minden ragozás **harmadik személyben** áll, így itt ezt gyakoroljuk.

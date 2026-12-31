@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. I primi quattro numeri sono: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: non ho fratelli (negazione con -rik)
   - eu: Zenbat urte dituzu?
     es: Quanti anni hai?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Ho un fratello' }
+  - { eu: 'Bi anaia ditut', es: 'Ho due fratelli' }
+  - { eu: 'Ez dut anaiarik', es: 'Non ho fratelli' }
+  - { eu: 'Hiru seme ditut', es: 'Ho tre figli' }
+  - { eu: 'Familia handi bat dut', es: 'Ho una famiglia grande' }
+  - { eu: 'Zure familia handia da?', es: 'La tua famiglia è grande?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'Ho trent''anni' }
 ---
 
 Per parlare di quanti membri ha una famiglia, usiamo:

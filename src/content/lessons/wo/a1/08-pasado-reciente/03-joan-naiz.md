@@ -91,6 +91,15 @@ exercises:
     es: feebar naa
   - eu: egon naiz
     es: nekk naa
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Dem naa' }
+  - { eu: 'Joan zara', es: 'Dem nga' }
+  - { eu: 'Joan da', es: 'Dem na' }
+  - { eu: 'Joan gara', es: 'Dem nanu' }
+  - { eu: 'Joan zarete', es: 'Dem ngeen' }
+  - { eu: 'Joan dira', es: 'Dem nañu' }
 ---
 
 **Jëf yu amul obje (intransitif)** ñooy yi **amul obje (objet)**: kenn *du dem lenn* — dafay *yewwu* rekk, *dem*, *ñëw*. Ci euskera, jëf yii dañuy jëfandikoo jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…). Ci pase bu jege (passé récent) kàddu gi:

@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "hol". A "dago" alakkal egyetlen dologra kérdezel; ha több van, a "daude" alakot használjuk: "Non daude?" (hol vannak?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: A "Banketxean nago" jelentése…
@@ -89,6 +90,16 @@ exercises:
     es: van (valahol)
   - eu: daude
     es: vannak (valahol)
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'A gyógyszertár az utcán van' }
+  - { eu: 'Liburuak mahaian daude', es: 'A könyvek az asztalon vannak' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'A diák a tanteremben van' }
+  - { eu: 'Aita tabernan dago', es: 'Apa a bárban van' }
+  - { eu: 'Ni euskaltegian nago', es: 'Én az euskaltegiben vagyok' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao Bizkaiában van' }
+  - { eu: 'Non nago?', es: 'Hol vagyok?' }
 ---
 
 A **`-(e)n`** toldalékot már ismered a "Hol élsz" leckéből (*Bilbon bizi naiz*). Itt a környékre alkalmazzuk: mi hol van.

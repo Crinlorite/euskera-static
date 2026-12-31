@@ -51,6 +51,17 @@ exercises:
       - { eu: etorri naiz, es: he venido }
       - { eu: gosaldu dut, es: he desayunado }
       - { eu: esnatu naiz, es: me he despertado }
+  - id: ex-01-zedi-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Joaten naiz', es: 'voy' }
+    - { eu: 'Joan naiz', es: 'he ido' }
+    - { eu: 'Jaten dut', es: 'como' }
+    - { eu: 'Jan dut', es: 'he comido' }
+    - { eu: 'Etortzen naiz', es: 'vengo' }
+    - { eu: 'Etorri naiz', es: 'he venido' }
+    - { eu: 'Ikusten dut', es: 'veo' }
+    - { eu: 'Ikusi dut', es: 'he visto' }
 ---
 
 En el euskera, para contar lo que has hecho hace poco — sobre todo hoy — se usa el **orainaldi burutua** (literalmente "presente perfecto"), que equivale al *he comido / he ido* del castellano. Es lo que se conoce como **pasado reciente**.

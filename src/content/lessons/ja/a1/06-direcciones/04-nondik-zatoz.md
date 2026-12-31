@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = 「どこから」。起点を尋ねます。行き先を尋ねる "nora"（どこへ）と混同しないようにしましょう："Nora zoaz?"（どこへ行きますか？）。'
 - id: ex-nzt-fc
   type: flashcards
   cards:

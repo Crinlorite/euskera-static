@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. 처음 네 숫자는 bat (1), bi (2), hiru (3), lau (4)입니다.'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: 저는 남자 형제가 없어요 (-rik를 쓴 부정문)
   - eu: Zenbat urte dituzu?
     es: 몇 살이에요?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: '저는 남자 형제가 한 명 있어요' }
+  - { eu: 'Bi anaia ditut', es: '저는 남자 형제가 두 명 있어요' }
+  - { eu: 'Ez dut anaiarik', es: '저는 남자 형제가 없어요' }
+  - { eu: 'Hiru seme ditut', es: '저는 아들이 세 명 있어요' }
+  - { eu: 'Familia handi bat dut', es: '우리 집은 대가족이에요' }
+  - { eu: 'Zure familia handia da?', es: '대가족이에요?' }
+  - { eu: 'Hogeita hamar urte ditut', es: '저는 서른 살이에요' }
 ---
 
 가족 구성원이 몇 명인지 말할 때는 다음 표현을 사용합니다:

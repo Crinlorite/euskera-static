@@ -33,6 +33,15 @@ exercises:
   - socrul
   answer: 1
   explanation: „Biloba” înseamnă nepot/nepoată. Nu are marcă de gen.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'frați și surori' }
+  - { eu: 'aitona-amonak', es: 'bunici' }
+  - { eu: 'seme-alabak', es: 'fii și fiice' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Bunicul meu este Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Bunica este foarte amabilă' }
+  - { eu: 'Bi biloba ditu', es: 'Are doi nepoți' }
 ---
 
 Bunicii în bască sunt **aitona** (bunic) și **amona** (bunică). La plural, se preferă forma combinată **aitona-amonak**, care înseamnă „bunici” (amândoi împreună). Vei vedea și *aiton-amonak*, forma tradițională; dicționarul Euskaltzaindia dă *aitona-amonak*.

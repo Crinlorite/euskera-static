@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = "gdzie". Z "dago" pytasz o jedną rzecz; jeśli jest ich kilka, używa się "daude": "Non daude?" (gdzie są?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" oznacza…'
@@ -89,6 +90,16 @@ exercises:
     es: jest
   - eu: daude
     es: są
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Apteka jest na ulicy' }
+  - { eu: 'Liburuak mahaian daude', es: 'Książki są na stole' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Uczeń jest w klasie' }
+  - { eu: 'Aita tabernan dago', es: 'Tata jest w barze' }
+  - { eu: 'Ni euskaltegian nago', es: 'Jestem w euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao jest w Bizkai' }
+  - { eu: 'Non nago?', es: 'Gdzie jestem?' }
 ---
 
 Znasz już sufiks **`-(e)n`** z lekcji „Gdzie mieszkasz” (*Bilbon bizi naiz*). Tutaj zastosujemy go do dzielnicy: gdzie co jest.

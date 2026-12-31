@@ -42,6 +42,16 @@ exercises:
     es: Bine, mulțumesc
   - eu: Ni ere ondo
     es: Și eu sunt bine
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Sunt Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Tu ești Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'El este Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Sunt Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Ea este Maialen' }
+  - { eu: 'Zer moduz?', es: 'Ce mai faci?' }
+  - { eu: 'Ni ere ondo', es: 'Și eu sunt bine' }
 ---
 
 Pentru a te prezenta în bască este suficientă o formulă foarte simplă: **Ni** (eu) + numele tău + **naiz** (sunt).

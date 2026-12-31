@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (공원에, 공원으로): 목적지에는 "-ra"(NORA 격)가 붙습니다. "공원에서, 공원 안에"를 뜻하는 "parkean"과 혼동하지 마세요.'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: '"Zertara zoaz tabernara?"는 무슨 뜻인가요?'

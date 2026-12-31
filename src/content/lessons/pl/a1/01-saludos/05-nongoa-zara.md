@@ -65,6 +65,16 @@ exercises:
     es: Mieszkam w Donostii
   - eu: Madrilen bizi naiz
     es: Mieszkam w Madrycie
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'Jestem z Donostii' }
+  - { eu: 'Donostian bizi naiz', es: 'Mieszkam w Donostii' }
+  - { eu: 'Iruñekoa naiz', es: 'Jestem z Pampeluny' }
+  - { eu: 'Iruñean bizi naiz', es: 'Mieszkam w Pampelunie' }
+  - { eu: 'Norekin bizi zara?', es: 'Z kim mieszkasz?' }
+  - { eu: 'Bakarrik bizi naiz', es: 'Mieszkam sam/sama' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'Mieszkam z rodzicami' }
 ---
 
 Ta lekcja omawia dwa często mylone pytania: **skąd jesteś** (pochodzenie) i **gdzie mieszkasz** (obecne miejsce zamieszkania). W języku baskijskim tworzy się je za pomocą różnych przyrostków.

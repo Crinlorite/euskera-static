@@ -68,6 +68,14 @@ exercises:
     es: Заповядай!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Много благодаря, беше много вкусно
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Петнайсет евро и двайсет цента' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Ще платя в брой' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Ето ви рестото' }
+  - { eu: 'Zuri! Agur!', es: 'Аз ви благодаря! Довиждане!' }
+  - { eu: 'Hurrengora arte!', es: 'До следващия път!' }
 ---
 
 Краят на храненето има свой малък сценарий: искаш сметката, плащаш и се сбогуваш.

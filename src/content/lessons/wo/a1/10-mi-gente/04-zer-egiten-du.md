@@ -80,6 +80,14 @@ exercises:
     es: Moo ngi dëkk moom rekk
   - eu: Lagunekin bizi da
     es: Moo ngi dëkk ak ay xaritam
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 Bu nga xamee wone nit (*Hau X da*), li ci topp mooy **wax lan lay def nit ki**: fan la dëkk, fan la liggéey, ñaata at la am, naka la bésam mel. Konjugesooŋ (conjugaison) bépp ci **persona bu ñetteel** la, moom lañuy jëfandikoo fii.

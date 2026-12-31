@@ -73,6 +73,15 @@ exercises:
     es: money
   - eu: kanbioa
     es: change (money back)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'The bottle costs 4 euros' }
+  - { eu: 'Hau garestia da!', es: 'This is expensive!' }
+  - { eu: 'Merkeak ere ez!', es: 'They aren''t cheap either!' }
+  - { eu: 'Zenbat da dena?', es: 'How much is everything?' }
+  - { eu: 'Tori!', es: 'Here you go!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Here''s your change' }
 ---
 
 To go shopping, you need to know how to ask for the price and understand the answer. In Basque, there are two basic questions, depending on whether you're looking at a specific product on the counter or you're ready to pay.

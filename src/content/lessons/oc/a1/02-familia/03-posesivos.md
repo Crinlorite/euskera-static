@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "eth mèn / era mia", eth possessiu de "ni" (jo), e va deuant deth substantiu: "nire ama". Non lo confones damb "zure" (eth tòn / era tua) ne damb "bere" (eth sòn / era sua).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Com dides "era nòsta casa" en basc?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" ei eth possessiu de "nosati".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'era mia mair' }
+  - { eu: 'Zure aita', es: 'eth tòn pair' }
+  - { eu: 'Bere arreba', es: 'era sua fraia (d''eth)' }
+  - { eu: 'Gure etxea', es: 'era nòsta casa' }
+  - { eu: 'Zuen lagunak', es: 'es vòsti amics' }
+  - { eu: 'Beren autoa', es: 'eth sòn coche (d''eri)' }
+  - { eu: 'Nire aita Mattin da', es: 'Eth mèn pair ei Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: 'D''on ei era tua mair?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Era sua fraia ei de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Es nòsti pairins viuen en Bilbao' }
 ---
 
 Es possessius en basc se plaçen **dauant deth substantiu**, com en aranés. Non cambien de forma segon eth genre der objecte possedit (non i a "mèn/mia", sonque *nire*).

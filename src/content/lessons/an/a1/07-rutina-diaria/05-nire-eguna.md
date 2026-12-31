@@ -82,6 +82,14 @@ exercises:
     es: ta casa
   - eu: ohera
     es: a o leito
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: '¿A qué hora te devantas?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: '¿A qué hora almuerzas?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: '¿A qué hora minchas?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '¿A qué hora ixes de casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: '¿A qué hora cenas?' }
 ---
 
 Esta lección achunta tot lo d'a unidat: hora, momentos d'o día, verbos de rutina y frecuencia. L'obchectivo ye que puedas contar o tuyo día completo en basco de prencipio a fin.

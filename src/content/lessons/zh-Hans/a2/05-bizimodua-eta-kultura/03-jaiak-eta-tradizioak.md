@@ -70,6 +70,11 @@ exercises:
     - { eu: "Aste Nagusia", es: "毕尔巴鄂大周节" }
     - { eu: "Aratusteak", es: "狂欢节" }
     - { eu: "Santa Agata", es: "挨家挨户唱歌" }
+- id: ex-a2-bz3-fb1
+  type: fill-in-blank
+  prompt: '不仅在多诺斯蒂亚，在毕尔巴鄂也是 = Ez bakarrik Donostian, baita Bilbon ___.'
+  answers: ['ere']
+  explanation: '*Ez bakarrik X, baita Y ere* = “不仅 X，Y 也是”：*baita* 放在所补充的内容前面，*ere* 放在后面。'
 ---
 
 本课将为你提供谈论**节日和习俗**以及**比较时代和地点**（“以前……现在”、“在X和Y都……”）的工具。这是A2级别任何文化对话中必不可少的词汇。

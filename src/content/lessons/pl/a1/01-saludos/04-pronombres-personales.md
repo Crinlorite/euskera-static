@@ -54,6 +54,18 @@ exercises:
     - "Ni ez ikaslea naiz"
   answer: 1
   explanation: "W języku baskijskim przeczenie tworzy się następująco: PODMIOT + ez + CZASOWNIK + orzecznik."
+- id: ex-04-pp-fc
+  type: flashcards
+  cards:
+  - { eu: 'Ni ikaslea naiz', es: 'Ja jestem studentem/studentką' }
+  - { eu: 'Zu irakaslea zara', es: 'Ty jesteś nauczycielem/nauczycielką' }
+  - { eu: 'Hura medikua da', es: 'On/ona jest lekarzem' }
+  - { eu: 'Gu lagunak gara', es: 'My jesteśmy przyjaciółmi' }
+  - { eu: 'Zuek anaiak zarete', es: 'Wy jesteście braćmi' }
+  - { eu: 'Haiek umeak dira', es: 'Oni/one są dziećmi' }
+  - { eu: 'Ni ez naiz Egoitz', es: 'Ja nie jestem Egoitz' }
+  - { eu: 'Hau ez da nire kalea', es: 'To nie jest moja ulica' }
+  - { eu: 'Gu ez gara ikasleak', es: 'My nie jesteśmy studentami' }
 ---
 
 W standardowym języku baskijskim (*euskara batua*) istnieje siedem zaimków osobowych:

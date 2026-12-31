@@ -33,6 +33,15 @@ exercises:
   - الحمو (با الراجل/المرا)
   answer: 1
   explanation: '"Biloba" معناها الحفيد ولا الحفيدة. ماعندهاش علامة ديال المذكر ولا المؤنث.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'الخوت والخواتات' }
+  - { eu: 'aitona-amonak', es: 'الجدود' }
+  - { eu: 'seme-alabak', es: 'الولاد والبنات' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'جدي سميتو Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'الجدة ظريفة بزاف' }
+  - { eu: 'Bi biloba ditu', es: 'عندو جوج حفاد' }
 ---
 
 الجدود فالباسكية هوما **aitona** (الجد) و **amona** (الجدة). فالجمع، كيفضلو الشكل المجموع **aitona-amonak**، اللي معناه "الجدود" (بجوج مع بعض). غادي تشوف حتى *aiton-amonak*، الشكل التقليدي؛ والقاموس ديال Euskaltzaindia كيعطي *aitona-amonak*.

@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '„Nondik” = „de unde”: întreabă despre origine. Nu îl confunda cu „nora” (încotro), care întreabă despre destinație: „Nora zoaz?” (încotro mergi?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

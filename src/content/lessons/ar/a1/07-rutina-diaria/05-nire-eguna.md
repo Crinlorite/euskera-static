@@ -82,6 +82,14 @@ exercises:
     es: إلى المنزل
   - eu: ohera
     es: إلى السرير
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'في أي ساعة تنهض؟' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'في أي ساعة تتناول فطورك؟' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'في أي ساعة تتناول غداءك؟' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'في أي ساعة تخرج من المنزل؟' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'في أي ساعة تتناول عشاءك؟' }
 ---
 
 يجمع هذا الدرس كل ما في الوحدة: الساعة، أوقات اليوم، أفعال الروتين والتكرار. الهدف هو أن تتمكن من حكاية يومك بالكامل باللغة الباسكية من البداية إلى النهاية.

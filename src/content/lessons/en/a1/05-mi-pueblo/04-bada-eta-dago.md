@@ -43,6 +43,7 @@ exercises:
   prompt: 'Negation: There is no bakery here = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'With "ez dago" (there is no), the noun takes "-rik" after a vowel: "okindegi" + rik = "okindegirik". After a consonant it is "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Key difference between \"dago\" and \"badago\":"

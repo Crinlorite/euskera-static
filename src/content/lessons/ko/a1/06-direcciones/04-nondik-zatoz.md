@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "어디에서": 출발지를 묻습니다. 목적지를 묻는 "nora"(어디로)와 혼동하지 마세요: "Nora zoaz?" (어디로 가요?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

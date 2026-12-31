@@ -72,6 +72,16 @@ exercises:
     es: 조용히 지냈어요
   - eu: Asko ikasi dut
     es: 많이 배웠어요
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: '매일 7시에 잠에서 깨요' }
+  - { eu: 'Normalean kafea hartzen dut', es: '보통은 커피를 마셔요' }
+  - { eu: 'Gaur tea hartu dut', es: '오늘은 차를 마셨어요' }
+  - { eu: 'Etxetik atera naiz', es: '집에서 나왔어요' }
+  - { eu: 'Tostadak jan ditut', es: '토스트를 먹었어요' }
+  - { eu: 'Lagunekin hitz egin dut', es: '친구들과 이야기했어요' }
+  - { eu: 'Lo-kuluxka egin dut', es: '낮잠을 잤어요' }
 ---
 
 이 과에서는 단원의 모든 내용을 종합합니다: 두 가지 조동사를 사용하는 최근 과거 시제, 시간 표현, 하루의 각 시간대, 그리고 일상 동사. 목표는 여러분이 하루 전체에 대해 이야기할 수 있게 되는 것입니다.

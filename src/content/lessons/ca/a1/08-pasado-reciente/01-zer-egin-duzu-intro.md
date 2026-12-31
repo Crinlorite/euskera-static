@@ -73,6 +73,17 @@ exercises:
     es: he esmorzat
   - eu: esnatu naiz
     es: m'he despertat
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'vaig' }
+  - { eu: 'Joan naiz', es: 'he anat' }
+  - { eu: 'Jaten dut', es: 'menjo' }
+  - { eu: 'Jan dut', es: 'he menjat' }
+  - { eu: 'Etortzen naiz', es: 'vinc' }
+  - { eu: 'Etorri naiz', es: 'he vingut' }
+  - { eu: 'Ikusten dut', es: 'veig' }
+  - { eu: 'Ikusi dut', es: 'he vist' }
 ---
 
 En basc, per explicar el que has fet fa poc —sobretot avui—, s'utilitza l'**orainaldi burutua** (literalment "present perfet"), que equival a l'*he menjat / he anat* del català. És el que es coneix com a **passat recent**.

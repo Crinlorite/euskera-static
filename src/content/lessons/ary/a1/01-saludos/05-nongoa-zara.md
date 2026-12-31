@@ -65,6 +65,16 @@ exercises:
     es: ساكن فدونوستيا
   - eu: Madrilen bizi naiz
     es: ساكن فمدريد
+- id: ex-05-nz-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Donostiakoa naiz', es: 'أنا من دونوستيا' }
+  - { eu: 'Donostian bizi naiz', es: 'ساكن فدونوستيا' }
+  - { eu: 'Iruñekoa naiz', es: 'أنا من بامبلونا' }
+  - { eu: 'Iruñean bizi naiz', es: 'ساكن فبامبلونا' }
+  - { eu: 'Norekin bizi zara?', es: 'مع من ساكن؟' }
+  - { eu: 'Bakarrik bizi naiz', es: 'ساكن بوحدي' }
+  - { eu: 'Gurasoekin bizi naiz', es: 'ساكن مع والديا' }
 ---
 
 هاد الدرس فيه جوج سؤالات كيتخلطو بزاف: **منين نتا** (الأصل) و**فين ساكن** (السكنى دابا). فالباسكية كيتبناو بلواحق مختلفين.

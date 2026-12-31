@@ -68,6 +68,14 @@ exercises:
     es: Tessék!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Köszönöm szépen, nagyon finom volt
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Tizenöt euró húsz cent' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Készpénzzel fizetek' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Tessék, a visszajáró' }
+  - { eu: 'Zuri! Agur!', es: 'Én köszönöm! Viszlát!' }
+  - { eu: 'Hurrengora arte!', es: 'A következő alkalomig!' }
 ---
 
 Az étkezés lezárásának megvan a maga kis forgatókönyve: számlát kérni, fizetni és elköszönni.

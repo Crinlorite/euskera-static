@@ -42,6 +42,16 @@ exercises:
     es: Bien, merci
   - eu: Ni ere ondo
     es: Moi aussi, ça va bien
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'Je suis Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Es-tu Hodei ?' }
+  - { eu: 'Hura Hodei da', es: 'Lui, c''est Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'Je suis Maialen' }
+  - { eu: 'Hura Maialen da', es: 'Elle, c''est Maialen' }
+  - { eu: 'Zer moduz?', es: 'Comment ça va ?' }
+  - { eu: 'Ni ere ondo', es: 'Moi aussi, bien' }
 ---
 
 Pour te présenter en basque, une formule très simple suffit : **Ni** (je) + ton prénom + **naiz** (suis).

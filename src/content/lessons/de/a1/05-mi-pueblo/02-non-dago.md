@@ -44,6 +44,7 @@ exercises:
   - Zein tokitan
   - Zer lekutan
   - Zer tokitan
+  explanation: '"Non" = „wo“. Mit "dago" fragst du nach einer einzigen Sache; sind es mehrere, verwendet man "daude": "Non daude?" (wo sind sie?).'
 - id: ex-nd-mc2
   type: multiple-choice
   prompt: '"Banketxean nago" bedeutet...'
@@ -89,6 +90,16 @@ exercises:
     es: er/sie/es ist
   - eu: daude
     es: sie sind
+- id: ex-nd-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botika kalean dago', es: 'Die Apotheke ist in der Straße' }
+  - { eu: 'Liburuak mahaian daude', es: 'Die Bücher sind auf dem Tisch' }
+  - { eu: 'Ikaslea ikasgelan dago', es: 'Der Schüler ist im Klassenzimmer' }
+  - { eu: 'Aita tabernan dago', es: 'Papa ist in der Bar' }
+  - { eu: 'Ni euskaltegian nago', es: 'Ich bin im Euskaltegi' }
+  - { eu: 'Bilbo Bizkaian dago', es: 'Bilbao ist in Bizkaia' }
+  - { eu: 'Non nago?', es: 'Wo bin ich?' }
 ---
 
 Du kennst bereits das Suffix **`-(e)n`** aus der Lektion „Wo du wohnst“ (*Bilbon bizi naiz*). Hier wenden wir es auf das Viertel an: wo sich die einzelnen Dinge befinden.

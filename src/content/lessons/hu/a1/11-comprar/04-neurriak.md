@@ -80,6 +80,17 @@ exercises:
     es: egy kicsit
   - eu: nahikoa
     es: elég
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'egy kiló alma' }
+  - { eu: 'bi kilo tomate', es: 'két kiló paradicsom' }
+  - { eu: 'kilo erdi piper', es: 'fél kiló paprika' }
+  - { eu: 'litro bat ur', es: 'egy liter víz' }
+  - { eu: 'litro erdi esne', es: 'fél liter tej' }
+  - { eu: 'pakete bat makarroi', es: 'egy csomag makaróni' }
+  - { eu: 'botila bat ardo', es: 'egy üveg bor' }
+  - { eu: 'lata bat tomate', es: 'egy doboz paradicsomkonzerv' }
 ---
 
 Ha tudsz konkrét mennyiségeket kérni, az a különbség az "egy alma" és az "egy kiló alma" között. A baszk minta nagyon szabályos, és mindig ugyanaz.

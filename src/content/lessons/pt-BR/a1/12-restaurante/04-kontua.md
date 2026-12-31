@@ -68,6 +68,14 @@ exercises:
     es: Aqui está!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Muito obrigado, estava muito bom
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Quinze euros e vinte centavos' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Vou pagar em dinheiro' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aqui está o troco' }
+  - { eu: 'Zuri! Agur!', es: 'Eu que agradeço! Tchau!' }
+  - { eu: 'Hurrengora arte!', es: 'Até a próxima!' }
 ---
 
 O encerramento da refeição tem seu pequeno roteiro: pedir a conta, pagar e se despedir.

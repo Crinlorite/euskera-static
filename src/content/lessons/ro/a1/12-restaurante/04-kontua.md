@@ -68,6 +68,14 @@ exercises:
     es: Poftim!
   - eu: Eskerrik asko, oso goxo zegoen
     es: Mulțumesc mult, a fost foarte bun
+- id: ex-kont-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hamabost euro eta hogei zentimo', es: 'Cincisprezece euro și douăzeci de cenți' }
+  - { eu: 'Eskudirutan ordainduko dut', es: 'Voi plăti în numerar' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aici aveți restul' }
+  - { eu: 'Zuri! Agur!', es: 'Eu îți mulțumesc! La revedere!' }
+  - { eu: 'Hurrengora arte!', es: 'Pe data viitoare!' }
 ---
 
 Sfârșitul mesei are propriul său mic scenariu: să ceri nota de plată, să plătești și să îți iei la revedere.

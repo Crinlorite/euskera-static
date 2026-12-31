@@ -82,6 +82,14 @@ exercises:
     es: haza
   - eu: ohera
     es: ágyba
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'Hány órakor kelsz fel?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'Hány órakor reggelizel?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'Hány órakor ebédelsz?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'Hány órakor indulsz el otthonról?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'Hány órakor vacsorázol?' }
 ---
 
 Ez a lecke összekapcsolja az egység minden elemét: az időt, a napszakokat, a napi rutin igéit és a gyakoriságot. A cél az, hogy elejétől a végéig baszkul el tudd mesélni a teljes napodat.

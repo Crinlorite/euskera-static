@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "jóge fan": dafay laaj barab bi nit jóge. Bul ko jaxase ak "nora" (jëm fan), biy laaj barab bi nit jëm: "Nora zoaz?" (fan ngay dem?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

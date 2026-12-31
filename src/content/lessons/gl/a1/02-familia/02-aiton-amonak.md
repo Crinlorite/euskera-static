@@ -33,6 +33,15 @@ exercises:
   - o sogro
   answer: 1
   explanation: '"Biloba" é neto/neta. Non ten marca de xénero.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'irmáns e irmás' }
+  - { eu: 'aitona-amonak', es: 'avós' }
+  - { eu: 'seme-alabak', es: 'fillos e fillas' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'O meu avó é Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'A avoa é moi amable' }
+  - { eu: 'Bi biloba ditu', es: 'Ten dous netos' }
 ---
 
 Os avós en éuscaro son **aitona** (avó) e **amona** (avoa). En plural, prefírese a forma combinada **aitona-amonak**, que significa "avós" (os dous xuntos). Tamén verás *aiton-amonak*, a forma tradicional; o dicionario de Euskaltzaindia dá *aitona-amonak*.

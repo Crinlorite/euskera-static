@@ -78,6 +78,17 @@ exercises:
     es: 12時です
   - eu: ordu
     es: 時間
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 バスク語では、時間は動詞 **izan** (〜である) を使って表現します。そして、「1時」の場合を除き、時間は常に**複数形**になります。文字通りには *「5時たちです」*、*「8時たちです」* のようになります。最初は奇妙に聞こえるかもしれませんが、パターンは非常に規則的です。

@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. الأعداد الأربعة الأولى هي: bat (1)، bi (2)، hiru (3)، lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: ليس لدي إخوة (نفي بـ -rik)
   - eu: Zenbat urte dituzu?
     es: كم عمرك؟
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'لدي أخ واحد' }
+  - { eu: 'Bi anaia ditut', es: 'لدي أخوان' }
+  - { eu: 'Ez dut anaiarik', es: 'ليس لدي إخوة' }
+  - { eu: 'Hiru seme ditut', es: 'لدي ثلاثة أبناء' }
+  - { eu: 'Familia handi bat dut', es: 'لدي عائلة كبيرة' }
+  - { eu: 'Zure familia handia da?', es: 'هل عائلتك كبيرة؟' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'عمري ثلاثون عامًا' }
 ---
 
 للتحدث عن عدد أفراد العائلة، نستخدم:

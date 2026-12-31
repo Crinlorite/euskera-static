@@ -78,6 +78,17 @@ exercises:
     es: Fukk ak ñaari waxtu la
   - eu: ordu
     es: waxtu
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 Ci euskera, waxtu bi dees na ko tabax ak jëf (verbe) **izan** (nekk). Benn waxtu rekk moo wuute: yeneen waxtu yépp **ci plireer (pluriel)** lañu. Baat ak baat: *"ñooy juróom yi"*, *"ñooy juróom-ñett yi"*. Ci njëlbéen dafay jaaxal, waaye modeelu kàddu bi day dëppoo.

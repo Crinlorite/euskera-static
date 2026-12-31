@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = ci kaw; safaanam mooy "azpian", maanaam ci suuf. Pozisyoŋ bi dafay topp tur bi, du ni ci wolof: "mahaiaren gainean" (ci kaw taabal bi).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" maanaam mooy, ci seen sàq:'

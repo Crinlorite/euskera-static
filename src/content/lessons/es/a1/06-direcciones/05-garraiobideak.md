@@ -34,6 +34,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Voy a Pamplona en tren = Iruñera ___ noa.'
     answers: [trenez]
+    explanation: '"Tren" + ez = "trenez" (en tren): el medio de transporte lleva "-z", y "-ez" tras consonante. "Iruñera" es el destino (a Pamplona).'
   - id: ex-ga-mc2
     type: multiple-choice
     prompt: '"Bilbora hegazkinez doaz" significa…'

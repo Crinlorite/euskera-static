@@ -35,6 +35,7 @@ exercises:
     type: fill-in-blank
     prompt: 'Vamos al parque = Parke___ goaz.'
     answers: [ra, rat]
+    explanation: '"Parke" + ra = "parkera" (al parque): el destino lleva "-ra" (caso NORA). No lo confundas con "parkean", que es "en el parque".'
   - id: ex-nz-mc3
     type: multiple-choice
     prompt: '¿Qué quiere decir "Zertara zoaz tabernara?"'

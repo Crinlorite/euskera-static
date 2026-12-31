@@ -45,6 +45,7 @@ exercises:
   prompt: Na minha cidade não há hospital = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Não há" = "ez dago" + substantivo com "-rik": "ospitalerik". Já para dizer que há um, usa-se "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Que pergunta faz alguém que quer saber onde fica a padaria?

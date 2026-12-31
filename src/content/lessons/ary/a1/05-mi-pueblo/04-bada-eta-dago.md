@@ -43,6 +43,7 @@ exercises:
   prompt: 'النفي: هنا ما كاينش فران = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'مع "ez dago" (ما كاينش)، الاسم كياخد "-rik" من بعد حرف علة: "okindegi" + rik = "okindegirik". ومن بعد حرف ساكن كتولي "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "الفرق المهم بين \"dago\" و\"badago\":"

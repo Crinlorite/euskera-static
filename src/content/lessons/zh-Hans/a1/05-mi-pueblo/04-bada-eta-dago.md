@@ -43,6 +43,7 @@ exercises:
   prompt: 否定句：这里没有面包店 = Hemen ez dago okindegi___。
   answers:
   - rik
+  explanation: '"Ez dago"（没有）后面的名词要变形：以元音结尾时加 "-rik"："okindegi" + rik = "okindegirik"；以辅音结尾时加 "-ik"。'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "\"dago\" 和 \"badago\" 的关键区别是："

@@ -45,6 +45,7 @@ exercises:
   prompt: In meinem Dorf gibt es kein Krankenhaus = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '„Es gibt kein/e/n“ = „ez dago“ + Substantiv mit „-rik“: „ospitalerik“. Um dagegen zu sagen, dass es eines gibt, verwendet man „bat“: „ospitale bat dago“.'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Welche Frage stellt jemand, der wissen möchte, wo die Bäckerei ist?

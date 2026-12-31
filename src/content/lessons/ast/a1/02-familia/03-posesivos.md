@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "mio", el posesivu de "ni" (yo), y va delantre del sustantivu: "nire ama". Nun lu confundas con "zure" (to) nin con "bere" (so).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: ¿Cómo se diz "la nuesa casa" n'eusquera?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" ye''l posesivu de "nós".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'la mio madre' }
+  - { eu: 'Zure aita', es: 'el to padre' }
+  - { eu: 'Bere arreba', es: 'la so hermana (d''él)' }
+  - { eu: 'Gure etxea', es: 'la nuesa casa' }
+  - { eu: 'Zuen lagunak', es: 'los vuesos amigos' }
+  - { eu: 'Beren autoa', es: 'el so coche (d''ellos)' }
+  - { eu: 'Nire aita Mattin da', es: 'El mio padre ye Mattin' }
+  - { eu: 'Zure ama nongoa da?', es: '¿D''ónde ye la to madre?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'La so hermana ye de Donostia' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Los nuesos güelos viven en Bilbao' }
 ---
 
 Los posesivos n'eusquera colóquense **delantre del sustantivu**, igual que n'asturianu. Nun cambien de forma según el xéneru del oxetu poseyíu (nun hai "míu/mía", solo *nire*).

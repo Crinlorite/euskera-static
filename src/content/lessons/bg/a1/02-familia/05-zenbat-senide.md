@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. Първите четири числа са: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: нямам братя (отрицание с -rik)
   - eu: Zenbat urte dituzu?
     es: На колко години си?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Имам един брат' }
+  - { eu: 'Bi anaia ditut', es: 'Имам двама братя' }
+  - { eu: 'Ez dut anaiarik', es: 'Нямам братя' }
+  - { eu: 'Hiru seme ditut', es: 'Имам трима сина' }
+  - { eu: 'Familia handi bat dut', es: 'Имам голямо семейство' }
+  - { eu: 'Zure familia handia da?', es: 'Голямо ли е семейството ти?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'На тридесет години съм' }
 ---
 
 За да говорим колко членове има едно семейство, използваме:

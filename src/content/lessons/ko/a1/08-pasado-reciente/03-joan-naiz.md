@@ -91,6 +91,15 @@ exercises:
     es: 아프게 되었다
   - eu: egon naiz
     es: 있었다 / 지냈다
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: '나는 갔다' }
+  - { eu: 'Joan zara', es: '너는 갔다' }
+  - { eu: 'Joan da', es: '그/그녀는 갔다' }
+  - { eu: 'Joan gara', es: '우리는 갔다' }
+  - { eu: 'Joan zarete', es: '너희는 갔다' }
+  - { eu: 'Joan dira', es: '그들은 갔다' }
 ---
 
 **자동사**는 **목적어를 갖지 않는** 동사입니다. 누구도 *무언가를 가지* 않습니다 — 그냥 *일어나고*, *가고*, *옵니다*. 바스크어에서는 이런 동사들은 **izan** (naiz, zara, da…) 조동사를 사용합니다. 최근 과거 시제의 공식은 다음과 같습니다:

@@ -51,6 +51,11 @@ exercises:
     es: pares (els)
   - eu: anai-arrebak
     es: germans i germanes
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'L''Egoitz és un home i diu: "La meva germana és la Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'La germana d''un home és "arreba"; la d''una dona, "ahizpa".'
 ---
 
 El basc té una particularitat molt interessant en el vocabulari familiar: **la paraula per a "germana" depèn de si és germana d'un home o d'una dona**.

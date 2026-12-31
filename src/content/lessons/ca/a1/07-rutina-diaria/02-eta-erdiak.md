@@ -81,6 +81,17 @@ exercises:
     es: Són les vuit menys deu
   - eu: Sei eta erdiak dira
     es: Són les sis i mitja
+- id: ex-02-ee-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bat eta erdiak dira', es: '1:30' }
+  - { eu: 'Hirurak eta bost dira', es: '3:05' }
+  - { eu: 'Bostak eta laurden dira', es: '5:15' }
+  - { eu: 'Bost eta erdiak dira', es: '5:30' }
+  - { eu: 'Seiak eta hogei dira', es: '6:20' }
+  - { eu: 'Zortziak hogei gutxi dira', es: '7:40' }
+  - { eu: 'Bederatziak laurden gutxi dira', es: '8:45' }
+  - { eu: 'Hamarrak hamar gutxi dira', es: '9:50' }
 ---
 
 Per als minuts en basc hi ha tres construccions que ho dominen gairebé tot: **eta erdiak** (i mitja), **eta laurden** (i quart) i **gutxi** (menys). El truc és saber on es col·loca cada cosa.

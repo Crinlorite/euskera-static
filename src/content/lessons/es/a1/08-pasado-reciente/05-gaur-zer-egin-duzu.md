@@ -54,6 +54,16 @@ exercises:
       - { eu: Hamaiketan oheratu naiz, es: Me he acostado a las once }
       - { eu: Lasai egon naiz, es: He estado tranquilo/a }
       - { eu: Asko ikasi dut, es: He aprendido mucho }
+  - id: ex-05-gze-mp
+    type: match-pairs
+    pairs:
+    - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Cada día me despierto a las siete' }
+    - { eu: 'Normalean kafea hartzen dut', es: 'Normalmente tomo café' }
+    - { eu: 'Gaur tea hartu dut', es: 'Hoy he tomado té' }
+    - { eu: 'Etxetik atera naiz', es: 'He salido de casa' }
+    - { eu: 'Tostadak jan ditut', es: 'He comido tostadas' }
+    - { eu: 'Lagunekin hitz egin dut', es: 'He hablado con amigos' }
+    - { eu: 'Lo-kuluxka egin dut', es: 'Me he echado la siesta' }
 ---
 
 Esta lección reúne todo el material de la unidad: pasado reciente con los dos auxiliares, marcadores temporales, partes del día y verbos cotidianos. El objetivo es que puedas contar tu día completo.

@@ -41,6 +41,15 @@ exercises:
     es: Hogy hívnak?
   - eu: Nire izena Egoitz da
     es: A nevem Egoitz
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Mi a neved?' }
+  - { eu: 'Zein da bere izena?', es: 'Mi az ő neve?' }
+  - { eu: 'Nire izena Egoitz da', es: 'A nevem Egoitz' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Egoitz a neved?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Az ő neve Egoitz' }
+  - { eu: 'Egoitz naiz', es: 'Egoitz vagyok' }
 ---
 
 Kétféle, egyformán helyes módon kérdezhetsz rá valakinek a nevére:

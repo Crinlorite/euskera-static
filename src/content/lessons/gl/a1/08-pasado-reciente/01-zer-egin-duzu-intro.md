@@ -73,6 +73,17 @@ exercises:
     es: almorcei
   - eu: esnatu naiz
     es: espertei
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'vou' }
+  - { eu: 'Joan naiz', es: 'fun' }
+  - { eu: 'Jaten dut', es: 'como' }
+  - { eu: 'Jan dut', es: 'comín' }
+  - { eu: 'Etortzen naiz', es: 'veño' }
+  - { eu: 'Etorri naiz', es: 'vin (de vir)' }
+  - { eu: 'Ikusten dut', es: 'vexo' }
+  - { eu: 'Ikusi dut', es: 'vin (de ver)' }
 ---
 
 No éuscaro, para contar o que fixeches hai pouco —sobre todo hoxe— úsase o **orainaldi burutua** (literalmente "presente perfecto"), que equivale ao *comín / fun* do galego. É o que se coñece como **pasado recente**.

@@ -33,6 +33,15 @@ exercises:
   - teść
   answer: 1
   explanation: „Biloba” oznacza wnuka/wnuczkę. Nie ma oznaczenia rodzaju.
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'bracia i siostry' }
+  - { eu: 'aitona-amonak', es: 'dziadkowie' }
+  - { eu: 'seme-alabak', es: 'synowie i córki' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Mój dziadek to Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'Babcia jest bardzo miła' }
+  - { eu: 'Bi biloba ditu', es: 'Ma dwoje wnuków' }
 ---
 
 Dziadkowie w języku baskijskim to **aitona** (dziadek) i **amona** (babcia). W liczbie mnogiej preferowana jest forma łączona **aitona-amonak**, która oznacza „dziadkowie” (oboje razem). Zobaczysz też *aiton-amonak*, formę tradycyjną; słownik Euskaltzaindia podaje *aitona-amonak*.

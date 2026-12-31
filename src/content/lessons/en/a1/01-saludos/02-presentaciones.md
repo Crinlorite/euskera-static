@@ -42,6 +42,16 @@ exercises:
     es: Fine, thank you
   - eu: Ni ere ondo
     es: I'm fine too
+- id: ex-02-pres-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ni Hodei naiz', es: 'I am Hodei' }
+  - { eu: 'Zu Hodei zara?', es: 'Are you Hodei?' }
+  - { eu: 'Hura Hodei da', es: 'He is Hodei' }
+  - { eu: 'Ni Maialen naiz', es: 'I am Maialen' }
+  - { eu: 'Hura Maialen da', es: 'She is Maialen' }
+  - { eu: 'Zer moduz?', es: 'How are you?' }
+  - { eu: 'Ni ere ondo', es: 'I''m fine too' }
 ---
 
 To introduce yourself in Basque, you only need a very simple formula: **Ni** (I) + your name + **naiz** (am).

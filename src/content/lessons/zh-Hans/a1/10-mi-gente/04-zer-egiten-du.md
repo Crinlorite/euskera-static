@@ -80,6 +80,14 @@ exercises:
     es: 他/她独自居住
   - eu: Lagunekin bizi da
     es: 他/她和朋友们一起住
+- id: ex-10-04-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Non bizi da?', es: 'Iruñean bizi da' }
+  - { eu: 'Norekin bizi da?', es: 'Bikotekidearekin bizi da' }
+  - { eu: 'Zenbat urte ditu?', es: 'Hogeita hamar urte ditu' }
+  - { eu: 'Zer da bera?', es: 'Medikua da' }
+  - { eu: 'Non egiten du lan?', es: 'Ospitalean lan egiten du' }
 ---
 
 一旦你会介绍某个人（*Hau X da*），下一个自然的步骤就是**讲述这个人做什么**：住在哪里、在哪里工作、几岁、日常生活是怎样的。所有的动词变位都用**第三人称**，所以这里我们就练习这一点。

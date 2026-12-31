@@ -80,6 +80,17 @@ exercises:
     es: 少し
   - eu: nahikoa
     es: 十分
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'りんご1キロ' }
+  - { eu: 'bi kilo tomate', es: 'トマト2キロ' }
+  - { eu: 'kilo erdi piper', es: 'ピーマン半キロ' }
+  - { eu: 'litro bat ur', es: '水1リットル' }
+  - { eu: 'litro erdi esne', es: '牛乳半リットル' }
+  - { eu: 'pakete bat makarroi', es: 'マカロニ1パック' }
+  - { eu: 'botila bat ardo', es: 'ワイン1本' }
+  - { eu: 'lata bat tomate', es: 'トマト1缶' }
 ---
 
 具体的な量を頼めるかどうかが、「りんご1個」と「りんご1キロ」の分かれ目です。バスク語のパターンはとても規則的で、いつも同じです。

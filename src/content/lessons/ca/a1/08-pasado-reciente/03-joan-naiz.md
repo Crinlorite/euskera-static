@@ -91,6 +91,15 @@ exercises:
     es: he emmalaltit / m'he posat malalt
   - eu: egon naiz
     es: he estat
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'He anat' }
+  - { eu: 'Joan zara', es: 'Has anat' }
+  - { eu: 'Joan da', es: 'Ha anat' }
+  - { eu: 'Joan gara', es: 'Hem anat' }
+  - { eu: 'Joan zarete', es: 'Heu anat' }
+  - { eu: 'Joan dira', es: 'Han anat' }
 ---
 
 Els **verbs intransitius** són els que **no porten objecte**: ningú *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:

@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '« Parke » + ra = « parkera » (au parc, quand on y va) : la destination prend « -ra » (cas NORA). Ne le confonds pas avec « parkean », qui veut dire « dans le parc ».'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Que veut dire « Zertara zoaz tabernara? »

@@ -72,6 +72,16 @@ exercises:
     es: Nyugodt voltam
   - eu: Asko ikasi dut
     es: Sokat tanultam
+- id: ex-05-gze-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Egunero zazpietan esnatzen naiz', es: 'Minden nap hétkor ébredek' }
+  - { eu: 'Normalean kafea hartzen dut', es: 'Általában kávét iszom' }
+  - { eu: 'Gaur tea hartu dut', es: 'Ma teát ittam' }
+  - { eu: 'Etxetik atera naiz', es: 'Elindultam otthonról' }
+  - { eu: 'Tostadak jan ditut', es: 'Pirítóst ettem' }
+  - { eu: 'Lagunekin hitz egin dut', es: 'Beszélgettem a barátaimmal' }
+  - { eu: 'Lo-kuluxka egin dut', es: 'Szundítottam egyet' }
 ---
 
 Ez a lecke az egység teljes anyagát összefogja: a közelmúltat a két segédigével, az időhatározókat, a napszakokat és a hétköznapi igéket. A cél az, hogy el tudd mesélni a teljes napodat.

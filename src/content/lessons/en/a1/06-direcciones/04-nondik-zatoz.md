@@ -65,6 +65,7 @@ exercises:
   - Zein lekutatik
   - Zer tokitatik
   - Zein tokitatik
+  explanation: '"Nondik" = "from where": it asks about the origin. Don''t confuse it with "nora" (where to), which asks about the destination: "Nora zoaz?" (where are you going?).'
 - id: ex-nzt-fc
   type: flashcards
   cards:

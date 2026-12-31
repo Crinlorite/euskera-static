@@ -82,6 +82,14 @@ exercises:
     es: домой
   - eu: ohera
     es: в кровать
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'Во сколько ты встаёшь?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'Во сколько ты завтракаешь?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'Во сколько ты обедаешь?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'Во сколько ты выходишь из дома?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'Во сколько ты ужинаешь?' }
 ---
 
 Этот урок объединяет всё из этого раздела: время, части дня, глаголы, описывающие рутину и частотность. Цель — чтобы вы смогли полностью рассказать о своём дне на баскском языке от начала до конца.

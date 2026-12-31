@@ -45,6 +45,7 @@ exercises:
   prompt: En mèn pòble non i a espitau = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Non i a" = "ez dago" + substantiu damb "-rik": "ospitalerik". En cambi, entà díder que n''i a un s''emplegue "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Quina qüestion hè bèth un que vò saber a on ei eth forn de pan?

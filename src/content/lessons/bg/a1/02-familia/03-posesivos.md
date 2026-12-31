@@ -34,6 +34,7 @@ exercises:
   - ene
   - neure
   - gure
+  explanation: '"Nire" = "мой, моя", притежателното местоимение от "ni" (аз), и стои пред съществителното: "nire ama". Не го бъркай със "zure" (твой) и "bere" (негов/неин).'
 - id: ex-pos-mc1
   type: multiple-choice
   prompt: Как казваш "нашата къща" на баски?
@@ -44,6 +45,19 @@ exercises:
   - beren etxea
   answer: 2
   explanation: '"Gure" е притежателната форма за "ние".'
+- id: ex-pos-fc
+  type: flashcards
+  cards:
+  - { eu: 'Nire ama', es: 'моята майка' }
+  - { eu: 'Zure aita', es: 'твоят баща' }
+  - { eu: 'Bere arreba', es: 'неговата сестра' }
+  - { eu: 'Gure etxea', es: 'нашата къща' }
+  - { eu: 'Zuen lagunak', es: 'вашите приятели' }
+  - { eu: 'Beren autoa', es: 'тяхната кола' }
+  - { eu: 'Nire aita Mattin da', es: 'Баща ми е Матин' }
+  - { eu: 'Zure ama nongoa da?', es: 'Откъде е майка ти?' }
+  - { eu: 'Bere arreba Donostiakoa da', es: 'Сестра му е от Доностия' }
+  - { eu: 'Gure aitona-amonak Bilbon bizi dira', es: 'Нашите баба и дядо живеят в Билбао' }
 ---
 
 Притежателните местоимения в баския стоят **пред съществителното**, както в българския ("моята майка"). Не се променят според рода на притежавания предмет (няма "мой/моя", има само *nire*).

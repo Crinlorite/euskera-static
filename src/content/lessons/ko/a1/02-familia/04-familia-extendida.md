@@ -32,6 +32,7 @@ exercises:
   - 할아버지
   - 장인/시아버지
   answer: 0
+  explanation: '"Lehengusu" = "사촌 (남자)"; "lehengusina"는 "사촌 (여자)"입니다. "시아버지/장인"은 "aitaginarreba"라고 합니다.'
 - id: ex-fe-fc
   type: flashcards
   cards:
@@ -53,6 +54,11 @@ exercises:
     es: 처남/매형/시동생
   - eu: koinata
     es: 처제/시누이/형수
+- id: ex-fe-fb1
+  type: fill-in-blank
+  prompt: '"Nire ___ Bilbon bizi da" = 제 삼촌은 빌바오에 살아요. ("izeba"처럼 "-ba"로 끝나는 단어입니다.)'
+  answers: ['osaba']
+  explanation: '"Osaba" = 삼촌; "izeba"는 "이모/고모"입니다.'
 ---
 
 부모, 형제, 자녀를 넘어 가족은 삼촌, 사촌, 조카, 그리고 배우자의 가족으로 확장됩니다. 여기에 가장 많이 사용되는 어휘가 있습니다.

@@ -94,6 +94,16 @@ exercises:
     es: Köszönöm szépen!
   - eu: Zuri!
     es: Én köszönöm! (válasz a köszönetre)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'Adjon egy kiló almát, kérem' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'Adna nekem egy kiló almát?' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'Egy kiló almát viszek' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'Milyet szeretne?' }
+  - { eu: 'Zenbat nahi duzu?', es: 'Mennyit szeretne?' }
+  - { eu: 'Pentsatu duzu?', es: 'Eldöntötte már?' }
+  - { eu: 'Zenbat da dena?', es: 'Mennyi lesz összesen?' }
 ---
 
 Ez a lecke azokat a mondatokat tanítja, amelyek a boltban újra meg újra előfordulnak. Négy-öt formulával szinte bármilyen helyzetet megoldhatsz.

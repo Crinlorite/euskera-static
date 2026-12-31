@@ -94,6 +94,16 @@ exercises:
     es: شكرا بزاف!
   - eu: Zuri!
     es: وانتا! (جواب على الشكر)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'عطيني كيلو ديال التفاح، عافاك' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'واش تعطيني كيلو ديال التفاح؟' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'غاناخد كيلو ديال التفاح' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'كيفاش بغيتيه؟' }
+  - { eu: 'Zenbat nahi duzu?', es: 'شحال بغيتي؟' }
+  - { eu: 'Pentsatu duzu?', es: 'واش فكرتي؟' }
+  - { eu: 'Zenbat da dena?', es: 'شحال كلشي؟' }
 ---
 
 هاد الدرس كيعلمك الجمل اللي كتعاود بزاف فالحانوت. بربعة ولا خمسة ديال الجمل تقدر تدبر راسك فقريب كاع المواقف.

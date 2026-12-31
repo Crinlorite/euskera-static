@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3. Ñeenti lim yu njëkk yi ñooy: bat (1), bi (2), hiru (3), lau (4).'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: amuma rakk bu góor (negasooŋ ak -rik)
   - eu: Zenbat urte dituzu?
     es: Ñaata at nga am?
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: 'Am naa benn rakk bu góor' }
+  - { eu: 'Bi anaia ditut', es: 'Am naa ñaari rakk yu góor' }
+  - { eu: 'Ez dut anaiarik', es: 'Amuma rakk bu góor' }
+  - { eu: 'Hiru seme ditut', es: 'Am naa ñetti doom yu góor' }
+  - { eu: 'Familia handi bat dut', es: 'Am naa njaboot gu mag' }
+  - { eu: 'Zure familia handia da?', es: 'Sa njaboot mag na?' }
+  - { eu: 'Hogeita hamar urte ditut', es: 'Am naa ñett-fukki at' }
 ---
 
 Ngir wax ñaata nit njaboot am, lii lañu jëfandikoo:

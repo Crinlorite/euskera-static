@@ -43,6 +43,7 @@ exercises:
   prompt: 'Przeczenie: Tutaj nie ma piekarni = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Z "ez dago" (nie ma) rzeczownik dostaje "-rik" po samogłosce: "okindegi" + rik = "okindegirik". Po spółgłosce jest "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "Kluczowa różnica między „dago” a „badago”:"

@@ -82,6 +82,14 @@ exercises:
     es: 家へ
   - eu: ohera
     es: ベッドへ
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: '何時にベッドから出ますか？' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: '何時に朝食をとりますか？' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: '何時に昼食をとりますか？' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: '何時に家を出ますか？' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: '何時に夕食をとりますか？' }
 ---
 
 このレッスンでは、このユニットで学んだすべて（時間、一日の時間帯、日常の動詞、頻度）をまとめます。目標は、バスク語であなたの一日を最初から最後まで話せるようになることです。

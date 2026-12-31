@@ -73,6 +73,15 @@ exercises:
     es: pénz
   - eu: kanbioa
     es: visszajáró
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'Az üveg 4 euróba kerül' }
+  - { eu: 'Hau garestia da!', es: 'Ez drága!' }
+  - { eu: 'Merkeak ere ez!', es: 'Nem is olcsók!' }
+  - { eu: 'Zenbat da dena?', es: 'Mennyi lesz összesen?' }
+  - { eu: 'Tori!', es: 'Tessék!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Tessék, a visszajáró' }
 ---
 
 A bevásárláshoz tudni kell rákérdezni az árra, és megérteni a választ. Baszkul két alapkérdés van, attól függően, hogy egy terméket nézel-e a pultnál, vagy már fizetni szeretnél.

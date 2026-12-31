@@ -52,6 +52,11 @@ exercises:
       - { eu: Gabon, es: Buenas noches }
       - { eu: Gero arte, es: Hasta luego }
       - { eu: Eskerrik asko, es: Muchas gracias }
+  - id: ex-01-kaixo-fb1
+    type: fill-in-blank
+    prompt: 'Buenas tardes = Arratsalde ___.'
+    answers: ['on']
+    explanation: '"On" significa "bueno" y aparece en muchos saludos: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 En euskera, los saludos cambian según el momento del día. La fórmula universal y la más común es **Kaixo**, que se usa a cualquier hora con casi cualquier persona — igual que el "hola" en castellano. **Hepa** o **Aupa** son alternativas aún más informales, sobre todo entre gente joven y amigos.

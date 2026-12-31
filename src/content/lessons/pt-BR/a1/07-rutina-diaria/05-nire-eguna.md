@@ -82,6 +82,14 @@ exercises:
     es: para casa
   - eu: ohera
     es: para a cama
+- id: ex-05-ne-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zer ordutan jaikitzen zara?', es: 'A que horas você se levanta?' }
+  - { eu: 'Zer ordutan gosaltzen duzu?', es: 'A que horas você toma o café da manhã?' }
+  - { eu: 'Zer ordutan bazkaltzen duzu?', es: 'A que horas você almoça?' }
+  - { eu: 'Zer ordutan ateratzen zara etxetik?', es: 'A que horas você sai de casa?' }
+  - { eu: 'Zer ordutan afaltzen duzu?', es: 'A que horas você janta?' }
 ---
 
 Esta lição reúne tudo o que vimos na unidade: horas, momentos do dia, verbos de rotina e frequência. O objetivo é que você consiga contar o seu dia inteiro em basco do começo ao fim.

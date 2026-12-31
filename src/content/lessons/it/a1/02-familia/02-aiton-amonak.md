@@ -33,6 +33,15 @@ exercises:
   - il suocero
   answer: 1
   explanation: '"Biloba" significa nipote di nonno/a (maschile/femminile). Non ha una marca di genere.'
+- id: ex-aa-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'anai-arrebak', es: 'fratelli e sorelle' }
+  - { eu: 'aitona-amonak', es: 'nonni' }
+  - { eu: 'seme-alabak', es: 'figli e figlie' }
+  - { eu: 'Nire aitona Ekaitz da', es: 'Mio nonno è Ekaitz' }
+  - { eu: 'Amona oso atsegina da', es: 'La nonna è molto gentile' }
+  - { eu: 'Bi biloba ditu', es: 'Ha due nipoti' }
 ---
 
 I nonni in basco sono **aitona** (nonno) e **amona** (nonna). Al plurale, si preferisce la forma combinata **aitona-amonak**, che significa "nonni" (entrambi insieme). Vedrai anche *aiton-amonak*, la forma tradizionale; il dizionario di Euskaltzaindia dà *aitona-amonak*.

@@ -73,6 +73,15 @@ exercises:
     es: cartos
   - eu: kanbioa
     es: troco (volta)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'A botella vale 4 euros' }
+  - { eu: 'Hau garestia da!', es: 'Isto é caro!' }
+  - { eu: 'Merkeak ere ez!', es: 'Tampouco son baratos!' }
+  - { eu: 'Zenbat da dena?', es: 'Canto é todo?' }
+  - { eu: 'Tori!', es: 'Toma!' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Aquí ten o troco' }
 ---
 
 Para facer a compra cómpre saber preguntar o prezo e entender a resposta. En éuscaro hai dúas preguntas básicas, segundo se miras un produto no mostrador ou xa queres pagar.

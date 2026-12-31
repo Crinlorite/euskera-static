@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (ao parque): o destino leva "-ra" (caso NORA). Não confunda com "parkean", que é "no parque".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: O que quer dizer "Zertara zoaz tabernara?"

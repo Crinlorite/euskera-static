@@ -85,6 +85,11 @@ exercises:
     es: Fins després
   - eu: Eskerrik asko
     es: Moltes gràcies
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Bona tarda = Arratsalde ___.'
+  answers: ['on']
+  explanation: '"On" significa "bo" i apareix en moltes salutacions: "egun on", "eguerdi on", "arratsalde on".'
 ---
 
 En basc, les salutacions canvien segons el moment del dia. La fórmula universal i la més comuna és **Kaixo**, que es fa servir a qualsevol hora amb gairebé qualsevol persona — igual que l'"hola" en català. **Hepa** o **Aupa** són alternatives encara més informals, sobretot entre gent jove i amics.

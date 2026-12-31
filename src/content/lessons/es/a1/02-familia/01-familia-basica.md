@@ -37,6 +37,11 @@ exercises:
       - { eu: alaba, es: hija }
       - { eu: gurasoak, es: padres (los) }
       - { eu: anai-arrebak, es: hermanos y hermanas }
+  - id: ex-fb-fb1
+    type: fill-in-blank
+    prompt: 'Egoitz es un hombre y dice: "Mi hermana es Maialen" = Nire ___ Maialen da.'
+    answers: ['arreba']
+    explanation: 'La hermana de un hombre es "arreba"; la de una mujer, "ahizpa".'
 ---
 
 El euskera tiene una particularidad muy interesante en el vocabulario familiar: **la palabra para "hermana" depende de si es hermana de un hombre o de una mujer**.

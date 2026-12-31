@@ -32,6 +32,7 @@ exercises:
   - hiru
   - lau
   answer: 2
+  explanation: '"Hiru" = 3。前四个数字是：bat (1)、bi (2)、hiru (3)、lau (4)。'
 - id: ex-zs-fc
   type: flashcards
   cards:
@@ -59,6 +60,16 @@ exercises:
     es: 我没有兄弟（用 -rik 表示否定）
   - eu: Zenbat urte dituzu?
     es: 你多大了？
+- id: ex-zs-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Anaia bat dut', es: '我有一个兄弟' }
+  - { eu: 'Bi anaia ditut', es: '我有两个兄弟' }
+  - { eu: 'Ez dut anaiarik', es: '我没有兄弟' }
+  - { eu: 'Hiru seme ditut', es: '我有三个儿子' }
+  - { eu: 'Familia handi bat dut', es: '我有一个大家庭' }
+  - { eu: 'Zure familia handia da?', es: '你的家庭大吗？' }
+  - { eu: 'Hogeita hamar urte ditut', es: '我三十岁' }
 ---
 
 要谈论一个家庭有几个成员，我们用：

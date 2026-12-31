@@ -45,6 +45,7 @@ exercises:
   prompt: W mojej miejscowości nie ma szpitala = Nire herrian ez dago ospitale___.
   answers:
   - rik
+  explanation: '"Nie ma" = "ez dago" + rzeczownik z "-rik": "ospitalerik". Natomiast żeby powiedzieć, że jakiś jest, używa się "bat": "ospitale bat dago".'
 - id: ex-na-mc3
   type: multiple-choice
   prompt: Jakie pytanie zada ktoś, kto chce wiedzieć, gdzie jest piekarnia?

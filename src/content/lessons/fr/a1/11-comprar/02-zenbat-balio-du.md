@@ -73,6 +73,15 @@ exercises:
     es: argent
   - eu: kanbioa
     es: monnaie (rendu)
+- id: ex-prec-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Botilak lau euro balio du', es: 'La bouteille coûte 4 euros' }
+  - { eu: 'Hau garestia da!', es: 'C''est cher, ça !' }
+  - { eu: 'Merkeak ere ez!', es: 'Ils ne sont pas bon marché non plus !' }
+  - { eu: 'Zenbat da dena?', es: 'C''est combien en tout ?' }
+  - { eu: 'Tori!', es: 'Tenez !' }
+  - { eu: 'Hemen daukazu kanbioa', es: 'Voici votre monnaie' }
 ---
 
 Pour faire les courses, il faut savoir demander le prix et comprendre la réponse. En basque, il y a deux questions de base, selon si vous regardez un produit sur l'étal ou si vous voulez déjà payer.

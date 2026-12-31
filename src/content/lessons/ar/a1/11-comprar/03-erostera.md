@@ -94,6 +94,16 @@ exercises:
     es: شكرًا جزيلًا!
   - eu: Zuri!
     es: لك الشكر! (ردًا على الشكر)
+- id: ex-erostera-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Eman kilo bat sagar, mesedez', es: 'أعطني كيلو تفاح من فضلك' }
+  - { eu: 'Jarriko al didazu kilo bat sagar?', es: 'هل يمكن أن تضع لي كيلو تفاح؟' }
+  - { eu: 'Hartuko dut kilo bat sagar', es: 'سآخذ كيلو تفاح' }
+  - { eu: 'Nolakoa nahi duzu?', es: 'كيف تريده؟' }
+  - { eu: 'Zenbat nahi duzu?', es: 'كم تريد؟' }
+  - { eu: 'Pentsatu duzu?', es: 'هل قررت؟' }
+  - { eu: 'Zenbat da dena?', es: 'كم المجموع؟' }
 ---
 
 يعلّمك هذا الدرس العبارات التي تتكرر مرارًا وتكرارًا في المتجر. بأربع أو خمس صيغ يمكنك تدبر أي موقف تقريبًا.

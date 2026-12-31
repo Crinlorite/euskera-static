@@ -91,6 +91,15 @@ exercises:
     es: adoeci / fiquei doente
   - eu: egon naiz
     es: estive
+- id: ex-03-jn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joan naiz', es: 'Fui' }
+  - { eu: 'Joan zara', es: 'Você foi' }
+  - { eu: 'Joan da', es: 'Ele/ela foi' }
+  - { eu: 'Joan gara', es: 'Nós fomos' }
+  - { eu: 'Joan zarete', es: 'Vocês foram' }
+  - { eu: 'Joan dira', es: 'Eles/elas foram' }
 ---
 
 Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:

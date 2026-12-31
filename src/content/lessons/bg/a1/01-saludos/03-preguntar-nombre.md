@@ -41,6 +41,15 @@ exercises:
     es: Как се казваш?
   - eu: Nire izena Egoitz da
     es: Името ми е Егойц
+- id: ex-03-pn-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Zein da zure izena?', es: 'Кое е твоето име?' }
+  - { eu: 'Zein da bere izena?', es: 'Кое е неговото/нейното име?' }
+  - { eu: 'Nire izena Egoitz da', es: 'Името ми е Егойц' }
+  - { eu: 'Zure izena Egoitz da?', es: 'Твоето име Егойц ли е?' }
+  - { eu: 'Bere izena Egoitz da', es: 'Неговото/нейното име е Егойц' }
+  - { eu: 'Egoitz naiz', es: 'Аз съм Егойц' }
 ---
 
 Има два еднакво правилни начина да попиташ за името:

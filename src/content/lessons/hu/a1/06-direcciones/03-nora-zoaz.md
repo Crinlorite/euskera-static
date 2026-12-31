@@ -53,6 +53,7 @@ exercises:
   answers:
   - ra
   - rat
+  explanation: '"Parke" + ra = "parkera" (a parkba): a cél "-ra" toldalékot kap (NORA eset). Ne keverd össze a "parkean" alakkal, amelynek jelentése "a parkban".'
 - id: ex-nz-mc3
   type: multiple-choice
   prompt: Mit jelent az, hogy "Zertara zoaz tabernara?"

@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "أفضّل..." }
     - { eu: "Ez dut nahi", es: "لا أريد" }
     - { eu: "Ez zait gustatzen", es: "لا يعجبني" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'للبداية، سلطة' }
+  - { eu: 'Bigarrenerako, legatza', es: 'للطبق الثاني، سمك النازلي' }
+  - { eu: 'Postrerako, izozkia', es: 'للتحلية، آيس كريم' }
+  - { eu: 'Edateko, ardo zuria', es: 'للشرب، نبيذ أبيض' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'لي، سمك النازلي، ولك؟' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'لي سمك النازلي وله/لها لحم' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'أفضّل السمك على اللحم' }
 ---
 
 يجمع هذا الدرس صيغ طلب الطعام في المطعم: تنظيم الطلب إلى طبق أول (*lehen*) وطبق ثانٍ (*bigarren*) وتحلية (*postrea*)، وقول «لي...»، والتعبير عن التفضيلات.

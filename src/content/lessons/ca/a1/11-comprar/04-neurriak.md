@@ -80,6 +80,17 @@ exercises:
     es: una mica
   - eu: nahikoa
     es: suficient
+- id: ex-neur-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'kilo bat sagar', es: 'un quilo de pomes' }
+  - { eu: 'bi kilo tomate', es: 'dos quilos de tomàquet' }
+  - { eu: 'kilo erdi piper', es: 'mig quilo de pebrots' }
+  - { eu: 'litro bat ur', es: 'un litre d''aigua' }
+  - { eu: 'litro erdi esne', es: 'mig litre de llet' }
+  - { eu: 'pakete bat makarroi', es: 'un paquet de macarrons' }
+  - { eu: 'botila bat ardo', es: 'una ampolla de vi' }
+  - { eu: 'lata bat tomate', es: 'una llauna de tomàquet' }
 ---
 
 Saber demanar quantitats concretes és la diferència entre "una poma" i "un quilo de pomes". El patró en basc és molt regular i sempre el mateix.

@@ -85,6 +85,11 @@ exercises:
     es: Pe curând
   - eu: Eskerrik asko
     es: Mulțumesc mult
+- id: ex-01-kaixo-fb1
+  type: fill-in-blank
+  prompt: 'Bună ziua (după-amiaza) = Arratsalde ___.'
+  answers: ['on']
+  explanation: '„On” înseamnă „bun” și apare în multe saluturi: „egun on”, „eguerdi on”, „arratsalde on”.'
 ---
 
 În limba bască, saluturile se schimbă în funcție de momentul zilei. Formula universală și cea mai comună este **Kaixo**, care se folosește la orice oră cu aproape oricine — la fel ca „salut” în română. **Hepa** sau **Aupa** sunt alternative și mai informale, mai ales între tineri și prieteni.

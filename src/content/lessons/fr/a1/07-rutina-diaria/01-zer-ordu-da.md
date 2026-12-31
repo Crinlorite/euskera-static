@@ -78,6 +78,17 @@ exercises:
     es: Il est midi
   - eu: ordu
     es: heure
+- id: ex-01-zod-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Ordu bata da', es: '1:00' }
+  - { eu: 'Ordu biak dira', es: '2:00' }
+  - { eu: 'Hirurak dira', es: '3:00' }
+  - { eu: 'Seiak dira', es: '6:00' }
+  - { eu: 'Zazpiak dira', es: '7:00' }
+  - { eu: 'Hamarrak dira', es: '10:00' }
+  - { eu: 'Hamaikak dira', es: '11:00' }
+  - { eu: 'Hamabiak dira', es: '12:00' }
 ---
 
 En basque, l'heure se construit avec le verbe **izan** (être) et, sauf dans le cas de « une heure », elle est toujours **au pluriel**. Littéralement : *« ce sont les cinq »*, *« ce sont les huit »*. Cela paraît étrange au début, mais la structure est très régulière.

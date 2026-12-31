@@ -51,6 +51,11 @@ exercises:
     es: pais (os)
   - eu: anai-arrebak
     es: irmãos e irmãs
+- id: ex-fb-fb1
+  type: fill-in-blank
+  prompt: 'Egoitz é homem e diz: "Minha irmã é Maialen" = Nire ___ Maialen da.'
+  answers: ['arreba']
+  explanation: 'A irmã de um homem é "arreba"; a de uma mulher, "ahizpa".'
 ---
 
 O basco tem uma particularidade muito interessante no vocabulário familiar: **a palavra para "irmã" depende de ela ser irmã de um homem ou de uma mulher**.

@@ -43,6 +43,7 @@ exercises:
   prompt: 'Tagadás: Itt nincs pékség = Hemen ez dago okindegi___.'
   answers:
   - rik
+  explanation: 'Az "ez dago" (nincs) mellett a főnév magánhangzó után "-rik" toldalékot kap: "okindegi" + rik = "okindegirik". Mássalhangzó után ez "-ik".'
 - id: ex-bd-mc3
   type: multiple-choice
   prompt: "A kulcsfontosságú különbség a \"dago\" és a \"badago\" között:"

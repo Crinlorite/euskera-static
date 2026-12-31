@@ -239,7 +239,8 @@ function frasesDe(front, cuerpo, locale) {
  * castellano el 31-dic-2026. Al anadir uno asi, apuntarlo: el buscador lo daria por traduccion.
  */
 const NO_TRADUCEN = new Set(['ex-a2-et1-mp', 'ex-a2-et5-mp', 'ex-a2-bz3-mp', 'ex-a2-bi4-mp', 'ex-a2-na2-mp',
-  'ex-a2-na3-mp', 'ex-a2-na5-mp', 'ex-a2-ko2-mp', 'ex-a2-ko5-mp']);
+  'ex-a2-na3-mp', 'ex-a2-na5-mp', 'ex-a2-ko2-mp', 'ex-a2-ko5-mp',
+  'ex-01-zod-mp', 'ex-02-ee-mp', 'ex-10-04-mp', 'ex-jat1-mp']);
 
 /** Lineas con forma de par que explican en vez de traducir (revisadas a mano el 31-dic-2026). */
 const EXPLICAN = new Set(['Zure izena zein da?', 'Detalle propio', 'ez-burutua', 'burutua',

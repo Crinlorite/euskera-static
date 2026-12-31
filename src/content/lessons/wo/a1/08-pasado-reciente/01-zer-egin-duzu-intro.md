@@ -73,6 +73,17 @@ exercises:
     es: ndékki naa
   - eu: esnatu naiz
     es: yewwu naa
+- id: ex-01-zedi-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Joaten naiz', es: 'damay dem' }
+  - { eu: 'Joan naiz', es: 'dem naa' }
+  - { eu: 'Jaten dut', es: 'damay lekk' }
+  - { eu: 'Jan dut', es: 'lekk naa' }
+  - { eu: 'Etortzen naiz', es: 'damay ñëw' }
+  - { eu: 'Etorri naiz', es: 'ñëw naa' }
+  - { eu: 'Ikusten dut', es: 'damay gis' }
+  - { eu: 'Ikusi dut', es: 'gis naa' }
 ---
 
 Ci euskera, ngir nettali li nga def bu yàggul — rawatina téy — dees na jëfandikoo **orainaldi burutua** (baat ak baat "prezan (présent) bu mat"). Ni *lekk naa / dem naa* ci wolof. Lii lañuy wax **pase bu jege (passé récent)**.

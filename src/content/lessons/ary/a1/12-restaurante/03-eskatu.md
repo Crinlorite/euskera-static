@@ -64,6 +64,16 @@ exercises:
     - { eu: "Nahiago dut...", es: "كانفضل..." }
     - { eu: "Ez dut nahi", es: "ما بغيتش" }
     - { eu: "Ez zait gustatzen", es: "ما كايعجبنيش" }
+- id: ex-esk-mp
+  type: match-pairs
+  pairs:
+  - { eu: 'Hasteko, entsalada', es: 'باش نبداو، شلادة' }
+  - { eu: 'Bigarrenerako, legatza', es: 'فالثاني، الميرلا' }
+  - { eu: 'Postrerako, izozkia', es: 'فالديسير، لاكلاص' }
+  - { eu: 'Edateko, ardo zuria', es: 'للشرب، شراب بيض' }
+  - { eu: 'Niretzat legatza, eta zuretzat?', es: 'ليا الميرلا، ونتا؟' }
+  - { eu: 'Niretzat legatza eta beretzat haragia', es: 'ليا الميرلا وليه/ليها اللحم' }
+  - { eu: 'Nahiago dut arraina haragia baino', es: 'كانفضل الحوت على اللحم' }
 ---
 
 هاد الدرس كايجمع الجمل باش تطلب فالطبلة: ترتب lehen/bigarren/postrea، تقول "بالنسبة ليا" وتبين شنو كاتفضل.

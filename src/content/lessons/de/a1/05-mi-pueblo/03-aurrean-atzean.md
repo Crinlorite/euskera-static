@@ -57,6 +57,7 @@ exercises:
   answers:
   - gainean
   - gainaldean
+  explanation: '"Gainean" = auf; "azpian" ist das Gegenteil: unter. Die Ortsangabe steht hinter dem Bezugswort, nicht davor wie im Deutschen: "mahaiaren gainean" (auf dem Tisch).'
 - id: ex-aatz-mc3
   type: multiple-choice
   prompt: '"Hemen", "hor", "han" bedeuten jeweils:'
