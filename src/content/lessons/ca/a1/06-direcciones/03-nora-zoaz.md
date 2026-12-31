@@ -134,7 +134,7 @@ Per respondre, afegim **`-ra`** al lloc de destinació. El patró s'adapta segon
 |---|---|---|
 | -a (orgànica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocal sense -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Taula d'exemples
 

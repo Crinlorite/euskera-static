@@ -82,7 +82,7 @@ Für die Herkunft verwendest du **Nongoa zara?** und antwortest mit dem Ort + Su
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Nach **-n** oder **-l** wird das *k* des Suffixes zu *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Nach den übrigen Konsonanten bleibt es *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Mit etwas Übung kommt das von allein.
+> Nach **-n** oder **-l** wird das *k* des Suffixes zu *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Nach den übrigen Konsonanten bleibt es *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Mit etwas Übung kommt das von allein.
 
 ## Wohnsitz: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Für deinen aktuellen Wohnort fragst du **Non bizi zara?** („Wo wohnst du?“)
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Wörter, die auf ein organisches `-a` enden (Donostia), behalten das `a`. Wörter, die auf einen Konsonanten enden (Madril), fügen ein `-e-` ein.
+> Wörter, die auf ein organisches `-a` enden (Donostia), behalten das `a`. Wörter, die auf einen Konsonanten enden (Madril), fügen ein `-e-` (*Madrilen*, *Eibarren*) ein.
 
 ## Beides in einem Gespräch
 

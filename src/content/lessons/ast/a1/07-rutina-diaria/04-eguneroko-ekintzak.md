@@ -113,7 +113,7 @@ Pa dicir lo que faes tolos díes, l'eusquera usa l'**aspeutu habitual**: garres 
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` dempués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` dempués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` nos demás casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dos avisos: dempués de *s, z, x, ts, tz, tx* tamién los verbos en *-tu* tomen **-ten** (*ahaztu* → *ahazten*); y los que nun acaben en *-tu/-du*, *-n* nin *-i* amiesten **-tzen** ensin más (*atera* → *ateratzen*).

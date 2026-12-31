@@ -80,7 +80,7 @@ S'adhibe a o substantivo, ya con o suyo articlo:
 | txakurra (o can) | **txakurrarekin** | con o can |
 | bikotekidea (a parella) | **bikotekidearekin** | con a parella |
 
-> Con nombres propios y con *bat* s'adhibe **-(r)ekin** directament, sin d'articlo (*-ekin* dezaga de consonant, *-rekin* dezaga de vocal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigo).
+> Con nombres propios y con *bat* s'adhibe **-(r)ekin** directament, sin d'articlo (*-ekin* dezaga de consonant, *-rekin* dezaga de vocal): *Miren + ekin → Mirenekin* (con Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigo).
 
 ## Plural
 

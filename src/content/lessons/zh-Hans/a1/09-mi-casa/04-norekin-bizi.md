@@ -80,7 +80,7 @@ exercises:
 | txakurra (狗) | **txakurrarekin** | 和狗一起 |
 | bikotekidea (伴侣) | **bikotekidearekin** | 和伴侣一起 |
 
-> 对于专有名词和 *bat*，直接添加 **-(r)ekin**，不带冠词（辅音后 *-ekin*，元音后 *-rekin*）：*Miren + ekin → Mirenekin*（和 Miren 一起），*Ane + rekin → Anerekin*（和 Ane 一起），*lagun batekin*（和一个朋友一起）。
+> 对于专有名词和 *bat*，直接添加 **-(r)ekin**，不带冠词（辅音后 *-ekin*，元音后 *-rekin*）：*Miren + ekin → Mirenekin*（和 Miren 一起），*Aitor + ekin → Aitorrekin*，*Ane + rekin → Anerekin*（和 Ane 一起），*lagun batekin*（和一个朋友一起）。
 
 ## 复数
 

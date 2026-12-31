@@ -132,7 +132,7 @@ exercises:
 |---|---|---|
 | -a (органическое, *eskola*) | + tik | eskola → **eskolatik** |
 | Гласная без конечного -a (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Согласная (*Madril*, *lan*) | + etik; у топонимов также + tik (+ dik после -n или -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Согласная (*Madril*, *lan*) | + etik; у топонимов также + tik (+ dik после -n или -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Внимание: у топонимов на согласную существуют оба варианта (*Madriletik* / *Madrildik*), и оба правильны; норма не отдаёт предпочтения ни одному. Нарицательные существительные допускают только `-etik` (*lanetik*), так что эта форма никогда не подводит.
 

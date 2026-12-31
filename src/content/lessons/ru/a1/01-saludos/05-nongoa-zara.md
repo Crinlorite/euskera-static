@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> После **-n** или **-l** *k* суффикса переходит в *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. После остальных согласных остаётся *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практикой это будет получаться само собой.
+> После **-n** или **-l** *k* суффикса переходит в *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. После остальных согласных остаётся *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. С практикой это будет получаться само собой.
 
 ## Место жительства: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Слова, оканчивающиеся на органическую `-a` (Donostia), сохраняют её. Слова, оканчивающиеся на согласную (Madril), вставляют `-e-`.
+> Слова, оканчивающиеся на органическую `-a` (Donostia), сохраняют её. Слова, оканчивающиеся на согласную (Madril), вставляют `-e-` (*Madrilen*, *Eibarren*).
 
 ## Оба вопроса в одном разговоре
 

@@ -145,7 +145,7 @@ exercises:
 | Падна му една книга | *Hari liburu bat **erori zaio*** | NORI + NOR ед.ч. + zaio |
 | Забравих си ключовете | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR мн.ч. + zaizkit |
 
-> **Трик:** засегнатият човек е в NORI (-ari/-ei) и обикновено стои в началото. Нещото е граматическият подлог и глаголът се съгласува с него.
+> **Трик:** засегнатият човек е в NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) и обикновено стои в началото. Нещото е граматическият подлог и глаголът се съгласува с него.
 
 ## *Gustatzen zait* в минало време — *gustatu zitzaidan*
 

@@ -123,7 +123,7 @@ La més senzilla i la que sentiràs més:
 | Transitiu | participi (sense la terminació final típica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (pots llegir el llibre) |
 | Intransitiu | participi (sense la terminació final típica) + *naiteke* etc. | *Etor **zaitezke**?* (pots venir?) |
 
-> **L'arrel del verb:** a l'ahalera, el participi apareix "retallat" (és l'arrel o *aditzoina*): cau la terminació *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) i també *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); els acabats en *-n* no canvien (*jan → jan*, *egin → egin*). És una marca formal típica. *Jaiki* conserva la *-i*: *jaiki → jaiki*.
+> **L'arrel del verb:** a l'ahalera, el participi apareix "retallat" (és l'arrel o *aditzoina*): cau la terminació *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) i també *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); els acabats en *-n* no canvien (*jan → jan*, *egin → egin*). És una marca formal típica. *Jaiki* conserva la *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — no poder
 

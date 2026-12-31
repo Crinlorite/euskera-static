@@ -130,7 +130,7 @@ To say "I have X," you use the verb *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | I met up with Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | I will meet up with Egoitz |
 
-> The suffix `-ekin` attaches to the noun. If it ends in a consonant, you add *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. If it ends in a vowel, you add *-rekin*: *Garazirekin, Anerekin*.
+> The suffix `-ekin` attaches to the noun. If it ends in a consonant, you add *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. If it ends in a vowel, you add *-rekin*: *Garazirekin, Anerekin*.
 
 ## Arranging the time
 

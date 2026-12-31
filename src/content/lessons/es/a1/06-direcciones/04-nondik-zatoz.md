@@ -93,7 +93,7 @@ Se añade al lugar de origen. El patrón se adapta según la terminación:
 |---|---|---|
 | -a (orgánica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonante (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonante (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Aviso: en los nombres de lugar acabados en consonante existen las dos variantes (*Madriletik* / *Madrildik*) y ambas son correctas; la norma no prefiere ninguna. Los nombres comunes solo admiten `-etik` (*lanetik*), así que esa forma no falla nunca.
 

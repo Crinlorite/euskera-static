@@ -182,7 +182,7 @@ Estos marcadores emburrien la frase escontra l'imperfeutu/vezu:
 
 ## Trampes frecuentes
 
-1. **Verbu regular + -tzen** funciona casi siempre. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Estes memorícense n'A1.
+1. **Verbu regular + -tzen** funciona casi siempre. Cuidáu: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Estes memorícense n'A1.
 2. **Nun traduzas lliteralmente "taba siendo"**: n'eusquera l'imperfeutu cubre bona parte de los usos del pasáu descriptivu, ensin necesidá d'añader *ari*.
 3. **L'auxiliar ye'l mesmu** que col participiu (*nintzen, nuen*); lo único que camuda ye la forma del verbu principal.
 

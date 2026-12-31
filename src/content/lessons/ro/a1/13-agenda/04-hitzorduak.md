@@ -130,7 +130,7 @@ Pentru „am X” se folosește verbul *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Mi-am dat întâlnire cu Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Mă voi întâlni cu Egoitz |
 
-> Sufixul `-ekin` se lipește de nume. Dacă se termină în consoană, se adaugă *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Dacă se termină în vocală, se adaugă *-rekin*: *Garazirekin, Anerekin*.
+> Sufixul `-ekin` se lipește de nume. Dacă se termină în consoană, se adaugă *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Dacă se termină în vocală, se adaugă *-rekin*: *Garazirekin, Anerekin*.
 
 ## A stabili ora
 

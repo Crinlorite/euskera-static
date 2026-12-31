@@ -130,7 +130,7 @@ Aby powiedzieć „mam X”, używa się czasownika *ukan* (`dut, du, dugu, ...`
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Umówiłem/am się z Egoitzem |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Umówię się z Egoitzem |
 
-> Sufiks `-ekin` dołącza się do imienia. Jeśli imię kończy się na spółgłoskę, dodajemy *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Jeśli kończy się na samogłoskę, dodajemy *-rekin*: *Garazirekin, Anerekin*.
+> Sufiks `-ekin` dołącza się do imienia. Jeśli imię kończy się na spółgłoskę, dodajemy *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Jeśli kończy się na samogłoskę, dodajemy *-rekin*: *Garazirekin, Anerekin*.
 
 ## Ustalanie godziny
 

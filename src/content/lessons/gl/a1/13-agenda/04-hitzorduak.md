@@ -130,7 +130,7 @@ Para "teño X" úsase o verbo *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Quedei con Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedarei con Egoitz |
 
-> O sufixo `-ekin` pégase ao nome. Se remata en consoante engádese *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Se remata en vogal engádese *-rekin*: *Garazirekin, Anerekin*.
+> O sufixo `-ekin` pégase ao nome. Se remata en consoante engádese *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Se remata en vogal engádese *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar a hora
 

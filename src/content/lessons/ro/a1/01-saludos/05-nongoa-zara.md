@@ -82,7 +82,7 @@ Pentru origine folosește **Nongoa zara?** și răspunde cu locul + sufixul **`-
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> După **-n** sau **-l**, *k*-ul sufixului trece la *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. După celelalte consoane rămâne *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Prin exercițiu, va veni de la sine.
+> După **-n** sau **-l**, *k*-ul sufixului trece la *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. După celelalte consoane rămâne *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Prin exercițiu, va veni de la sine.
 
 ## Reședință: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Pentru unde locuiești acum folosește **Non bizi zara?** („unde locuiești?�
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Cele terminate în `-a` organic (Donostia) păstrează `a`. Cele terminate în consoană (Madril) intercalează `-e-`.
+> Cele terminate în `-a` organic (Donostia) păstrează `a`. Cele terminate în consoană (Madril) intercalează `-e-` (*Madrilen*, *Eibarren*).
 
 ## Amândouă într-o conversație
 

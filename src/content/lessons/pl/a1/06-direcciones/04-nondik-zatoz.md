@@ -132,7 +132,7 @@ Dodaje się go do miejsca pochodzenia. Schemat dostosowuje się w zależności o
 |---|---|---|
 | -a (organiczne, *eskola*) | + tik | eskola → **eskolatik** |
 | Samogłoska bez końcowego -a (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Spółgłoska (*Madril*, *lan*) | + etik; w nazwach miejsc też + tik (+ dik po -n lub -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Spółgłoska (*Madril*, *lan*) | + etik; w nazwach miejsc też + tik (+ dik po -n lub -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Uwaga: w nazwach miejsc zakończonych na spółgłoskę istnieją dwa warianty (*Madriletik* / *Madrildik*) i oba są poprawne; norma nie wybiera żadnego. Rzeczowniki pospolite dopuszczają tylko `-etik` (*lanetik*), więc ta forma nigdy nie zawiedzie.
 

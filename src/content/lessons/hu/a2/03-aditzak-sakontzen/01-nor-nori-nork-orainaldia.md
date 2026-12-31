@@ -175,7 +175,7 @@ Hasonlítsd össze az "adni" három típusát:
 | NOR-NORK (egyszerű tárgyas) | *Opari bat eman dut.* | Adtam egy ajándékot. |
 | NOR-NORI-NORK (címzettel) | *Opari bat eman diot Ainarari.* | Adtam egy ajándékot Ainarának. |
 
-> A címzett **NORI (-ari/-ei)** esetet kap. Az A1-ben láttad; itt az ige **belső toldaléka**.
+> A címzett **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) esetet kap. Az A1-ben láttad; itt az ige **belső toldaléka**.
 
 ## Mini-párbeszéd
 
@@ -190,7 +190,7 @@ Hasonlítsd össze az "adni" három típusát:
 ## Gyakori csapdák
 
 1. **Ne keverd össze a *dut* és a *diot* alakot.** *Dut* = NOR-NORK ("azt"). *Diot* = NOR-NORI-NORK ("neki azt"). Ha a mondatban van **címzett** (valakinek), általában NOR-NORI-NORK.
-2. **A címzett -ri/-ei végződést kap**: *Anboto**ri** esan diot* (Anbotónak), nem *Anbotok* (az az alany lenne).
+2. **A címzett -(r)i/-ei végződést kap**: *Anboto**ri** esan diot* (Anbotónak), nem *Anbotok* (az az alany lenne).
 3. **Az alany továbbra is -k végződést kap**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Pedagógiai megjegyzés:** a NOR-NORI-NORK táblázat a sűrűségéről híres. Az A2-es stratégia az, hogy **először a négy-öt leggyakoribb cellát sajátítsd el**, a többit pedig olvasáskor ismerd fel. Beszéd közben fokozatosan beépülnek.

@@ -82,7 +82,7 @@ Az eredetre a **Nongoa zara?** kérdést használd, és a helynévvel + a **`-ko
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> **-n** vagy **-l** után a toldalék *k*-ja *g* lesz: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. A többi mássalhangzó után *-ko* marad: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Gyakorlással magától jön.
+> **-n** vagy **-l** után a toldalék *k*-ja *g* lesz: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. A többi mássalhangzó után *-ko* marad: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Gyakorlással magától jön.
 
 ## Lakóhely: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Arra, hogy most hol élsz, a **Non bizi zara?** ("hol élsz?") kérdést haszná
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) és a toldalék közé `-e-` hang kerül.
+> Az eredendően `-a` végű nevek (Donostia) megtartják az `a` hangot. A mássalhangzóra végződők (Madril) és a toldalék közé `-e-` (*Madrilen*, *Eibarren*) hang kerül.
 
 ## A kettő egy beszélgetésben
 

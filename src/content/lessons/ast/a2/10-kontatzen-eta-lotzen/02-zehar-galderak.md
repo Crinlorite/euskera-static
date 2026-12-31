@@ -118,7 +118,7 @@ Hasta güei preguntabes de frente: *Etorriko da?* Agora vas aprender a preguntar
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nun hai regla d'una llinia: *da, gara, zara, dira* camuden la *-a* por *-en*; *du, dago* y les acabaes en consonante añeden *-en*; les que acaben en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; la *-t* final pasa a *-da-*. El to oyíu va facelo solo en dos díes.)
+Cómo se pega la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nun hai regla d'una llinia: *da, gara, zara, dira* camuden la *-a* por *-en*; *du, dago* y les acabaes en consonante añeden *-en*; les que acaben en marca de persona —*duzu, dugu, dute*— y *dauka*, solo *-n*; la *-t* final pasa a *-da-*. El to oyíu va facelo solo en dos díes.)
 
 ## "Ea" — la pallabra comodín
 

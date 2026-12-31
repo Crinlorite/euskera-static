@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> След **-n** или **-l** *k* на наставката става *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. След останалите съгласни си остава *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. С практиката идва от само себе си.
+> След **-n** или **-l** *k* на наставката става *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. След останалите съгласни си остава *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. С практиката идва от само себе си.
 
 ## Местоживеене: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Имената, които по природа завършват на `-a` (Donostia), запазват `a`. Завършващите на съгласна (Madril) вмъкват `-e-`.
+> Имената, които по природа завършват на `-a` (Donostia), запазват `a`. Завършващите на съгласна (Madril) вмъкват `-e-` (*Madrilen*, *Eibarren*).
 
 ## Двете неща в един разговор
 

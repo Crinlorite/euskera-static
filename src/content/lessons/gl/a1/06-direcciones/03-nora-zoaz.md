@@ -134,7 +134,7 @@ Para responder, engadimos **`-ra`** ao lugar de destino. O patrón adáptase seg
 |---|---|---|
 | -a (orgánica, *eskola*) | + ra | eskola → **eskolara** |
 | Vogal sen -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consoante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consoante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Táboa de exemplos
 

@@ -183,7 +183,7 @@ Ces marqueurs orientent la phrase vers l'imparfait/l'habitude :
 
 ## Pièges fréquents
 
-1. **Verbe régulier + -tzen** fonctionne presque toujours. Attention : *jan → jaten* (pas *jantzen*), *edan → edaten*, *egin → egiten*. Celles-ci se mémorisent en A1.
+1. **Verbe régulier + -tzen** fonctionne presque toujours. Attention : *jan → jaten* (pas *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Celles-ci se mémorisent en A1.
 2. **Ne traduis pas littéralement « j'étais en train d'être »** : en basque, l'imparfait couvre une bonne partie des usages du passé descriptif, sans avoir besoin d'ajouter *ari*.
 3. **L'auxiliaire est le même** qu'avec le *participe* (*nintzen, nuen*) ; la seule chose qui change est la forme du verbe principal.
 

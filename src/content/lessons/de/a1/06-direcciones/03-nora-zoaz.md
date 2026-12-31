@@ -134,7 +134,7 @@ Um zu antworten, fügen wir dem Zielort **`-ra`** hinzu. Das Muster passt sich a
 |---|---|---|
 | -a (organisch, *eskola*) | + ra | eskola → **eskolara** |
 | Vokal ohne -a am Ende (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Konsonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Konsonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Beispieltabelle
 

@@ -132,7 +132,7 @@ It's added to the place of origin. The pattern adapts according to the ending:
 |---|---|---|
 | -a (organic, *eskola*) | + tik | eskola → **eskolatik** |
 | Vowel without a final -a (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + etik; for place names also + tik (+ dik after -n or -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; for place names also + tik (+ dik after -n or -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Note: for place names ending in a consonant, both variants (*Madriletik* / *Madrildik*) exist and both are correct; the norm prefers neither. Common nouns only allow `-etik` (*lanetik*), so that form never fails.
 

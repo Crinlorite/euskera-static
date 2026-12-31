@@ -80,7 +80,7 @@ Añádese al sustantivu, yá col so artículu:
 | txakurra (el perru) | **txakurrarekin** | col perru |
 | bikotekidea (la pareya) | **bikotekidearekin** | cola pareya |
 
-> Con nomes propios y con *bat* añádese **-(r)ekin** direutamente, ensin artículu (*-ekin* tres consonante, *-rekin* tres vocal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigu).
+> Con nomes propios y con *bat* añádese **-(r)ekin** direutamente, ensin artículu (*-ekin* tres consonante, *-rekin* tres vocal): *Miren + ekin → Mirenekin* (con Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amigu).
 
 ## Plural
 

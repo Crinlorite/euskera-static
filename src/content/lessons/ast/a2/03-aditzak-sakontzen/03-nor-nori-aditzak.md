@@ -145,7 +145,7 @@ Pa NOR **plural**:
 | Cayóse-y un llibru | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Escaeciéronseme les llaves | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Conseyu:** la persona afeutada va en NORI (-ari/-ei) y suel apaecer al principiu. La cosa ye'l suxetu gramatical, y el verbu concuerda con ella.
+> **Conseyu:** la persona afeutada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) y suel apaecer al principiu. La cosa ye'l suxetu gramatical, y el verbu concuerda con ella.
 
 ## *Gustatzen zait* en pasáu — *gustatu zitzaidan*
 

@@ -80,7 +80,7 @@ S'afegeix al substantiu, ja amb el seu article:
 | txakurra (el gos) | **txakurrarekin** | amb el gos |
 | bikotekidea (la parella) | **bikotekidearekin** | amb la parella |
 
-> Amb noms propis i amb *bat* s'afegeix **-(r)ekin** directament, sense article (*-ekin* rere consonant, *-rekin* rere vocal): *Miren + ekin → Mirenekin* (amb Miren), *Ane + rekin → Anerekin* (amb Ane), *lagun batekin* (amb un amic).
+> Amb noms propis i amb *bat* s'afegeix **-(r)ekin** directament, sense article (*-ekin* rere consonant, *-rekin* rere vocal): *Miren + ekin → Mirenekin* (amb Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (amb Ane), *lagun batekin* (amb un amic).
 
 ## Plural
 

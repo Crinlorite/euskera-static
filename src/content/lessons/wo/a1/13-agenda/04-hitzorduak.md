@@ -130,7 +130,7 @@ Ngir "am naa X" dees na jëfandikoo jëf (verbe) ji *ukan* (`dut, du, dugu, ...`
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Dajee naa ak Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Dinaa dajee ak Egoitz |
 
-> Sufiks (suffixe) bi `-ekin` tënku na ci tur (nom) wi. Bu jeexee ci konsonaa, yokk *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Bu jeexee ci vokaal, yokk *-rekin*: *Garazirekin, Anerekin*.
+> Sufiks (suffixe) bi `-ekin` tënku na ci tur (nom) wi. Bu jeexee ci konsonaa, yokk *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Bu jeexee ci vokaal, yokk *-rekin*: *Garazirekin, Anerekin*.
 
 ## Dëppoo ci waxtu
 

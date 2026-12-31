@@ -182,7 +182,7 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 
 ## Capcane frecvente
 
-1. **Verb regulat + -tzen** funcționează aproape întotdeauna. Atenție: *jan → jaten* (nu *jantzen*), *edan → edaten*, *egin → egiten*. Acestea se memorează la A1.
+1. **Verb regulat + -tzen** funcționează aproape întotdeauna. Atenție: *jan → jaten* (nu *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Acestea se memorează la A1.
 2. **Nu traduce literal „eram fiind”**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
 3. **Auxiliarul este același** ca și cu participiul (*nintzen, nuen*); singurul lucru care se schimbă este forma verbului principal.
 

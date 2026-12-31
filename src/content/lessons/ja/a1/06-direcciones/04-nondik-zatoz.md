@@ -132,7 +132,7 @@ exercises:
 |---|---|---|
 | -a（語幹の-a、*eskola*） | + tik | eskola → **eskolatik** |
 | -a以外の母音（*Bilbo*, *etxe*） | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 子音（*Madril*, *lan*） | + etik。地名では + tik も可（-n または -l の後は + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；lan → **lanetik** |
+| 子音（*Madril*, *lan*） | + etik。地名では + tik も可（-n または -l の後は + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；Eibar → **Eibarretik** / **Eibartik**；lan → **lanetik** |
 
 > 注意：子音で終わる地名には2つのバリエーション（*Madriletik* / *Madrildik*）があり、どちらも正しく、規範はどちらも優先しません。普通名詞は `-etik` だけです（*lanetik*）。この形なら外れません。
 

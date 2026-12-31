@@ -123,7 +123,7 @@ exercises:
 | 他動詞 | 分詞（典型的な語末なし） + *dezaket* など | *Liburua **irakur dezakezu*** (君はその本を読むことができる) |
 | 自動詞 | 分詞（典型的な語尾なし） + *naiteke* など | *Etor **zaitezke**?* (来られますか？) |
 
-> **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。*Jaiki* は *-i* を保ちます：*jaiki → jaiki*。
+> **動詞の語幹：** ahaleraでは、分詞が「短縮」されて現れます（語幹、つまり *aditzoina* です）。語尾 *-i* が落ち（*irakurri → irakur*、*ikusi → ikus*、*etorri → etor*）、*-tu / -du* も落ちます（*ulertu → uler*、*hartu → har*、*saldu → sal*）。*-n* で終わるものは変わりません（*jan → jan*、*egin → egin*）。これは典型的なフォーマルな印です。*Jaiki* は *-i* を保ちます：*jaiki → jaiki*（*ireki → ireki*、*itxi → itxi*）。
 
 ## *Ezin* — できない
 

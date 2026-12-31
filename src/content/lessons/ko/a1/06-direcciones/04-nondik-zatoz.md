@@ -132,7 +132,7 @@ exercises:
 |---|---|---|
 | -a (단어 고유의, *eskola*) | + tik | eskola → **eskolatik** |
 | 마지막이 -a가 아닌 모음 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 자음 (*Madril*, *lan*) | + etik. 지명에서는 + tik도 가능 (-n이나 -l 뒤에는 + dik) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| 자음 (*Madril*, *lan*) | + etik. 지명에서는 + tik도 가능 (-n이나 -l 뒤에는 + dik) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > 주의: 자음으로 끝나는 지명에는 두 가지 형태(*Madriletik* / *Madrildik*)가 있고 둘 다 맞습니다. 규범은 어느 쪽도 선호하지 않습니다. 보통 명사는 `-etik`만 됩니다(*lanetik*). 이 형태는 틀리지 않습니다.
 

@@ -80,7 +80,7 @@ Dees na ko dolli ci tur (nom) bi, bu am artikulam:
 | txakurra (xaj) | **txakurrarekin** | ak xaj bi |
 | bikotekidea (kopël) | **bikotekidearekin** | ak kopël bi |
 
-> Ci tur yu bopp ak ci *bat*, dees na dolli **-(r)ekin** bu jub, amul artikul (*-ekin* gannaaw konsonan, *-rekin* gannaaw vokàl): *Miren + ekin → Mirenekin* (ak Miren), *Ane + rekin → Anerekin* (ak Ane), *lagun batekin* (ak benn xarit).
+> Ci tur yu bopp ak ci *bat*, dees na dolli **-(r)ekin** bu jub, amul artikul (*-ekin* gannaaw konsonan, *-rekin* gannaaw vokàl): *Miren + ekin → Mirenekin* (ak Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (ak Ane), *lagun batekin* (ak benn xarit).
 
 ## Plireer
 

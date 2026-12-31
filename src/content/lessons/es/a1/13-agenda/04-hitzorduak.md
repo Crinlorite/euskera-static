@@ -90,7 +90,7 @@ Para "tengo X" se usa el verbo *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | He quedado con Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedaré con Egoitz |
 
-> El sufijo `-ekin` se pega al nombre. Si acaba en consonante se añade *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Si acaba en vocal se añade *-rekin*: *Garazirekin, Anerekin*.
+> El sufijo `-ekin` se pega al nombre. Si acaba en consonante se añade *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Si acaba en vocal se añade *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar la hora
 

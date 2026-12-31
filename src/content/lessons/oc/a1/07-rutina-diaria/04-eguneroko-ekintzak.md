@@ -113,7 +113,7 @@ Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` darrèr de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` darrèr de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` enes auti casi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dus avisi: darrèr de *s, z, x, ts, tz, tx* tanben es vèrbs en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); e es que non acaben en *-tu/-du*, *-n* ni *-i* prenen simplament **-tzen** (*atera* → *ateratzen*).

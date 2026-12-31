@@ -86,7 +86,7 @@ Dodaje się go do rzeczownika, już z jego rodzajnikiem:
 | txakurra (pies) | **txakurrarekin** | z psem |
 | bikotekidea (partner/partnerka) | **bikotekidearekin** | z partnerem/partnerką |
 
-> Do imion własnych i do *bat* dodaje się **-(r)ekin** bezpośrednio, bez rodzajnika (*-ekin* po spółgłosce, *-rekin* po samogłosce): *Miren + ekin → Mirenekin* (z Miren), *Ane + rekin → Anerekin* (z Ane), *lagun batekin* (z przyjacielem).
+> Do imion własnych i do *bat* dodaje się **-(r)ekin** bezpośrednio, bez rodzajnika (*-ekin* po spółgłosce, *-rekin* po samogłosce): *Miren + ekin → Mirenekin* (z Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (z Ane), *lagun batekin* (z przyjacielem).
 
 ## Liczba mnoga
 

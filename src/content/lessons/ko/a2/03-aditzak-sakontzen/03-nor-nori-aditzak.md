@@ -145,7 +145,7 @@ NOR **복수**일 때:
 | 그가 책 한 권을 떨어뜨렸다 | *Hari liburu bat **erori zaio*** | NORI + NOR 단수 + zaio |
 | 나는 열쇠들을 잊어버렸다 | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR 복수 + zaizkit |
 
-> **팁:** 영향을 받는 사람은 NORI (-ari/-ei) 형태로 문장 맨 앞에 오는 경향이 있습니다. 사물이 문법적 주어이며, 동사는 이 사물에 일치시킵니다.
+> **팁:** 영향을 받는 사람은 NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) 형태로 문장 맨 앞에 오는 경향이 있습니다. 사물이 문법적 주어이며, 동사는 이 사물에 일치시킵니다.
 
 ## 과거형 *Gustatzen zait* — *gustatu zitzaidan*
 

@@ -134,7 +134,7 @@ exercises:
 |---|---|---|
 | -a（語幹の-a、例: *eskola*） | + ra | eskola → **eskolara** |
 | -a 以外の母音（例: *Bilbo*, *etxe*） | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| 子音（例: *Madril*, *Gasteiz*） | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| 子音（例: *Madril*, *Gasteiz*） | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## 例文
 

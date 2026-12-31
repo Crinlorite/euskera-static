@@ -113,7 +113,7 @@ Para dicir o que fas todos os días, o vasco usa o **aspecto habitual**: tomas o
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` tras *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` tras *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` nos demais casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dous avisos: tras *s, z, x, ts, tz, tx* tamén os verbos en *-tu* toman **-ten** (*ahaztu* → *ahazten*); e os que non rematan en *-tu/-du*, *-n* nin *-i* engaden **-tzen** sen máis (*atera* → *ateratzen*).

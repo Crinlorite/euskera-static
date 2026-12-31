@@ -145,7 +145,7 @@ Per NOR **plurale**:
 | Gli/Le è caduto un libro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Mi sono scordato le chiavi | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Trucco:** la persona interessata va in NORI (-ari/-ei) e di solito appare all'inizio. La cosa è il soggetto grammaticale e il verbo concorda con essa.
+> **Trucco:** la persona interessata va in NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) e di solito appare all'inizio. La cosa è il soggetto grammaticale e il verbo concorda con essa.
 
 ## *Gustatzen zait* al passato — *gustatu zitzaidan*
 

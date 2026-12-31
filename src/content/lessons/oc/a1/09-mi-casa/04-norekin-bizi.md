@@ -80,7 +80,7 @@ S'ahige ath substantiu, ja damb eth sòn article:
 | txakurra (eth can) | **txakurrarekin** | damb eth can |
 | bikotekidea (era parelha) | **bikotekidearekin** | damb era parelha |
 
-> Damb nòms pròpris e damb *bat* s'ahige **-(r)ekin** dirèctament, sense article (*-ekin* darrèr consonanta, *-rekin* darrèr vocau): *Miren + ekin → Mirenekin* (damb Miren), *Ane + rekin → Anerekin* (damb Ane), *lagun batekin* (damb un amic).
+> Damb nòms pròpris e damb *bat* s'ahige **-(r)ekin** dirèctament, sense article (*-ekin* darrèr consonanta, *-rekin* darrèr vocau): *Miren + ekin → Mirenekin* (damb Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (damb Ane), *lagun batekin* (damb un amic).
 
 ## Plurau
 

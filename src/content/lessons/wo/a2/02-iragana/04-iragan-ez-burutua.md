@@ -182,7 +182,7 @@ Firndeer yii dañuy dëddu kàddu gi jëm pase bu jeexul / lu doon:
 
 ## Fiir yi gën a bari
 
-1. **Jëf bu dëppoo + -tzen** dafay dox lu bare. Moytul: *jan → jaten* (du *jantzen*), *edan → edaten*, *egin → egiten*. Yii dañu leen denc ci A1.
+1. **Jëf bu dëppoo + -tzen** dafay dox lu bare. Moytul: *jan → jaten* (du *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Yii dañu leen denc ci A1.
 2. **Bul tekki baat ci baat "doon nekk"**: ci euskera pase bu jeexul dafay ëmb lu bare ci nettali bu pase, soxlawul nga yokk *ari*.
 3. **Jëf ju taxaw bi mooy benn** ak bu partisip (participe) (*nintzen, nuen*); li soppeeku rekk mooy anam bu jëf bu mag.
 

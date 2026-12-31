@@ -134,7 +134,7 @@ exercises:
 |---|---|---|
 | -a (органическое, *eskola*) | + ra | eskola → **eskolara** |
 | Гласная без -a на конце (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Согласная (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Согласная (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Таблица примеров
 

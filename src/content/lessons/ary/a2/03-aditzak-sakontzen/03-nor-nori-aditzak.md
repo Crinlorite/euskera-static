@@ -145,7 +145,7 @@ exercises:
 | طاح ليه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | تنساو ليا السوارت | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **حيلة:** الشخص المعني كيكون ف NORI (-ari/-ei) وغالبا كيجي فالأول. الحاجة هي الفاعل النحوي، والفعل كيتطابق معاها.
+> **حيلة:** الشخص المعني كيكون ف NORI (-(r)i/-ei: *Jon → Joni*، *Ana → Anari*، *laguna → lagunari*، *lagunak → lagunei*) وغالبا كيجي فالأول. الحاجة هي الفاعل النحوي، والفعل كيتطابق معاها.
 
 ## *Gustatzen zait* فالماضي — *gustatu zitzaidan*
 

@@ -183,7 +183,7 @@ These markers push the sentence towards the imperfect/habitual:
 
 ## Common pitfalls
 
-1. **Regular verb + -tzen** works almost always. Be careful: *jan → jaten* (not *jantzen*), *edan → edaten*, *egin → egiten*. These are memorized in A1.
+1. **Regular verb + -tzen** works almost always. Be careful: *jan → jaten* (not *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. These are memorized in A1.
 2. **Don't literally translate "was being"**: in Basque, the imperfect covers many uses of the descriptive past, without needing to add *ari*.
 3. **The auxiliary is the same** as with the participle (*nintzen, nuen*); the only thing that changes is the form of the main verb.
 

@@ -123,7 +123,7 @@ Ez maga a lehetőség (potenciális) mód, külön segédigével. Két sorozata 
 | Tárgyas | particípium (a jellegzetes végződés nélkül) + *dezaket* stb. | *Liburua **irakur dezakezu*** (el tudod olvasni a könyvet) |
 | Tárgyatlan | particípium (a jellegzetes végső végződés nélkül) + *naiteke* stb. | *Etor **zaitezke**?* (el tudsz jönni?) |
 
-> **Az ige töve:** az ahalerában a particípium "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy. A *jaiki* megtartja az *-i*-t: *jaiki → jaiki*.
+> **Az ige töve:** az ahalerában a particípium "csonkítva" jelenik meg (ez a tő, vagy *aditzoina*): lemarad az *-i* végződés (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), és a *-tu / -du* is (*ulertu → uler*, *hartu → har*, *saldu → sal*); az *-n* végűek nem változnak (*jan → jan*, *egin → egin*). Ez jellegzetes formai jegy. A *jaiki* megtartja az *-i*-t: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — nem tudni
 

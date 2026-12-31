@@ -113,7 +113,7 @@ exercises:
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` بعد *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` بعد *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` في الحالات الأخرى | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > تنبيهان: بعد *s, z, x, ts, tz, tx* تأخذ الأفعال المنتهية بـ *-tu* أيضًا **-ten** (*ahaztu* → *ahazten*)؛ أما الأفعال التي لا تنتهي بـ *-tu/-du* ولا بـ *-n* ولا بـ *-i* فتُضاف إليها **-tzen** مباشرةً (*atera* → *ateratzen*).

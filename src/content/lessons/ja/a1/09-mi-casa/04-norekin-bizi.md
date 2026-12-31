@@ -80,7 +80,7 @@ exercises:
 | txakurra (犬) | **txakurrarekin** | 犬と |
 | bikotekidea (パートナー) | **bikotekidearekin** | パートナーと |
 
-> 固有名詞や *bat* と一緒に使う場合は、冠詞なしで直接 **-(r)ekin** を付けます（子音の後は *-ekin*、母音の後は *-rekin*）：*Miren + ekin → Mirenekin* (ミレンと)、*Ane + rekin → Anerekin* (アネと)、*lagun batekin* (一人の友達と)。
+> 固有名詞や *bat* と一緒に使う場合は、冠詞なしで直接 **-(r)ekin** を付けます（子音の後は *-ekin*、母音の後は *-rekin*）：*Miren + ekin → Mirenekin* (ミレンと)、*Aitor + ekin → Aitorrekin*、*Ane + rekin → Anerekin* (アネと)、*lagun batekin* (一人の友達と)。
 
 ## 複数形
 

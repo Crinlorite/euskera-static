@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> **-n** または **-l** の後では、接尾辞の *k* が *g* になります：*Madril* → *Madrilgoa / Madrilekoa*、*Irun* → *Irungoa / Irunekoa*。それ以外の子音の後では *-ko* のままです：*Eibar* → *Eibarkoa*、*Gasteiz* → *Gasteizkoa*。練習すれば自然にできるようになります。
+> **-n** または **-l** の後では、接尾辞の *k* が *g* になります：*Madril* → *Madrilgoa / Madrilekoa*、*Irun* → *Irungoa / Irunekoa*。それ以外の子音の後では *-ko* のままです：*Eibar* → *Eibarkoa*、*Gasteiz* → *Gasteizkoa*、*Zarautz* → *Zarauzkoa*。練習すれば自然にできるようになります。
 
 ## 居住地：Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> 語幹の `-a` で終わる単語（Donostia）は `a` を保持します。子音で終わる単語（Madril）は `-e-` を挿入します。
+> 語幹の `-a` で終わる単語（Donostia）は `a` を保持します。子音で終わる単語（Madril）は `-e-`（*Madrilen*、*Eibarren*）を挿入します。
 
 ## 会話での両方の表現
 

@@ -123,7 +123,7 @@ To tryb potencjalny we właściwym sensie, ze specjalnym czasownikiem posiłkowy
 | Przechodni | imiesłów (bez typowej końcówki) + *dezaket* itd. | *Liburua **irakur dezakezu*** (możesz przeczytać książkę) |
 | Nieprzechodni | imiesłów (bez typowej końcówki) + *naiteke* itd. | *Etor **zaitezke**?* (możesz przyjść?) |
 
-> **Rdzeń czasownika:** w ahalera imiesłów pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna. *Jaiki* zachowuje *-i*: *jaiki → jaiki*.
+> **Rdzeń czasownika:** w ahalera imiesłów pojawia się w formie „skróconej” (to rdzeń albo *aditzoina*): odpada końcówka *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), a także *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); zakończone na *-n* się nie zmieniają (*jan → jan*, *egin → egin*). Jest to typowa cecha formalna. *Jaiki* zachowuje *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — nie móc
 

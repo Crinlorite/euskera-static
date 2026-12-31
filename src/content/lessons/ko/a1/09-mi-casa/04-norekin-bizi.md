@@ -80,7 +80,7 @@ exercises:
 | txakurra (개) | **txakurrarekin** | 개와 함께 |
 | bikotekidea (파트너) | **bikotekidearekin** | 파트너와 함께 |
 
-> 고유 명사와 *bat*에는 관사 없이 **-(r)ekin**이 바로 붙습니다(자음 뒤에는 *-ekin*, 모음 뒤에는 *-rekin*): *Miren + ekin → Mirenekin* (Miren과 함께), *Ane + rekin → Anerekin* (Ane와 함께), *lagun batekin* (친구 한 명과 함께).
+> 고유 명사와 *bat*에는 관사 없이 **-(r)ekin**이 바로 붙습니다(자음 뒤에는 *-ekin*, 모음 뒤에는 *-rekin*): *Miren + ekin → Mirenekin* (Miren과 함께), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (Ane와 함께), *lagun batekin* (친구 한 명과 함께).
 
 ## 복수
 

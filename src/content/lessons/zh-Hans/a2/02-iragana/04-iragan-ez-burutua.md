@@ -183,7 +183,7 @@ exercises:
 
 ## 常见陷阱
 
-1. **规则动词 + -tzen** 几乎总是适用的。注意：*jan → jaten* (不是 *jantzen*), *edan → edaten*, *egin → egiten*。这些在 A1 级别需要记住。
+1. **规则动词 + -tzen** 几乎总是适用的。注意：*jan → jaten* (不是 *jantzen*), *edan → edaten*, *egin → egiten*，*ikusi → ikusten*，*erosi → erosten*。这些在 A1 级别需要记住。
 2. **不要处处都加 *ari***：在巴斯克语中，未完成过去时已经涵盖了大部分描述性过去时的用法，无需添加 *ari*。
 3. **助动词**与分词形式 (*partizipio*) 使用的**相同** (*nintzen, nuen*)；唯一改变的是主动词的形式。
 

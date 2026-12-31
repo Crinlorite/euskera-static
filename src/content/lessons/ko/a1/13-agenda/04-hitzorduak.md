@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Egoitz와 만났어요 |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Egoitz와 만날 거예요 |
 
-> 접미사 `-ekin`은 이름에 붙습니다. 이름이 자음으로 끝나면 *-ekin*을 붙입니다: *Mikel + ekin = Mikelekin*, *Maialenekin*. 모음으로 끝나면 *-rekin*을 붙입니다: *Garazirekin, Anerekin*.
+> 접미사 `-ekin`은 이름에 붙습니다. 이름이 자음으로 끝나면 *-ekin*을 붙입니다: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. 모음으로 끝나면 *-rekin*을 붙입니다: *Garazirekin, Anerekin*.
 
 ## 시간 정하기
 

@@ -132,7 +132,7 @@ S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + etik; en nombres de puesto tamién + tik (+ dik dezaga de -n u -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en nombres de puesto tamién + tik (+ dik dezaga de -n u -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Aviso: en os nombres de puesto remataus en consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son correctas; a norma no en prefiere garra. Os nombres comuns solo admiten `-etik` (*lanetik*), asinas que ixa forma no falla nunca.
 

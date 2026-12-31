@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Egoitzと会いました |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Egoitzと会う予定です |
 
-> 接尾辞 `-ekin` は名前に付きます。子音で終わる場合は *-ekin* を加えます：*Mikel + ekin = Mikelekin*、*Maialenekin*。母音で終わる場合は *-rekin* を加えます：*Garazirekin, Anerekin*。
+> 接尾辞 `-ekin` は名前に付きます。子音で終わる場合は *-ekin* を加えます：*Mikel + ekin = Mikelekin*、*Maialenekin*、*Aitor + ekin = Aitorrekin*。母音で終わる場合は *-rekin* を加えます：*Garazirekin, Anerekin*。
 
 ## 時間を決める
 

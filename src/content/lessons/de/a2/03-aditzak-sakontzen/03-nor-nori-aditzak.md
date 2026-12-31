@@ -145,7 +145,7 @@ Für NOR **Plural**:
 | Ihm/Ihr ist ein Buch heruntergefallen | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Ich habe die Schlüssel vergessen | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Tipp:** Die betroffene Person steht im NORI (-ari/-ei) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb wird damit konjugiert.
+> **Tipp:** Die betroffene Person steht im NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) und erscheint normalerweise am Anfang. Die Sache ist das grammatikalische Subjekt, und das Verb wird damit konjugiert.
 
 ## *Gustatzen zait* in der Vergangenheit — *gustatu zitzaidan*
 

@@ -113,7 +113,7 @@ exercises:
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` след *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` след *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` в останалите случаи | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Две забележки: след *s, z, x, ts, tz, tx* и глаголите на *-tu* приемат **-ten** (*ahaztu* → *ahazten*); а тези, които не завършват на *-tu/-du*, *-n* или *-i*, просто добавят **-tzen** (*atera* → *ateratzen*).

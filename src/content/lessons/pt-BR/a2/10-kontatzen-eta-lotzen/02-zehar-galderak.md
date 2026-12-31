@@ -118,7 +118,7 @@ Até hoje você perguntava de frente: *Etorriko da?* Agora você vai aprender a 
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Como se adiciona o **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Não há uma regra de uma linha: *da, gara, zara, dira* trocam o *-a* por *-en*; *du, dago* e as que terminam em consoante acrescentam *-en*; as que terminam em marca de pessoa —*duzu, dugu, dute*— e *dauka*, só *-n*; o *-t* final passa a *-da-*. Seu ouvido vai pegar o jeito em dois dias.)
+Como se adiciona o **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Não há uma regra de uma linha: *da, gara, zara, dira* trocam o *-a* por *-en*; *du, dago* e as que terminam em consoante acrescentam *-en*; as que terminam em marca de pessoa —*duzu, dugu, dute*— e *dauka*, só *-n*; o *-t* final passa a *-da-*. Seu ouvido vai pegar o jeito em dois dias.)
 
 ## "Ea" — a palavra curinga
 

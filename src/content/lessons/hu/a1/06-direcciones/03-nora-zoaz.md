@@ -134,7 +134,7 @@ A válaszhoz a célhoz hozzátesszük a **`-ra`** toldalékot. A minta a szó v�
 |---|---|---|
 | -a (eredendő, *eskola*) | + ra | eskola → **eskolara** |
 | Magánhangzó végső -a nélkül (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Mássalhangzó (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Mássalhangzó (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Példatáblázat
 

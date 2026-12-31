@@ -134,7 +134,7 @@ Aby odpowiedzieć, dodajemy **`-ra`** do miejsca docelowego. Schemat zależy od 
 |---|---|---|
 | -a (organiczne, *eskola*) | + ra | eskola → **eskolara** |
 | Samogłoska inna niż -a na końcu (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Spółgłoska (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Spółgłoska (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tabela przykładów
 

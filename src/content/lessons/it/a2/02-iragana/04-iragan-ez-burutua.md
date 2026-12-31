@@ -183,7 +183,7 @@ Questi indicatori spingono la frase verso l'imperfetto/l'abitudine:
 
 ## Trappole frequenti
 
-1. **Verbo regolare + -tzen** funziona quasi sempre. Attenzione: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Questi si memorizzano nell'A1.
+1. **Verbo regolare + -tzen** funziona quasi sempre. Attenzione: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Questi si memorizzano nell'A1.
 2. **Non tradurre letteralmente "stavo essendo"**: in basco l'imperfetto copre buona parte degli usi del passato descrittivo, senza bisogno di aggiungere *ari*.
 3. **L'ausiliare è lo stesso** che con il *participio* (*nintzen, nuen*); l'unica cosa che cambia è la forma del verbo principale.
 

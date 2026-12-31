@@ -118,7 +118,7 @@ Jusqu'à aujourd'hui, tu posais des questions directes : *Etorriko da?* Maintena
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Comment s'ajoute le **-n** : *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Il n'y a pas de règle en une ligne : *da, gara, zara, dira* changent le *-a* en *-en* ; *du, dago* et les formes qui se terminent par une consonne ajoutent *-en* ; celles qui se terminent par une marque de personne —*duzu, dugu, dute*— et *dauka*, seulement *-n* ; le *-t* final passe à *-da-*. Ton oreille s'y fera toute seule en deux jours.)
+Comment s'ajoute le **-n** : *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Il n'y a pas de règle en une ligne : *da, gara, zara, dira* changent le *-a* en *-en* ; *du, dago* et les formes qui se terminent par une consonne ajoutent *-en* ; celles qui se terminent par une marque de personne —*duzu, dugu, dute*— et *dauka*, seulement *-n* ; le *-t* final passe à *-da-*. Ton oreille s'y fera toute seule en deux jours.)
 
 ## "Ea" — le mot passe-partout
 

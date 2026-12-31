@@ -145,7 +145,7 @@ Para NOR **plural**:
 | Ele/ela deixou cair um livro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Esqueci as chaves | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Dica:** a pessoa afetada vai em NORI (-ari/-ei) e geralmente aparece no início. A coisa é o sujeito gramatical, e o verbo concorda com ela.
+> **Dica:** a pessoa afetada vai em NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) e geralmente aparece no início. A coisa é o sujeito gramatical, e o verbo concorda com ela.
 
 ## *Gustatzen zait* no passado — *gustatu zitzaidan*
 

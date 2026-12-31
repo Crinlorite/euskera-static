@@ -145,7 +145,7 @@ exercises:
 | 他/她掉了一本书 | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | 我忘记带钥匙了 | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **技巧：** 受影响的人使用 NORI 格（-ari/-ei），并且通常出现在句首。事物是语法主语，动词与它保持一致。
+> **技巧：** 受影响的人使用 NORI 格（-(r)i/-ei: *Jon → Joni*，*Ana → Anari*，*laguna → lagunari*，*lagunak → lagunei*），并且通常出现在句首。事物是语法主语，动词与它保持一致。
 
 ## *Gustatzen zait* 的过去时 — *gustatu zitzaidan*
 

@@ -113,7 +113,7 @@ Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituale
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` nach *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` nach *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` in allen anderen Fällen | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Zwei Hinweise: Nach *s, z, x, ts, tz, tx* bekommen auch die Verben auf *-tu* **-ten** (*ahaztu* → *ahazten*); und Verben, die nicht auf *-tu/-du*, *-n* oder *-i* enden, hängen einfach **-tzen** an (*atera* → *ateratzen*).

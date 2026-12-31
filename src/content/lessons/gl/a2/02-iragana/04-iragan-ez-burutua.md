@@ -182,7 +182,7 @@ Estes marcadores empurran a frase cara ao imperfecto/hábito:
 
 ## Trampas frecuentes
 
-1. **Verbo regular + -tzen** funciona case sempre. Coidado: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Estas memorízanse en A1.
+1. **Verbo regular + -tzen** funciona case sempre. Coidado: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Estas memorízanse en A1.
 2. **Non traduzas literalmente "estaba sendo"**: en éuscaro o imperfecto cobre boa parte dos usos do pasado descritivo, sen necesidade de engadir *ari*.
 3. **O auxiliar é o mesmo** que co participio (*nintzen, nuen*); o único que cambia é a forma do verbo principal.
 

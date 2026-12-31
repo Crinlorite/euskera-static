@@ -113,7 +113,7 @@ Aby powiedzieć, co robisz na co dzień, w języku baskijskim używa się **aspe
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` po *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` po *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` w pozostałych przypadkach | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dwie uwagi: po *s, z, x, ts, tz, tx* także czasowniki na *-tu* przyjmują **-ten** (*ahaztu* → *ahazten*); a te, które nie kończą się na *-tu/-du*, *-n* ani *-i*, po prostu dodają **-tzen** (*atera* → *ateratzen*).

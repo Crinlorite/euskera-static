@@ -145,7 +145,7 @@ Pentru NOR **plural**:
 | I-a căzut o carte | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Am uitat cheile | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Sfat:** persoana afectată este în cazul NORI (-ari/-ei) și de obicei apare la început. Lucrul este subiectul gramatical, iar verbul se acordă cu acesta.
+> **Sfat:** persoana afectată este în cazul NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) și de obicei apare la început. Lucrul este subiectul gramatical, iar verbul se acordă cu acesta.
 
 ## *Gustatzen zait* la trecut — *gustatu zitzaidan*
 

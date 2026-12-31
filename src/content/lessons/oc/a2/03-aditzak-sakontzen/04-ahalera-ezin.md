@@ -123,7 +123,7 @@ Ei eth mòde potenciau pròpriament dit, damb un auxiliar especiau. A dues serie
 | Transitiu | participi (sense terminacion finau tipica) + *dezaket* etc. | *Liburua **irakur dezakezu*** (pòs liéger eth libre) |
 | Intransitiu | participi (sense terminacion finau tipica) + *naiteke* etc. | *Etor **zaitezke**?* (pòs vier?) |
 
-> **Era arraïtz deth vèrb:** en ahalera, eth participi apareish "talhat" (ei era arraïtz o *aditzoina*): se pèrd era terminacion *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tanben *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); es acabadi en *-n* non cambien (*jan → jan*, *egin → egin*). Ei ua marca formau tipica. *Jaiki* sauve era sua *-i*: *jaiki → jaiki*.
+> **Era arraïtz deth vèrb:** en ahalera, eth participi apareish "talhat" (ei era arraïtz o *aditzoina*): se pèrd era terminacion *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) e tanben *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); es acabadi en *-n* non cambien (*jan → jan*, *egin → egin*). Ei ua marca formau tipica. *Jaiki* sauve era sua *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — non poder
 

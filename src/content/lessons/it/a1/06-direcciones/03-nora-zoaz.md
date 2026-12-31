@@ -134,7 +134,7 @@ Per rispondere, aggiungiamo **`-ra`** al luogo di destinazione. Lo schema si ada
 |---|---|---|
 | -a (organica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocale senza -a finale (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tabella di esempi
 

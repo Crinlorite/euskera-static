@@ -130,7 +130,7 @@ Pour dire « j'ai X », on utilise le verbe *ukan* (`dut, du, dugu, ...`) :
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | J'ai retrouvé Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Je retrouverai Egoitz |
 
-> Le suffixe `-ekin` s'attache au nom. S'il se termine par une consonne, on ajoute *-ekin* : *Mikel + ekin = Mikelekin*, *Maialenekin*. S'il se termine par une voyelle, on ajoute *-rekin* : *Garazirekin, Anerekin*.
+> Le suffixe `-ekin` s'attache au nom. S'il se termine par une consonne, on ajoute *-ekin* : *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. S'il se termine par une voyelle, on ajoute *-rekin* : *Garazirekin, Anerekin*.
 
 ## Convenir de l'heure
 

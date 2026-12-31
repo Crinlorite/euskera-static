@@ -182,7 +182,7 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 
 ## Trampas frecuents
 
-1. **Verbo regular + -tzen** funciona cuasi siempre. Cudiau: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*. Istas se memorizan en l'A1.
+1. **Verbo regular + -tzen** funciona cuasi siempre. Cudiau: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Istas se memorizan en l'A1.
 2. **No traduzcas literalment "estaba sendo"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'anyadir *ari*.
 3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambia ye a forma d'o verbo principal.
 

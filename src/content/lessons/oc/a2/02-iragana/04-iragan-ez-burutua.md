@@ -182,7 +182,7 @@ Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 
 ## Trampes frecuentes
 
-1. **Vèrb regular + -tzen** foncione quasi tostemp. Atencion: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*. Aguestes se memorizen en A1.
+1. **Vèrb regular + -tzen** foncione quasi tostemp. Atencion: *jan → jaten* (non *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Aguestes se memorizen en A1.
 2. **Non tradusiques literaument "èri en tot èster"**: en basc er imperfècte cobrís bona part des usatges deth passat descriptiu, sense besonh d'ahíger *ari*.
 3. **Er auxiliar ei eth madeish** qu'eth deth participi (*nintzen, nuen*); l'unica causa que cambie ei era forma deth vèrb principau.
 

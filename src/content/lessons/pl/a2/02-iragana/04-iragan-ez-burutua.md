@@ -183,7 +183,7 @@ Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykow
 
 ## Częste pułapki
 
-1. **Czasownik regularny + -tzen** działa prawie zawsze. Uwaga: *jan → jaten* (nie *jantzen*), *edan → edaten*, *egin → egiten*. Tych form uczymy się na pamięć na poziomie A1.
+1. **Czasownik regularny + -tzen** działa prawie zawsze. Uwaga: *jan → jaten* (nie *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Tych form uczymy się na pamięć na poziomie A1.
 2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam czas przeszły niedokonany (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 

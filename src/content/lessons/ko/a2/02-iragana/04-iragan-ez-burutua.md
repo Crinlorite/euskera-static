@@ -183,7 +183,7 @@ exercises:
 
 ## 자주 하는 실수
 
-1. **규칙 동사 + -tzen**은 거의 항상 적용됩니다. 주의: *jan → jaten* (*jantzen* 아님), *edan → edaten*, *egin → egiten*. 이것들은 A1에서 외웁니다.
+1. **규칙 동사 + -tzen**은 거의 항상 적용됩니다. 주의: *jan → jaten* (*jantzen* 아님), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. 이것들은 A1에서 외웁니다.
 2. **모든 곳에 *ari*를 붙이려 하지 마세요**: 바스크어에서는 미완료 과거가 *ari*를 추가할 필요 없이 과거 묘사의 많은 부분을 포함합니다.
 3. **조동사는** 분사형(*partizipio*)과 함께 쓰일 때와 **동일합니다**(*nintzen, nuen*); 바뀌는 것은 본동사의 형태뿐입니다.
 

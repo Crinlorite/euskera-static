@@ -123,7 +123,7 @@ C'est le mode potentiel proprement dit, avec un auxiliaire spécial. Il a deux s
 | Transitif | participe (sans la terminaison finale typique) + *dezaket* etc. | *Liburua **irakur dezakezu*** (tu peux lire le livre) |
 | Intransitif | participe (sans la terminaison finale typique) + *naiteke* etc. | *Etor **zaitezke**?* (peux-tu venir ?) |
 
-> **La racine du verbe :** dans l'*ahalera*, le participe apparaît « raccourci » (c'est la racine ou *aditzoina*) : la terminaison *-i* tombe (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) et aussi *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*) ; ceux qui se terminent en *-n* ne changent pas (*jan → jan*, *egin → egin*). C'est une marque formelle typique. *Jaiki* garde son *-i* : *jaiki → jaiki*.
+> **La racine du verbe :** dans l'*ahalera*, le participe apparaît « raccourci » (c'est la racine ou *aditzoina*) : la terminaison *-i* tombe (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) et aussi *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*) ; ceux qui se terminent en *-n* ne changent pas (*jan → jan*, *egin → egin*). C'est une marque formelle typique. *Jaiki* garde son *-i* : *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — ne pas pouvoir
 

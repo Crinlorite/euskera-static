@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Я договорился встретиться с Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Я встречусь с Egoitz |
 
-> Суффикс `-ekin` присоединяется к имени. Если имя заканчивается на согласную, добавляется *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Если на гласную, добавляется *-rekin*: *Garazirekin, Anerekin*.
+> Суффикс `-ekin` присоединяется к имени. Если имя заканчивается на согласную, добавляется *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Если на гласную, добавляется *-rekin*: *Garazirekin, Anerekin*.
 
 ## Договориться о времени
 

@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Как се залепва **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Няма правило в един ред: *da, gara, zara, dira* сменят *-a* с *-en*; *du, dago* и завършващите на съгласна добавят *-en*; тези, които завършват на показател за лице —*duzu, dugu, dute*— и *dauka*, само *-n*; крайното *-t* става *-da-*. Ухото ти ще свикне само за два дни.)
+Как се залепва **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Няма правило в един ред: *da, gara, zara, dira* сменят *-a* с *-en*; *du, dago* и завършващите на съгласна добавят *-en*; тези, които завършват на показател за лице —*duzu, dugu, dute*— и *dauka*, само *-n*; крайното *-t* става *-da-*. Ухото ти ще свикне само за два дни.)
 
 ## "Ea" — думата жокер
 

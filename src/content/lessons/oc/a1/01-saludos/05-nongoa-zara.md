@@ -82,7 +82,7 @@ Entara origina, utiliza **Nongoa zara?** e respon damb eth lòc + sufix **`-ko`*
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Darrèr de **-n** o **-l** era *k* deth sufix passe a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Darrèr des autes consonantes contunhe estant *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Damb era practica, gessís solet.
+> Darrèr de **-n** o **-l** era *k* deth sufix passe a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Darrèr des autes consonantes contunhe estant *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Damb era practica, gessís solet.
 
 ## Residéncia: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Entà saber on vius ara, utiliza **Non bizi zara?** ("on vius?") + lòc damb loc
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Es mots acabadi en `-a` organica (Donostia) mantien era `a`. Es mots acabadi en consonanta (Madril) intercalen `-e-`.
+> Es mots acabadi en `-a` organica (Donostia) mantien era `a`. Es mots acabadi en consonanta (Madril) intercalen `-e-` (*Madrilen*, *Eibarren*).
 
 ## Es dues causes en ua conversacion
 

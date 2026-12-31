@@ -145,7 +145,7 @@ Dla NOR w **liczbie mnogiej**:
 | Wypadła mu/jej książka | *Hari liburu bat **erori zaio*** | NORI + NOR l. poj. + zaio |
 | Zapomniałem/am kluczy | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR l. mn. + zaizkit |
 
-> **Wskazówka:** osoba, której coś dotyczy, jest w przypadku NORI (-ari/-ei) i zazwyczaj pojawia się na początku. Rzecz jest podmiotem gramatycznym, a czasownik uzgadnia się z nią.
+> **Wskazówka:** osoba, której coś dotyczy, jest w przypadku NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) i zazwyczaj pojawia się na początku. Rzecz jest podmiotem gramatycznym, a czasownik uzgadnia się z nią.
 
 ## *Gustatzen zait* w czasie przeszłym — *gustatu zitzaidan*
 

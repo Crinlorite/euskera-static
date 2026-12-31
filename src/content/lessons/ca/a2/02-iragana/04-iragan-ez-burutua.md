@@ -182,7 +182,7 @@ Aquests marcadors empenyen la frase cap a l'imperfet/hàbit:
 
 ## Paranys freqüents
 
-1. **Verb regular + -tzen** funciona gairebé sempre. Compte: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*. Aquestes es memoritzen a l'A1.
+1. **Verb regular + -tzen** funciona gairebé sempre. Compte: *jan → jaten* (no *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Aquestes es memoritzen a l'A1.
 2. **No tradueixis literalment "estava sent"**: en basc l'imperfet cobreix bona part dels usos del passat descriptiu, sense necessitat d'afegir-hi *ari*.
 3. **L'auxiliar és el mateix** que amb el participi (*nintzen, nuen*); l'únic que canvia és la forma del verb principal.
 

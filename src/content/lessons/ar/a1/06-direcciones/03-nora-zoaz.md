@@ -134,7 +134,7 @@ exercises:
 |---|---|---|
 | -a (أصلية، *eskola*) | + ra | eskola → **eskolara** |
 | حرف علة بدون -a في النهاية (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| حرف ساكن (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| حرف ساكن (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## جدول الأمثلة
 

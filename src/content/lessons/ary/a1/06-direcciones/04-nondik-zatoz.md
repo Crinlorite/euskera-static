@@ -132,7 +132,7 @@ exercises:
 |---|---|---|
 | -a (أصلية، *eskola*) | + tik | eskola → **eskolatik** |
 | حرف علة بلا -a فالأخر (*Bilbo*، *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| حرف ساكن (*Madril*، *lan*) | + etik؛ وفأسماء البلايص حتى + tik (+ dik من بعد -n ولا -l) | Madril → **Madriletik** / **Madrildik**؛ Gasteiz → **Gasteizetik** / **Gasteiztik**؛ lan → **lanetik** |
+| حرف ساكن (*Madril*، *lan*) | + etik؛ وفأسماء البلايص حتى + tik (+ dik من بعد -n ولا -l) | Madril → **Madriletik** / **Madrildik**؛ Gasteiz → **Gasteizetik** / **Gasteiztik**؛ Eibar → **Eibarretik** / **Eibartik**؛ lan → **lanetik** |
 
 > رد البال: فأسماء البلايص اللي كتسالي بحرف ساكن كاينين جوج أشكال (*Madriletik* / *Madrildik*) وبجوج صحيحين؛ والقاعدة ما كتفضل حتى واحد. الأسماء العادية غير `-etik` كتاخد (*lanetik*)، يعني هاد الشكل ما كيغلطش.
 

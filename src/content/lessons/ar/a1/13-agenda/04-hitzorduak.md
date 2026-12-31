@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | التقيت بـ Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | سألتقي بـ Egoitz |
 
-> اللاحقة `-ekin` تلتصق بالاسم. إذا انتهى بحرف ساكن، تُضاف *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. إذا انتهى بحرف متحرك، تُضاف *-rekin*: *Garazirekin, Anerekin*.
+> اللاحقة `-ekin` تلتصق بالاسم. إذا انتهى بحرف ساكن، تُضاف *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*، *Aitor + ekin = Aitorrekin*. إذا انتهى بحرف متحرك، تُضاف *-rekin*: *Garazirekin, Anerekin*.
 
 ## الاتفاق على الوقت
 

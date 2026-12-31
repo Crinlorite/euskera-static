@@ -145,7 +145,7 @@ Pa NOR **plural**:
 | Le ha cayiu un libro | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | M'he ixuplidau as claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Truco:** a persona afectada va en NORI (-ari/-ei) y gosa amaneixer a o principio. A cosa ye o subchecto gramatical, y o verbo concuerda con ella.
+> **Truco:** a persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) y gosa amaneixer a o principio. A cosa ye o subchecto gramatical, y o verbo concuerda con ella.
 
 ## *Gustatzen zait* en pasau — *gustatu zitzaidan*
 

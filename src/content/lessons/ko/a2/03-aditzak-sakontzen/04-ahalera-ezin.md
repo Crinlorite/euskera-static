@@ -123,7 +123,7 @@ exercises:
 | 타동사 | 분사 (일반적인 어미 없음) + *dezaket* 등 | *Liburua **irakur dezakezu*** (책을 읽을 수 있다) |
 | 자동사 | 분사(전형적인 어미 없이) + *naiteke* 등 | *Etor **zaitezke**?* (올 수 있니?) |
 
-> **동사 어간:** ahalera에서는 분사가 "축약된" 형태로 나타납니다(어간, 즉 *aditzoina*입니다). 어미 *-i*가 떨어지고(*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), *-tu / -du*도 떨어집니다(*ulertu → uler*, *hartu → har*, *saldu → sal*). *-n*으로 끝나는 것은 바뀌지 않습니다(*jan → jan*, *egin → egin*). 이것은 전형적인 격식체의 특징입니다. *Jaiki*는 *-i*를 유지합니다: *jaiki → jaiki*.
+> **동사 어간:** ahalera에서는 분사가 "축약된" 형태로 나타납니다(어간, 즉 *aditzoina*입니다). 어미 *-i*가 떨어지고(*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), *-tu / -du*도 떨어집니다(*ulertu → uler*, *hartu → har*, *saldu → sal*). *-n*으로 끝나는 것은 바뀌지 않습니다(*jan → jan*, *egin → egin*). 이것은 전형적인 격식체의 특징입니다. *Jaiki*는 *-i*를 유지합니다: *jaiki → jaiki*(*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — 할 수 없다
 

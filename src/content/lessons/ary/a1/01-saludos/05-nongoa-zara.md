@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> من بعد **-n** ولا **-l** الـ *k* ديال اللاحقة كتولي *g*: *Madril* → *Madrilgoa / Madrilekoa*، *Irun* → *Irungoa / Irunekoa*. من بعد باقي الحروف الساكنة كتبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. بالتمرين غادي تجيك بوحدها.
+> من بعد **-n** ولا **-l** الـ *k* ديال اللاحقة كتولي *g*: *Madril* → *Madrilgoa / Madrilekoa*، *Irun* → *Irungoa / Irunekoa*. من بعد باقي الحروف الساكنة كتبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*، *Zarautz* → *Zarauzkoa*. بالتمرين غادي تجيك بوحدها.
 
 ## السكنى: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> الأسماء اللي كيساليو بـ`-a` أصلية (Donostia) كتبقى فيهم الـ`a`. واللي كيساليو بحرف ساكن (Madril) كتزاد فيهم `-e-`.
+> الأسماء اللي كيساليو بـ`-a` أصلية (Donostia) كتبقى فيهم الـ`a`. واللي كيساليو بحرف ساكن (Madril) كتزاد فيهم `-e-` (*Madrilen*، *Eibarren*).
 
 ## الجوج فهضرة وحدة
 

@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*。（没有一条单行规则：*da, gara, zara, dira* 把 *-a* 换成 *-en*；*du, dago* 以及以辅音结尾的加上 *-en*；以人称标记结尾的——*duzu, dugu, dute*——以及 *dauka*，只加 *-n*；词尾的 *-t* 变为 *-da-*。两天后你的耳朵就会习惯了。）
+如何附加 **-n**：*da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*。（没有一条单行规则：*da, gara, zara, dira* 把 *-a* 换成 *-en*；*du, dago* 以及以辅音结尾的加上 *-en*；以人称标记结尾的——*duzu, dugu, dute*——以及 *dauka*，只加 *-n*；词尾的 *-t* 变为 *-da-*。两天后你的耳朵就会习惯了。）
 
 ## "Ea" — 万能词
 

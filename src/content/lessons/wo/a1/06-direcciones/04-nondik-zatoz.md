@@ -132,7 +132,7 @@ Dees na ko yokk ci barab bu jóge. Modeel bi soppeeku na ci mujj gi:
 |---|---|---|
 | -a (bu bokk ci baat bi, *eskola*) | + tik | eskola → **eskolatik** |
 | Vokàl (voyelle) bu amul -a ci mujj (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Konsonan (consonne) (*Madril*, *lan*) | + etik; ci tur yu barab itam + tik (+ dik gannaaw -n walla -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Konsonan (consonne) (*Madril*, *lan*) | + etik; ci tur yu barab itam + tik (+ dik gannaaw -n walla -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > **Moytul:** ci tur yu barab yu jeex ci konsonan, ñaari anam am nañu (*Madriletik* / *Madrildik*) te ñoom ñaar baax nañu; sàrt bi taamul benn. Tur yi dul turu barab `-etik` rekk lañu nangu (*lanetik*), ba anam woowu du juum mukk.
 

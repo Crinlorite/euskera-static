@@ -123,7 +123,7 @@ exercises:
 | Переходный | причастие (без типичного конечного окончания) + *dezaket* и т.д. | *Liburua **irakur dezakezu*** (ты можешь прочитать книгу) |
 | Непереходный | причастие (без типичного конечного окончания) + *naiteke* и т.д. | *Etor **zaitezke**?* (ты можешь прийти?) |
 
-> **Основа глагола:** в ahalera причастие появляется в «усечённом» виде (это основа, или *aditzoina*): отпадает окончание *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а также *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); оканчивающиеся на *-n* не меняются (*jan → jan*, *egin → egin*). Это типичный формальный признак. *Jaiki* сохраняет *-i*: *jaiki → jaiki*.
+> **Основа глагола:** в ahalera причастие появляется в «усечённом» виде (это основа, или *aditzoina*): отпадает окончание *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а также *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); оканчивающиеся на *-n* не меняются (*jan → jan*, *egin → egin*). Это типичный формальный признак. *Jaiki* сохраняет *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — не мочь
 

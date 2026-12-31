@@ -134,7 +134,7 @@ Pour répondre, on ajoute **`-ra`** au lieu de destination. Le modèle s'adapte 
 |---|---|---|
 | -a (organique, *eskola*) | + ra | eskola → **eskolara** |
 | Voyelle sans -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonne (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonne (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tableau d'exemples
 

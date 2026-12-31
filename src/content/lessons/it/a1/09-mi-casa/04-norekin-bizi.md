@@ -80,7 +80,7 @@ Si aggiunge al sostantivo, già con il suo articolo:
 | txakurra (il cane) | **txakurrarekin** | con il cane |
 | bikotekidea (il/la partner) | **bikotekidearekin** | con il/la partner |
 
-> Con i nomi propri e con *bat* si aggiunge **-(r)ekin** direttamente, senza articolo (*-ekin* dopo consonante, *-rekin* dopo vocale): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amico).
+> Con i nomi propri e con *bat* si aggiunge **-(r)ekin** direttamente, senza articolo (*-ekin* dopo consonante, *-rekin* dopo vocale): *Miren + ekin → Mirenekin* (con Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (con un amico).
 
 ## Plurale
 

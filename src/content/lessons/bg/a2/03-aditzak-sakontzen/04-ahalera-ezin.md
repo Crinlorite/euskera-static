@@ -123,7 +123,7 @@ exercises:
 | Преходен | причастие (без типичното окончание) + *dezaket* и т.н. | *Liburua **irakur dezakezu*** (можеш да прочетеш книгата) |
 | Непреходен | причастие (без типичното крайно окончание) + *naiteke* и т.н. | *Etor **zaitezke**?* (можеш ли да дойдеш?) |
 
-> **Коренът на глагола:** в ahalera причастието е "съкратено" (това е коренът, или *aditzoina*): отпада окончанието *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а също *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); завършващите на *-n* не се променят (*jan → jan*, *egin → egin*). Това е типичен формален белег. *Jaiki* запазва своето *-i*: *jaiki → jaiki*.
+> **Коренът на глагола:** в ahalera причастието е "съкратено" (това е коренът, или *aditzoina*): отпада окончанието *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*), а също *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); завършващите на *-n* не се променят (*jan → jan*, *egin → egin*). Това е типичен формален белег. *Jaiki* запазва своето *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — не мога
 

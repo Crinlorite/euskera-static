@@ -123,7 +123,7 @@ exercises:
 | 及物动词 | 分词（去掉典型的词尾）+ *dezaket* 等 | *Liburua **irakur dezakezu*** (你能读这本书) |
 | 不及物动词 | 分词（去掉典型的词尾） + *naiteke* 等 | *Etor **zaitezke**?* (你能来吗？) |
 
-> **动词词根**：在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。*Jaiki* 保留 *-i*：*jaiki → jaiki*。
+> **动词词根**：在 ahalera 中，分词会“缩短”（这就是词根，即 *aditzoina*）：词尾 *-i* 脱落（*irakurri → irakur*，*ikusi → ikus*，*etorri → etor*），*-tu / -du* 也会脱落（*ulertu → uler*，*hartu → har*，*saldu → sal*）；以 *-n* 结尾的不变（*jan → jan*，*egin → egin*）。这是一个典型的正式用法标记。*Jaiki* 保留 *-i*：*jaiki → jaiki*（*ireki → ireki*，*itxi → itxi*）。
 
 ## *Ezin* — 不能
 

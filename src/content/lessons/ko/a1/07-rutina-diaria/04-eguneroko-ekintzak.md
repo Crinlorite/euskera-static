@@ -113,7 +113,7 @@ exercises:
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| *s, z, x, ts, tz, tx* 뒤의 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| *s, z, x, ts, tz, tx* 뒤의 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | 그 밖의 `-i` | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > 주의할 점 두 가지: *s, z, x, ts, tz, tx* 뒤에서는 *-tu*로 끝나는 동사도 **-ten**을 붙입니다(*ahaztu* → *ahazten*). 그리고 *-tu/-du*, *-n*, *-i* 중 어느 것으로도 끝나지 않는 동사는 그냥 **-tzen**을 붙입니다(*atera* → *ateratzen*).

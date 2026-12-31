@@ -130,7 +130,7 @@ Per a "tinc X" s'utilitza el verb *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | He quedat amb l'Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedaré amb l'Egoitz |
 
-> El sufix `-ekin` s'enganxa al nom. Si acaba en consonant s'afegeix *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Si acaba en vocal s'afegeix *-rekin*: *Garazirekin, Anerekin*.
+> El sufix `-ekin` s'enganxa al nom. Si acaba en consonant s'afegeix *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Si acaba en vocal s'afegeix *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar l'hora
 

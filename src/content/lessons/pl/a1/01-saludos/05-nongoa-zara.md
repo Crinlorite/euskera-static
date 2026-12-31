@@ -82,7 +82,7 @@ Aby zapytać o pochodzenie, użyj **Nongoa zara?** i odpowiedz, dodając do nazw
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Po **-n** lub **-l** *k* przyrostka przechodzi w *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Po pozostałych spółgłoskach zostaje *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Z praktyką przychodzi to naturalnie.
+> Po **-n** lub **-l** *k* przyrostka przechodzi w *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Po pozostałych spółgłoskach zostaje *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Z praktyką przychodzi to naturalnie.
 
 ## Miejsce zamieszkania: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Aby zapytać, gdzie teraz mieszkasz, użyj **Non bizi zara?** ("gdzie mieszkasz?
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Wyrazy zakończone na organiczne `-a` (Donostia) zachowują `a`. Wyrazy zakończone na spółgłoskę (Madril) wstawiają `-e-`.
+> Wyrazy zakończone na organiczne `-a` (Donostia) zachowują `a`. Wyrazy zakończone na spółgłoskę (Madril) wstawiają `-e-` (*Madrilen*, *Eibarren*).
 
 ## Obie kwestie w rozmowie
 

@@ -175,7 +175,7 @@ Compara els tres tipus de "donar":
 | NOR-NORK (transitiu simple) | *Opari bat eman dut.* | He donat un regal. |
 | NOR-NORI-NORK (amb destinatari) | *Opari bat eman diot Ainarari.* | He donat un regal a l'Ainara. |
 
-> El destinatari porta el cas **NORI (-ari/-ei)**. El vas veure a l'A1; aquí és l'**infix** del verb.
+> El destinatari porta el cas **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). El vas veure a l'A1; aquí és l'**infix** del verb.
 
 ## Mini-diàleg
 
@@ -190,7 +190,7 @@ Compara els tres tipus de "donar":
 ## Paranys freqüents
 
 1. **No confonguis *dut* amb *diot*.** *Dut* = NOR-NORK ("ho"). *Diot* = NOR-NORI-NORK ("l'hi"). Si la frase té un **destinatari** (a algú), sol ser NOR-NORI-NORK.
-2. **El destinatari porta -ri/-ei**: *Anboto**ri** esan diot* (a l'Anboto), no *Anbotok* (això seria el subjecte).
+2. **El destinatari porta -(r)i/-ei**: *Anboto**ri** esan diot* (a l'Anboto), no *Anbotok* (això seria el subjecte).
 3. **El subjecte continua portant -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Nota pedagògica:** la taula NOR-NORI-NORK és famosa per la seva densitat. L'estratègia de l'A2 és **interioritzar primer les quatre o cinc caselles més utilitzades** i reconèixer les altres en la lectura. Les aniràs integrant en parlar.

@@ -130,7 +130,7 @@ Für „ich habe X“ wird das Verb *ukan* (`dut, du, dugu, ...`) verwendet:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Ich habe mich mit Egoitz verabredet |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Ich werde mich mit Egoitz treffen |
 
-> Das Suffix `-ekin` wird an den Namen angehängt. Endet er auf einen Konsonanten, wird *-ekin* hinzugefügt: *Mikel + ekin = Mikelekin*, *Maialenekin*. Endet er auf einen Vokal, wird *-rekin* hinzugefügt: *Garazirekin, Anerekin*.
+> Das Suffix `-ekin` wird an den Namen angehängt. Endet er auf einen Konsonanten, wird *-ekin* hinzugefügt: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Endet er auf einen Vokal, wird *-rekin* hinzugefügt: *Garazirekin, Anerekin*.
 
 ## Die Uhrzeit vereinbaren
 

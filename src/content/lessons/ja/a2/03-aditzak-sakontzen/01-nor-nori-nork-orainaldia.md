@@ -175,7 +175,7 @@ NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 | NOR-NORK（単純他動詞） | *Opari bat eman dut.* | プレゼントをあげた。 |
 | NOR-NORI-NORK（受け手あり） | *Opari bat eman diot Ainarari.* | アイナラにプレゼントをあげた。 |
 
-> 受け手は**NORI格 (-ari/-ei)** をとります。これはA1で学びましたね。ここでは動詞の**接中辞**になります。
+> 受け手は**NORI格** (-(r)i/-ei: *Jon → Joni*、*Ana → Anari*、*laguna → lagunari*、*lagunak → lagunei*) をとります。これはA1で学びましたね。ここでは動詞の**接中辞**になります。
 
 ## ミニ会話
 
@@ -190,7 +190,7 @@ NOR-NORI-NORKの主語は能格です（NOR-NORKと同様）：
 ## よくある間違い
 
 1. ***dut*と*diot*を混同しないこと。** *Dut* = NOR-NORK（「それを」）。*Diot* = NOR-NORI-NORK（「彼/彼女にそれを」）。文に**受け手**（誰かに）がいる場合、通常はNOR-NORI-NORKです。
-2. **受け手は-ri/-eiをとる**: *Anboto**ri** esan diot*（アンボトに）、*Anbotok*ではありません（それは主語になります）。
+2. **受け手は-(r)i/-eiをとる**: *Anboto**ri** esan diot*（アンボトに）、*Anbotok*ではありません（それは主語になります）。
 3. **主語は引き続き-kをとる**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **学習上の注意：** NOR-NORI-NORKの活用表はその密度の高さで有名です。A2レベルの戦略は、**まず最もよく使われる4つか5つのマスを内在化させ**、その他は読解で認識できるようにすることです。話していくうちに自然と身についていきます。

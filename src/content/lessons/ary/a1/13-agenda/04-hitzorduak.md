@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | تواعدت مع Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | غادي نتلاقى مع Egoitz |
 
-> اللاحقة `-ekin` كتلصق فالاسم. إلا كان كيسالي بحرف ساكن كنزيدو *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. إلا كان كيسالي بحرف علة كنزيدو *-rekin*: *Garazirekin, Anerekin*.
+> اللاحقة `-ekin` كتلصق فالاسم. إلا كان كيسالي بحرف ساكن كنزيدو *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*، *Aitor + ekin = Aitorrekin*. إلا كان كيسالي بحرف علة كنزيدو *-rekin*: *Garazirekin, Anerekin*.
 
 ## تتفق على الساعة
 

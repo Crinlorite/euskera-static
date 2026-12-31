@@ -175,7 +175,7 @@ Compara los tres tipos de "dar":
 | NOR-NORK (transitivu simple) | *Opari bat eman dut.* | Di un regalu. |
 | NOR-NORI-NORK (con destinatariu) | *Opari bat eman diot Ainarari.* | Di-y un regalu a Ainara. |
 
-> El destinatariu lleva'l casu **NORI (-ari/-ei)**. Vístilo n'A1; equí ye l'**infixu** del verbu.
+> El destinatariu lleva'l casu **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Vístilo n'A1; equí ye l'**infixu** del verbu.
 
 ## Mini-diálogu
 
@@ -190,7 +190,7 @@ Compara los tres tipos de "dar":
 ## Trampes frecuentes
 
 1. **Nun confundir *dut* con *diot*.** *Dut* = NOR-NORK ("lo"). *Diot* = NOR-NORI-NORK ("y lo"). Si la frase tien un **destinatariu** (a daquién), suel ser NOR-NORI-NORK.
-2. **El destinatariu lleva -ri/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (eso sería'l suxetu).
+2. **El destinatariu lleva -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (eso sería'l suxetu).
 3. **El suxetu sigue llevando -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Nota pedagóxica:** la tabla NOR-NORI-NORK ye famosa pola so densidá. La estratexa A2 ye **interiorizar primero les cuatro o cinco caxelles más usaes** y reconocer les demás na llectura. Dirás integrándoles al falar.

@@ -145,7 +145,7 @@ For **plural** NOR:
 | He/She has dropped a book | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | I have forgotten the keys | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Tip:** the affected person is in the NORI case (-ari/-ei) and usually appears at the beginning. The thing is the grammatical subject, and the verb agrees with it.
+> **Tip:** the affected person is in the NORI case (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) and usually appears at the beginning. The thing is the grammatical subject, and the verb agrees with it.
 
 ## *Gustatzen zait* in the past tense — *gustatu zitzaidan*
 

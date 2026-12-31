@@ -80,7 +80,7 @@ Se adaugă la substantiv, deja cu articolul său:
 | txakurra (câinele) | **txakurrarekin** | cu câinele |
 | bikotekidea (partenerul/partenera) | **bikotekidearekin** | cu partenerul/partenera |
 
-> La numele proprii și cu *bat* se adaugă **-(r)ekin** direct, fără articol (*-ekin* după consoană, *-rekin* după vocală): *Miren + ekin → Mirenekin* (cu Miren), *Ane + rekin → Anerekin* (cu Ane), *lagun batekin* (cu un prieten).
+> La numele proprii și cu *bat* se adaugă **-(r)ekin** direct, fără articol (*-ekin* după consoană, *-rekin* după vocală): *Miren + ekin → Mirenekin* (cu Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (cu Ane), *lagun batekin* (cu un prieten).
 
 ## Plural
 

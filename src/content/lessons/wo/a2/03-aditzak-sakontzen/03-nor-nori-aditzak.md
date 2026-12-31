@@ -143,7 +143,7 @@ Ngir NOR **plireer** (pluriel):
 | Benn téere rëcc na ko | *Hari liburu bat **erori zaio*** | NORI + NOR siŋgileer + zaio |
 | Fàtte naa caabi yi | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR plireer + zaizkit |
 
-> **Pexe:** nit ki dal bi, ci NORI la nekk (-ari/-ei), te lu bare ci ndoortel la feeñ. Mbir mi mooy sije bi ci gramer, te jëf bi dëppoo na ak moom.
+> **Pexe:** nit ki dal bi, ci NORI la nekk (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*), te lu bare ci ndoortel la feeñ. Mbir mi mooy sije bi ci gramer, te jëf bi dëppoo na ak moom.
 
 ## *Gustatzen zait* ci pase — *gustatu zitzaidan*
 

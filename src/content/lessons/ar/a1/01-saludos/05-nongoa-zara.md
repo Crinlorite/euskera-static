@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> بعد **-n** أو **-l** تتحول *k* اللاحقة إلى *g*: *Madril* → *Madrilgoa / Madrilekoa*، *Irun* → *Irungoa / Irunekoa*. بعد بقية الحروف الساكنة تبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*. مع الممارسة، يصبح الأمر تلقائيًا.
+> بعد **-n** أو **-l** تتحول *k* اللاحقة إلى *g*: *Madril* → *Madrilgoa / Madrilekoa*، *Irun* → *Irungoa / Irunekoa*. بعد بقية الحروف الساكنة تبقى *-ko*: *Eibar* → *Eibarkoa*، *Gasteiz* → *Gasteizkoa*، *Zarautz* → *Zarauzkoa*. مع الممارسة، يصبح الأمر تلقائيًا.
 
 ## الإقامة: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> الكلمات المنتهية بـ `-a` أصلية (Donostia) تحتفظ بالحرف `a`. الكلمات المنتهية بحرف ساكن (Madril) يُضاف `-e-` بينها وبين اللاحقة.
+> الكلمات المنتهية بـ `-a` أصلية (Donostia) تحتفظ بالحرف `a`. الكلمات المنتهية بحرف ساكن (Madril) يُضاف `-e-` (*Madrilen*، *Eibarren*) بينها وبين اللاحقة.
 
 ## الأمران معًا في محادثة
 

@@ -72,7 +72,7 @@ Para decir lo que haces todos los días, el euskera usa el **aspecto habitual**:
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` tras *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` tras *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en los demás casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dos avisos: tras *s, z, x, ts, tz, tx* también los verbos en *-tu* toman **-ten** (*ahaztu* → *ahazten*); y los que no acaban en *-tu/-du*, *-n* ni *-i* añaden **-tzen** sin más (*atera* → *ateratzen*).

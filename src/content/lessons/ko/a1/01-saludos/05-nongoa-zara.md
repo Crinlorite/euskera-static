@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> **-n**이나 **-l** 뒤에서는 접미사의 *k*가 *g*로 바뀝니다: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. 그 밖의 자음 뒤에서는 *-ko*가 그대로입니다: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. 연습하다 보면 자연스러워질 거예요.
+> **-n**이나 **-l** 뒤에서는 접미사의 *k*가 *g*로 바뀝니다: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. 그 밖의 자음 뒤에서는 *-ko*가 그대로입니다: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. 연습하다 보면 자연스러워질 거예요.
 
 ## 거주지: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> 고유의 `-a`로 끝나는 단어(Donostia)는 `a`를 유지합니다. 자음으로 끝나는 단어(Madril)는 `-e-`를 삽입합니다.
+> 고유의 `-a`로 끝나는 단어(Donostia)는 `a`를 유지합니다. 자음으로 끝나는 단어(Madril)는 `-e-`(*Madrilen*, *Eibarren*)를 삽입합니다.
 
 ## 대화에서 두 가지 모두 사용하기
 

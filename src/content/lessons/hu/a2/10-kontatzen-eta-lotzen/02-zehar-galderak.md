@@ -118,7 +118,7 @@ Eddig egyenesen kérdeztél: *Etorriko da?* Most megtanulsz **oldalról** kérde
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Hogyan tapad az **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nincs egysoros szabály: a *da, gara, zara, dira* az *-a*-t *-en*-re cseréli; a *du, dago* és a mássalhangzóra végződők *-en*-t kapnak; a személyjelre végződők —*duzu, dugu, dute*— és a *dauka* csak *-n*-t; a végső *-t* *-da-* lesz. A füled két nap alatt magától megszokja.)
+Hogyan tapad az **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nincs egysoros szabály: a *da, gara, zara, dira* az *-a*-t *-en*-re cseréli; a *du, dago* és a mássalhangzóra végződők *-en*-t kapnak; a személyjelre végződők —*duzu, dugu, dute*— és a *dauka* csak *-n*-t; a végső *-t* *-da-* lesz. A füled két nap alatt magától megszokja.)
 
 ## "Ea" — a joker szó
 

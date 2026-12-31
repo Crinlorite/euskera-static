@@ -132,7 +132,7 @@ Se na lição anterior aprendemos **NORA** (aonde você vai), agora vem o seu pa
 |---|---|---|
 | -a (orgânico, *eskola*) | + tik | eskola → **eskolatik** |
 | Vogal sem -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consoante (*Madril*, *lan*) | + etik; em nomes de lugar também + tik (+ dik após -n ou -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consoante (*Madril*, *lan*) | + etik; em nomes de lugar também + tik (+ dik após -n ou -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Aviso: nos nomes de lugar terminados em consoante existem as duas variantes (*Madriletik* / *Madrildik*) e ambas são corretas; a norma não prefere nenhuma. Os nomes comuns só admitem `-etik` (*lanetik*), então essa forma nunca falha.
 

@@ -113,7 +113,7 @@ Per dire ciò che fai tutti i giorni, il basco usa l'**aspetto abituale**: prend
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` dopo *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` dopo *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` negli altri casi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Due avvertenze: dopo *s, z, x, ts, tz, tx* anche i verbi in *-tu* prendono **-ten** (*ahaztu* → *ahazten*); e quelli che non finiscono né in *-tu/-du*, né in *-n*, né in *-i* aggiungono semplicemente **-tzen** (*atera* → *ateratzen*).

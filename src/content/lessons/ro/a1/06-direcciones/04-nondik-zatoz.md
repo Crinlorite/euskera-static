@@ -132,7 +132,7 @@ Se adaugă la locul de origine. Tiparul se adaptează în funcție de terminați
 |---|---|---|
 | -a (organică, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocală fără -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consoană (*Madril*, *lan*) | + etik; la numele de loc și + tik (+ dik după -n sau -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consoană (*Madril*, *lan*) | + etik; la numele de loc și + tik (+ dik după -n sau -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Atenție: la numele de loc terminate în consoană există ambele variante (*Madriletik* / *Madrildik*) și amândouă sunt corecte; norma nu preferă niciuna. Substantivele comune admit doar `-etik` (*lanetik*), așa că acea formă nu dă greș niciodată.
 

@@ -132,7 +132,7 @@ Es wird an den Herkunftsort angehängt. Das Muster passt sich je nach Endung an:
 |---|---|---|
 | -a (organisch, *eskola*) | + tik | eskola → **eskolatik** |
 | Vokal ohne finales -a (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Konsonant (*Madril*, *lan*) | + etik; bei Ortsnamen auch + tik (+ dik nach -n oder -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Konsonant (*Madril*, *lan*) | + etik; bei Ortsnamen auch + tik (+ dik nach -n oder -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Hinweis: Bei Ortsnamen, die auf einen Konsonanten enden, gibt es die beiden Varianten (*Madriletik* / *Madrildik*), und beide sind korrekt; die Norm bevorzugt keine. Gewöhnliche Substantive lassen nur `-etik` zu (*lanetik*), diese Form geht also nie schief.
 

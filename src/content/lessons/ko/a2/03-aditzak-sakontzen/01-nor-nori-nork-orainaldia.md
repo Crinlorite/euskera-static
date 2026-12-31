@@ -175,7 +175,7 @@ NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 | NOR-NORK (단순 타동사) | *Opari bat eman dut.* | 선물을 하나 주었다. |
 | NOR-NORI-NORK (수신자 있음) | *Opari bat eman diot Ainarari.* | Ainara에게 선물을 하나 주었다. |
 
-> 수신자는 <strong>NORI 격(-ari/-ei)</strong>을 사용합니다. A1에서 배웠습니다. 여기서는 동사의 **내재 접사**입니다.
+> 수신자는 <strong>NORI 격</strong>(-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*)을 사용합니다. A1에서 배웠습니다. 여기서는 동사의 **내재 접사**입니다.
 
 ## 짧은 대화
 
@@ -190,7 +190,7 @@ NOR-NORI-NORK의 주어는 (NOR-NORK에서처럼) 능격입니다:
 ## 자주 하는 실수
 
 1. ***dut*과 *diot*을 혼동하지 마세요.** *Dut* = NOR-NORK ("그것을"). *Diot* = NOR-NORI-NORK ("그에게 그것을"). 문장에 **수신자**(누군가에게)가 있다면 보통 NOR-NORI-NORK입니다.
-2. **수신자는 -ri/-ei를 사용합니다**: *Anboto**ri** esan diot*(Anboto에게), *Anbotok*(이것은 주어)이 아닙니다.
+2. **수신자는 -(r)i/-ei를 사용합니다**: *Anboto**ri** esan diot*(Anboto에게), *Anbotok*(이것은 주어)이 아닙니다.
 3. **주어는 여전히 -k를 사용합니다**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **교육적 참고:** NOR-NORI-NORK 표는 내용이 많기로 유명합니다. A2 전략은 **가장 많이 사용되는 네다섯 칸을 먼저 내재화하고** 나머지는 읽으면서 알아보는 것입니다. 말하면서 점차 통합하게 될 것입니다.

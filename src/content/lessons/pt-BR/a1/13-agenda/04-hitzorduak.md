@@ -130,7 +130,7 @@ Para "eu tenho X" se usa o verbo *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Encontrei com o Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Encontrarei com o Egoitz |
 
-> O sufixo `-ekin` se junta ao nome. Se terminar em consoante, adiciona-se *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Se terminar em vogal, adiciona-se *-rekin*: *Garazirekin, Anerekin*.
+> O sufixo `-ekin` se junta ao nome. Se terminar em consoante, adiciona-se *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Se terminar em vogal, adiciona-se *-rekin*: *Garazirekin, Anerekin*.
 
 ## Combinar o horário
 

@@ -118,7 +118,7 @@ Do tej pory pytałeś/aś wprost: *Etorriko da?* Teraz nauczysz się pytać **ni
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Jak dodaje się **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Nie ma reguły na jedną linijkę: *da, gara, zara, dira* zamieniają *-a* na *-en*; *du, dago* i zakończone na spółgłoskę dodają *-en*; te, które kończą się znacznikiem osoby —*duzu, dugu, dute*— i *dauka*, tylko *-n*; końcowe *-t* przechodzi w *-da-*. Twoje ucho załapie to w dwa dni).
+Jak dodaje się **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nie ma reguły na jedną linijkę: *da, gara, zara, dira* zamieniają *-a* na *-en*; *du, dago* i zakończone na spółgłoskę dodają *-en*; te, które kończą się znacznikiem osoby —*duzu, dugu, dute*— i *dauka*, tylko *-n*; końcowe *-t* przechodzi w *-da-*. Twoje ucho załapie to w dwa dni).
 
 ## "Ea" — słowo-wytrych
 

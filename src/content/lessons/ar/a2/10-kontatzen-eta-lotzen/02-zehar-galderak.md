@@ -118,7 +118,7 @@ exercises:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-كيفية إضافة **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (ليست هناك قاعدة من سطر واحد: *da, gara, zara, dira* تبدّل *-a* بـ *-en*؛ و*du, dago* وما ينتهي بحرف ساكن يضيف *-en*؛ وما ينتهي بعلامة الشخص —*duzu, dugu, dute*— و*dauka*، فقط *-n*؛ والـ *-t* الأخيرة تصبح *-da-*. ستعتاد أذنك على ذلك في يومين.)
+كيفية إضافة **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (ليست هناك قاعدة من سطر واحد: *da, gara, zara, dira* تبدّل *-a* بـ *-en*؛ و*du, dago* وما ينتهي بحرف ساكن يضيف *-en*؛ وما ينتهي بعلامة الشخص —*duzu, dugu, dute*— و*dauka*، فقط *-n*؛ والـ *-t* الأخيرة تصبح *-da-*. ستعتاد أذنك على ذلك في يومين.)
 
 ## "Ea" — الكلمة الجوكر
 

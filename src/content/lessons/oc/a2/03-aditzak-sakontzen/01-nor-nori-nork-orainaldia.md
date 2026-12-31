@@ -175,7 +175,7 @@ Compara es tres tipes de "dar":
 | NOR-NORK (transitiu simple) | *Opari bat eman dut.* | È dat un present. |
 | NOR-NORI-NORK (damb destinatari) | *Opari bat eman diot Ainarari.* | È dat un present a Ainara. |
 
-> Eth destinatari pòrte eth cas **NORI (-ari/-ei)**. Ac vederes en A1; ací ei er **infix** deth vèrb.
+> Eth destinatari pòrte eth cas **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Ac vederes en A1; ací ei er **infix** deth vèrb.
 
 ## Mini-dialòg
 
@@ -190,7 +190,7 @@ Compara es tres tipes de "dar":
 ## Trampes frecuentes
 
 1. **Non confóner *dut* damb *diot*.** *Dut* = NOR-NORK ("lo"). *Diot* = NOR-NORI-NORK ("li ac"). S'era frasa a un **destinatari** (a quauquarrés), sòle èster NOR-NORI-NORK.
-2. **Eth destinatari pòrte -ri/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (açò serie eth subjècte).
+2. **Eth destinatari pòrte -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), non *Anbotok* (açò serie eth subjècte).
 3. **Eth subjècte contunhe de portar -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Nòta pedagogica:** era taula NOR-NORI-NORK ei famosa pera sua densitat. Era estrategia A2 ei **interiorizar prumèr es quate o cinc caishetes mès utilizades** e reconéisher es autes ena lectura. Es anaràs integrant en parlar.

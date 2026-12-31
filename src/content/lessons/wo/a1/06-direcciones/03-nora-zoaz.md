@@ -134,7 +134,7 @@ Ngir tontu, danuy yokk **`-ra`** ci barab bi ñuy jëm. Modeel bi soppeeku na ci
 |---|---|---|
 | -a (bu bokk ci baat bi, *eskola*) | + ra | eskola → **eskolara** |
 | Vokàl (voyelle) bu amul -a ci mujj (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Konsonan (consonne) (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Konsonan (consonne) (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tablo misaal
 

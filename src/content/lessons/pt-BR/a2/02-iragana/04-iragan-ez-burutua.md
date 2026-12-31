@@ -183,7 +183,7 @@ Estes marcadores levam a frase para o imperfeito/hábito:
 
 ## Armadilhas frequentes
 
-1. **Verbo regular + -tzen** funciona quase sempre. Cuidado: *jan → jaten* (não *jantzen*), *edan → edaten*, *egin → egiten*. Estes são memorizados no A1.
+1. **Verbo regular + -tzen** funciona quase sempre. Cuidado: *jan → jaten* (não *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Estes são memorizados no A1.
 2. **Não traduza literalmente "estava sendo"**: no basco, o imperfeito cobre boa parte dos usos do passado descritivo, sem necessidade de adicionar *ari*.
 3. **O auxiliar é o mesmo** que com o particípio (*nintzen, nuen*); a única coisa que muda é a forma do verbo principal.
 

@@ -132,7 +132,7 @@ S'afegeix al lloc d'origen. El patró s'adapta segons la terminació:
 |---|---|---|
 | -a (orgànica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal sense -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonant (*Madril*, *lan*) | + etik; en noms de lloc també + tik (+ dik rere -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonant (*Madril*, *lan*) | + etik; en noms de lloc també + tik (+ dik rere -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Avís: en els noms de lloc acabats en consonant existeixen les dues variants (*Madriletik* / *Madrildik*) i totes dues són correctes; la norma no en prefereix cap. Els noms comuns només admeten `-etik` (*lanetik*), així que aquesta forma no falla mai.
 

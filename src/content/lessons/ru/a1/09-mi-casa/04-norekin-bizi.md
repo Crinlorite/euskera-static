@@ -86,7 +86,7 @@ exercises:
 | txakurra (собака) | **txakurrarekin** | с собакой |
 | bikotekidea (партнёр) | **bikotekidearekin** | с партнёром |
 
-> С именами собственными и со словом *bat* суффикс **-(r)ekin** добавляется напрямую, без артикля (*-ekin* после согласной, *-rekin* после гласной): *Miren + ekin → Mirenekin* (с Miren), *Ane + rekin → Anerekin* (с Ane), *lagun batekin* (с (одним) другом).
+> С именами собственными и со словом *bat* суффикс **-(r)ekin** добавляется напрямую, без артикля (*-ekin* после согласной, *-rekin* после гласной): *Miren + ekin → Mirenekin* (с Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (с Ane), *lagun batekin* (с (одним) другом).
 
 ## Множественное число
 

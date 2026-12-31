@@ -175,7 +175,7 @@ Compare the three types of "to give":
 | NOR-NORK (simple transitive) | *Opari bat eman dut.* | I have given a gift. |
 | NOR-NORI-NORK (with a recipient) | *Opari bat eman diot Ainarari.* | I have given a gift to Ainara. |
 
-> The recipient takes the **NORI case (-ari/-ei)**. You saw this in A1; here it is the verb's **infix**.
+> The recipient takes the **NORI case** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). You saw this in A1; here it is the verb's **infix**.
 
 ## Mini-dialogue
 
@@ -190,7 +190,7 @@ Compare the three types of "to give":
 ## Common pitfalls
 
 1. **Don't confuse *dut* with *diot*.** *Dut* = NOR-NORK ("it"). *Diot* = NOR-NORI-NORK ("it to him/her"). If the sentence has a **recipient** (to someone), it's usually NOR-NORI-NORK.
-2. **The recipient takes -ri/-ei**: *Anboto**ri** esan diot* (to Anboto), not *Anbotok* (that would be the subject).
+2. **The recipient takes -(r)i/-ei**: *Anboto**ri** esan diot* (to Anboto), not *Anbotok* (that would be the subject).
 3. **The subject still takes -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Pedagogical note:** the NOR-NORI-NORK table is famous for its density. The A2 strategy is to **first internalize the four or five most used cells** and recognize the others when reading. You will integrate them into your speech over time.

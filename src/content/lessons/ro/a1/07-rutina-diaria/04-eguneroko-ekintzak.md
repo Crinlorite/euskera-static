@@ -113,7 +113,7 @@ Pentru a spune ce faci în fiecare zi, limba bască folosește **aspectul habitu
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` după *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` după *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` în celelalte cazuri | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Două observații: după *s, z, x, ts, tz, tx*, și verbele în *-tu* primesc **-ten** (*ahaztu* → *ahazten*); iar cele care nu se termină în *-tu/-du*, *-n* sau *-i* adaugă pur și simplu **-tzen** (*atera* → *ateratzen*).

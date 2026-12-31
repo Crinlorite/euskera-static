@@ -132,7 +132,7 @@ S'ahig ath lòc d'origina. Eth patron s'adapte segontes era terminacion:
 |---|---|---|
 | -a (organica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocau sense -a finau (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonanta (*Madril*, *lan*) | + etik; enes nòms de lòc tanben + tik (+ dik darrèr de -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonanta (*Madril*, *lan*) | + etik; enes nòms de lòc tanben + tik (+ dik darrèr de -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Avís: enes nòms de lòc acabadi en consonanta existissen es dues variantes (*Madriletik* / *Madrildik*) e ambdues son corrèctes; era nòrma non ne preferís cap. Es nòms comuns sonque admeten `-etik` (*lanetik*), donques aguesta forma non falle jamès.
 

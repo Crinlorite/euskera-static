@@ -113,7 +113,7 @@ Per dir el que fas cada dia, el basc fa servir l'**aspecte habitual**: prens el 
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` després de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` després de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en els altres casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dos avisos: després de *s, z, x, ts, tz, tx* també els verbs en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); i els que no acaben en *-tu/-du*, *-n* ni *-i* afegeixen **-tzen** sense més (*atera* → *ateratzen*).

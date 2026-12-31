@@ -80,7 +80,7 @@ It's added to the noun, which already has its article:
 | txakurra (the dog) | **txakurrarekin** | with the dog |
 | bikotekidea (the partner) | **bikotekidearekin** | with the partner |
 
-> With proper nouns and with *bat*, **-(r)ekin** is added directly, without an article (*-ekin* after a consonant, *-rekin* after a vowel): *Miren + ekin → Mirenekin* (with Miren), *Ane + rekin → Anerekin* (with Ane), *lagun batekin* (with a friend).
+> With proper nouns and with *bat*, **-(r)ekin** is added directly, without an article (*-ekin* after a consonant, *-rekin* after a vowel): *Miren + ekin → Mirenekin* (with Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (with Ane), *lagun batekin* (with a friend).
 
 ## Plural
 

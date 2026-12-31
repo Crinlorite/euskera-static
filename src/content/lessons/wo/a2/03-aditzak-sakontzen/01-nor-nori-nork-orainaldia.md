@@ -175,7 +175,7 @@ Méngaleel ñetti xeet yu "jox":
 | NOR-NORK (jëf bu am obje, bu yomb) | *Opari bat eman dut.* | Jox naa kado. |
 | NOR-NORI-NORK (ak ku ko jot) | *Opari bat eman diot Ainarari.* | Jox naa Ainara kado. |
 
-> Ku ko jot bi am na kas (cas) **NORI (-ari/-ei)**. Gis nga ko ci A1. Fii mooy **infiks** bu jëf bi.
+> Ku ko jot bi am na kas (cas) **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Gis nga ko ci A1. Fii mooy **infiks** bu jëf bi.
 
 ## Waxtaan bu gàtt
 
@@ -190,7 +190,7 @@ Méngaleel ñetti xeet yu "jox":
 ## Fiir yi gën a bari
 
 1. **Bul jaxase *dut* ak *diot*.** *Dut* = NOR-NORK ("ko"). *Diot* = NOR-NORI-NORK ("ko ci moom"). Bu kàddu gi am ku ko jot (ci kenn), lu bare NOR-NORI-NORK la.
-2. **Ku ko jot bi am na -ri/-ei**: *Anboto**ri** esan diot* (ci Anboto), du *Anbotok* (loolu sije la).
+2. **Ku ko jot bi am na -(r)i/-ei**: *Anboto**ri** esan diot* (ci Anboto), du *Anbotok* (loolu sije la).
 3. **Sije bi it am na -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Kàddu ci njàng:** tablo bu NOR-NORI-NORK siiw na ndax fees na lool. Pexe bu A2 mooy jëkk a mokkal ñeent walla juróomi kës yi gën a bari, te xam yeneen yi bu nga jàng. Bu nga wax, dinga leen di boole.

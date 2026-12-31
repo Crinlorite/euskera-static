@@ -145,7 +145,7 @@ NORが**複数形**の場合：
 | 彼/彼女は本を落としました | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | 私は鍵を忘れました | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **ヒント：** 影響を受ける人はNORI（-ari/-ei）格で、通常は文頭に来ます。物が文法上の主語となり、動詞はそれに一致します。
+> **ヒント：** 影響を受ける人はNORI（-(r)i/-ei: *Jon → Joni*、*Ana → Anari*、*laguna → lagunari*、*lagunak → lagunei*）格で、通常は文頭に来ます。物が文法上の主語となり、動詞はそれに一致します。
 
 ## 過去形の*Gustatzen zait* — *gustatu zitzaidan*
 

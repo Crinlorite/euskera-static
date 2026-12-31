@@ -113,7 +113,7 @@ exercises:
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| *s, z, x, ts, tz, tx* 之后的 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| *s, z, x, ts, tz, tx* 之后的 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | 其他情况下的 `-i` | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > 有两点要注意：在 *s, z, x, ts, tz, tx* 之后，以 *-tu* 结尾的动词也加 **-ten** (*ahaztu* → *ahazten*)；而不以 *-tu/-du*、*-n* 或 *-i* 结尾的动词则直接加 **-tzen** (*atera* → *ateratzen*)。

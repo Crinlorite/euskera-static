@@ -80,7 +80,7 @@ exercises:
 | txakurra (الكلب) | **txakurrarekin** | مع الكلب |
 | bikotekidea (الشريك/ة) | **bikotekidearekin** | مع الشريك/ة |
 
-> مع أسماء العلم ومع *bat*، تُضاف **-(r)ekin** مباشرةً، بدون أداة (*-ekin* بعد حرف ساكن، *-rekin* بعد حرف علة): *Miren + ekin → Mirenekin* (مع Miren)، *Ane + rekin → Anerekin* (مع Ane)، *lagun batekin* (مع صديق).
+> مع أسماء العلم ومع *bat*، تُضاف **-(r)ekin** مباشرةً، بدون أداة (*-ekin* بعد حرف ساكن، *-rekin* بعد حرف علة): *Miren + ekin → Mirenekin* (مع Miren)، *Aitor + ekin → Aitorrekin*، *Ane + rekin → Anerekin* (مع Ane)، *lagun batekin* (مع صديق).
 
 ## الجمع
 

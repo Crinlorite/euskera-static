@@ -175,7 +175,7 @@ NOR-NORI-NORK 的主语是作格 (与 NOR-NORK 中一样)：
 | NOR-NORK (简单及物) | *Opari bat eman dut.* | 我给了一件礼物。 |
 | NOR-NORI-NORK (有接收者) | *Opari bat eman diot Ainarari.* | 我给了 Ainara 一件礼物。 |
 
-> 接收者使用 **NORI 格 (-ari/-ei)**。你在 A1 见过它；在这里，它变成了动词的**中缀**。
+> 接收者使用 **NORI 格** (-(r)i/-ei: *Jon → Joni*，*Ana → Anari*，*laguna → lagunari*，*lagunak → lagunei*)。你在 A1 见过它；在这里，它变成了动词的**中缀**。
 
 ## 迷你对话
 
@@ -190,7 +190,7 @@ NOR-NORI-NORK 的主语是作格 (与 NOR-NORK 中一样)：
 ## 常见陷阱
 
 1. **不要混淆 *dut* 和 *diot*。** *Dut* = NOR-NORK (“它”)。*Diot* = NOR-NORI-NORK (“给他/它”)。如果句子里有**接收者** (对某人)，通常就是 NOR-NORI-NORK。
-2. **接收者加 -ri/-ei**：*Anboto**ri** esan diot* (对 Anboto)，而不是 *Anbotok* (那是主语)。
+2. **接收者加 -(r)i/-ei**：*Anboto**ri** esan diot* (对 Anboto)，而不是 *Anbotok* (那是主语)。
 3. **主语仍然加 -k**：*Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **教学提示：** NOR-NORI-NORK 动词变位表以其复杂性而闻名。A2 级别的策略是**首先内化四到五个最常用的形式**，并在阅读中识别其余形式。随着口语练习，你会逐渐掌握它们。

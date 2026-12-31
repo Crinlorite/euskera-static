@@ -183,7 +183,7 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 
 ## Häufige Fehlerquellen
 
-1. **Regelmäßiges Verb + -tzen** funktioniert fast immer. Achtung: *jan → jaten* (nicht *jantzen*), *edan → edaten*, *egin → egiten*. Diese lernt man in A1 auswendig.
+1. **Regelmäßiges Verb + -tzen** funktioniert fast immer. Achtung: *jan → jaten* (nicht *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Diese lernt man in A1 auswendig.
 2. **Übersetze nicht wörtlich "ich war dabei zu sein"**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
 3. **Das Hilfsverb ist dasselbe** wie beim Partizip (*nintzen, nuen*); das Einzige, was sich ändert, ist die Form des Hauptverbs.
 

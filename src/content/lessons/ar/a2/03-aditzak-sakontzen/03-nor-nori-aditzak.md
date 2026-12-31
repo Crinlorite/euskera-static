@@ -145,7 +145,7 @@ exercises:
 | سقط منه كتاب | *Hari liburu bat **erori zaio*** | NORI + NOR مفرد + zaio |
 | نسيت المفاتيح | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR جمع + zaizkit |
 
-> **نصيحة:** الشخص المتأثر يأتي في صيغة NORI (مع اللاحقة -ari/-ei) وعادة ما يظهر في البداية. الشيء هو الفاعل النحوي، والفعل يتوافق معه.
+> **نصيحة:** الشخص المتأثر يأتي في صيغة NORI (مع اللاحقة -(r)i/-ei: *Jon → Joni*، *Ana → Anari*، *laguna → lagunari*، *lagunak → lagunei*) وعادة ما يظهر في البداية. الشيء هو الفاعل النحوي، والفعل يتوافق معه.
 
 ## *Gustatzen zait* في الماضي — *gustatu zitzaidan*
 

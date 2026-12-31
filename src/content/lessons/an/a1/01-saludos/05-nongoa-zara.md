@@ -82,7 +82,7 @@ Pa l'orichen emplega **Nongoa zara?** y responde con o puesto + sufixo **`-ko`**
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Dimpués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Dimpués d'as demás consonants sigue sendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con a practica sale solo.
+> Dimpués de **-n** u **-l** a *k* d'o sufixo pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Dimpués d'as demás consonants sigue sendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Con a practica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ Pa an vives agora emplega **Non bizi zara?** ("an vives?") + puesto con locativo
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Acabaus en `-a` organica (Donostia) mantienen a `a`. Acabaus en consonant (Madril) intercalan `-e-`.
+> Acabaus en `-a` organica (Donostia) mantienen a `a`. Acabaus en consonant (Madril) intercalan `-e-` (*Madrilen*, *Eibarren*).
 
 ## As dos cosas en una conversación
 

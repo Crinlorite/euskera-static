@@ -145,7 +145,7 @@ Egyes számú NOR esetén:
 | Leesett neki egy könyv | *Hari liburu bat **erori zaio*** | NORI + egyes NOR + zaio |
 | Kimentek a fejemből a kulcsok (otthon felejtettem őket) | *Niri giltzak **ahaztu zaizkit*** | NORI + többes NOR + zaizkit |
 
-> **Trükk:** az érintett személy NORI (-ari/-ei) esetben áll, és általában a mondat elején. A dolog a nyelvtani alany, és az ige vele egyezik.
+> **Trükk:** az érintett személy NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) esetben áll, és általában a mondat elején. A dolog a nyelvtani alany, és az ige vele egyezik.
 
 ## *Gustatzen zait* múlt időben — *gustatu zitzaidan*
 

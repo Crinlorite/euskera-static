@@ -130,7 +130,7 @@ Per "ho X" si usa il verbo *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Mi sono visto/a con Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Mi vedrò con Egoitz |
 
-> Il suffisso `-ekin` si attacca al nome. Se finisce per consonante si aggiunge *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Se finisce per vocale si aggiunge *-rekin*: *Garazirekin, Anerekin*.
+> Il suffisso `-ekin` si attacca al nome. Se finisce per consonante si aggiunge *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Se finisce per vocale si aggiunge *-rekin*: *Garazirekin, Anerekin*.
 
 ## Mettersi d'accordo sull'orario
 

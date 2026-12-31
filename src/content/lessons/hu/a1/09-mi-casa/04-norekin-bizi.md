@@ -80,7 +80,7 @@ A főnévhez kapcsolódik, a névelővel együtt:
 | txakurra (a kutya) | **txakurrarekin** | a kutyával |
 | bikotekidea (az élettárs) | **bikotekidearekin** | az élettárssal |
 
-> Tulajdonnevekhez és a *bat* szóhoz közvetlenül az **-(r)ekin** kapcsolódik, névelő nélkül (*-ekin* mássalhangzó után, *-rekin* magánhangzó után): *Miren + ekin → Mirenekin* (Mirennel), *Ane + rekin → Anerekin* (Anével), *lagun batekin* (egy baráttal).
+> Tulajdonnevekhez és a *bat* szóhoz közvetlenül az **-(r)ekin** kapcsolódik, névelő nélkül (*-ekin* mássalhangzó után, *-rekin* magánhangzó után): *Miren + ekin → Mirenekin* (Mirennel), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (Anével), *lagun batekin* (egy baráttal).
 
 ## Többes szám
 

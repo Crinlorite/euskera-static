@@ -130,7 +130,7 @@ Entà "è X" s'emplegue eth vèrb *ukan* (`dut, du, dugu, ...`):
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | È quedat damb Egoitz |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Quedarè damb Egoitz |
 
-> Eth sufix `-ekin` se pegue ath nòm. S'acabe en consonanta s'ahig *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. S'acabe en vocau s'ahig *-rekin*: *Garazirekin, Anerekin*.
+> Eth sufix `-ekin` se pegue ath nòm. S'acabe en consonanta s'ahig *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. S'acabe en vocau s'ahig *-rekin*: *Garazirekin, Anerekin*.
 
 ## Acordar era ora
 

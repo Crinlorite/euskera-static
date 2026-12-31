@@ -134,7 +134,7 @@ Pentru a răspunde, adăugăm **`-ra`** la locul de destinație. Tiparul se adap
 |---|---|---|
 | -a (organică, *eskola*) | + ra | eskola → **eskolara** |
 | Vocală fără -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consoană (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consoană (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tabel de exemple
 

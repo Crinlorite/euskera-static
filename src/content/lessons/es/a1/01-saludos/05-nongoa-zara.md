@@ -59,7 +59,7 @@ Para el origen usa **Nongoa zara?** y responde con el lugar + sufijo **`-ko`** (
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> Tras **-n** o **-l** la *k* del sufijo pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Tras las demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*. Con la práctica sale solo.
+> Tras **-n** o **-l** la *k* del sufijo pasa a *g*: *Madril* → *Madrilgoa / Madrilekoa*, *Irun* → *Irungoa / Irunekoa*. Tras las demás consonantes sigue siendo *-ko*: *Eibar* → *Eibarkoa*, *Gasteiz* → *Gasteizkoa*, *Zarautz* → *Zarauzkoa*. Con la práctica sale solo.
 
 ## Residencia: Non bizi zara? → ...n bizi naiz
 
@@ -72,7 +72,7 @@ Para dónde vives ahora usa **Non bizi zara?** ("¿dónde vives?") + lugar con l
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> Acabados en `-a` orgánica (Donostia) mantienen la `a`. Acabados en consonante (Madril) intercalan `-e-`.
+> Acabados en `-a` orgánica (Donostia) mantienen la `a`. Acabados en consonante (Madril) intercalan `-e-` (*Madrilen*, *Eibarren*).
 
 ## Las dos cosas en una conversación
 

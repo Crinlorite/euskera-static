@@ -132,7 +132,7 @@ exercises:
 |---|---|---|
 | -a (词干自带的, *eskola*) | + tik | eskola → **eskolatik** |
 | 非-a的元音结尾 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| 辅音 (*Madril*, *lan*) | + etik；地名还可以 + tik（-n 或 -l 后为 + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；lan → **lanetik** |
+| 辅音 (*Madril*, *lan*) | + etik；地名还可以 + tik（-n 或 -l 后为 + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；Eibar → **Eibarretik** / **Eibartik**；lan → **lanetik** |
 
 > 注意：以辅音结尾的地名有两种变体（*Madriletik* / *Madrildik*），两种都正确；规范并不偏向哪一种。普通名词只接受 `-etik`（*lanetik*），所以这种形式永远不会错。
 

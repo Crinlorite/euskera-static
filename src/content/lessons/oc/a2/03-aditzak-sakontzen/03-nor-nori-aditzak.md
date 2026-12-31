@@ -145,7 +145,7 @@ Tà NOR **plurau**:
 | Li a cadut un libre | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | M'èi desbrembat es claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Truc:** era persona afectada va en NORI (-ari/-ei) e sòle aparéisher ath començament. Era causa ei eth subjècte gramaticau, e eth vèrb concòrde damb eth.
+> **Truc:** era persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) e sòle aparéisher ath començament. Era causa ei eth subjècte gramaticau, e eth vèrb concòrde damb eth.
 
 ## *Gustatzen zait* en passat — *gustatu zitzaidan*
 

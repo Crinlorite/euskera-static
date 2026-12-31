@@ -113,7 +113,7 @@ Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas 
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` dimpués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` dimpués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en os atros casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Dos avisos: dimpués de *s, z, x, ts, tz, tx* tamién os verbos en *-tu* prenen **-ten** (*ahaztu* → *ahazten*); y os que no rematan en *-tu/-du*, *-n* ni *-i* adhiben **-tzen** sin mas (*atera* → *ateratzen*).

@@ -113,7 +113,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` gannaaw *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` gannaaw *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` ci yeneen yi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Ñaari yëgal: gannaaw *s, z, x, ts, tz, tx* jëf yi ci *-tu* itam dañuy jël **-ten** (*ahaztu* → *ahazten*); te yi jeexul ci *-tu/-du*, *-n* walla *-i* dañuy yokk **-tzen** rekk (*atera* → *ateratzen*).

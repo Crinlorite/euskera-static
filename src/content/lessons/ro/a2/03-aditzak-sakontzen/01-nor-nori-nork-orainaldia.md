@@ -175,7 +175,7 @@ Compară cele trei tipuri de „a da”:
 | NOR-NORK (tranzitiv simplu) | *Opari bat eman dut.* | Am dat un cadou. |
 | NOR-NORI-NORK (cu destinatar) | *Opari bat eman diot Ainarari.* | I-am dat un cadou Ainarei. |
 
-> Destinatarul poartă cazul **NORI (-ari/-ei)**. L-ai văzut la A1; aici este **infixul** verbului.
+> Destinatarul poartă cazul **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). L-ai văzut la A1; aici este **infixul** verbului.
 
 ## Mini-dialog
 
@@ -190,7 +190,7 @@ Compară cele trei tipuri de „a da”:
 ## Capcane frecvente
 
 1. **Nu confunda *dut* cu *diot*.** *Dut* = NOR-NORK („îl/o”). *Diot* = NOR-NORI-NORK („i-l/o”). Dacă propoziția are un **destinatar** (cuiva), de obicei este NOR-NORI-NORK.
-2. **Destinatarul poartă -ri/-ei**: *Anboto**ri** esan diot* (lui Anboto), nu *Anbotok* (acela ar fi subiectul).
+2. **Destinatarul poartă -(r)i/-ei**: *Anboto**ri** esan diot* (lui Anboto), nu *Anbotok* (acela ar fi subiectul).
 3. **Subiectul continuă să poarte -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Notă pedagogică:** tabelul NOR-NORI-NORK este faimos pentru densitatea sa. Strategia pentru A2 este să **internalizezi mai întâi cele patru sau cinci căsuțe cele mai folosite** și să le recunoști pe celelalte la citire. Le vei integra treptat în vorbire.

@@ -113,7 +113,7 @@ Ahhoz, hogy elmondd, mit csinálsz minden nap, a baszk a **szokásos cselekvés*
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` *s, z, x, ts, tz, tx* után | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` *s, z, x, ts, tz, tx* után | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` minden más esetben | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Két megjegyzés: *s, z, x, ts, tz, tx* után a *-tu* végű igék is **-ten** végződést kapnak (*ahaztu* → *ahazten*); azok az igék pedig, amelyek nem *-tu/-du*, *-n* vagy *-i* végűek, egyszerűen a **-tzen** végződést kapják (*atera* → *ateratzen*).

@@ -90,7 +90,7 @@ Para responder, añadimos **`-ra`** al lugar de destino. El patrón se adapta se
 |---|---|---|
 | -a (orgánica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocal sin -a final (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonante (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Tabla de ejemplos
 

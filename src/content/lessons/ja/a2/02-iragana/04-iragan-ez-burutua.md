@@ -183,7 +183,7 @@ exercises:
 
 ## よくある間違い
 
-1. **規則動詞 + -tzen** はほとんどの場合機能します。注意：*jan → jaten* (*jantzen* ではない)、*edan → edaten*、*egin → egiten*。これらはA1で覚えます。
+1. **規則動詞 + -tzen** はほとんどの場合機能します。注意：*jan → jaten* (*jantzen* ではない)、*edan → edaten*、*egin → egiten*、*ikusi → ikusten*、*erosi → erosten*。これらはA1で覚えます。
 2. **何にでも *ari* を付けようとしないでください**：バスク語では、半過去が描写的な過去の用法の多くをカバーしており、*ari* を追加する必要はありません。
 3. **助動詞は分詞 (*partizipio*) を使うときと同じです** (*nintzen, nuen*)。変わるのは主動詞の形だけです。
 

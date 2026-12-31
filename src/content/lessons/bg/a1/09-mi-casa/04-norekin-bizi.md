@@ -80,7 +80,7 @@ exercises:
 | txakurra (кучето) | **txakurrarekin** | с кучето |
 | bikotekidea (партньорът) | **bikotekidearekin** | с партньора |
 
-> Към собствени имена и към *bat* се добавя директно **-(r)ekin**, без член (*-ekin* след съгласна, *-rekin* след гласна): *Miren + ekin → Mirenekin* (с Мирен), *Ane + rekin → Anerekin* (с Ане), *lagun batekin* (с един приятел).
+> Към собствени имена и към *bat* се добавя директно **-(r)ekin**, без член (*-ekin* след съгласна, *-rekin* след гласна): *Miren + ekin → Mirenekin* (с Мирен), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (с Ане), *lagun batekin* (с един приятел).
 
 ## Множествено число
 

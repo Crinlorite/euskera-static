@@ -123,7 +123,7 @@ Este modul potențial propriu-zis, cu un auxiliar special. Are două serii, dup�
 | Tranzitiv | participiu (fără terminația finală tipică) + *dezaket* etc. | *Liburua **irakur dezakezu*** (poți citi cartea) |
 | Intranzitiv | participiu (fără terminația finală tipică) + *naiteke* etc. | *Etor **zaitezke**?* (poți veni?) |
 
-> **Rădăcina verbului:** în ahalera, participiul apare „scurtat” (este rădăcina sau *aditzoina*): cade terminația *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) și, de asemenea, *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); cele terminate în *-n* nu se schimbă (*jan → jan*, *egin → egin*). Este o marcă formală tipică. *Jaiki* își păstrează *-i*: *jaiki → jaiki*.
+> **Rădăcina verbului:** în ahalera, participiul apare „scurtat” (este rădăcina sau *aditzoina*): cade terminația *-i* (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) și, de asemenea, *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); cele terminate în *-n* nu se schimbă (*jan → jan*, *egin → egin*). Este o marcă formală tipică. *Jaiki* își păstrează *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — a nu putea
 

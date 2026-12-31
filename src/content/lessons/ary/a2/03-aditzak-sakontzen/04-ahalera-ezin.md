@@ -123,7 +123,7 @@ exercises:
 | متعدي | partizipio (بلا النهاية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (تقدر تقرا الكتاب) |
 | لازم | partizipio (بلا النهاية المعروفة) + *naiteke* إلخ. | *Etor **zaitezke**?* (واش تقدر تجي؟) |
 
-> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة. و *jaiki* كتحافظ على *-i*: *jaiki → jaiki*.
+> **جدر الفعل:** ف ahalera، الـpartizipio كيبان "مقطوع" (هو الجدر ولا *aditzoina*): كتطيح النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وحتى *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ واللي كيساليو بـ *-n* ما كيتبدلوش (*jan → jan*، *egin → egin*). هادي علامة رسمية معروفة. و *jaiki* كتحافظ على *-i*: *jaiki → jaiki* (*ireki → ireki*، *itxi → itxi*).
 
 ## *Ezin* — ما نقدرش
 

@@ -82,7 +82,7 @@ exercises:
 | Espainia | Espainia**koa** naiz |
 | Argentina | Argentina**koa** naiz |
 
-> 在 **-n** 或 **-l** 之后，后缀里的 *k* 变为 *g*：*Madril* → *Madrilgoa / Madrilekoa*，*Irun* → *Irungoa / Irunekoa*。在其余辅音之后仍是 *-ko*：*Eibar* → *Eibarkoa*，*Gasteiz* → *Gasteizkoa*。熟能生巧。
+> 在 **-n** 或 **-l** 之后，后缀里的 *k* 变为 *g*：*Madril* → *Madrilgoa / Madrilekoa*，*Irun* → *Irungoa / Irunekoa*。在其余辅音之后仍是 *-ko*：*Eibar* → *Eibarkoa*，*Gasteiz* → *Gasteizkoa*，*Zarautz* → *Zarauzkoa*。熟能生巧。
 
 ## 住所: Non bizi zara? → ...n bizi naiz
 
@@ -95,7 +95,7 @@ exercises:
 | Iruñea | Iruñea**n** bizi naiz |
 | Madril | Madril**en** bizi naiz |
 
-> 以固有 `-a` 结尾的词 (如 *Donostia*) 会保留 `a`。以辅音结尾的词 (如 *Madril*) 会插入 `-e-`。
+> 以固有 `-a` 结尾的词 (如 *Donostia*) 会保留 `a`。以辅音结尾的词 (如 *Madril*) 会插入 `-e-`（*Madrilen*，*Eibarren*）。
 
 ## 对话中的两种用法
 

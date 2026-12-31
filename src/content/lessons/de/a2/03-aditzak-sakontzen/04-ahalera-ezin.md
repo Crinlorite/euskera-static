@@ -123,7 +123,7 @@ Es ist der Potentialis im eigentlichen Sinn, mit einem besonderen Hilfsverb. Es 
 | Transitiv | Partizip (ohne die typische Endung) + *dezaket* etc. | *Liburua **irakur dezakezu*** (du kannst das Buch lesen) |
 | Intransitiv | Partizip (ohne die typische Endung) + *naiteke* etc. | *Etor **zaitezke**?* (kannst du kommen?) |
 
-> **Der Verbstamm:** In der ahalera erscheint das Partizip „gekürzt“ (das ist der Stamm oder *aditzoina*): die Endung *-i* fällt weg (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) und ebenso *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); die auf *-n* ändern sich nicht (*jan → jan*, *egin → egin*). Das ist ein typisches formelles Merkmal. *Jaiki* behält sein *-i*: *jaiki → jaiki*.
+> **Der Verbstamm:** In der ahalera erscheint das Partizip „gekürzt“ (das ist der Stamm oder *aditzoina*): die Endung *-i* fällt weg (*irakurri → irakur*, *ikusi → ikus*, *etorri → etor*) und ebenso *-tu / -du* (*ulertu → uler*, *hartu → har*, *saldu → sal*); die auf *-n* ändern sich nicht (*jan → jan*, *egin → egin*). Das ist ein typisches formelles Merkmal. *Jaiki* behält sein *-i*: *jaiki → jaiki* (*ireki → ireki*, *itxi → itxi*).
 
 ## *Ezin* — nicht können
 

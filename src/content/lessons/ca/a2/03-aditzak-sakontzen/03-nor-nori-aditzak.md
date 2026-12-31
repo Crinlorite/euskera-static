@@ -145,7 +145,7 @@ Per a NOR **plural**:
 | Li ha caigut un llibre | *Hari liburu bat **erori zaio*** | NORI + NOR sing + zaio |
 | Se m'han oblidat les claus | *Niri giltzak **ahaztu zaizkit*** | NORI + NOR pl + zaizkit |
 
-> **Truc:** la persona afectada va en NORI (-ari/-ei) i sol aparèixer al principi. La cosa és el subjecte gramatical, i el verb hi concorda.
+> **Truc:** la persona afectada va en NORI (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*) i sol aparèixer al principi. La cosa és el subjecte gramatical, i el verb hi concorda.
 
 ## *Gustatzen zait* en passat — *gustatu zitzaidan*
 

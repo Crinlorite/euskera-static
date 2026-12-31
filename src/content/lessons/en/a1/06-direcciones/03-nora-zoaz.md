@@ -134,7 +134,7 @@ To answer, we add **`-ra`** to the destination. The pattern adapts depending on 
 |---|---|---|
 | -a (organic, *eskola*) | + ra | eskola → **eskolara** |
 | Vowel without a final -a (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonant (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Table of examples
 

@@ -130,7 +130,7 @@ A `Geratu` jelentése "megbeszélni egy találkozót, (ott)maradni", és a `-eki
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Megbeszéltem egy találkozót Egoitzcal |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Találkozni fogok Egoitzcal |
 
-> Az `-ekin` toldalék a névhez tapad. Ha mássalhangzóra végződik, *-ekin* járul hozzá: *Mikel + ekin = Mikelekin*, *Maialenekin*. Ha magánhangzóra, *-rekin*: *Garazirekin, Anerekin*.
+> Az `-ekin` toldalék a névhez tapad. Ha mássalhangzóra végződik, *-ekin* járul hozzá: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Ha magánhangzóra, *-rekin*: *Garazirekin, Anerekin*.
 
 ## Az időpont megbeszélése
 

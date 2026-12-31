@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | Уговорих се с Егойц |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | Ще се видя с Егойц |
 
-> Наставката `-ekin` се прилепва към името. Ако завършва на съгласна, се добавя *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*. Ако завършва на гласна, се добавя *-rekin*: *Garazirekin, Anerekin*.
+> Наставката `-ekin` се прилепва към името. Ако завършва на съгласна, се добавя *-ekin*: *Mikel + ekin = Mikelekin*, *Maialenekin*, *Aitor + ekin = Aitorrekin*. Ако завършва на гласна, се добавя *-rekin*: *Garazirekin, Anerekin*.
 
 ## Уговаряне на часа
 

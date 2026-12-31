@@ -182,7 +182,7 @@ Ezek az időhatározók a folyamatos múlt / szokás felé terelik a mondatot:
 
 ## Gyakori csapdák
 
-1. **A szabályos ige + -tzen** szinte mindig működik. Vigyázat: *jan → jaten* (nem *jantzen*), *edan → edaten*, *egin → egiten*. Ezeket az A1-ben jegyezted meg.
+1. **A szabályos ige + -tzen** szinte mindig működik. Vigyázat: *jan → jaten* (nem *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Ezeket az A1-ben jegyezted meg.
 2. **Ne akarj mindenhova *ari*-t tenni**: baszkul a folyamatos múlt a leíró múlt használatainak jó részét lefedi, *ari* hozzáadása nélkül.
 3. **A segédige ugyanaz**, mint a particípiumnál (*nintzen, nuen*); csak a főige alakja változik.
 

@@ -118,7 +118,7 @@ Fins avui preguntaves de cara: *Etorriko da?* Ara aprendràs a preguntar **de co
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Com s'enganxa la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (No hi ha una regla d'una línia: *da, gara, zara, dira* canvien la *-a* per *-en*; *du, dago* i les acabades en consonant afegeixen *-en*; les que acaben en marca de persona —*duzu, dugu, dute*— i *dauka*, només *-n*; la *-t* final passa a *-da-*. La teva oïda ho farà sola en dos dies.)
+Com s'enganxa la **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (No hi ha una regla d'una línia: *da, gara, zara, dira* canvien la *-a* per *-en*; *du, dago* i les acabades en consonant afegeixen *-en*; les que acaben en marca de persona —*duzu, dugu, dute*— i *dauka*, només *-n*; la *-t* final passa a *-da-*. La teva oïda ho farà sola en dos dies.)
 
 ## "Ea": la paraula comodí
 

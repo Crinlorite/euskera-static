@@ -80,7 +80,7 @@ Engádese ao substantivo, xa co seu artigo:
 | txakurra (o can) | **txakurrarekin** | co can |
 | bikotekidea (a parella) | **bikotekidearekin** | coa parella |
 
-> Con nomes propios e con *bat* engádese **-(r)ekin** directamente, sen artigo (*-ekin* tras consoante, *-rekin* tras vogal): *Miren + ekin → Mirenekin* (con Miren), *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (cun amigo).
+> Con nomes propios e con *bat* engádese **-(r)ekin** directamente, sen artigo (*-ekin* tras consoante, *-rekin* tras vogal): *Miren + ekin → Mirenekin* (con Miren), *Aitor + ekin → Aitorrekin*, *Ane + rekin → Anerekin* (con Ane), *lagun batekin* (cun amigo).
 
 ## Plural
 

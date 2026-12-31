@@ -123,7 +123,7 @@ exercises:
 | متعدٍ | partizipio (بدون النهاية النهائية المعتادة) + *dezaket* إلخ. | *Liburua **irakur dezakezu*** (يمكنك قراءة الكتاب) |
 | لازم | partizipioa (بدون النهاية المعتادة) + *naiteke* إلخ. | *Etor **zaitezke**?* (هل يمكنك المجيء؟) |
 
-> **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة. ويحتفظ *jaiki* بـ *-i*: *jaiki → jaiki*.
+> **جذر الفعل:** في صيغة ahalera، تظهر صيغة partizipioa "مبتورةً" (وهو الجذر أو *aditzoina*): تسقط النهاية *-i* (*irakurri → irakur*، *ikusi → ikus*، *etorri → etor*) وكذلك *-tu / -du* (*ulertu → uler*، *hartu → har*، *saldu → sal*)؛ وما ينتهي بـ *-n* لا يتغير (*jan → jan*، *egin → egin*). إنها علامة رسمية معتادة. ويحتفظ *jaiki* بـ *-i*: *jaiki → jaiki* (*ireki → ireki*، *itxi → itxi*).
 
 ## *Ezin* — عدم الاستطاعة
 

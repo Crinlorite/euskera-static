@@ -118,7 +118,7 @@ Ba téy, kanam nga doon laaj: *Etorriko da?* Léegi dinga jàng laaj **ci wet**:
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan*. (Amul ndomb bu benn xët: *da, gara, zara, dira* dañuy soppi *-a* ci *-en*; *du, dago* ak yu jeex ci konsonan dañuy dolli *-en*; yu jeex ci màndarga bu persona —*duzu, dugu, dute*— ak *dauka*, *-n* rekk; *-t* bu muj di *-da-*. Sa nopp dina ko def boppam ci ñaari bés.)
+Naka **-n** di lëkk: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Amul ndomb bu benn xët: *da, gara, zara, dira* dañuy soppi *-a* ci *-en*; *du, dago* ak yu jeex ci konsonan dañuy dolli *-en*; yu jeex ci màndarga bu persona —*duzu, dugu, dute*— ak *dauka*, *-n* rekk; *-t* bu muj di *-da-*. Sa nopp dina ko def boppam ci ñaari bés.)
 
 ## "Ea" — baat bu bépp
 

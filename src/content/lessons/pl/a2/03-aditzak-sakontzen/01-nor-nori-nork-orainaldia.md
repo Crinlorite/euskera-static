@@ -175,7 +175,7 @@ Porównaj trzy typy czasownika „dawać”:
 | NOR-NORK (przechodni prosty) | *Opari bat eman dut.* | Dałem/am prezent. |
 | NOR-NORI-NORK (z odbiorcą) | *Opari bat eman diot Ainarari.* | Dałem/am prezent Ainarze. |
 
-> Odbiorca jest w przypadku **NORI (-ari/-ei)**. Widziałeś/aś to na A1; tutaj jest to **infiks** w czasowniku.
+> Odbiorca jest w przypadku **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Widziałeś/aś to na A1; tutaj jest to **infiks** w czasowniku.
 
 ## Minidialog
 
@@ -190,7 +190,7 @@ Porównaj trzy typy czasownika „dawać”:
 ## Częste pułapki
 
 1. **Nie myl *dut* z *diot*.** *Dut* = NOR-NORK („go”). *Diot* = NOR-NORI-NORK („jemu/jej go”). Jeśli zdanie ma **odbiorcę** (komuś), zazwyczaj używa się NOR-NORI-NORK.
-2. **Odbiorca przyjmuje końcówkę -ri/-ei**: *Anboto**ri** esan diot* (do Anboto), a nie *Anbotok* (to byłby podmiot).
+2. **Odbiorca przyjmuje końcówkę -(r)i/-ei**: *Anboto**ri** esan diot* (do Anboto), a nie *Anbotok* (to byłby podmiot).
 3. **Podmiot nadal przyjmuje końcówkę -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Wskazówka dydaktyczna:** tabela NOR-NORI-NORK jest znana ze swojej złożoności. Strategia na poziomie A2 polega na **przyswojeniu najpierw czterech lub pięciu najczęściej używanych form** i rozpoznawaniu pozostałych w tekście czytanym. Z czasem zaczniesz ich używać w mowie.

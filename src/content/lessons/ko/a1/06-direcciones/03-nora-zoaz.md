@@ -134,7 +134,7 @@ exercises:
 |---|---|---|
 | -a (단어 고유의 어미, *eskola*) | + ra | eskola → **eskolara** |
 | 마지막 -a가 아닌 모음 (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| 자음 (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| 자음 (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## 예시 표
 

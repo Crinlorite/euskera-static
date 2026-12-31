@@ -132,7 +132,7 @@ Añádese al llugar d'orixe. El patrón adáutase según la terminación:
 |---|---|---|
 | -a (orgánica, *eskola*) | + tik | eskola → **eskolatik** |
 | Vocal ensin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
-| Consonante (*Madril*, *lan*) | + etik; nos nomes de llugar tamién + tik (+ dik tres -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; lan → **lanetik** |
+| Consonante (*Madril*, *lan*) | + etik; nos nomes de llugar tamién + tik (+ dik tres -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
 > Avisu: nos nomes de llugar acabaos en consonante esisten les dos variantes (*Madriletik* / *Madrildik*) y dambes son correutes; la norma nun prefier nenguna. Los nomes comunes solo almiten `-etik` (*lanetik*), asina qu'esa forma nun falla nunca.
 

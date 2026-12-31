@@ -146,7 +146,7 @@ Compara los tres tipos de "dar":
 | NOR-NORK (transitivo simple) | *Opari bat eman dut.* | He dado un regalo. |
 | NOR-NORI-NORK (con destinatario) | *Opari bat eman diot Ainarari.* | Le he dado un regalo a Ainara. |
 
-> El destinatario lleva el caso **NORI (-ari/-ei)**. Lo viste en A1; aquí es el **infijo** del verbo.
+> El destinatario lleva el caso **NORI** (-(r)i/-ei: *Jon → Joni*, *Ana → Anari*, *laguna → lagunari*, *lagunak → lagunei*). Lo viste en A1; aquí es el **infijo** del verbo.
 
 ## Mini-diálogo
 
@@ -161,7 +161,7 @@ Compara los tres tipos de "dar":
 ## Trampas frecuentes
 
 1. **No confundir *dut* con *diot*.** *Dut* = NOR-NORK ("lo"). *Diot* = NOR-NORI-NORK ("se lo"). Si la frase tiene un **destinatario** (a alguien), suele ser NOR-NORI-NORK.
-2. **El destinatario lleva -ri/-ei**: *Anboto**ri** esan diot* (a Anboto), no *Anbotok* (eso sería el sujeto).
+2. **El destinatario lleva -(r)i/-ei**: *Anboto**ri** esan diot* (a Anboto), no *Anbotok* (eso sería el sujeto).
 3. **El sujeto sigue llevando -k**: *Anboto**k** Garazi**ri** liburua eman **dio**.*
 
 > **Nota pedagógica:** la tabla NOR-NORI-NORK es famosa por su densidad. La estrategia A2 es **interiorizar primero las cuatro o cinco casillas más usadas** y reconocer las demás en lectura. Las irás integrando al hablar.

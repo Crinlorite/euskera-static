@@ -134,7 +134,7 @@ Entà respóner, ajustam **`-ra`** ath lòc de destinacion. Eth patron s'adapte 
 |---|---|---|
 | -a (organica, *eskola*) | + ra | eskola → **eskolara** |
 | Vocau sense -a finau (*Bilbo*, *etxe*) | + ra | etxe → **etxera**, Bilbo → **Bilbora** |
-| Consonanta (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera** |
+| Consonanta (*Madril*, *Gasteiz*) | + era | Madril → **Madrilera**, Gasteiz → **Gasteizera**, Eibar → **Eibarrera** |
 
 ## Taula d'exemples
 

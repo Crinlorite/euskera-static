@@ -113,7 +113,7 @@ To say what you do every day, Basque uses the **habitual aspect**: you take the 
 |---|---|---|
 | `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
-| `-i` after *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten* |
+| `-i` after *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` in all other cases | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
 
 > Two caveats: after *s, z, x, ts, tz, tx*, verbs in *-tu* also take **-ten** (*ahaztu* → *ahazten*); and verbs that don't end in *-tu/-du*, *-n* or *-i* simply add **-tzen** (*atera* → *ateratzen*).
