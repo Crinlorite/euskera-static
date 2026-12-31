@@ -8,6 +8,10 @@ import WebOnly from '../platform/WebOnly.astro';
 interface Props { locale: LocaleCode; }
 const { locale } = Astro.props;
 const year = new Date().getFullYear();
+// El aviso legal es el de crintech.pro, en castellano o en inglés.
+const avisoLegal = ['es', 'ca', 'gl', 'oc', 'ast', 'an'].includes(locale)
+  ? 'https://crintech.pro/aviso-legal/'
+  : 'https://crintech.pro/en/legal-notice/';
 // Los terminos solo existen en los idiomas de lib/terminos.mjs.
 const TERMINOS: Partial<Record<LocaleCode, string>> = { es: 'Términos', en: 'Terms' };
 ---
@@ -27,6 +31,7 @@ const TERMINOS: Partial<Record<LocaleCode, string>> = { es: 'Términos', en: 'Te
         <li><a href={`/${locale}/auzolan/`} lang="eu">Auzolan</a></li>
         <li><a href={`/${locale}/feedback/`}>{t(locale, 'footer.feedback')}</a></li>
         <li><a href={`/${locale}/privacidad/`}>{t(locale, 'footer.privacy')}</a></li>
+        <li><a href={avisoLegal} rel="noopener">{t(locale, 'footer.legal')}</a></li>
         {TERMINOS[locale] && <li><a href={`/${locale}/terminos/`}>{TERMINOS[locale]}</a></li>}
       </ul>
     </div>

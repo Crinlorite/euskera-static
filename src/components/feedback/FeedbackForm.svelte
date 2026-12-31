@@ -34,7 +34,7 @@
   let error = '';
   // `avisar` se guarda aquí porque los campos se vacían al enviar: mirando `email`,
   // la tarjeta final nunca decía a quien dejó correo que se le iba a avisar.
-  let result: { publicId: string; threadUrl: string | null; avisar: boolean } | null = null;
+  let result: { publicId: string; avisar: boolean } | null = null;
 
   let turnstileEl: HTMLDivElement | null = null;
   let widgetId: string | null = null;
@@ -94,7 +94,7 @@
 
     if (website) {
       // Honeypot: bots rellenan este campo invisible.
-      result = { publicId: 'EU-XXXX', threadUrl: null, avisar: false };
+      result = { publicId: 'EU-XXXX', avisar: false };
       return;
     }
 
@@ -132,10 +132,9 @@
         resetTurnstile();
         return;
       }
-      const data = (await res.json()) as { publicId: string; threadUrl: string | null };
+      const data = (await res.json()) as { publicId: string };
       result = {
         publicId: data.publicId,
-        threadUrl: data.threadUrl,
         avisar: email.trim() !== '',
       };
       title = '';
@@ -174,11 +173,6 @@
         {ui(locale, 'fb.ok.save')}
       {/if}
     </p>
-    {#if result.threadUrl}
-      <a class="btn btn-secondary" href={result.threadUrl} target="_blank" rel="noopener">
-        {ui(locale, 'fb.ok.thread')}
-      </a>
-    {/if}
     <button type="button" class="btn btn-primary" on:click={reset}>{ui(locale, 'fb.again')}</button>
   </div>
 {:else}

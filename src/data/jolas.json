@@ -23,7 +23,7 @@
   "error": "No se ha podido anotar. Prueba de nuevo en un momento.",
   "nota": "Solo contamos cuántas personas pulsan el botón. No guardamos tu correo ni nada que te identifique.",
   "tarjeta": "El euskera, jugando",
-  "privacidad": "<strong>Botón «Me interesa» de Kaixo Jolas:</strong> al pulsarlo sumamos uno a un contador por día, idioma y origen (web o app). No guardamos correo, IP ni ningún identificador; en tu dispositivo queda una marca para no contarte dos veces. Para descartar robots se usa un token de Cloudflare Turnstile en el momento de pulsar."
+  "privacidad": "<strong>Botón «Me interesa» de Kaixo Jolas:</strong> al pulsarlo sumamos uno a un contador por día, idioma y origen (web o app). No guardamos correo, IP ni ningún identificador; en tu dispositivo queda una marca para no contarte dos veces. Al pulsarlo se comprueba que no eres un robot con Cloudflare Turnstile, que recibe tu IP y datos técnicos del navegador, igual que en los avisos."
  },
  "ca": {
   "titulo": "Kaixo Jolas és en camí",
@@ -49,7 +49,7 @@
   "error": "No s’ha pogut anotar. Torna-ho a provar d’aquí a un moment.",
   "nota": "Només comptem quantes persones premen el botó. No desem el teu correu ni res que t’identifiqui.",
   "tarjeta": "L’euskera, jugant",
-  "privacidad": "<strong>Botó «M’interessa» de Kaixo Jolas:</strong> en prémer-lo sumem un a un comptador per dia, idioma i origen (web o app). No desem correu, IP ni cap identificador; al teu dispositiu hi queda una marca per no comptar-te dues vegades. Per descartar robots s’utilitza un token de Cloudflare Turnstile en el moment de prémer."
+  "privacidad": "<strong>Botó «M’interessa» de Kaixo Jolas:</strong> en prémer-lo sumem un a un comptador per dia, idioma i origen (web o app). No desem correu, IP ni cap identificador; al teu dispositiu hi queda una marca per no comptar-te dues vegades. En prémer-lo es comprova que no ets un robot amb Cloudflare Turnstile, que rep la teva IP i dades tècniques del navegador, igual que en els avisos."
  },
  "gl": {
   "titulo": "Kaixo Jolas está en camiño",
@@ -75,7 +75,7 @@
   "error": "Non se puido anotar. Proba de novo nun momento.",
   "nota": "Só contamos cantas persoas premen o botón. Non gardamos o teu correo nin nada que te identifique.",
   "tarjeta": "O éuscaro, xogando",
-  "privacidad": "<strong>Botón «Interésame» de Kaixo Jolas:</strong> ao premelo sumamos un a un contador por día, idioma e orixe (web ou app). Non gardamos correo, IP nin ningún identificador; no teu dispositivo queda unha marca para non contarte dúas veces. Para descartar robots úsase un token de Cloudflare Turnstile no momento de premer."
+  "privacidad": "<strong>Botón «Interésame» de Kaixo Jolas:</strong> ao premelo sumamos un a un contador por día, idioma e orixe (web ou app). Non gardamos correo, IP nin ningún identificador; no teu dispositivo queda unha marca para non contarte dúas veces. Ao premelo compróbase que non es un robot con Cloudflare Turnstile, que recibe a túa IP e datos técnicos do navegador, igual ca nos avisos."
  },
  "oc": {
   "titulo": "Kaixo Jolas es a venir",
@@ -101,7 +101,7 @@
   "error": "S’es pas pogut notar. Tòrna ensajar dins un moment.",
   "nota": "Comptam solament quantas personas quichan lo boton. Gardam pas ton corrièl ni res que t’identifique.",
   "tarjeta": "Lo basc, en jogant",
-  "privacidad": "<strong>Boton «M’interèssa» de Kaixo Jolas:</strong> en quichant, apondèm un a un comptador per jorn, lenga e origina (web o app). Gardam pas cap de corrièl, d’IP ni d’identificant; sus ton aparelh demòra una marca per te comptar pas dos còps. Per escartar los robòts s’utiliza un geton de Cloudflare Turnstile al moment de quichar."
+  "privacidad": "<strong>Boton «M’interèssa» de Kaixo Jolas:</strong> en quichant, apondèm un a un comptador per jorn, lenga e origina (web o app). Gardam pas cap de corrièl, d’IP ni d’identificant; sus ton aparelh demòra una marca per te comptar pas dos còps. En sarrar-lo se compròve que non ès un robòt damb Cloudflare Turnstile, que recep era tua IP e donades tecniques deth navegador, coma enes avisi."
  },
  "ast": {
   "titulo": "Kaixo Jolas ta en camín",
@@ -127,7 +127,7 @@
   "error": "Nun se pudo apuntar. Prueba otra vuelta nun momentu.",
   "nota": "Namái contamos cuánta xente calca’l botón. Nun guardamos el to corréu nin nada que t’identifique.",
   "tarjeta": "L’euskera, xugando",
-  "privacidad": "<strong>Botón «Interésame» de Kaixo Jolas:</strong> al calcalu sumamos ún a un contador por día, idioma y orixe (web o app). Nun guardamos corréu, IP nin dengún identificador; nel to preséu queda una marca pa nun contate dos veces. Pa descartar robots úsase un token de Cloudflare Turnstile nel momentu de calcar."
+  "privacidad": "<strong>Botón «Interésame» de Kaixo Jolas:</strong> al calcalu sumamos ún a un contador por día, idioma y orixe (web o app). Nun guardamos corréu, IP nin dengún identificador; nel to preséu queda una marca pa nun contate dos veces. Al calcalu compruébase que nun yes un robot con Cloudflare Turnstile, que recibe la to IP y datos téunicos del navegador, igual que nos avisos."
  },
  "an": {
   "titulo": "Kaixo Jolas ye en camín",
@@ -153,7 +153,7 @@
   "error": "No s’ha puesto anotar. Torna a prebar-lo en un momento.",
   "nota": "Nomás contamos quántas personas pretan o botón. No alzamos o tuyo correu ni cosa que t’identifique.",
   "tarjeta": "L’euskera, chugando",
-  "privacidad": "<strong>Botón «M’intresa» de Kaixo Jolas:</strong> en pretar-lo sumamos uno a un contador por día, idioma y orichen (web u app). No alzamos correu, IP ni garra identificador; en o tuyo dispositivo queda una marca ta no contar-te dos vegadas. Ta descartar robots se fa servir un token de Cloudflare Turnstile en o momento de pretar."
+  "privacidad": "<strong>Botón «M’intresa» de Kaixo Jolas:</strong> en pretar-lo sumamos uno a un contador por día, idioma y orichen (web u app). No alzamos correu, IP ni garra identificador; en o tuyo dispositivo queda una marca ta no contar-te dos vegadas. En pretar-lo se compreba que no yes un robot con Cloudflare Turnstile, que recibe a tuya IP y datos técnicos d'o navegador, igual que en os avisos."
  },
  "en": {
   "titulo": "Kaixo Jolas is coming",
@@ -179,7 +179,7 @@
   "error": "It could not be noted. Please try again in a moment.",
   "nota": "We only count how many people tap the button. We do not store your email or anything that identifies you.",
   "tarjeta": "Basque, by playing",
-  "privacidad": "<strong>Kaixo Jolas “I’m interested” button:</strong> when you tap it we add one to a counter by day, language and origin (web or app). We store no email, IP address or identifier; a mark stays on your device so you are not counted twice. To rule out bots, a Cloudflare Turnstile token is used at the moment you tap."
+  "privacidad": "<strong>Kaixo Jolas “I’m interested” button:</strong> when you tap it we add one to a counter by day, language and origin (web or app). We store no email, IP address or identifier; a mark stays on your device so you are not counted twice. When you tap it, Cloudflare Turnstile checks that you are not a bot; to do so it receives your IP address and technical data about your browser, just as with tickets."
  },
  "ar": {
   "titulo": "Kaixo Jolas قادمة قريبًا",
@@ -205,7 +205,7 @@
   "error": "تعذّر التسجيل. حاول مرة أخرى بعد قليل.",
   "nota": "نحصي فقط عدد من يضغطون على الزر. لا نحفظ بريدك ولا أي شيء يعرّف بك.",
   "tarjeta": "الباسكية لعبًا",
-  "privacidad": "<strong>زر «أنا مهتم» في Kaixo Jolas:</strong> عند الضغط عليه نضيف واحدًا إلى عدّاد بحسب اليوم واللغة والمصدر (الويب أو التطبيق). لا نحفظ بريدًا ولا عنوان IP ولا أي معرّف؛ وتبقى علامة على جهازك حتى لا تُحتسب مرتين. ولاستبعاد الروبوتات يُستخدم رمز Cloudflare Turnstile لحظة الضغط."
+  "privacidad": "<strong>زر «أنا مهتم» في Kaixo Jolas:</strong> عند الضغط عليه نضيف واحدًا إلى عدّاد بحسب اليوم واللغة والمصدر (الويب أو التطبيق). لا نحفظ بريدًا ولا عنوان IP ولا أي معرّف؛ وتبقى علامة على جهازك حتى لا تُحتسب مرتين. عند الضغط عليه يُتحقق من أنك لست روبوتًا عبر Cloudflare Turnstile، الذي يتلقى عنوان IP الخاص بك وبيانات تقنية عن المتصفح، كما في التذاكر."
  },
  "fr": {
   "titulo": "Kaixo Jolas arrive",
@@ -231,7 +231,7 @@
   "error": "Impossible de le noter. Réessayez dans un instant.",
   "nota": "Nous comptons seulement combien de personnes touchent le bouton. Nous ne conservons ni votre e-mail ni rien qui vous identifie.",
   "tarjeta": "Le basque, en jouant",
-  "privacidad": "<strong>Bouton « Ça m’intéresse » de Kaixo Jolas :</strong> quand vous le touchez, nous ajoutons un à un compteur par jour, langue et origine (web ou app). Nous ne conservons ni e-mail, ni adresse IP, ni identifiant ; une marque reste sur votre appareil pour ne pas vous compter deux fois. Pour écarter les robots, un jeton Cloudflare Turnstile est utilisé au moment du toucher."
+  "privacidad": "<strong>Bouton « Ça m’intéresse » de Kaixo Jolas :</strong> quand vous le touchez, nous ajoutons un à un compteur par jour, langue et origine (web ou app). Nous ne conservons ni e-mail, ni adresse IP, ni identifiant ; une marque reste sur votre appareil pour ne pas vous compter deux fois. Quand vous le touchez, Cloudflare Turnstile vérifie que vous n’êtes pas un robot et reçoit votre adresse IP et des données techniques du navigateur, comme pour les signalements."
  },
  "ro": {
   "titulo": "Kaixo Jolas e pe drum",
@@ -257,7 +257,7 @@
   "error": "Nu s-a putut nota. Încearcă din nou peste o clipă.",
   "nota": "Numărăm doar câte persoane ating butonul. Nu păstrăm e-mailul tău și nimic care să te identifice.",
   "tarjeta": "Basca, jucându-te",
-  "privacidad": "<strong>Butonul „Mă interesează” din Kaixo Jolas:</strong> când îl atingi, adăugăm unu la un contor pe zi, limbă și origine (web sau aplicație). Nu păstrăm e-mail, adresă IP sau vreun identificator; pe dispozitivul tău rămâne un marcaj ca să nu fii numărat de două ori. Pentru a exclude roboții se folosește un token Cloudflare Turnstile în momentul atingerii."
+  "privacidad": "<strong>Butonul „Mă interesează” din Kaixo Jolas:</strong> când îl atingi, adăugăm unu la un contor pe zi, limbă și origine (web sau aplicație). Nu păstrăm e-mail, adresă IP sau vreun identificator; pe dispozitivul tău rămâne un marcaj ca să nu fii numărat de două ori. Când atingi butonul, Cloudflare Turnstile verifică dacă nu ești un robot și primește pentru asta adresa ta IP și date tehnice despre browser, la fel ca la tichete."
  },
  "pt-BR": {
   "titulo": "Kaixo Jolas está chegando",
@@ -283,7 +283,7 @@
   "error": "Não foi possível anotar. Tente de novo em instantes.",
   "nota": "Só contamos quantas pessoas tocam no botão. Não guardamos seu e-mail nem nada que identifique você.",
   "tarjeta": "O basco, jogando",
-  "privacidad": "<strong>Botão “Tenho interesse” do Kaixo Jolas:</strong> ao tocar nele, somamos um a um contador por dia, idioma e origem (web ou app). Não guardamos e-mail, IP nem nenhum identificador; fica uma marca no seu dispositivo para não contar você duas vezes. Para descartar robôs, usa-se um token do Cloudflare Turnstile no momento do toque."
+  "privacidad": "<strong>Botão “Tenho interesse” do Kaixo Jolas:</strong> ao tocar nele, somamos um a um contador por dia, idioma e origem (web ou app). Não guardamos e-mail, IP nem nenhum identificador; fica uma marca no seu dispositivo para não contar você duas vezes. Ao tocar nele, o Cloudflare Turnstile verifica que você não é um robô e, para isso, recebe seu IP e dados técnicos do navegador, assim como nos tickets."
  },
  "de": {
   "titulo": "Kaixo Jolas ist unterwegs",
@@ -309,7 +309,7 @@
   "error": "Das konnte nicht notiert werden. Versuch es gleich noch einmal.",
   "nota": "Wir zählen nur, wie viele Personen auf die Schaltfläche tippen. Wir speichern weder deine E-Mail noch irgendetwas, das dich identifiziert.",
   "tarjeta": "Baskisch, spielend",
-  "privacidad": "<strong>Schaltfläche „Interessiert mich“ von Kaixo Jolas:</strong> Beim Antippen erhöhen wir einen Zähler nach Tag, Sprache und Herkunft (Web oder App) um eins. Wir speichern keine E-Mail, keine IP-Adresse und keine Kennung; auf deinem Gerät bleibt eine Markierung, damit du nicht doppelt gezählt wirst. Um Bots auszuschließen, wird beim Antippen ein Cloudflare-Turnstile-Token verwendet."
+  "privacidad": "<strong>Schaltfläche „Interessiert mich“ von Kaixo Jolas:</strong> Beim Antippen erhöhen wir einen Zähler nach Tag, Sprache und Herkunft (Web oder App) um eins. Wir speichern keine E-Mail, keine IP-Adresse und keine Kennung; auf deinem Gerät bleibt eine Markierung, damit du nicht doppelt gezählt wirst. Beim Antippen wird mit Cloudflare Turnstile geprüft, dass du kein Bot bist; Turnstile erhält dafür deine IP-Adresse und technische Daten deines Browsers, genau wie bei den Tickets."
  },
  "it": {
   "titulo": "Kaixo Jolas è in arrivo",
@@ -335,7 +335,7 @@
   "error": "Non è stato possibile annotarlo. Riprova tra un momento.",
   "nota": "Contiamo solo quante persone toccano il pulsante. Non conserviamo la tua email né nulla che ti identifichi.",
   "tarjeta": "Il basco, giocando",
-  "privacidad": "<strong>Pulsante «Mi interessa» di Kaixo Jolas:</strong> quando lo tocchi aggiungiamo uno a un contatore per giorno, lingua e origine (web o app). Non conserviamo email, indirizzo IP né alcun identificatore; sul tuo dispositivo resta un segno per non contarti due volte. Per escludere i robot si usa un token di Cloudflare Turnstile nel momento del tocco."
+  "privacidad": "<strong>Pulsante «Mi interessa» di Kaixo Jolas:</strong> quando lo tocchi aggiungiamo uno a un contatore per giorno, lingua e origine (web o app). Non conserviamo email, indirizzo IP né alcun identificatore; sul tuo dispositivo resta un segno per non contarti due volte. Quando tocchi il pulsante, Cloudflare Turnstile verifica che tu non sia un robot e per farlo riceve il tuo indirizzo IP e dati tecnici del browser, come per le segnalazioni."
  },
  "ru": {
   "titulo": "Kaixo Jolas уже в пути",
@@ -361,7 +361,7 @@
   "error": "Не удалось записать. Попробуйте ещё раз чуть позже.",
   "nota": "Мы считаем только, сколько людей нажали кнопку. Мы не сохраняем вашу почту и ничего, что вас идентифицирует.",
   "tarjeta": "Баскский — играя",
-  "privacidad": "<strong>Кнопка «Мне интересно» в Kaixo Jolas:</strong> при нажатии мы прибавляем единицу к счётчику по дню, языку и источнику (сайт или приложение). Мы не сохраняем ни почту, ни IP-адрес, ни какой-либо идентификатор; на вашем устройстве остаётся отметка, чтобы не посчитать вас дважды. Чтобы отсечь роботов, в момент нажатия используется токен Cloudflare Turnstile."
+  "privacidad": "<strong>Кнопка «Мне интересно» в Kaixo Jolas:</strong> при нажатии мы прибавляем единицу к счётчику по дню, языку и источнику (сайт или приложение). Мы не сохраняем ни почту, ни IP-адрес, ни какой-либо идентификатор; на вашем устройстве остаётся отметка, чтобы не посчитать вас дважды. Когда вы нажимаете эту кнопку, Cloudflare Turnstile проверяет, что вы не робот; для этого он получает ваш IP-адрес и технические данные браузера, как и в случае с заявками."
  },
  "pl": {
   "titulo": "Kaixo Jolas już nadchodzi",
@@ -387,7 +387,7 @@
   "error": "Nie udało się zapisać. Spróbuj ponownie za chwilę.",
   "nota": "Liczymy tylko, ile osób dotyka przycisku. Nie zapisujemy Twojego e-maila ani niczego, co Cię identyfikuje.",
   "tarjeta": "Baskijski przez zabawę",
-  "privacidad": "<strong>Przycisk „Interesuje mnie to” w Kaixo Jolas:</strong> po dotknięciu dodajemy jeden do licznika według dnia, języka i źródła (strona lub aplikacja). Nie zapisujemy e-maila, adresu IP ani żadnego identyfikatora; na Twoim urządzeniu zostaje znacznik, żeby nie liczyć Cię dwa razy. Aby odsiać boty, w chwili dotknięcia używany jest token Cloudflare Turnstile."
+  "privacidad": "<strong>Przycisk „Interesuje mnie to” w Kaixo Jolas:</strong> po dotknięciu dodajemy jeden do licznika według dnia, języka i źródła (strona lub aplikacja). Nie zapisujemy e-maila, adresu IP ani żadnego identyfikatora; na Twoim urządzeniu zostaje znacznik, żeby nie liczyć Cię dwa razy. Gdy dotkniesz przycisku, Cloudflare Turnstile sprawdza, że nie jesteś botem, i otrzymuje Twój adres IP oraz dane techniczne przeglądarki, tak samo jak przy zgłoszeniach."
  },
  "zh-Hans": {
   "titulo": "Kaixo Jolas 即将到来",
@@ -413,7 +413,7 @@
   "error": "未能记下，请稍后再试。",
   "nota": "我们只统计有多少人点了按钮，不保存你的邮箱，也不保存任何能识别你的信息。",
   "tarjeta": "边玩边学巴斯克语",
-  "privacidad": "<strong>Kaixo Jolas 的“我感兴趣”按钮：</strong>点击时，我们会在按日期、语言和来源（网页或应用）统计的计数器上加一。我们不保存邮箱、IP 地址或任何标识符；你的设备上会留下一个标记，避免重复计数。为排除机器人，点击时会使用 Cloudflare Turnstile 令牌。"
+  "privacidad": "<strong>Kaixo Jolas 的“我感兴趣”按钮：</strong>点击时，我们会在按日期、语言和来源（网页或应用）统计的计数器上加一。我们不保存邮箱、IP 地址或任何标识符；你的设备上会留下一个标记，避免重复计数。点击时，会通过 Cloudflare Turnstile 验证你不是机器人；它会接收你的 IP 地址和浏览器的技术数据，与提交反馈时相同。"
  },
  "ja": {
   "titulo": "Kaixo Jolas がやってくる",
@@ -439,7 +439,7 @@
   "error": "記録できませんでした。少ししてからもう一度お試しください。",
   "nota": "ボタンを押した人の数だけを数えています。メールアドレスも、あなたを特定できる情報も保存しません。",
   "tarjeta": "遊びながらバスク語を",
-  "privacidad": "<strong>Kaixo Jolas の「興味があります」ボタン：</strong>押すと、日付・言語・流入元（ウェブまたはアプリ）ごとのカウンターに1を加えます。メールアドレス、IPアドレス、識別子は一切保存しません。二重に数えないよう、お使いの端末に目印が残ります。ボットを除外するため、押した時点で Cloudflare Turnstile のトークンを使用します。"
+  "privacidad": "<strong>Kaixo Jolas の「興味があります」ボタン：</strong>押すと、日付・言語・流入元（ウェブまたはアプリ）ごとのカウンターに1を加えます。メールアドレス、IPアドレス、識別子は一切保存しません。二重に数えないよう、お使いの端末に目印が残ります。押した時点で、ボットでないことをCloudflare Turnstileで確認します。Turnstileは、報告の場合と同じく、IPアドレスとブラウザの技術情報を受け取ります。"
  },
  "ko": {
   "titulo": "Kaixo Jolas가 온다",
@@ -465,6 +465,6 @@
   "error": "기록하지 못했습니다. 잠시 후 다시 시도해 주세요.",
   "nota": "버튼을 누른 사람 수만 셉니다. 이메일이나 당신을 식별할 수 있는 어떤 것도 저장하지 않습니다.",
   "tarjeta": "놀면서 배우는 바스크어",
-  "privacidad": "<strong>Kaixo Jolas의 「관심 있어요」 버튼:</strong> 누르면 날짜·언어·유입 경로(웹 또는 앱)별 카운터에 1을 더합니다. 이메일, IP 주소, 식별자는 저장하지 않으며, 중복 집계를 막기 위해 기기에 표시가 남습니다. 봇을 걸러내기 위해 누르는 순간 Cloudflare Turnstile 토큰을 사용합니다."
+  "privacidad": "<strong>Kaixo Jolas의 「관심 있어요」 버튼:</strong> 누르면 날짜·언어·유입 경로(웹 또는 앱)별 카운터에 1을 더합니다. 이메일, IP 주소, 식별자는 저장하지 않으며, 중복 집계를 막기 위해 기기에 표시가 남습니다. 누르면 Cloudflare Turnstile로 봇이 아님을 확인하며, Turnstile은 티켓의 경우와 마찬가지로 IP 주소와 브라우저의 기술 정보를 받습니다."
  }
 }
