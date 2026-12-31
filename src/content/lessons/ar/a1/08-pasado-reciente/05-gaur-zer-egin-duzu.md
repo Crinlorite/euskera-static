@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: في جملة "Mikelek egunkaria irakurri du"، لماذا تنتهي "Mikelek" بالحرف -k؟
   options:
-  - لأنه اسم باسكي
-  - لأنه فاعل لفعل متعدٍ (NORK)
-  - لأنها تعني الجمع
-  - إنه خطأ، يجب أن تكون Mikel فقط
+  - 'لأنه فاعل لفعل في الماضي'
+  - 'لأنه فاعل لفعل متعدٍ'
+  - 'لأنه اسم في صيغة الجمع، مثل lagunak'
+  - 'لأنه مفعول به لفعل متعدٍ'
   answer: 1
   explanation: 'في اللغة الباسكية، يأخذ فاعل الأفعال المتعدية علامة NORK (-k): Mikel**ek** قرأ الجريدة.'
 - id: ex-05-gze-fb1

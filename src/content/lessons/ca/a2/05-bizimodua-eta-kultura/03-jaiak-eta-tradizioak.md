@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" vol dir…'
   options:
-  - Abans vivíem al mas, ara vivim a la ciutat
-  - Vivim al mas i a la ciutat
-  - Anirem del mas a la ciutat
-  - Abans era ciutat, ara és mas
+  - 'Abans vivíem al mas, ara vivim a la ciutat'
+  - 'Abans vivíem a la ciutat, ara vivim al mas'
+  - 'Vivim al mas, però treballem a la ciutat'
+  - 'Abans anàvem al mas, ara anem a la ciutat'
   answer: 0
   explanation: '*Lehen... orain...* és la fórmula de comparació temporal "abans... ara..." molt típica per parlar de canvis culturals.'
 - id: ex-a2-bz3-mc3

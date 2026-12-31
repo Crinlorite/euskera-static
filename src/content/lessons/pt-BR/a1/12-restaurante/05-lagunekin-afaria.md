@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Como você propõe a um amigo "você quer vir jantar?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "você quer vir...?". *Afaltzera* = "para jantar" (caso NORA com verbo).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"De acordo, a que horas nos encontramos?" se diz…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — de acordo. *Geratuko gara* — "nos encontraremos" (futuro de *geratu*).'
 - id: ex-laf-fb1

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 「お名前は何ですか？」はバスク語でどう言いますか？
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" は「どれ」、「izena」は「名前」を意味します。バスク語では「名前は何ですか？」と尋ねるのに、「どれ」を意味する "Zein" を使います。'
 - id: ex-03-pn-fb1

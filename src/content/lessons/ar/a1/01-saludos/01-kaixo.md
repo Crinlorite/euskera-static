@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" تعني…'
   options:
-  - إلى الغد!
-  - كم مضى من الوقت!
-  - مساء الخير
-  - على الرحب والسعة
+  - 'إلى الغد!'
+  - 'كم مضى من الوقت!'
+  - 'مساء الخير!'
+  - 'على الرحب والسعة!'
   answer: 1
   explanation: تُستخدم "Aspaldiko" عند لقاء شخص لم تره منذ فترة.
 - id: ex-01-kaixo-fc

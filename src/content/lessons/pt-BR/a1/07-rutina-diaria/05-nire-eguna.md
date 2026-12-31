@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" significa…'
   options:
-  - Que horas são?
-  - A que horas você acorda?
-  - Quando você vai para a cama?
-  - O que você come no café da manhã?
+  - 'Que horas são agora?'
+  - 'A que horas você acorda?'
+  - 'A que horas você vai dormir?'
+  - 'A que horas você toma café da manhã?'
   answer: 1
   explanation: '"Zer ordutan…?" = "a que horas…?". O sufixo "-tan" cumpre a função de "às (horas)".'
 - id: ex-05-ne-mc2

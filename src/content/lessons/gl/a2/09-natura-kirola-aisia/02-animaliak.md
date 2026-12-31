@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Cal destes é un animal SALVAXE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = o xabaril (basa + urde, "porco do bosque"). A vaca, a ovella e a galiña son do casarío.'
+  explanation: '*Basurdea* = o xabaril (basa + urde, "porco do bosque"). A vaca, a ovella e o can son domésticos.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" significa…'

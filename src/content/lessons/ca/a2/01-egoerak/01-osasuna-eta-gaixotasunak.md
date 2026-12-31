@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: A la consulta el metge et diu "Zer duzu?". Què t'està preguntant?
   options:
-  - Què tens? (què et passa?)
-  - Qui ets?
-  - D'on vens?
-  - Quan va ser?
+  - 'Què et passa?'
+  - 'On et fa mal?'
+  - 'Com et dius?'
+  - 'Quants anys tens?'
   answer: 0
   explanation: '*Zer duzu?* és la pregunta clàssica del metge per obrir la consulta — literalment "què tens".'
 - id: ex-a2-eg1-fb1

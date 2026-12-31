@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?"의 뜻은…'
   options:
-  - 지금 몇 시예요?
-  - 몇 시에 잠에서 깨세요?
-  - 언제 잠자리에 드세요?
-  - 아침으로 무엇을 드세요?
+  - '지금 몇 시예요?'
+  - '몇 시에 잠에서 깨세요?'
+  - '몇 시에 잠자리에 드세요?'
+  - '몇 시에 아침을 드세요?'
   answer: 1
   explanation: '"Zer ordutan…?" = "몇 시에…?". 접미사 "-tan"은 "(몇) 시에"라는 의미를 나타냅니다.'
 - id: ex-05-ne-mc2

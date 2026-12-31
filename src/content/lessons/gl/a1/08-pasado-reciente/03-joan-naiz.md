@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Por que "joan" usa o auxiliar naiz e non dut?
   options:
-  - Porque empeza por J
-  - Porque é un verbo intransitivo (non leva obxecto)
-  - Porque é un verbo irregular
-  - Porque é un verbo da primeira conxugación
+  - 'Porque o seu participio acaba en -n'
+  - 'Porque é un verbo intransitivo'
+  - 'Porque é un verbo irregular'
+  - 'Porque é un verbo da primeira conxugación'
   answer: 1
   explanation: Os verbos sen obxecto (ir, vir, espertar...) levan izan (naiz/zara/da). Os que teñen obxecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

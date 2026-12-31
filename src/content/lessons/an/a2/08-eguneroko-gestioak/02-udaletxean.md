@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
   options:
-  - Puedes ir-ie sin cita
-  - Cal demandar cita en a web
-  - A web no funciona
-  - Te clamarán éls
+  - 'Puedes ir-ie sin cita previa'
+  - 'Cal demandar cita en a web'
+  - 'A web de citas no funciona'
+  - 'Te clamarán pa dar-te cita'
   answer: 1
   explanation: '*Hitzordua* = a cita (hitz + ordu: "hora de parola") + *eskatu* = demandar. A frase d''o nuestro tiempo.'
 - id: ex-a2-ge2-mc3

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Ha egy történetben a háttérről, a jelenetről beszélsz (milyen volt a nap, hol voltak), melyik múlt időt használod?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Jelen idő"
-    - "Közelmúlt (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Szokásos jelen idő (joaten naiz)'
+  - 'Közelmúlt, a mai eseményekre (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "A jelenet, a leírás és a szokások folyamatos múltban állnak. A történetet előrevivő egyszeri cselekvések burutua-ban."
 - id: ex-a2-ir5-fb1

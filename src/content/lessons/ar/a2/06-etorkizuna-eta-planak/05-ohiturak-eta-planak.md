@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: أين توضع "ohi" في الجملة المثبتة؟
   options:
-  - في نهاية الجملة
-  - قبل الفعل الرئيسي
-  - بين partizipioa والفعل المساعد
-  - في بداية الجملة
+  - 'في النهاية، بعد الفعل المساعد'
+  - 'بعد partizipioa وبدون فعل مساعد'
+  - 'بين partizipioa والفعل المساعد'
+  - 'في البداية، قبل الفاعل'
   answer: 2
   explanation: 'partizipioa + **ohi** + فعل مساعد: bazkaldu **ohi** dugu, etorri **ohi** da. لا في البداية ولا في النهاية.'
 - id: ex-a2-et5-mc3

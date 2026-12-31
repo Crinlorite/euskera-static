@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "\"dago\"와 \"badago\"의 핵심적인 차이점:"
   options:
-    - "dago = ~에 있다 또는 ~이/가 있다; badago = '네, 있습니다'"
-    - "차이가 없다"
-    - "dago는 현재, badago는 과거"
-    - "badago는 복수형으로만 쓰인다"
+  - 'dago는 중립형, badago는 긍정형'
+  - 'dago는 긍정형, badago는 부정형'
+  - 'dago는 현재형, badago는 과거형'
+  - 'dago는 단수형, badago는 복수형'
   answer: 0
   explanation: "\"Dago\"는 중립적인 형태로, \"~에 있다\"와 \"~이/가 있다\"를 모두 나타냅니다(Hemen taberna bat dago). \"Ba-\"는 동사에 붙는 \"예\"입니다. 그래서 예/아니요 질문(Ba al dago?)과 긍정 답변(Bai, badago)에 나타나며, 무언가가 있는지 말할 때 매우 흔합니다."
 - id: ex-bd-fc

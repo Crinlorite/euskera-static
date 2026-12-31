@@ -18,7 +18,7 @@ exercises:
   - id: ex-04-ee-mc2
     type: multiple-choice
     prompt: '"Egunero gosaltzen dut" significa…'
-    options: ["He desayunado hoy", "Desayuno todos los días", "Voy a desayunar", "Estoy desayunando"]
+    options: ["He desayunado esta mañana", "Desayuno todos los días", "Voy a desayunar mañana", "Estoy desayunando ahora"]
     answer: 1
     explanation: '"Egunero" = todos los días; "gosaltzen dut" = desayuno (habitualmente).'
   - id: ex-04-ee-fb1

@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: Warum trägt „Mikelek“ im Satz „Mikelek egunkaria irakurri du“ die Endung -k?
   options:
-  - Weil es ein baskischer Name ist
-  - Weil es das Subjekt eines transitiven Verbs ist (NORK)
-  - Weil es Plural bedeutet
-  - Es ist ein Fehler, es müsste nur Mikel heißen
+  - 'Weil es das Subjekt eines Verbs in der Vergangenheit ist'
+  - 'Weil es das Subjekt eines transitiven Verbs ist'
+  - 'Weil der Name im Plural steht, wie lagunak'
+  - 'Weil es das Objekt eines transitiven Verbs ist'
   answer: 1
   explanation: 'Im Baskischen trägt das Subjekt transitiver Verben die Markierung NORK (-k): Mikel**ek** hat die Zeitung gelesen.'
 - id: ex-05-gze-fb1

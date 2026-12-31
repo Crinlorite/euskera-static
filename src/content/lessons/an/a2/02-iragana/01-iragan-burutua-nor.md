@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Cuál ye a forma d'*izan* en pasau pa *ni* (yo)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* ye o pasau d''*izan* pa "yo": "yo yera / yo estié".'
 - id: ex-a2-ir1-mc2

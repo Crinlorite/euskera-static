@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Com demanes "Com et dius?" en basc?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" significa "quin"; "izena" significa "el nom"; literalment "Quin és el teu nom?".'
 - id: ex-03-pn-fb1

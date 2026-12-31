@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Ban anam la "izan" ci pase ngir "ni" (man)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* mooy pase bu *izan* ngir "man": "nekkoon naa".'
 - id: ex-a2-ir1-mc2

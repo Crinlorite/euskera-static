@@ -12,7 +12,7 @@ exercises:
   - id: ex-kont-mc1
     type: multiple-choice
     prompt: '¿Cómo pides la cuenta?'
-    options: ['Eskerrik asko', 'Kontua, mesedez', 'Zer da hau?', 'Bukatu dut']
+    options: ["Menua, mesedez", "Kontua, mesedez", "Postrea, mesedez", "Ardoa, mesedez"]
     answer: 1
     explanation: '*Kontua, mesedez* es la fórmula universal para pedir la cuenta.'
   - id: ex-kont-mc2

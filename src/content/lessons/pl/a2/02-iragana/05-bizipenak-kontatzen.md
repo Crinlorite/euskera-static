@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Aby opisać scenę w tle (jaki był dzień, gdzie byli) w opowieści, jakiego czasu przeszłego użyć?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Czas teraźniejszy"
-    - "Niedawna przeszłość (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Czas teraźniejszy zwyczajowy (joaten naiz)'
+  - 'Niedawna przeszłość (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Scenę, opisy i zwyczaje wyraża się w czasie niedokonanym (*ez-burutua*). Jednorazowe czynności, które posuwają akcję do przodu, wyraża się w czasie dokonanym (*burutua*)."
 - id: ex-a2-ir5-fb1

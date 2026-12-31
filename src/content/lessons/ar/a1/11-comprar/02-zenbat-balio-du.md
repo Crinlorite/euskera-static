@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: كيف تسأل عن سعر منتج؟
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" تعني حرفيًا "كم قيمته؟". تُستخدم أيضًا "Zenbat da?" بشكل عامي أكثر.'
 - id: ex-prec-mc2

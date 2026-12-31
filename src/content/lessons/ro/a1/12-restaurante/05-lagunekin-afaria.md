@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Cum îi propui unui prieten „vrei să vii la cină?”
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — „vrei să vii...?” *Afaltzera* = „la cină” (cazul NORA cu verb).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: „De acord, la ce oră ne întâlnim?” se spune…
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — de acord. *Geratuko gara* — „ne vom întâlni” (viitorul lui *geratu*).'
 - id: ex-laf-fb1

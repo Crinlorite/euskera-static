@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
   options:
-  - Você pode ir sem hora marcada
-  - É preciso agendar um horário no site
-  - O site não funciona
-  - Eles vão te ligar
+  - 'Você pode ir sem hora marcada'
+  - 'É preciso agendar um horário no site'
+  - 'O site de agendamento não está funcionando'
+  - 'Vão te ligar para marcar um horário'
   answer: 1
   explanation: '*Hitzordua* = o agendamento (hitz + ordu: "hora da palavra") + *eskatu* = pedir. A frase do nosso tempo.'
 - id: ex-a2-ge2-mc3

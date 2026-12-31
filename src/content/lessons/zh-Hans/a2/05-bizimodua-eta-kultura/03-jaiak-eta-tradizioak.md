@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" 的意思是……'
   options:
-  - 以前我们住在农舍里，现在我们住在城市里
-  - 我们住在农舍和城市里
-  - 我们将从农舍去城市
-  - 以前是城市，现在是农舍
+  - '以前我们住在农舍里，现在我们住在城市里'
+  - '以前我们住在城市里，现在我们住在农舍里'
+  - '我们住在农舍里，但是我们在城市里工作'
+  - '以前我们常去农舍，现在我们常去城市'
   answer: 0
   explanation: '*Lehen... orain...* 是时间对比的句式“以前……现在……”，在谈论文化变迁时非常典型。'
 - id: ex-a2-bz3-mc3

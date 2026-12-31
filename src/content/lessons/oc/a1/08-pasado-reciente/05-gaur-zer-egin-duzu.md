@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: Ena frasa "Mikelek egunkaria irakurri du", per qué "Mikelek" pòrte -k?
   options:
-  - Pr'amor qu'ei un nòm basc
-  - Pr'amor qu'ei eth subjècte d'un vèrb transitiu (NORK)
-  - Pr'amor que signifique plurau
-  - Ei un error, aurie d'èster sonque Mikel
+  - 'Pr''amor qu''ei eth subjècte d''un vèrb en temps passat'
+  - 'Pr''amor qu''ei eth subjècte d''un vèrb transitiu'
+  - 'Pr''amor qu''eth nòm va en plurau, coma lagunak'
+  - 'Pr''amor qu''ei er objècte d''un vèrb transitiu'
   answer: 1
   explanation: 'En basc eth subjècte des vèrbs transitius pòrte era marca NORK (-k): Mikel**ek** a liejut eth diari.'
 - id: ex-05-gze-fb1

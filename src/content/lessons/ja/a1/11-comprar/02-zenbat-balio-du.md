@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: 商品の値段を尋ねるには？
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '*Zenbat balio du?* は文字通り「いくらですか？」です。より口語的な *Zenbat da?* も使われます。'
 - id: ex-prec-mc2

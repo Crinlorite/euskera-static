@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: „Aspaldiko” oznacza…
   options:
-  - Do jutra!
-  - Kopę lat!
-  - Dzień dobry (po południu)
-  - Nie ma za co
+  - 'Do jutra!'
+  - 'Kopę lat!'
+  - 'Dzień dobry!'
+  - 'Nie ma za co!'
   answer: 1
   explanation: „Aspaldiko” używa się, gdy spotykasz kogoś po długim czasie.
 - id: ex-01-kaixo-fc

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea"는...'
   options:
-  - 너는 쉬었어
-  - 나는 쉴 거야
-  - 쉬지 마
-  - 네가 쉬는 게 더 좋아
+  - '너는 더 잘 쉬었어'
+  - '나는 더 잘 쉬고 싶어'
+  - '너는 쉬지 않는 게 더 좋겠어'
+  - '너는 쉬는 게 더 좋겠어'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "(네가) ~하는 것이 더 좋아" — 조언을 위한 핵심 표현입니다.'
 - id: ex-a2-eg5-fb1

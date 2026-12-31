@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"토요일에 Maialen과 커피 마시러 만날 거야" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (토요일에) + *Maialenekin* (Maialen과 함께) + *geratuko naiz* (만날 것이다) + *kafea hartzeko* (커피를 마시기 위해).'
 - id: ex-nast-fb1

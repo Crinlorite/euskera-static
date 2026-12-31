@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" jest w (czasie/trybie)…'
   options:
-  - Przyszłym
-  - Teraźniejszym zwyczajowym
-  - Przeszłym (do opowiadania o podróży)
-  - Trybie rozkazującym
+  - 'Przyszłym'
+  - 'Teraźniejszym zwyczajowym'
+  - 'Przeszłym dokonanym'
+  - 'Trybie rozkazującym'
   answer: 2
   explanation: '*Joan ginen* (pojechaliśmy) + *ikusi genuen* (zobaczyliśmy): czas przeszły dokonany — czas do opowiadania o podróżach. *Iaz* = w zeszłym roku.'
 - id: ex-a2-bi5-mc2

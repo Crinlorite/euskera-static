@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Qué dices en demandar bella cosa educadament en una botiga?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Me metes..., por favor?". Estructura cortesa y frecuent.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" significa…'
   options:
-  - Lo pillaré (lo merco)
-  - No lo quiero
-  - En tiens?
-  - Ye caro
+  - 'Lo pillaré'
+  - 'No lo quiero'
+  - 'En tiens?'
+  - 'Ye caro'
   answer: 0
   explanation: '*Hartuko dut* — futuro de *hartu* (pillar/prener). Se fa servir pa confirmar a merca.'
 - id: ex-erostera-fb1

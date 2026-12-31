@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Escolha o plano bem ordenado para as férias:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: Os conectores de ordem que você já conhece (*lehenengo, gero, azkenik*) + futuro = o plano perfeito. As outras misturam tempos impossíveis (atzo/bihar com o tempo errado).
 - id: ex-a2-bi4-fb1

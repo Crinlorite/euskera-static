@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Retúrjegyet szeretnél. Ezt kéred…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = oda-vissza (szó szerint "menni-jönni"). *Joaneko txartela*: csak egy útra szóló jegy lenne.'
 - id: ex-a2-bi2-mc2

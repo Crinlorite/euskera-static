@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Ban ci yii mooy rab wu ÀLL?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = sangliyee (basa + urde, «mbaam-xuux bu gott»). Nag, xar ak ginaar, ci këru tool lañu.'
+  explanation: '*Basurdea* = sangliyee (basa + urde, «mbaam-xuux bu gott»). Nag ak xar, ci këru tool lañu; xaj, ci kër la.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" maanaam mooy…'

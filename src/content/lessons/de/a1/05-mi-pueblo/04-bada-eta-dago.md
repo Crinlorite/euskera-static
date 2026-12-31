@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Hauptunterschied zwischen „dago“ und „badago“:"
   options:
-    - "dago = ist oder es gibt; badago = „ja, es gibt“, „ja, ist da“"
-    - "es gibt keinen Unterschied"
-    - "dago ist Präsens, badago ist Vergangenheit"
-    - "badago ist nur Plural"
+  - 'dago ist neutral, badago ist bejahend'
+  - 'dago ist bejahend, badago ist verneinend'
+  - 'dago ist Präsens, badago ist Vergangenheit'
+  - 'dago ist Singular, badago ist Plural'
   answer: 0
   explanation: "\"Dago\" ist die neutrale Form für „ist“ oder „es gibt“ (Hemen taberna bat dago). \"Ba-\" ist ein „ja“, das am Verb klebt; deshalb erscheint es in Ja-oder-Nein-Fragen (Ba al dago?) und in bejahenden Antworten (Bai, badago), die so häufig sind, wenn man sagt, ob es etwas gibt."
 - id: ex-bd-fc

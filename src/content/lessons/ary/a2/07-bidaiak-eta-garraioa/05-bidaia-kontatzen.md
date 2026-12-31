@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" مكتوبة ف…'
   options:
-  - المستقبل
-  - الحاضر ديال العادة
-  - الماضي (كتحكي على سفر)
-  - الأمر
+  - 'المستقبل'
+  - 'الحاضر ديال العادة'
+  - 'الماضي التام'
+  - 'الأمر'
   answer: 2
-  explanation: '*Joan ginen* (مشينا) + *ikusi genuen* (شفنا): الماضي ديال حدث واحد — هادا هو الزمن ديال الحكي على السفر. *Iaz* = العام اللي فات.'
+  explanation: '*Joan ginen* (مشينا) + *ikusi genuen* (شفنا): الماضي التام، ديال حدث واحد — هادا هو الزمن ديال الحكي على السفر. *Iaz* = العام اللي فات.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: شنو هي الجملة اللي كتعبر على شنو وقع فوقت الرحلة فالطيارة؟

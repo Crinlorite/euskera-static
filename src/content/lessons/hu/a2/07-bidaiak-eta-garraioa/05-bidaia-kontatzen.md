@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Az "Iaz Erromara joan ginen eta Koliseoa ikusi genuen" ebben az igeidőben áll…
   options:
-  - Jövő idő
-  - Szokásos jelen
-  - Múlt idő (egy utazás elmesélése)
-  - Felszólító mód
+  - 'Jövő idő'
+  - 'Szokásos jelen'
+  - 'Egyszeri múlt'
+  - 'Felszólító mód'
   answer: 2
   explanation: '*Joan ginen* (elmentünk) + *ikusi genuen* (megnéztük): egyszeri múlt — az utazások elmesélésének igeideje. *Iaz* = tavaly.'
 - id: ex-a2-bi5-mc2

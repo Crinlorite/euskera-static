@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" est au…'
   options:
-  - Futur
-  - Présent d'habitude
-  - Passé (pour raconter un voyage)
-  - Impératif
+  - 'Futur'
+  - 'Présent habituel'
+  - 'Passé ponctuel'
+  - 'Conditionnel'
   answer: 2
   explanation: '*Joan ginen* (nous sommes allés) + *ikusi genuen* (nous avons vu) : passé ponctuel — le temps pour raconter les voyages. *Iaz* = l''année dernière.'
 - id: ex-a2-bi5-mc2

@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" の意味は…'
   options:
-  - 今日、朝食をとった
-  - 毎日、朝食をとる
-  - 朝食をとるつもりだ
-  - 朝食をとっているところだ
+  - '今朝、朝食をとった'
+  - '毎日、朝食をとる'
+  - '明日、朝食をとるつもりだ'
+  - '今、朝食をとっているところだ'
   answer: 1
   explanation: '"Egunero" = 毎日; "gosaltzen dut" = 私は朝食をとる (習慣的に)。'
 - id: ex-04-ee-fb1

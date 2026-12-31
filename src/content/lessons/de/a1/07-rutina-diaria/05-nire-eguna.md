@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" bedeutet …'
   options:
-  - Wie spät ist es?
-  - Um wie viel Uhr wachst du auf?
-  - Wann gehst du ins Bett?
-  - Was frühstückst du?
+  - 'Wie viel Uhr ist es gerade?'
+  - 'Um wie viel Uhr wachst du auf?'
+  - 'Um wie viel Uhr gehst du ins Bett?'
+  - 'Um wie viel Uhr frühstückst du?'
   answer: 1
   explanation: '"Zer ordutan…?" = "um wie viel Uhr…?". Das Suffix "-tan" entspricht dem deutschen "um" bei Uhrzeiten.'
 - id: ex-05-ne-mc2

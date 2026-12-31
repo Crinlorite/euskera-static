@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: 친구에게 "저녁 먹으러 올래?"라고 어떻게 제안하나요?
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "...올래?". *Afaltzera* = "저녁 먹으러" (동사와 함께 쓰이는 NORA 격).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"좋아, 몇 시에 만날까?"는... 라고 말합니다.'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — 좋아. *Geratuko gara* — "우리 만날 거야" (*geratu*의 미래형).'
 - id: ex-laf-fb1

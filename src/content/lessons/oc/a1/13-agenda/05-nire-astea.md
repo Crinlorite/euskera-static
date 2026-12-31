@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"Dissabte me vederé damb Maialen entà préner un cafè" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (dissabte) + *Maialenekin* (damb Maialen) + *geratuko naiz* (me vederé) + *kafea hartzeko* (entà préner un cafè).'
 - id: ex-nast-fb1

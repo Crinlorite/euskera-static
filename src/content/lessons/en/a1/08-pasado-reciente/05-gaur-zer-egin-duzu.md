@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: In the sentence *Mikelek egunkaria irakurri du*, why does *Mikelek* have a -k?
   options:
-  - Because it's a Basque name
-  - Because it's the subject of a transitive verb (NORK)
-  - Because it means plural
-  - It's a mistake, it should just be Mikel
+  - 'Because it''s the subject of a past tense verb'
+  - 'Because it''s the subject of a transitive verb'
+  - 'Because the name is plural, like lagunak'
+  - 'Because it''s the object of a transitive verb'
   answer: 1
   explanation: 'In Basque, the subject of transitive verbs takes the NORK marker (-k): *Mikel**ek*** has read the newspaper.'
 - id: ex-05-gze-fb1

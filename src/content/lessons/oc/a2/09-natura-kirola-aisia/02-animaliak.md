@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Quin d'aguesti ei un animau SAUVATGE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = eth senglar (basa + urde, "pòrc deth bòsc"). Vaca, oelha e garia son deth mas.'
+  explanation: '*Basurdea* = eth senglar (basa + urde, "pòrc deth bòsc"). Vaca, oelha e can son animaus domestics.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" vò díder…'

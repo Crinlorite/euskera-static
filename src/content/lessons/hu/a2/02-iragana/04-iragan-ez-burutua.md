@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: A "Lan egiten nuen Bilbon" jelentése…
   options:
-  - Bilbaóban dolgoztam (szokás, hosszabb ideig)
-  - Dolgoztam már Bilbaóban (nemrég)
-  - Bilbaóban fogok dolgozni
-  - Egy napig dolgoztam Bilbaóban
+  - 'Régen Bilbaóban dolgoztam'
+  - 'Ma Bilbaóban dolgoztam'
+  - 'Holnap Bilbaóban fogok dolgozni'
+  - 'Egy napig Bilbaóban dolgoztam'
   answer: 0
   explanation: 'Az *Egiten nuen* folyamatos múlt: szokás vagy ismétlődő cselekvés a múltban.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Mi a különbség az "irakurri nuen" és az "irakurtzen nuen" között?
   options:
-  - '"Irakurri nuen" = elolvastam (lezárt esemény); "irakurtzen nuen" = olvasni szoktam (szokás)'
-  - Nincs különbség
-  - '"Irakurri nuen" = olvastam (szokásból); "irakurtzen nuen" = elolvastam már'
-  - '"Irakurri nuen": jelen idő; "irakurtzen nuen": múlt idő'
+  - '"Irakurri nuen" = elolvastam; "irakurtzen nuen" = olvastam'
+  - '"Irakurri nuen" = olvastam; "irakurtzen nuen" = elolvastam'
+  - '"Irakurri nuen" = olvastam; "irakurtzen nuen" = olvasni fogok'
+  - '"Irakurri nuen" = olvasok; "irakurtzen nuen" = elolvastam'
   answer: 0
   explanation: 'Ez az A2 kulcsfontosságú szembenállása: particípium = egyszeri esemény; -tzen + múlt idejű segédige = szokás vagy folyamatban lévő cselekvés.'
 - id: ex-a2-ir4-fb1

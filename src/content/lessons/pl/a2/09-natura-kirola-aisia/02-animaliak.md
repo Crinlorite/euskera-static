@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Które z tych zwierząt jest DZIKIE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = dzik (basa + urde, „leśna świnia”). Krowa, owca i kura to zwierzęta gospodarskie.'
+  explanation: '*Basurdea* = dzik (basa + urde, „leśna świnia”). Krowa, owca i pies to zwierzęta udomowione.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" oznacza…'

@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" كتعني…'
   options:
-  - حتى لغدا!
-  - شحال هادي ما شفناك!
-  - مسا الخير
-  - بلا جميل
+  - 'حتى لغدا!'
+  - 'شحال هادي!'
+  - 'مسا الخير!'
+  - 'بلا جميل!'
   answer: 1
   explanation: '"Aspaldiko" كتقولها ملي كتلاقى مع شي حد ما شفتيهش هادي مدة.'
 - id: ex-01-kaixo-fc

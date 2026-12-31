@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" mooy…'
   options:
-  - Noppaliku nga
-  - Dinaa noppaliku
-  - Bul noppaliku
-  - Li gën mooy nga noppaliku
+  - 'Noppaliku nga bu baax'
+  - 'Bëgg naa noppaliku bu baax'
+  - 'Li gën mooy nga bañ a noppaliku'
+  - 'Li gën mooy nga noppaliku'
   answer: 3
   explanation: '*Hobe duzu + -tzea* mooy "li gën mooy nga…" — kàddu bu am solo ngir jox digal.'
 - id: ex-a2-eg5-fb1

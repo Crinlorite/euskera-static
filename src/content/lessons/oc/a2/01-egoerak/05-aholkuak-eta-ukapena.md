@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" ei…'
   options:
-  - T'as repausat
-  - Vau a repausar-me
-  - Non te repauses
-  - Ei melhor que te repauses
+  - 'T''as repausat melhor'
+  - 'Vòi repausar-me melhor'
+  - 'Ei melhor que non te repauses'
+  - 'Ei melhor que te repauses'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "ei melhor que (tu)…" — formula clau entà dar conselhs.'
 - id: ex-a2-eg5-fb1

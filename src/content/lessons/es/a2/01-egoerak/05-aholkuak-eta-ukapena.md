@@ -18,7 +18,7 @@ exercises:
   - id: ex-a2-eg5-mc2
     type: multiple-choice
     prompt: '"Hobe duzu deskantsatzea" significa…'
-    options: ['Has descansado', 'Voy a descansar', 'No descanses', 'Es mejor que descanses']
+    options: ["Has descansado mejor", "Quiero descansar mejor", "Es mejor que no descanses", "Es mejor que descanses"]
     answer: 3
     explanation: '*Hobe duzu + -tzea* = "es mejor que (tú)…" — fórmula clave para dar consejos.'
   - id: ex-a2-eg5-fb1

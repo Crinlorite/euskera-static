@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" vol dir…'
   options:
-  - He esmorzat avui
-  - Esmorzo cada dia
-  - Esmorzaré
-  - Estic esmorzant
+  - 'He esmorzat avui'
+  - 'Esmorzo cada dia'
+  - 'Esmorzaré demà'
+  - 'Estic esmorzant ara'
   answer: 1
   explanation: '"Egunero" = tots els dies; "gosaltzen dut" = esmorzo (habitualment).'
 - id: ex-04-ee-fb1

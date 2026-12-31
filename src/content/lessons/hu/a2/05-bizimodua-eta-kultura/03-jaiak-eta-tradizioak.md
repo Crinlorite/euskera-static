@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: A "Lehen baserrian bizi ginen, orain hirian bizi gara" jelentése…
   options:
-  - Régen tanyán éltünk, most a városban élünk
-  - A tanyán és a városban élünk
-  - A tanyáról a városba fogunk költözni
-  - Régen város volt, most tanya
+  - 'Régen tanyán éltünk, most a városban élünk'
+  - 'Régen a városban éltünk, most tanyán élünk'
+  - 'Tanyán élünk, de a városban dolgozunk'
+  - 'Régen tanyára jártunk, most a városba járunk'
   answer: 0
   explanation: A *Lehen... orain...* a "régen... most..." időbeli összehasonlítás formulája, amely nagyon jellemző a kulturális változásokról szóló beszédben.
 - id: ex-a2-bz3-mc3

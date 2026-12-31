@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: What is the past tense form of "izan" for "ni" (I)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* is the past tense of *izan* for "I": "I was".'
 - id: ex-a2-ir1-mc2

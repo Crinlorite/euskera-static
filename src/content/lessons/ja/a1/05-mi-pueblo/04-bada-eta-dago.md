@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "「dago」と「badago」の主な違い："
   options:
-    - "dago = 〜にある、〜がある; badago = 「はい、あります」"
-    - "違いはありません"
-    - "dago は現在形、badago は過去形です"
-    - "badago は複数形のみです"
+  - 'dago は中立、badago は肯定'
+  - 'dago は肯定、badago は否定'
+  - 'dago は現在、badago は過去'
+  - 'dago は単数、badago は複数'
   answer: 0
   explanation: "「Dago」は中立的な形で、「〜にあります」も「〜があります」も表します（Hemen taberna bat dago）。「Ba-」は動詞にくっつく「はい」です。そのため、はい／いいえの疑問（Ba al dago?）や肯定の返事（Bai, badago）に現れ、何かがあるかどうかを言うときによく使われます。"
 - id: ex-bd-fc

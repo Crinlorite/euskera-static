@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" bedeutet …'
   options:
-  - Ich arbeitete in Bilbao (Gewohnheit)
-  - Ich habe in Bilbao gearbeitet
-  - Ich werde in Bilbao arbeiten
-  - Ich habe einen Tag in Bilbao gearbeitet
+  - 'Früher arbeitete ich in Bilbao'
+  - 'Heute habe ich in Bilbao gearbeitet'
+  - 'Bald werde ich in Bilbao arbeiten'
+  - 'Einen Tag lang arbeitete ich in Bilbao'
   answer: 0
   explanation: '*Egiten nuen* ist Imperfekt: eine Gewohnheit oder wiederholte Handlung in der Vergangenheit.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Was ist der Unterschied zwischen "irakurri nuen" und "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = ich las (abgeschlossene Handlung); "irakurtzen nuen" = ich las (gewohnheitsmäßig)'
-  - Es gibt keinen Unterschied
-  - '"Irakurri nuen" = ich las (gewohnheitsmäßig); "irakurtzen nuen" = ich habe gelesen'
-  - '"Irakurri nuen" ist Präsens, "irakurtzen nuen" ist Vergangenheit'
+  - '"Irakurri nuen" = ich las einmal; "irakurtzen nuen" = ich las regelmäßig'
+  - '"Irakurri nuen" = ich las regelmäßig; "irakurtzen nuen" = ich las einmal'
+  - '"Irakurri nuen" = ich las regelmäßig; "irakurtzen nuen" = ich habe gelesen'
+  - '"Irakurri nuen" = ich lese gerade; "irakurtzen nuen" = ich las einmal'
   answer: 0
   explanation: 'Das ist der entscheidende Gegensatz in A2: Partizip = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
 - id: ex-a2-ir4-fb1

@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Ónde se coloca "ohi" nuna frase afirmativa?
   options:
-  - A la fin de la frase
-  - Primero del verbu principal
-  - Ente'l participiu y l'auxiliar
-  - Al principiu de la frase
+  - 'A la fin, detrás del auxiliar'
+  - 'Detrás del participiu y ensin auxiliar'
+  - 'Ente''l participiu y l''auxiliar'
+  - 'Al principiu, delantre del suxetu'
   answer: 2
   explanation: 'Participiu + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Nin delantre nin a la fin.'
 - id: ex-a2-et5-mc3

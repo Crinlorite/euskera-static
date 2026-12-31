@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" vol dir…'
   options:
-  - Treballava a Bilbao (hàbit)
-  - He treballat a Bilbao
-  - Treballaré a Bilbao
-  - Vaig treballar a Bilbao un dia
+  - 'Treballava a Bilbao abans'
+  - 'He treballat a Bilbao avui'
+  - 'Treballaré a Bilbao demà'
+  - 'Vaig treballar a Bilbao un dia'
   answer: 0
   explanation: '*Egiten nuen* és imperfet: hàbit o acció repetida en el passat.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Quina és la diferència entre "irakurri nuen" i "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = vaig llegir (fet tancat); "irakurtzen nuen" = llegia (hàbit)'
-  - No hi ha diferència
+  - '"Irakurri nuen" = vaig llegir; "irakurtzen nuen" = llegia'
+  - '"Irakurri nuen" = llegia; "irakurtzen nuen" = vaig llegir'
   - '"Irakurri nuen" = llegia; "irakurtzen nuen" = he llegit'
-  - '"Irakurri nuen" és present, "irakurtzen nuen" és passat'
+  - '"Irakurri nuen" = llegeixo; "irakurtzen nuen" = vaig llegir'
   answer: 0
   explanation: 'És l''oposició clau de l''A2: partizipioa = fet puntual; -tzen + auxiliar passat = hàbit o acció en curs.'
 - id: ex-a2-ir4-fb1

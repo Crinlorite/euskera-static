@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "كيفاش تطلب طابلة لجوج؟"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"طابلة لجوج ديال الناس\". *-entzat* معناها \"ل\"؛ وملي كيكون عدد قبل الاسم، الاسم كيجي بلا أداة (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" معناها…'
   options:
-  - بغيت نخلص
-  - بغيت ندير حجز
-  - واش كاين بلاصة؟
-  - أنا جيعان
+  - 'بغيت نخلص الحساب'
+  - 'بغيت ندير حجز'
+  - 'بغيت نلغي حجز'
+  - 'بغيت نبدل الطبلة'
   answer: 1
   explanation: '*Erreserba egin* — "دير حجز". *Nahi dut* — "بغيت".'
 - id: ex-jat1-fb1

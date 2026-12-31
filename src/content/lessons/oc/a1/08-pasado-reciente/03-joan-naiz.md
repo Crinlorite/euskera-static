@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Per qué "joan" emplegue er auxiliar naiz e non pas dut?
   options:
-  - Perque comence damb J
-  - Perque ei un vèrb intransitiu (non a objècte)
-  - Perque ei un vèrb irregular
-  - Perque ei un vèrb dera prumèra conjugacion
+  - 'Perque eth sòn participi acabe en -n'
+  - 'Perque ei un vèrb intransitiu'
+  - 'Perque ei un vèrb irregular'
+  - 'Perque ei un vèrb dera prumèra conjugacion'
   answer: 1
   explanation: Es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es que an objècte an ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

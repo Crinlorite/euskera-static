@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" este la…'
   options:
-  - Viitor
-  - Prezent obișnuit
-  - Trecut (povestind o călătorie)
-  - Imperativ
+  - 'Viitor'
+  - 'Prezent obișnuit'
+  - 'Trecut punctual'
+  - 'Imperativ'
   answer: 2
   explanation: '*Joan ginen* (am fost) + *ikusi genuen* (am văzut): trecut punctual — timpul pentru a povesti călătorii. *Iaz* = anul trecut.'
 - id: ex-a2-bi5-mc2

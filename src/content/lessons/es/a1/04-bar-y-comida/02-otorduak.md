@@ -12,7 +12,7 @@ exercises:
   - id: ex-otr-mc1
     type: multiple-choice
     prompt: '"Bazkaria" significa…'
-    options: [el desayuno, la comida del mediodía, la merienda, la cena]
+    options: ["el desayuno de la mañana", "la comida del mediodía", "la merienda de la tarde", "la cena de la noche"]
     answer: 1
     explanation: '*bazkaria* es la comida principal del mediodía.'
   - id: ex-otr-mc2

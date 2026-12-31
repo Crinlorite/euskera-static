@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: お会計を頼むには何と言いますか？
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* が、お会計を頼むときの一般的な言い方です。'
 - id: ex-kont-mc2

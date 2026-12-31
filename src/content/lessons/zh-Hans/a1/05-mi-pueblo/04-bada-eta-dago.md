@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "\"dago\" 和 \"badago\" 的关键区别是："
   options:
-    - "dago = 在，或有；badago = “是的，有”、“是的，在”"
-    - "没有区别"
-    - "dago 是现在时，badago 是过去时"
-    - "badago 只用于复数"
+  - 'dago 是中性形式，badago 是肯定形式'
+  - 'dago 是肯定形式，badago 是否定形式'
+  - 'dago 是现在形式，badago 是过去形式'
+  - 'dago 是单数形式，badago 是复数形式'
   answer: 0
   explanation: "\"Dago\" 是中性形式，意为“在”或“有”（Hemen taberna bat dago）。“Ba-” 是贴在动词上的一个“是”；因此它出现在是非问句（Ba al dago?）和肯定回答（Bai, badago）中，在说某物是否存在时非常常见。"
 - id: ex-bd-fc

@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Come chiedi un tavolo per due?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"un tavolo per due persone\". *-entzat* significa \"per\"; con un numero davanti il nome va senza articolo (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" significa…'
   options:
-  - Voglio pagare
-  - Voglio fare una prenotazione
-  - C'è posto?
-  - Ho fame
+  - 'Voglio pagare il conto'
+  - 'Voglio fare una prenotazione'
+  - 'Voglio annullare una prenotazione'
+  - 'Voglio cambiare tavolo'
   answer: 1
   explanation: '*Erreserba egin* — "fare una prenotazione". *Nahi dut* — "voglio".'
 - id: ex-jat1-fb1

@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — أول يوم في الأسبوع (حرفياً "أول-يوم-في-الأسبوع").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: ما هو اليوم الذي يعنيه "asteburua"؟
+  prompt: 'ما معنى "asteburua"؟'
   options:
-  - الاثنين
-  - الثلاثاء
-  - عطلة نهاية الأسبوع (السبت-الأحد)
-  - الأربعاء
+  - 'بداية الأسبوع'
+  - 'يوم من أيام العمل'
+  - 'نهاية الأسبوع'
+  - 'الأسبوع القادم'
   answer: 2
   explanation: '*Asteburua* — عطلة نهاية الأسبوع، حرفياً "نهاية الأسبوع".'
 - id: ex-eg-fb1

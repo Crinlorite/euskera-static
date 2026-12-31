@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: 'A rendelőben az orvos azt kérdezi: "Zer duzu?". Mire kérdez rá?'
   options:
-  - Mi a panasza? (mi a baj?)
-  - Ki maga?
-  - Honnan jön?
-  - Mikor történt?
+  - 'Mi a panasza?'
+  - 'Hol érez fájdalmat?'
+  - 'Hogy hívják?'
+  - 'Hány éves?'
   answer: 0
   explanation: A *Zer duzu?* az orvos klasszikus nyitókérdése — szó szerint "mid van?".
 - id: ex-a2-eg1-fb1

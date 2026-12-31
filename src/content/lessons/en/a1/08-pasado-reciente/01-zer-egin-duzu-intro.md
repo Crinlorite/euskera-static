@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compare: "egunero gosaltzen dut" vs "gaur gosaldu dut". What''s the difference?'
   options:
-  - The first is present, the second is future
-  - The first is habitual (I have breakfast every day), the second is recent past (I have had breakfast today)
-  - The second one is not correct
-  - They both mean the same thing
+  - 'The first is habitual, the second is near future'
+  - 'The first is habitual, the second is recent past'
+  - 'The first is recent past, the second is habitual'
+  - 'They both mean the same and are interchangeable'
   answer: 1
   explanation: 'This is the key: the participle + auxiliary WITHOUT -tzen is the recent past. With -tzen it''s habitual.'
 - id: ex-01-zedi-fb1

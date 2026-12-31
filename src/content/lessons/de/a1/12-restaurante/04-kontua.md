@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Wie fragst du nach der Rechnung?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* ist die universelle Formel, um nach der Rechnung zu fragen.'
 - id: ex-kont-mc2

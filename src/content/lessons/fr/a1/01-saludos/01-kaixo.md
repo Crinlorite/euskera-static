@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: « Aspaldiko » signifie…
   options:
-  - À demain !
-  - Ça fait longtemps !
-  - Bon après-midi
-  - De rien
+  - 'À demain !'
+  - 'Ça fait longtemps !'
+  - 'Bon après-midi à tous !'
+  - 'De rien !'
   answer: 1
   explanation: « Aspaldiko » s'utilise quand on revoit quelqu'un après une longue absence.
 - id: ex-01-kaixo-fc

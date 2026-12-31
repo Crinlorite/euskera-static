@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"먼저, 샐러드를 먹을게요"는 바스크어로...'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (먼저) + *entsalada hartuko dut* (샐러드를 먹을게요). 일반적인 주문 방식입니다.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"저는 생선이요\"는 바스크어로..."
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — '저에게는' (대상을 나타냄). 일행과 함께 주문할 때 자연스러운 표현입니다."
 - id: ex-esk-fb1

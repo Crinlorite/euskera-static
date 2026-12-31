@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: W gabinecie lekarskim lekarz mówi ci "Zer duzu?". O co cię pyta?
   options:
-  - Co masz? (co ci dolega?)
-  - Kim jesteś?
-  - Skąd pochodzisz?
-  - Kiedy to było?
+  - 'Co ci dolega?'
+  - 'Gdzie cię boli?'
+  - 'Jak masz na imię?'
+  - 'Ile masz lat?'
   answer: 0
   explanation: '*Zer duzu?* to klasyczne pytanie lekarza na rozpoczęcie wizyty — dosłownie „co masz”.'
 - id: ex-a2-eg1-fb1

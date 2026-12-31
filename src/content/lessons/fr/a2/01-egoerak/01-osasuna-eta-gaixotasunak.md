@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: Chez le médecin, le docteur te dit "Zer duzu?". Que te demande-t-il ?
   options:
-  - Qu'as-tu ? (qu'est-ce qui t'arrive ?)
-  - Qui es-tu ?
-  - D'où viens-tu ?
-  - Quand était-ce ?
+  - 'Qu''est-ce que tu as ?'
+  - 'Où as-tu mal ?'
+  - 'Comment t''appelles-tu ?'
+  - 'Quel âge as-tu ?'
   answer: 0
   explanation: '*Zer duzu?* est la question classique du médecin pour commencer la consultation — littéralement "qu''as-tu".'
 - id: ex-a2-eg1-fb1

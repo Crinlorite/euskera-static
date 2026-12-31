@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '긍정문에서 "ohi"는 어디에 위치하나요?'
   options:
-  - 문장 끝에
-  - 본동사 앞에
-  - 분사와 조동사 사이에
-  - 문장 처음에
+  - '문장 끝, 조동사 뒤에'
+  - '분사 뒤에 조동사 없이'
+  - '분사와 조동사 사이에'
+  - '문장 처음, 주어 앞에'
   answer: 2
   explanation: '분사 + **ohi** + 조동사: bazkaldu **ohi** dugu, etorri **ohi** da. 맨 앞이나 맨 뒤가 아닙니다.'
 - id: ex-a2-et5-mc3

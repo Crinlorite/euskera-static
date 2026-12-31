@@ -12,13 +12,13 @@ exercises:
   - id: ex-laf-mc1
     type: multiple-choice
     prompt: '¿Cómo le propones a un amigo "¿quieres venir a cenar?"'
-    options: ['Etorri nahi duzu afaltzera?', 'Afari bat duzu?', 'Afaria zara?', 'Afaltzen ari naiz']
+    options: ["Etorri nahi duzu afaltzera?", "Etorri zara bazkaltzera?", "Afaria prestatu nahi duzu?", "Etorri zara afaltzera?"]
     answer: 0
     explanation: '*Etorri nahi duzu...?* — "¿quieres venir...?". *Afaltzera* = "a cenar" (caso NORA con verbo).'
   - id: ex-laf-mc2
     type: multiple-choice
     prompt: '"De acuerdo, ¿a qué hora quedamos?" se dice…'
-    options: ['Ados, zer ordutan geratuko gara?', 'Ados, zer ordutan da?', 'Ezin naiz etorri', 'Eta zu, nor zara?']
+    options: ["Ados, zer ordutan geratuko gara?", "Ados, zer ordutan da afaria?", "Ados, zein egunetan geratuko gara?", "Ados, non izango da afaria?"]
     answer: 0
     explanation: '*Ados* — de acuerdo. *Geratuko gara* — "quedaremos" (futuro de *geratu*).'
   - id: ex-laf-fb1

@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: 전기문의 자연스러운 순서는 무엇일까요?
   options:
-  - Hil zen → jaio zen → ezkondu zen
-  - Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen
-  - Lanean hasi zen → jaio zen → eskolara joan zen
-  - Erretiroa hartu zuen → jaio zen
+  - 'Hil zen → jaio zen → ikasketak egin zituen → ezkondu zen'
+  - 'Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen'
+  - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
+  - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
   explanation: 태어나다 → 성장하다 → 공부하다 → 일하기 시작하다. 다른 선택지들은 태어나기도 전에 부활하거나 일을 하네요 😄.
 - id: ex-a2-ko1-fb1

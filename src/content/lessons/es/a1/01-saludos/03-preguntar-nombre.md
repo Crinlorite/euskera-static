@@ -12,7 +12,7 @@ exercises:
   - id: ex-03-pn-mc1
     type: multiple-choice
     prompt: ¿Cómo preguntas "¿Cómo te llamas?" en euskera?
-    options: ["Zein da zure izena?", "Nongoa zara?", "Zer moduz?", "Egun on?"]
+    options: ["Zein da zure izena?", "Nongoa zara zu?", "Zer moduz zaude?", "Zenbat urte dituzu?"]
     answer: 0
     explanation: '"Zein" significa "cuál"; "izena" significa "el nombre"; literalmente "¿Cuál es tu nombre?".'
   - id: ex-03-pn-fb1

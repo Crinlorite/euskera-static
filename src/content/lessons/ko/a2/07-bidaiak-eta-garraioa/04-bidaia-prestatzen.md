@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: '휴가를 위한 계획을 순서에 맞게 선택하세요:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: 이미 알고 있는 순서 연결어(*lehenengo, gero, azkenik*) + 미래 시제 = 완벽한 계획. 다른 보기들은 불가능한 시제를 섞어 놓았습니다(atzo/bihar를 잘못된 시제와 함께 사용).
 - id: ex-a2-bi4-fb1

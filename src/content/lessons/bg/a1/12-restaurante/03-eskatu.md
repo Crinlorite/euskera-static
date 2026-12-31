@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"За първо ще взема салата" се казва…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (за начало) + *entsalada hartuko dut* (ще взема салата). Типична структура.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"За мен — рибата\" се казва…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"за мен\" (предназначение). Това е естествената формула при поръчка на обща маса."
 - id: ex-esk-fb1

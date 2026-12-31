@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Hogyan kérdezel rá egy termék árára?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: A "Zenbat balio du?" szó szerint "mennyit ér?". A közvetlenebb "Zenbat da?" is használatos.
 - id: ex-prec-mc2

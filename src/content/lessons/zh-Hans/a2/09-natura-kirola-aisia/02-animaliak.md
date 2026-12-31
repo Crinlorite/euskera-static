@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: 以下哪种是野生动物？
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = 野猪（basa + urde，“森林里的猪”）。牛、绵羊和鸡是农舍里的动物。'
+  explanation: '*Basurdea* = 野猪（basa + urde，“森林里的猪”）。牛、绵羊和狗是人饲养的动物。'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" 的意思是……'

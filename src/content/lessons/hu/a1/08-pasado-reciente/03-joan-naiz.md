@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Miért használja a "joan" a naiz segédigét, és nem a dut-ot?
   options:
-  - Mert J-vel kezdődik
-  - Mert tárgyatlan ige (nincs tárgya)
-  - Mert rendhagyó ige
-  - Mert az első ragozáshoz tartozik
+  - 'Mert a particípiuma n-re végződik'
+  - 'Mert tárgyatlan ige'
+  - 'Mert rendhagyó ige'
+  - 'Mert az első ragozáshoz tartozik'
   answer: 1
   explanation: A tárgy nélküli igék (menni, jönni, felébredni...) az izan igével állnak (naiz/zara/da). A tárgyasak az ukan igével (dut/duzu/du).
 - id: ex-03-jn-mc3

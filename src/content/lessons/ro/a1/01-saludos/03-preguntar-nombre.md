@@ -12,7 +12,7 @@ exercises:
   - id: ex-03-pn-mc1
     type: multiple-choice
     prompt: Cum întrebi „Cum te cheamă?” în bască?
-    options: ["Zein da zure izena?", "Nongoa zara?", "Zer moduz?", "Egun on?"]
+    options: ["Zein da zure izena?", "Nongoa zara zu?", "Zer moduz zaude?", "Zenbat urte dituzu?"]
     answer: 0
     explanation: '„Zein” înseamnă „care”; „izena” înseamnă „numele”; literal „Care este numele tău?”.'
   - id: ex-03-pn-fb1

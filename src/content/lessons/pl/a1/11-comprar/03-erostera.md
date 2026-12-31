@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Co powiesz, prosząc o coś uprzejmie w sklepie?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Czy poda mi Pan/Pani..., proszę?". Uprzejma i często używana konstrukcja.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" oznacza…'
   options:
-  - Wezmę to (kupuję)
-  - Nie chcę tego
-  - Masz to?
-  - To jest drogie
+  - 'Wezmę to'
+  - 'Nie chcę tego'
+  - 'Masz to?'
+  - 'To jest drogie'
   answer: 0
   explanation: '*Hartuko dut* — czas przyszły od *hartu* (brać/wziąć). Używane do potwierdzenia zakupu.'
 - id: ex-erostera-fb1

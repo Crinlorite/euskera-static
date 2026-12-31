@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" signifique…'
   options:
-  - Abans viuíem ena bòrda, ara viuim ena ciutat
-  - Viuim ena bòrda e ena ciutat
-  - Anaram dera bòrda ara ciutat
-  - Abans ère ciutat, ara ei bòrda
+  - 'Abans viuíem ena bòrda, ara viuem ena ciutat'
+  - 'Abans viuíem ena ciutat, ara viuem ena bòrda'
+  - 'Viuem ena bòrda, mès trabalham ena ciutat'
+  - 'Abans anàuem tara bòrda, ara anam tara ciutat'
   answer: 0
   explanation: '*Lehen... orain...* ei era formula de comparason temporau "abans... ara..." fòrça tipica entà parlar de cambis culturaus.'
 - id: ex-a2-bz3-mc3

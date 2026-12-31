@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" معناها…'
   options:
-  - شحال فالساعة؟
-  - فوقاش كتفيق؟
-  - فوقاش كتنعس؟
-  - شنو كتفطر؟
+  - 'شحال فالساعة دابا؟'
+  - 'فوقاش كتفيق؟'
+  - 'فوقاش كتنعس؟'
+  - 'فوقاش كتفطر؟'
   answer: 1
   explanation: '"Zer ordutan…?" = "فوقاش…؟". اللاحقة "-tan" كتعني "مع (الساعة)".'
 - id: ex-05-ne-mc2

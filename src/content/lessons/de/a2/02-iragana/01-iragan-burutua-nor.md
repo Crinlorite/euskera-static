@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Wie lautet die Vergangenheitsform von "izan" für "ni" (ich)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* ist die Vergangenheit von *izan* für „ich“: „ich war“.'
 - id: ex-a2-ir1-mc2

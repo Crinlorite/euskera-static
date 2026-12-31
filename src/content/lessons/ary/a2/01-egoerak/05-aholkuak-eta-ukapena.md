@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" هي…'
   options:
-  - رتاحيتي
-  - غادي نرتاح
-  - ما ترتاحش
-  - حسن ليك ترتاح
+  - 'رتاحيتي مزيان'
+  - 'بغيت نرتاح مزيان'
+  - 'حسن ليك ما ترتاحش'
+  - 'حسن ليك ترتاح'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "حسن ليك…" — صيغة مهمة باش تعطي النصائح.'
 - id: ex-a2-eg5-fb1

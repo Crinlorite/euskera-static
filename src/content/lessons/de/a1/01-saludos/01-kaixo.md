@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" bedeutet…'
   options:
-  - Bis morgen!
-  - Lange nicht gesehen!
-  - Guten Nachmittag
-  - Gern geschehen
+  - 'Wir sehen uns morgen!'
+  - 'Lange nicht gesehen!'
+  - 'Guten Nachmittag!'
+  - 'Gern geschehen!'
   answer: 1
   explanation: '"Aspaldiko" wird verwendet, wenn man jemanden nach langer Zeit wiedersieht.'
 - id: ex-01-kaixo-fc

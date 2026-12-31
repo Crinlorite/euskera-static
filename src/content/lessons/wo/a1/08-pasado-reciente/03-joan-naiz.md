@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Lutax "joan" di jëfandikoo jëf ju taxaw naiz, du dut?
   options:
-  - Ndax J lay tàmbali
-  - Ndax jëf bu amul obje la
-  - Ndax jëf bu toppul yoon la
-  - Ndax ci konjugesooŋ bu njëkk la
+  - 'Ndax partisipam dafay jeex ci -n'
+  - 'Ndax jëf bu amul obje la'
+  - 'Ndax jëf bu toppul yoon la'
+  - 'Ndax ci konjugesooŋ bu njëkk la'
   answer: 1
   explanation: Jëf yi amul obje (dem, ñëw, yewwu...) ànd nañu ak izan (naiz/zara/da). Yi am obje ànd nañu ak ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

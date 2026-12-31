@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Fan lañu teg "ohi" ci kàddu gu nangu?
   options:
-  - Ci muju kàddu gi
-  - Ci kanam jëf ju mag ji
-  - Ci diggante partisip bi ak jëf ju taxaw ji
-  - Ci njëlbéen kàddu gi
+  - 'Ci muj, ci ginnaaw jëf ju taxaw ji'
+  - 'Ci ginnaaw partisip bi te amul jëf ju taxaw'
+  - 'Ci diggante partisip bi ak jëf ju taxaw ji'
+  - 'Ci njëlbéen, ci kanam sije bi'
   answer: 2
   explanation: 'Partisip + **ohi** + jëf ju taxaw: bazkaldu **ohi** dugu, etorri **ohi** da. Du ci kanam, du ci muj.'
 - id: ex-a2-et5-mc3

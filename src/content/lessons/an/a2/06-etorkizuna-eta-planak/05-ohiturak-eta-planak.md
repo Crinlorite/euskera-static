@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: An se coloca "ohi" en una frase afirmativa?
   options:
-  - A la fin d'a frase
-  - Antes d'o verbo principal
-  - Entre o participio y o auxiliar
-  - A o principio d'a frase
+  - 'A la fin, dezaga d''o auxiliar'
+  - 'Dezaga d''o participio y sin auxiliar'
+  - 'Entre o participio y o auxiliar'
+  - 'A o principio, devant d''o subchecto'
   answer: 2
   explanation: 'Participio + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ni devant ni a la fin.'
 - id: ex-a2-et5-mc3

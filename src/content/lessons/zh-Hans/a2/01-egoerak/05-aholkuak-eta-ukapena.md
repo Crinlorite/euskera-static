@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" 是……'
   options:
-  - 你休息过了
-  - 我要休息了
-  - 不要休息
-  - 你最好休息一下
+  - '你休息得更好了'
+  - '我想休息得更好'
+  - '你最好不要休息'
+  - '你最好休息一下'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = “你最好……” —— 这是提出建议的关键句式。'
 - id: ex-a2-eg5-fb1

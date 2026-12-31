@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Cómo entrugues pol preciu d'un productu?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" ye lliteral "¿cuánto val?". Tamién s''usa "Zenbat da?" más coloquial.'
 - id: ex-prec-mc2

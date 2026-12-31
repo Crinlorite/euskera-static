@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Искаш билет за отиване и връщане. Поискваш…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = отиване и връщане (буквално "отивам-идвам"). *Joaneko txartela* би бил билет само за отиване.'
 - id: ex-a2-bi2-mc2

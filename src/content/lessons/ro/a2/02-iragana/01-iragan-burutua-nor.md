@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Care este forma de trecut a lui "izan" pentru "ni" (eu)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* este trecutul lui *izan* pentru „eu”: „eu eram / eu am fost”.'
 - id: ex-a2-ir1-mc2

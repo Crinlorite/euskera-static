@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Warum verwendet „joan“ das Hilfsverb naiz und nicht dut?
   options:
-  - Weil es mit J beginnt
-  - Weil es ein intransitives Verb ist (es hat kein Objekt)
-  - Weil es ein unregelmäßiges Verb ist
-  - Weil es ein Verb der ersten Konjugation ist
+  - 'Weil sein Partizip auf -n endet'
+  - 'Weil es ein intransitives Verb ist'
+  - 'Weil es ein unregelmäßiges Verb ist'
+  - 'Weil es ein Verb der ersten Konjugation ist'
   answer: 1
   explanation: Verben ohne Objekt (gehen, kommen, aufwachen ...) verwenden izan (naiz/zara/da). Diejenigen mit Objekt verwenden ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

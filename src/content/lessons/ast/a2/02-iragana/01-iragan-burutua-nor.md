@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Cuál ye la forma de "izan" en pasáu pa "ni" (yo)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* ye''l pasáu de *izan* pa "yo": "yo yera / yo taba".'
 - id: ex-a2-ir1-mc2

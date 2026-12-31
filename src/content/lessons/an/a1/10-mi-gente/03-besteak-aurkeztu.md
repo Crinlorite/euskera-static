@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" significa...'
   options:
-  - Soi a suya companyera
-  - Yes o mío companyer
-  - Él/ella ye o mío/a companyer/a de treballo
-  - Tenemos un companyer
+  - 'Yo soi o suyo/a companyer/a d''instituto'
+  - 'Tu yes o mío/a companyer/a de treballo'
+  - 'Él/ella ye o mío/a companyer/a de treballo'
+  - 'Él/ella ye o mío/a companyer/a d''instituto'
   answer: 2
   explanation: '"Bera" = él/ella, "lankidea" = companyer/a de treballo, "da" = ye.'
 - id: ex-10-03-mp

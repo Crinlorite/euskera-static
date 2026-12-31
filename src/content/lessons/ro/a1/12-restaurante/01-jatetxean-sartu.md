@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Cum ceri o masă pentru două persoane?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"o masă pentru două persoane\". *-entzat* înseamnă „pentru”; cu un număr în față, substantivul stă fără articol (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" înseamnă…'
   options:
-  - Vreau să plătesc
-  - Vreau să fac o rezervare
-  - Este loc?
-  - Mi-e foame
+  - 'Vreau să plătesc nota'
+  - 'Vreau să fac o rezervare'
+  - 'Vreau să anulez o rezervare'
+  - 'Vreau să schimb masa'
   answer: 1
   explanation: '*Erreserba egin* — "a face o rezervare". *Nahi dut* — "vreau".'
 - id: ex-jat1-fb1

@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" significa…'
   options:
-  - Che ore sono?
-  - A che ora ti svegli?
-  - Quando vai a letto?
-  - Cosa mangi a colazione?
+  - 'Che ore sono adesso?'
+  - 'A che ora ti svegli?'
+  - 'A che ora vai a letto?'
+  - 'A che ora fai colazione?'
   answer: 1
   explanation: '"Zer ordutan…?" = "a che ora…?". Il suffisso "-tan" ha la funzione di "alle (ore)".'
 - id: ex-05-ne-mc2

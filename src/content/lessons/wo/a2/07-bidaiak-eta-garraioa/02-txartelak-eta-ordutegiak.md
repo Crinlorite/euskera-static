@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Bëgg nga tike bu dem ak dellu. Laaj nga…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = dem ak dellu (baat ak baat «dem-ñëw»). *Joaneko txartela* dem rekk la.'
 - id: ex-a2-bi2-mc2

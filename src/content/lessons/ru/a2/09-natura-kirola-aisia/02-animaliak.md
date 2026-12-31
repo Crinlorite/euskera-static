@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Какое из этих животных ДИКОЕ?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = кабан (basa + urde, «лесная свинья»). Корова, овца и курица — с хутора.'
+  explanation: '*Basurdea* = кабан (basa + urde, «лесная свинья»). Корова, овца и собака — домашние животные.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: «Txakurra kalera atera behar dut» означает…

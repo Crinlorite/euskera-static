@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Pour parler de la scène d'arrière-plan (comment était la journée, où ils/elles étaient) dans une histoire, quel temps du passé j'utilise ?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Présent"
-    - "Passé récent (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Présent habituel (joaten naiz)'
+  - 'Passé récent, celui d''aujourd''hui (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "La scène, la description et les habitudes se mettent à l'imparfait. Les actions ponctuelles qui font avancer l'histoire se mettent au *burutua*."
 - id: ex-a2-ir5-fb1

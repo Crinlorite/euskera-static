@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Come proponi a un amico "vuoi venire a cena?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "vuoi venire...?". *Afaltzera* = "a cena" (caso NORA con verbo).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"D''accordo, a che ora ci vediamo?" si dice…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — d''accordo. *Geratuko gara* — "ci vedremo" (futuro di *geratu*).'
 - id: ex-laf-fb1

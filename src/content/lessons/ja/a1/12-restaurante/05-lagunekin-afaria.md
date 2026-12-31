@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: 友達に「夕食に来ない？」と誘うにはどう言いますか？
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — 「来たいですか…？」。*Afaltzera* = 「夕食に」（動詞に伴う方向格）。'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: 「わかった、何時に会う？」は…と言います。
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — わかった。*Geratuko gara* — 「会いましょう／会います」（*geratu* の未来形）。'
 - id: ex-laf-fb1

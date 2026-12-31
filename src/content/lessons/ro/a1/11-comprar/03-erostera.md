@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Ce spui când ceri ceva politicos într-un magazin?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Îmi pui..., te rog?". Structură politicoasă și frecventă.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" înseamnă…'
   options:
-  - Îl voi lua (îl cumpăr)
-  - Nu îl vreau
-  - Îl ai?
-  - Este scump
+  - 'Îl voi lua'
+  - 'Nu îl vreau'
+  - 'Îl ai?'
+  - 'Este scump'
   answer: 0
   explanation: '*Hartuko dut* — viitorul lui *hartu* (a lua). Se folosește pentru a confirma cumpărătura.'
 - id: ex-erostera-fb1

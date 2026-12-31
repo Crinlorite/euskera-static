@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" signifique...'
   options:
-  - Sò eth sòn companh / era sua companha
-  - Ès eth mèn companh
-  - Eth/era ei eth mèn companh / era mia companha de trabalh
-  - Auem un companh
+  - 'Jo sò eth sòn companh / era sua companha d''euskaltegi'
+  - 'Tu ès eth mèn companh / era mia companha de trabalh'
+  - 'Eth/era ei eth mèn companh / era mia companha de trabalh'
+  - 'Eth/era ei eth mèn companh / era mia companha d''euskaltegi'
   answer: 2
   explanation: '"Bera" = eth/era, "lankidea" = companh/a de trabalh, "da" = ei.'
 - id: ex-10-03-mp

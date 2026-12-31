@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Welches von diesen ist ein WILDTIER?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = das Wildschwein (basa + urde, „Schwein des Waldes“). Kuh, Schaf und Huhn gehören zum Bauernhof.'
+  explanation: '*Basurdea* = das Wildschwein (basa + urde, „Schwein des Waldes“). Kuh, Schaf und Hund sind Haus- und Nutztiere.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" bedeutet …'

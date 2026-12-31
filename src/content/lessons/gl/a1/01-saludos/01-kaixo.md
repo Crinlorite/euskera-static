@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" significa…'
   options:
-  - Ata mañá!
-  - Canto tempo sen verte!
-  - Boas tardes
-  - De nada
+  - 'Ata mañá!'
+  - 'Canto tempo!'
+  - 'Boas tardes!'
+  - 'De nada!'
   answer: 1
   explanation: '"Aspaldiko" úsase ao reencontrarte con alguén logo de tempo sen velo.'
 - id: ex-01-kaixo-fc

@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: 이 중 야생 동물은 무엇일까요?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = 멧돼지 (basa + urde, "숲의 돼지"). 소, 양, 닭은 농가 동물입니다.'
+  explanation: '*Basurdea* = 멧돼지 (basa + urde, "숲의 돼지"). 소, 양, 개는 사람이 기르는 동물입니다.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut"는 무슨 뜻일까요?'

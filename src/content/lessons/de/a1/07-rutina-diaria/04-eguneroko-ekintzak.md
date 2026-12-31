@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" bedeutet…'
   options:
-  - Ich habe heute gefrühstückt
-  - Ich frühstücke jeden Tag
-  - Ich werde frühstücken
-  - Ich frühstücke gerade
+  - 'Ich habe heute gefrühstückt'
+  - 'Ich frühstücke jeden Tag'
+  - 'Ich werde morgen frühstücken'
+  - 'Ich frühstücke gerade'
   answer: 1
   explanation: '"Egunero" = jeden Tag; "gosaltzen dut" = ich frühstücke (gewohnheitsmäßig).'
 - id: ex-04-ee-fb1

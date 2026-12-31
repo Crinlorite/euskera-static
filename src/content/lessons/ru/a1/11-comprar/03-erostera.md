@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Что вы скажете, чтобы вежливо попросить что-то в магазине?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Дадите мне..., пожалуйста?". Вежливая и распространённая структура.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" означает…'
   options:
-  - Я возьму это (я это покупаю)
-  - Я этого не хочу
-  - У вас это есть?
-  - Это дорого
+  - 'Я это возьму'
+  - 'Я этого не хочу'
+  - 'У вас это есть?'
+  - 'Это дорого'
   answer: 0
   explanation: '*Hartuko dut* — будущее время от *hartu* (брать/взять). Используется для подтверждения покупки.'
 - id: ex-erostera-fb1

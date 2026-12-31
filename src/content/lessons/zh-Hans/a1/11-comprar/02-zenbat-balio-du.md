@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: 你如何询问一个商品的价格？
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: “Zenbat balio du?” 的字面意思是“它值多少钱？”。也可以用更口语化的 “Zenbat da?”。
 - id: ex-prec-mc2

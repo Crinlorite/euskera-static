@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" هي في صيغة...'
   options:
-  - المستقبل
-  - المضارع الاعتيادي
-  - الماضي (لسرد أحداث رحلة)
-  - الأمر
+  - 'المستقبل'
+  - 'المضارع الاعتيادي'
+  - 'الماضي البسيط'
+  - 'الأمر'
   answer: 2
   explanation: '*Joan ginen* (ذهبنا) + *ikusi genuen* (رأينا): الماضي البسيط — الزمن المستخدم لسرد أحداث الرحلات. *Iaz* = العام الماضي.'
 - id: ex-a2-bi5-mc2

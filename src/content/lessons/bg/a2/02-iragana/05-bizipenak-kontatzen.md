@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "За да говориш за сцената на фона (какъв беше денят, къде бяха) в една история, кое минало време използваш?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Сегашно време"
-    - "Близко минало (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Обичайно сегашно време (joaten naiz)'
+  - 'Близко минало време (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Сцената, описанието и навиците са в минало несвършено. Еднократните действия, които движат историята напред, са в burutua."
 - id: ex-a2-ir5-fb1

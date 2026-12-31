@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"فالأول، غادي ناخد شلادة" كاتقال…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (باش نبداو) + *entsalada hartuko dut* (غادي ناخد شلادة). تركيبة معروفة.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"بالنسبة ليا، الحوت\" كاتقال…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"ليا / بالنسبة ليا\" (اللي موجه ليه الشي). هادي هي الطريقة الطبيعية ملي كاتطلبو فطبلة وحدة."
 - id: ex-esk-fb1

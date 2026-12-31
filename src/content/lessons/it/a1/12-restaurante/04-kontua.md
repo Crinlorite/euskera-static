@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Come chiedi il conto?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* è la formula universale per chiedere il conto.'
 - id: ex-kont-mc2

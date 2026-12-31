@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Quina ei era diferéncia?'
   options:
-  - Era prumèra ei present; era dusau, futur
-  - Era prumèra ei abituau (esdejoi cada dia); era dusau, passat recent (è esdejoat aué)
-  - Era dusau non ei corrècta
-  - Es dues vòlen díder eth madeish
+  - 'Era prumèra ei abituau; era dusau, futur pròplèu'
+  - 'Era prumèra ei abituau; era dusau, passat recent'
+  - 'Era prumèra ei passat recent; era dusau, abituau'
+  - 'Es dues vòlen díder lo madeish en toti es cassi'
   answer: 1
   explanation: 'Ei era clau: eth participi + auxiliar SENSE -tzen ei passat recent. Damb -tzen ei abituau.'
 - id: ex-01-zedi-fb1

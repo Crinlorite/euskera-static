@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — أول نهار فالسيمانة (حرفيا "أول-نهار-ديال-السيمانة").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: شنو هو النهار ديال "asteburua"؟
+  prompt: 'شنو معنى "asteburua"؟'
   options:
-  - الاثنين
-  - الثلاثاء
-  - الويكاند (السبت-الحد)
-  - الأربعاء
+  - 'بداية السيمانة'
+  - 'نهار ديال الخدمة'
+  - 'آخر السيمانة'
+  - 'السيمانة الجاية'
   answer: 2
   explanation: '*Asteburua* — الويكاند، حرفيا "آخر السيمانة".'
 - id: ex-eg-fb1

@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — prima zi a săptămânii (literal "prima-zi-a-săptămânii").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Ce zi este "asteburua"?
+  prompt: 'Ce înseamnă "asteburua"?'
   options:
-  - luni
-  - marți
-  - weekend (sâmbătă-duminică)
-  - miercuri
+  - 'începutul săptămânii'
+  - 'o zi de lucru'
+  - 'weekendul'
+  - 'săptămâna viitoare'
   answer: 2
   explanation: '*Asteburua* — weekend, literal "sfârșitul săptămânii".'
 - id: ex-eg-fb1

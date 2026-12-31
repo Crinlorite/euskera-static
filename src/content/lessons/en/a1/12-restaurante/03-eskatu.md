@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"For starters, I''ll have salad" is said…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (to start) + *entsalada hartuko dut* (I''ll have salad). Typical structure.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"For me, the fish\" is said…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"for me\" (recipient). It's the natural phrase to use when ordering at a shared table."
 - id: ex-esk-fb1

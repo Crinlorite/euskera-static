@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" 的意思是……'
   options:
-  - 我过去常在毕尔巴鄂工作（习惯）
-  - 我在毕尔巴鄂工作过
-  - 我将要去毕尔巴鄂工作
-  - 我某一天在毕尔巴鄂工作了
+  - '我过去常在毕尔巴鄂工作'
+  - '我今天在毕尔巴鄂工作过'
+  - '我将来会在毕尔巴鄂工作'
+  - '我在毕尔巴鄂工作过一天'
   answer: 0
   explanation: '*Egiten nuen* 是未完成过去时：表示过去的习惯或重复的动作。'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: '"irakurri nuen" 和 "irakurtzen nuen" 有什么区别？'
   options:
-  - '"Irakurri nuen" = 我读了（已完成的动作）；"irakurtzen nuen" = 我过去常读（习惯）'
-  - 没有区别
+  - '"Irakurri nuen" = 我读了；"irakurtzen nuen" = 我过去常读'
+  - '"Irakurri nuen" = 我过去常读；"irakurtzen nuen" = 我读了'
   - '"Irakurri nuen" = 我过去常读；"irakurtzen nuen" = 我读过'
-  - '"Irakurri nuen" 是现在时，"irakurtzen nuen" 是过去时'
+  - '"Irakurri nuen" = 我正在读；"irakurtzen nuen" = 我读了'
   answer: 0
   explanation: 这是 A2 级别的关键区别：partizipioa = 一次性事件；-tzen + 过去时助动词 = 习惯或进行中的动作。
 - id: ex-a2-ir4-fb1

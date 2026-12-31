@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" means…'
   options:
-  - What time is it?
-  - What time do you wake up?
-  - When do you go to bed?
-  - What do you have for breakfast?
+  - 'What time is it right now?'
+  - 'What time do you wake up?'
+  - 'What time do you go to bed?'
+  - 'What time do you have breakfast?'
   answer: 1
   explanation: '"Zer ordutan…?" = "what time…?". The suffix "-tan" functions as "at (the hour)".'
 - id: ex-05-ne-mc2

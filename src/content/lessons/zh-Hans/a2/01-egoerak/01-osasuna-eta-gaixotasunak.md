@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: 在诊所，医生对你说 "Zer duzu?"。他/她在问你什么？
   options:
-  - 你有什么症状？（你怎么了？）
-  - 你是谁？
-  - 你从哪里来？
-  - 是什么时候的事？
+  - '你怎么了？'
+  - '你哪里疼？'
+  - '你叫什么？'
+  - '你多大了？'
   answer: 0
   explanation: '*Zer duzu?* 是医生开始问诊时的经典问题——字面意思是“你有什么”。'
 - id: ex-a2-eg1-fb1

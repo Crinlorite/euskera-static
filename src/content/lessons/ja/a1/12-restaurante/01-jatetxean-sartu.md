@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "2人分のテーブルをどう頼みますか？"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "「Mahai bat bi lagunentzat」=「2人分のテーブル」。*-entzat* は「〜のために」です。前に数があるとき、名詞は冠詞なしです（bi lagun + -entzat）。"
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: 「Erreserba egin nahi dut」の意味は…
   options:
-  - 支払いたい
-  - 予約したい
-  - 席はありますか？
-  - お腹が空きました
+  - '会計をしたい'
+  - '予約をしたい'
+  - '予約を取り消したい'
+  - '席を変えたい'
   answer: 1
   explanation: '*Erreserba egin* — 「予約する」。*Nahi dut* — 「〜したい」。'
 - id: ex-jat1-fb1

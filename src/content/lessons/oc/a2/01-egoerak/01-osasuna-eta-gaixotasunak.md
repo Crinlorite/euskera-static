@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: Ena consulta eth metge te ditz "Zer duzu?". Qué te demane?
   options:
-  - Qué as? (qué te passe?)
-  - Qui ès?
-  - D'on vens?
-  - Quan siguec?
+  - 'Qué te passe?'
+  - 'A on te hè mau?'
+  - 'Com te dides?'
+  - 'Quanti ans as?'
   answer: 0
   explanation: '*Zer duzu?* ei era qüestion classica deth metge entà daurir era consulta — literaument "qué as".'
 - id: ex-a2-eg1-fb1

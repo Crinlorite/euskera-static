@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" maanaam mooy…'
   options:
-  - Ndékki naa téy
-  - Damay ndékki bés bu ne
-  - Dinaa ndékki
-  - Maa ngi ndékki
+  - 'Ndékki naa téy ci suba'
+  - 'Damay ndékki bés bu ne'
+  - 'Dinaa ndékki ëllëg'
+  - 'Maa ngi ndékki léegi'
   answer: 1
   explanation: '"Egunero" = bés bu ne; "gosaltzen dut" = damay ndékki (lu doon).'
 - id: ex-04-ee-fb1

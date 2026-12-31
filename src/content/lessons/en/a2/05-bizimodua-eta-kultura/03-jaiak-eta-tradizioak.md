@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" means…'
   options:
-  - Before, we lived in the farmhouse; now we live in the city
-  - We live in the farmhouse and the city
-  - We will go from the farmhouse to the city
-  - Before it was a city, now it's a farmhouse
+  - 'Before, we lived in the farmhouse; now we live in the city'
+  - 'Before, we lived in the city; now we live in the farmhouse'
+  - 'We live in the farmhouse, but we work in the city'
+  - 'Before, we went to the farmhouse; now we go to the city'
   answer: 0
   explanation: '*Lehen... orain...* is the time comparison formula "before... now..." very typical for talking about cultural changes.'
 - id: ex-a2-bz3-mc3

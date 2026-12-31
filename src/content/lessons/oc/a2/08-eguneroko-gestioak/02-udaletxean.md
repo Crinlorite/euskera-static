@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" vò díder que…'
   options:
-  - Pòdes anar sense rendètz-vos
-  - Cau demanar un rendètz-vos ena web
-  - Era web non foncione
-  - Te sonaràn eri
+  - 'Pòdes anar sense rendètz-vos'
+  - 'Cau demanar un rendètz-vos ena web'
+  - 'Era web des rendètz-vos non foncione'
+  - 'Te sonaràn entà dar-te rendètz-vos'
   answer: 1
   explanation: '*Hitzordua* = eth rendètz-vos (hitz + ordu: "ora de paraula") + *eskatu* = demanar. Era frasa deth nòste temps.'
 - id: ex-a2-ge2-mc3

@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: 伝記の自然な順序はどれですか？
   options:
-  - Hil zen → jaio zen → ezkondu zen
-  - Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen
-  - Lanean hasi zen → jaio zen → eskolara joan zen
-  - Erretiroa hartu zuen → jaio zen
+  - 'Hil zen → jaio zen → ikasketak egin zituen → ezkondu zen'
+  - 'Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen'
+  - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
+  - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
   explanation: 生まれる → 育つ → 勉強する → 仕事を始める。他の選択肢では、生まれる前に生き返ったり働いたりしています 😄。
 - id: ex-a2-ko1-fb1

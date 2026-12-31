@@ -12,13 +12,13 @@ exercises:
   - id: ex-jat1-mc1
     type: multiple-choice
     prompt: '¿Cómo pides una mesa para dos?'
-    options: ['Bi mahaiak, mesedez', 'Mahai bat bi lagunentzat, mesedez', 'Mahai bi lagunak, mesedez', 'Bi lagun mahaian']
+    options: ["Bi mahai lagun batentzat, mesedez", "Mahai bat bi lagunentzat, mesedez", "Mahai bat bi lagunekin, mesedez", "Mahai bat bigarrenerako, mesedez"]
     answer: 1
     explanation: '"Mahai bat bi lagunentzat" = "una mesa para dos personas". *-entzat* es "para"; con un número delante el nombre va sin artículo (bi lagun + -entzat).'
   - id: ex-jat1-mc2
     type: multiple-choice
     prompt: '"Erreserba egin nahi dut" significa…'
-    options: ['Quiero pagar', 'Quiero hacer una reserva', '¿Hay sitio?', 'Tengo hambre']
+    options: ["Quiero pagar la cuenta", "Quiero hacer una reserva", "Quiero anular una reserva", "Quiero cambiar de mesa"]
     answer: 1
     explanation: '*Erreserba egin* — "hacer una reserva". *Nahi dut* — "quiero".'
   - id: ex-jat1-fb1

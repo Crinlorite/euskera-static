@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" 的意思是……'
   options:
-  - 明天见！
-  - 好久不见！
-  - 下午好
-  - 不客气
+  - '我们明天见！'
+  - '好久不见！'
+  - '下午好！'
+  - '不用客气！'
   answer: 1
   explanation: 当你和许久未见的人重逢时，会使用 "Aspaldiko"。
 - id: ex-01-kaixo-fc

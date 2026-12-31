@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" înseamnă…'
   options:
-  - Înainte locuiam la fermă (caserío), acum locuim în oraș
-  - Locuim la fermă și în oraș
-  - Vom merge de la fermă la oraș
-  - Înainte era oraș, acum este fermă
+  - 'Înainte locuiam la fermă, acum locuim în oraș'
+  - 'Înainte locuiam în oraș, acum locuim la fermă'
+  - 'Locuim la fermă, dar lucrăm în oraș'
+  - 'Înainte mergeam la fermă, acum mergem în oraș'
   answer: 0
   explanation: '*Lehen... orain...* este formula de comparație temporală "înainte... acum..." foarte tipică pentru a vorbi despre schimbări culturale.'
 - id: ex-a2-bz3-mc3

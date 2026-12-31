@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Naka nga laaj taabal ngir ñaari nit?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"benn taabal ngir ñaari nit\". *-entzat* mooy \"ngir\"; bu lim jiitu, tur bi amul artikul (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" maanaam mooy…'
   options:
-  - Bëgg naa fey
-  - Bëgg naa def résërwe
-  - Ndax am na bérab?
-  - Xiif naa
+  - 'Bëgg naa fey kont bi'
+  - 'Bëgg naa def résërwe'
+  - 'Bëgg naa neenal résërwe'
+  - 'Bëgg naa soppi taabal'
   answer: 1
   explanation: '*Erreserba egin* — "def résërwe". *Nahi dut* — "bëgg naa".'
 - id: ex-jat1-fb1

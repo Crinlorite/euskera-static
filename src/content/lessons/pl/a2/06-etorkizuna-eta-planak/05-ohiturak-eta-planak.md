@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Gdzie umieszcza się "ohi" w zdaniu twierdzącym?
   options:
-  - Na końcu zdania
-  - Przed głównym czasownikiem
-  - Między imiesłowem a czasownikiem posiłkowym
-  - Na początku zdania
+  - 'Na końcu, po czasowniku posiłkowym'
+  - 'Po imiesłowie, ale bez czasownika posiłkowego'
+  - 'Między imiesłowem a czasownikiem posiłkowym'
+  - 'Na początku, przed podmiotem'
   answer: 2
   explanation: 'Imiesłów + **ohi** + czasownik posiłkowy: bazkaldu **ohi** dugu, etorri **ohi** da. Ani na początku, ani na końcu.'
 - id: ex-a2-et5-mc3

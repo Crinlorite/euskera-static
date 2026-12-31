@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: How do you ask for the bill?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* is the universal way to ask for the bill.'
 - id: ex-kont-mc2

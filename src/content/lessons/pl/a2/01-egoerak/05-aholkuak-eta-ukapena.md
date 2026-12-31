@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" to…'
   options:
-  - Odpocząłeś/odpoczęłaś
-  - Odpocznę
-  - Nie odpoczywaj
-  - Lepiej, żebyś odpoczął/odpoczęła
+  - 'Odpocząłeś/odpoczęłaś lepiej'
+  - 'Chcę lepiej odpocząć'
+  - 'Lepiej, żebyś nie odpoczywał/odpoczywała'
+  - 'Lepiej, żebyś odpoczął/odpoczęła'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = „lepiej, żebyś...” — kluczowy zwrot do udzielania rad.'
 - id: ex-a2-eg5-fb1

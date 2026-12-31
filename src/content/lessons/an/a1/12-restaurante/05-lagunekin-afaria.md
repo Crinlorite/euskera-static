@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: ¿Cómo li proposas a un amigo "quiers venir a cenar?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "¿quiers venir...?". *Afaltzera* = "a cenar" (caso NORA con verbo).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"D''alcuerdo, ¿a qué hora quedamos?" se diz…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — d''alcuerdo. *Geratuko gara* — "quedaremos" (futuro de *geratu*).'
 - id: ex-laf-fb1

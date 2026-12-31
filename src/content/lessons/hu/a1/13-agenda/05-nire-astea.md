@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"Szombaton találkozom Maialennel egy kávéra" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (szombaton) + *Maialenekin* (Maialennel) + *geratuko naiz* (találkozni fogok) + *kafea hartzeko* (hogy kávézzunk).'
 - id: ex-nast-fb1

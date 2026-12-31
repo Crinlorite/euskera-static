@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Como preguntas "Como te chamas?" en éuscaro?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" significa "cal"; "izena" significa "o nome"; literalmente "Cal é o teu nome?".'
 - id: ex-03-pn-fb1

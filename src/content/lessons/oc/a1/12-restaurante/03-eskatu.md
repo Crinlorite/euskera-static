@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"De prumèr, vau a préner ensalada" se ditz…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (entà començar) + *entsalada hartuko dut* (prenerè ensalada). Estructura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Entà jo, eth peish\" se ditz…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"entà jo\" (destinatari). Ei era formula naturau a l'ora de demanar ena taula compartida."
 - id: ex-esk-fb1

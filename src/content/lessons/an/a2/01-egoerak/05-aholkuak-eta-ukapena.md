@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" ye…'
   options:
-  - Has descansau
-  - Voi a descansar
-  - No descanses
-  - Ye millor que descanses
+  - 'Has descansau millor'
+  - 'Quiero descansar millor'
+  - 'Ye millor que no descanses'
+  - 'Ye millor que descanses'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "ye millor que (tu)…" — formula clau pa dar conseyos.'
 - id: ex-a2-eg5-fb1

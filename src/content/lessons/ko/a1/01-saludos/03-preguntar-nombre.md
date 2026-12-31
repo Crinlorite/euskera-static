@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 바스크어로 "이름이 뭐예요?"라고 어떻게 물어보나요?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein"은 "어느 것", "izena"는 "이름"을 의미합니다. 직역하면 "당신의 이름은 무엇입니까?"입니다.'
 - id: ex-03-pn-fb1

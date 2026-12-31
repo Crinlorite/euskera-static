@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Wuute bu am solo ci diggante \"dago\" ak \"badago\":"
   options:
-    - "dago = mu ngi nekk walla am na; badago = «waaw, am na», «waaw, mu ngi fa»"
-    - "amul wuute"
-    - "dago prezan la, badago pase la"
-    - "badago plireer rekk la"
+  - 'dago amul waaw, badago am na waaw'
+  - 'dago waaw la, badago déedéet la'
+  - 'dago prezan la, badago pase la'
+  - 'dago siŋgileer la, badago plireer la'
   answer: 0
   explanation: "\"Dago\" mooy anam bu nekk \"mu ngi\" walla \"am na\" (Hemen taberna bat dago). \"Ba-\" ab \"waaw\" la bu takk ci jëf bi; moo tax mu feeñ ci laaj yu waaw walla déedéet (Ba al dago?) ak ci tontu yu waaw (Bai, badago), yu ñuy faral bu ñuy wax ndax am na dara."
 - id: ex-bd-fc

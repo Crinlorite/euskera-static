@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" ye…'
   options:
-  - Fuelgasti
-  - Voi folgar
-  - Nun fuelgues
-  - Ye meyor que fuelgues
+  - 'Folgasti meyor'
+  - 'Quiero folgar meyor'
+  - 'Ye meyor que nun fuelgues'
+  - 'Ye meyor que fuelgues'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "ye meyor que (tu)…" — fórmula clave pa dar conseyos.'
 - id: ex-a2-eg5-fb1

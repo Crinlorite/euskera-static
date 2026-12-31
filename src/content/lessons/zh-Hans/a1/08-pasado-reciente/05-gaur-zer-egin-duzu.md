@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: 在句子 “Mikelek egunkaria irakurri du” 中，“Mikelek” 为什么带 -k？
   options:
-  - 因为它是一个巴斯克名字
-  - 因为它是及物动词的主语 (NORK)
-  - 因为它表示复数
-  - 这是个错误，应该只有 Mikel
+  - '因为它是过去时动词的主语'
+  - '因为它是及物动词的主语'
+  - '因为它和 lagunak 一样是复数'
+  - '因为它是及物动词的宾语'
   answer: 1
   explanation: 在巴斯克语中，及物动词的主语带有 NORK 标记 (-k)：Mikel**ek** 读了报纸。
 - id: ex-05-gze-fb1

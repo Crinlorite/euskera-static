@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Вы хотите купить билет туда и обратно. Вы просите...
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = туда и обратно (буквально «идти-приходить»). *Joaneko txartela* — это билет в одну сторону.'
 - id: ex-a2-bi2-mc2

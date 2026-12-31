@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" înseamnă că…'
   options:
-  - Poți merge fără programare
-  - Trebuie să faci o programare pe site
-  - Site-ul nu funcționează
-  - Te vor suna ei
+  - 'Poți merge fără programare'
+  - 'Trebuie să faci o programare pe site'
+  - 'Site-ul pentru programări nu funcționează'
+  - 'Te vor suna ca să-ți dea o programare'
   answer: 1
   explanation: '*Hitzordua* = programarea (hitz + ordu: „ora cuvântului”) + *eskatu* = a cere. Expresia vremurilor noastre.'
 - id: ex-a2-ge2-mc3

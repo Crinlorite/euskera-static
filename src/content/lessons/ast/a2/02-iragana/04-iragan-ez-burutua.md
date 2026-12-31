@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" quier dicir…'
   options:
-  - Trabayaba en Bilbao (vezu)
-  - Tengo trabayao en Bilbao
-  - Voi trabayar en Bilbao
-  - Trabayé en Bilbao un día
+  - 'Trabayaba en Bilbao'
+  - 'Trabayé güei en Bilbao'
+  - 'Trabayaré en Bilbao'
+  - 'Trabayé en Bilbao un día'
   answer: 0
   explanation: '*Egiten nuen* ye imperfeutu: vezu o aición repetida nel pasáu.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: ¿Cuál ye la diferencia ente "irakurri nuen" y "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = lleí (fechu zarráu); "irakurtzen nuen" = lleía (vezu)'
-  - Nun hai diferencia
+  - '"Irakurri nuen" = lleí; "irakurtzen nuen" = lleía'
   - '"Irakurri nuen" = lleía; "irakurtzen nuen" = lleí'
-  - '"Irakurri nuen" ye presente, "irakurtzen nuen" ye pasáu'
+  - '"Irakurri nuen" = lleo; "irakurtzen nuen" = lleía'
+  - '"Irakurri nuen" = lleo; "irakurtzen nuen" = lleí'
   answer: 0
   explanation: 'Ye la oposición clave d''A2: partizipioa = fechu puntual; -tzen + auxiliar pasáu = vezu o aición en cursu.'
 - id: ex-a2-ir4-fb1

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Por qué "joan" emplega l'auxiliar naiz y no dut?
   options:
-  - Porque encieta con J
-  - Porque ye un verbo intransitivo (no leva obchecto)
-  - Porque ye un verbo irregular
-  - Porque ye un verbo d'a primera conchugación
+  - 'Porque o suyo participio remata en -n'
+  - 'Porque ye un verbo intransitivo'
+  - 'Porque ye un verbo irregular'
+  - 'Porque ye un verbo d''a primera conchugación'
   answer: 1
   explanation: Os verbos sin obchecto (ir, venir, dispertar-se...) levan izan (naiz/zara/da). Os que tienen obchecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

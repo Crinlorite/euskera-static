@@ -18,7 +18,7 @@ exercises:
   - id: ex-a2-ge2-mc2
     type: multiple-choice
     prompt: '"Hitzordua eskatu behar duzu webgunean" significa que…'
-    options: ['Puedes ir sin cita', 'Hay que pedir cita en la web', 'La web no funciona', 'Te llamarán ellos']
+    options: ["Puedes ir sin cita previa", "Hay que pedir cita en la web", "La web de citas no funciona", "Te llamarán para darte cita"]
     answer: 1
     explanation: '*Hitzordua* = la cita (hitz + ordu: "hora de palabra") + *eskatu* = pedir. La frase de nuestro tiempo.'
   - id: ex-a2-ge2-mc3

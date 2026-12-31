@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Cómo entrugues "¿Cómo te llames?" n'eusquera?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" significa "cuál"; "izena" significa "el nome"; lliteralmente "¿Cuál ye''l to nome?".'
 - id: ex-03-pn-fb1

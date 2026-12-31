@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Cuál d'istos ye un animal SALVACHE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = o chabalín (basa + urde, "tocín d''a selva"). Vaca, uella y gallina son d''o mas.'
+  explanation: '*Basurdea* = o chabalín (basa + urde, "tocín d''a selva"). A vaca, a uella y o can son domesticos.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" quiere decir…'

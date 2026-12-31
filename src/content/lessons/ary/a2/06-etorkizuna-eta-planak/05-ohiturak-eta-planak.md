@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: فين كتحط "ohi" فالجملة المثبتة؟
   options:
-  - فاللخر ديال الجملة
-  - قبل الفعل الرئيسي
-  - بين partizipioa والفعل المساعد
-  - فاللول ديال الجملة
+  - 'فاللخر، من بعد الفعل المساعد'
+  - 'من بعد partizipioa وبلا فعل مساعد'
+  - 'بين partizipioa والفعل المساعد'
+  - 'فاللول، قبل الفاعل'
   answer: 2
   explanation: 'Partizipioa + **ohi** + الفعل المساعد: bazkaldu **ohi** dugu، etorri **ohi** da. لا اللول لا اللخر.'
 - id: ex-a2-et5-mc3

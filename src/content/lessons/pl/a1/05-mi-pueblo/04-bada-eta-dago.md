@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Kluczowa różnica między „dago” a „badago”:"
   options:
-    - "dago = znajduje się albo jest (istnieje); badago = „tak, jest”"
-    - "nie ma różnicy"
-    - "dago to czas teraźniejszy, badago to czas przeszły"
-    - "badago jest tylko w liczbie mnogiej"
+  - 'dago jest neutralne, badago jest twierdzące'
+  - 'dago jest twierdzące, badago jest przeczące'
+  - 'dago to czas teraźniejszy, badago to czas przeszły'
+  - 'dago to liczba pojedyncza, badago to liczba mnoga'
   answer: 0
   explanation: "\"Dago\" to neutralna forma oznaczająca „znajduje się” albo „jest (istnieje)” (Hemen taberna bat dago). \"Ba-\" to \"tak\" doklejone do czasownika; dlatego pojawia się w pytaniach tak/nie (Ba al dago?) i w odpowiedziach twierdzących (Bai, badago), tak częstych, gdy mówisz, czy coś jest."
 - id: ex-bd-fc

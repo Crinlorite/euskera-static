@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "두 명 자리를 어떻게 요청하나요?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"두 명을 위한 테이블 하나\". *-entzat*은 \"~를 위해\"입니다. 앞에 수가 있으면 명사는 관사 없이 갑니다(bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut"는 무슨 뜻일까요?'
   options:
-  - 계산하고 싶어요
-  - 예약하고 싶어요
-  - 자리 있나요?
-  - 배고파요
+  - '계산하고 싶어요'
+  - '예약하고 싶어요'
+  - '예약을 취소하고 싶어요'
+  - '자리를 바꾸고 싶어요'
   answer: 1
   explanation: '*Erreserba egin* — "예약하다". *Nahi dut* — "원하다".'
 - id: ex-jat1-fb1

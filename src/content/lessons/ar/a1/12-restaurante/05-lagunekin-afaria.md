@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: كيف تقترح على صديق "هل تريد أن تأتي للعشاء؟"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "هل تريد أن تأتي...؟". *Afaltzera* = "للعشاء" (حالة NORA مع الفعل).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"موافق، في أي ساعة نلتقي؟" تُقال...'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — موافق. *Geratuko gara* — "سنلتقي" (مستقبل الفعل *geratu*).'
 - id: ex-laf-fb1

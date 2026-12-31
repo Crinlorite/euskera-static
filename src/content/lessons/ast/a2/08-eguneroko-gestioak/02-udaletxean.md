@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" quier dicir que…'
   options:
-  - Puedes dir ensin cita
-  - Hai que pidir cita na web
-  - La web nun funciona
-  - Van llamate ellos
+  - 'Puedes dir ensin cita previa'
+  - 'Hai que pidir cita na web'
+  - 'La web de cites nun funciona'
+  - 'Van llamate pa date cita'
   answer: 1
   explanation: '*Hitzordua* = la cita (hitz + ordu: «hora de pallabra») + *eskatu* = pidir. La frase del nuesu tiempu.'
 - id: ex-a2-ge2-mc3

@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Выберите правильно составленный план на отпуск:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: Слова-связки для обозначения порядка, которые вы уже знаете (*lehenengo, gero, azkenik*) + будущее время = идеальный план. В других вариантах смешаны несовместимые времена (*atzo/bihar* с неправильным временем).
 - id: ex-a2-bi4-fb1

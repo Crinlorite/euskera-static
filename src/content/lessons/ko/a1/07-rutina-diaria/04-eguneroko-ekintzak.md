@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut"의 의미는…'
   options:
-  - 오늘 아침을 먹었다
-  - 매일 아침을 먹는다
-  - 아침을 먹을 것이다
-  - 아침을 먹고 있다
+  - '오늘 아침을 먹었다'
+  - '매일 아침을 먹는다'
+  - '내일 아침을 먹을 것이다'
+  - '지금 아침을 먹고 있다'
   answer: 1
   explanation: '"Egunero" = 매일; "gosaltzen dut" = 아침을 먹는다 (습관적으로).'
 - id: ex-04-ee-fb1

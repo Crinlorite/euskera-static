@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Quelle est la forme de "izan" au passé pour "ni" (je) ?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* est le passé de *izan* pour « je » : « j''étais / je fus ».'
 - id: ex-a2-ir1-mc2

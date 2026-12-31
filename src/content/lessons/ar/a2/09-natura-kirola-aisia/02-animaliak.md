@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: أي من هذه الحيوانات هو حيوان بري؟
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = الخنزير البري (basa + urde، "خنزير الغابة"). البقرة والنعجة والدجاجة من حيوانات المزرعة.'
+  explanation: '*Basurdea* = الخنزير البري (basa + urde، "خنزير الغابة"). البقرة والنعجة والكلب حيوانات أليفة.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" تعني...'

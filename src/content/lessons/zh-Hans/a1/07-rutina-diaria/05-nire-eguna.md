@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: “*Zer ordutan esnatzen zara?*” 的意思是……
   options:
-  - 现在几点了？
-  - 你几点醒来？
-  - 你什么时候睡觉？
-  - 你早餐吃什么？
+  - '现在几点了？'
+  - '你几点醒来？'
+  - '你几点睡觉？'
+  - '你几点吃早餐？'
   answer: 1
   explanation: “*Zer ordutan…?*” = “在几点……？”。后缀 “*-tan*” 起到“在（几点）”的作用。
 - id: ex-05-ne-mc2

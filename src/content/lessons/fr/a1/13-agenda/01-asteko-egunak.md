@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — premier jour de la semaine (littéralement "premier-jour-de-la-semaine").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Quel jour est "asteburua" ?
+  prompt: 'Que signifie "asteburua" ?'
   options:
-  - lundi
-  - mardi
-  - week-end (samedi-dimanche)
-  - mercredi
+  - 'le début de la semaine'
+  - 'un jour de semaine'
+  - 'le week-end'
+  - 'la semaine prochaine'
   answer: 2
   explanation: '*Asteburua* — week-end, littéralement "la fin de la semaine".'
 - id: ex-eg-fb1

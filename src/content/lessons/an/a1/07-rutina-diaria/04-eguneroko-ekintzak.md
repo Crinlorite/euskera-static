@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
   options:
-  - He almorzau hue
-  - Almuerzo toz os días
-  - Voi a almorzar
-  - Soi almorzando
+  - 'He almorzau iste maitín'
+  - 'Almuerzo toz os días'
+  - 'Voi a almorzar manyana'
+  - 'Soi almorzando agora'
   answer: 1
   explanation: '"Egunero" = toz os días; "gosaltzen dut" = almuerzo (habitualment).'
 - id: ex-04-ee-fb1

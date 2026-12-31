@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: De ce „joan” folosește auxiliarul naiz și nu dut?
   options:
-  - Pentru că începe cu J
-  - Pentru că este un verb intranzitiv (nu are complement direct)
-  - Pentru că este un verb neregulat
-  - Pentru că este un verb de conjugarea întâi
+  - 'Pentru că participiul său se termină în -n'
+  - 'Pentru că este un verb intranzitiv'
+  - 'Pentru că este un verb neregulat'
+  - 'Pentru că este un verb de conjugarea întâi'
   answer: 1
   explanation: Verbele fără complement direct (a merge, a veni, a se trezi...) folosesc *izan* (naiz/zara/da). Cele care au complement direct folosesc *ukan* (dut/duzu/du).
 - id: ex-03-jn-mc3

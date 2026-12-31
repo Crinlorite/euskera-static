@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Tría o plan bien ordenau t''as vacanzas:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: Os conectors d'orden que ya conoixes (*lehenengo, gero, azkenik*) + futuro = o plan perfecto. As atras mezclan tiempos imposibles (atzo/bihar con o tiempo equivocau).
 - id: ex-a2-bi4-fb1

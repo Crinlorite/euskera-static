@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Què dius per demanar alguna cosa educadament en una botiga?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Em poses…, si us plau?". Estructura cortesa i freqüent.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" vol dir…'
   options:
-  - L'agafaré (el compro)
-  - No el vull
-  - El tens?
-  - És car
+  - 'L''agafaré'
+  - 'No el vull'
+  - 'El tens?'
+  - 'És car'
   answer: 0
   explanation: '*Hartuko dut* — futur de *hartu* (agafar/prendre). S''utilitza per confirmar la compra.'
 - id: ex-erostera-fb1

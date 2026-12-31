@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Naka nga laaj njëg bu njaay?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" baat ak baat mooy "ñaata la jar?". Dees na itam wax "Zenbat da?" bu gën a ñàkkar.'
 - id: ex-prec-mc2

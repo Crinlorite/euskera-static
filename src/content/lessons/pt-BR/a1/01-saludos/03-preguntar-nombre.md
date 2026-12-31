@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Como você pergunta "Como você se chama?" em basco?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" significa "qual"; "izena" significa "o nome"; literalmente "Qual é o seu nome?".'
 - id: ex-03-pn-fb1

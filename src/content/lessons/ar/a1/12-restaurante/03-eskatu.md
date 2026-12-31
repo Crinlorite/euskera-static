@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: «كطبق أول، سآخذ سلطة» تُقال…
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (للبداية) + *entsalada hartuko dut* (سآخذ سلطة). بنية شائعة.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "«لي، السمك» تُقال…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — «لي». إنها الصيغة الطبيعية عند الطلب على طاولة مشتركة."
 - id: ex-esk-fb1

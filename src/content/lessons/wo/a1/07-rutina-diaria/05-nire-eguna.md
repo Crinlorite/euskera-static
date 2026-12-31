@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" maanaam mooy…'
   options:
-  - Ban waxtu la?
-  - Ban waxtu ngay yewwu?
-  - Kañ ngay tëdd?
-  - Lan ngay ndékki?
+  - 'Ban waxtu la léegi?'
+  - 'Ban waxtu ngay yewwu?'
+  - 'Ban waxtu ngay tëdd?'
+  - 'Ban waxtu ngay ndékki?'
   answer: 1
   explanation: '"Zer ordutan…?" = "ban waxtu…?". Sufiks bi "-tan" mooy "ci (waxtu yi)".'
 - id: ex-05-ne-mc2

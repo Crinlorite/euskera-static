@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: You want a round-trip ticket. You ask for…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = round trip (literally "go-come"). *Joaneko txartela* would be one-way.'
 - id: ex-a2-bi2-mc2

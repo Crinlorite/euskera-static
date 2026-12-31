@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Qual destes é um animal SELVAGEM?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = o javali (basa + urde, "porco da floresta"). Vaca, ovelha e galinha são do sítio.'
+  explanation: '*Basurdea* = o javali (basa + urde, "porco da floresta"). Vaca, ovelha e cachorro são animais domésticos.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" significa…'

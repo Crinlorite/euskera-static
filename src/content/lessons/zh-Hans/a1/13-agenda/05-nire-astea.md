@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"周六我将和 Maialen 见面喝咖啡" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (周六) + *Maialenekin* (和 Maialen) + *geratuko naiz* (我将见面) + *kafea hartzeko* (为了喝咖啡)。'
 - id: ex-nast-fb1

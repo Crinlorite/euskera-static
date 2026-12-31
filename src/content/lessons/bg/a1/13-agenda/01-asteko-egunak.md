@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — първият ден от седмицата (буквално "първият ден на седмицата").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Кой ден е "asteburua"?
+  prompt: 'Какво означава "asteburua"?'
   options:
-  - понеделник
-  - вторник
-  - уикенд (събота-неделя)
-  - сряда
+  - 'началото на седмицата'
+  - 'делникът'
+  - 'уикендът'
+  - 'следващата седмица'
   answer: 2
   explanation: '*Asteburua* — уикенд, буквално "краят на седмицата".'
 - id: ex-eg-fb1

@@ -12,7 +12,7 @@ exercises:
   - id: ex-05-ne-mc1
     type: multiple-choice
     prompt: '"Zer ordutan esnatzen zara?" significa…'
-    options: ["¿Qué hora es?", "¿A qué hora te despiertas?", "¿Cuándo te acuestas?", "¿Qué desayunas?"]
+    options: ["¿Qué hora es ahora mismo?", "¿A qué hora te despiertas?", "¿A qué hora te acuestas?", "¿A qué hora desayunas?"]
     answer: 1
     explanation: '"Zer ordutan…?" = "¿a qué hora…?". El sufijo "-tan" hace funciones de "a las (horas)".'
   - id: ex-05-ne-mc2

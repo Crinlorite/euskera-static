@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 你想要一张往返票。你会说……
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = 往返（字面意思是“去-来”）。*Joaneko txartela* 指的则是单程票。'
 - id: ex-a2-bi2-mc2

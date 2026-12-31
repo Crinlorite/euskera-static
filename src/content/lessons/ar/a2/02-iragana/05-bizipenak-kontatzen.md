@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "للحديث عن المشهد في الخلفية (كيف كان اليوم، أين كانوا) في قصة ما، أي زمن ماضٍ أستخدم؟"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "المضارع"
-    - "الماضي القريب (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'المضارع الاعتيادي (joaten naiz)'
+  - 'الماضي القريب، لأحداث اليوم (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "المشهد والوصف والعادات تأتي في الماضي الناقص. أما الأحداث المحددة التي تدفع القصة إلى الأمام فتأتي في صيغة *burutua*."
 - id: ex-a2-ir5-fb1

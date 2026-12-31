@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Mi egy életrajz természetes SORRENDJE?
   options:
-  - Hil zen → jaio zen → ezkondu zen
-  - Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen
-  - Lanean hasi zen → jaio zen → eskolara joan zen
-  - Erretiroa hartu zuen → jaio zen
+  - 'Hil zen → jaio zen → ikasketak egin zituen → ezkondu zen'
+  - 'Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen'
+  - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
+  - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
   explanation: Születés → felnövés → tanulás → munkába állás. A többiben valaki feltámad, vagy a születése előtt dolgozik 😄.
 - id: ex-a2-ko1-fb1

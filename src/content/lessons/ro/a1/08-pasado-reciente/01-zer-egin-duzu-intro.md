@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compară: "egunero gosaltzen dut" vs "gaur gosaldu dut". Care este diferența?'
   options:
-  - Prima este prezent, a doua este viitor
-  - Prima este aspectul obișnuit (iau micul dejun în fiecare zi), a doua este trecutul recent (am luat micul dejun azi)
-  - A doua nu este corectă
-  - Ambele înseamnă același lucru
+  - 'Prima exprimă un obicei, a doua un viitor apropiat'
+  - 'Prima exprimă un obicei, a doua un trecut recent'
+  - 'Prima exprimă un trecut recent, a doua un obicei'
+  - 'Ambele înseamnă același lucru și sunt interschimbabile'
   answer: 1
   explanation: 'Aceasta este cheia: participiul + auxiliar FĂRĂ -tzen este trecutul recent. Cu -tzen este obișnuit.'
 - id: ex-01-zedi-fb1

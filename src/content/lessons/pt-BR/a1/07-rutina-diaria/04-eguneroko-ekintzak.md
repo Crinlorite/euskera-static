@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
   options:
-  - Tomei café da manhã hoje
-  - Tomo café da manhã todos os dias
-  - Vou tomar café da manhã
-  - Estou tomando café da manhã
+  - 'Tomei café da manhã hoje cedo'
+  - 'Tomo café da manhã todos os dias'
+  - 'Vou tomar café da manhã amanhã'
+  - 'Estou tomando café da manhã agora'
   answer: 1
   explanation: '"Egunero" = todos os dias; "gosaltzen dut" = tomo café da manhã (habitualmente).'
 - id: ex-04-ee-fb1

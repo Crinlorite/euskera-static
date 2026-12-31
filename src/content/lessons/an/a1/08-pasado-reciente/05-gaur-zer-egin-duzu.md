@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: En a frase "Mikelek egunkaria irakurri du", ¿por qué "Mikelek" leva -k?
   options:
-  - Porque ye un nombre basco
-  - Porque ye o subchecto d'un verbo transitivo (NORK)
-  - Porque significa plural
-  - Ye un error, habría d'estar nomás Mikel
+  - 'Porque ye o subchecto d''un verbo en pasau'
+  - 'Porque ye o subchecto d''un verbo transitivo'
+  - 'Porque o nombre ye en plural, como en lagunak'
+  - 'Porque ye o obchecto d''un verbo transitivo'
   answer: 1
   explanation: 'En basco o subchecto d''os verbos transitivos leva a marca NORK (-k): Mikel**ek** ha leyiu o periodico.'
 - id: ex-05-gze-fb1

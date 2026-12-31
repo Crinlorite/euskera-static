@@ -12,13 +12,13 @@ exercises:
   - id: ex-erostera-mc1
     type: multiple-choice
     prompt: '¿Qué dices al pedir algo educadamente en una tienda?'
-    options: ["Eskerrik asko!", "Jarriko al didazu kilo bat sagar, mesedez?", "Agur!", "Nor zara?"]
+    options: ["Ez dut ezer nahi, eskerrik asko", "Jarriko al didazu ogi bat, mesedez?", "Agur, ondo ibili eta bihar arte!", "Kaixo, nor zara zu eta nongoa zara?"]
     answer: 1
     explanation: '"Jarriko al didazu… mesedez?" = "¿Me pones…, por favor?". Estructura cortés y frecuente.'
   - id: ex-erostera-mc2
     type: multiple-choice
     prompt: '"Hartuko dut" significa…'
-    options: [Lo cogeré (lo compro), No lo quiero, '¿Lo tienes?', Es caro]
+    options: ["Lo cogeré", "No lo quiero", "¿Lo tienes?", "Es caro"]
     answer: 0
     explanation: '*Hartuko dut* — futuro de *hartu* (coger/tomar). Se usa para confirmar la compra.'
   - id: ex-erostera-fb1

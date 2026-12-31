@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Какво казваш, когато учтиво поискаш нещо в магазин?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Ще ми сложите ли…, моля?". Учтива и честа структура.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" означава…'
   options:
-  - Ще го взема (купувам го)
-  - Не го искам
-  - Имате ли го?
-  - Скъпо е
+  - 'Ще го взема'
+  - 'Не го искам'
+  - 'Имате ли го?'
+  - 'Скъпо е'
   answer: 0
   explanation: '*Hartuko dut* — бъдеще време на *hartu* (вземам). Използва се, за да потвърдиш покупката.'
 - id: ex-erostera-fb1

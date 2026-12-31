@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "A kulcsfontosságú különbség a \"dago\" és a \"badago\" között:"
   options:
-    - "dago = ott van vagy van, létezik; badago = „igen, van”"
-    - "nincs különbség"
-    - "a dago jelen idő, a badago múlt idő"
-    - "a badago csak többes szám"
+  - 'a dago semleges, a badago igenlő'
+  - 'a dago igenlő, a badago tagadó'
+  - 'a dago jelen idő, a badago múlt idő'
+  - 'a dago egyes szám, a badago többes szám'
   answer: 0
   explanation: "A \"Dago\" a semleges alak: \"van (valahol)\" vagy \"van, létezik\" (Hemen taberna bat dago). A \"Ba-\" egy \"igen\", az igéhez tapadva; ezért jelenik meg az eldöntendő kérdésekben (Ba al dago?) és az igenlő válaszokban (Bai, badago), amelyek annyira gyakoriak, amikor azt mondjuk, van-e valami."
 - id: ex-bd-fc

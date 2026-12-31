@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: ما هي صيغة الماضي من *izan* للضمير *ni* (أنا)؟
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* هي صيغة الماضي من *izan* لضمير المتكلم "أنا": "كنتُ".'
 - id: ex-a2-ir1-mc2

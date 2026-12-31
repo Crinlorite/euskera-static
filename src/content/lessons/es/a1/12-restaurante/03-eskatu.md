@@ -12,13 +12,13 @@ exercises:
   - id: ex-esk-mc1
     type: multiple-choice
     prompt: '"De primero, voy a tomar ensalada" se dice…'
-    options: ['Hasteko, entsalada hartuko dut', 'Lehen entsalada da', 'Entsalada bat hartzen', 'Hasteko, entsaladarik']
+    options: ["Hasteko, entsalada hartuko dut", "Hasteko, entsalada hartu dut", "Bigarrenerako, entsalada hartu dut", "Hasteko, entsalada hartuko duzu"]
     answer: 0
     explanation: '*Hasteko* (para empezar) + *entsalada hartuko dut* (tomaré ensalada). Estructura típica.'
   - id: ex-esk-mc2
     type: multiple-choice
     prompt: '"Para mí, el pescado" se dice…'
-    options: ['Niretzat, arraina', 'Nire arraina', 'Nirekin arraina', 'Nik arraina dut']
+    options: ["Niretzat, arraina", "Zuretzat, arraina", "Nirekin, arraina", "Nire arraina da"]
     answer: 0
     explanation: '*Niretzat* — "para mí" (destinatario). Es la fórmula natural al pedir en mesa compartida.'
   - id: ex-esk-fb1

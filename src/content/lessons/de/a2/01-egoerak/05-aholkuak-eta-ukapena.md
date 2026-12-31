@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" ist…'
   options:
-  - Du hast dich ausgeruht
-  - Ich werde mich ausruhen
-  - Ruh dich nicht aus
-  - Es ist besser, dass du dich ausruhst
+  - 'Du hast dich besser ausgeruht'
+  - 'Ich möchte mich besser ausruhen'
+  - 'Es ist besser, dass du dich nicht ausruhst'
+  - 'Es ist besser, dass du dich ausruhst'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = „es ist besser, dass du…“ — eine Schlüsselformel, um Ratschläge zu geben.'
 - id: ex-a2-eg5-fb1

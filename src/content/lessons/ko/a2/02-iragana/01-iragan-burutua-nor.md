@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"ni"(나)에 대한 "izan"의 과거형은 무엇인가요?'
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen*은 "나"에 대한 *izan*의 과거형입니다: "나는 ~였다 / ~에 있었다".'
 - id: ex-a2-ir1-mc2

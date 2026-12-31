@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: ¿Qué dices pa pidir daqué con educación nuna tienda?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "¿Pónesme..., por favor?". Estructura cortés y frecuente.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" quier dicir…'
   options:
-  - Voi coyelo (mércolo)
-  - Nun lo quiero
-  - ¿Tiéneslo?
-  - Ye caro
+  - 'Voi coyelo'
+  - 'Nun lo quiero'
+  - '¿Tiéneslo?'
+  - 'Ye caro'
   answer: 0
   explanation: '*Hartuko dut* — futuru de *hartu* (coyer/tomar). Úsase pa confirmar la compra.'
 - id: ex-erostera-fb1

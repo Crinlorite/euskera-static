@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" 是…时态'
   options:
-  - 将来时
-  - 习惯性现在时
-  - 过去时（讲述旅行）
-  - 命令式
+  - '将来时'
+  - '习惯性现在时'
+  - '一次性过去时'
+  - '命令式'
   answer: 2
   explanation: '*Joan ginen* (我们去了) + *ikusi genuen* (我们看见了)：一次性过去时 — 用来讲述旅行的时态。*Iaz* = 去年。'
 - id: ex-a2-bi5-mc2

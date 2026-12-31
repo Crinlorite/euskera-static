@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Cossí demanes era nòta?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* ei era formula universau entà demanar era nòta.'
 - id: ex-kont-mc2

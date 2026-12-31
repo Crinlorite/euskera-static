@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 比较：“egunero gosaltzen dut” vs “gaur gosaldu dut”。有什么区别？
   options:
-  - 第一个是现在时，第二个是将来时
-  - 第一个是习惯体（我每天吃早餐），第二个是最近过去时（我今天吃过早餐了）
-  - 第二个不正确
-  - 两个意思相同
+  - '第一个是习惯体，第二个是最近将来时'
+  - '第一个是习惯体，第二个是最近过去时'
+  - '第一个是最近过去时，第二个是习惯体'
+  - '两个意思相同，可以互换使用'
   answer: 1
   explanation: 这是关键：分词 + 助动词，不带 -tzen 是最近过去时。带 -tzen 是习惯体。
 - id: ex-01-zedi-fb1

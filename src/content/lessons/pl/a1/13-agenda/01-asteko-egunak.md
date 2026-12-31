@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — pierwszy dzień tygodnia (dosłownie „pierwszy-dzień-tygodnia”).'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Czym jest „asteburua”?
+  prompt: 'Co oznacza „asteburua”?'
   options:
-  - poniedziałek
-  - wtorek
-  - weekend (sobota-niedziela)
-  - środa
+  - 'początek tygodnia'
+  - 'dzień roboczy'
+  - 'weekend'
+  - 'tydzień'
   answer: 2
   explanation: '*Asteburua* — weekend, dosłownie „koniec tygodnia”.'
 - id: ex-eg-fb1

@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" تعني...'
   options:
-  - كنت أعمل في بلباو (عادة)
-  - لقد عملت في بلباو
-  - سأعمل في بلباو
-  - عملت في بلباو يوماً ما
+  - 'كنت أعمل سابقاً في بلباو'
+  - 'عملت اليوم في بلباو'
+  - 'سأعمل غداً في بلباو'
+  - 'عملت يوماً واحداً في بلباو'
   answer: 0
   explanation: '*Egiten nuen* هي صيغة الماضي الناقص: عادة أو فعل متكرر في الماضي.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: ما الفرق بين "irakurri nuen" و "irakurtzen nuen"؟
   options:
-  - '"Irakurri nuen" = قرأت (حدث منتهٍ)؛ "irakurtzen nuen" = كنت أقرأ (عادة)'
-  - لا يوجد فرق
-  - '"Irakurri nuen" = كنت أقرأ؛ "irakurtzen nuen" = لقد قرأت'
-  - '"Irakurri nuen" هي صيغة حاضر، "irakurtzen nuen" هي صيغة ماضٍ'
+  - '"Irakurri nuen" = قرأت؛ "irakurtzen nuen" = كنت أقرأ'
+  - '"Irakurri nuen" = كنت أقرأ؛ "irakurtzen nuen" = قرأت'
+  - '"Irakurri nuen" = كنت أقرأ؛ "irakurtzen nuen" = قرأت للتو'
+  - '"Irakurri nuen" = أقرأ؛ "irakurtzen nuen" = قرأت'
   answer: 0
   explanation: 'هذا هو التقابل الرئيسي في المستوى A2: partizipioa = حدث محدد؛ -tzen + فعل مساعد في الماضي = عادة أو حدث جارٍ.'
 - id: ex-a2-ir4-fb1

@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: Nella frase "Mikelek egunkaria irakurri du", perché "Mikelek" ha la -k?
   options:
-  - Perché è un nome basco
-  - Perché è il soggetto di un verbo transitivo (NORK)
-  - Perché significa plurale
-  - È un errore, dovrebbe essere solo Mikel
+  - 'Perché è il soggetto di un verbo al passato'
+  - 'Perché è il soggetto di un verbo transitivo'
+  - 'Perché il nome è al plurale, come lagunak'
+  - 'Perché è l''oggetto di un verbo transitivo'
   answer: 1
   explanation: 'In basco il soggetto dei verbi transitivi ha la marca NORK (-k): Mikel**ek** ha letto il giornale.'
 - id: ex-05-gze-fb1

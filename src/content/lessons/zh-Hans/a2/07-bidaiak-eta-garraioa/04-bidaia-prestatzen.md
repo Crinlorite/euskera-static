@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 为假期选择一个顺序合理的计划：
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: 你已经认识的顺序连接词 (*lehenengo, gero, azkenik*) + 将来时 = 完美的计划。其他选项混合了不可能的时态（*atzo*/*bihar* 与错误的时态搭配）。
 - id: ex-a2-bi4-fb1

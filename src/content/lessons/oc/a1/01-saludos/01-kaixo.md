@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" vò díder…'
   options:
-  - A deman!
-  - Quant de temps sense véder-te!
-  - Bon vrèspe
-  - D'arren
+  - 'A deman maitin!'
+  - 'Quant de temps!'
+  - 'Bona tarde a toti!'
+  - 'D''arren!'
   answer: 1
   explanation: '"Aspaldiko" s''emplegue en retrobar a bèth un dempús de temps sense véder-lo.'
 - id: ex-01-kaixo-fc

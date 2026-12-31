@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: بغيتي بيّي ذهاب وإياب. كتطلب…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = ذهاب وإياب (حرفياً "مشي-جي"). *Joaneko txartela* غادي تكون غير ذهاب.'
 - id: ex-a2-bi2-mc2

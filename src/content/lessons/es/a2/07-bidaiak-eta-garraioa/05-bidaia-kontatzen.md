@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-bi5-mc1
     type: multiple-choice
     prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" está en…'
-    options: ['Futuro', 'Presente habitual', 'Pasado (contando un viaje)', 'Imperativo']
+    options: ["Futuro", "Presente habitual", "Pasado puntual", "Imperativo"]
     answer: 2
     explanation: '*Joan ginen* (fuimos) + *ikusi genuen* (vimos): pasado puntual — el tiempo de contar viajes. *Iaz* = el año pasado.'
   - id: ex-a2-bi5-mc2

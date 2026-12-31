@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" znaczy…'
   options:
-  - Kiedyś mieszkaliśmy w gospodarstwie, teraz mieszkamy w mieście
-  - Mieszkamy w gospodarstwie i w mieście
-  - Pojedziemy z gospodarstwa do miasta
-  - Kiedyś było miasto, teraz jest gospodarstwo
+  - 'Kiedyś mieszkaliśmy w gospodarstwie, teraz mieszkamy w mieście'
+  - 'Kiedyś mieszkaliśmy w mieście, teraz mieszkamy w gospodarstwie'
+  - 'Mieszkamy w gospodarstwie, ale pracujemy w mieście'
+  - 'Kiedyś jeździliśmy do gospodarstwa, teraz jeździmy do miasta'
   answer: 0
   explanation: '*Lehen... orain...* to formuła do porównywania w czasie "kiedyś... teraz...", bardzo typowa do mówienia o zmianach kulturowych.'
 - id: ex-a2-bz3-mc3

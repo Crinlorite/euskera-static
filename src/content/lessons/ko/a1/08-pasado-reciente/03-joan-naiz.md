@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 왜 "joan"은 dut가 아닌 naiz 조동사를 사용하나요?
   options:
-  - J로 시작하기 때문에
-  - 자동사(목적어를 갖지 않음)이기 때문에
-  - 불규칙 동사이기 때문에
-  - 1변화 동사이기 때문에
+  - '분사가 -n으로 끝나기 때문에'
+  - '자동사에 속하기 때문에'
+  - '불규칙 동사이기 때문에'
+  - '1변화 동사이기 때문에'
   answer: 1
   explanation: 목적어가 없는 동사(가다, 오다, 일어나다...)는 izan (naiz/zara/da)을 사용합니다. 목적어가 있는 동사는 ukan (dut/duzu/du)을 사용합니다.
 - id: ex-03-jn-mc3

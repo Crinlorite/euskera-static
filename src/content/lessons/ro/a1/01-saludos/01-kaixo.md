@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: „Aspaldiko” înseamnă…
   options:
-  - Pe mâine!
-  - De când nu te-am mai văzut!
-  - Bună ziua
-  - Cu plăcere
+  - 'Pe mâine dimineață!'
+  - 'Cât timp a trecut!'
+  - 'Bună ziua!'
+  - 'Cu multă plăcere!'
   answer: 1
   explanation: „Aspaldiko” se folosește atunci când te reîntâlnești cu cineva după mult timp.
 - id: ex-01-kaixo-fc

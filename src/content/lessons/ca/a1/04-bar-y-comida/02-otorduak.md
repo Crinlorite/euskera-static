@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" vol dir…'
   options:
-  - l'esmorzar
-  - el dinar del migdia
-  - el berenar
-  - el sopar
+  - 'l''esmorzar del matí'
+  - 'el dinar del migdia'
+  - 'el berenar de la tarda'
+  - 'el sopar del vespre'
   answer: 1
   explanation: '*bazkaria* és el dinar principal del migdia.'
 - id: ex-otr-mc2

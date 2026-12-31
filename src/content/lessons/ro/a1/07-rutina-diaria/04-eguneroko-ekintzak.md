@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: „Egunero gosaltzen dut” înseamnă…
   options:
-  - Am luat micul dejun azi
-  - Iau micul dejun în fiecare zi
-  - O să iau micul dejun
-  - Iau micul dejun acum
+  - 'Am luat micul dejun azi-dimineață'
+  - 'Iau micul dejun în fiecare zi'
+  - 'O să iau micul dejun mâine'
+  - 'Iau micul dejun chiar acum'
   answer: 1
   explanation: „Egunero” = în fiecare zi; „gosaltzen dut” = iau micul dejun (în mod obișnuit).
 - id: ex-04-ee-fb1

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Dlaczego „joan” używa czasownika posiłkowego naiz, a nie dut?
   options:
-  - Ponieważ zaczyna się na J
-  - Ponieważ jest to czasownik nieprzechodni (nie ma dopełnienia bliższego)
-  - Ponieważ jest to czasownik nieregularny
-  - Ponieważ jest to czasownik pierwszej koniugacji
+  - 'Ponieważ jego imiesłów kończy się na -n'
+  - 'Ponieważ jest to czasownik nieprzechodni'
+  - 'Ponieważ jest to czasownik nieregularny'
+  - 'Ponieważ jest to czasownik pierwszej koniugacji'
   answer: 1
   explanation: Czasowniki bez dopełnienia bliższego (iść, przychodzić, budzić się...) łączą się z izan (naiz/zara/da). Te, które mają dopełnienie, łączą się z ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

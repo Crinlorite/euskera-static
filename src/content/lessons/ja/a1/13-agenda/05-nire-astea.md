@@ -26,12 +26,12 @@ exercises:
   explanation: "未来形：*joan + go = joango* + *naiz* (私)。*Kiroldegira* = スポーツセンターへ (目的地を表す接尾辞 -ra)。"
 - id: ex-nast-mc2
   type: multiple-choice
-  prompt: '"土曜日にマイアレンとコーヒーを飲むために会います" =…'
+  prompt: '"今度の土曜日にマイアレンとコーヒーを飲むために会います" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (土曜日に) + *Maialenekin* (マイアレンと) + *geratuko naiz* (会います) + *kafea hartzeko* (コーヒーを飲むために)。'
 - id: ex-nast-fb1

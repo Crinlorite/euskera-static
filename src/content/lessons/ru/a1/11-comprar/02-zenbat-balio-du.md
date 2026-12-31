@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Как спросить цену товара?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: «*Zenbat balio du?*» дословно означает «сколько стоит?». Также используется более разговорное «*Zenbat da?*».
 - id: ex-prec-mc2

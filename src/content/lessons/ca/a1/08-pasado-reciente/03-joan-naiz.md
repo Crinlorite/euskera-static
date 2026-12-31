@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Per què "joan" fa servir l'auxiliar naiz i no dut?
   options:
-  - Perquè comença amb J
-  - Perquè és un verb intransitiu (no porta objecte)
-  - Perquè és un verb irregular
-  - Perquè és un verb de la primera conjugació
+  - 'Perquè el seu participi acaba en -n'
+  - 'Perquè és un verb intransitiu'
+  - 'Perquè és un verb irregular'
+  - 'Perquè és un verb de la primera conjugació'
   answer: 1
   explanation: Els verbs sense objecte (anar, venir, despertar-se...) porten l'auxiliar izan (naiz/zara/da). Els que tenen objecte porten ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

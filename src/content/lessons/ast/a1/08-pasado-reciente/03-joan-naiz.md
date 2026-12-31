@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Por qué "joan" usa l'auxiliar naiz y non dut?
   options:
-  - Porque entama con J
-  - Porque ye un verbu intransitivu (nun lleva oxetu)
-  - Porque ye un verbu irregular
-  - Porque ye un verbu de la primera conxugación
+  - 'Porque''l so participiu acaba en -n'
+  - 'Porque ye un verbu intransitivu'
+  - 'Porque ye un verbu irregular'
+  - 'Porque ye un verbu de la primera conxugación'
   answer: 1
   explanation: Los verbos ensin oxetu (dir, venir, espertase...) lleven izan (naiz/zara/da). Los que tienen oxetu lleven ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

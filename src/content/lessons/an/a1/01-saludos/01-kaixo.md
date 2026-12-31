@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" significa…'
   options:
-  - ¡Dica manyana!
-  - ¡Cuanto tiempo sin veyer-te!
-  - Buenas tardis
-  - De nada
+  - '¡Dica manyana!'
+  - '¡Cuánto tiempo!'
+  - '¡Buenas tardis!'
+  - '¡De nada!'
   answer: 1
   explanation: '"Aspaldiko" s''emplega cuan te retrobas con belún dimpués de tiempo sin veyer-lo.'
 - id: ex-01-kaixo-fc

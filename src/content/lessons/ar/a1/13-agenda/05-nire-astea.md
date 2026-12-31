@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"يوم السبت سألتقي بـ Maialen لشرب القهوة" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (يوم السبت) + *Maialenekin* (مع Maialen) + *geratuko naiz* (سألتقي) + *kafea hartzeko* (لشرب القهوة).'
 - id: ex-nast-fb1

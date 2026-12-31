@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" signifie…'
   options:
-  - Avant, nous vivions à la ferme, maintenant nous vivons en ville
-  - Nous vivons à la ferme et en ville
-  - Nous irons de la ferme à la ville
-  - Avant c'était une ville, maintenant c'est une ferme
+  - 'Avant, nous vivions à la ferme, maintenant nous vivons en ville'
+  - 'Avant, nous vivions en ville, maintenant nous vivons à la ferme'
+  - 'Nous vivons à la ferme, mais nous travaillons en ville'
+  - 'Avant, nous allions à la ferme, maintenant nous allons en ville'
   answer: 0
   explanation: '*Lehen... orain...* est la formule de comparaison temporelle "avant... maintenant..." très typique pour parler des changements culturels.'
 - id: ex-a2-bz3-mc3

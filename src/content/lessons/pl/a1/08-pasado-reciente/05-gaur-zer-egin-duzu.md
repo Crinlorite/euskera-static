@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: W zdaniu "Mikelek egunkaria irakurri du", dlaczego "Mikelek" ma końcówkę -k?
   options:
-  - Ponieważ to baskijskie imię
-  - Ponieważ jest to podmiot czasownika przechodniego (NORK)
-  - Ponieważ oznacza liczbę mnogą
-  - To błąd, powinno być tylko Mikel
+  - 'Ponieważ jest to podmiot czasownika w czasie przeszłym'
+  - 'Ponieważ jest to podmiot czasownika przechodniego'
+  - 'Ponieważ imię jest w liczbie mnogiej, jak lagunak'
+  - 'Ponieważ jest to dopełnienie czasownika przechodniego'
   answer: 1
   explanation: 'W języku baskijskim podmiot czasowników przechodnich przyjmuje znacznik NORK (-k): Mikel**ek** przeczytał gazetę.'
 - id: ex-05-gze-fb1

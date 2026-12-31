@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" oznacza, że…'
   options:
-  - Możesz iść bez umówionej wizyty
-  - Trzeba umówić wizytę na stronie internetowej
-  - Strona internetowa nie działa
-  - Oni do ciebie zadzwonią
+  - 'Możesz iść bez wcześniej umówionej wizyty'
+  - 'Trzeba umówić wizytę na stronie internetowej'
+  - 'Strona internetowa do umawiania wizyt nie działa'
+  - 'Zadzwonią do ciebie, żeby umówić wizytę'
   answer: 1
   explanation: '*Hitzordua* = wizyta (hitz + ordu: „godzina słowa”) + *eskatu* = prosić. Zwrot naszych czasów.'
 - id: ex-a2-ge2-mc3

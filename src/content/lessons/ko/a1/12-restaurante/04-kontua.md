@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: 계산서를 어떻게 요청하나요?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez*는 계산서를 요청하는 가장 일반적인 표현입니다.'
 - id: ex-kont-mc2

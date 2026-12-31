@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Was sagst du, um in einem Geschäft höflich um etwas zu bitten?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Könntest du mir… geben, bitte?". Eine höfliche und gebräuchliche Struktur.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" bedeutet …'
   options:
-  - Ich nehme es (ich kaufe es)
-  - Ich möchte es nicht
-  - Hast du es?
-  - Es ist teuer
+  - 'Ich nehme es'
+  - 'Ich möchte es nicht'
+  - 'Hast du es?'
+  - 'Es ist teuer'
   answer: 0
   explanation: '*Hartuko dut* — Futur von *hartu* (nehmen). Wird verwendet, um den Kauf zu bestätigen.'
 - id: ex-erostera-fb1

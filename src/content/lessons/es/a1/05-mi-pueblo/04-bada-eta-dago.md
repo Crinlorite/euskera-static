@@ -33,7 +33,7 @@ exercises:
   - id: ex-bd-mc3
     type: multiple-choice
     prompt: 'Diferencia clave entre "dago" y "badago":'
-    options: ["dago = está o hay; badago = «sí, hay», «sí, está»", "no hay diferencia", "dago es presente, badago es pasado", "badago es solo plural"]
+    options: ["dago es neutro, badago es afirmativo", "dago es afirmativo, badago es negativo", "dago es presente, badago es pasado", "dago es singular, badago es plural"]
     answer: 0
     explanation: '"Dago" es la forma neutra: "está" o "hay" (Hemen taberna bat dago). "Ba-" es un "sí" pegado al verbo; por eso aparece en preguntas de sí o no (Ba al dago?) y en respuestas afirmativas (Bai, badago), tan frecuentes al decir si hay algo.'
   - id: ex-bd-fc

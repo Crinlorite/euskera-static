@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Per parlar de l'escena de fons (com era el dia, on eren) en una història, quin passat faig servir?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Present"
-    - "Passat recent (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Present habitual (joaten naiz)'
+  - 'Passat recent, el d''avui (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "L'escena, la descripció i els hàbits van en imperfet. Les accions puntuals que fan avançar la història van en *burutua*."
 - id: ex-a2-ir5-fb1

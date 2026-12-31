@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Unde se plasează "ohi" într-o propoziție afirmativă?
   options:
-  - La sfârșitul propoziției
-  - Înainte de verbul principal
-  - Între participiu și auxiliar
-  - La începutul propoziției
+  - 'La sfârșit, după auxiliar'
+  - 'După participiu și fără auxiliar'
+  - 'Între participiu și auxiliar'
+  - 'La început, înaintea subiectului'
   answer: 2
   explanation: 'Participiu + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Nici în față, nici la sfârșit.'
 - id: ex-a2-et5-mc3

@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "الفرق الرئيسي بين \"dago\" و \"badago\":"
   options:
-    - "dago = يقع/تقع أو يوجد؛ badago = «نعم، يوجد»، «نعم، موجود»"
-    - "لا يوجد فرق"
-    - "dago هي للمضارع، badago للماضي"
-    - "badago هي للجمع فقط"
+  - 'dago محايدة، badago للإثبات'
+  - 'dago للإثبات، badago للنفي'
+  - 'dago للمضارع، badago للماضي'
+  - 'dago للمفرد، badago للجمع'
   answer: 0
   explanation: "\"Dago\" هي الشكل المحايد لـ \"يوجد/يقع\". \"Ba-\" هي \"نعم\" ملتصقة بالفعل؛ لذلك تظهر في أسئلة نعم أو لا (Ba al dago?) وفي الإجابات الإيجابية (Bai, badago)، وهي شائعة جدًا عند القول إن كان هناك شيء."
 - id: ex-bd-fc

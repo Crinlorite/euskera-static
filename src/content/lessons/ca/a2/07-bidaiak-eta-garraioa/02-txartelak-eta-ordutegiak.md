@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Vols un bitllet d'anada i tornada. Demanes…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = anada i tornada (literalment "anar-venir"). *Joaneko txartela* seria només d''anada.'
 - id: ex-a2-bi2-mc2

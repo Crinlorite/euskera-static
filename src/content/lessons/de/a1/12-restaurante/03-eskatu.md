@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: „Als Vorspeise nehme ich Salat“ sagt man…
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (als Vorspeise) + *entsalada hartuko dut* (ich werde Salat nehmen). Typische Struktur.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "„Für mich den Fisch“ sagt man…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — „für mich“ (Empfänger). Das ist die natürliche Redewendung, wenn man gemeinsam am Tisch bestellt."
 - id: ex-esk-fb1

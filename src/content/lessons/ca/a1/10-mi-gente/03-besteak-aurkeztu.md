@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" vol dir...'
   options:
-  - Soc la seva companya
-  - Ets el meu company
-  - Ell/a és el/la meu/meva company/a de feina
-  - Tenim un company
+  - 'Jo soc el/la seu/seva company/a de classe'
+  - 'Tu ets el/la meu/meva company/a de feina'
+  - 'Ell/a és el/la meu/meva company/a de feina'
+  - 'Ell/a és el/la meu/meva company/a de classe'
   answer: 2
   explanation: '"Bera" = ell/a, "lankidea" = company/a de feina, "da" = és.'
 - id: ex-10-03-mp

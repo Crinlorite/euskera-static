@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" està en…'
   options:
-  - Futur
-  - Present habitual
-  - Passat (explicant un viatge)
-  - Imperatiu
+  - 'Futur'
+  - 'Present habitual'
+  - 'Passat puntual'
+  - 'Imperatiu'
   answer: 2
   explanation: '*Joan ginen* (vam anar) + *ikusi genuen* (vam veure): passat puntual — el temps verbal per explicar viatges. *Iaz* = l''any passat.'
 - id: ex-a2-bi5-mc2

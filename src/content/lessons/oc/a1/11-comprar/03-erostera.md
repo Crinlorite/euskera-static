@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Qué se ditz tà demanar quauquarren amablament en ua botiga?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Me''n botatz…, se vos platz?". Estructura cortesa e frequenta.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" vò díder…'
   options:
-  - Lo prenerè (lo crompi)
-  - Non lo vòi
-  - L'as?
-  - Ei car
+  - 'Lo prenerè'
+  - 'Non lo vòi'
+  - 'L''as?'
+  - 'Ei car'
   answer: 0
   explanation: '*Hartuko dut* — futur de *hartu* (préner/gafar). S''emplega entà confirmar era crompa.'
 - id: ex-erostera-fb1

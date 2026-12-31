@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: „Ca fel întâi, voi lua salată” se spune…
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (pentru a începe) + *entsalada hartuko dut* (voi lua salată). Structură tipică.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "„Pentru mine, peștele” se spune…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — „pentru mine” (destinatarul). Este formula naturală atunci când comanzi la masă împreună cu alte persoane."
 - id: ex-esk-fb1

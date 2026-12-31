@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Hasonlítsd össze: "egunero gosaltzen dut" és "gaur gosaldu dut". Mi a különbség?'
   options:
-  - Az első jelen idő, a második jövő idő
-  - Az első szokásos cselekvés (minden nap reggelizem), a második közelmúlt (ma reggeliztem)
-  - A második nem helyes
-  - A kettő ugyanazt jelenti
+  - 'Az első szokásos cselekvés, a második közeljövő'
+  - 'Az első szokásos cselekvés, a második közelmúlt'
+  - 'Az első közelmúlt, a második szokásos cselekvés'
+  - 'A kettő ugyanazt jelenti, és felcserélhető'
   answer: 1
   explanation: 'Ez a kulcs: a particípium + segédige -tzen NÉLKÜL közelmúlt. A -tzen végződéssel szokásos cselekvés.'
 - id: ex-01-zedi-fb1

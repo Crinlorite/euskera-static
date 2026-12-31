@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Key difference between \"dago\" and \"badago\":"
   options:
-    - "dago = is or there is; badago = “yes, there is”, “yes, it is”"
-    - "there is no difference"
-    - "dago is present, badago is past"
-    - "badago is only plural"
+  - 'dago is neutral, badago is affirmative'
+  - 'dago is affirmative, badago is negative'
+  - 'dago is present, badago is past'
+  - 'dago is singular, badago is plural'
   answer: 0
   explanation: "\"Dago\" is the neutral form: \"it is\" or \"there is\" (Hemen taberna bat dago). \"Ba-\" is a \"yes\" stuck to the verb; that's why it shows up in yes/no questions (Ba al dago?) and in affirmative answers (Bai, badago), so common when saying whether there is something."
 - id: ex-bd-fc

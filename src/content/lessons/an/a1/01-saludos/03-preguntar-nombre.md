@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Cómo preguntas "Cómo te clamas?" en basco?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" significa "cuál"; "izena" significa "o nombre"; literalment "Cuál ye o tuyo nombre?".'
 - id: ex-03-pn-fb1

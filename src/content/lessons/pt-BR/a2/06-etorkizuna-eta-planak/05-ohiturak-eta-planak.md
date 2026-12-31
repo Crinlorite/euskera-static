@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Onde se coloca "ohi" em uma frase afirmativa?
   options:
-  - No final da frase
-  - Antes do verbo principal
-  - Entre o particípio e o auxiliar
-  - No início da frase
+  - 'No final, depois do auxiliar'
+  - 'Depois do particípio e sem auxiliar'
+  - 'Entre o particípio e o auxiliar'
+  - 'No início, antes do sujeito'
   answer: 2
   explanation: 'Particípio + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Nem na frente nem no final.'
 - id: ex-a2-et5-mc3

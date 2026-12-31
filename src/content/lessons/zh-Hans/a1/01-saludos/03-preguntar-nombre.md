@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 用巴斯克语怎么问“你叫什么名字？”
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: “Zein”意为“哪一个”；“izena”意为“名字”；字面意思是“你的名字是哪个？”。
 - id: ex-03-pn-fb1

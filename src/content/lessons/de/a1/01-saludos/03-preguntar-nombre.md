@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Wie fragt man auf Baskisch „Wie heißt du?“
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: „Zein“ bedeutet „welcher/welche/welches“; „izena“ bedeutet „der Name“; wörtlich „Wie ist dein Name?“
 - id: ex-03-pn-fb1

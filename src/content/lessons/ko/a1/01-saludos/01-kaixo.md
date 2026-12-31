@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko"의 의미는…'
   options:
-  - 내일 봐요!
-  - 정말 오랜만이야!
-  - 좋은 오후입니다
-  - 천만에요
+  - '내일 봐요!'
+  - '오랜만이에요!'
+  - '좋은 오후예요!'
+  - '천만에요!'
   answer: 1
   explanation: '"Aspaldiko"는 오랫동안 못 본 사람을 다시 만났을 때 사용합니다.'
 - id: ex-01-kaixo-fc

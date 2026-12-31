@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" е в…'
   options:
-  - Бъдеще време
-  - Обичайно сегашно
-  - Минало (разказ за пътуване)
-  - Повелително наклонение
+  - 'Бъдеще време'
+  - 'Обичайно сегашно'
+  - 'Еднократно минало'
+  - 'Повелително наклонение'
   answer: 2
   explanation: '*Joan ginen* (отидохме) + *ikusi genuen* (видяхме): еднократно минало — времето за разказване на пътувания. *Iaz* = миналата година.'
 - id: ex-a2-bi5-mc2

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" は…の時制です。'
   options:
-  - 未来形
-  - 習慣の現在形
-  - 過去形（旅行の話）
-  - 命令形
+  - '未来形'
+  - '習慣の現在形'
+  - '単純過去形'
+  - '命令形'
   answer: 2
   explanation: '*Joan ginen* (私たちは行きました) + *ikusi genuen* (私たちは見ました)：一点の過去 — 旅行について話すときに使う時制です。*Iaz* = 昨年。'
 - id: ex-a2-bi5-mc2

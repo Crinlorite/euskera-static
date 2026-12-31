@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Pa charrar d'a escena de fundo (cómo yera o día, an yeran) en una historia, qué pasau faigo servir?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Present"
-    - "Pasau recient (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Present habitual (joaten naiz)'
+  - 'Pasau recient, o de hue (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "A escena, a descripción y os habitos van en imperfecto. As accions puntuals que fan abanzar a historia van en burutua."
 - id: ex-a2-ir5-fb1

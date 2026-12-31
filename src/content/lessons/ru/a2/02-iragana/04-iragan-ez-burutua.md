@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" означает…'
   options:
-  - Я работал в Бильбао (привычка)
-  - Я поработал в Бильбао
-  - Я буду работать в Бильбао
-  - Я работал в Бильбао один день
+  - 'Раньше я работал в Бильбао'
+  - 'Сегодня я поработал в Бильбао'
+  - 'Скоро я буду работать в Бильбао'
+  - 'Однажды я поработал в Бильбао'
   answer: 0
   explanation: '*Egiten nuen* — это имперфект: привычка или повторяющееся действие в прошлом.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: В чём разница между "irakurri nuen" и "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = я прочитал (завершённое действие); "irakurtzen nuen" = я читал (привычка)'
-  - Разницы нет
+  - '"Irakurri nuen" = я прочитал; "irakurtzen nuen" = я читал'
   - '"Irakurri nuen" = я читал; "irakurtzen nuen" = я прочитал'
-  - '"Irakurri nuen" — это настоящее время, "irakurtzen nuen" — прошедшее'
+  - '"Irakurri nuen" = я читал; "irakurtzen nuen" = я буду читать'
+  - '"Irakurri nuen" = я читаю; "irakurtzen nuen" = я прочитал'
   answer: 0
   explanation: 'Это ключевое противопоставление уровня А2: причастие = однократное действие; -tzen + вспомогательный глагол в прошедшем времени = привычка или действие в процессе.'
 - id: ex-a2-ir4-fb1

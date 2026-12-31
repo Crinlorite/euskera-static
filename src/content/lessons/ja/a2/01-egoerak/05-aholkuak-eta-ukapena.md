@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 「Hobe duzu deskantsatzea」は…です。
   options:
-  - あなたは休みました
-  - 私は休みます
-  - 休まないでください
-  - 休んだ方が良いです
+  - '前よりよく休めました'
+  - 'もっとよく休みたいです'
+  - '休まない方が良いです'
+  - '休んだ方が良いです'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = 「（君が）～する方が良い」 — アドバイスをするための重要な表現です。'
 - id: ex-a2-eg5-fb1

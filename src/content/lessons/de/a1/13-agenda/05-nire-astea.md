@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"Am Samstag treffe ich mich mit Maialen auf einen Kaffee" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (am Samstag) + *Maialenekin* (mit Maialen) + *geratuko naiz* (ich werde mich treffen) + *kafea hartzeko* (um einen Kaffee zu trinken).'
 - id: ex-nast-fb1

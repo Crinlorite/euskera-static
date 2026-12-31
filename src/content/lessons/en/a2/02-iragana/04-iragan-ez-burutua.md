@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" means…'
   options:
-  - I used to work in Bilbao (habit)
-  - I have worked in Bilbao
-  - I am going to work in Bilbao
-  - I worked in Bilbao one day
+  - 'I used to work in Bilbao'
+  - 'I have worked in Bilbao'
+  - 'I am going to work in Bilbao'
+  - 'I worked in Bilbao one day'
   answer: 0
   explanation: '*Egiten nuen* is imperfect: a habit or repeated action in the past.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: What's the difference between "irakurri nuen" and "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = I read (completed event); "irakurtzen nuen" = I used to read (habit)'
-  - There is no difference
+  - '"Irakurri nuen" = I read; "irakurtzen nuen" = I used to read'
+  - '"Irakurri nuen" = I used to read; "irakurtzen nuen" = I read'
   - '"Irakurri nuen" = I used to read; "irakurtzen nuen" = I have read'
-  - '"Irakurri nuen" is present, "irakurtzen nuen" is past'
+  - '"Irakurri nuen" = I am reading; "irakurtzen nuen" = I read'
   answer: 0
   explanation: 'It''s the key opposition from A2: participle = specific event; -tzen + past auxiliary = habit or ongoing action.'
 - id: ex-a2-ir4-fb1

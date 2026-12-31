@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"De primeru, voi tomar ensalada" dizse…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (pa entamar) + *entsalada hartuko dut* (tomaré ensalada). Estructura típica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Pa min, el pescáu\" dizse…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"pa min\" (destinatariu). Ye la fórmula natural al pidir nuna mesa compartida."
 - id: ex-esk-fb1

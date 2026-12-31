@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"Gaawu dinaa dajee ak Maialen ngir naan kafe" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (gaawu) + *Maialenekin* (ak Maialen) + *geratuko naiz* (dinaa dajee) + *kafea hartzeko* (ngir naan kafe).'
 - id: ex-nast-fb1

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: How do you ask "What's your name?" in Basque?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" means "which"; "izena" means "the name"; literally "Which is your name?".'
 - id: ex-03-pn-fb1

@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Com li prepauses a un amic "vòs vier a sopar?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "vòs vier...?". *Afaltzera* = "a sopar" (cas NORA damb vèrb).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"D''acòrd, a quina ora quedam?" se ditz…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — d''acòrd. *Geratuko gara* — "quedaram" (futur de *geratu*).'
 - id: ex-laf-fb1

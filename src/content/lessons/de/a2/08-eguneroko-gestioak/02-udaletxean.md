@@ -22,12 +22,12 @@ exercises:
   explanation: '*Errolda* = das Melderegister; *errolda-agiria* = der Meldenachweis (ohne Unterschrift). Das meistgefragte Dokument im Rathaus.'
 - id: ex-a2-ge2-mc2
   type: multiple-choice
-  prompt: '"Hitzordua eskatu behar duzu webgunean" bedeutet, dass...'
+  prompt: '"Hitzordua eskatu behar duzu webgunean" bedeutet…'
   options:
-  - Du kannst ohne Termin gehen
-  - Man muss online einen Termin vereinbaren
-  - Die Webseite funktioniert nicht
-  - Sie werden dich anrufen
+  - 'Du kannst ohne vorherigen Termin hingehen'
+  - 'Man muss online einen Termin vereinbaren'
+  - 'Die Webseite für Termine funktioniert nicht'
+  - 'Man wird dich anrufen, um dir einen Termin zu geben'
   answer: 1
   explanation: '*Hitzordua* = der Termin (hitz + ordu: „Stunde des Wortes“) + *eskatu* = bitten/anfordern. Der Satz unserer Zeit.'
 - id: ex-a2-ge2-mc3

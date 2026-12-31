@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" bedeutet...'
   options:
-  - Ich bin sein/ihr Kollege/ihre Kollegin
-  - Du bist mein Kollege
-  - Er/Sie ist mein/e Arbeitskollege/Arbeitskollegin
-  - Wir haben einen Kollegen
+  - 'Ich bin sein/e Studienkollege/-kollegin'
+  - 'Du bist mein/e Arbeitskollege/-kollegin'
+  - 'Er/Sie ist mein/e Arbeitskollege/-kollegin'
+  - 'Er/Sie ist mein/e Studienkollege/-kollegin'
   answer: 2
   explanation: „Bera“ = er/sie, „lankidea“ = Arbeitskollege/Arbeitskollegin, „da“ = ist.
 - id: ex-10-03-mp

@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Scegli il piano ben ordinato per le vacanze:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: I connettori d'ordine che già conosci (*lehenengo, gero, azkenik*) + futuro = il piano perfetto. Le altre mescolano tempi verbali impossibili (*atzo/bihar* con il tempo sbagliato).
 - id: ex-a2-bi4-fb1

@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: A "Zer ordutan esnatzen zara?" jelentése…
   options:
-  - Hány óra van?
-  - Hány órakor ébredsz?
-  - Mikor fekszel le?
-  - Mit reggelizel?
+  - 'Hány óra van most?'
+  - 'Hány órakor ébredsz?'
+  - 'Hány órakor fekszel le?'
+  - 'Hány órakor reggelizel?'
   answer: 1
   explanation: '"Zer ordutan…?" = "hány órakor…?". A "-tan" toldalék a "…órakor" szerepét tölti be.'
 - id: ex-05-ne-mc2

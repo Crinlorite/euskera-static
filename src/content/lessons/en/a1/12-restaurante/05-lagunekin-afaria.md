@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: How do you ask a friend "do you want to come for dinner?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "do you want to come...?". *Afaltzera* = "to dinner" (NORA case with a verb).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"Okay, what time shall we meet?" is said...'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — okay. *Geratuko gara* — "we will meet" (future tense of *geratu*).'
 - id: ex-laf-fb1

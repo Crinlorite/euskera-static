@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "如何要一张两人桌？"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = “一张两人桌”。*-entzat* 是“为了”；前面有数字时，名词不带冠词（bi lagun + -entzat）。"
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" 的意思是……'
   options:
-  - 我想付款
-  - 我想预订
-  - 有位子吗？
-  - 我饿了
+  - '我想结账'
+  - '我想预订'
+  - '我想取消预订'
+  - '我想换桌'
   answer: 1
   explanation: '*Erreserba egin* — “预订”。*Nahi dut* — “我想要”。'
 - id: ex-jat1-fb1

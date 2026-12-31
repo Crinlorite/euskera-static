@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — 週の最初の日です（直訳は「週の-最初-の日」）。'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: 「asteburua」とは何のことでしょう？
+  prompt: '「asteburua」の意味は何でしょう？'
   options:
-  - 月曜日
-  - 火曜日
-  - 週末（土日）
-  - 水曜日
+  - '週の初め'
+  - '平日'
+  - '週末'
+  - '来週'
   answer: 2
   explanation: '*Asteburua* — 週末のことです。直訳は「週の終わり」です。'
 - id: ex-eg-fb1

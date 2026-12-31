@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Как попросить столик на двоих?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"столик для двоих\". *-entzat* — это «для»; если впереди стоит число, существительное идёт без артикля (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означает…'
   options:
-  - Я хочу заплатить
-  - Я хочу забронировать столик
-  - Есть свободные места?
-  - Я голоден/голодна
+  - 'Я хочу оплатить счёт'
+  - 'Я хочу забронировать столик'
+  - 'Я хочу отменить бронирование'
+  - 'Я хочу пересесть за другой столик'
   answer: 1
   explanation: '*Erreserba egin* — "забронировать". *Nahi dut* — "я хочу".'
 - id: ex-jat1-fb1

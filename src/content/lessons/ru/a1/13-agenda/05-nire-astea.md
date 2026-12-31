@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"В субботу я встречусь с Майален выпить кофе" =…'
   options:
-  - Larunbatean Maialenekin geratuko naiz kafea hartzeko
-  - Larunbat Maialen kafea hartu
-  - Maialen larunbatean kafea du
-  - Larunbatean kafea Maialenekin
+  - 'Larunbatean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz kafea hartzeko'
+  - 'Igandean Maialenekin geratuko naiz kafea hartzeko'
+  - 'Larunbatero Maialenekin geratzen naiz bazkaltzeko'
   answer: 0
   explanation: '*Larunbatean* (в субботу) + *Maialenekin* (с Майален) + *geratuko naiz* (встречусь) + *kafea hartzeko* (чтобы выпить кофе).'
 - id: ex-nast-fb1

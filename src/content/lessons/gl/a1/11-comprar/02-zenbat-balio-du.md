@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Como preguntas o prezo dun produto?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" é literal "canto vale?". Tamén se usa "Zenbat da?" máis coloquial.'
 - id: ex-prec-mc2

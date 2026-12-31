@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Where is "ohi" placed in an affirmative sentence?
   options:
-  - At the end of the sentence
-  - Before the main verb
-  - Between the participle and the auxiliary
-  - At the beginning of the sentence
+  - 'At the end, after the auxiliary'
+  - 'After the participle and with no auxiliary'
+  - 'Between the participle and the auxiliary'
+  - 'At the beginning, before the subject'
   answer: 2
   explanation: 'Participle + **ohi** + auxiliary: bazkaldu **ohi** dugu, etorri **ohi** da. Not at the beginning or at the end.'
 - id: ex-a2-et5-mc3

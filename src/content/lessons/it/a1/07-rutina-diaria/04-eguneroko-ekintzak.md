@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
   options:
-  - Ho fatto colazione oggi
-  - Faccio colazione tutti i giorni
-  - Sto per fare colazione
-  - Sto facendo colazione
+  - 'Ho fatto colazione questa mattina'
+  - 'Faccio colazione tutti i giorni'
+  - 'Farò colazione domani mattina'
+  - 'Sto facendo colazione adesso'
   answer: 1
   explanation: '"Egunero" = tutti i giorni; "gosaltzen dut" = faccio colazione (abitualmente).'
 - id: ex-04-ee-fb1

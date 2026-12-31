@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Кое от тези е ДИВО животно?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = глиганът (basa + urde, "горско прасе"). Кравата, овцата и кокошката са от стопанството.'
+  explanation: '*Basurdea* = глиганът (basa + urde, "горско прасе"). Кравата, овцата и кучето са домашни животни.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" означава…'

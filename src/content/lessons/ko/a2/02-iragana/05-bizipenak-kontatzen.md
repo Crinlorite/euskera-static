@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "이야기 속 배경 장면(날씨가 어땠는지, 어디에 있었는지 등)에 대해 말할 때, 어떤 과거 시제를 사용하나요?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "현재 시제"
-    - "최근 과거 (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - '습관적 현재 (joaten naiz)'
+  - '최근 과거, 오늘 있었던 일에 쓰는 시제 (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "장면, 묘사, 습관은 미완료 과거로 표현합니다. 이야기를 진행시키는 특정 시점의 행동은 burutua로 표현합니다."
 - id: ex-a2-ir5-fb1

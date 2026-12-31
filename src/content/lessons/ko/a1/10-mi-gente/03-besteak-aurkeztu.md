@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da"의 의미는...'
   options:
-  - 저는 그의 동료입니다
-  - 당신은 제 동료입니다
-  - 그/그녀는 제 직장 동료입니다
-  - 우리에게는 동료가 있습니다
+  - '저는 그/그녀의 학교 친구입니다'
+  - '당신은 제 직장 동료입니다'
+  - '그/그녀는 제 직장 동료입니다'
+  - '그/그녀는 제 학교 친구입니다'
   answer: 2
   explanation: '"Bera" = 그/그녀, "lankidea" = 직장 동료, "da" = ~입니다.'
 - id: ex-10-03-mp

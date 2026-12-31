@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Vuoi un biglietto di andata e ritorno. Chiedi…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = andata e ritorno (letteralmente "andare-venire"). *Joaneko txartela* sarebbe solo andata.'
 - id: ex-a2-bi2-mc2

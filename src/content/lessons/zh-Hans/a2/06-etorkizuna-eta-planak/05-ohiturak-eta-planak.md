@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '在肯定句中，"ohi" 放在哪里？'
   options:
-  - 句子末尾
-  - 主动词之前
-  - 分词和助动词之间
-  - 句子开头
+  - '句末，助动词之后'
+  - '分词之后且不带助动词'
+  - '分词和助动词之间'
+  - '句首，主语之前'
   answer: 2
   explanation: 分词 + **ohi** + 助动词：bazkaldu **ohi** dugu, etorri **ohi** da。既不在前面也不在末尾。
 - id: ex-a2-et5-mc3

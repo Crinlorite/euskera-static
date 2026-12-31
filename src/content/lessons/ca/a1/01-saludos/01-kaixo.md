@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" vol dir…'
   options:
-  - Fins demà!
-  - Quant de temps sense veure't!
-  - Bona tarda
-  - De res
+  - 'Fins demà al matí!'
+  - 'Quant de temps!'
+  - 'Bona tarda a tothom!'
+  - 'De res!'
   answer: 1
   explanation: '"Aspaldiko" es fa servir en retrobar-te amb algú després de molt de temps sense veure''l.'
 - id: ex-01-kaixo-fc

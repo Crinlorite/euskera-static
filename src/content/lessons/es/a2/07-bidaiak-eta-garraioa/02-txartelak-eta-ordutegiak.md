@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-bi2-mc1
     type: multiple-choice
     prompt: 'Quieres un billete de ida y vuelta. Pides…'
-    options: ['Joaneko txartel bat', 'Joan-etorriko txartel bat', 'Bi joaneko txartel', 'Txartel gabe']
+    options: ["Joaneko txartel bat", "Joan-etorriko txartel bat", "Joaneko bi txartel", "Bihar goizeko txartel bat"]
     answer: 1
     explanation: '*Joan-etorria* = ida y vuelta (literalmente "ir-venir"). *Joaneko txartela* sería solo de ida.'
   - id: ex-a2-bi2-mc2

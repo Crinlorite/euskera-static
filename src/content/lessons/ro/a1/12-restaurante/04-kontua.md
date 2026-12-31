@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Cum ceri nota de plată?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* este formula universală pentru a cere nota de plată.'
 - id: ex-kont-mc2

@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Ci plaat bu njëkk, dinaa jël salaad" dees na ko wax…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (ngir tàmbali) + *entsalada hartuko dut* (dinaa jël salaad). Anam bu bare.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Ngir man, jën\" dees na ko wax…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"ngir man\" (ki ñuy jagleel). Kàddu bu yomb la bu ñuy laaj ci taabal bu ñu bokk."
 - id: ex-esk-fb1

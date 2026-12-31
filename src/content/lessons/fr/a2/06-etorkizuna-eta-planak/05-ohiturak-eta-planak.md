@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Où se place "ohi" dans une phrase affirmative ?
   options:
-  - À la fin de la phrase
-  - Avant le verbe principal
-  - Entre le participe et l'auxiliaire
-  - Au début de la phrase
+  - 'À la fin, après l''auxiliaire'
+  - 'Après le participe et sans auxiliaire'
+  - 'Entre le participe et l''auxiliaire'
+  - 'Au début, devant le sujet'
   answer: 2
   explanation: 'Participe + **ohi** + auxiliaire : bazkaldu **ohi** dugu, etorri **ohi** da. Ni devant, ni à la fin.'
 - id: ex-a2-et5-mc3

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Tu veux un billet aller-retour. Tu demandes...
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = aller-retour (littéralement « aller-venir »). *Joaneko txartela* serait pour un aller simple.'
 - id: ex-a2-bi2-mc2

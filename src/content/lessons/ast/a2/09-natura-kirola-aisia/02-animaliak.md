@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: ¿Cuál d'estos ye un animal SELVAXE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = el xabaril (basa + urde, "gochu del monte"). Vaca, oveya y pita son del caseríu.'
+  explanation: '*Basurdea* = el xabaril (basa + urde, "gochu del monte"). La vaca, la oveya y el perru son domésticos.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" quier dicir…'

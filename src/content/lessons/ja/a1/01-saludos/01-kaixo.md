@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: 「Aspaldiko」の意味は…
   options:
-  - また明日！
-  - 久しぶり！
-  - こんにちは（午後）
-  - どういたしまして
+  - 'また明日！'
+  - '久しぶり！'
+  - 'こんにちは！'
+  - 'どういたしまして！'
   answer: 1
   explanation: 「Aspaldiko」は、しばらく会っていなかった人に再会したときに使います。
 - id: ex-01-kaixo-fc

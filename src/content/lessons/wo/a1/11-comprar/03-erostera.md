@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Lan nga wax bu nga laaj yëf ci bitik, ci anam bu yaru?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Ndax mën nga ma jox…, ngir Yàlla?". Tëral bu yaru te bu bari.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" mooy…'
   options:
-  - Dinaa ko jël (dama koy jënd)
-  - Bëgguma ko
-  - Ndax am nga ko?
-  - Seer na
+  - 'Dinaa ko jël'
+  - 'Bëgguma ko'
+  - 'Ndax am nga ko?'
+  - 'Seer na'
   answer: 0
   explanation: '*Hartuko dut* — futir bu *hartu* (jël). Dees na ko jëfandikoo ngir dëggal jënd bi.'
 - id: ex-erostera-fb1

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" c''est…'
   options:
-  - Tu t'es reposé
-  - Je vais me reposer
-  - Ne te repose pas
-  - Il vaut mieux que tu te reposes
+  - 'Tu t''es mieux reposé'
+  - 'Je veux mieux me reposer'
+  - 'Il vaut mieux que tu ne te reposes pas'
+  - 'Il vaut mieux que tu te reposes'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = « il vaut mieux que (tu)… » — formule clé pour donner des conseils.'
 - id: ex-a2-eg5-fb1

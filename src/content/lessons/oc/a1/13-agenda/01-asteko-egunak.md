@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — prumèr dia dera setmana (literaument "prumèr-dia-dera-setmana").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Quin dia ei "asteburua"?
+  prompt: 'Qué vò díder "asteburua"?'
   options:
-  - deluns
-  - dimars
-  - fin de setmana (dissabte-dimenge)
-  - dimèrcles
+  - 'eth començament dera setmana'
+  - 'un dia laborau'
+  - 'era fin de setmana'
+  - 'era setmana que ven'
   answer: 2
   explanation: '*Asteburua* — fin de setmana, literaument "eth finau de setmana".'
 - id: ex-eg-fb1

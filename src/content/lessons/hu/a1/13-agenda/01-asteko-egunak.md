@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — szó szerint "a hét első napja".'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Melyik nap az "asteburua"?
+  prompt: 'Mit jelent az "asteburua"?'
   options:
-  - hétfő
-  - kedd
-  - hétvége (szombat-vasárnap)
-  - szerda
+  - 'a hét eleje'
+  - 'egy munkanap'
+  - 'a hétvége'
+  - 'a jövő hét'
   answer: 2
   explanation: '*Asteburua* — hétvége, szó szerint "a hét vége".'
 - id: ex-eg-fb1

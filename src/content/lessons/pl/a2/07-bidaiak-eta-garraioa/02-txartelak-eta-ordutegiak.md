@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Chcesz bilet w obie strony. Prosisz o…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = w obie strony (dosłownie „iść-przyjść”). *Joaneko txartela* to bilet w jedną stronę.'
 - id: ex-a2-bi2-mc2

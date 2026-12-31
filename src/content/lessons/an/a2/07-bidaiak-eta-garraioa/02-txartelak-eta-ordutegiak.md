@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Quiers un billet d'ida y tornada. Demandas…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = ida y tornada (literalment "ir-venir"). *Joaneko txartela* sería nomás d''ida.'
 - id: ex-a2-bi2-mc2

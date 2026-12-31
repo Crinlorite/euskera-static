@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Come primo, prenderò l''insalata" si dice…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (per cominciare) + *entsalada hartuko dut* (prenderò l''insalata). Struttura tipica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Per me, il pesce\" si dice…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"per me\" (destinatario). È la formula naturale quando si ordina in compagnia."
 - id: ex-esk-fb1

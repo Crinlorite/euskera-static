@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean"는 ...라는 뜻입니다.'
   options:
-  - 예약 없이 가도 됩니다
-  - 웹사이트에서 예약해야 합니다
-  - 웹사이트가 작동하지 않습니다
-  - 그들이 당신에게 전화할 겁니다
+  - '예약 없이 가도 됩니다'
+  - '웹사이트에서 예약해야 합니다'
+  - '예약 웹사이트가 작동하지 않습니다'
+  - '예약을 잡아 주려고 전화할 겁니다'
   answer: 1
   explanation: '*Hitzordua* = 예약 (hitz + ordu: "말의 시간") + *eskatu* = 요청하다. 우리 시대의 문장이죠.'
 - id: ex-a2-ge2-mc3

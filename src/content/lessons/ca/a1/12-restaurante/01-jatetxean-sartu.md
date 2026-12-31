@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Com demanes una taula per a dues persones?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"una taula per a dues persones\". *-entzat* és \"per a\"; amb un número al davant el nom va sense article (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" vol dir…'
   options:
-  - Vull pagar
-  - Vull fer una reserva
-  - Hi ha lloc?
-  - Tinc gana
+  - 'Vull pagar el compte'
+  - 'Vull fer una reserva'
+  - 'Vull anul·lar una reserva'
+  - 'Vull canviar de taula'
   answer: 1
   explanation: '*Erreserba egin* — "fer una reserva". *Nahi dut* — "vull".'
 - id: ex-jat1-fb1

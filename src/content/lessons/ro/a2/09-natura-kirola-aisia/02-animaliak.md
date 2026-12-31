@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Care dintre acestea este un animal SĂLBATIC?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = mistrețul (basa + urde, "porc de pădure"). Vaca, oaia și găina sunt de la fermă.'
+  explanation: '*Basurdea* = mistrețul (basa + urde, "porc de pădure"). Vaca, oaia și câinele sunt animale domestice.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" înseamnă…'

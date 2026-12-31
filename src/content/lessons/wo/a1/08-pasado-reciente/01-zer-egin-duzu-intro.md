@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Méngaleel: "egunero gosaltzen dut" ak "gaur gosaldu dut". Lan mooy wuute gi?'
   options:
-  - Bu njëkk prezan la, bu ñaareel futir la
-  - Bu njëkk lu doon la (damay ndékki bés bu ne), bu ñaareel pase bu jege la (ndékki naa téy)
-  - Bu ñaareel baaxul
-  - Ñaar yi benn maanaa lañu
+  - 'Bu njëkk lu doon la, bu ñaareel futir bu jege la'
+  - 'Bu njëkk lu doon la, bu ñaareel pase bu jege la'
+  - 'Bu njëkk pase bu jege la, bu ñaareel lu doon la'
+  - 'Ñaar yi benn maanaa lañu te mën nañu leen weccoo'
   answer: 1
   explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñàkk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
 - id: ex-01-zedi-fb1

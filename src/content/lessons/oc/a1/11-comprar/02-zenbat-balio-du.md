@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Com demandes eth prètz d'un producte?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" ei literaument "quant vau?". Tanben s''emplegue "Zenbat da?" mès colloquiau.'
 - id: ex-prec-mc2

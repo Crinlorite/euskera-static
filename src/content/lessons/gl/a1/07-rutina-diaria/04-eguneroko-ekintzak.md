@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" significa…'
   options:
-  - Almorcei hoxe
-  - Almorzo todos os días
-  - Vou almorzar
-  - Estou almorzando
+  - 'Almorcei esta mañá'
+  - 'Almorzo todos os días'
+  - 'Vou almorzar mañá'
+  - 'Estou almorzando agora'
   answer: 1
   explanation: '"Egunero" = todos os días; "gosaltzen dut" = almorzo (habitualmente).'
 - id: ex-04-ee-fb1

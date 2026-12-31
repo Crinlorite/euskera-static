@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Para falar da escena de fondo (como era o día, onde estaban) nunha historia, que pasado uso?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Presente"
-    - "Pasado recente (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Presente habitual (joaten naiz)'
+  - 'Pasado recente, o de hoxe (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "A escena, a descrición e os hábitos van en imperfecto. As accións puntuais que fan avanzar a historia van en burutua."
 - id: ex-a2-ir5-fb1

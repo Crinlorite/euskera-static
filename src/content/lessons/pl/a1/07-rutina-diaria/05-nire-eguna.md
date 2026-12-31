@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" znaczy…'
   options:
-  - Która jest godzina?
-  - O której godzinie się budzisz?
-  - Kiedy idziesz spać?
-  - Co jesz na śniadanie?
+  - 'Która jest teraz godzina?'
+  - 'O której godzinie się budzisz?'
+  - 'O której godzinie idziesz spać?'
+  - 'O której godzinie jesz śniadanie?'
   answer: 1
   explanation: '"Zer ordutan…?" = "o której godzinie…?". Przyrostek "-tan" pełni funkcję "o (godzinie)".'
 - id: ex-05-ne-mc2

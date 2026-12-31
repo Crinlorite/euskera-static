@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — primer día d''a semana (literalment "primer-día-d''a-semana").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Qué día ye "asteburua"?
+  prompt: 'Qué significa "asteburua"?'
   options:
-  - luns
-  - martz
-  - fin de semana (sabado-domingo)
-  - miércols
+  - 'o prencipio d''a semana'
+  - 'un día de treballo'
+  - 'a fin de semana'
+  - 'a semana que viene'
   answer: 2
   explanation: '*Asteburua* — fin de semana, literal "o final d''a semana".'
 - id: ex-eg-fb1

@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" signifie…'
   options:
-  - Quelle heure est-il ?
-  - À quelle heure te réveilles-tu ?
-  - Quand te couches-tu ?
-  - Que prends-tu au petit-déjeuner ?
+  - 'Quelle heure est-il maintenant ?'
+  - 'À quelle heure te réveilles-tu ?'
+  - 'À quelle heure te couches-tu ?'
+  - 'À quelle heure prends-tu le petit-déjeuner ?'
   answer: 1
   explanation: '"Zer ordutan…?" = "à quelle heure…?". Le suffixe "-tan" équivaut à "à (telle heure)".'
 - id: ex-05-ne-mc2

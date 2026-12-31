@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" significa...'
   options:
-  - Son a súa compañeira
-  - Es o meu compañeiro
-  - El/ela é o meu compañeiro/a de traballo
-  - Temos un compañeiro
+  - 'Eu son o seu compañeiro/a de instituto'
+  - 'Ti es o meu compañeiro/a de traballo'
+  - 'El/ela é o meu compañeiro/a de traballo'
+  - 'El/ela é o meu compañeiro/a de instituto'
   answer: 2
   explanation: '"Bera" = el/ela, "lankidea" = compañeiro/a de traballo, "da" = é.'
 - id: ex-10-03-mp

@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" significa…'
   options:
-  - Que hora é?
-  - A que hora espertas?
-  - Cando te deitas?
-  - Que almorzas?
+  - 'Que hora é agora mesmo?'
+  - 'A que hora espertas?'
+  - 'A que hora te deitas?'
+  - 'A que hora almorzas?'
   answer: 1
   explanation: '"Zer ordutan…?" = "a que hora…?". O sufixo "-tan" fai as funcións de "ás (horas)".'
 - id: ex-05-ne-mc2

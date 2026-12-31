@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: お店で丁寧に何かを頼むとき、何と言いますか？
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = 「〜をいただけますか？」。丁寧でよく使われる言い方です。'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" の意味は…'
   options:
-  - それをいただきます（それを買います）
-  - それは要りません
-  - それはありますか？
-  - それは高いです
+  - 'それをいただきます'
+  - 'それは要りません'
+  - 'それはありますか？'
+  - 'それは高いです'
   answer: 0
   explanation: '*Hartuko dut* — *hartu*（取る）の未来形。買うものを決めるときに使います。'
 - id: ex-erostera-fb1

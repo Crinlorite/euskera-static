@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" significa che…'
   options:
-  - Puoi andare senza appuntamento
-  - Bisogna chiedere un appuntamento sul sito web
-  - Il sito web non funziona
-  - Ti chiameranno loro
+  - 'Puoi andare senza appuntamento'
+  - 'Bisogna chiedere un appuntamento sul sito web'
+  - 'Il sito web per gli appuntamenti non funziona'
+  - 'Ti chiameranno per darti un appuntamento'
   answer: 1
   explanation: '*Hitzordua* = l''appuntamento (hitz + ordu: "ora della parola") + *eskatu* = chiedere. La frase dei nostri tempi.'
 - id: ex-a2-ge2-mc3

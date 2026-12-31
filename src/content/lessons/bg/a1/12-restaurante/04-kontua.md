@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Как поискваш сметката?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* е универсалната формула за искане на сметката.'
 - id: ex-kont-mc2

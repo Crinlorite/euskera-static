@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Quale di questi è un animale SELVATICO?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = il cinghiale (basa + urde, "maiale del bosco"). Mucca, pecora e gallina sono del casolare.'
+  explanation: '*Basurdea* = il cinghiale (basa + urde, "maiale del bosco"). Mucca, pecora e cane sono animali domestici.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" significa…'

@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" signifique…'
   options:
-  - È esdejoat aué
-  - Esdejoi toti es dies
-  - Anarè a esdejoar
-  - Sò en tot esdejoar
+  - 'È esdejoat aguest maitin'
+  - 'Esdejoi toti es dies'
+  - 'Esdejoarè deman maitin'
+  - 'Sò en tot esdejoar ara'
   answer: 1
   explanation: '"Egunero" = toti es dies; "gosaltzen dut" = esdejoi (abituaument).'
 - id: ex-04-ee-fb1

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" is in…'
   options:
-  - Future
-  - Habitual present
-  - Past (recounting a trip)
-  - Imperative
+  - 'Future'
+  - 'Habitual present'
+  - 'Simple past'
+  - 'Imperative'
   answer: 2
   explanation: '*Joan ginen* (we went) + *ikusi genuen* (we saw): simple past — the tense for recounting trips. *Iaz* = last year.'
 - id: ex-a2-bi5-mc2

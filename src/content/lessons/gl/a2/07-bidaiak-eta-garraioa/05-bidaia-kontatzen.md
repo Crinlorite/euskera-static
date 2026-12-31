@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" está en…'
   options:
-  - Futuro
-  - Presente habitual
-  - Pasado (contando unha viaxe)
-  - Imperativo
+  - 'Futuro'
+  - 'Presente habitual'
+  - 'Pasado puntual'
+  - 'Imperativo'
   answer: 2
   explanation: '*Joan ginen* (fomos) + *ikusi genuen* (vimos): pasado puntual — o tempo de contar viaxes. *Iaz* = o ano pasado.'
 - id: ex-a2-bi5-mc2

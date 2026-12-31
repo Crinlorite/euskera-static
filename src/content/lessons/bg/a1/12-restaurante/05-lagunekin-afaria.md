@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Как предлагаш на приятел "искаш ли да дойдеш на вечеря?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "искаш ли да дойдеш...?". *Afaltzera* = "на вечеря" (падеж NORA с глагол).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"Добре, в колко часа ще се видим?" се казва…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — добре, съгласен. *Geratuko gara* — "ще се срещнем" (бъдеще време на *geratu*).'
 - id: ex-laf-fb1

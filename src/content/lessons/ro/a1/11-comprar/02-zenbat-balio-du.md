@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Cum întrebi prețul unui produs?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" înseamnă literal "cât valorează?". Se folosește și "Zenbat da?", care este mai colocvial.'
 - id: ex-prec-mc2

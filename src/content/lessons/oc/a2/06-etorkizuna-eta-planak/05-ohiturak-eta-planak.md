@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: A on se plaçe "ohi" en ua frasa afirmativa?
   options:
-  - Ath finau dera frasa
-  - Deuant deth vèrb principau
-  - Entre eth participi e er auxiliar
-  - Ath començament dera frasa
+  - 'Ath finau, darrèr der auxiliar'
+  - 'Darrèr deth participi e sense auxiliar'
+  - 'Entre eth participi e er auxiliar'
+  - 'Ath començament, deuant deth subjècte'
   answer: 2
   explanation: 'Participi + **ohi** + auxiliar: bazkaldu **ohi** dugu, etorri **ohi** da. Ne deuant ne ath finau.'
 - id: ex-a2-et5-mc3

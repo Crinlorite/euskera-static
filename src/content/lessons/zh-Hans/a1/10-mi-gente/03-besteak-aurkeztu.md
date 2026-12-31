@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" 的意思是...'
   options:
-  - 我是他的同事
-  - 你是我的同事
-  - 他/她是我的同事
-  - 我们有一个同事
+  - '我是他/她的同学'
+  - '你是我的同事'
+  - '他/她是我的同事'
+  - '他/她是我的同学'
   answer: 2
   explanation: '"Bera" = 他/她，"lankidea" = 同事，"da" = 是。'
 - id: ex-10-03-mp

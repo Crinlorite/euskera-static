@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Чтобы описать фон действия (каким был день, где все находились) в истории, какое прошедшее время использовать?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Настоящее время"
-    - "Недавнее прошедшее (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Настоящее время для привычек (joaten naiz)'
+  - 'Недавнее прошедшее (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Сцена, описание и привычные действия передаются имперфектом. Единичные действия, которые двигают историю вперёд, передаются с помощью *burutua*."
 - id: ex-a2-ir5-fb1

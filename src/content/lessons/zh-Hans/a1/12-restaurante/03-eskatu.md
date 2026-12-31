@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: “前菜，我要点沙拉”怎么说……
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko*（前菜……）+ *entsalada hartuko dut*（我要点沙拉）。这是典型的句式。'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "“我点鱼”怎么说……"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* —“我这边要……”（表示为谁点的）。在和别人一起点餐时，这是很自然的说法。"
 - id: ex-esk-fb1

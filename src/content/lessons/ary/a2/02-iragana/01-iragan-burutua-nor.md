@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: شنو هي الصيغة ديال "izan" فالماضي مع "ni" (أنا)؟
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* هو الماضي ديال *izan* مع "أنا": "كنت".'
 - id: ex-a2-ir1-mc2

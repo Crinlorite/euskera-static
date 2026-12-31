@@ -12,9 +12,9 @@ exercises:
   - id: ex-a2-na2-mc1
     type: multiple-choice
     prompt: '¿Cuál de estos es un animal SALVAJE?'
-    options: ['Behia', 'Basurdea', 'Ardia', 'Oiloa']
+    options: ["Behia", "Basurdea", "Ardia", "Txakurra"]
     answer: 1
-    explanation: '*Basurdea* = el jabalí (basa + urde, "cerdo del bosque"). Vaca, oveja y gallina son del caserío.'
+    explanation: '*Basurdea* = el jabalí (basa + urde, "cerdo del bosque"). La vaca, la oveja y el perro son domésticos.'
   - id: ex-a2-na2-mc2
     type: multiple-choice
     prompt: '"Txakurra kalera atera behar dut" significa…'

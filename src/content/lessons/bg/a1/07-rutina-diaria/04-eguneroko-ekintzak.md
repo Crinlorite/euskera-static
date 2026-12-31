@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" означава…'
   options:
-  - Закусих днес
-  - Закусвам всеки ден
-  - Ще закуся
-  - В момента закусвам
+  - 'Закусих тази сутрин'
+  - 'Закусвам всеки ден'
+  - 'Ще закуся утре сутрин'
+  - 'В момента закусвам'
   answer: 1
   explanation: '"Egunero" = всеки ден; "gosaltzen dut" = закусвам (обикновено).'
 - id: ex-04-ee-fb1

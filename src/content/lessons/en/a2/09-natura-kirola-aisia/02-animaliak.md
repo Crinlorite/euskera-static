@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Which of these is a WILD animal?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = the wild boar (basa + urde, "forest pig"). Cow, sheep, and hen are from the farmstead.'
+  explanation: '*Basurdea* = the wild boar (basa + urde, "forest pig"). The cow, the sheep, and the dog are domestic.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" means…'

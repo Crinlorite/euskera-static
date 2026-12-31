@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Comment demandes-tu « Comment t'appelles-tu ? » en basque ?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: « Zein » signifie « quel » ; « izena » signifie « le nom » ; littéralement « Quel est ton nom ? ».
 - id: ex-03-pn-fb1

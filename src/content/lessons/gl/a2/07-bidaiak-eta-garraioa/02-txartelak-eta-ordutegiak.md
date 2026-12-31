@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Queres un billete de ida e volta. Pides…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = ida e volta (literalmente "ir-vir"). *Joaneko txartela* sería só de ida.'
 - id: ex-a2-bi2-mc2

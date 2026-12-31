@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" oznacza...'
   options:
-  - Jestem jego/jej koleżanką
-  - Jesteś moim kolegą
-  - On/ona jest moim kolegą/moją koleżanką z pracy
-  - Mamy kolegę
+  - 'Jestem jego/jej kolegą/koleżanką z klasy'
+  - 'Jesteś moim kolegą/moją koleżanką z pracy'
+  - 'On/ona jest moim kolegą/moją koleżanką z pracy'
+  - 'On/ona jest moim kolegą/moją koleżanką z klasy'
   answer: 2
   explanation: '"Bera" = on/ona, "lankidea" = kolega/koleżanka z pracy, "da" = jest.'
 - id: ex-10-03-mp

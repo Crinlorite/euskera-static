@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" înseamnă...'
   options:
-  - Sunt colega lui/ei
-  - Ești colegul meu
-  - El/ea este colegul/colega mea de muncă
-  - Avem un coleg
+  - 'Eu îi sunt coleg/ă de clasă'
+  - 'Tu îmi ești coleg/ă de muncă'
+  - 'El/ea îmi este coleg/ă de muncă'
+  - 'El/ea îmi este coleg/ă de clasă'
   answer: 2
   explanation: '"Bera" = el/ea, "lankidea" = coleg/ă de muncă, "da" = este.'
 - id: ex-10-03-mp

@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" means...'
   options:
-  - I am his/her coworker
-  - You are my coworker
-  - He/she is my coworker
-  - We have a coworker
+  - 'I am his/her classmate'
+  - 'You are my coworker'
+  - 'He/she is my coworker'
+  - 'He/she is my classmate'
   answer: 2
   explanation: '"Bera" = he/she, "lankidea" = coworker, "da" = is.'
 - id: ex-10-03-mp

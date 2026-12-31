@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 为什么 "joan" 使用助动词 naiz 而不是 dut？
   options:
-  - 因为它以 J 开头
-  - 因为它是一个不及物动词（不带宾语）
-  - 因为它是一个不规则动词
-  - 因为它属于第一变位动词
+  - '因为它的分词以 -n 结尾'
+  - '因为它是一个不及物动词'
+  - '因为它是一个不规则动词'
+  - '因为它属于第一变位动词'
   answer: 1
   explanation: 不带宾语的动词（去、来、醒来...）使用 izan (naiz/zara/da)。带宾语的动词使用 ukan (dut/duzu/du)。
 - id: ex-03-jn-mc3

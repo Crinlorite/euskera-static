@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Как поискваш маса за двама?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"една маса за двама души\". *-entzat* е \"за\"; ако отпред има число, името е без член (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означава…'
   options:
-  - Искам да платя
-  - Искам да направя резервация
-  - Има ли място?
-  - Гладен съм
+  - 'Искам да платя сметката'
+  - 'Искам да направя резервация'
+  - 'Искам да отменя резервацията си'
+  - 'Искам да се преместя на друга маса'
   answer: 1
   explanation: '*Erreserba egin* — "правя резервация". *Nahi dut* — "искам".'
 - id: ex-jat1-fb1

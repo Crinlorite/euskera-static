@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: شكون فهادو حيوان متوحش (ديال الغابة)؟
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = الحلوف ديال الغابة (basa + urde، "حلوف ديال الغابة"). البقرة، النعجة والدجاجة ديال الضيعة.'
+  explanation: '*Basurdea* = الحلوف ديال الغابة (basa + urde، "حلوف ديال الغابة"). البقرة، النعجة والكلب حيوانات أليفة.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" معناها…'

@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Mi az "izan" múlt idejű alakja a "ni" (én) személyhez?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: 'A *Nintzen* az *izan* múlt ideje az "én" személyhez: "voltam (valami / valahol)".'
 - id: ex-a2-ir1-mc2

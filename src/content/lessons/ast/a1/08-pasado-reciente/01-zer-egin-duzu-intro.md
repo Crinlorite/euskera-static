@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compara: «egunero gosaltzen dut» vs «gaur gosaldu dut». ¿Cuál ye la diferencia?'
   options:
-  - La primera ye presente, la segunda ye futuru
-  - La primera ye habitual (almuerzo cada día), la segunda ye pasáu recién (tengo almorzao güei)
-  - La segunda nun ye correuta
-  - Les dos signifiquen lo mesmo
+  - 'La primera ye habitual, la segunda ye futuru próximu'
+  - 'La primera ye habitual, la segunda ye pasáu recién'
+  - 'La primera ye pasáu recién, la segunda ye habitual'
+  - 'Les dos signifiquen lo mesmo y son intercambiables'
   answer: 1
   explanation: 'Esa ye la clave: el participiu + auxiliar ensin *-tzen* ye pasáu recién. Con *-tzen* ye habitual.'
 - id: ex-01-zedi-fb1

@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" ei en…'
   options:
-  - Futur
-  - Present abituau
-  - Passat (en tot condar un viatge)
-  - Imperatiu
+  - 'Futur'
+  - 'Present abituau'
+  - 'Passat puntuau'
+  - 'Imperatiu'
   answer: 2
-  explanation: '*Joan ginen* (anèrem) + *ikusi genuen* (vedèrem): passat pontuau — eth temps de condar viatges. *Iaz* = er an passat.'
+  explanation: '*Joan ginen* (anèrem) + *ikusi genuen* (vedèrem): passat puntuau — eth temps de condar viatges. *Iaz* = er an passat.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: Quina exprimís çò que passèc PENDENT eth vòl?

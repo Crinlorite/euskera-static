@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: 「Bera nire lankidea da」の意味は...
   options:
-  - 私は彼の/彼女の同僚です
-  - あなたは私の同僚です
-  - 彼/彼女は私の同僚です
-  - 私たちには同僚がいます
+  - '私は彼/彼女の同級生です'
+  - 'あなたは私の同僚です'
+  - '彼/彼女は私の同僚です'
+  - '彼/彼女は私の同級生です'
   answer: 2
   explanation: 「Bera」= 彼/彼女、「lankidea」= 同僚、「da」= です。
 - id: ex-10-03-mp

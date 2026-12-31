@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"De primer, prendré amanida" es diu…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (per començar) + *entsalada hartuko dut* (prendré amanida). Estructura típica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Per a mi, el peix\" es diu…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"per a mi\" (destinatari). És la fórmula natural quan es demana en una taula compartida."
 - id: ex-esk-fb1

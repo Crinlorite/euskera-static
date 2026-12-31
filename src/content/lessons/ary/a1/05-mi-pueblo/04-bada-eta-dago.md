@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "الفرق المهم بين \"dago\" و\"badago\":"
   options:
-    - "dago = كاين فشي بلاصة ولا كاين؛ badago = «إيه، كاين»"
-    - "ما كاين حتى فرق"
-    - "dago هي الحاضر، badago هي الماضي"
-    - "badago غير للجمع"
+  - 'dago عادية، badago ديال الإيجاب'
+  - 'dago ديال الإيجاب، badago ديال النفي'
+  - 'dago ديال الحاضر، badago ديال الماضي'
+  - 'dago ديال المفرد، badago ديال الجمع'
   answer: 0
   explanation: "\"Dago\" هي الشكل العادي \"كاين فـ/موجود فـ\" (المكان)، وحتى \"كاين\" (Hemen taberna bat dago). \"Ba-\" هي \"إيه\" ملصوقة بالفعل؛ على هادشي كتبان فأسئلة إيه ولا لا (Ba al dago?) وفالجواب بالإيجاب (Bai, badago)، وهادشي كيتقال بزاف ملي كتقول واش كاين شي حاجة."
 - id: ex-bd-fc

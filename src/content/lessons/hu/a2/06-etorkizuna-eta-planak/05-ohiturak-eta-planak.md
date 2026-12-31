@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Hová kerül az "ohi" állító mondatban?
   options:
-  - A mondat végére
-  - A főige elé
-  - A particípium és a segédige közé
-  - A mondat elejére
+  - 'A végére, a segédige mögé'
+  - 'A particípium mögé, segédige nélkül'
+  - 'A particípium és a segédige közé'
+  - 'Az elejére, az alany elé'
   answer: 2
   explanation: 'Particípium + **ohi** + segédige: bazkaldu **ohi** dugu, etorri **ohi** da. Se elé, se a végére.'
 - id: ex-a2-et5-mc3

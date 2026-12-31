@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" كتعني…'
   options:
-  - فطرت اليوم
-  - كنفطر كل نهار
-  - غادي نفطر
-  - راني كنفطر دابا
+  - 'فطرت هاد الصباح'
+  - 'كنفطر كل نهار'
+  - 'غادي نفطر غدا'
+  - 'راني كنفطر دابا'
   answer: 1
   explanation: '"Egunero" = كل نهار؛ "gosaltzen dut" = كنفطر (عادةً).'
 - id: ex-04-ee-fb1

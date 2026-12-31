@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — 一周的第一天（字面意思是“周-第一-天”）。'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: “asteburua”是星期几？
+  prompt: '“asteburua”是什么意思？'
   options:
-  - 星期一
-  - 星期二
-  - 周末（星期六-星期日）
-  - 星期三
+  - '周初'
+  - '工作日'
+  - '周末'
+  - '下周'
   answer: 2
   explanation: '*Asteburua* — 周末，字面意思是“周的末尾”。'
 - id: ex-eg-fb1

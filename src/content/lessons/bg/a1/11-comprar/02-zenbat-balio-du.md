@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: Как питаш за цената на даден продукт?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" е буквално "колко струва?". Използва се и по-разговорното "Zenbat da?".'
 - id: ex-prec-mc2

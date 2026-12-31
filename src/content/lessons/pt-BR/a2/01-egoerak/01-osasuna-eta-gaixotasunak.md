@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: Na consulta, o médico lhe diz "Zer duzu?". O que ele está perguntando?
   options:
-  - O que você tem? (o que está acontecendo com você?)
-  - Quem é você?
-  - De onde você vem?
-  - Quando foi?
+  - 'O que você tem?'
+  - 'Onde está doendo?'
+  - 'Como você se chama?'
+  - 'Quantos anos você tem?'
   answer: 0
   explanation: '*Zer duzu?* é a pergunta clássica do médico para iniciar a consulta — literalmente "o que você tem".'
 - id: ex-a2-eg1-fb1

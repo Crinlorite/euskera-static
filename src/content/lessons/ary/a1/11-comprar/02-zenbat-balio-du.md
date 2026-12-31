@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: كيفاش كتسول على الثمن ديال شي حاجة؟
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?" حرفياً معناها "شحال كتسوا؟". وكيستعملو حتى "Zenbat da?" اللي هي عامية كثر.'
 - id: ex-prec-mc2

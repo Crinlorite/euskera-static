@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Cal é a forma de *izan* en pasado para *ni* (eu)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* é o pasado de *izan* para "eu": "eu era / eu estaba".'
 - id: ex-a2-ir1-mc2

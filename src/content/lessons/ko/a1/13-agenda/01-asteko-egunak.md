@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — 주의 첫 번째 날 (직역: "주의-첫-날").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: '"asteburua"는 무슨 요일일까요?'
+  prompt: '"asteburua"는 무슨 뜻일까요?'
   options:
-  - 월요일
-  - 화요일
-  - 주말 (토-일)
-  - 수요일
+  - '한 주의 시작'
+  - '평일'
+  - '주말'
+  - '다음 주'
   answer: 2
   explanation: '*Asteburua* — 주말, 직역하면 "주의 끝"입니다.'
 - id: ex-eg-fb1

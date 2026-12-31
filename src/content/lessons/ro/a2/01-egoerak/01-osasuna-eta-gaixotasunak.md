@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: La cabinet, medicul îți spune "Zer duzu?". Ce te întreabă?
   options:
-  - Ce ai? (ce ți se întâmplă?)
-  - Cine ești?
-  - De unde vii?
-  - Când a fost?
+  - 'Ce te supără?'
+  - 'Unde te doare?'
+  - 'Cum te cheamă?'
+  - 'Câți ani ai?'
   answer: 0
   explanation: '*Zer duzu?* este întrebarea clasică a medicului pentru a începe consultația — literal "ce ai".'
 - id: ex-a2-eg1-fb1

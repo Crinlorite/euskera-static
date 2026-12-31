@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: 「ni」(私) に対する "izan" の過去形は何ですか？
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen*は「私」に対する*izan*の過去形で、「私は〜だった／いた」という意味です。'
 - id: ex-a2-ir1-mc2

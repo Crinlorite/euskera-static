@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" bedeutet…'
   options:
-  - Früher lebten wir auf dem Bauernhof, heute leben wir in der Stadt
-  - Wir leben auf dem Bauernhof und in der Stadt
-  - Wir werden vom Bauernhof in die Stadt ziehen
-  - Früher war es eine Stadt, heute ist es ein Bauernhof
+  - 'Früher lebten wir auf dem Bauernhof, heute leben wir in der Stadt'
+  - 'Früher lebten wir in der Stadt, heute leben wir auf dem Bauernhof'
+  - 'Wir leben auf dem Bauernhof, aber wir arbeiten in der Stadt'
+  - 'Früher fuhren wir auf den Bauernhof, heute fahren wir in die Stadt'
   answer: 0
   explanation: '*Lehen... orain...* ist die Formel für den zeitlichen Vergleich "früher... heute...", die sehr typisch ist, um über kulturelle Veränderungen zu sprechen.'
 - id: ex-a2-bz3-mc3

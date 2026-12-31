@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" signifie…'
   options:
-  - le petit-déjeuner
-  - le repas de midi
-  - le goûter
-  - le dîner
+  - 'le petit-déjeuner'
+  - 'le repas de midi'
+  - 'le goûter de l''après-midi'
+  - 'le repas du soir'
   answer: 1
   explanation: '*bazkaria* est le repas principal du midi.'
 - id: ex-otr-mc2

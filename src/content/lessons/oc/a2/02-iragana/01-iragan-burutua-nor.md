@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Quina ei era forma de "izan" en passat entà "ni" (jo)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* ei eth passat de *izan* entà "jo": "jo èri / jo sigueri".'
 - id: ex-a2-ir1-mc2

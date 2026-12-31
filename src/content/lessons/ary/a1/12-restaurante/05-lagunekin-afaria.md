@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: كيفاش تقترح على صاحبك "واش بغيتي تجي تتعشى؟"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "واش بغيتي تجي...؟". *Afaltzera* = "باش تتعشى" (حالة NORA مع الفعل).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"واخا، فوقاش نتلاقاو؟" كتقال…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — واخا. *Geratuko gara* — "غادي نتلاقاو" (المستقبل ديال *geratu*).'
 - id: ex-laf-fb1

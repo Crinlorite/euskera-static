@@ -19,10 +19,10 @@ exercises:
     type: multiple-choice
     prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" significa…'
     options:
-      - 'Antes vivíamos en el caserío, ahora vivimos en la ciudad'
-      - 'Vivimos en el caserío y la ciudad'
-      - 'Iremos del caserío a la ciudad'
-      - 'Antes era ciudad, ahora es caserío'
+    - 'Antes vivíamos en el caserío, ahora vivimos en la ciudad'
+    - 'Antes vivíamos en la ciudad, ahora vivimos en el caserío'
+    - 'Vivimos en el caserío, pero trabajamos en la ciudad'
+    - 'Antes íbamos al caserío, ahora vamos a la ciudad'
     answer: 0
     explanation: '*Lehen... orain...* es la fórmula de comparación temporal "antes... ahora..." muy típica para hablar de cambios culturales.'
   - id: ex-a2-bz3-mc3

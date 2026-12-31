@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Mit mondasz, ha udvariasan kérsz valamit egy boltban?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Adna nekem…, kérem?". Udvarias és gyakori szerkezet.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: A "Hartuko dut" jelentése…
   options:
-  - Elviszem (megveszem)
-  - Nem kérem
-  - Van ilyen?
-  - Drága
+  - 'Elviszem'
+  - 'Nem kérem'
+  - 'Van ilyen?'
+  - 'Drága'
   answer: 0
   explanation: '*Hartuko dut* — a *hartu* (venni, fogni) jövő ideje. A vásárlás megerősítésére használják.'
 - id: ex-erostera-fb1

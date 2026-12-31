@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: Na consulta'l médicu dizte "Zer duzu?". ¿Qué te ta preguntando?
   options:
-  - ¿Qué tienes? (¿qué te pasa?)
-  - ¿Quién yes?
-  - ¿D'ónde vienes?
-  - ¿Cuándo foi?
+  - '¿Qué te pasa?'
+  - '¿Ónde te duel?'
+  - '¿Cómo te llames?'
+  - '¿Qué edá tienes?'
   answer: 0
   explanation: '*Zer duzu?* ye la pregunta clásica del médicu p''abrir la consulta — lliteralmente "qué tienes".'
 - id: ex-a2-eg1-fb1

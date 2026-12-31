@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" maanaam mooy…'
   options:
-  - Daan naa liggéey ci Bilbao (lu doon)
-  - Liggéey naa ci Bilbao
-  - Dinaa liggéey ci Bilbao
-  - Liggéey naa ci Bilbao benn bés
+  - 'Bu njëkk daan naa liggéey ci Bilbao'
+  - 'Téy liggéey naa ci Bilbao'
+  - 'Ëllëg dinaa liggéey ci Bilbao'
+  - 'Benn bés rekk laa liggéey ci Bilbao'
   answer: 0
   explanation: '*Egiten nuen* mooy pase bu jeexul: lu doon walla jëf bu defu def ci pase.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Lan mooy wuute gi ci diggante "irakurri nuen" ak "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = jàngoon naa (jëf ju jeex); "irakurtzen nuen" = daan naa jàng (lu doon)'
-  - Amul wuute
+  - '"Irakurri nuen" = jàngoon naa; "irakurtzen nuen" = daan naa jàng'
+  - '"Irakurri nuen" = daan naa jàng; "irakurtzen nuen" = jàngoon naa'
   - '"Irakurri nuen" = daan naa jàng; "irakurtzen nuen" = jàng naa'
-  - '"Irakurri nuen" prezan la, "irakurtzen nuen" pase la'
+  - '"Irakurri nuen" = damay jàng; "irakurtzen nuen" = jàngoon naa'
   answer: 0
   explanation: 'Mooy wuute bu am solo ci A2: partizipioa = jëf bu benn yoon; -tzen + jëf ju taxaw ci pase = lu doon walla jëf bu ci yoon.'
 - id: ex-a2-ir4-fb1

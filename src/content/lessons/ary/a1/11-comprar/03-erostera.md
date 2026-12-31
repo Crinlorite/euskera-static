@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: شنو كتقول ملي كتطلب شي حاجة بأدب فشي حانوت؟
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "واش تعطيني…، عافاك؟". تركيبة مؤدبة وكتستعمل بزاف.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" معناها…'
   options:
-  - غادي ناخدو (غانشريه)
-  - ما بغيتوش
-  - واش عندك؟
-  - غالي
+  - 'غادي ناخدو'
+  - 'ما بغيتوش'
+  - 'واش كاين عندك؟'
+  - 'غالي'
   answer: 0
   explanation: '*Hartuko dut* — المستقبل ديال *hartu* (خدا). كتستعمل باش تأكد الشرا.'
 - id: ex-erostera-fb1

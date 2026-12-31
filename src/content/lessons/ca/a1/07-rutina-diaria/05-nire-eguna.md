@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" vol dir…'
   options:
-  - Quina hora és?
-  - A quina hora et despertes?
-  - Quan te'n vas al llit?
-  - Què esmorzes?
+  - 'Quina hora és ara mateix?'
+  - 'A quina hora et despertes?'
+  - 'A quina hora te''n vas al llit?'
+  - 'A quina hora esmorzes?'
   answer: 1
   explanation: '"Zer ordutan…?" = "a quina hora…?". El sufix "-tan" equival a "a les (hores)".'
 - id: ex-05-ne-mc2

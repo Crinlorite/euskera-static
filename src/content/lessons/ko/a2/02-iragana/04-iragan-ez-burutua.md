@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon"은 무슨 뜻일까요?'
   options:
-  - 빌바오에서 일했다 (습관)
-  - 빌바오에서 일한 적이 있다
-  - 빌바오에서 일할 것이다
-  - 빌바오에서 하루 일했다
+  - '빌바오에서 일하곤 했다'
+  - '오늘 빌바오에서 일했다'
+  - '빌바오에서 일할 것이다'
+  - '빌바오에서 하루 일했다'
   answer: 0
   explanation: '*Egiten nuen*은 미완료 과거형입니다: 과거의 습관이나 반복된 행동을 나타냅니다.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: '"irakurri nuen"과 "irakurtzen nuen"의 차이점은 무엇일까요?'
   options:
-  - '"Irakurri nuen" = 읽었다 (종결된 행위); "irakurtzen nuen" = 읽곤 했다 (습관)'
-  - 차이가 없다
+  - '"Irakurri nuen" = 읽었다; "irakurtzen nuen" = 읽곤 했다'
+  - '"Irakurri nuen" = 읽곤 했다; "irakurtzen nuen" = 읽었다'
   - '"Irakurri nuen" = 읽곤 했다; "irakurtzen nuen" = 읽은 적이 있다'
-  - '"Irakurri nuen"은 현재형이고, "irakurtzen nuen"은 과거형이다'
+  - '"Irakurri nuen" = 읽고 있다; "irakurtzen nuen" = 읽었다'
   answer: 0
   explanation: 'A2의 핵심적인 차이점입니다: partizipioa = 단발성 행위; -tzen + 과거형 조동사 = 습관 또는 진행 중인 행동.'
 - id: ex-a2-ir4-fb1

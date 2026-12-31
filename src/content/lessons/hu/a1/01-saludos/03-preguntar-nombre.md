@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 'Hogyan kérdezed meg baszkul: "Hogy hívnak?"'
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: 'A "Zein" jelentése "melyik"; az "izena" jelentése "a név"; szó szerint: "Melyik a neved?".'
 - id: ex-03-pn-fb1

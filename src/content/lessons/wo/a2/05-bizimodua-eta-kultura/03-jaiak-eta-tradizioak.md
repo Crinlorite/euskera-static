@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" maanaam mooy…'
   options:
-  - Bu njëkk danu daan dëkk ci këru mbey, léegi nu ngi dëkk ci dëkk bu mag
-  - Dëkk nanu ci këru mbey ak dëkk bu mag
-  - Dinanu jóge këru mbey jëm dëkk bu mag
-  - Bu njëkk dëkk bu mag la, léegi këru mbey la
+  - 'Bu njëkk danu daan dëkk ci këru mbey, léegi nu ngi dëkk ci dëkk bu mag'
+  - 'Bu njëkk danu daan dëkk ci dëkk bu mag, léegi nu ngi dëkk ci këru mbey'
+  - 'Nu ngi dëkk ci këru mbey, waaye danuy liggéey ci dëkk bu mag'
+  - 'Bu njëkk danu daan dem ci këru mbey, léegi danuy dem ci dëkk bu mag'
   answer: 0
   explanation: '*Lehen... orain...* mooy kàddu bu méngale jamono "bu njëkk... léegi...", bu ñu faral a jëfandikoo ngir wax soppi ci aada.'
 - id: ex-a2-bz3-mc3

@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" maanaam mooy…'
   options:
-  - Ba ëllëg!
-  - Yàgg na!
-  - Nanga yendoo
-  - Ñoo ko bokk
+  - 'Ba ëllëg!'
+  - 'Yàgg na!'
+  - 'Nanga yendoo!'
+  - 'Ñoo ko bokk!'
   answer: 1
   explanation: '"Aspaldiko" dees na ko wax boo gisee nit koo gisul lu yàgg.'
 - id: ex-01-kaixo-fc

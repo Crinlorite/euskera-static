@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Was ist die natürliche REIHENFOLGE einer Biografie?
   options:
-  - Hil zen → jaio zen → ezkondu zen
-  - Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen
-  - Lanean hasi zen → jaio zen → eskolara joan zen
-  - Erretiroa hartu zuen → jaio zen
+  - 'Hil zen → jaio zen → ikasketak egin zituen → ezkondu zen'
+  - 'Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen'
+  - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
+  - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
   explanation: Geboren werden → aufwachsen → studieren → anfangen zu arbeiten. Die anderen stehen von den Toten auf oder arbeiten, bevor sie geboren werden 😄.
 - id: ex-a2-ko1-fb1

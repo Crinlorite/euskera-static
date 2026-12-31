@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" înseamnă…'
   options:
-  - Te-ai odihnit
-  - O să mă odihnesc
-  - Nu te odihni
-  - E mai bine să te odihnești
+  - 'Te-ai odihnit mai bine'
+  - 'Vreau să mă odihnesc mai bine'
+  - 'E mai bine să nu te odihnești'
+  - 'E mai bine să te odihnești'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = „e mai bine să...” — formulă cheie pentru a da sfaturi.'
 - id: ex-a2-eg5-fb1

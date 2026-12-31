@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: なぜ「joan」は助動詞 dut ではなく naiz を使うのですか？
   options:
-  - Jで始まるから
-  - 自動詞（目的語を取らない動詞）だから
-  - 不規則動詞だから
-  - 第一活用動詞だから
+  - '分詞が -n で終わるから'
+  - '自動詞に分類されるから'
+  - '不規則動詞に分類されるから'
+  - '第一活用に分類されるから'
   answer: 1
   explanation: 目的語を取らない動詞（行く、来る、目が覚める…）は *izan* (*naiz*/*zara*/*da*) を使います。目的語を取る動詞は *ukan* (*dut*/*duzu*/*du*) を使います。
 - id: ex-03-jn-mc3

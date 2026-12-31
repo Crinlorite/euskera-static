@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Коя е формата на "izan" в минало време за "ni" (аз)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* е миналото време на *izan* за "аз": "бях".'
 - id: ex-a2-ir1-mc2

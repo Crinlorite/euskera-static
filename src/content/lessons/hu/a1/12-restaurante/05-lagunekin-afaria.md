@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: 'Hogyan ajánlod fel egy barátodnak: "eljössz vacsorázni?"'
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "el akarsz jönni...?". *Afaltzera* = "vacsorázni" (NORA eset igével).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"Rendben, hány órakor találkozunk?" — így mondják…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — rendben. *Geratuko gara* — "találkozni fogunk" (a *geratu* jövő ideje).'
 - id: ex-laf-fb1

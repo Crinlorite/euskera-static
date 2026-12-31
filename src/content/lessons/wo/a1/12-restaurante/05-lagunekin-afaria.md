@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Naka nga ko wax sa xarit "ndax bëgg nga ñëw reer?"
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — "ndax bëgg nga ñëw...?". *Afaltzera* = "reer" (kas NORA ak jëf).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: '"Baax na, ci ban waxtu lanuy dajee?" dees na ko wax…'
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — baax na. *Geratuko gara* — "dinanu dajee" (futir bu *geratu*).'
 - id: ex-laf-fb1

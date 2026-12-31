@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: A "Mikelek egunkaria irakurri du" mondatban miért kap -k végződést a "Mikelek"?
   options:
-  - Mert baszk név
-  - Mert egy tárgyas ige alanya (NORK)
-  - Mert többes számot jelent
-  - Hiba, csak Mikel kellene
+  - 'Mert egy múlt idejű ige alanya'
+  - 'Mert egy tárgyas ige alanya'
+  - 'Mert többes számban áll, mint a lagunak'
+  - 'Mert egy tárgyas ige tárgya'
   answer: 1
   explanation: 'Baszkul a tárgyas igék alanya NORK (-k) jelet kap: Mikel**ek** elolvasta az újságot.'
 - id: ex-05-gze-fb1

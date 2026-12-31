@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "要描述故事的背景场景（比如天气如何，他们在哪里），我应该用哪种过去时？"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "现在时"
-    - "近过去时（joan naiz）"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - '习惯性现在时 (joaten naiz)'
+  - '近过去时，用于讲今天发生的事 (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "场景、描述和习惯用未完成时。推动故事情节发展的一次性动作则用burutua。"
 - id: ex-a2-ir5-fb1

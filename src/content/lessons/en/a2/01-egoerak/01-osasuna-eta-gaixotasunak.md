@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: At the doctor's office, the doctor says to you, "Zer duzu?". What are they asking you?
   options:
-  - What do you have? (what's wrong?)
-  - Who are you?
-  - Where are you from?
-  - When was it?
+  - 'What''s wrong?'
+  - 'Where does it hurt?'
+  - 'What''s your name?'
+  - 'How old are you?'
   answer: 0
   explanation: '*Zer duzu?* is the classic question a doctor asks to start the consultation — literally "what do you have".'
 - id: ex-a2-eg1-fb1

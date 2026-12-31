@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: A "Hitzordua eskatu behar duzu webgunean" azt jelenti, hogy…
   options:
-  - Mehetsz időpont nélkül
-  - A weboldalon kell időpontot kérni
-  - A weboldal nem működik
-  - Majd ők hívnak fel
+  - 'Mehetsz előzetes időpont nélkül'
+  - 'A weboldalon kell időpontot kérni'
+  - 'Az időpontfoglaló oldal nem működik'
+  - 'Fel fognak hívni, hogy időpontot adjanak'
   answer: 1
   explanation: '*Hitzordua* = az időpont (hitz + ordu: "a szó órája") + *eskatu* = kérni. Korunk mondata.'
 - id: ex-a2-ge2-mc3

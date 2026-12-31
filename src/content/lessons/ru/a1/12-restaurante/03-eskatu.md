@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: 'Как сказать: «На первое я возьму салат»?'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (для начала) + *entsalada hartuko dut* (я возьму салат). Типичная структура.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "Как сказать: «Мне рыбу»?"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — «мне» (буквально: «для меня»). Это естественная форма при заказе за общим столом."
 - id: ex-esk-fb1

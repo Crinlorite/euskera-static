@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: 在商店里礼貌地请求某样东西时，你会怎么说？
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "能给我来点……吗，麻烦了？"。这是一种礼貌且常见的句式。'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" 的意思是……'
   options:
-  - 我要拿这个（我买了）
-  - 我不想要
-  - 你有这个吗？
-  - 太贵了
+  - '我就拿这个'
+  - '我不要这个'
+  - '你有这个吗？'
+  - '这个太贵了'
   answer: 0
   explanation: '*Hartuko dut* — *hartu*（拿/取）的将来时。用于确认购买。'
 - id: ex-erostera-fb1

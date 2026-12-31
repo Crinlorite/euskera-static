@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Confronta: "egunero gosaltzen dut" vs "gaur gosaldu dut". Qual è la differenza?'
   options:
-  - La prima è presente, la seconda è futuro
-  - La prima è abituale (faccio colazione ogni giorno), la seconda è passato prossimo (ho fatto colazione oggi)
-  - La seconda non è corretta
-  - Entrambe significano la stessa cosa
+  - 'La prima è abituale, la seconda è futuro prossimo'
+  - 'La prima è abituale, la seconda è passato prossimo'
+  - 'La prima è passato prossimo, la seconda è abituale'
+  - 'Entrambe significano la stessa cosa e sono intercambiabili'
   answer: 1
   explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen è il passato prossimo. Con -tzen è l''abituale.'
 - id: ex-01-zedi-fb1

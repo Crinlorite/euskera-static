@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: 'Wie fragst du einen Freund: „Willst du zum Abendessen kommen?“'
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — „Willst du kommen...?“. *Afaltzera* = „zum Abendessen“ (NORA-Fall mit Verb).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: „Einverstanden, um wie viel Uhr treffen wir uns?“ sagt man …
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — einverstanden. *Geratuko gara* — „wir werden uns treffen“ (Zukunft von *geratu*).'
 - id: ex-laf-fb1

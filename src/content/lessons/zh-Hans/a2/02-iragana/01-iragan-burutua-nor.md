@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: '"izan" 的过去时形式中，对应 "ni" (我) 的是哪个？'
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* 是 *izan* 对应“我”的过去时形式，意思是“我曾是 / 我曾在”。'
 - id: ex-a2-ir1-mc2

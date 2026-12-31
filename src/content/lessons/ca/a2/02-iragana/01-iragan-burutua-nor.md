@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Quina és la forma d'"izan" en passat per a "ni" (jo)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* és el passat d''*izan* per a "jo": "jo era / jo estava".'
 - id: ex-a2-ir1-mc2

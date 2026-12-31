@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" 的意思是……'
   options:
-  - 你可以不用预约就去
-  - 必须在网站上预约
-  - 网站坏了
-  - 他们会给你打电话
+  - '你可以不用预约就去'
+  - '必须在网站上预约'
+  - '预约网站坏了'
+  - '他们会打电话给你安排预约'
   answer: 1
   explanation: '*Hitzordua* = 预约（hitz + ordu：“话语的时间”）+ *eskatu* = 请求。我们这个时代的常用语。'
 - id: ex-a2-ge2-mc3

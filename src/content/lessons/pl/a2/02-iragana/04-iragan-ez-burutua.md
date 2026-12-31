@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" oznacza…'
   options:
-  - Pracowałem w Bilbao (nawyk)
-  - Pracowałem już w Bilbao
-  - Będę pracować w Bilbao
-  - Pracowałem w Bilbao jednego dnia
+  - 'Dawniej pracowałem w Bilbao'
+  - 'Dzisiaj pracowałem w Bilbao'
+  - 'Wkrótce będę pracować w Bilbao'
+  - 'Przez jeden dzień pracowałem w Bilbao'
   answer: 0
   explanation: '*Egiten nuen* to czas przeszły niedokonany: nawyk lub czynność powtarzająca się w przeszłości.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Jaka jest różnica między "irakurri nuen" a "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = przeczytałem (czynność zakończona); "irakurtzen nuen" = czytałem (nawyk)'
-  - Nie ma różnicy
+  - '"Irakurri nuen" = przeczytałem; "irakurtzen nuen" = czytałem'
   - '"Irakurri nuen" = czytałem; "irakurtzen nuen" = przeczytałem'
-  - '"Irakurri nuen" to czas teraźniejszy, "irakurtzen nuen" to czas przeszły'
+  - '"Irakurri nuen" = czytałem; "irakurtzen nuen" = będę czytać'
+  - '"Irakurri nuen" = czytam; "irakurtzen nuen" = przeczytałem'
   answer: 0
   explanation: 'To kluczowe przeciwieństwo z poziomu A2: imiesłów = czynność jednorazowa; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
 - id: ex-a2-ir4-fb1

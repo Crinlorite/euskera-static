@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Na pierwsze danie wezmę sałatkę" mówi się…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (na początek) + *entsalada hartuko dut* (wezmę sałatkę). Typowa struktura.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Dla mnie ryba\" mówi się…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — „dla mnie” (odbiorca). To naturalny zwrot podczas zamawiania przy wspólnym stole."
 - id: ex-esk-fb1

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" é…'
   options:
-  - Descansaches
-  - Vou descansar
-  - Non descanses
-  - É mellor que descanses
+  - 'Descansaches mellor'
+  - 'Quero descansar mellor'
+  - 'É mellor que non descanses'
+  - 'É mellor que descanses'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "é mellor que (ti)…" — fórmula clave para dar consellos.'
 - id: ex-a2-eg5-fb1

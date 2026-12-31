@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" signifie…'
   options:
-  - J'ai pris le petit-déjeuner aujourd'hui
-  - Je prends le petit-déjeuner tous les jours
-  - Je vais prendre le petit-déjeuner
-  - Je suis en train de prendre le petit-déjeuner
+  - 'J''ai pris le petit-déjeuner ce matin'
+  - 'Je prends le petit-déjeuner tous les jours'
+  - 'Je vais prendre le petit-déjeuner demain'
+  - 'Je suis en train de prendre le petit-déjeuner'
   answer: 1
   explanation: '"Egunero" = tous les jours ; "gosaltzen dut" = je prends le petit-déjeuner (habituellement).'
 - id: ex-04-ee-fb1

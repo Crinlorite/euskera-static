@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" steht im…'
   options:
-  - Futur
-  - Gewohnheitsmäßiges Präsens
-  - Vergangenheit (um eine Reise zu erzählen)
-  - Imperativ
+  - 'Futur'
+  - 'Gewohnheitsmäßigen Präsens'
+  - 'Präteritum'
+  - 'Imperativ'
   answer: 2
-  explanation: '*Joan ginen* (wir gingen/fuhren) + *ikusi genuen* (wir sahen): punktuelle Vergangenheit – die Zeitform, um von Reisen zu erzählen. *Iaz* = letztes Jahr.'
+  explanation: '*Joan ginen* (wir gingen/fuhren) + *ikusi genuen* (wir sahen): Präteritum für punktuelle Handlungen – die Zeitform, um von Reisen zu erzählen. *Iaz* = letztes Jahr.'
 - id: ex-a2-bi5-mc2
   type: multiple-choice
   prompt: Welcher Satz drückt aus, was WÄHREND des Fluges geschah?

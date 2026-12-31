@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 休暇の計画として、順序が正しいものを選びましょう：
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: すでにご存知の順序を表す接続詞（*lehenengo, gero, azkenik*）＋未来形＝完璧な計画です。他の選択肢は、ありえない時制の組み合わせになっています（*atzo*／*bihar* と間違った時制）。
 - id: ex-a2-bi4-fb1

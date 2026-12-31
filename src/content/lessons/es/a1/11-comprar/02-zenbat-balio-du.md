@@ -12,7 +12,7 @@ exercises:
   - id: ex-prec-mc1
     type: multiple-choice
     prompt: '¿Cómo preguntas el precio de un producto?'
-    options: ['Zer da hau?', 'Zenbat balio du?', 'Non dago?', 'Nork du hau?']
+    options: ["Zer da hau?", "Zenbat balio du?", "Non dago denda?", "Zenbat urte ditu?"]
     answer: 1
     explanation: '"Zenbat balio du?" es literal "¿cuánto vale?". También se usa "Zenbat da?" más coloquial.'
   - id: ex-prec-mc2

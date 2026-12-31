@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: كيفاش كاتطلب الحساب؟
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* هي الطريقة العامة باش تطلب الحساب.'
 - id: ex-kont-mc2

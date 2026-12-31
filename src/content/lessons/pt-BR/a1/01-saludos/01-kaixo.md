@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" significa…'
   options:
-  - Até amanhã!
-  - Quanto tempo sem te ver!
-  - Boa tarde
-  - De nada
+  - 'Te vejo amanhã!'
+  - 'Quanto tempo!'
+  - 'Boa tarde!'
+  - 'De nada!'
   answer: 1
   explanation: '"Aspaldiko" se usa ao reencontrar alguém que você não via há tempos.'
 - id: ex-01-kaixo-fc

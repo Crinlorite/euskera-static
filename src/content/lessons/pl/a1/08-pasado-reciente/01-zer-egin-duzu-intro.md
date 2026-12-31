@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Porównaj: "egunero gosaltzen dut" vs "gaur gosaldu dut". Jaka jest różnica?'
   options:
-  - Pierwsze to czas teraźniejszy, drugie to czas przyszły
-  - Pierwsze to czynność powtarzalna (jem śniadanie codziennie), drugie to czas przeszły niedawny (zjadłem dzisiaj śniadanie)
-  - Drugie zdanie nie jest poprawne
-  - Oba znaczą to samo
+  - 'Pierwsze to czynność powtarzalna, drugie to niedaleka przyszłość'
+  - 'Pierwsze to czynność powtarzalna, drugie to niedawna przeszłość'
+  - 'Pierwsze to niedawna przeszłość, drugie to czynność powtarzalna'
+  - 'Oba znaczą to samo i można ich używać zamiennie'
   answer: 1
   explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen to czas przeszły niedawny. Z -tzen to czynność powtarzalna.'
 - id: ex-01-zedi-fb1

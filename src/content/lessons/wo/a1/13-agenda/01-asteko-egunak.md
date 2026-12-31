@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — bés bu njëkk ci ayubés (baat ak baat "bés-bu-njëkk-ci-ayubés").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Ban bés la "asteburua"?
+  prompt: 'Lan mooy maanaa "asteburua"?'
   options:
-  - altine
-  - talaata
-  - wikën (gaawu-dibéer)
-  - àllarba
+  - 'njëlbéenu ayubés bi'
+  - 'bésu liggéey'
+  - 'wikën bi'
+  - 'ayubés bi di ñëw'
   answer: 2
   explanation: '*Asteburua* — wikën, baat ak baat "jeexitalu ayubés".'
 - id: ex-eg-fb1

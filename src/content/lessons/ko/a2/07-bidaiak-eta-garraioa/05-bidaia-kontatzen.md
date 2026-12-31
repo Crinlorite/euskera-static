@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen"는 ... 시제입니다.'
   options:
-  - 미래
-  - 습관적 현재
-  - 과거 (여행 이야기)
-  - 명령
+  - '미래'
+  - '습관적 현재'
+  - '단발성 과거'
+  - '명령'
   answer: 2
   explanation: '*Joan ginen* (우리는 갔다) + *ikusi genuen* (우리는 봤다): 단발성 과거 — 여행에 대해 이야기할 때 쓰는 시제입니다. *Iaz* = 작년.'
 - id: ex-a2-bi5-mc2

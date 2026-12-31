@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Vergleiche: „egunero gosaltzen dut“ vs. „gaur gosaldu dut“. Worin besteht der Unterschied?'
   options:
-  - Das erste ist Präsens, das zweite ist Zukunft
-  - Das erste ist eine Gewohnheit (ich frühstücke jeden Tag), das zweite ist die nahe Vergangenheit (ich habe heute gefrühstückt)
-  - Das zweite ist nicht korrekt
-  - Beide bedeuten dasselbe
+  - 'Das erste ist eine Gewohnheit, das zweite ist die nahe Zukunft'
+  - 'Das erste ist eine Gewohnheit, das zweite ist die nahe Vergangenheit'
+  - 'Das erste ist die nahe Vergangenheit, das zweite ist eine Gewohnheit'
+  - 'Beide bedeuten dasselbe und sind austauschbar'
   answer: 1
   explanation: 'Das ist der Schlüssel: Partizip + Hilfsverb OHNE -tzen ist die nahe Vergangenheit. Mit -tzen drückt es eine Gewohnheit aus.'
 - id: ex-01-zedi-fb1

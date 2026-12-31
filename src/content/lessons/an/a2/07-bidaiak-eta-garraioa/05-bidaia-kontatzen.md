@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" ye en…'
   options:
-  - Futuro
-  - Present habitual
-  - Pasau (contando un viache)
-  - Imperativo
+  - 'Futuro'
+  - 'Present habitual'
+  - 'Pasau puntual'
+  - 'Imperativo'
   answer: 2
   explanation: '*Joan ginen* (fuemos) + *ikusi genuen* (viemos): pasau puntual — o tiempo de contar viaches. *Iaz* = l''anyo pasau.'
 - id: ex-a2-bi5-mc2

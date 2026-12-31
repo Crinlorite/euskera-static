@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "باش تهضر على المشهد ديال الخلفية (كيفاش كان النهار، فين كانو) فشي حكاية، أشمن ماضي غادي تستعمل؟"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "الحاضر"
-    - "الماضي القريب (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'الحاضر ديال العادة (joaten naiz)'
+  - 'الماضي القريب، ديال اليوم (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "المشهد، الوصف والعادات كايمشيو فالماضي الناقص. الأفعال اللي وقعات مرة وحدة وكاتقدم الحكاية كاتمشي فـburutua."
 - id: ex-a2-ir5-fb1

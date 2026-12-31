@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" تعني…'
   options:
-  - الفطور
-  - وجبة الغداء
-  - الوجبة الخفيفة بعد الظهر
-  - العشاء
+  - 'وجبة الفطور'
+  - 'وجبة الغداء'
+  - 'وجبة العصر الخفيفة'
+  - 'وجبة العشاء'
   answer: 1
   explanation: '*bazkaria* هي وجبة الغداء الرئيسية في منتصف النهار.'
 - id: ex-otr-mc2

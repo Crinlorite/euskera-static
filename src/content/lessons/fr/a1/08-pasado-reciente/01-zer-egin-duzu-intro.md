@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compare : "egunero gosaltzen dut" vs "gaur gosaldu dut". Quelle est la différence ?'
   options:
-  - La première est au présent, la seconde au futur
-  - La première exprime une habitude (je prends le petit-déjeuner chaque jour), la seconde un passé récent (j'ai pris le petit-déjeuner aujourd'hui)
-  - La seconde n'est pas correcte
-  - Les deux signifient la même chose
+  - 'La première exprime une habitude, la seconde un futur proche'
+  - 'La première exprime une habitude, la seconde un passé récent'
+  - 'La première exprime un passé récent, la seconde une habitude'
+  - 'Les deux signifient la même chose et sont interchangeables'
   answer: 1
   explanation: 'C''est la clé : le participe + auxiliaire SANS *-tzen* correspond au passé récent. Avec *-tzen*, il s''agit de l''aspect habituel.'
 - id: ex-01-zedi-fb1

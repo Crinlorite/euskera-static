@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: ¿Cuál ye l'ORDE natural d'una biografía?
   options:
-  - Hil zen → jaio zen → ezkondu zen
-  - Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen
-  - Lanean hasi zen → jaio zen → eskolara joan zen
-  - Erretiroa hartu zuen → jaio zen
+  - 'Hil zen → jaio zen → ikasketak egin zituen → ezkondu zen'
+  - 'Jaio zen → hazi zen → ikasketak egin zituen → lanean hasi zen'
+  - 'Lanean hasi zen → jaio zen → hazi zen → eskolara joan zen'
+  - 'Erretiroa hartu zuen → jaio zen → hazi zen → lanean hasi zen'
   answer: 1
   explanation: Nacer → crecer → estudiar → empezar a trabayar. Les otres resuciten o trabayen enantes de nacer 😄.
 - id: ex-a2-ko1-fb1

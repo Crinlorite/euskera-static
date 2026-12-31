@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Why does "joan" use the auxiliary naiz and not dut?
   options:
-  - Because it starts with J
-  - Because it's an intransitive verb (it doesn't take an object)
-  - Because it's an irregular verb
-  - Because it's a first conjugation verb
+  - 'Because its participle ends in -n'
+  - 'Because it''s an intransitive verb'
+  - 'Because it''s an irregular verb'
+  - 'Because it''s a first conjugation verb'
   answer: 1
   explanation: Verbs without an object (to go, to come, to wake up...) take izan (naiz/zara/da). Those that have an object take ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

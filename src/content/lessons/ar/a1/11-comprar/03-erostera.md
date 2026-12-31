@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: ماذا تقول عندما تطلب شيئًا بأدب في متجر؟
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "هل يمكن أن تضع لي...، من فضلك؟". صيغة مهذبة وشائعة.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" تعني...'
   options:
-  - سآخذه (أنا أشتريه)
-  - لا أريده
-  - هل لديك؟
-  - إنه باهظ الثمن
+  - 'سوف آخذه'
+  - 'لا أريده'
+  - 'هل هو عندك؟'
+  - 'إنه باهظ الثمن'
   answer: 0
   explanation: '*Hartuko dut* — صيغة المستقبل من *hartu* (يأخذ). تُستخدم لتأكيد الشراء.'
 - id: ex-erostera-fb1

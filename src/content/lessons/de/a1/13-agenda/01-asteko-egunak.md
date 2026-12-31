@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — erster Tag der Woche (wörtlich "erster-Tag-der-Woche").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: Welcher Tag ist "asteburua"?
+  prompt: 'Was bedeutet "asteburua"?'
   options:
-  - Montag
-  - Dienstag
-  - Wochenende (Samstag-Sonntag)
-  - Mittwoch
+  - 'der Wochenanfang'
+  - 'ein Werktag'
+  - 'das Wochenende'
+  - 'die nächste Woche'
   answer: 2
   explanation: '*Asteburua* — Wochenende, wörtlich "das Ende der Woche".'
 - id: ex-eg-fb1

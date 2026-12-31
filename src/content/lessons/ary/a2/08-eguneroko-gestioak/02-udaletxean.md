@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" معناها…'
   options:
-  - تقدر تمشي بلا موعد
-  - خاصك تطلب موعد فالموقع
-  - الموقع ما خدامش
-  - هوما غادي يعيطو ليك
+  - 'تقدر تمشي بلا ما تاخد موعد'
+  - 'خاصك تطلب موعد فالموقع'
+  - 'الموقع ديال المواعيد ما خدامش'
+  - 'غادي يعيطو ليك باش يعطيوك موعد'
   answer: 1
   explanation: '*Hitzordua* = الموعد (hitz + ordu: "ساعة الكلمة") + *eskatu* = طلب. جملة ديال الوقت ديالنا.'
 - id: ex-a2-ge2-mc3

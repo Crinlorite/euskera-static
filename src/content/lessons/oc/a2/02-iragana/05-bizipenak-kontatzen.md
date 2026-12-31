@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Entà parlar dera scèna de hons (com ère eth dia, a on èren) en ua istòria, quin passat utilize?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Present"
-    - "Passat recent (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Present abituau (joaten naiz)'
+  - 'Passat recent, eth d''aué (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Era scèna, era descripcion e es abituds van en imperfècte. Es accions puntuaus que hèn avançar era istòria van en burutua."
 - id: ex-a2-ir5-fb1

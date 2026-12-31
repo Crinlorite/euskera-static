@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "To talk about the background scene (what the day was like, where they were) in a story, which past tense do I use?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Present"
-    - "Recent past (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Habitual present (joaten naiz)'
+  - 'Recent past, used for today (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "The scene, descriptions, and habits use the imperfect. The specific actions that move the story forward use the *burutua*."
 - id: ex-a2-ir5-fb1

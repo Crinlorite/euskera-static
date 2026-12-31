@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" is…'
   options:
-  - You have rested
-  - I'm going to rest
-  - Don't rest
-  - It's better that you rest
+  - 'You have rested better'
+  - 'I want to rest better'
+  - 'It''s better that you don''t rest'
+  - 'It''s better that you rest'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "it''s better that you…" — a key formula for giving advice.'
 - id: ex-a2-eg5-fb1

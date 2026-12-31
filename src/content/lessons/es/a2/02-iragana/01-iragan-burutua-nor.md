@@ -12,7 +12,7 @@ exercises:
   - id: ex-a2-ir1-mc1
     type: multiple-choice
     prompt: '¿Cuál es la forma de "izan" en pasado para "ni" (yo)?'
-    options: ['nintzen', 'naiz', 'nuen', 'nago']
+    options: ["nintzen", "naiz", "nuen", "nengoen"]
     answer: 0
     explanation: '*Nintzen* es el pasado de *izan* para "yo": "yo era / yo estaba".'
   - id: ex-a2-ir1-mc2

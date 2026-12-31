@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Iaz Erromara joan ginen eta Koliseoa ikusi genuen" nekk na ci…'
   options:
-  - Futir
-  - Prezan bu doon
-  - Pase (di nettali tukki)
-  - Ndigal
+  - 'Futir'
+  - 'Prezan bu doon'
+  - 'Pase bu jeex'
+  - 'Ndigal'
   answer: 2
   explanation: '*Joan ginen* (dem nanu) + *ikusi genuen* (gis nanu): pase bu jeex — jamono bu nettali tukki. *Iaz* = at ma weesu.'
 - id: ex-a2-bi5-mc2

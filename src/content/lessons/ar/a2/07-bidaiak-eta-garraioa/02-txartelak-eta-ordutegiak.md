@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: تريد تذكرة ذهاب وعودة. تطلب...
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = ذهاب وعودة (حرفياً "الذهاب-المجيء"). *Joaneko txartela* تعني ذهاب فقط.'
 - id: ex-a2-bi2-mc2

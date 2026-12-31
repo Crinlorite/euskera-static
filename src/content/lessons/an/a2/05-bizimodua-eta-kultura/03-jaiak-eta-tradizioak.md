@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" significa…'
   options:
-  - Antes vivíbanos en o caserío, agora vivimos en a ciudat
-  - Vivimos en o caserío y en a ciudat
-  - Iremos d'o caserío ta la ciudat
-  - Antes yera ciudat, agora ye caserío
+  - 'Antes vivíbanos en o caserío, agora vivimos en a ciudat'
+  - 'Antes vivíbanos en a ciudat, agora vivimos en o caserío'
+  - 'Vivimos en o caserío, pero treballamos en a ciudat'
+  - 'Antes íbanos ta o caserío, agora imos ta la ciudat'
   answer: 0
   explanation: '*Lehen... orain...* ye a formula de comparanza temporal "antes... agora..." muito tipica pa charrar de cambios culturals.'
 - id: ex-a2-bz3-mc3

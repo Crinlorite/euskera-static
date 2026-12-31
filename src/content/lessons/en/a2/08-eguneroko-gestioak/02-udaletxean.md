@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" means that…'
   options:
-  - You can go without an appointment
-  - You have to make an appointment on the website
-  - The website isn't working
-  - They will call you
+  - 'You can go without making an appointment'
+  - 'You have to make an appointment on the website'
+  - 'The website for making appointments isn''t working'
+  - 'They will call you to give you an appointment'
   answer: 1
   explanation: '*Hitzordua* = the appointment (hitz + ordu: "word hour") + *eskatu* = to ask for / to request. The phrase of our time.'
 - id: ex-a2-ge2-mc3

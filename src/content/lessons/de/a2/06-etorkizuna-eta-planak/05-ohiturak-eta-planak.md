@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: Wo wird "ohi" in einem bejahten Satz platziert?
   options:
-  - Am Ende des Satzes
-  - Vor dem Hauptverb
-  - Zwischen Partizip und Hilfsverb
-  - Am Anfang des Satzes
+  - 'Am Ende, hinter dem Hilfsverb'
+  - 'Hinter dem Partizip und ohne Hilfsverb'
+  - 'Zwischen Partizip und Hilfsverb'
+  - 'Am Anfang, vor dem Subjekt'
   answer: 2
   explanation: 'Partizip + **ohi** + Hilfsverb: bazkaldu **ohi** dugu, etorri **ohi** da. Weder davor noch danach.'
 - id: ex-a2-et5-mc3

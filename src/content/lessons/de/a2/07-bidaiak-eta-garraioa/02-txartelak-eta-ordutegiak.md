@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Du möchtest eine Hin- und Rückfahrkarte. Du fragst...
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = Hin- und Rückfahrt (wörtlich „gehen-kommen“). *Joaneko txartela* wäre nur für die Hinfahrt.'
 - id: ex-a2-bi2-mc2

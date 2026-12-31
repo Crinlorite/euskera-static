@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Naka nga laaj kont bi?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: '*Kontua, mesedez* mooy kàddu bi ñépp di jëfandikoo ngir laaj kont bi.'
 - id: ex-kont-mc2

@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" mooy...'
   options:
-  - Man, moroomam laa
-  - Yow, sama moroom nga
-  - Moom sama moroomu liggéey la
-  - Am nanu benn moroom
+  - 'Man moroomu ekolam laa'
+  - 'Yow sama moroomu liggéey nga'
+  - 'Moom sama moroomu liggéey la'
+  - 'Moom sama moroomu ekol la'
   answer: 2
   explanation: '"Bera" = moom, "lankidea" = moroomu liggéey, "da" = la.'
 - id: ex-10-03-mp

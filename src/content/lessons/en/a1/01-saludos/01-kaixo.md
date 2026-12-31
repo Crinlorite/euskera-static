@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" means…'
   options:
-  - See you tomorrow!
-  - Long time no see!
-  - Good afternoon
-  - You're welcome
+  - 'See you tomorrow!'
+  - 'Long time no see!'
+  - 'Good afternoon!'
+  - 'You''re welcome!'
   answer: 1
   explanation: '"Aspaldiko" is used when you meet someone again after a long time.'
 - id: ex-01-kaixo-fc

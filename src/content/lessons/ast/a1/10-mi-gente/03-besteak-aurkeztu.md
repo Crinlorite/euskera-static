@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bera nire lankidea da" quier dicir...'
   options:
-  - Soi la so compañera
-  - Yes el mio compañeru
-  - Él/ella ye'l mio compañeru/a de trabayu
-  - Tenemos un compañeru
+  - 'Yo soi''l so compañeru/a d''estudios'
+  - 'Tu yes el mio compañeru/a de trabayu'
+  - 'Él/ella ye''l mio compañeru/a de trabayu'
+  - 'Él/ella ye''l mio compañeru/a d''estudios'
   answer: 2
   explanation: '"Bera" = él/ella, "lankidea" = compañeru/a de trabayu, "da" = ye.'
 - id: ex-10-03-mp

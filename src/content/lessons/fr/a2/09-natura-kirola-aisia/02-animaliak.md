@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Lequel de ces animaux est un animal SAUVAGE ?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = le sanglier (basa + urde, "cochon de la forêt"). La vache, la brebis et la poule sont des animaux de la ferme.'
+  explanation: '*Basurdea* = le sanglier (basa + urde, "cochon de la forêt"). La vache, la brebis et le chien sont des animaux domestiques.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" signifie…'

@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" means…'
   options:
-  - I had breakfast today
-  - I have breakfast every day
-  - I am going to have breakfast
-  - I am having breakfast
+  - 'I had breakfast this morning'
+  - 'I have breakfast every day'
+  - 'I will have breakfast tomorrow'
+  - 'I am having breakfast now'
   answer: 1
   explanation: '"Egunero" = every day; "gosaltzen dut" = I have breakfast (habitually).'
 - id: ex-04-ee-fb1

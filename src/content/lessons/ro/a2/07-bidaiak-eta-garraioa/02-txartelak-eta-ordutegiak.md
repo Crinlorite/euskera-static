@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Vrei un bilet dus-întors. Ceri…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = dus-întors (literal „a merge-a veni”). *Joaneko txartela* ar fi doar dus.'
 - id: ex-a2-bi2-mc2

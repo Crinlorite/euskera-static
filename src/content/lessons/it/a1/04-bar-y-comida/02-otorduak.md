@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" significa…'
   options:
-  - la colazione
-  - il pranzo di mezzogiorno
-  - la merenda
-  - la cena
+  - 'la colazione'
+  - 'il pranzo'
+  - 'la merenda'
+  - 'la cena'
   answer: 1
   explanation: '*bazkaria* è il pasto principale di mezzogiorno.'
 - id: ex-otr-mc2

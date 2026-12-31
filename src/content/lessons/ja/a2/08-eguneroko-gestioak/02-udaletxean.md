@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" はどういう意味でしょう…'
   options:
-  - 予約なしで行ける
-  - ウェブサイトで予約する必要がある
-  - ウェブサイトが機能していない
-  - 向こうから電話がかかってくる
+  - '予約なしで行くことができる'
+  - 'ウェブサイトで予約する必要がある'
+  - '予約用のウェブサイトが機能していない'
+  - '予約のために向こうから電話がかかってくる'
   answer: 1
   explanation: '*Hitzordua* = 予約 (hitz + ordu: 「言葉の時間」) + *eskatu* = 頼む、求める。現代を象徴するフレーズです。'
 - id: ex-a2-ge2-mc3

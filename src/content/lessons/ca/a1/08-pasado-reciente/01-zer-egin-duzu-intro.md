@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Quina és la diferència?'
   options:
-  - La primera és present, la segona és futur
-  - La primera és habitual (esmorzo cada dia), la segona és passat recent (he esmorzat avui)
-  - La segona no és correcta
-  - Totes dues signifiquen el mateix
+  - 'La primera és habitual, la segona és futur pròxim'
+  - 'La primera és habitual, la segona és passat recent'
+  - 'La primera és passat recent, la segona és habitual'
+  - 'Totes dues signifiquen el mateix i són intercanviables'
   answer: 1
   explanation: 'És la clau: el participi + auxiliar SENSE -tzen és passat recent. Amb -tzen és habitual.'
 - id: ex-01-zedi-fb1

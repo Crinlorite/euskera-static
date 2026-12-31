@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: Ci kàddu "Mikelek egunkaria irakurri du", lutax "Mikelek" am -k?
   options:
-  - Ndax turu Bask la
-  - Ndax sije la ci jëf bu am obje (NORK)
-  - Ndax plireer la
-  - Njuumte la, Mikel rekk la waroon
+  - 'Ndax sije la ci jëf bu nekk ci pase'
+  - 'Ndax sije la ci jëf bu am obje'
+  - 'Ndax tur bi plireer la, ni lagunak'
+  - 'Ndax obje la ci jëf bu am obje'
   answer: 1
   explanation: 'Ci euskera sije bu jëf yu am obje am na marku NORK (-k): Mikel**ek** jàng na jurnaal bi.'
 - id: ex-05-gze-fb1

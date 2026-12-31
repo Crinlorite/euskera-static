@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Pa falar de la escena de fondu (cómo yera'l día, ónde taben) nuna historia, ¿qué pasáu uso?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Presente"
-    - "Pasáu recién (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Presente habitual (joaten naiz)'
+  - 'Pasáu recién, el de güei (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "La escena, la descripción y los vezos van n'imperfeutu. Les aiciones puntuales que faen avanzar la historia van en burutua."
 - id: ex-a2-ir5-fb1

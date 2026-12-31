@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: Dans la phrase « Mikelek egunkaria irakurri du », pourquoi « Mikelek » prend-il la terminaison -k ?
   options:
-  - Parce que c'est un prénom basque
-  - Parce que c'est le sujet d'un verbe transitif (NORK)
-  - Parce que cela indique le pluriel
-  - C'est une erreur, ce devrait être simplement Mikel
+  - 'Parce que c''est le sujet d''un verbe au passé'
+  - 'Parce que c''est le sujet d''un verbe transitif'
+  - 'Parce que le prénom est au pluriel, comme lagunak'
+  - 'Parce que c''est l''objet d''un verbe transitif'
   answer: 1
   explanation: 'En basque, le sujet des verbes transitifs porte la marque NORK (-k) : Mikel**ek** a lu le journal.'
 - id: ex-05-gze-fb1

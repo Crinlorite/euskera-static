@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Naka nga laaj "Naka nga tudd?" ci euskera?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" maanaam mooy "ban"; "izena" maanaam mooy "tur bi"; baat ak baat "Ban mooy sa tur?".'
 - id: ex-03-pn-fb1

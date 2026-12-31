@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" كتعني…'
   options:
-  - كنت كنخدم فـ Bilbao (عادة)
-  - خدمت فـ Bilbao (شي مرة)
-  - غادي نخدم فـ Bilbao
-  - خدمت فـ Bilbao نهار واحد
+  - 'قبل كنت كنخدم فـ Bilbao'
+  - 'اليوم خدمت فـ Bilbao'
+  - 'غدا غادي نخدم فـ Bilbao'
+  - 'واحد النهار خدمت فـ Bilbao'
   answer: 0
   explanation: '*Egiten nuen* هو الماضي الناقص: عادة ولا حاجة كتعاود فالماضي.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: شنو الفرق بين "irakurri nuen" و "irakurtzen nuen"؟
   options:
-  - '"Irakurri nuen" = قريت (حدث سالي)؛ "irakurtzen nuen" = كنت كنقرا (عادة)'
-  - ما كاين حتى فرق
+  - '"Irakurri nuen" = قريت؛ "irakurtzen nuen" = كنت كنقرا'
+  - '"Irakurri nuen" = كنت كنقرا؛ "irakurtzen nuen" = قريت'
   - '"Irakurri nuen" = كنت كنقرا؛ "irakurtzen nuen" = يالاه قريت'
-  - '"Irakurri nuen" حاضر، "irakurtzen nuen" ماضي'
+  - '"Irakurri nuen" = كنقرا؛ "irakurtzen nuen" = قريت'
   answer: 0
   explanation: 'هادي هي المقابلة الأساسية ديال A2: partizipioa = حدث محدد؛ -tzen + مساعد فالماضي = عادة ولا حاجة كانت جارية.'
 - id: ex-a2-ir4-fb1

@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Para falar da cena de fundo (como estava o dia, onde estavam) em uma história, que tempo passado eu uso?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Presente"
-    - "Passado recente (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Presente habitual (joaten naiz)'
+  - 'Passado recente, o de hoje (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "A cena, a descrição e os hábitos vão no imperfeito. As ações pontuais que fazem a história avançar vão no burutua."
 - id: ex-a2-ir5-fb1

@@ -18,7 +18,7 @@ exercises:
   - id: ex-a2-eg1-mc2
     type: multiple-choice
     prompt: 'En la consulta el médico te dice "Zer duzu?". ¿Qué te está preguntando?'
-    options: ['¿Qué tienes? (¿qué te pasa?)', '¿Quién eres?', '¿De dónde vienes?', '¿Cuándo fue?']
+    options: ["¿Qué te pasa?", "¿Dónde te duele?", "¿Cómo te llamas?", "¿Qué edad tienes?"]
     answer: 0
     explanation: '*Zer duzu?* es la pregunta clásica del médico para abrir la consulta — literalmente "qué tienes".'
   - id: ex-a2-eg1-fb1

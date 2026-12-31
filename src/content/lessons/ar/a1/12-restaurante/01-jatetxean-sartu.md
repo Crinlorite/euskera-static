@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "كيف تطلب طاولة لشخصين؟"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"طاولة لشخصين\". اللاحقة *-entzat* تعني \"لـِ\"؛ ومع عدد قبل الاسم يأتي الاسم بلا أداة (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" تعني...'
   options:
-  - أريد أن أدفع
-  - أريد أن أحجز
-  - هل يوجد مكان؟
-  - أنا جائع
+  - 'أريد دفع الحساب'
+  - 'أريد إجراء حجز'
+  - 'أريد إلغاء حجز'
+  - 'أريد تغيير الطاولة'
   answer: 1
   explanation: '*Erreserba egin* — "إجراء حجز". *Nahi dut* — "أريد".'
 - id: ex-jat1-fb1

@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: Comment proposes-tu à un ami « veux-tu venir dîner ? »
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — « veux-tu venir... ? ». *Afaltzera* = « pour dîner » (cas NORA avec un verbe).'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: « D'accord, à quelle heure on se retrouve ? » se dit…
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — d''accord. *Geratuko gara* — « on se retrouvera » (futur de *geratu*).'
 - id: ex-laf-fb1

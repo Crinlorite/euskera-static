@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Pourquoi « joan » utilise-t-il l'auxiliaire naiz et non dut ?
   options:
-  - Parce qu'il commence par un J
-  - Parce que c'est un verbe intransitif (sans complément d'objet)
-  - Parce que c'est un verbe irrégulier
-  - Parce que c'est un verbe du premier groupe
+  - 'Parce que son participe se termine par -n'
+  - 'Parce que c''est un verbe intransitif'
+  - 'Parce que c''est un verbe irrégulier'
+  - 'Parce que c''est un verbe du premier groupe'
   answer: 1
   explanation: Les verbes sans complément d'objet (aller, venir, se réveiller…) prennent izan (naiz/zara/da). Ceux qui ont un complément d'objet prennent ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

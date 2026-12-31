@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Vòs un bilhet d'anar e tornar. Demanes…
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = anar e tornar (literaument "anar-vier"). *Joaneko txartela* serie sonque d''anar.'
 - id: ex-a2-bi2-mc2

@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" signifie que…'
   options:
-  - Vous pouvez y aller sans rendez-vous
-  - Il faut prendre rendez-vous sur le site web
-  - Le site web ne fonctionne pas
-  - Ils vous appelleront
+  - 'Vous pouvez y aller sans rendez-vous'
+  - 'Il faut prendre rendez-vous sur le site web'
+  - 'Le site web des rendez-vous ne fonctionne pas'
+  - 'On vous appellera pour vous donner rendez-vous'
   answer: 1
   explanation: '*Hitzordua* = le rendez-vous (hitz + ordu : « heure de la parole ») + *eskatu* = demander. La phrase de notre époque.'
 - id: ex-a2-ge2-mc3

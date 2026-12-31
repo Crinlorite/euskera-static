@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" înseamnă…'
   options:
-  - Cât e ceasul?
-  - La ce oră te trezești?
-  - Când te culci?
-  - Ce mănânci la micul dejun?
+  - 'Cât e ceasul acum?'
+  - 'La ce oră te trezești?'
+  - 'La ce oră te culci?'
+  - 'La ce oră iei micul dejun?'
   answer: 1
   explanation: '"Zer ordutan…?" = "la ce oră…?". Sufixul "-tan" are rolul de "la (ora)".'
 - id: ex-05-ne-mc2

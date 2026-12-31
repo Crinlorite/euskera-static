@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Com demanes ua taula entà dus?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"ua taula entà dues persones\". *-entzat* ei \"entà\"; damb un nombre dauant eth nòm va sense article (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" signifique…'
   options:
-  - Vòi pagar
-  - Vòi hèr ua resèrva
-  - I a lòc?
-  - È fam
+  - 'Vòi pagar eth compde'
+  - 'Vòi hèr ua resèrva'
+  - 'Vòi anullar ua resèrva'
+  - 'Vòi cambiar de taula'
   answer: 1
   explanation: '*Erreserba egin* — "hèr ua resèrva". *Nahi dut* — "vòi".'
 - id: ex-jat1-fb1

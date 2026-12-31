@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Per parlare della scena di sfondo (com'era la giornata, dove si trovavano) in una storia, quale tempo passato uso?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Presente"
-    - "Passato prossimo (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Presente abituale (joaten naiz)'
+  - 'Passato prossimo, quello di oggi (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "La scena, la descrizione e le abitudini si esprimono con l'imperfetto. Le azioni puntuali che portano avanti la storia si esprimono con il *burutua*."
 - id: ex-a2-ir5-fb1

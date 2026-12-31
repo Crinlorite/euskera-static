@@ -23,12 +23,12 @@ exercises:
   explanation: '*Astelehena* — primer día de la selmana (lliteralmente "primer-día-de-la-selmana").'
 - id: ex-eg-mc2
   type: multiple-choice
-  prompt: ¿Qué día ye "asteburua"?
+  prompt: '¿Qué quier dicir "asteburua"?'
   options:
-  - llunes
-  - martes
-  - fin de selmana (sábadu-domingu)
-  - miércoles
+  - 'l''entamu de la selmana'
+  - 'un día llaborable'
+  - 'la fin de selmana'
+  - 'la selmana que vien'
   answer: 2
   explanation: '*Asteburua* — fin de selmana, lliteralmente "el final de la selmana".'
 - id: ex-eg-fb1

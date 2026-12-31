@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Welche Vergangenheitsform verwende ich, um die Hintergrundszene (wie der Tag war, wo sie waren) in einer Geschichte zu beschreiben?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Präsens"
-    - "Nahe Vergangenheit (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Gewohnheitsmäßiges Präsens (joaten naiz)'
+  - 'Nahe Vergangenheit (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Die Szene, die Beschreibung und Gewohnheiten stehen im Imperfekt. Die punktuellen Handlungen, die die Geschichte voranbringen, stehen im *burutua*."
 - id: ex-a2-ir5-fb1

@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Wybierz dobrze uporządkowany plan na wakacje:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: Spójniki porządkujące, które już znasz (*lehenengo, gero, azkenik*) + czas przyszły = idealny plan. Pozostałe mieszają niemożliwe czasy (atzo/bihar z niewłaściwym czasem).
 - id: ex-a2-bi4-fb1

@@ -18,20 +18,20 @@ exercises:
   type: multiple-choice
   prompt: 你如何向朋友提议“你想来吃晚饭吗？”
   options:
-  - Etorri nahi duzu afaltzera?
-  - Afari bat duzu?
-  - Afaria zara?
-  - Afaltzen ari naiz
+  - 'Etorri nahi duzu afaltzera?'
+  - 'Etorri zara bazkaltzera?'
+  - 'Afaria prestatu nahi duzu?'
+  - 'Etorri zara afaltzera?'
   answer: 0
   explanation: '*Etorri nahi duzu...?* — “你想来……吗？”。*Afaltzera* = “去吃晚饭”（动词的向格 NORA 形式）。'
 - id: ex-laf-mc2
   type: multiple-choice
   prompt: “好的，我们几点见？”要怎么说……
   options:
-  - Ados, zer ordutan geratuko gara?
-  - Ados, zer ordutan da?
-  - Ezin naiz etorri
-  - Eta zu, nor zara?
+  - 'Ados, zer ordutan geratuko gara?'
+  - 'Ados, zer ordutan da afaria?'
+  - 'Ados, zein egunetan geratuko gara?'
+  - 'Ados, non izango da afaria?'
   answer: 0
   explanation: '*Ados* — 好的。*Geratuko gara* — “我们会见面”（*geratu* 的将来时）。'
 - id: ex-laf-fb1

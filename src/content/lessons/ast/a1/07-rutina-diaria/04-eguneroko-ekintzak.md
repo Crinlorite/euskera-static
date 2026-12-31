@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: '"Egunero gosaltzen dut" quier dicir…'
   options:
-  - Almorcé güei
-  - Almuerzo tolos díes
-  - Voi almorzar
-  - Toi almorzando
+  - 'Almorcé esta mañana'
+  - 'Almuerzo tolos díes'
+  - 'Voi almorzar mañana'
+  - 'Toi almorzando agora'
   answer: 1
   explanation: '"Egunero" = tolos díes; "gosaltzen dut" = almuerzo (habitualmente).'
 - id: ex-04-ee-fb1

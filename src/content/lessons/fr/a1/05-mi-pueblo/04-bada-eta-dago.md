@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Différence clé entre \"dago\" et \"badago\" :"
   options:
-    - "dago = il est (situé) ou il y a ; badago = « oui, il y a », « oui, il y est »"
-    - "il n'y a pas de différence"
-    - "dago est au présent, badago est au passé"
-    - "badago est seulement au pluriel"
+  - 'dago est neutre, badago est affirmatif'
+  - 'dago est affirmatif, badago est négatif'
+  - 'dago est au présent, badago est au passé'
+  - 'dago est au singulier, badago est au pluriel'
   answer: 0
   explanation: "\"Dago\" est la forme neutre pour « il est / se trouve » ou « il y a » (Hemen taberna bat dago). « Ba- » est un « oui » collé au verbe ; c'est pourquoi il apparaît dans les questions oui/non (Ba al dago?) et dans les réponses affirmatives (Bai, badago), si fréquentes pour dire s'il y a quelque chose."
 - id: ex-bd-fc

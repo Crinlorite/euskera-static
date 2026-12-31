@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Lehen baserrian bizi ginen, orain hirian bizi gara" quier dicir…'
   options:
-  - Antes vivíemos nel caseríu, agora vivimos na ciudá
-  - Vivimos nel caseríu y na ciudá
-  - Diremos del caseríu a la ciudá
-  - Antes yera ciudá, agora ye caseríu
+  - 'Antes vivíemos nel caseríu, agora vivimos na ciudá'
+  - 'Antes vivíemos na ciudá, agora vivimos nel caseríu'
+  - 'Vivimos nel caseríu, pero trabayamos na ciudá'
+  - 'Antes díbamos al caseríu, agora vamos a la ciudá'
   answer: 0
   explanation: '*Lehen... orain...* ye la fórmula de comparanza temporal "antes... agora..." mui típica pa falar de cambios culturales.'
 - id: ex-a2-bz3-mc3

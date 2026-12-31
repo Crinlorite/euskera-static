@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" signifique…'
   options:
-  - Trabalhaue en Bilbao (abitud)
-  - È trabalhat en Bilbao
-  - Vau a trabalhar en Bilbao
-  - Trabalhèri en Bilbao un dia
+  - 'Trabalhaua en Bilbao abans'
+  - 'È trabalhat en Bilbao aué'
+  - 'Trabalharè en Bilbao deman'
+  - 'Trabalhè en Bilbao un dia'
   answer: 0
   explanation: '*Egiten nuen* ei imperfècte: abitud o accion repetida en passat.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Quina ei era diferéncia entre "irakurri nuen" e "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = leigí (hèt barrat); "irakurtzen nuen" = liegia (abitud)'
-  - Non i a cap de diferéncia
+  - '"Irakurri nuen" = liegí; "irakurtzen nuen" = liegia'
+  - '"Irakurri nuen" = liegia; "irakurtzen nuen" = liegí'
   - '"Irakurri nuen" = liegia; "irakurtzen nuen" = è liejut'
-  - '"Irakurri nuen" ei present, "irakurtzen nuen" ei passat'
+  - '"Irakurri nuen" = liegi; "irakurtzen nuen" = liegí'
   answer: 0
   explanation: 'Ei era oposicion clau de A2: participi = hèt pontuau; -tzen + auxiliar passat = abitud o accion en cors.'
 - id: ex-a2-ir4-fb1

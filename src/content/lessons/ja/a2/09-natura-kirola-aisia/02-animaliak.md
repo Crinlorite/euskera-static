@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: この中で野生動物はどれですか？
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = イノシシ（basa + urde、「森の豚」）。牛、羊、鶏は農家の動物です。'
+  explanation: '*Basurdea* = イノシシ（basa + urde、「森の豚」）。牛、羊、犬は人に飼われている動物です。'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" の意味は…'

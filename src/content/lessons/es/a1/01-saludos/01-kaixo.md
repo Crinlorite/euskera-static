@@ -24,7 +24,7 @@ exercises:
   - id: ex-01-kaixo-mc3
     type: multiple-choice
     prompt: '"Aspaldiko" significa…'
-    options: ["¡Hasta mañana!", "¡Cuánto tiempo sin verte!", "Buenas tardes", "De nada"]
+    options: ["¡Hasta mañana!", "¡Cuánto tiempo!", "¡Buenas tardes!", "¡De nada!"]
     answer: 1
     explanation: '"Aspaldiko" se usa al reencontrarte con alguien tras tiempo sin verle.'
   - id: ex-01-kaixo-fc

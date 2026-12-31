@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: „Egunero gosaltzen dut” oznacza…
   options:
-  - Zjadłem/am dzisiaj śniadanie
-  - Jem śniadanie codziennie
-  - Zjem śniadanie
-  - Jem śniadanie (teraz)
+  - 'Zjadłem śniadanie dziś rano'
+  - 'Jem śniadanie codziennie'
+  - 'Zjem śniadanie jutro rano'
+  - 'Właśnie jem śniadanie'
   answer: 1
   explanation: „Egunero” = codziennie; „gosaltzen dut” = jem śniadanie (zwyczajowo).
 - id: ex-04-ee-fb1

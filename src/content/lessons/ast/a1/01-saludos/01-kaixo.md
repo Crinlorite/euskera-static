@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: '"Aspaldiko" quier dicir…'
   options:
-  - ¡Hasta mañana!
-  - ¡Cuánto tiempu ensin verte!
-  - Bones tardes
-  - De nada
+  - '¡Hasta mañana!'
+  - '¡Cuánto tiempu!'
+  - '¡Bones nueches!'
+  - '¡De nada!'
   answer: 1
   explanation: '"Aspaldiko" úsase al reatopate con daquién tres tiempu ensin velu.'
 - id: ex-01-kaixo-fc

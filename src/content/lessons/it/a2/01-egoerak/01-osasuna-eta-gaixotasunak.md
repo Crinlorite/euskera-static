@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: In ambulatorio il medico ti dice "Zer duzu?". Cosa ti sta chiedendo?
   options:
-  - Che cos'hai? (cosa ti succede?)
-  - Chi sei?
-  - Da dove vieni?
-  - Quando è stato?
+  - 'Che cos''hai?'
+  - 'Dove ti fa male?'
+  - 'Come ti chiami?'
+  - 'Quanti anni hai?'
   answer: 0
   explanation: '*Zer duzu?* è la domanda classica del medico per iniziare la visita — letteralmente "che cos''hai".'
 - id: ex-a2-eg1-fb1

@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: 가게에서 정중하게 무언가를 요청할 때 뭐라고 말하나요?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "...주시겠어요?". 정중하고 자주 쓰이는 구조입니다.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut"는 ...을 의미합니다.'
   options:
-  - 가져갈게요 (살게요)
-  - 원하지 않아요
-  - 가지고 있나요?
-  - 비싸요
+  - '가져갈게요'
+  - '원하지 않아요'
+  - '가지고 있나요?'
+  - '비싸요'
   answer: 0
   explanation: '*Hartuko dut* — *hartu*(가지다/잡다)의 미래형. 구매를 확정할 때 사용됩니다.'
 - id: ex-erostera-fb1

@@ -34,10 +34,10 @@ exercises:
   type: multiple-choice
   prompt: 'Alege planul bine ordonat pentru vacanță:'
   options:
-  - Lehenengo hotela erreserbatuko dugu, gero txartelak erosiko ditugu, azkenik maleta prestatuko dugu
-  - Azkenik hotela, lehenengo maleta, gero ezer ez
-  - Atzo hotela erreserbatuko dugu
-  - Maleta prestatu nuen bihar
+  - 'Lehenengo hotela erreserbatuko dugu, gero maleta prestatuko dugu'
+  - 'Atzo txartelak erosiko ditugu, gero hotela erreserbatuko dugu'
+  - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
+  - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
   explanation: Conectorii de ordine pe care îi cunoști deja (*lehenengo, gero, azkenik*) + viitor = planul perfect. Celelalte amestecă timpuri imposibile (*atzo/bihar* cu timpul greșit).
 - id: ex-a2-bi4-fb1

@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Que dis ao pedir algo educadamente nunha tenda?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Posme…, por favor?". Estrutura cortés e frecuente.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" significa…'
   options:
-  - Collereino (cómproo)
-  - Non o quero
-  - Telo?
-  - É caro
+  - 'Collereino'
+  - 'Non o quero'
+  - 'Telo?'
+  - 'É caro'
   answer: 0
   explanation: '*Hartuko dut* — futuro de *hartu* (coller/tomar). Úsase para confirmar a compra.'
 - id: ex-erostera-fb1

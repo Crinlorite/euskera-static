@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '肯定文で "ohi" はどこに置かれますか？'
   options:
-  - 文の最後
-  - 主要動詞の前
-  - 分詞と助動詞の間
-  - 文の最初
+  - '文の最後、助動詞の後'
+  - '分詞の後で助動詞なし'
+  - '分詞と助動詞の間'
+  - '文の最初、主語の前'
   answer: 2
   explanation: 分詞 + **ohi** + 助動詞です。例：bazkaldu **ohi** dugu, etorri **ohi** da。文頭や文末ではありません。
 - id: ex-a2-et5-mc3

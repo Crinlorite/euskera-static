@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Diferéncia clau entre \"dago\" e \"badago\":"
   options:
-    - "dago = ei o i a; badago = «òc, i a», «òc, i ei»"
-    - "non i a diferéncia"
-    - "dago ei present, badago ei passat"
-    - "badago ei sonque plurau"
+  - 'dago ei neutre, badago ei afirmatiu'
+  - 'dago ei afirmatiu, badago ei negatiu'
+  - 'dago ei present, badago ei passat'
+  - 'dago ei singular, badago ei plurau'
   answer: 0
   explanation: "\"Dago\" ei era forma neutra: \"ei\" o \"i a\" (Hemen taberna bat dago). \"Ba-\" ei un \"òc\" apegat ath vèrb; per açò apareish en qüestions d'òc o non (Ba al dago?) e en responses afirmatiues (Bai, badago), tan frequentes en díder se i a quauquarren."
 - id: ex-bd-fc

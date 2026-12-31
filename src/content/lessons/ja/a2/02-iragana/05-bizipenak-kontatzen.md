@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "物語の背景となる場面（その日はどんな様子だったか、どこにいたかなど）について話すには、どの過去形を使いますか？"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "現在形"
-    - "最近の過去（joan naiz）"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - '習慣の現在形 (joaten naiz)'
+  - '最近の過去、今日の出来事に使う形 (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "場面、描写、習慣は半過去を使います。物語を進める特定の時点での行動は *burutua* を使います。"
 - id: ex-a2-ir5-fb1

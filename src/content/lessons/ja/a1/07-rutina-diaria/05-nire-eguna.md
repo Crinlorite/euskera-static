@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: 「Zer ordutan esnatzen zara?」の意味は…
   options:
-  - 今何時ですか？
-  - 何時に起きますか？
-  - いつ寝ますか？
-  - 朝食は何を食べますか？
+  - '今は何時ですか？'
+  - '何時に起きますか？'
+  - '何時に寝ますか？'
+  - '何時に朝食をとりますか？'
   answer: 1
   explanation: 「Zer ordutan…?」は「何時に…？」という意味です。接尾辞の「-tan」は「〜時に」という役割を果たします。
 - id: ex-05-ne-mc2

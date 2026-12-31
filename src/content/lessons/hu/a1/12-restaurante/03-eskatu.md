@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Első fogásnak salátát kérek" — így mondják…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (kezdésnek) + *entsalada hartuko dut* (salátát kérek). Tipikus szerkezet.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Nekem a halat\" — így mondják…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"nekem, a számomra\" (célhatározó). Közös asztalnál rendeléskor ez a természetes formula."
 - id: ex-esk-fb1

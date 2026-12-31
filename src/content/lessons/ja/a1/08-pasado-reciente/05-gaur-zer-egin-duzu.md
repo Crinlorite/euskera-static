@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: 文「*Mikelek egunkaria irakurri du*」において、なぜ「*Mikelek*」には-kが付いているのですか？
   options:
-  - バスク語の名前だから
-  - 他動詞の主語（NORK格）だから
-  - 複数形を意味するから
-  - 間違いで、ただの*Mikel*であるべきだから
+  - '過去形の動詞の主語だから'
+  - '他動詞の主語だから'
+  - 'lagunak のような複数形だから'
+  - '他動詞の目的語だから'
   answer: 1
   explanation: バスク語では、他動詞の主語にはNORK格（-k）のマークが付きます。*Mikel**ek***（ミケルが）新聞を読んだ。
 - id: ex-05-gze-fb1

@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Melyik VADÁLLAT ezek közül?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = a vaddisznó (basa + urde, "erdei disznó"). A tehén, a juh és a tyúk a tanyáról való.'
+  explanation: '*Basurdea* = a vaddisznó (basa + urde, "erdei disznó"). A tehén, a juh és a kutya háziállat.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: A "Txakurra kalera atera behar dut" jelentése…

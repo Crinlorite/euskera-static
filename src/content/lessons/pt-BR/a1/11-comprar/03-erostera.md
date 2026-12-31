@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: O que você diz para pedir algo educadamente em uma loja?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Você me dá..., por favor?". Estrutura educada e comum.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" significa…'
   options:
-  - Vou levar (vou comprar)
-  - Não quero
-  - Você tem?
-  - É caro
+  - 'Vou levar'
+  - 'Não quero'
+  - 'Você tem?'
+  - 'É caro'
   answer: 0
   explanation: '*Hartuko dut* — futuro de *hartu* (pegar/levar). Usa-se para confirmar a compra.'
 - id: ex-erostera-fb1

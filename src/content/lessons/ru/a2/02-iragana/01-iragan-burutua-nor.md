@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Какая форма прошедшего времени у глагола "izan" для "ni" (я)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* — это прошедшее время от *izan* для «я»: «я был(а) / являлся(лась) / находился(лась)».'
 - id: ex-a2-ir1-mc2

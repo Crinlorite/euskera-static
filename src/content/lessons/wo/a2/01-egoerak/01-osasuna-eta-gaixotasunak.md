@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: Ci seet bi doktoor bi wax na la "Zer duzu?". Lan la lay laaj?
   options:
-  - Lan nga am? (lan la la dal?)
-  - Kan nga?
-  - Foo jóge?
-  - Kañ la doon?
+  - 'Lan moo la dal?'
+  - 'Fan moo lay metti?'
+  - 'Naka nga tudd?'
+  - 'Ñaata at nga am?'
   answer: 0
   explanation: '*Zer duzu?* mooy laaj bu doktoor bi gën a faral ngir ubbi seet bi — baat ak baat "lan nga am".'
 - id: ex-a2-eg1-fb1

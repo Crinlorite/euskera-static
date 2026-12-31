@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: 「前菜にはサラダにします」は…
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko*（まず、）+ *entsalada hartuko dut*（サラダにします）。典型的な構文です。'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "「私には魚を」は…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — 「私には」（受け手）。みんなで分けるテーブルで注文するときの自然な言い方です。"
 - id: ex-esk-fb1

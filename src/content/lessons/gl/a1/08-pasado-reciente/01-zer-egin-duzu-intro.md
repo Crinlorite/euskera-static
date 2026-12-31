@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: 'Compara: "egunero gosaltzen dut" vs "gaur gosaldu dut". Cal é a diferenza?'
   options:
-  - A primeira é presente, a segunda é futuro
-  - A primeira é habitual (almorzo cada día), a segunda é pasado recente (almorcei hoxe)
-  - A segunda non é correcta
-  - As dúas significan o mesmo
+  - 'A primeira é habitual, a segunda é futuro próximo'
+  - 'A primeira é habitual, a segunda é pasado recente'
+  - 'A primeira é pasado recente, a segunda é habitual'
+  - 'As dúas significan o mesmo e son intercambiables'
   answer: 1
   explanation: 'É a clave: o participio + auxiliar SEN -tzen é pasado recente. Con -tzen é habitual.'
 - id: ex-01-zedi-fb1

@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Hogyan kéred a számlát?
   options:
-  - Eskerrik asko
-  - Kontua, mesedez
-  - Zer da hau?
-  - Bukatu dut
+  - 'Menua, mesedez'
+  - 'Kontua, mesedez'
+  - 'Postrea, mesedez'
+  - 'Ardoa, mesedez'
   answer: 1
   explanation: A *Kontua, mesedez* az univerzális formula a számla kérésére.
 - id: ex-kont-mc2

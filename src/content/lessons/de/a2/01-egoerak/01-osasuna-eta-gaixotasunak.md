@@ -25,10 +25,10 @@ exercises:
   type: multiple-choice
   prompt: In der Arztpraxis sagt der Arzt zu dir „Zer duzu?“. Was fragt er dich?
   options:
-  - Was hast du? (was fehlt dir?)
-  - Wer bist du?
-  - Woher kommst du?
-  - Wann war das?
+  - 'Was fehlt dir?'
+  - 'Wo tut es dir weh?'
+  - 'Wie heißt du?'
+  - 'Wie alt bist du?'
   answer: 0
   explanation: '*Zer duzu?* ist die klassische Frage des Arztes zu Beginn der Sprechstunde — wörtlich „was hast du“.'
 - id: ex-a2-eg1-fb1

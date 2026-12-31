@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" significa…'
   options:
-  - l'almuerzo
-  - a minchada d'o meyodía
-  - a brendiella
-  - a cena
+  - 'l''almuerzo d''o maitín'
+  - 'a minchada d''o meyodía'
+  - 'a brendiella d''a tarde'
+  - 'a cena d''a nueit'
   answer: 1
   explanation: '*bazkaria* ye a minchada prencipal d''o meyodía.'
 - id: ex-otr-mc2

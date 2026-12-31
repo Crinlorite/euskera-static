@@ -28,10 +28,10 @@ exercises:
   type: multiple-choice
   prompt: '"Mikelek egunkaria irakurri du"라는 문장에서, 왜 "Mikelek"에 -k가 붙나요?'
   options:
-  - 바스크어 이름이기 때문에
-  - 타동사의 주어(NORK)이기 때문에
-  - 복수를 의미하기 때문에
-  - 오류이며, 그냥 Mikel이어야 합니다
+  - '과거 시제 동사의 주어이기 때문에'
+  - '타동사의 주어이기 때문에'
+  - 'lagunak처럼 복수형이기 때문에'
+  - '타동사의 목적어이기 때문에'
   answer: 1
   explanation: '바스크어에서는 타동사의 주어에 NORK 표지(-k)를 붙입니다: Mikel**ek** 신문을 읽었다.'
 - id: ex-05-gze-fb1

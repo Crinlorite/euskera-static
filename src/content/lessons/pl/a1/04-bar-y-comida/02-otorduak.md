@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: '"Bazkaria" oznacza…'
   options:
-  - śniadanie
-  - obiad (posiłek w południe)
-  - podwieczorek
-  - kolacja
+  - 'śniadanie'
+  - 'obiad'
+  - 'podwieczorek'
+  - 'kolacja'
   answer: 1
   explanation: '*bazkaria* to główny posiłek w południe.'
 - id: ex-otr-mc2

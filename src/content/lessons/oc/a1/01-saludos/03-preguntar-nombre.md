@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Com demandes "Com te clames?" en basc?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" signifique "quin"; "izena" signifique "eth nòm"; literaument "Quin ei eth tòn nòm?".'
 - id: ex-03-pn-fb1

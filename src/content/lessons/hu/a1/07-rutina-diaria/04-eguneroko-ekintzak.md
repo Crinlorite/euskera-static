@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: Az "Egunero gosaltzen dut" jelentése…
   options:
-  - Ma reggeliztem
-  - Minden nap reggelizem
-  - Reggelizni fogok
-  - Éppen reggelizem
+  - 'Ma már reggeliztem'
+  - 'Minden nap reggelizem'
+  - 'Holnap reggelizni fogok'
+  - 'Most éppen reggelizem'
   answer: 1
   explanation: '"Egunero" = minden nap; "gosaltzen dut" = reggelizem (szokás szerint).'
 - id: ex-04-ee-fb1

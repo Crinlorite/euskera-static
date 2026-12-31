@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: "Ngir wax nataal bu ginnaaw (naka bés bi nekke, fu ñu nekke) ci nettali, ban pase nga jëfandikoo?"
   options:
-    - "Iragan burutua (joan nintzen)"
-    - "Prezan"
-    - "Pase bu jege (joan naiz)"
-    - "Iragan ez-burutua (joaten nintzen / zen)"
+  - 'Iragan burutua (joan nintzen)'
+  - 'Prezan bu faral (joaten naiz)'
+  - 'Pase bu jege, bu bésu téy (joan naiz)'
+  - 'Iragan ez-burutua (joaten nintzen)'
   answer: 3
   explanation: "Nataal bi, nettali bi ak lu doon dañuy nekk ci pase bu jeexul. Jëf yu benn yoon yu di yóbbaale nettali bi dañuy nekk ci burutua."
 - id: ex-a2-ir5-fb1

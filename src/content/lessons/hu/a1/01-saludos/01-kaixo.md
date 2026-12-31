@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: Az "Aspaldiko" jelentése…
   options:
-  - Holnapig!
-  - De rég nem láttalak!
-  - Jó napot (délután)
-  - Szívesen
+  - 'Holnap újra találkozunk!'
+  - 'De rég nem láttalak!'
+  - 'Jó napot kívánok!'
+  - 'Nagyon szívesen!'
   answer: 1
   explanation: Az "Aspaldiko" szót akkor használjuk, amikor hosszú idő után újra találkozunk valakivel.
 - id: ex-01-kaixo-fc

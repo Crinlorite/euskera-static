@@ -14,12 +14,12 @@ exercises:
   type: multiple-choice
   prompt: Quin d'aquests és un animal SALVATGE?
   options:
-  - Behia
-  - Basurdea
-  - Ardia
-  - Oiloa
+  - 'Behia'
+  - 'Basurdea'
+  - 'Ardia'
+  - 'Txakurra'
   answer: 1
-  explanation: '*Basurdea* = el senglar (basa + urde, "porc del bosc"). La vaca, l''ovella i la gallina són del mas.'
+  explanation: '*Basurdea* = el senglar (basa + urde, "porc del bosc"). La vaca, l''ovella i el gos són animals domèstics.'
 - id: ex-a2-na2-mc2
   type: multiple-choice
   prompt: '"Txakurra kalera atera behar dut" vol dir…'

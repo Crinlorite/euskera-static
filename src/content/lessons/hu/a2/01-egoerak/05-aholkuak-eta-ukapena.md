@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: A "Hobe duzu deskantsatzea" jelentése…
   options:
-  - Pihentél
-  - Pihenni fogok
-  - Ne pihenj
-  - Jobb, ha pihensz
+  - 'Jobban pihentél'
+  - 'Jobban szeretnék pihenni'
+  - 'Jobb, ha nem pihensz'
+  - 'Jobb, ha pihensz'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "jobb, ha (te)…" — kulcsformula tanácsadáshoz.'
 - id: ex-a2-eg5-fb1

@@ -35,10 +35,10 @@ exercises:
   type: multiple-choice
   prompt: A "Bera nire lankidea da" jelentése...
   options:
-  - Én vagyok a munkatársa
-  - Te vagy a munkatársam
-  - Ő a munkatársam
-  - Van egy munkatársunk
+  - 'Én vagyok az osztálytársa'
+  - 'Te vagy a munkatársam'
+  - 'Ő a munkatársam'
+  - 'Ő az osztálytársam'
   answer: 2
   explanation: '"Bera" = ő, "lankidea" = munkatárs, "da" = (ő) az.'
 - id: ex-10-03-mp

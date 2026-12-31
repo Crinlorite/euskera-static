@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Jak poprosić o stolik dla dwóch osób?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"stolik dla dwóch osób\". *-entzat* znaczy „dla”; gdy stoi przed nim liczba, rzeczownik jest bez rodzajnika (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" oznacza…'
   options:
-  - Chcę zapłacić
-  - Chcę zrobić rezerwację
-  - Czy jest wolne miejsce?
-  - Jestem głodny/głodna
+  - 'Chcę zapłacić rachunek'
+  - 'Chcę zrobić rezerwację'
+  - 'Chcę odwołać rezerwację'
+  - 'Chcę zmienić stolik'
   answer: 1
   explanation: '*Erreserba egin* — "zrobić rezerwację". *Nahi dut* — "chcę".'
 - id: ex-jat1-fb1

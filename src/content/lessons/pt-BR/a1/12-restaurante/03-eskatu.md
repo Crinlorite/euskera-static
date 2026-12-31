@@ -15,20 +15,20 @@ exercises:
   type: multiple-choice
   prompt: '"Para começar, vou querer uma salada" se diz…'
   options:
-  - Hasteko, entsalada hartuko dut
-  - Lehen entsalada da
-  - Entsalada bat hartzen
-  - Hasteko, entsaladarik
+  - 'Hasteko, entsalada hartuko dut'
+  - 'Hasteko, entsalada hartu dut'
+  - 'Bigarrenerako, entsalada hartu dut'
+  - 'Hasteko, entsalada hartuko duzu'
   answer: 0
   explanation: '*Hasteko* (para começar) + *entsalada hartuko dut* (vou querer uma salada). Estrutura típica.'
 - id: ex-esk-mc2
   type: multiple-choice
   prompt: "\"Para mim, o peixe\" se diz…"
   options:
-    - "Niretzat, arraina"
-    - "Nire arraina"
-    - "Nirekin arraina"
-    - "Nik arraina dut"
+  - 'Niretzat, arraina'
+  - 'Zuretzat, arraina'
+  - 'Nirekin, arraina'
+  - 'Nire arraina da'
   answer: 0
   explanation: "*Niretzat* — \"para mim\" (destinatário). É a fórmula natural ao fazer o pedido em grupo."
 - id: ex-esk-fb1

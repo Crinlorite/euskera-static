@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hobe duzu deskantsatzea" هي…'
   options:
-  - لقد استرحت
-  - سأستريح
-  - لا تسترح
-  - من الأفضل أن تستريح
+  - 'لقد استرحت بشكل أفضل'
+  - 'أريد أن أستريح بشكل أفضل'
+  - 'من الأفضل ألا تستريح'
+  - 'من الأفضل أن تستريح'
   answer: 3
   explanation: '*Hobe duzu + -tzea* = "من الأفضل أن (أنت)..." — صيغة أساسية لتقديم النصائح.'
 - id: ex-a2-eg5-fb1

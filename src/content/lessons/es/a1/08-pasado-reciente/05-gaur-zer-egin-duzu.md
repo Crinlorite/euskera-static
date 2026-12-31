@@ -23,10 +23,10 @@ exercises:
     type: multiple-choice
     prompt: 'En la frase "Mikelek egunkaria irakurri du", ¿por qué "Mikelek" lleva -k?'
     options:
-      - "Porque es un nombre vasco"
-      - "Porque es el sujeto de un verbo transitivo (NORK)"
-      - "Porque significa plural"
-      - "Es un error, debería ser solo Mikel"
+    - 'Porque es el sujeto de un verbo en pasado'
+    - 'Porque es el sujeto de un verbo transitivo'
+    - 'Porque el nombre va en plural, como lagunak'
+    - 'Porque es el objeto de un verbo transitivo'
     answer: 1
     explanation: 'En euskera el sujeto de los verbos transitivos lleva la marca NORK (-k): Mikel**ek** ha leído el periódico.'
   - id: ex-05-gze-fb1

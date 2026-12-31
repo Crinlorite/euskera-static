@@ -15,10 +15,10 @@ exercises:
   type: multiple-choice
   prompt: Qual è la forma di "izan" al passato per "ni" (io)?
   options:
-  - nintzen
-  - naiz
-  - nuen
-  - nago
+  - 'nintzen'
+  - 'naiz'
+  - 'nuen'
+  - 'nengoen'
   answer: 0
   explanation: '*Nintzen* è il passato di *izan* per "io": "io ero / io stavo".'
 - id: ex-a2-ir1-mc2

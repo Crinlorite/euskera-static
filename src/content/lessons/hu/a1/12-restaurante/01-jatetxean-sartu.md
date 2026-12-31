@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "Hogyan kérsz asztalt két főre?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"egy asztalt két személyre\". Az *-entzat* jelentése \"számára\"; ha szám áll előtte, a főnév névelő nélkül áll (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: Az "Erreserba egin nahi dut" jelentése…
   options:
-  - Fizetni szeretnék
-  - Asztalt szeretnék foglalni
-  - Van hely?
-  - Éhes vagyok
+  - 'A számlát szeretném kifizetni'
+  - 'Asztalt szeretnék foglalni'
+  - 'Foglalást szeretnék lemondani'
+  - 'Asztalt szeretnék cserélni'
   answer: 1
   explanation: '*Erreserba egin* — "foglalni". *Nahi dut* — "szeretnék".'
 - id: ex-jat1-fb1

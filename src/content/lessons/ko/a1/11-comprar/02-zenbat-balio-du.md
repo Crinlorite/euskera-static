@@ -16,10 +16,10 @@ exercises:
   type: multiple-choice
   prompt: 상품 가격은 어떻게 묻나요?
   options:
-  - Zer da hau?
-  - Zenbat balio du?
-  - Non dago?
-  - Nork du hau?
+  - 'Zer da hau?'
+  - 'Zenbat balio du?'
+  - 'Non dago denda?'
+  - 'Zenbat urte ditu?'
   answer: 1
   explanation: '"Zenbat balio du?"는 글자 그대로 ''얼마의 가치가 있나요?''라는 뜻입니다. 더 구어적인 표현으로 "Zenbat da?"도 사용됩니다.'
 - id: ex-prec-mc2

@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: كيف تسأل «ما اسمك؟» باللغة الباسكية؟
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: «Zein» تعني «أي»؛ و«izena» تعني «الاسم»؛ المعنى الحرفي هو «ما هو اسمك؟».
 - id: ex-03-pn-fb1

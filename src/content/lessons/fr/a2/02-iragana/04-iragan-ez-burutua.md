@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" signifie…'
   options:
-  - Je travaillais à Bilbao (habitude)
-  - J'ai travaillé à Bilbao
-  - Je vais travailler à Bilbao
-  - J'ai travaillé à Bilbao un jour
+  - 'Je travaillais à Bilbao autrefois'
+  - 'J''ai travaillé à Bilbao aujourd''hui'
+  - 'Je vais travailler à Bilbao demain'
+  - 'J''ai travaillé à Bilbao un seul jour'
   answer: 0
   explanation: '*Egiten nuen* est l''imparfait : habitude ou action répétée dans le passé.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Quelle est la différence entre "irakurri nuen" et "irakurtzen nuen" ?
   options:
-  - '"Irakurri nuen" = j''ai lu (fait terminé) ; "irakurtzen nuen" = je lisais (habitude)'
-  - Il n'y a pas de différence
+  - '"Irakurri nuen" = j''ai lu ; "irakurtzen nuen" = je lisais'
   - '"Irakurri nuen" = je lisais ; "irakurtzen nuen" = j''ai lu'
-  - '"Irakurri nuen" est au présent, "irakurtzen nuen" est au passé'
+  - '"Irakurri nuen" = je lirai ; "irakurtzen nuen" = je lisais'
+  - '"Irakurri nuen" = je lis ; "irakurtzen nuen" = j''ai lu'
   answer: 0
   explanation: 'C''est l''opposition clé du niveau A2 : *participe* = fait ponctuel ; -tzen + auxiliaire passé = habitude ou action en cours.'
 - id: ex-a2-ir4-fb1

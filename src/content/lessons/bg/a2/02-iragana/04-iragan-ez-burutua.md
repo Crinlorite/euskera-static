@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" означава…'
   options:
-  - Работех в Билбао (навик)
-  - Работил съм в Билбао
-  - Ще работя в Билбао
-  - Работих в Билбао един ден
+  - 'Работех в Билбао'
+  - 'Работил съм в Билбао'
+  - 'Ще работя в Билбао'
+  - 'Работих в Билбао един ден'
   answer: 0
   explanation: '*Egiten nuen* е минало несвършено: навик или повтарящо се действие в миналото.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Каква е разликата между "irakurri nuen" и "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = прочетох (приключил факт); "irakurtzen nuen" = четях (навик)'
-  - Няма разлика
+  - '"Irakurri nuen" = прочетох; "irakurtzen nuen" = четях'
+  - '"Irakurri nuen" = четях; "irakurtzen nuen" = прочетох'
   - '"Irakurri nuen" = четях; "irakurtzen nuen" = прочел съм'
-  - '"Irakurri nuen" е сегашно време, "irakurtzen nuen" е минало'
+  - '"Irakurri nuen" = чета; "irakurtzen nuen" = прочетох'
   answer: 0
   explanation: 'Това е ключовата опозиция на A2: причастие = еднократен факт; -tzen + спомагателен глагол в минало = навик или действие в ход.'
 - id: ex-a2-ir4-fb1

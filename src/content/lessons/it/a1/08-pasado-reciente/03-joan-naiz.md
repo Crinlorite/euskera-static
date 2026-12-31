@@ -26,10 +26,10 @@ exercises:
   type: multiple-choice
   prompt: Perché "joan" usa l'ausiliare naiz e non dut?
   options:
-  - Perché inizia con J
-  - Perché è un verbo intransitivo (non ha complemento oggetto)
-  - Perché è un verbo irregolare
-  - Perché è un verbo della prima coniugazione
+  - 'Perché il suo participio finisce in -n'
+  - 'Perché è un verbo intransitivo'
+  - 'Perché è un verbo irregolare'
+  - 'Perché è un verbo della prima coniugazione'
   answer: 1
   explanation: I verbi senza complemento oggetto (andare, venire, svegliarsi...) usano izan (naiz/zara/da). Quelli che hanno un complemento oggetto usano ukan (dut/duzu/du).
 - id: ex-03-jn-mc3

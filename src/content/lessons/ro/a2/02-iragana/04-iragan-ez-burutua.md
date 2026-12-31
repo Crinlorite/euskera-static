@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" înseamnă…'
   options:
-  - Lucram în Bilbao (obicei)
-  - Am lucrat în Bilbao
-  - Voi lucra în Bilbao
-  - Am lucrat în Bilbao o zi
+  - 'Lucram în Bilbao'
+  - 'Am lucrat în Bilbao azi'
+  - 'Voi lucra în Bilbao'
+  - 'Am lucrat în Bilbao o zi'
   answer: 0
   explanation: '*Egiten nuen* este imperfect: obicei sau acțiune repetată în trecut.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Care este diferența între "irakurri nuen" și "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = am citit (fapt încheiat); "irakurtzen nuen" = citeam (obicei)'
-  - Nu există nicio diferență
+  - '"Irakurri nuen" = am citit; "irakurtzen nuen" = citeam'
   - '"Irakurri nuen" = citeam; "irakurtzen nuen" = am citit'
-  - '"Irakurri nuen" este prezent, "irakurtzen nuen" este trecut'
+  - '"Irakurri nuen" = citeam; "irakurtzen nuen" = voi citi'
+  - '"Irakurri nuen" = citesc; "irakurtzen nuen" = am citit'
   answer: 0
   explanation: 'Este opoziția cheie de la A2: partizipioa = fapt punctual; -tzen + auxiliar la trecut = obicei sau acțiune în desfășurare.'
 - id: ex-a2-ir4-fb1

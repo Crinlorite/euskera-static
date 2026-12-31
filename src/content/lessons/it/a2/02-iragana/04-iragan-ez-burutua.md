@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" significa…'
   options:
-  - Lavoravo a Bilbao (abitudine)
-  - Ho lavorato a Bilbao
-  - Lavorerò a Bilbao
-  - Ho lavorato a Bilbao un giorno
+  - 'Lavoravo a Bilbao'
+  - 'Ho lavorato a Bilbao oggi'
+  - 'Lavorerò a Bilbao'
+  - 'Ho lavorato a Bilbao un giorno'
   answer: 0
   explanation: '*Egiten nuen* è imperfetto: abitudine o azione ripetuta nel passato.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Qual è la differenza tra "irakurri nuen" e "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = lessi / ho letto (fatto concluso); "irakurtzen nuen" = leggevo (abitudine)'
-  - Non c'è differenza
-  - '"Irakurri nuen" = leggevo; "irakurtzen nuen" = ho letto'
-  - '"Irakurri nuen" è presente, "irakurtzen nuen" è passato'
+  - '"Irakurri nuen" = lessi; "irakurtzen nuen" = leggevo'
+  - '"Irakurri nuen" = leggevo; "irakurtzen nuen" = lessi'
+  - '"Irakurri nuen" = leggevo; "irakurtzen nuen" = leggerò'
+  - '"Irakurri nuen" = leggo; "irakurtzen nuen" = lessi'
   answer: 0
   explanation: 'È l''opposizione chiave dell''A2: participio = fatto puntuale; -tzen + ausiliare passato = abitudine o azione in corso.'
 - id: ex-a2-ir4-fb1

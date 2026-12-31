@@ -18,7 +18,7 @@ exercises:
   - id: ex-nast-mc2
     type: multiple-choice
     prompt: '"El sábado quedaré con Maialen para tomar café" =…'
-    options: ['Larunbatean Maialenekin geratuko naiz kafea hartzeko', 'Larunbat Maialen kafea hartu', 'Maialen larunbatean kafea du', 'Larunbatean kafea Maialenekin']
+    options: ["Larunbatean Maialenekin geratuko naiz kafea hartzeko", "Larunbatero Maialenekin geratzen naiz kafea hartzeko", "Igandean Maialenekin geratuko naiz kafea hartzeko", "Larunbatero Maialenekin geratzen naiz bazkaltzeko"]
     answer: 0
     explanation: '*Larunbatean* (el sábado) + *Maialenekin* (con Maialen) + *geratuko naiz* (quedaré) + *kafea hartzeko* (para tomar café).'
   - id: ex-nast-fb1

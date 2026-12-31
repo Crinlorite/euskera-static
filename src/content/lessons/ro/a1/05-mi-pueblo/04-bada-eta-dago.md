@@ -47,10 +47,10 @@ exercises:
   type: multiple-choice
   prompt: "Diferența cheie între \"dago\" și \"badago\":"
   options:
-    - "dago = este sau există; badago = „da, există”, „da, este”"
-    - "nu există nicio diferență"
-    - "dago este prezent, badago este trecut"
-    - "badago este doar la plural"
+  - 'dago este neutru, badago este afirmativ'
+  - 'dago este afirmativ, badago este negativ'
+  - 'dago este prezent, badago este trecut'
+  - 'dago este singular, badago este plural'
   answer: 0
   explanation: "\"Dago\" este forma neutră pentru \"este\" sau \"există\" (Hemen taberna bat dago). \"Ba-\" este un „da” lipit de verb; de aceea apare în întrebările de tip da sau nu (Ba al dago?) și în răspunsurile afirmative (Bai, badago), atât de frecvente când spui dacă există ceva."
 - id: ex-bd-fc

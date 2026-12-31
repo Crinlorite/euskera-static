@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: 왕복 표를 사고 싶습니다. 이렇게 요청하세요...
   options:
-  - Joaneko txartel bat
-  - Joan-etorriko txartel bat
-  - Bi joaneko txartel
-  - Txartel gabe
+  - 'Joaneko txartel bat'
+  - 'Joan-etorriko txartel bat'
+  - 'Joaneko bi txartel'
+  - 'Bihar goizeko txartel bat'
   answer: 1
   explanation: '*Joan-etorria* = 왕복 (직역: ''가다-오다''). *Joaneko txartela*는 편도 표입니다.'
 - id: ex-a2-bi2-mc2

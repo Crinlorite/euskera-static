@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: 「*Lan egiten nuen Bilbon*」の意味は…
   options:
-  - ビルバオで働いていました（習慣）
-  - ビルバオで働いたことがあります
-  - ビルバオで働くつもりです
-  - ある日ビルバオで働きました
+  - '以前ビルバオで働いていました'
+  - '今日ビルバオで働きました'
+  - 'これからビルバオで働く予定です'
+  - 'ある日ビルバオで働きました'
   answer: 0
   explanation: '*Egiten nuen* は半過去です。過去の習慣や繰り返された行動を表します。'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: 「*irakurri nuen*」と「*irakurtzen nuen*」の違いは何ですか？
   options:
-  - 「*Irakurri nuen*」= 読んだ（完結した出来事）；「*irakurtzen nuen*」= 読んでいた（習慣）
-  - 違いはありません
-  - 「*Irakurri nuen*」= 読んでいた；「*irakurtzen nuen*」= 読んだことがある
-  - 「*Irakurri nuen*」は現在形で、「*irakurtzen nuen*」は過去形です
+  - '「*Irakurri nuen*」= 読んだ；「*irakurtzen nuen*」= 読んでいた'
+  - '「*Irakurri nuen*」= 読んでいた；「*irakurtzen nuen*」= 読んだ'
+  - '「*Irakurri nuen*」= 読んでいた；「*irakurtzen nuen*」= 読んだことがある'
+  - '「*Irakurri nuen*」= 読んでいる；「*irakurtzen nuen*」= 読んだ'
   answer: 0
   explanation: A2レベルの重要な対立です：partizipioa = 一回きりの出来事；-tzen + 過去の助動詞 = 習慣または進行中の行動。
 - id: ex-a2-ir4-fb1

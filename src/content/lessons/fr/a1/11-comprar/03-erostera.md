@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: Que dites-vous pour demander quelque chose poliment dans un magasin ?
   options:
-  - Eskerrik asko!
-  - Jarriko al didazu kilo bat sagar, mesedez?
-  - Agur!
-  - Nor zara?
+  - 'Ez dut ezer nahi, eskerrik asko'
+  - 'Jarriko al didazu ogi bat, mesedez?'
+  - 'Agur, ondo ibili eta bihar arte!'
+  - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
   explanation: '"Jarriko al didazu… mesedez?" = "Vous me mettez..., s''il vous plaît ?". Structure polie et fréquente.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '"Hartuko dut" signifie...'
   options:
-  - Je le prendrai (je l'achète)
-  - Je n'en veux pas
-  - Vous l'avez ?
-  - C'est cher
+  - 'Je le prendrai'
+  - 'Je n''en veux pas'
+  - 'Vous l''avez ?'
+  - 'C''est cher'
   answer: 0
   explanation: '*Hartuko dut* — futur de *hartu* (prendre). S''utilise pour confirmer l''achat.'
 - id: ex-erostera-fb1

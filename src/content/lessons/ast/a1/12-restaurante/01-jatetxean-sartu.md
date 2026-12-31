@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: "¿Cómo pides una mesa pa dos?"
   options:
-    - "Bi mahaiak, mesedez"
-    - "Mahai bat bi lagunentzat, mesedez"
-    - "Mahai bi lagunak, mesedez"
-    - "Bi lagun mahaian"
+  - 'Bi mahai lagun batentzat, mesedez'
+  - 'Mahai bat bi lagunentzat, mesedez'
+  - 'Mahai bat bi lagunekin, mesedez'
+  - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
   explanation: "\"Mahai bat bi lagunentzat\" = \"una mesa pa dos persones\". *-entzat* ye \"pa\"; con un númberu delantre'l nome va ensin artículu (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" quier dicir…'
   options:
-  - Quiero pagar
-  - Quiero facer una reserva
-  - ¿Hai sitiu?
-  - Tengo fame
+  - 'Quiero pagar la cuenta'
+  - 'Quiero facer una reserva'
+  - 'Quiero anular una reserva'
+  - 'Quiero cambiar de mesa'
   answer: 1
   explanation: '*Erreserba egin* — "facer una reserva". *Nahi dut* — "quiero".'
 - id: ex-jat1-fb1

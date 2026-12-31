@@ -19,10 +19,10 @@ exercises:
   type: multiple-choice
   prompt: '"Zer ordutan esnatzen zara?" signifique…'
   options:
-  - Quina ora ei?
-  - A quina ora te desvelhes?
-  - Quan te gites?
-  - Qué esdejoes?
+  - 'Quina ora ei ara madeish?'
+  - 'A quina ora te desvelhes?'
+  - 'A quina ora te gites?'
+  - 'A quina ora esdejoes?'
   answer: 1
   explanation: '"Zer ordutan…?" = "a quina ora…?". Eth sufix "-tan" hè era foncion de "as (ores)".'
 - id: ex-05-ne-mc2

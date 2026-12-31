@@ -14,10 +14,10 @@ exercises:
   type: multiple-choice
   prompt: Как питаш "Как се казваш?" на баски?
   options:
-  - Zein da zure izena?
-  - Nongoa zara?
-  - Zer moduz?
-  - Egun on?
+  - 'Zein da zure izena?'
+  - 'Nongoa zara zu?'
+  - 'Zer moduz zaude?'
+  - 'Zenbat urte dituzu?'
   answer: 0
   explanation: '"Zein" означава "кой/кое"; "izena" означава "името"; буквално "Кое е твоето име?".'
 - id: ex-03-pn-fb1

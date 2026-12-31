@@ -23,7 +23,7 @@ exercises:
   - id: ex-10-03-mc2
     type: multiple-choice
     prompt: '"Bera nire lankidea da" significa...'
-    options: [Soy su compañera, Eres mi compañero, Él/ella es mi compañero/a de trabajo, Tenemos un compañero]
+    options: ["Yo soy su compañero/a de estudios", "Tú eres mi compañero/a de trabajo", "Él/ella es mi compañero/a de trabajo", "Él/ella es mi compañero/a de estudios"]
     answer: 2
     explanation: '"Bera" = él/ella, "lankidea" = compañero/a de trabajo, "da" = es.'
   - id: ex-10-03-mp

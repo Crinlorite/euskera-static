@@ -16,20 +16,20 @@ exercises:
   type: multiple-choice
   prompt: '"Lan egiten nuen Bilbon" significa…'
   options:
-  - Treballaba en Bilbau (habito)
-  - He treballau en Bilbau
-  - Voi a treballar en Bilbau
-  - Treballé en Bilbau un día
+  - 'Treballaba en Bilbau'
+  - 'He treballau en Bilbau'
+  - 'Treballaré en Bilbau'
+  - 'Treballé en Bilbau un día'
   answer: 0
   explanation: '*Egiten nuen* ye imperfecto: habito u acción repetida en o pasau.'
 - id: ex-a2-ir4-mc2
   type: multiple-choice
   prompt: Cuál ye a diferencia entre "irakurri nuen" y "irakurtzen nuen"?
   options:
-  - '"Irakurri nuen" = leyié (feito zarrau); "irakurtzen nuen" = leyeba (habito)'
-  - No bi ha diferencia
+  - '"Irakurri nuen" = leyié; "irakurtzen nuen" = leyeba'
+  - '"Irakurri nuen" = leyeba; "irakurtzen nuen" = leyié'
   - '"Irakurri nuen" = leyeba; "irakurtzen nuen" = he leyiu'
-  - '"Irakurri nuen" ye present, "irakurtzen nuen" ye pasau'
+  - '"Irakurri nuen" = leigo; "irakurtzen nuen" = leyié'
   answer: 0
   explanation: 'Ye a oposición clau de l''A2: partizipioa = feito puntual; -tzen + auxiliar pasau = habito u acción en curso.'
 - id: ex-a2-ir4-fb1

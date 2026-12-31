@@ -27,10 +27,10 @@ exercises:
   type: multiple-choice
   prompt: “Egunero gosaltzen dut” 的意思是…
   options:
-  - 我今天吃过早餐了
-  - 我每天都吃早餐
-  - 我将要吃早餐
-  - 我正在吃早餐
+  - '我今天早上吃过早餐了'
+  - '我每天都吃早餐'
+  - '我明天要吃早餐'
+  - '我现在正在吃早餐'
   answer: 1
   explanation: “Egunero” = 每天；“gosaltzen dut” = 我吃早餐 (习惯性地)。
 - id: ex-04-ee-fb1

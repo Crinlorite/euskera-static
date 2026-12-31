@@ -24,10 +24,10 @@ exercises:
   type: multiple-choice
   prompt: '"Hitzordua eskatu behar duzu webgunean" maanaam mooy…'
   options:
-  - Mën nga dem, randewu amul
-  - War nañu laaj randewu ci web bi
-  - Web bi doxul
-  - Ñoom ñoo lay woo
+  - 'Mën nga dem te laajuloo randewu'
+  - 'War nañu laaj randewu ci web bi'
+  - 'Web bi ñuy laaje randewu doxul'
+  - 'Dinañu la woo ngir jox la randewu'
   answer: 1
   explanation: '*Hitzordua* = randewu bi (hitz + ordu: «waxtu bu baat») + *eskatu* = laaj. Kàddu bu sunu jamono.'
 - id: ex-a2-ge2-mc3
