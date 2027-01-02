@@ -42,7 +42,7 @@ exercises:
   explanation: 'Etorri (movement) + laguntz**era** = è vengut a ajudar(-te). Es autes: "ei entà ajudar-te", "t''ajudè" e "m''ès en tot ajudar tu a jo".'
 - id: ex-a2-ko4-fb1
   type: fill-in-blank
-  prompt: 'È besonh ulhères entà liéger = betaurrekoak behar ditut ___.'
+  prompt: 'È de besonh ulhères entà liéger = betaurrekoak behar ditut ___.'
   answers:
   - irakurtzeko
   - leitzeko

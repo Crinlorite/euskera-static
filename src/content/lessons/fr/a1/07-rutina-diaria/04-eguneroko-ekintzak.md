@@ -111,7 +111,7 @@ Pour dire ce que tu fais tous les jours, le basque utilise l'**aspect habituel**
 
 | Terminaison du verbe | Suffixe habituel | Exemple |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (après *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` après *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` dans les autres cas | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

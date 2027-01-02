@@ -133,4 +133,4 @@ L'unité sur le voyage commence. Premier arrêt : **les moyens de transport** et
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Note :** au Pays Basque, le train de banlieue de toujours est le *topoa* (la « taupe », entre Donostia et Hendaye, car il passe sous terre) et *Euskotren* relie la côte. Si tu entends *«topoa hartuko dugu»*, tu sais ce que ça veut dire : le petit train vert.
+> **Note :** au Pays Basque, le train de banlieue de toujours est le *topoa* (la « taupe », entre Donostia et Hendaye, à cause de ses nombreux tunnels), une ligne d'*Euskotren*. Si tu entends *«topoa hartuko dugu»*, tu sais ce que ça veut dire : le petit train vert.

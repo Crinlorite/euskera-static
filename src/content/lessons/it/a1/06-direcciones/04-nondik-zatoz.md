@@ -156,7 +156,7 @@ Si aggiunge al luogo di origine. Lo schema si adatta a seconda della terminazion
 
 La domanda generale è **Nondik nora?**: "da dove a dove?".
 
-> **Mini-trucco:** le tre domande base di luogo sono: ***Non?*** (stare), ***Nora?*** (andare), ***Nondik?*** (venire). E i tre suffissi corrispondenti sono: **-an / -ra / -tik**. Quasi tutto ciò che dirai sui luoghi rientra in questo trio.
+> **Mini-trucco:** le tre domande base di luogo sono: ***Non?*** (stare), ***Nora?*** (andare), ***Nondik?*** (venire). E i tre suffissi corrispondenti sono: **-(e)n / -ra / -tik**. Quasi tutto ciò che dirai sui luoghi rientra in questo trio.
 
 ## Tabella riassuntiva NON / NORA / NONDIK
 

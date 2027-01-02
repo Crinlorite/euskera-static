@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-eg5-mc1
   type: multiple-choice
-  prompt: '„Ez erre“ bedeutet…'
+  prompt: '„Ez erre“ bedeutet …'
   options:
   - Rauch nicht
   - Rauch
@@ -24,14 +24,14 @@ exercises:
   explanation: 'Der verneinte Imperativ wird mit *ez* + Partizip gebildet: *ez erre* = rauch nicht.'
 - id: ex-a2-eg5-mc2
   type: multiple-choice
-  prompt: '„Hobe duzu deskantsatzea“ ist…'
+  prompt: '„Hobe duzu deskantsatzea“ ist …'
   options:
   - 'Du hast dich besser ausgeruht'
   - 'Ich möchte mich besser ausruhen'
   - 'Es ist besser, dass du dich nicht ausruhst'
   - 'Es ist besser, dass du dich ausruhst'
   answer: 3
-  explanation: '*Hobe duzu + -tzea* = „es ist besser, dass du…“ – eine Schlüsselformel, um Ratschläge zu geben.'
+  explanation: '*Hobe duzu + -tzea* = „es ist besser, dass du …“ – eine Schlüsselformel, um Ratschläge zu geben.'
 - id: ex-a2-eg5-fb1
   type: fill-in-blank
   prompt: Iss nicht so viel = ___ jan hainbeste.
@@ -127,7 +127,7 @@ In formelleren Texten oder wenn du das Verbot betonen möchtest, erscheint die F
 
 Für A2 gibt es zwei Formeln, die man sich am besten als Block merkt:
 
-### *Hobe duzu + -tzea* – „es ist besser, dass du...“
+### *Hobe duzu + -tzea* – „es ist besser, dass du …“
 
 | Deutsch | Baskisch |
 |---|---|
@@ -147,10 +147,10 @@ Distanzierter: **hobe litzateke** + *-tzea* – „es wäre besser“.
 
 ### Andere nützliche Formeln
 
-- *Garrantzitsua da + -tzea* – Es ist wichtig…
-- *Beharrezkoa da + -tzea* – Es ist notwendig…
-- *Saiatu + -tzen* – Versuchen…
-- *Onena da + -tzea* – Das Beste ist…
+- *Garrantzitsua da + -tzea* – Es ist wichtig …
+- *Beharrezkoa da + -tzea* – Es ist notwendig …
+- *Saiatu + -tzen* – Versuchen …
+- *Onena da + -tzea* – Das Beste ist …
 
 > *Onena da goizean goiz altxatzea.* – Das Beste ist, morgens früh aufzustehen.
 
@@ -175,7 +175,7 @@ Typische Sätze, die du in Bars, Parks oder Bussen sehen wirst:
 - *EZ ERRE* – Nicht rauchen
 - *EZ UKITU* – Nicht berühren
 - *KONTUZ: ZAKURRA. EZ SARTU* – Achtung: Hund. Nicht eintreten.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* – Nicht auf der Fahrbahnmitte gehen.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* – Nicht auf der Fahrbahnmitte gehen.
 - *MESEDEZ, EZ EGIN ZARATARIK* – Bitte keinen Lärm machen.
 
 > **Kultureller Hinweis:** In vielen baskischen Dörfern sind die öffentlichen Schilder **zweisprachig** oder nur auf Baskisch. Die häufigsten Verbote zu erkennen (*ez sartu, ez ukitu, ez erre, ez aparkatu*) hilft dir, dich selbstständig zu bewegen. Das ist eine gute Übung: Wenn du durch einen baskischsprachigen Ort spazierst, versuche, alle Schilder zu lesen, bevor du auf die spanische Version schaust.

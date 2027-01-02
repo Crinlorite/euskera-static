@@ -210,4 +210,4 @@ A l'A1 vas veure el vocabulari bàsic de **roba** i **casa**. A l'A2 l'amplies a
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** a molts pobles bascos el comerç de proximitat continua sent fort. *Dendari* i *bezeroa* (client) solen tenir un tracte proper: les preguntes són directes, hi ha menys formalisme i es poden negociar preus a les botigues petites. Aprèn també a dir *eskerrik asko* i *agur* en sortir, sempre.
+> **Nota cultural:** a molts pobles bascos el comerç de proximitat continua sent fort. *Dendari* i *bezeroa* (client) solen tenir un tracte proper: les preguntes són directes i hi ha menys formalisme. Aprèn també a dir *eskerrik asko* i *agur* en sortir, sempre.

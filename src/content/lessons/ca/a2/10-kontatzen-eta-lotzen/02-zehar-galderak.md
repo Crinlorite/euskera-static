@@ -138,7 +138,7 @@ Aquest últim *ea…!* solt és basc parlat pur: desig + suspens en una paraula.
 |---|---|
 | No sé si… | *Ez dakit … -(e)n* |
 | Saps si…? | *Badakizu … -(e)n?* |
-| Pregunta-li si… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Pregunta-li si… | *Galde iezaiozu ea … -(e)n* |
 | No recordo si… | *Ez naiz gogoratzen … -(e)n* |
 | No estic segur de si… | *Ez nago ziur … -(e)n* |
 

@@ -21,7 +21,7 @@ exercises:
   - 'Vierè tà casa'
   - 'Sò en casa'
   answer: 1
-  explanation: '"Joan" + "naiz" sense -tzen marque eth passat recent: "è anat". Era destinacion a -ra: *etxera* (tà casa).'
+  explanation: '"Joan" + "naiz" sense -ten marque eth passat recent: "è anat". Era destinacion a -ra: *etxera* (tà casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Per qué "joan" emplegue er auxiliar naiz e non pas dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Perque ei un vèrb irregular'
   - 'Perque ei un vèrb dera prumèra conjugason'
   answer: 1
-  explanation: 'Es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es qu''an objècte an ukan (dut/duzu/du).'
+  explanation: 'En generau, es vèrbs sense objècte (anar, vier, desvelhar-se...) an izan (naiz/zara/da). Es qu''an objècte an ukan (dut/duzu/du).'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 'Vòs díder "Maialen a vengut tard". Com ac dides?'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'An anat' }
 ---
 
-Es **vèrbs intransitius** son aqueri que **non an objècte**: arrés non *va quauquarren* — un simplament *se desvelhe*, *va*, *ven*. En basc, aguesti vèrbs empleguen er auxiliar **izan** (naiz, zara, da…). En passat recent era formula ei:
+Es **vèrbs intransitius** son aqueri que **non an objècte**: arrés non *va quauquarren* — un simplament *se desvelhe*, *va*, *ven*. En basc, aguesti vèrbs empleguen normaument er auxiliar **izan** (naiz, zara, da…). En passat recent era formula ei:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

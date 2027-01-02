@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — من هنا كاين منظر خطير: الوطا، الغابة، وبعيد البحر.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — فالخريف الغابة عندها ألوان زوينين بزاف.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — فالخريف الغابة عندها ألوان زوينين بزاف: الصفر، الحمر، القهوي.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — ديك الشجرة قديمة بزاف: كثر من مية عام. (المقارنة ديال الوحدة 04.)
 

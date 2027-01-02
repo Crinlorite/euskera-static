@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Культурная заметка:** в баскском языке **повелительный** тон смягчается интонацией и контекстом, а не описательными оборотами («не мог бы ты...»). Обычно достаточно сопроводить приказ словом *mesedez* или улыбкой. Если вы хотите сказать ещё вежливее, спросите в будущем времени: *emango didazu...?* / *emango al didazu...?* (дашь мне...?, дашь ли мне...?).

@@ -31,7 +31,7 @@ exercises:
   - 'La première exprime un passé récent, la seconde une habitude'
   - 'Les deux signifient la même chose et sont interchangeables'
   answer: 1
-  explanation: 'C''est la clé : le participe + auxiliaire SANS *-tzen* correspond au passé récent. Avec *-tzen*, il s''agit de l''aspect habituel.'
+  explanation: 'C''est la clé : le participe + auxiliaire SANS *-tzen/-ten* correspond au passé récent. Avec *-tzen/-ten*, il s''agit de l''aspect habituel.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'J''ai mangé (aujourd''hui) = jan ___ (auxiliaire pour « je » + objet).'

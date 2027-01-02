@@ -61,7 +61,7 @@ exercises:
   - eu: "toki askotara joan ginen"
     es: "fuemos ta muitos puestos"
   - eu: "jende jatorra ezagutu genuen"
-    es: "conoixiemos chent maja"
+    es: "conoixiemos chent simpatica"
   - eu: "galdu egin ginen"
     es: "nos perdiemos"
   - eu: "merezi izan zuen"
@@ -91,7 +91,7 @@ exercises:
     es: "A proxima vegada con tu!"
 ---
 
-Cierre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar — remata **cuan lo cuentas**. Aquí metes a treballar TOT o pasau d'a unidat 02 con o vocabulario nuevo d'ista.
+Zarre d'a unidat viachera: a tornada. Porque un viache no remata en aterrizar — remata **cuan lo cuentas**. Aquí metes a treballar TOT o pasau d'a unidat 02 con o vocabulario nuevo d'ista.
 
 ## As preguntas que te ferán
 

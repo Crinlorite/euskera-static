@@ -115,7 +115,7 @@ Zaguera lección d'a unidat — y zarre d'un ciclo enorme: con o futuro ya en a 
 
 Dos apuntes:
 
-1. **En afirmativa, a posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va chusto dimpués de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (no suelo ir-ie).
+1. **En afirmativa, a posición ye fixa**: entre participio y auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa va chusto dimpués de *ez* u a la fin: *ez ohi naiz joan* = *ez naiz joan ohi* (no suelo ir-ie).
 2. Con l'**auxiliar en pasau** obtienes "soleba": *joan ohi nintzen* (soleba ir). Ye primo chirmán de l'imperfecto que ya conoixes (*joaten nintzen*) — *ohi* subraya o costumbre.
 
 > **Y sin "ohi"?** O present habitual (*joaten naiz*) ya expresa habito. *Ohi* ye un refuerzo elegant, muito de texto escrito y d'examen. Fe-lo servir cuan quieras sonar fino: *Igandeetan hondartzara joan ohi gara.*

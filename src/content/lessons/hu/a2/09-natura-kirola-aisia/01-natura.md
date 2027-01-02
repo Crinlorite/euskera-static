@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Innen lenyűgöző a kilátás: a völgy, az erdő és a távolban a tenger.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ősszel gyönyörű színei vannak az erdőnek.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ősszel gyönyörű színei vannak az erdőnek: sárga, piros, barna.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Az a fa nagyon öreg: több mint százéves. (A 04. egység középfokai.)
 

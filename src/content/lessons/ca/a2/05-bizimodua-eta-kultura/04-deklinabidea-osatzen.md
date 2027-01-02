@@ -79,7 +79,7 @@ exercises:
     es: el diari d'avui
 ---
 
-Aquesta lliçó integradora repassa **quatre declinacions noves** que l'A2 afegeix al repertori de l'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Són les que apareixen en qualsevol examen d'A2 i completen la "rosa" del basc.
+Aquesta lliçó integradora repassa **cinc declinacions noves** que l'A2 afegeix al repertori de l'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Són les que apareixen en qualsevol examen d'A2 i completen la "rosa" del basc.
 
 ## NORENTZAT — per a qui (destinatiu)
 

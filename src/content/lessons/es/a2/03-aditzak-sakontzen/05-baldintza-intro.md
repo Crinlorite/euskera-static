@@ -116,7 +116,7 @@ Para hipótesis irreales o muy poco probables ("si yo fuera...", "si tuviera..."
 | guk | **bagenu** | si lo tuviéramos |
 | haiek | **balute** | si lo tuvieran |
 
-> **Memoriza primero estas seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son las que aparecen en cualquier frase condicional irreal.
+> **Memoriza primero estas seis**: *banintz, balitz, banu, balu, bagenu, balute*. Son las que más aparecen en las frases condicionales irreales.
 
 ## La consecuencia: *-ko/-go + nuke / nintzateke*
 

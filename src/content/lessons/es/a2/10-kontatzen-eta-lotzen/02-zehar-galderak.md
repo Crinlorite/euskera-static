@@ -95,7 +95,7 @@ Ese último *ea…!* suelto es puro euskera hablado: deseo + suspense en una pal
 |---|---|
 | No sé si… | *Ez dakit … -(e)n* |
 | ¿Sabes si…? | *Badakizu … -(e)n?* |
-| Pregúntale si… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Pregúntale si… | *Galde iezaiozu ea … -(e)n* |
 | No recuerdo si… | *Ez naiz gogoratzen … -(e)n* |
 | No estoy seguro de si… | *Ez nago ziur … -(e)n* |
 

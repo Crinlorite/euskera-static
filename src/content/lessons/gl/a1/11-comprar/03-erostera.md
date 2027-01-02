@@ -121,7 +121,7 @@ Cando chegue a túa quenda diranche:
 
 ## Pedir o que queres
 
-Tres maneiras frecuentes, da máis coloquial á máis cortés:
+Tres maneiras frecuentes:
 
 | Éuscaro | Galego | Ton |
 |---|---|---|

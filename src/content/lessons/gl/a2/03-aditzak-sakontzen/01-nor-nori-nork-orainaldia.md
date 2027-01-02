@@ -113,7 +113,7 @@ Táboa con NOR singular ("o"). Filas = a quen (NORI), columnas = quen fai (NORK)
 
 > **Non memorices toda a táboa** de golpe. Para A2 céntrate primeiro en catro casas: **dizut, diot, dit, dio**. Con esas catro e as súas derivadas (digu, dizu, didate, diote) falas o 80% do tempo.
 
-## Patrón mnemónico: as tres letras
+## Patrón mnemónico: as catro marcas
 
 Le as formas seguindo esta orde interna:
 

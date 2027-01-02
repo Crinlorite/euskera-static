@@ -156,4 +156,4 @@ Tà "aguesta setmana", "aguest cap de setmana":
 - *Datorren astean lan asko izango dut.* — Era setmana que ven aurè fòrça trabalh.
 - *Asteburu honetan ez dut planik.* — Aguest cap de setmana non è cap de plan.
 
-> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus. Enes prumères conversacions ei fòrça freqüent falhar aguest matís, donques conven fixar-lo des deth començament.
+> **Nòta culturau:** en basc "maitin" coma moment deth dia ei *goiza* e "deman" coma dia següent ei *bihar*. Era frasa *bihar goizean* ("deman peth maitin") amasse es dus.

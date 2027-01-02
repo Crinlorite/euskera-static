@@ -22,7 +22,7 @@ exercises:
   explanation: '*Agortu* = ausverkauft sein: sarrerak agortu dira = die Eintrittskarten sind ausverkauft. Das Drama eines jeden Fans.'
 - id: ex-a2-na5-mc2
   type: multiple-choice
-  prompt: '„Museoa doan da astearteetan“ bedeutet, dass dienstags…'
+  prompt: '„Museoa doan da astearteetan“ – was gilt dienstags?'
   options:
   - Das Museum schließt
   - Das Museum öffnet nachmittags

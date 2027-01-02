@@ -128,13 +128,13 @@ A1 cubriba as clasicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 adhibe
 
 ## O sufixo -**dun** ("que tiene/leva")
 
-Recuerda iste sufixo d'A1 — productivo en oficios:
+Recuerda iste sufixo d'A1:
 
 | Aragonés | Basco |
 |---|---|
 | Charrador de basco | *euskalduna* |
 | Campión (que tiene a *txapela*) | *txapelduna* |
-| Camionero | *kamioiduna* |
+| Con barba | *bizarduna* |
 
 ## Charrar d'o treballo
 

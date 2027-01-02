@@ -150,7 +150,7 @@ Damit der Satz nach abgeschlossener Vergangenheit klingt, verwendet das Baskisch
 
 ## Typische Satzmuster
 
-> *Atzo ni etxean **nintzen** goiz osoan.* – Gestern war ich den ganzen Morgen zu Hause.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* – Gestern war ich den ganzen Morgen zu Hause.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* – Letztes Jahr war Garazi in Frankreich.
 >

@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" — это булочная. "Oki(n)" связано со словом "ogi" (хлеб) — место, где продают хлеб.'
+  explanation: '"Okindegia" — это булочная. "Oki(n)" связано со словом "ogi" (хлеб) — место пекаря.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" — это…'

@@ -110,7 +110,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que tienen en común: prencipian por **n-** (yo) u **z-** (3ª persona, tu u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
+> O que tienen en común: prencipian por **n-** (yo), **g-** (nusatros) u **z-** (3ª persona, tu u vusatros) y rematan en **-n**, a marca de pasau: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuan a radiz remata en *-a* (*nindoan, neukan*). Ye o patrón cheneral d'o pasau sintetico.
 
 ## *Joan* (ir)
 
@@ -120,7 +120,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | zu | **zindoazen** | ibas |
 | hura | **zihoan** | iba |
 | gu | **gindoazen** | íbanos |
-| zuek | **zindoazten** | ibaz |
+| zuek | **zindoazten** | íbaz |
 | haiek | **zihoazen** | iban |
 
 > *Egunero zortzietan lanera **nindoan**.* — Cada día iba a o treballo a as ueito.
@@ -133,7 +133,7 @@ Pa os seis verbos sinteticos clau, asinas queda o pasau en 1ª y 3ª persona:
 | zu | **zentozen** | venibas |
 | hura | **zetorren** | veniba |
 | gu | **gentozen** | veníbanos |
-| zuek | **zentozten** | venibaz |
+| zuek | **zentozten** | veníbaz |
 | haiek | **zetozen** | veniban |
 
 > *Lagunak Donostiatik **zetozen**.* — Os amigos veniban de Donostia.
@@ -156,7 +156,7 @@ Ye a pregunta clau. Aproximadament:
 | Forma | Tipo de pasau | Eixemplo |
 |---|---|---|
 | **Joan nintzen** (analitica + participio) | Feito puntual, zarrau, completo | *Atzo Bilbora **joan nintzen** zortzietan.* (= ahiere fui ta Bilbau) |
-| **Nindoan** (sintetica) | Acción en curso, habito, descripción d'o pasau | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= iba enta Bilbau cuan vi a un conoixiu) |
+| **Nindoan** (sintetica) | Acción en curso, habito, descripción d'o pasau | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= iba enta Bilbau cuan vié a un conoixiu) |
 
 > **Regla rapida:** a forma sintetica (*nindoan, nentorren, nenbilen*) describe a **escena** d'o pasau. A forma con participio (*joan nintzen, etorri nintzen*) conta o **feito** d'o pasau. A diferencia ye muito pareixida a "diba" / "fui" en aragonés.
 

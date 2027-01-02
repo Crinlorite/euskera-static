@@ -53,7 +53,7 @@ exercises:
       - { eu: 'Atseden hartu', es: 'Descansar' }
 ---
 
-Esta lección es un **simulacro completo de consulta médica**. Junta el vocabulario de la lección anterior con expresiones de tiempo (cada cuánto, antes/después de) y fórmulas frecuentes. La consulta es uno de los contextos más útiles para A2: aparece en cualquier examen oficial.
+Esta lección es un **simulacro completo de consulta médica**. Junta el vocabulario de la lección anterior con expresiones de tiempo (cada cuánto, antes/después de) y fórmulas frecuentes. La consulta es uno de los contextos más útiles para A2: aparece a menudo en los exámenes oficiales.
 
 ## Pedir cita
 

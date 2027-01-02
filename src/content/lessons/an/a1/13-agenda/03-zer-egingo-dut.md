@@ -153,7 +153,7 @@ O mesmo con l'auxiliar transitivo (*ukan*) cuan bi ha obchecto:
 
 ## A negación
 
-Pa negar adhibe *ez* devant de l'auxiliar (que pasa a la primera posición):
+Pa negar adhibe *ez* devant de l'auxiliar (que pasa devant d'o verbo prencipal):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Manyana no iré ta Bilbau.
 - *Filma **ez dut** ikusi**ko**.* — No veyeré a cinta.

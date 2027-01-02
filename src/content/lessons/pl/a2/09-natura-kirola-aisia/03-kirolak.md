@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Drugi przystanek w tym rozdziale: **sport** — ten do uprawiania i ten do oglądania. A w Kraju Basków obejmuje to sporty, których nie zobaczysz nigdzie indziej na świecie.
+Trzeci przystanek w tym rozdziale: **sport** — ten do uprawiania i ten do oglądania. A w Kraju Basków obejmuje to sporty, których nie zobaczysz nigdzie indziej na świecie.
 
 ## Popularne sporty
 

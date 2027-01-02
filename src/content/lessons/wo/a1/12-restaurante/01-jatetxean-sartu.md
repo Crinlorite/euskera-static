@@ -125,7 +125,7 @@ Kàddu yu am njariñ:
 
 Ci telefon walla kanam ak kanam, am na anam bu jege a sax:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ndax restoraŋ "Kutixi" la?
+> — *Egun on! "Kutixi" jatetxea al da?* — Jàmm nga fanaan! Ndax restoraŋ "Kutixi" la?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Waaw. Lan nga bëgg?
 >
@@ -146,7 +146,7 @@ Ci telefon walla kanam ak kanam, am na anam bu jege a sax:
 ## Kàddu yi nga di dégg
 
 - **Itxaron pixka bat, mesedez.** — Xaaral tuuti, ngir Yàlla.
-- **Jarraitu mesedez.** — Toppleen, ngir Yàlla (wone taabal bi).
+- **Jarraitu, mesedez.** — Toppleen, ngir Yàlla (wone taabal bi).
 - **Hemen daukazue.** — Fii ngeen ko am.
 - **Karta nahi duzue?** — Ndax bëgg ngeen kartu ñam bi?
 

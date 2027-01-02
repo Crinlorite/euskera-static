@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Conectorii de ordine pe care îi cunoști deja (*lehenengo, gero, azkenik*) + viitor = planul perfect. Celelalte amestecă timpuri imposibile (*atzo/bihar* cu timpul greșit).
+  explanation: Conectorii de ordine pe care îi cunoști deja (*lehenengo, gero*) + viitor = planul perfect. Celelalte amestecă timpuri imposibile (*atzo/bihar* cu timpul greșit).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Voi pune costumul de baie în valiză = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Unde vom merge?'
   - eu: Txartelak erosiko ditugu
-    es: A cumpăra bilete
+    es: Vom cumpăra biletele
   - eu: Hotela erreserbatuko dugu
-    es: A rezerva cazarea
+    es: Vom rezerva hotelul
   - eu: Maleta prestatuko dut
-    es: A face valiza
+    es: Voi face valiza
   - eu: Ez ahaztu kargagailua!
     es: Să nu uiți încărcătorul!
   - eu: Aurrekontua zenbatekoa da?

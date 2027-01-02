@@ -175,7 +175,7 @@ Typowe zwroty, które zobaczysz w barach, parkach, autobusach:
 - *EZ ERRE* — Zakaz palenia
 - *EZ UKITU* — Nie dotykać
 - *KONTUZ: ZAKURRA. EZ SARTU* — Uwaga: pies. Nie wchodzić.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Proszę nie iść środkiem jezdni.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Proszę nie iść środkiem jezdni.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Proszę nie hałasować.
 
 > **Wskazówka kulturowa:** w wielu baskijskich miejscowościach publiczne tablice informacyjne są **dwujęzyczne** lub tylko w języku baskijskim. Rozpoznawanie najczęstszych zakazów (*ez sartu, ez ukitu, ez erre, ez aparkatu*) pomaga w samodzielnym poruszaniu się. To dobre ćwiczenie: spacerując po baskijskiej miejscowości, spróbuj przeczytać wszystkie tabliczki, zanim spojrzysz na hiszpański tekst.

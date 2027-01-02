@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Domanda indiretta al futuro: egongo da → egongo de**n**. Con -la sarebbe un''affermazione ("che è"), non un dubbio.'
+  explanation: 'Domanda indiretta al futuro: egongo da → egongo de**n**. Con -la sarebbe un''affermazione ("che sarà"), non un dubbio.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: RIPASSO · Quando ero piccola, andavo di solito in spiaggia = txikia ___, hondartzara joan ohi nintzen.

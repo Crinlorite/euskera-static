@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Свързващите думи за ред, които вече знаеш (*lehenengo, gero, azkenik*) + бъдеще време = идеалният план. Останалите смесват невъзможни времена (atzo/bihar с грешното време).
+  explanation: Свързващите думи за ред, които вече знаеш (*lehenengo, gero*) + бъдеще време = идеалният план. Останалите смесват невъзможни времена (atzo/bihar с грешното време).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Ще сложа банския в куфара = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Къде ще отидем?'
   - eu: Txartelak erosiko ditugu
-    es: Купувам билети
+    es: Ще купим билети
   - eu: Hotela erreserbatuko dugu
-    es: Резервирам настаняване
+    es: Ще резервираме хотела
   - eu: Maleta prestatuko dut
-    es: Приготвям куфара
+    es: Ще приготвя куфара
   - eu: Ez ahaztu kargagailua!
     es: Да не забравя зарядното!
   - eu: Aurrekontua zenbatekoa da?

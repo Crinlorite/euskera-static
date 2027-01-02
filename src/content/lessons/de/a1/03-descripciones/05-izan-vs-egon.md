@@ -131,4 +131,4 @@ Schau, wie sich das gewählte Wort ändert, je nachdem, ob du über eine Eigensc
 - **Nolakoa zara?** → beschreibe deinen Charakter / dein Aussehen (Verwendung von *izan*).
 - **Nola zaude?** oder **Zer moduz?** → erzähle, wie es dir heute geht (Verwendung von *egon*).
 
-> **Hinweis:** Im Deutschen ändert sich das Wort „nervös“ nicht, egal ob man sagt „ich bin nervös“ (Charakter) oder „ich bin nervös“ (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Im Zweifel ist es im Gespräch immer sicher, *egon* mit einer dieser Formen ohne Artikel zu benutzen: *haserre nago*, *triste nago*, *nekatuta nago* – das klappt immer.
+> **Hinweis:** Im Deutschen ändert sich das Wort „nervös“ nicht, egal ob man sagt „ich bin nervös“ (Charakter) oder „ich bin nervös“ (Zustand). Im Baskischen schon: *urduria* vs. *urduri*. Das ist anfangs knifflig, wird aber mit der Übung automatisch. Wenn du sagen willst, wie du dich gerade fühlst, benutze *egon* mit einer dieser Formen ohne Artikel: *haserre nago*, *triste nago*, *nekatuta nago*.

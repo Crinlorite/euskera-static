@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = «столик для двоих». *-entzat* — это «для»; если впереди стоит число, существительное идёт без артикля (bi lagun + -entzat).'
+  explanation: '"Mahai bat bi lagunentzat" = «столик для двоих». *-entzat* — это «для»; если впереди стоит число, существительное обычно идёт без артикля (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означает…'
@@ -125,7 +125,7 @@ exercises:
 
 По телефону или лично, сценарий почти всегда один и тот же:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Это ресторан "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Доброе утро! Это ресторан "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Да. Что вы желаете?
 >
@@ -146,7 +146,7 @@ exercises:
 ## Фразы, которые вы услышите
 
 - **Itxaron pixka bat, mesedez.** — Подождите немного, пожалуйста.
-- **Jarraitu mesedez.** — Проходите, пожалуйста (указывая на столик).
+- **Jarraitu, mesedez.** — Проходите, пожалуйста (указывая на столик).
 - **Hemen daukazue.** — Вот, пожалуйста.
 - **Karta nahi duzue?** — Хотите меню?
 

@@ -120,7 +120,7 @@ Knowing how to ask for specific quantities is the difference between "an apple" 
 | *botila bat ardo* | a bottle of wine |
 | *lata bat tomate* | a can of tomatoes |
 
-> **Attention:** the product goes **without an article** (*sagar*, not *sagarra*). English doesn't use an article here either, but it does use the plural ("a kilo of apples"); Basque keeps the bare word. It's learned with practice.
+> **Attention:** the product goes **without an article** (*sagar*, not *sagarra*). English doesn't use an article here either, but it does use the plural for things you can count ("a kilo of apples"); Basque keeps the bare word. It's learned with practice.
 
 ## The number first, the product after
 

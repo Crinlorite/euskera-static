@@ -111,13 +111,13 @@ A1级别涵盖了常见的职业（*medikua, ikaslea, irakaslea, sukaldaria*）�
 
 ## 后缀 -**dun**（“拥有/带有……”）
 
-回顾一下A1级别学过的这个后缀——在职业词汇中很常用：
+回顾一下A1级别学过的这个后缀：
 
 | 中文 | 巴斯克语 |
 |---|---|
 | 说巴斯克语的人 | *euskalduna* |
 | 冠军（戴着txapela的人） | *txapelduna* |
-| 卡车司机 | *kamioiduna* |
+| 有（络腮）胡子的 | *bizarduna* |
 
 ## 谈论工作
 

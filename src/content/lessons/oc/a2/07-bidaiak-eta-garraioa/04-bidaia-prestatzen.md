@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Es connectors d'orde que ja coneishes (*lehenengo, gero, azkenik*) + futur = eth plan perfècte. Es autes mesclen temps impossibles (atzo/bihar damb eth temps equivocat).
+  explanation: Es connectors d'orde que ja coneishes (*lehenengo, gero*) + futur = eth plan perfècte. Es autes mesclen temps impossibles (atzo/bihar damb eth temps equivocat).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Meterè eth banhador ena maleta = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: "Nora joango gara?"
     es: "Tà on anaram?"
   - eu: "Txartelak erosiko ditugu"
-    es: "Crompar bilhets"
+    es: "Cromparam es bilhets"
   - eu: "Hotela erreserbatuko dugu"
-    es: "Reservar lotjament"
+    es: "Reservaram er otèl"
   - eu: "Maleta prestatuko dut"
-    es: "Hèr era maleta"
+    es: "Harè era maleta"
   - eu: "Ez ahaztu kargagailua!"
     es: "Non desbrembar eth cargador!"
   - eu: "Aurrekontua zenbatekoa da?"

@@ -210,4 +210,4 @@ No A1 você viu o vocabulário básico de **roupas** e **casa**. No A2, você ex
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** em muitas cidades bascas, o comércio local continua forte. *Dendari* e *bezeroa* (cliente) costumam ter um tratamento próximo: as perguntas são diretas, há menos formalidade e é possível negociar preços em lojas pequenas. Aprenda também a dizer *eskerrik asko* e *agur* ao sair — sempre.
+> **Nota cultural:** em muitas cidades bascas, o comércio local continua forte. *Dendari* e *bezeroa* (cliente) costumam ter um tratamento próximo: as perguntas são diretas e há menos formalidade. Aprenda também a dizer *eskerrik asko* e *agur* ao sair — sempre.

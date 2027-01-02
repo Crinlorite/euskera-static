@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Qüestion indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («qu''i ei»), non un dobte.'
+  explanation: 'Qüestion indirècta en futur: *egongo da* → *egongo de**n***. Damb *-la* serie ua afirmacion («qu''i serà»), non un dobte.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: 'REPÀS · Quan èra petita, solia anar tara plaja = *txikia* ___, *hondartzara joan ohi nintzen*.'

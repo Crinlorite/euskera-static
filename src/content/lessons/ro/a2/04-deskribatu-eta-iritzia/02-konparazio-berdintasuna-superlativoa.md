@@ -127,7 +127,7 @@ O altă formă de egalitate, de data aceasta de **mod** sau **manieră**:
 | Română | Bască |
 |---|---|
 | Ca tine | *Zu **bezala*** / *Zure **moduan*** |
-| Fac ca tine | *Zuk egin duzun **moduan** egiten dut* |
+| Fac ca tine | *Zuk egiten duzun **moduan** egiten dut* |
 | O casă ca a ta | *Zurea **bezalako** etxea* |
 | Vorbește ca mama sa | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ O altă formă de egalitate, de data aceasta de **mod** sau **manieră**:
 
 ## Superlativ: *-en + a*
 
-Pentru „cel mai...” adaugi **-en** la adjectiv sau adverb + articolul **-a**:
+Pentru „cel mai...” adaugi **-en** la adjectiv + articolul **-a** (adverbele nu primesc articol: *azkarren* = cel mai repede, *ondoen* = cel mai bine):
 
 | Adjectiv | Superlativ |
 |---|---|

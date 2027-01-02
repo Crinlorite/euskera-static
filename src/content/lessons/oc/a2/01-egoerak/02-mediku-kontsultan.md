@@ -83,7 +83,7 @@ exercises:
     es: "Repausar"
 ---
 
-Aguesta leçon ei un **simulacre complèt de consulta medica**. Amasse eth vocabulari dera leçon anteriora damb expressions de temps (cada quant, abans/dempús de) e formules freqüentes. Era consulta ei un des contèxtes mès utils entà A2: apareish en quinsevolh examen oficiau.
+Aguesta leçon ei un **simulacre complèt de consulta medica**. Amasse eth vocabulari dera leçon anteriora damb expressions de temps (cada quant, abans/dempús de) e formules freqüentes. Era consulta ei un des contèxtes mès utils entà A2: pòt aparéisher en un examen oficiau.
 
 ## Demanar ora
 

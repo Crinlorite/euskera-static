@@ -110,7 +110,7 @@ Pa los seis verbos sintéticos clave, asina queda'l pasáu en 1ª y 3ª persona:
 | *eduki* (tener) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Lo que tienen de mancomún: empiecen por **n-** (yo) o **z-** (3ª persona, tu o vós) y terminen en **-n**, la marca de pasáu: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Ye'l patrón xeneral del pasáu sintéticu.
+> Lo que tienen de mancomún: empiecen por **n-** (yo), **g-** (nós) o **z-** (3ª persona, tu o vós) y terminen en **-n**, la marca de pasáu: cuasi siempre **-en** (*nentorren, nengoen, nekien*) y **-an** cuando la raíz acaba en *-a* (*nindoan, neukan*). Ye'l patrón xeneral del pasáu sintéticu.
 
 ## *Joan* (dir)
 

@@ -127,7 +127,7 @@ Otra forma d'igualdá, esta vegada de **mou** o **manera**:
 | Asturianu | Eusquera |
 |---|---|
 | Como tu | *Zu **bezala*** / *Zure **moduan*** |
-| Faigo como tu | *Zuk egin duzun **moduan** egiten dut* |
+| Faigo como tu | *Zuk egiten duzun **moduan** egiten dut* |
 | Una casa como la tuya | *Zurea **bezalako** etxea* |
 | Fala como so ma | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Otra forma d'igualdá, esta vegada de **mou** o **manera**:
 
 ## Superlativu: *-en + a*
 
-Pa "el más..." añades **-en** al axetivu o alverbiu + l'artículu **-a**:
+Pa "el más..." añades **-en** al axetivu + l'artículu **-a**:
 
 | Axetivu | Superlativu |
 |---|---|

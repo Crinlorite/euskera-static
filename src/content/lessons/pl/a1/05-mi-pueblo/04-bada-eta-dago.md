@@ -166,4 +166,4 @@ Gdy już ktoś potwierdzi, że coś istnieje, naturalne jest pytanie **gdzie to 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” („tak” doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*, które znaczy też „jest (istnieje)” (*Hemen taberna bat dago*). A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu używa się *bat* albo liczby (*taberna bat badago*).
+> **Wskazówka mnemotechniczna:** dla *istnienia* pomyśl „**ba**” („tak” doklejone do czasownika: *badago* = „tak, jest”) + dago/daude. Dla *bycia/znajdowania się* pomyśl tylko o zwykłym *dago*/*daude*, które znaczy też „jest (istnieje)” (*Hemen taberna bat dago*). A `-rik` pojawia się przy pytaniu i przy przeczeniu, zawsze z czasownikiem w liczbie pojedynczej (*Ba al dago tabernarik?*, *Ez dago tabernarik*); przy twierdzeniu zwykle używa się *bat* albo liczby (*taberna bat badago*).

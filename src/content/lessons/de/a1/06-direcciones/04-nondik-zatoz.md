@@ -156,7 +156,7 @@ Es ist sehr üblich, beide in einem Satz zu kombinieren: **„von wo nach wo“*
 
 Die allgemeine Frage lautet **Nondik nora?**: „von wo nach wo?“.
 
-> **Kleiner Trick:** Die drei grundlegenden Fragen zum Ort sind: ***Non?*** (sein), ***Nora?*** (gehen/fahren), ***Nondik?*** (kommen). Und die drei entsprechenden Suffixe sind: **-an / -ra / -tik**. Fast alles, was du über Orte sagen wirst, passt in dieses Trio.
+> **Kleiner Trick:** Die drei grundlegenden Fragen zum Ort sind: ***Non?*** (sein), ***Nora?*** (gehen/fahren), ***Nondik?*** (kommen). Und die drei entsprechenden Suffixe sind: **-(e)n / -ra / -tik**. Fast alles, was du über Orte sagen wirst, passt in dieses Trio.
 
 ## Zusammenfassende Tabelle NON / NORA / NONDIK
 
@@ -190,4 +190,4 @@ Die drei Entfernungen haben auch ihre NONDIK-Form:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* – Ich gehe auch zum Supermarkt! Gehen wir zusammen.
 
-> **Typische Fehler, die man vermeiden sollte:** Verwechsle nicht *Bilbon* (in Bilbao) mit *Bilbora* (nach Bilbao) oder *Bilbotik* (aus Bilbao). Und vergiss bei NONDIK nicht, dass nach einem Vokal `-tik` steht und nach einem Konsonanten ein `-e-` eingefügt wird (bei Ortsnamen auf -n oder -l ist auch `-dik` zulässig: *Madrildik*). Übe, indem du die drei Suffixe mit demselben Wort verkettest: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Wenn es automatisch geht, hast du es geschafft.
+> **Typische Fehler, die man vermeiden sollte:** Verwechsle nicht *Bilbon* (in Bilbao) mit *Bilbora* (nach Bilbao) oder *Bilbotik* (aus Bilbao). Und vergiss bei NONDIK nicht, dass nach einem Vokal `-tik` steht und nach einem Konsonanten ein `-e-` eingefügt wird (bei Ortsnamen geht es auch ohne `-e-`: *Gasteiztik*, nach -n oder -l mit `-dik`: *Madrildik*). Übe, indem du die drei Suffixe mit demselben Wort verkettest: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Wenn es automatisch geht, hast du es geschafft.

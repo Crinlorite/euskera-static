@@ -207,7 +207,7 @@ Um einen **Grund** auszudrücken („weil“), hast du zwei Möglichkeiten:
 2. **Das Suffix -ela wird an das konjugierte Verb angehängt**, nicht an das Partizip: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (ich glaube, es ist gut) und *ez dut uste ondo dagoenik* (ich glaube nicht, dass es gut ist) verwenden unterschiedliche Suffixe, aber keinen formalen „Subjunktiv“.
 
-> **Pädagogischer Hinweis:** Die Formel *Nire ustez + Satz + -lako + Satz* ist wahrscheinlich das nützlichste A2-Werkzeug, um Meinungen zu äußern und zu argumentieren. Musterbeispiel:
+> **Pädagogischer Hinweis:** Die Formel *Nire ustez + Satz + Satz mit -lako* ist wahrscheinlich das nützlichste A2-Werkzeug, um Meinungen zu äußern und zu argumentieren. Musterbeispiel:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
-> („Meiner Meinung nach ist es wichtig, Baskisch zu lernen, weil es die Sprache unseres Volkes ist“.)
+> („Meiner Meinung nach ist es wichtig, Baskisch zu lernen, weil es die Sprache unseres Volkes ist.“)

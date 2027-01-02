@@ -162,6 +162,6 @@ L'imperativu ye la forma estándar en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** n'eusquera'l tonu **mandón** del imperativu atenúase cola entonación y el contestu, non tantes vegaes con perífrasis ("podríes..."). Acompañar la orde con *mesedez* o con una sorrisa suel ser abondo. Si quies daqué más cortés, pregunta en futuru: *emango didazu...?* / *emango al didazu...?* (¿dasme...?, ¿darásme...?).

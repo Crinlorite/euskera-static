@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '„Okindegia“ ist die Bäckerei. „Oki(n)“ ist mit „ogi“ (Brot) verwandt – der Ort des Brotes.'
+  explanation: '„Okindegia“ ist die Bäckerei. „Okin“ (Bäcker) ist mit „ogi“ (Brot) verwandt, und „-degi“ bezeichnet einen Ort: wörtlich „der Ort des Bäckers“.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '„Osasun-etxea“ ist …'

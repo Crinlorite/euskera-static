@@ -207,7 +207,7 @@ Pentru a exprima **cauza** („pentru că”), ai două opțiuni:
 2. **Sufixul -ela se atașează verbului conjugat**, nu participiului: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (cred că este bine) și *ez dut uste ondo dagoenik* (nu cred că este bine) folosesc sufixe diferite, dar nu un „conjunctiv” formal.
 
-> **Notă pedagogică:** formula *Nire ustez + propoziție + -lako + propoziție* este probabil cel mai eficient instrument de nivel A2 pentru a exprima opinii și a argumenta. Exemplu model:
+> **Notă pedagogică:** formula *Nire ustez + propoziție + propoziție + -lako* este probabil cel mai eficient instrument de nivel A2 pentru a exprima opinii și a argumenta. Exemplu model:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > („În opinia mea, a învăța basca este important pentru că este limba poporului nostru”.)

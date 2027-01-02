@@ -111,7 +111,7 @@ Para dizer o que você faz todos os dias, o basco usa o **aspecto habitual**: vo
 
 | Final do verbo | Sufixo habitual | Exemplo |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (após *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` depois de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` nos demais casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

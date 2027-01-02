@@ -165,7 +165,7 @@ Quasi toti aguesti mots pòrten **`-a`** ath finau quan apareishen "neutres" en 
 - *Ardoa gustatzen zait.* — M'agrade eth vin.
 - *Ura nahi dut.* — Voi aigua.
 
-Quan demanes "un", desapareish era `-a` e entre **bat** ("un/ua"):
+Quan demanes "un", desapareish er article `-a` e entre **bat** ("un/ua"). Se era `-a` ei part deth mot (*gazta*, *tortilla*), se quede: *gazta bat*. Per exemple:
 
 - *Kafe **bat**, mesedez.* — Un cafè, se vos platz.
 - *Garagardo **bat**.* — Ua cervesa.

@@ -156,7 +156,7 @@ Il est très fréquent de combiner les deux dans une seule phrase : **« d'où �
 
 La question générale est **Nondik nora?** : « d'où à où ? ».
 
-> **Mini-astuce :** les trois questions de base sur le lieu sont : ***Non?*** (être), ***Nora?*** (aller), ***Nondik?*** (venir). Et les trois suffixes correspondants sont : **-an / -ra / -tik**. Presque tout ce que tu diras sur les lieux tient dans ce trio.
+> **Mini-astuce :** les trois questions de base sur le lieu sont : ***Non?*** (être), ***Nora?*** (aller), ***Nondik?*** (venir). Et les trois suffixes correspondants sont : **-(e)n / -ra / -tik**. Presque tout ce que tu diras sur les lieux tient dans ce trio.
 
 ## Tableau récapitulatif NON / NORA / NONDIK
 

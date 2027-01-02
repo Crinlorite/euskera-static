@@ -166,4 +166,4 @@ Una vegada te confirman que existe, lo natural ye preguntar **an ye**, y allora 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (un "sí" pegau a o verbo: *badago* = "sí bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals, que tamién valen pa "bi ha" (*Hemen taberna bat dago*). Y o `-rik` amaneix en preguntar y en negar, siempre con o verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar se fa servir *bat* u un numero (*taberna bat badago*).
+> **Truco mnemotecnico:** pa *existir* piensa "**ba**" (un "sí" pegau a o verbo: *badago* = "sí bi ha") + dago/daude. Pa *estar* piensa solo en *dago*/*daude* normals, que tamién valen pa "bi ha" (*Hemen taberna bat dago*). Y o `-rik` amaneix en preguntar y en negar, siempre con o verbo en singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); en afirmar se fa servir *bat*, un numero, *batzuk*, *asko* u l'articlo (*taberna bat badago*, *badago liburutegia*).

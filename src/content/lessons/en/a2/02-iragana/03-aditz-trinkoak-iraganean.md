@@ -110,7 +110,7 @@ For the six key synthetic verbs, here's how the past tense looks for the 1st and
 | *eduki* (to have) | daukat | **neukan** | **zeukan** |
 | *jakin* (to know) | dakit | **nekien** | **zekien** |
 
-> What they have in common: they start with **n-** (I) or **z-** (3rd person, you, or you pl.) and end in **-n**, the past marker: almost always **-en** (*nentorren, nengoen, nekien*) and **-an** when the root ends in *-a* (*nindoan, neukan*). This is the general pattern for the synthetic past.
+> What they have in common: they start with **n-** (I), **g-** (we) or **z-** (3rd person, you, or you pl.) and end in **-n**, the past marker: almost always **-en** (*nentorren, nengoen, nekien*) and **-an** when the root ends in *-a* (*nindoan, neukan*). This is the general pattern for the synthetic past.
 
 ## *Joan* (to go)
 

@@ -111,7 +111,7 @@ Ngir wax li ngay def bés bu ne, euskera dafay jëfandikoo **anam lu doon (aspec
 
 | Muju jëf bi | Sufiks (suffixe) bu lu doon | Misaal |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (ginnaaw *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` gannaaw *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` ci yeneen yi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

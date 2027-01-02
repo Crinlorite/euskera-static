@@ -172,7 +172,7 @@ Z poziomu A1 znasz już *NON* (-an: w). **NONGO** i **NOIZKO** przekształcają 
 | **Jutrzejszy** egzamin | *Bihar**ko** azterketa* |
 | **Lipcowe** święto | *Uztaileko jaia* |
 
-> To jest przypadek **NONGO/NOIZKO** (-ko po samogłosce: *Bilboko, etxeko*; -eko po spółgłosce: *uztaileko*; przy przysłówkach -ko albo -go: *gaurko, oraingo*): „skąd” / „z kiedy” w znaczeniu przydawkowym.
+> To jest przypadek **NONGO/NOIZKO** (-ko po samogłosce: *Bilboko, etxeko*; -eko po spółgłosce w rzeczownikach pospolitych: *uztaileko*; w nazwach miejscowości zakończonych na spółgłoskę -ko albo -go: *Zarauzko, Irungo*; przy przysłówkach -ko albo -go: *gaurko, oraingo*): „skąd” / „z kiedy” w znaczeniu przydawkowym.
 
 | Forma | Do czego |
 |---|---|

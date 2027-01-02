@@ -34,8 +34,8 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Can I pay by card?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — to pay. *Ordain dezaket?* — \"can I pay?\"."
+  answers: [ordain, paga, ordain al, paga al]
+  explanation: "*Ordaindu* — to pay. With *dezaket*, the verb goes in its bare stem: *Ordain dezaket?* — \"can I pay?\"."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"I don't have change\" = Ez ___ kanbiorik."

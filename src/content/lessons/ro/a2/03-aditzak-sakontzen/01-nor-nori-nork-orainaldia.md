@@ -113,7 +113,7 @@ Tabel cu NOR singular („îl/o”). Rânduri = cui (NORI), coloane = cine face 
 
 > **Nu memora tot tabelul** dintr-o dată. Pentru A2, concentrează-te mai întâi pe patru căsuțe: **dizut, diot, dit, dio**. Cu aceste patru și derivatele lor (digu, dizu, didate, diote) vorbești 80% din timp.
 
-## Model mnemonic: cele trei litere
+## Model mnemonic: cele patru mărci
 
 Citește formele urmând această ordine internă:
 

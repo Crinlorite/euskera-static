@@ -111,7 +111,7 @@ exercises:
 
 | 动词词尾 | 习惯体后缀 | 示例 |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen**（*s, z, x* 之后为 **-ten**） | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | *s, z, x, ts, tz, tx* 之后的 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | 其他情况下的 `-i` | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

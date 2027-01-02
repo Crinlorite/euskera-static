@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: Az "Okindegia" a pékség. Az "Oki(n)" az "ogi" (kenyér) szóval rokon — a kenyér helye.
+  explanation: Az "Okindegia" a pékség. Az "Oki(n)" az "ogi" (kenyér) szóval rokon — a pék helye.
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: Az "Osasun-etxea" jelentése…

@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ad1-mc1
   type: multiple-choice
-  prompt: '"Liburua eman dizut" bedeutet …'
+  prompt: '„Liburua eman dizut“ bedeutet …'
   options:
   - Ich habe dir die Bücher gegeben
   - Ich habe ihm/ihr ein Buch gegeben
@@ -113,7 +113,7 @@ Tabelle mit NOR im Singular („es“). Zeilen = wem (NORI), Spalten = wer (NORK
 
 > **Lerne nicht die ganze Tabelle** auf einmal auswendig. Konzentriere dich für A2 zuerst auf vier Felder: **dizut, diot, dit, dio**. Mit diesen vier und ihren Ableitungen (digu, dizu, didate, diote) kommst du 80 % der Zeit aus.
 
-## Eselsbrücke: die drei Buchstaben
+## Eselsbrücke: die vier Markierungen
 
 Lies die Formen in dieser internen Reihenfolge:
 

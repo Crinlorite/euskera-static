@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Segunda aturada d'a unidat: **o esporte** — o de fer y o de veyer. Y en Euskal Herria ixo incluye esportes que no veyerás en garra atro puesto d'o mundo.
+Tercera aturada d'a unidat: **o esporte** — o de fer y o de veyer. Y en Euskal Herria ixo incluye esportes que no veyerás en garra atro puesto d'o mundo.
 
 ## Esportes de siempre
 

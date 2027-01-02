@@ -127,7 +127,7 @@ Inna forma równości, tym razem dotycząca **sposobu**:
 | Polski | Baskijski |
 |---|---|
 | Jak ty | *Zu **bezala*** / *Zure **moduan*** |
-| Robię tak jak ty | *Zuk egin duzun **moduan** egiten dut* |
+| Robię tak jak ty | *Zuk egiten duzun **moduan** egiten dut* |
 | Dom taki jak twój | *Zurea **bezalako** etxea* |
 | Mówi jak jego/jej matka | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Inna forma równości, tym razem dotycząca **sposobu**:
 
 ## Stopień najwyższy: *-en + a*
 
-Dla "naj-..." dodajesz **-en** do przymiotnika lub przysłówka + rodzajnik **-a**:
+Dla "naj-..." dodajesz **-en** do przymiotnika + rodzajnik **-a**:
 
 | Przymiotnik | Stopień najwyższy |
 |---|---|

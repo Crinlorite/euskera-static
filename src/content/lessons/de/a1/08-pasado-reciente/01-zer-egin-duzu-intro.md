@@ -31,7 +31,7 @@ exercises:
   - 'Das erste ist die nahe Vergangenheit, das zweite ist eine Gewohnheit'
   - 'Beide bedeuten dasselbe und sind austauschbar'
   answer: 1
-  explanation: 'Das ist der Schlüssel: Partizip + Hilfsverb OHNE -tzen ist die nahe Vergangenheit. Mit -tzen drückt es eine Gewohnheit aus.'
+  explanation: 'Das ist der Schlüssel: Partizip + Hilfsverb OHNE -tzen/-ten ist die nahe Vergangenheit. Mit -tzen/-ten drückt es eine Gewohnheit aus.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Ich habe gegessen (heute) = jan ___ (Hilfsverb für „ich + Objekt“).'

@@ -133,4 +133,4 @@ Comence era unitat viatgèra. Prumèra parada: **es mejans de transpòrt** e es 
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nòta:** en Euskal Herria eth tren de proximitat de tota era vida ei eth *topoa* (era "bohèra", entre Donostia e Hendaia, perque passe jos tèrra) e *Euskotren* connecte era còsta. S'escotes *«topoa hartuko dugu»*, ja ac sabes: eth trenet verd.
+> **Nòta:** en Euskal Herria eth tren de proximitat de tota era vida ei eth *topoa* (era "bohèra", entre Donostia e Hendaia, pes molti tunèls), ua linha d'*Euskotren*. S'escotes *«topoa hartuko dugu»*, ja ac sabes: eth trenet verd.

@@ -31,7 +31,7 @@ exercises:
   - 'A primeira é passado recente, a segunda é habitual'
   - 'As duas significam a mesma coisa e são intercambiáveis'
   answer: 1
-  explanation: 'Essa é a chave: o particípio + auxiliar SEM -tzen é passado recente. Com -tzen é habitual.'
+  explanation: 'Essa é a chave: o particípio + auxiliar SEM -tzen/-ten é passado recente. Com -tzen/-ten é habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Comi (hoje) = jan ___ (auxiliar para "eu + objeto").'

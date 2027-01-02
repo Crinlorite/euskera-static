@@ -162,6 +162,6 @@ L'imperativo è la forma standard in:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota culturale:** in basco il tono **imperioso** dell'imperativo si attenua con l'intonazione e il contesto, non così spesso con parafrasi ("potresti..."). Accompagnare l'ordine con *mesedez* o con un sorriso è di solito sufficiente. Se vuoi essere più cortese, fai la domanda al futuro: *emango didazu...?* / *emango al didazu...?* (me lo dai...?, me lo darai...?).

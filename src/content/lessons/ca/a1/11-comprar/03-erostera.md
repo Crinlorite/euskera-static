@@ -121,7 +121,7 @@ Quan arribi el teu torn et diran:
 
 ## Demanar el que vols
 
-Tres maneres freqüents, de més col·loquial a més cortès:
+Tres maneres freqüents:
 
 | Basc | Català | To |
 |---|---|---|

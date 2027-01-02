@@ -111,7 +111,7 @@ exercises:
 
 | 動詞の語末 | 習慣相の接尾辞 | 例 |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (*s, z, x* の後は **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | *s, z, x, ts, tz, tx* の後の `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | それ以外の `-i` | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

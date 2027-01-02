@@ -107,7 +107,7 @@ exercises:
     es: Ta ñubláu
 ---
 
-Nun país onde pue facer sol, llover y volver a salir el sol na mesma mañana, **falar del tiempu ye deporte nacional**. Y tien premiu doble: el vocabulariu del *eguraldia* ye EL terrén perfeutu pa prauticar el to futuru recién deprendíu, porque la previsión dizse siempre en *geroaldia*.
+Nun país onde pue facer sol, llover y volver a salir el sol na mesma mañana, **falar del tiempu ye deporte nacional**. Y tien premiu doble: el vocabulariu del *eguraldia* ye EL terrén perfeutu pa prauticar el to futuru recién deprendíu, porque la previsión dizse cuasi siempre en *geroaldia*.
 
 ## El vocabulariu básicu
 

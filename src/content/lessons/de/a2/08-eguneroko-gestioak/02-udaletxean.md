@@ -25,7 +25,7 @@ exercises:
   prompt: '„Hitzordua eskatu behar duzu webgunean“ bedeutet…'
   options:
   - 'Du kannst ohne vorherigen Termin hingehen'
-  - 'Man muss online einen Termin vereinbaren'
+  - 'Du musst online einen Termin vereinbaren'
   - 'Die Webseite für Termine funktioniert nicht'
   - 'Man wird dich anrufen, um dir einen Termin zu geben'
   answer: 1

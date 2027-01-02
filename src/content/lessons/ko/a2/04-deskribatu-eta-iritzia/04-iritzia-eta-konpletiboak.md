@@ -207,7 +207,7 @@ A2 레벨에서 의견을 표현하는 것은 **핵심 역량** 중 하나입니
 2. **-ela 접미사는 분사가 아닌 활용된 동사**에 붙습니다: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (괜찮다고 생각해)와 *ez dut uste ondo dagoenik* (괜찮다고 생각하지 않아)는 다른 접미사를 사용하지만 공식적인 '접속법'은 없습니다.
 
-> **교육적 참고:** *Nire ustez + 문장 + -lako + 문장* 공식은 아마도 A2 레벨에서 의견을 말하고 논거를 제시하는 가장 유용한 도구일 것입니다. 모델 예시:
+> **교육적 참고:** *Nire ustez + 문장 + 문장 + -lako* 공식은 아마도 A2 레벨에서 의견을 말하고 논거를 제시하는 가장 유용한 도구일 것입니다. 모델 예시:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ('내 생각에, 바스크어를 배우는 것은 우리 민족의 언어이기 때문에 중요해.')

@@ -207,7 +207,7 @@ Pour exprimer la **cause** (« parce que »), tu as deux options :
 2. **Le suffixe -ela s'attache au verbe conjugué**, pas au participe : *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (je crois que c'est bien) et *ez dut uste ondo dagoenik* (je ne crois pas que ce soit bien) utilisent des suffixes différents mais pas un « subjonctif » formel.
 
-> **Note pédagogique :** la formule *Nire ustez + phrase + -lako + phrase* est probablement l'outil le plus rentable du niveau A2 pour donner son opinion et argumenter. Exemple type :
+> **Note pédagogique :** la formule *Nire ustez + phrase + phrase + -lako* est probablement l'outil le plus rentable du niveau A2 pour donner son opinion et argumenter. Exemple type :
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > (« À mon avis, apprendre le basque est important parce que c'est la langue de notre peuple ».)

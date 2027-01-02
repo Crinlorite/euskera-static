@@ -20,7 +20,7 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* é o pasado de *izan* para "eu": "eu era / eu estaba".'
+  explanation: '*Nintzen* é o pasado de *izan* para "eu": "eu era / eu fun".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" significa…'
@@ -150,7 +150,7 @@ Para que a frase soe a pasado pechado, o éuscaro usa marcadores temporais:
 
 ## Patróns típicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Onte estiven na casa toda a mañá.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Onte estiven na casa toda a mañá.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — O ano pasado Garazi estaba en Francia.
 >

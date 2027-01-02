@@ -21,7 +21,7 @@ exercises:
   - I will come home
   - I am at home
   answer: 1
-  explanation: '"Joan" + "naiz" without -tzen marks the recent past: "I have gone". The destination takes -ra: *etxera* (to the house / home).'
+  explanation: '"Joan" + "naiz" without -ten marks the recent past: "I have gone". The destination takes -ra: *etxera* (to the house / home).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Why does "joan" use the auxiliary naiz and not dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Because it''s an irregular verb'
   - 'Because it''s a first conjugation verb'
   answer: 1
-  explanation: Verbs without an object (to go, to come, to wake up...) take izan (naiz/zara/da). Those that have an object take ukan (dut/duzu/du).
+  explanation: Most verbs without an object (to go, to come, to wake up...) take izan (naiz/zara/da). Those that have an object take ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: You want to say "Maialen has come late". How do you say it?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'They have gone' }
 ---
 
-**Intransitive verbs** are those that **don't take an object**: you don't *go something* — you simply *wake up*, *go*, *come*. In Basque, these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:
+**Intransitive verbs** are those that **don't take an object**: you don't *go something* — you simply *wake up*, *go*, *come*. In Basque, most of these verbs use the auxiliary **izan** (naiz, zara, da…). In the recent past, the formula is:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

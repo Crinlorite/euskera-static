@@ -129,7 +129,7 @@ Neue Einheit: **im Freien**. Wir beginnen mit der Kulisse – Berg, Wald, Fluss 
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* – Von hier aus hat man eine beeindruckende Aussicht: das Tal, den Wald und in der Ferne das Meer.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* – Im Herbst hat der Wald wunderschöne Farben.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* – Im Herbst hat der Wald wunderschöne Farben: Gelb, Rot, Braun.
 >
 > *Zuhaitz hori **oso zaharra da** – ehun urte baino **gehiago** ditu.* – Dieser Baum ist sehr alt: mehr als hundert Jahre. (Komparative aus Einheit 04.)
 

@@ -246,7 +246,7 @@ exercises:
 >
 > **3. Bestetik**, + 理由2。
 >
-> **4. Hala ere**, + 补充/细化。
+> **4. Hala ere**, + 转折/保留意见。
 >
 > **5. Beraz**, + 结论。
 

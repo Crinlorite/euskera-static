@@ -21,7 +21,7 @@ exercises:
   - Ich werde nach Hause kommen
   - Ich bin zu Hause
   answer: 1
-  explanation: '„Joan“ + „naiz“ ohne -tzen kennzeichnet die nahe Vergangenheit: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
+  explanation: '„Joan“ + „naiz“ ohne -ten (nicht *joaten naiz*) kennzeichnet die nahe Vergangenheit: „ich bin gegangen“. Das Ziel erhält die Endung -ra: *etxera* (nach Hause).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Warum verwendet „joan“ das Hilfsverb naiz und nicht dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Weil es ein unregelmäßiges Verb ist'
   - 'Weil es ein Verb der ersten Konjugation ist'
   answer: 1
-  explanation: Verben ohne Objekt (gehen, kommen, aufwachen ...) verwenden izan (naiz/zara/da). Diejenigen mit Objekt verwenden ukan (dut/duzu/du).
+  explanation: Verben ohne Objekt (gehen, kommen, aufwachen ...) verwenden in der Regel izan (naiz/zara/da). Diejenigen mit Objekt verwenden ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 'Du möchtest sagen: „Maialen ist spät gekommen“. Wie sagst du das?'
@@ -50,7 +50,7 @@ exercises:
   explanation: '„Esnatu“ (aufwachen) ist intransitiv: es verwendet izan; „ich“ → *naiz*.'
 - id: ex-03-jn-fb2
   type: fill-in-blank
-  prompt: 'Sie sind ins Kino gegangen (heute) = Zinera joan ___.'
+  prompt: 'Sie (haiek) sind ins Kino gegangen (heute) = Zinera joan ___.'
   answers:
   - dira
   explanation: '„Joan“ verwendet izan; „sie“ (Plural) → *dira*. Ergebnis: *haiek zinera joan dira*.'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Sie sind gegangen' }
 ---
 
-**Intransitive Verben** sind solche, die **kein Objekt haben**: Niemand *geht etwas* – man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
+**Intransitive Verben** sind solche, die **kein Objekt haben**: Niemand *geht etwas* – man *wacht* einfach *auf*, *geht*, *kommt*. Im Baskischen verwenden diese Verben meist das Hilfsverb **izan** (naiz, zara, da…). In der nahen Vergangenheit lautet die Formel:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

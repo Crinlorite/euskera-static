@@ -115,7 +115,7 @@ Az egység utolsó leckéje — és egy hatalmas ciklus lezárása: mivel a jöv
 
 Két megjegyzés:
 
-1. **Állító mondatban a helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*. Tagadó mondatban közvetlenül az *ez* után áll: *ez ohi naiz joan* = *ez naiz joan ohi* (nem szoktam menni).
+1. **Állító mondatban a helye kötött**: a particípium és a segédige között. *Joan ohi naiz* ✓ — soha *ohi joan naiz*. Tagadó mondatban közvetlenül az *ez* után vagy a végén áll: *ez ohi naiz joan* = *ez naiz joan ohi* (nem szoktam menni).
 2. **Múlt idejű segédigével** a "régen rendszeresen" jelentést kapod: *joan ohi nintzen* (régen rendszeresen jártam). Ez közeli rokona a már ismert folyamatos múltnak (*joaten nintzen*) — az *ohi* a szokást hangsúlyozza.
 
 > **És "ohi" nélkül?** A szokásos jelen (*joaten naiz*) már önmagában is szokást fejez ki. Az *ohi* elegáns nyomatékosítás, nagyon jellemző az írott szövegekre és a vizsgákra. Akkor használd, ha választékosan akarsz hangzani: *Igandeetan hondartzara joan ohi gara.*

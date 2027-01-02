@@ -113,7 +113,7 @@ Táblázat egyes számú NOR-ral ("azt"). Sorok = kinek (NORI), oszlopok = ki cs
 
 > **Ne akard egyszerre megjegyezni az egész táblázatot.** Az A2 szinten először négy cellára koncentrálj: **dizut, diot, dit, dio**. Ezzel a néggyel és a származékaikkal (digu, dizu, didate, diote) az esetek 80%-ában boldogulsz.
 
-## Emlékeztető minta: a három betű
+## Emlékeztető minta: a négy jel
 
 Olvasd az alakokat ebben a belső sorrendben:
 

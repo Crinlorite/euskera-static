@@ -109,7 +109,7 @@ Comparar ye un d'os actos más cutianos d'o lenguache: *iste ye más gran que aq
 | O café ye más caro que o té | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi corre más rapido que yo | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara y devant de l'adchectivo, no dimpués de l'adchectivo. **X baino Y-agoa** literalment "X que Y-más".
+> **Orden:** en basco o "que" (*baino*) va dezaga d'ixo con o que se compara, y o grupo *X baino* gosa ir devant de l'adchectivo. **X baino Y-agoa** literalment "X que Y-más".
 
 ## Adchectivos irregulars
 

@@ -167,7 +167,7 @@ Um „X Mal“ zu sagen, verwendest du die Formel **Zahl + aldiz**:
 - *Beharrezkoa da kutsadura gutxitzea.* – Es ist notwendig, die Umweltverschmutzung zu reduzieren.
 - *Ez dut uste plastikoa ona denik.* – Ich glaube nicht, dass Plastik gut ist.
 
-> Diese Strukturen (*-tzea + Adjektiv + da*) sind die A2-Formel für „es ist wichtig / ratsam / notwendig, X zu tun“. Wir werden sie in Einheit 4 ausführlich behandeln.
+> Diese Strukturen (*Adjektiv* oder *komeni* + *da* + *-tzea*) sind die A2-Formel für „es ist wichtig / ratsam / notwendig, X zu tun“. Wir werden sie in Einheit 4 ausführlich behandeln.
 
 ## Leben im Stadtviertel
 

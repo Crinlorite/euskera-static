@@ -35,7 +35,7 @@ exercises:
   - eu: "Zu zara"
     es: "أنت تكون"
   - eu: "Hura da"
-    es: "هو/هي يكون"
+    es: "هو يكون / هي تكون"
   - eu: "Zer moduz?"
     es: "كيف حالك؟"
   - eu: "Ondo, eskerrik asko"

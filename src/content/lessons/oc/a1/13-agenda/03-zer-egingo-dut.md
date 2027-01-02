@@ -117,7 +117,7 @@ Exemples:
 - *erosi* → *erosi**ko*** (i + ko)
 - *eskatu* → *eskatu**ko*** (u + ko)
 
-> Se t'enganhes e dides *joan-ko*, tot eth mon ac compren. Mès la forma corrècta e naturau ei *joan**go***.
+> Se t'enganhes e dides *joan-ko*, tot eth mon ac compren. Mès era forma corrècta e naturau ei *joan**go***.
 
 ## Er auxiliar va en **present**
 
@@ -148,12 +148,12 @@ Eth madeish damb er auxiliar transitiu (*ukan*) quan i a un objècte:
 - *Bihar mendira **joango naiz**.* — Deman anarè tara montanha.
 - *Datorren astean klasera **etorriko zara**?* — Vieràs tà classa era setmana que ven?
 - *Asteburuan film bat **ikusiko dugu**.* — Aguest cap de setmana veiram un film.
-- *Etzi familia **etorriko da**.* — Deman passat vierà la familha.
+- *Etzi familia **etorriko da**.* — Deman passat vierà era familha.
 - *Larunbatean **lan egingo dut**.* — Eth dissabte trabalharè.
 
 ## Era negacion
 
-Tà negar ahig *ez* deuant der auxiliar (que passe en prumèra posicion):
+Tà negar ahig *ez* deuant der auxiliar (que passe deuant deth vèrb principau):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Deman non anarè tà Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Non veirè eth film.

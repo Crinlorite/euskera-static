@@ -121,7 +121,7 @@ Quan arribe eth tòn torn te diràn:
 
 ## Demanar çò que vòs
 
-Tres manères freqüentes, dera mès colloquiau ara mès cortesa:
+Tres manères freqüentes:
 
 | Basc | Aranés | Ton |
 |---|---|---|

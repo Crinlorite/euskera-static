@@ -115,7 +115,7 @@ Ostatnia lekcja w tym rozdziale — i zamknięcie ogromnego etapu: z przyszłoś
 
 Dwie uwagi:
 
-1. **W zdaniu twierdzącym pozycja jest stała**: między imiesłowem a czasownikiem posiłkowym. *Joan ohi naiz* ✓ — nigdy *ohi joan naiz*. W przeczącym stoi zaraz po *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (zwykle nie chodzę).
+1. **W zdaniu twierdzącym pozycja jest stała**: między imiesłowem a czasownikiem posiłkowym. *Joan ohi naiz* ✓ — nigdy *ohi joan naiz*. W przeczącym stoi zaraz po *ez* albo na końcu: *ez ohi naiz joan* = *ez naiz joan ohi* (zwykle nie chodzę).
 2. Z **czasownikiem posiłkowym w czasie przeszłym** otrzymujesz "miałem w zwyczaju": *joan ohi nintzen* (miałem w zwyczaju chodzić/jeździć). To bliski kuzyn czasu przeszłego niedokonanego, który już znasz (*joaten nintzen*) — *ohi* podkreśla zwyczaj.
 
 > **A co bez "ohi"?** Czas teraźniejszy habitualny (*joaten naiz*) już wyraża nawyk. *Ohi* to eleganckie wzmocnienie, bardzo typowe dla tekstów pisanych i egzaminów. Użyj go, gdy chcesz zabrzmieć elokwentnie: *Igandeetan hondartzara joan ohi gara.*

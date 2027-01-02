@@ -139,7 +139,7 @@ Frases típicas que verás en bares, parques, autobuses:
 - *EZ ERRE* — No fumar
 - *EZ UKITU* — No tocar
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atención: perro. No entrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camine por el centro de la calzada.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — No camine por el centro de la calzada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, no hagáis ruido.
 
 > **Nota cultural:** en muchos pueblos vascos, los carteles públicos son **bilingües** o solo en euskera. Reconocer las prohibiciones más comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) te ayuda a moverte con autonomía. Es un buen ejercicio: cuando pasees por una localidad euskaldun, intenta leer todos los carteles antes de mirar el castellano.

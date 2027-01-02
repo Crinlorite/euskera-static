@@ -125,7 +125,7 @@ Frases útils:
 
 Por telefono u presencial, bi ha un guión cuasi fixo:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ye o restaurant "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Buenos días! Ye o restaurant "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sí. Qué deseya?
 >
@@ -146,7 +146,7 @@ Por telefono u presencial, bi ha un guión cuasi fixo:
 ## Frases que sentirás
 
 - **Itxaron pixka bat, mesedez.** — Espere una miqueta, por favor.
-- **Jarraitu mesedez.** — Sigan, por favor (sinyalando a mesa).
+- **Jarraitu, mesedez.** — Sigan, por favor (sinyalando a mesa).
 - **Hemen daukazue.** — Aquí lo tienen.
 - **Karta nahi duzue?** — Quieren a carta?
 

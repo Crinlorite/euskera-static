@@ -110,7 +110,7 @@ Pour les six verbes synthétiques clés, voici comment se présente le passé à
 | *eduki* (avoir) | daukat | **neukan** | **zeukan** |
 | *jakin* (savoir) | dakit | **nekien** | **zekien** |
 
-> Ce qu'ils ont en commun : ils commencent par **n-** (je) ou **z-** (3e personne, tu ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
+> Ce qu'ils ont en commun : ils commencent par **n-** (je), **g-** (nous) ou **z-** (3e personne, tu ou vous) et se terminent par **-n**, la marque du passé : presque toujours **-en** (*nentorren, nengoen, nekien*) et **-an** quand la racine se termine en *-a* (*nindoan, neukan*). C'est le modèle général du passé synthétique.
 
 ## *Joan* (aller)
 

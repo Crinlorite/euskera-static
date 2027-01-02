@@ -70,7 +70,7 @@ Das Verb **izan** („sein“) ändert sich je nach Person. Merke dir vorerst nu
 - *Zu* + **zara** → du bist
 - *Hura* + **da** → er/sie ist
 
-> Im Baskischen gibt es im Verb kein grammatisches Geschlecht: *Hura da* gilt gleichermaßen für „er ist“ oder „sie ist“. Das klärt der Kontext oder der Name.
+> Das baskische Verb unterscheidet in der 3. Person kein Geschlecht: *Hura da* gilt gleichermaßen für „er ist“ und „sie ist“. Das klärt der Kontext oder der Name.
 
 ## „Wie geht es?“
 

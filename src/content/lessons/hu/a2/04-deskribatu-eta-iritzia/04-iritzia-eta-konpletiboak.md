@@ -207,7 +207,7 @@ Az **ok** ("mert") kifejezésére két út van:
 2. **Az -ela toldalék a ragozott igéhez tapad**, nem a particípiumhoz: *etorriko da → etorriko **dela***.
 3. Az *Uste dut ondo dagoela* (azt hiszem, jól van) és az *ez dut uste ondo dagoenik* (nem hiszem, hogy jól van) eltérő toldalékokat használ, de nem formális "kötőmódot".
 
-> **Pedagógiai megjegyzés:** a *Nire ustez + mondat + -lako + mondat* formula valószínűleg az A2 leghasznosabb eszköze a véleménynyilvánításhoz és az érveléshez. Mintapélda:
+> **Pedagógiai megjegyzés:** a *Nire ustez + mondat + mondat + -lako* formula valószínűleg az A2 leghasznosabb eszköze a véleménynyilvánításhoz és az érveléshez. Mintapélda:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Véleményem szerint fontos baszkul tanulni, mert ez a népünk nyelve".)

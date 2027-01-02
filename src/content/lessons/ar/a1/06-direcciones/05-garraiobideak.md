@@ -27,7 +27,7 @@ exercises:
   - eu: "hegazkinez"
     es: "بالطائرة"
   - eu: "itsasontziz"
-    es: "بالقارب"
+    es: "بالسفينة"
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: كيف تقول "أذهب بالحافلة"؟
@@ -48,8 +48,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: 'أذهب إلى بنبلونة بالقطار = Iruñera ___ noa.'
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (بالقطار): وسيلة النقل تأخذ "-z"، و"-ez" بعد حرف ساكن. أما "Iruñera" فهي الوجهة (إلى بنبلونة).'
 - id: ex-ga-mc2
   type: multiple-choice
@@ -89,7 +88,7 @@ exercises:
   - eu: "hegazkinez"
     es: "بالطائرة"
   - eu: "itsasontziz"
-    es: "بالقارب"
+    es: "بالسفينة"
   - eu: "taxiz"
     es: "بسيارة الأجرة"
   - eu: "metroz"

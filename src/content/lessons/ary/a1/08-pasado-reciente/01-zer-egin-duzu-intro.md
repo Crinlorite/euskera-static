@@ -31,7 +31,7 @@ exercises:
   - 'اللولة ماضي قريب، والتانية عادة'
   - 'بجوج عندهم نفس المعنى وتقدر تبدل وحدة بوحدة'
   answer: 1
-  explanation: 'هادي هي الساروت: partizipio + المساعد بلا -tzen هو الماضي القريب. مع -tzen كيولي عادة.'
+  explanation: 'هادي هي الساروت: partizipio + المساعد بلا -tzen/-ten هو الماضي القريب. مع -tzen/-ten كيولي عادة.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'كليت (اليوم) = jan ___ (المساعد ديال "أنا + مفعول").'

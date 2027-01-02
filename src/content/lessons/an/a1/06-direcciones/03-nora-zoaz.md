@@ -61,7 +61,7 @@ exercises:
   - '¿Quí va a o bar?'
   - '¿De qué bar viens?'
   - '¿A qué vas a o bar?'
-  - 'An ye o bar?'
+  - '¿An ye o bar?'
   answer: 2
   explanation: '"Zertara" = a qué (a fer qué); tipicament se responde con verbo + -tzera: "kafe bat hartzera" (a prener un café).'
 - id: ex-nz-fc

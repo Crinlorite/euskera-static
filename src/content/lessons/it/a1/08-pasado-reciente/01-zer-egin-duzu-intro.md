@@ -31,7 +31,7 @@ exercises:
   - 'La prima è passato prossimo, la seconda è abituale'
   - 'Entrambe significano la stessa cosa e sono intercambiabili'
   answer: 1
-  explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen è il passato prossimo. Con -tzen è l''abituale.'
+  explanation: 'È il punto chiave: il participio + ausiliare SENZA -tzen/-ten è il passato prossimo. Con -tzen/-ten è l''abituale.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Ho mangiato (oggi) = jan ___ (ausiliare per "io + oggetto").'

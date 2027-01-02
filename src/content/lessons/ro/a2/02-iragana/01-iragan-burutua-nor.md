@@ -150,7 +150,7 @@ Pentru ca propoziția să sune a trecut încheiat, limba bască folosește marca
 
 ## Tipare tipice
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ieri am fost acasă toată dimineața.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ieri am fost acasă toată dimineața.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Anul trecut Garazi era în Franța.
 >

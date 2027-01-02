@@ -110,7 +110,7 @@ Para os seis verbos sintéticos principais, o passado na 1ª e 3ª pessoa fica a
 | *eduki* (ter) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> O que eles têm em comum: começam com **n-** (eu) ou **z-** (3ª pessoa, você ou vocês) e terminam em **-n**, a marca de passado: quase sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando a raiz termina em *-a* (*nindoan, neukan*). É o padrão geral do passado sintético.
+> O que eles têm em comum: começam com **n-** (eu), **g-** (nós) ou **z-** (3ª pessoa, você ou vocês) e terminam em **-n**, a marca de passado: quase sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando a raiz termina em *-a* (*nindoan, neukan*). É o padrão geral do passado sintético.
 
 ## *Joan* (ir)
 

@@ -69,7 +69,7 @@ exercises:
   - eu: "ikastera"
     es: "jëm jàng (dox)"
   - eu: "bazkaltzera"
-    es: "jëm lekk (dox)"
+    es: "ngir añ (dox)"
   - eu: "erostera noa"
     es: "damay dem jënd"
   - eu: "bisitatzera etorri dira"

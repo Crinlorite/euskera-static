@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Segunda parada da unidade: **o deporte** — o de facer e o de ver. E en Euskal Herria iso inclúe deportes que non verás en ningún outro sitio do mundo.
+Terceira parada da unidade: **o deporte** — o de facer e o de ver. E en Euskal Herria iso inclúe deportes que non verás en ningún outro sitio do mundo.
 
 ## Deportes de sempre
 

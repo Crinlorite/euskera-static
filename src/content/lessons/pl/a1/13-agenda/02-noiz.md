@@ -156,4 +156,4 @@ Dla "w tym tygodniu", "w ten weekend":
 - *Datorren astean lan asko izango dut.* — W przyszłym tygodniu będę mieć dużo pracy.
 - *Asteburu honetan ez dut planik.* — W ten weekend nie mam planów.
 
-> **Wskazówka kulturowa:** w języku baskijskim "rano" jako pora dnia to *goiza*, a "jutro" jako następny dzień to *bihar*. Wyrażenie *bihar goizean* ("jutro rano") łączy oba te słowa. W pierwszych rozmowach bardzo często myli się ten niuans, więc warto go sobie utrwalić od samego początku.
+> **Wskazówka kulturowa:** w języku baskijskim "rano" jako pora dnia to *goiza*, a "jutro" jako następny dzień to *bihar*. Wyrażenie *bihar goizean* ("jutro rano") łączy oba te słowa.

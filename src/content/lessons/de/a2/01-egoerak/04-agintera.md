@@ -23,7 +23,7 @@ exercises:
   explanation: "*Zatoz* ist die synthetische Imperativform von *etorri* (kommen) für *zu*. Es ist die natürliche Form bei Befehlen und Bitten."
 - id: ex-a2-eg4-mc2
   type: multiple-choice
-  prompt: '„Eseri, mesedez“ bedeutet...'
+  prompt: '„Eseri, mesedez“ bedeutet …'
   options:
   - Nimm Platz, bitte
   - Ich nahm Platz, bitte
@@ -162,6 +162,6 @@ Der Imperativ ist die Standardform:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
-> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen („könntest du...“). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, frag im Futur: *emango didazu...?* / *emango al didazu...?* (gibst du mir...?, wirst du mir geben...?).
+> **Kultureller Hinweis:** Im Baskischen wird der **befehlende** Ton des Imperativs durch die Betonung und den Kontext abgemildert, nicht so oft durch Umschreibungen („könntest du …“). Den Befehl mit *mesedez* oder einem Lächeln zu begleiten, ist normalerweise ausreichend. Wenn du etwas Höflicheres möchtest, frag im Futur: *emango didazu...?* / *emango al didazu...?* (gibst du mir …?, wirst du mir geben …?).

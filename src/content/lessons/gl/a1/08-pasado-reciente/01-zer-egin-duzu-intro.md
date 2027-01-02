@@ -31,7 +31,7 @@ exercises:
   - 'A primeira é pasado recente, a segunda é habitual'
   - 'As dúas significan o mesmo e son intercambiables'
   answer: 1
-  explanation: 'É a clave: o participio + auxiliar SEN -tzen é pasado recente. Con -tzen é habitual.'
+  explanation: 'É a clave: o participio + auxiliar SEN -tzen/-ten é pasado recente. Con -tzen/-ten é habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Comín (hoxe) = jan ___ (auxiliar para "eu + obxecto").'

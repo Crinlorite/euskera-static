@@ -162,6 +162,6 @@ L'imperativo ye a forma estándar en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** en basco o tono **mandón** de l'imperativo s'atenúa con l'entonación y o contexto, no tantas vegadas con perifrasis ("podrías..."). Acompanyar a orden con *mesedez* u con una sonrisa gosa estar prou. Si quiers bella cosa más cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (me das...?, me darás...?).

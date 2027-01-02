@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-本单元的第二站：**体育运动**——无论是参与还是观看。在巴斯克地区，这还包括一些你在世界其他任何地方都看不到的运动。
+本单元的第三站：**体育运动**——无论是参与还是观看。在巴斯克地区，这还包括一些你在世界其他任何地方都看不到的运动。
 
 ## 常见的运动
 
@@ -108,7 +108,7 @@ exercises:
 | 运动 | 简介 |
 |---|---|
 | *pilota* | 巴斯克回力球，在 *frontoia*（回力球场）进行 |
-| *arrauna* | 赛艇——*traineras*（一种传统赛艇）和拉孔查湾（La Concha）锦旗赛 |
+| *arrauna* | 赛艇——*traineruak*（一种传统赛艇）和拉孔查湾（La Concha）锦旗赛 |
 | *herri kirolak* | 乡村运动：*aizkora*（伐木）、*harri-jasotzea*（举石）、*sokatira*（拔河） |
 
 > *Herriko frontoian **pilota partida** dago larunbatean.* — 周六镇上的回力球场有回力球比赛。

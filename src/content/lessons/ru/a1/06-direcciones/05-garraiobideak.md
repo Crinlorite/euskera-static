@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Я еду в Памплону на поезде = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (на поезде): вид транспорта получает "-z", а после согласной — "-ez". "Iruñera" — это место назначения (в Памплону).'
 - id: ex-ga-mc2
   type: multiple-choice

@@ -70,7 +70,7 @@ Eth vèrb **izan** ("èster/estar") càmbie segontes era persona. Per ara memori
 - *Zu* + **zara** → tu ès
 - *Hura* + **da** → eth/era ei
 
-> En basc non i a genre gramaticau en vèrb: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxte o eth nòm.
+> En basc, damb *hura* eth vèrb non marque eth genre: *Hura da* servís parièr entà "eth ei" o "era ei". Ac aclarís eth contèxte o eth nòm.
 
 ## "Quin va?"
 

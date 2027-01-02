@@ -101,7 +101,7 @@ exercises:
     es: "aquiu delà"
 ---
 
-Un còp sabes díder "ei en X", eth següent pas ei díder **a on exactament**: dessús, dejós, ath costat, darrèr… En basc aguestes posicions se bastissen tostemp damb eth patron **lòc de referéncia + posicion**.
+Un còp sabes díder "ei en X", eth següent pas ei díder **a on exactament**: dessús, dejós, ath costat, darrèr… En basc aguestes posicions se bastissen normaument damb eth patron **lòc de referéncia + posicion**.
 
 ## Es posicions basiques
 

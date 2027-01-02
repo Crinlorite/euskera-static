@@ -35,7 +35,7 @@ exercises:
   prompt: Я отправил(а) тебе электронное письмо = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta / mezu elektronikoa* = электронная почта (конечно, вы также услышите *emaila*).'
+  explanation: '*Mezu elektronikoa* = электронное письмо; *posta elektronikoa* = электронная почта (конечно, вы также услышите *emaila*).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Нужно скачать приложение = aplikazioa ___ behar da.

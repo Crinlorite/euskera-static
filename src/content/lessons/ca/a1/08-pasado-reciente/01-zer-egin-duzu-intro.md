@@ -31,7 +31,7 @@ exercises:
   - 'La primera és passat recent, la segona és habitual'
   - 'Totes dues signifiquen el mateix i són intercanviables'
   answer: 1
-  explanation: 'És la clau: el participi + auxiliar SENSE -tzen és passat recent. Amb -tzen és habitual.'
+  explanation: 'És la clau: el participi + auxiliar SENSE -tzen/-ten és passat recent. Amb -tzen/-ten és habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: He menjat = jan ___ (auxiliar per a "jo + objecte").

@@ -111,13 +111,13 @@ L'A1 cobria les clàssiques (*medikua, ikaslea, irakaslea, sukaldaria*). A l'A2 
 
 ## El sufix -**dun** ("que té/porta")
 
-Recorda aquest sufix de l'A1 — productiu en oficis:
+Recorda aquest sufix de l'A1:
 
 | Català | Basc |
 |---|---|
 | Parlant de basc | *euskalduna* |
 | Campió (que té la txapela) | *txapelduna* |
-| Camioner/a | *kamioiduna* |
+| Amb barba | *bizarduna* |
 
 ## Parlar de la feina
 

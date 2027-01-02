@@ -36,7 +36,7 @@ exercises:
     prompt: 'REPASO · "No sé si el museo estará abierto" = …'
     options: ['Ez dakit museoa irekita dagoela', 'Ez dakit museoa irekita egongo den', 'Museoa irekita dago, ez dakit', 'Ez dakit ea museoa irekita zegoen atzo']
     answer: 1
-    explanation: 'Pregunta indirecta en futuro: egongo da → egongo de**n**. Con -la sería afirmación («que está»), no duda.'
+    explanation: 'Pregunta indirecta en futuro: egongo da → egongo de**n**. Con -la sería afirmación («que estará»), no duda.'
   - id: ex-a2-ko5-fb1
     type: fill-in-blank
     prompt: 'REPASO · Cuando era pequeña, solía ir a la playa = txikia ___, hondartzara joan ohi nintzen.'

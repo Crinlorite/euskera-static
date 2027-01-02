@@ -162,6 +162,6 @@ O imperativo é a forma estándar en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** en éuscaro o ton **mandón** do imperativo atenúase coa entoación e o contexto, non tantas veces con perífrases ("poderías..."). Acompañar a orde con *mesedez* ou cun sorriso adoita ser suficiente. Se queres algo máis cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (dásme...?, darasme...?).

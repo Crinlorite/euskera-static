@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" هي المخبزة. "Oki(n)" عندها علاقة مع "ogi" (الخبز) — البلاصة ديال الخبز.'
+  explanation: '"Okindegia" هي المخبزة. "Oki(n)" عندها علاقة مع "ogi" (الخبز) — البلاصة ديال الخبّاز.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" هي…'

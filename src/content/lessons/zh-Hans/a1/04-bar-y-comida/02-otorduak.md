@@ -124,7 +124,7 @@ exercises:
 - **Maialen gose da.** — Maialen 饿了。
 - **Gu egarri gara.** — 我们渴了。
 
-> 这种结构可能会让你感到惊讶。在巴斯克语中，像饥饿、口渴、困倦这样的身体感觉通常用 *gose / egarri* + *izan*来表达，就好像它们是一种存在状态。你也会在 *logura naiz*（我困了）中看到这一点。注意：“我冷了”不遵循这个模式——它说成 *hotzak nago*，用的是 *egon*。
+> 这种结构可能会让你感到惊讶。在巴斯克语中，像饥饿、口渴、困倦这样的身体感觉通常用 *gose / egarri / logura* + *izan* 来表达，就好像它们是一种存在状态。你也会在 *logura naiz*（我困了）中看到这一点。注意：“我冷了”除了 *hotz naiz*，还常说成 *hotzak nago*，这时用的是 *egon*。
 
 ## 典型短语
 

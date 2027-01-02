@@ -153,4 +153,4 @@ Para dicir **onde está** algo, engade o sufixo **`-(e)an`** ao lugar:
 >
 > — *Eskerrik asko!*
 
-> **Truco:** *non* = "onde" en éuscaro. Calquera resposta a *non…?* leva un substantivo co sufixo `-(e)an` ou un adverbio de lugar (*hemen*, *hor*, *han* — veralos na seguinte lección).
+> **Truco:** *non* = "onde" en éuscaro. Calquera resposta a *non…?* leva un substantivo co sufixo `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) ou un adverbio de lugar (*hemen*, *hor*, *han* — veralos na seguinte lección).

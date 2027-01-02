@@ -150,7 +150,7 @@ exercises:
 
 ## Типичные конструкции
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Вчера я был(а) дома всё утро.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Вчера я был(а) дома всё утро.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — В прошлом году Гараси была во Франции.
 >

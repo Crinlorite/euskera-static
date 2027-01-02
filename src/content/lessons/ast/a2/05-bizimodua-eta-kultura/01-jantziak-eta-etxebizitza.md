@@ -210,4 +210,4 @@ N'A1 visti'l vocabulariu básicu de **ropa** y **casa**. N'A2 amplíes a rexistr
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** en munchos pueblos vascos el comerciu de proximidá sigue siendo fuerte. *Dendari* y *bezeroa* (cliente) suelen tener un tratu cercanu: les entrugues son direutes, hai menos formalismu y puen negociase los precios nes tiendes pequeñes. Depriendi tamién a dicir *eskerrik asko* y *agur* al salir — siempre.
+> **Nota cultural:** en munchos pueblos vascos el comerciu de proximidá sigue siendo fuerte. *Dendari* y *bezeroa* (cliente) suelen tener un tratu cercanu: les entrugues son direutes y hai menos formalismu. Depriendi tamién a dicir *eskerrik asko* y *agur* al salir — siempre.

@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Je vais à Pampelune en train = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '« Tren » + ez = « trenez » (en train) : le moyen de transport prend « -z », et « -ez » après une consonne. « Iruñera » est la destination (à Pampelune).'
 - id: ex-ga-mc2
   type: multiple-choice

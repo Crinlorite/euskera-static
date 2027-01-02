@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: 我乘火车去潘普洛纳 = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '“Tren” + ez = “trenez”（乘火车）：交通工具要加“-z”，在辅音后则加“-ez”。“Iruñera”是目的地（去潘普洛纳）。'
 - id: ex-ga-mc2
   type: multiple-choice

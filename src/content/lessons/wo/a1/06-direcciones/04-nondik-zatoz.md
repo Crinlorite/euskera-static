@@ -156,7 +156,7 @@ Dañu koy faral a boole ñoom ñaar ci benn kàddu: **"jóge fan, jëm fan"**.
 
 Laaj bu yaatu mooy **Nondik nora?**: "jóge fan, jëm fan?".
 
-> **Ndimbal bu ndaw:** ñetti laaj yu ñu miin ci barab yi ñooy: ***Non?*** (nekk), ***Nora?*** (dem), ***Nondik?*** (ñëw). Te ñetti sufiks yi ñu leen àndal ñooy: **-an / -ra / -tik**. Lu bare loo wax ci barab yi, ci ñett yii la nekk.
+> **Ndimbal bu ndaw:** ñetti laaj yu ñu miin ci barab yi ñooy: ***Non?*** (nekk), ***Nora?*** (dem), ***Nondik?*** (ñëw). Te ñetti sufiks yi ñu leen àndal ñooy: **-(e)n / -ra / -tik**. Lu bare loo wax ci barab yi, ci ñett yii la nekk.
 
 ## Tablo bu dajale NON / NORA / NONDIK
 

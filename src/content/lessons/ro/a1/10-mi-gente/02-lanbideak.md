@@ -169,4 +169,4 @@ Modelul îl cunoști deja din primele unități:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sunt student/ă, dar lucrez și ca vânzător/oare.
 - *Bera erizaina da, ospitalean lan egiten du.* — Este asistent/ă medical/ă, lucrează la spital.
 
-> **Notă:** în bască, „sunt asistent medical” și „sunt asistentă medicală” se spun la fel: **erizaina naiz**. Nu există mărci de gen la substantive. Clarifici acest lucru prin context sau prin numele persoanei.
+> **Notă:** în bască, „sunt asistent medical” și „sunt asistentă medicală” se spun la fel: **erizaina naiz**. Limba bască nu are gen gramatical, iar numele de profesii, în general, nu se schimbă. Clarifici acest lucru prin context sau prin numele persoanei.

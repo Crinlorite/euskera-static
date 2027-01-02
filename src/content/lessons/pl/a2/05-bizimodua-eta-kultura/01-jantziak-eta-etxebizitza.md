@@ -210,4 +210,4 @@ Na poziomie A1 poznałeś/aś podstawowe słownictwo dotyczące **ubrań** i **d
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Wskazówka kulturowa:** w wielu baskijskich miasteczkach lokalny handel wciąż ma się dobrze. *Dendari* (sprzedawca) i *bezeroa* (klient) mają zazwyczaj bliskie relacje: pytania są bezpośrednie, jest mniej formalności i w małych sklepach można negocjować ceny. Naucz się też mówić *eskerrik asko* i *agur* przy wychodzeniu — zawsze.
+> **Wskazówka kulturowa:** w wielu baskijskich miasteczkach lokalny handel wciąż ma się dobrze. *Dendari* (sprzedawca) i *bezeroa* (klient) mają zazwyczaj bliskie relacje: pytania są bezpośrednie i jest mniej formalności. Naucz się też mówić *eskerrik asko* i *agur* przy wychodzeniu — zawsze.

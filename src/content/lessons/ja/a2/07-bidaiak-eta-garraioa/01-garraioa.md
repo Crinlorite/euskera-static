@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **注：** バスク地方では、昔ながらの近郊列車は*topoa*（「モグラ」の意味。ドノスティアとアンダイエを結び、地下を走るため）と呼ばれ、*Euskotren*が沿岸部を繋いでいます。もし<em>«topoa hartuko dugu»</em>と聞こえたら、それはあの緑の小さな電車のことだと分かりますね。
+> **注：** バスク地方では、昔ながらの近郊列車は*topoa*（「モグラ」の意味。ドノスティアとアンダイエを結び、トンネルが多いため）と呼ばれ、*Euskotren*の路線の一つです。もし<em>«topoa hartuko dugu»</em>と聞こえたら、それはあの緑の小さな電車のことだと分かりますね。

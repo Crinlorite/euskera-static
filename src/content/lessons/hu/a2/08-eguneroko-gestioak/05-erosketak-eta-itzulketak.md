@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Felpróbálhatom ezt a nadrágot? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = (fel)próbálni. Ahalerával: **proba ditzaket** (többes szám: a "praka" többes számban áll; a magyar "nadrág" viszont egyes számban).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

@@ -120,7 +120,7 @@ Traduzione approssimativa:
 
 Segui lo stesso modello ma con le tue informazioni reali. Mentre scrivi, controlla queste due cose:
 
-1. **Il verbo è transitivo o intransitivo?** Se ha un oggetto → *dut/duzu/du…* (con soggetto -k). Altrimenti → *naiz/zara/da…*. Attenzione: *gosaldu*, *bazkaldu*, *afaldu* e i verbi con *egin* (*lan egin*, *hitz egin*) vanno con *dut* anche senza oggetto.
+1. **Il verbo è transitivo o intransitivo?** Se ha un oggetto → *dut/duzu/du…* (con soggetto -k). Altrimenti → *naiz/zara/da…* Attenzione: *gosaldu*, *bazkaldu*, *afaldu* e i verbi con *egin* (*lan egin*, *hitz egin*) vanno con *dut* anche senza oggetto.
 2. **L'azione è abituale o un passato prossimo?** Abituale = *-tzen/-ten + ausiliare*. Passato prossimo = participio senza suffisso + ausiliare.
 
 ## Errori tipici da evitare

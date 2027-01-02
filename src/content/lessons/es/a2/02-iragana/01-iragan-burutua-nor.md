@@ -14,7 +14,7 @@ exercises:
     prompt: '¿Cuál es la forma de "izan" en pasado para "ni" (yo)?'
     options: ["nintzen", "naiz", "nuen", "nengoen"]
     answer: 0
-    explanation: '*Nintzen* es el pasado de *izan* para "yo": "yo era / yo estaba".'
+    explanation: '*Nintzen* es el pasado de *izan* para "yo": "yo era / yo fui".'
   - id: ex-a2-ir1-mc2
     type: multiple-choice
     prompt: '"Atzo Bilbon egon nintzen" significa…'
@@ -117,7 +117,7 @@ Para que la frase suene a pasado cerrado, el euskera usa marcadores temporales:
 
 ## Patrones típicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ayer estuve en casa toda la mañana.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ayer estuve en casa toda la mañana.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — El año pasado Garazi estaba en Francia.
 >

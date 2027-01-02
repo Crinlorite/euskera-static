@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Repare na equipe completa: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descrições)… **Todo o passado do A2 em um parágrafo.**
+Repare na equipe completa: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden* (descrições)… **Todo o passado do A2 em um parágrafo.**
 
 ## Sua vez: o esqueleto
 

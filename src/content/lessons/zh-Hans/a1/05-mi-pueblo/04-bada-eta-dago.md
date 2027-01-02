@@ -166,4 +166,4 @@ exercises:
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **记忆技巧**：表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，就只用普通的 *dago*/*daude*；它们也可以表示“有”（*Hemen taberna bat dago*）。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。
+> **记忆技巧**：表示*存在*时，可以想成是 “**ba**”（贴在动词上的一个“是”：*badago* = “确实有”）+ dago/daude。表示*位于*时，一般用普通的 *dago*/*daude*；它们也可以表示“有”（*Hemen taberna bat dago*）。而 `-rik` 出现在提问和否定中，动词始终用单数（*Ba al dago tabernarik?*、*Ez dago tabernarik*）；肯定时用 *bat* 或数字（*taberna bat badago*）。

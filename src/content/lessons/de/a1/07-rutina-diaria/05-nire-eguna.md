@@ -34,7 +34,7 @@ exercises:
   - Zazpiak dira esnatzen
   - Zazpiko esnatu naiz
   answer: 1
-  explanation: 'Um „um (Uhrzeit)“ auszudrücken, hängst du „-etan“ an die Pluralform der Stunde an: zazpi**etan** = um sieben.'
+  explanation: 'Um „um (Uhrzeit)“ auszudrücken, hängst du „-etan“ statt „-ak“ an die Zahl an: zazpi**ak** → zazpi**etan** = um sieben.'
 - id: ex-05-ne-fb1
   type: fill-in-blank
   prompt: Um neun = ___ (ergänze das vollständige Wort).

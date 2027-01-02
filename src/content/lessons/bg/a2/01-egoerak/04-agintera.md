@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Културна бележка:** на баски **командният** тон на повелителното наклонение се смекчава с интонацията и контекста, а не толкова с описателни конструкции ("би ли могъл..."). Обикновено е достатъчно заповедта да е придружена с *mesedez* или с усмивка. Ако искаш нещо по-учтиво, попитай в бъдеще време: *emango didazu...?* / *emango al didazu...?* (даваш ли ми...?, ще ми дадеш ли...?).

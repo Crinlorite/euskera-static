@@ -103,7 +103,7 @@ Cuando alguien te ofrece algo:
 
 En euskera el "oye / oiga" típico para llamar la atención es **Aizu!** (informal y muy usado) o **Mesedez!** (algo más formal):
 
-> *Aizu, ebakia mesedez!* — ¡Oye, un cortado por favor!
+> *Aizu, ebakia, mesedez!* — ¡Oye, un cortado por favor!
 
 ## Comentar y agradecer
 

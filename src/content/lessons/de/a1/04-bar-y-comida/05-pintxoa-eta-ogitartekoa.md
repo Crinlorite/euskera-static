@@ -131,7 +131,7 @@ Die Formel lautet: **Deskriptor + Format + bat (mesedez)**. Der Deskriptor (was 
 - *Tortilla **pintxo bat**, mesedez.* – Einen Tortilla-Pintxo, bitte.
 - *Gazta **ogitartekoa**, mesedez.* – Ein belegtes Brot mit Käse, bitte.
 - *Txistor **errazio bat** hartuko dugu.* – Wir nehmen eine Portion Txistorra.
-- *Ogitarteko **mistoa**, mesedez.* – Ein gemischtes belegtes Brot, bitte.
+- *Ogitarteko **mistoa**, mesedez.* – Ein gemischtes belegtes Brot, bitte. (*misto* ist ein Adjektiv und steht deshalb dahinter.)
 
 > Wenn du bestellst, um zu teilen, verwendest du **hartuko dugu** („wir werden nehmen“). In einer Gruppe ist es sehr üblich, mehrere Portionen für alle zu bestellen.
 

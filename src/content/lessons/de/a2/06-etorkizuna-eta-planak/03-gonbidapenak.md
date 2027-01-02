@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-et3-mc1
   type: multiple-choice
-  prompt: '„Nirekin afaldu nahi duzu?“ ist eine Art, um…'
+  prompt: '„Nirekin afaldu nahi duzu?“ ist eine Art, …'
   options:
   - sich zu entschuldigen
   - einen Plan abzulehnen

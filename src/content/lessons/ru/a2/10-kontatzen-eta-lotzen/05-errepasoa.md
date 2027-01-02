@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Косвенный вопрос в будущем времени: egongo da → egongo de**n**. С окончанием -la это было бы утверждение («что он открыт»), а не сомнение.'
+  explanation: 'Косвенный вопрос в будущем времени: egongo da → egongo de**n**. С окончанием -la это было бы утверждение («что он будет открыт»), а не сомнение.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: ПОВТОРЕНИЕ · Когда я была маленькой, я обычно ходила на пляж = txikia ___, hondartzara joan ohi nintzen.

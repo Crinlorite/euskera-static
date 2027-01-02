@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: a comprar
   - eu: bazkaltzera
-    es: a comer
+    es: a xantar
   - eu: ikastera
     es: a estudar
 - id: ex-nz-mp

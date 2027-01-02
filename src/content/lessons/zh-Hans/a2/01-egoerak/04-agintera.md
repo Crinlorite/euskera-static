@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **文化小贴士**：在巴斯克语中，祈使句的**命令式**语气是通过语调和上下文来缓和的，而不是经常使用委婉说法（“你是否可以……”）。在命令后加上 *mesedez* 或一个微笑通常就足够了。如果你想更礼貌一些，可以用将来时提问：*emango didazu...?* / *emango al didazu...?*（你给我……吗？你会给我……吗？）。

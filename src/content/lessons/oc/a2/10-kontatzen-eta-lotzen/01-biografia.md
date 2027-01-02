@@ -109,7 +109,7 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 
 ## Es dates e es epòques
 
-> *1990**ean** jaio nintzen.* — Neishí en 1990. (an + *-ean* se eth nombre acabe en consonanta en léger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an; sonque *-n* se ja acabe en *-a*, coma 2000n e 2011n)
+> *1990**ean** jaio nintzen.* — Neishí en 1990. (an + *-ean* se eth nombre acabe en consonanta en liéger-lo, coma 1990ean; *-an* se acabe en vocau, coma 1982an; sonque *-n* se ja acabe en *-a*, coma 2000n e 2011n)
 >
 > ***Gaztaroan** Iruñean bizi izan zen.* — Pendent era sua joenessa demorèc en Pampalona.
 >
@@ -121,7 +121,7 @@ Darrèra unitat deth nivèu — era de **ligar caps**. Començam damb era pròva
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Fixa-te en equip complèt: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descripcions)… **Tot eth passat der A2 en un paragraf.**
+Fixa-te en equip complèt: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden* (descripcions)… **Tot eth passat der A2 en un paragraf.**
 
 ## Eth tòn torn: er esquelet
 

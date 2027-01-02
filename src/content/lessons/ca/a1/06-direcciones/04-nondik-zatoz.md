@@ -156,7 +156,7 @@ S'afegeix al lloc d'origen. El patró s'adapta segons la terminació:
 
 La pregunta general és **Nondik nora?**: "d'on a on?".
 
-> **Minitruc:** les tres preguntes bàsiques del lloc són: ***Non?*** (estar), ***Nora?*** (anar), ***Nondik?*** (venir). I els tres sufixos corresponents són: **-an / -ra / -tik**. Quasi tot el que diràs sobre llocs cap en aquest trio.
+> **Minitruc:** les tres preguntes bàsiques del lloc són: ***Non?*** (estar), ***Nora?*** (anar), ***Nondik?*** (venir). I els tres sufixos corresponents són: **-(e)n / -ra / -tik**. Quasi tot el que diràs sobre llocs cap en aquest trio.
 
 ## Taula resum NON / NORA / NONDIK
 

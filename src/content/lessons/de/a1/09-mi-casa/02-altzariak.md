@@ -37,7 +37,7 @@ exercises:
   - komunean
   - egongelan
   answer: 1
-  explanation: '„Hozkailua“ (Kühlschrank) ist immer in der Küche (sukaldean).'
+  explanation: '„Hozkailua“ (Kühlschrank) steht normalerweise in der Küche (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '„Gau-mahaia“ bedeutet …'

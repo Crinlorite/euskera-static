@@ -127,7 +127,7 @@ Eine andere Form der Gleichheit, diesmal für die **Art** oder **Weise**:
 | Deutsch | Baskisch |
 |---|---|
 | Wie du | *Zu **bezala*** / *Zure **moduan*** |
-| Ich mache es wie du | *Zuk egin duzun **moduan** egiten dut* |
+| Ich mache es wie du | *Zuk egiten duzun **moduan** egiten dut* |
 | Ein Haus wie deines | *Zurea **bezalako** etxea* |
 | Er/Sie spricht wie seine/ihre Mutter | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Eine andere Form der Gleichheit, diesmal für die **Art** oder **Weise**:
 
 ## Superlativ: *-en + a*
 
-Für „der/die/das ...-ste“ fügst du **-en** an das Adjektiv oder Adverb + den Artikel **-a** an:
+Für „der/die/das ...-ste“ fügst du **-en** an das Adjektiv + den Artikel **-a** an:
 
 | Adjektiv | Superlativ |
 |---|---|

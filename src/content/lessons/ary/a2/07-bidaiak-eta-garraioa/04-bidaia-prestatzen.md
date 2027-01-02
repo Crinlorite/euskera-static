@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: 'أدوات الترتيب اللي كتعرف (*lehenengo, gero, azkenik*) + المستقبل = البرنامج المثالي. الأخرين كيخلطو أزمنة ما ممكنينش (atzo/bihar مع الزمن الغالط).'
+  explanation: 'أدوات الترتيب اللي كتعرف (*lehenengo, gero*) + المستقبل = البرنامج المثالي. الأخرين كيخلطو أزمنة ما ممكنينش (atzo/bihar مع الزمن الغالط).'
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: غادي ندخل المايو فالفاليزا = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'فين غادي نمشيو؟'
   - eu: Txartelak erosiko ditugu
-    es: شري البيّيات
+    es: غادي نشريو البيّيات
   - eu: Hotela erreserbatuko dugu
-    es: حجز فين تبات
+    es: غادي نريزيرڤيو لوطيل
   - eu: Maleta prestatuko dut
-    es: وجّد الفاليزا
+    es: غادي نوجّد الفاليزا
   - eu: Ez ahaztu kargagailua!
     es: ما تنساش الشارجور!
   - eu: Aurrekontua zenbatekoa da?

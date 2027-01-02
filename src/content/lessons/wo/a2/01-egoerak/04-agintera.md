@@ -162,6 +162,6 @@ Ndigal mooy anam bu taxaw ci:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Kàddu ci aada:** ci euskera ton **bu metti** bu ndigal dafay wàññiku ak baat bi ak barab bi, du lu bare ak kàddu yu wër ("mën nga..."). Boo boolee ndigal bi ak *mesedez* walla ak muuñ, doy na. Boo bëggee lu gën a yaru, laajal ci futir: *emango didazu...?* / *emango al didazu...?* (jox nga ma...?, dinga ma jox...?).

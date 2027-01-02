@@ -19,7 +19,7 @@ exercises:
   - 'Zer moduz zaude?'
   - 'Zenbat urte dituzu?'
   answer: 0
-  explanation: „Zein“ bedeutet „welcher/welche/welches“; „izena“ bedeutet „der Name“; wörtlich „Wie ist dein Name?“
+  explanation: „Zein“ bedeutet „welcher/welche/welches“; „izena“ bedeutet „der Name“; wörtlich „Welches ist dein Name?“
 - id: ex-03-pn-fb1
   type: fill-in-blank
   prompt: Nire izena Maialen ___.

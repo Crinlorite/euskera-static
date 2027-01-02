@@ -100,7 +100,7 @@ exercises:
     es: "De qué trabalhes?"
 ---
 
-Aguesta leçon **amplie** es professions que ja vederes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat en es qu'apareishen en istòries e conversacions quotidianes sus vesins.
+Aguesta leçon **amplie** es professions que ja vederes ena unitat de descripcion personau. Ací as un repertòri mès gran, centrat enes qu'apareishen en istòries e conversacions quotidianes sus vesins.
 
 ## Repàs rapid
 
@@ -169,4 +169,4 @@ E entà respóner sus un madeish o sus ua auta persona:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* — Sò estudiant, mès tanben trabalhi de dependent.
 - *Bera erizaina da, ospitalean lan egiten du.* — Ei infermèr/a, trabalhe en espitau.
 
-> **Nòta:** en basc, díder "sò infermèr" o "sò infermèra" se ditz parièr: **erizaina naiz**. Non i a marques de genre enes substantius. Ac clarifiques damb eth contèxte o damb eth nòm dera persona.
+> **Nòta:** en basc, díder "sò infermèr" o "sò infermèra" se ditz parièr: **erizaina naiz**. En generau, es nòms de profession non an marques de genre. Ac clarifiques damb eth contèxte o damb eth nòm dera persona.

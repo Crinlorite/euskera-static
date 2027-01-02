@@ -30,11 +30,11 @@ exercises:
   - 'Avez-vous de la monnaie ?'
   - 'Vous en voulez plus ?'
   answer: 1
-  explanation: '*Kobratu* — encaisser ; *al* — particule d''interrogation ; *didazu* — « (tu) me/à moi ». Forme polie.'
+  explanation: '*Kobratu* — encaisser ; *al* — particule d''interrogation ; *didazu* — « (vous, au singulier) me/à moi ». Forme polie.'
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "« Je peux payer par carte ? » = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
+  answers: [ordain, paga, ordain al, paga al]
   explanation: "*Ordaindu* — payer. *Ordain dezaket?* — « je peux payer ? »."
 - id: ex-kont-fb2
   type: fill-in-blank

@@ -125,7 +125,7 @@ Hasznos mondatok:
 
 Telefonon vagy személyesen szinte állandó a forgatókönyv:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — A "Kutixi" étterem?
+> — *Egun on! "Kutixi" jatetxea al da?* — Jó reggelt! A "Kutixi" étterem?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Igen. Mit parancsol?
 >
@@ -146,7 +146,7 @@ Telefonon vagy személyesen szinte állandó a forgatókönyv:
 ## Mondatok, amelyeket hallani fogsz
 
 - **Itxaron pixka bat, mesedez.** — Várjon egy kicsit, kérem.
-- **Jarraitu mesedez.** — Erre tessék (az asztalra mutatva).
+- **Jarraitu, mesedez.** — Erre tessék (az asztalra mutatva).
 - **Hemen daukazue.** — Tessék.
 - **Karta nahi duzue?** — Kérik az étlapot?
 

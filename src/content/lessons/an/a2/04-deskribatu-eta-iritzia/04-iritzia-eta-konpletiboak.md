@@ -207,7 +207,7 @@ Pa expresar **causa** ("porque"), tiens dos vías:
 2. **O sufixo -ela s'apega a o verbo conchugau**, no a o participio: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (creigo que ye bien) y *ez dut uste ondo dagoenik* (no creigo que sía bien) fan servir sufixos distintos pero no un "subchuntivo" formal.
 
-> **Nota pedagochica:** a formula *Nire ustez + frase + -lako + frase* ye probablement a ferramienta d'A2 más rentable pa opinar y argumentar. Eixemplo modelo:
+> **Nota pedagochica:** a formula *Nire ustez + frase + frase + -lako* ye probablement a ferramienta d'A2 más rentable pa opinar y argumentar. Eixemplo modelo:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("En a mía opinión, aprender basco ye important porque ye a luenga d'o nuestro pueblo".)

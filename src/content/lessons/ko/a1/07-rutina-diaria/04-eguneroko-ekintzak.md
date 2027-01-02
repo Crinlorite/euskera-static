@@ -111,7 +111,7 @@ exercises:
 
 | 동사 어미 | 습관상 접미사 | 예시 |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (*s, z, x* 뒤에서는 **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | *s, z, x, ts, tz, tx* 뒤의 `-i` | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | 그 밖의 `-i` | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

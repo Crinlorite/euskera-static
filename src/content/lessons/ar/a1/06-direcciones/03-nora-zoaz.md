@@ -98,7 +98,7 @@ exercises:
   - eu: "erostera"
     es: "للشراء"
   - eu: "bazkaltzera"
-    es: "للأكل"
+    es: "لتناول الغداء"
   - eu: "ikastera"
     es: "للدراسة"
 - id: ex-nz-mp

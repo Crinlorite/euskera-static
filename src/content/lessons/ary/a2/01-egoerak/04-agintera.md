@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **ملاحظة ثقافية:** فالباسكية، النبرة **الآمرة** ديال الأمر كتخف بطريقة الكلام والسياق، ماشي ديما بعبارات بحال ("واش تقدر..."). إلا زدتي *mesedez* ولا تبسيمة مع الأمر، غالبا كافي. وإلا بغيتي تكون مؤدب كثر، سول بالمستقبل: *emango didazu...?* / *emango al didazu...?* (واش تعطيني...؟، واش غادي تعطيني...؟).

@@ -25,7 +25,7 @@ exercises:
     prompt: Necesitas comprar pan. ¿A qué tipo de tienda vas?
     options: [okindegia, botika, ile-apaindegia, postetxea]
     answer: 0
-    explanation: '"Okindegia" es la panadería. "Oki(n)" se relaciona con "ogi" (pan) — el lugar del pan.'
+    explanation: '"Okindegia" es la panadería. "Oki(n)" se relaciona con "ogi" (pan) — el lugar del panadero.'
   - id: ex-hl-mc2
     type: multiple-choice
     prompt: '"Osasun-etxea" es…'
@@ -127,4 +127,4 @@ Fíjate en estos sufijos productivos: aparecen una y otra vez.
 - **-degi / -tegi** → variante con la misma idea: *gasolin·degi*, *okin·degi*.
 - **-etxe** ("casa") → *udal·etxe* (casa del concejo), *osasun·etxe* (casa de la salud), *jatetxe* (lugar de comer).
 
-> **Nota cultural:** en muchos barrios y pueblos vascos la **taberna** y la **plaza** son los puntos de reunión por excelencia, y el **frontoia** (frontón) suele estar al lado de la iglesia. Un *euskaltegi* es justamente la escuela donde estás aprendiendo este idioma.
+> **Nota cultural:** en muchos barrios y pueblos vascos la **taberna** y la **plaza** son los puntos de reunión por excelencia, y el **frontoia** (frontón) suele estar al lado de la iglesia. Un *euskaltegi* es justamente la escuela donde las personas adultas aprenden este idioma.

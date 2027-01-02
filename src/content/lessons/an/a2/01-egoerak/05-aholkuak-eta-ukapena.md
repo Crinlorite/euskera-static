@@ -175,7 +175,7 @@ Frases tipicas que veyerás en tabiernas, parques, autobuses:
 - *EZ ERRE* — No fumar
 - *EZ UKITU* — No tocar
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atención: can. No dentrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camine por o centro d'a calzada.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — No camine por o centro d'a calzada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, no faigaz estrapalucio.
 
 > **Nota cultural:** en muitos lugars bascos, os cartels publicos son **bilingües** u nomás en basco. Reconoixer as prohibicions más comuns (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'aduya a mover-te con autonomía. Ye un buen exercicio: cuan pases por una localidat *euskaldun*, preba de leyer toz os cartels antis de mirar o castellano.

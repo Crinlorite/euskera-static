@@ -205,9 +205,9 @@ exercises:
 
 1. **不要忘记双重形式：肯定句用-ela，否定观点用-enik。**
 2. **后缀-ela附加在变位动词上**，而不是分词上：*etorriko da → etorriko **dela***。
-3. *Uste dut ondo dagoela*（我认为这很好）和 *ez dut uste ondo dagoenik*（我不认为这很好）使用不同的后缀，但没有一个正式的“虚拟式”。
+3. *Uste dut ondo dagoela*（我认为这很好）和 *ez dut uste ondo dagoenik*（我不认为这很好）使用不同的后缀，但两句的从句动词都是陈述式，不用虚拟式。
 
-> **教学提示：** 公式 *Nire ustez + 句子 + -lako + 句子* 可能是A2水平表达观点和论证最有效的工具。示范例子：
+> **教学提示：** 公式 *Nire ustez + 句子 + 句子 + -lako* 可能是A2水平表达观点和论证最有效的工具。示范例子：
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > （“在我看来，学习巴斯克语很重要，因为它是我们民族的语言。”）

@@ -123,7 +123,7 @@ Quauqui adjectius non seguissen era nòrma regulara e conven memorizar-les:
 
 > *Liburu hau hura **baino hobea** da.* — Aguest libre ei milhor qu'aqueth.
 >
-> *Garazik nik **baino gehiago** ikasten du.* — Garazi estudie mès que jo.
+> *Garazik nik **baino gehiago** ikasten du.* — Garazi estúdie mès que jo.
 
 ## Comparatiu damb vèrbs
 
@@ -132,7 +132,7 @@ Quan compares **accions** o **quantitats**, *gehiago / gutxiago* foncione coma a
 | Aranés | Basc |
 |---|---|
 | Trabalhi mès que tu | *Zuk **baino gehiago** lan egiten dut* |
-| Estudie mens qu'abans | *Lehen **baino gutxiago** ikasten du* |
+| Estúdie mens qu'abans | *Lehen **baino gutxiago** ikasten du* |
 | Mingi mès fruta que verdura | *Barazkiak **baino fruta gehiago** jaten dut* |
 
 > *Gehiago* e *gutxiago* van **darrèr** deth substantiu (*fruta gehiago*) e, se non i a substantiu, deuant deth vèrb (*gehiago ikasten du*); *baino* contunhe en sòn lòc, darrèr deth dusau tèrme (*barazkiak baino*).

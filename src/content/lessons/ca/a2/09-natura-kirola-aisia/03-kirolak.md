@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Segona parada de la unitat: **l'esport** — el de fer i el de veure. I a Euskal Herria això inclou esports que no veuràs enlloc més del món.
+Tercera parada de la unitat: **l'esport** — el de fer i el de veure. I a Euskal Herria això inclou esports que no veuràs enlloc més del món.
 
 ## Esports de sempre
 

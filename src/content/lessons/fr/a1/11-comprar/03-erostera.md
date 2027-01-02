@@ -121,7 +121,7 @@ Quand ton tour arrivera, on te dira :
 
 ## Demander ce que tu veux
 
-Trois manières fréquentes, de la plus familière à la plus polie :
+Trois manières fréquentes :
 
 | Basque | Français | Ton |
 |---|---|---|

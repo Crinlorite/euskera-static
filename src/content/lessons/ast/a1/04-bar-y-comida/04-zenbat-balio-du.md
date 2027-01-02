@@ -170,7 +170,7 @@ Equí ta la sorpresa del eusquera. Les decenes cuéntense **en grupos de 20**:
 
 ## Mercar dellos elementos
 
-Cuando pides más d'ún, recuerda usar **ditut** o **ditugu** en cuenta de *dut*/*dugu*:
+Cuando pides más d'ún, lo más habitual ye usar **ditut** o **ditugu** (con un númberu, *dut*/*dugu* tamién valen):
 
 - *Bi kafe hartuko ditut.* — Voi tomar dos cafés.
 - *Hiru ogitarteko hartuko ditugu.* — Vamos tomar tres bocadiellos.

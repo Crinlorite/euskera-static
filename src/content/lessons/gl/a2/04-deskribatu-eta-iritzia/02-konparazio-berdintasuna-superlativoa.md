@@ -127,7 +127,7 @@ Outra forma de igualdade, esta vez de **modo** ou **maneira**:
 | Galego | Éuscaro |
 |---|---|
 | Coma ti | *Zu **bezala*** / *Zure **moduan*** |
-| Fago coma ti | *Zuk egin duzun **moduan** egiten dut* |
+| Fago coma ti | *Zuk egiten duzun **moduan** egiten dut* |
 | Unha casa coma a túa | *Zurea **bezalako** etxea* |
 | Fala coma a súa nai | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Outra forma de igualdade, esta vez de **modo** ou **maneira**:
 
 ## Superlativo: *-en + a*
 
-Para "o máis..." engades **-en** ao adxectivo ou adverbio + o artigo **-a**:
+Para "o máis..." engades **-en** ao adxectivo + o artigo **-a**:
 
 | Adxectivo | Superlativo |
 |---|---|

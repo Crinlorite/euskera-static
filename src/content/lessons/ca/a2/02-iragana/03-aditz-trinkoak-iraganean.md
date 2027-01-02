@@ -110,7 +110,7 @@ Per als sis verbs sintètics clau, així queda el passat en 1a i 3a persona:
 | *eduki* (tenir) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> El que tenen en comú: comencen per **n-** (jo) o **z-** (3a persona, tu o vosaltres) i acaben en **-n**, la marca de passat: gairebé sempre **-en** (*nentorren, nengoen, nekien*) i **-an** quan l'arrel acaba en *-a* (*nindoan, neukan*). És el patró general del passat sintètic.
+> El que tenen en comú: comencen per **n-** (jo), **g-** (nosaltres) o **z-** (3a persona, tu o vosaltres) i acaben en **-n**, la marca de passat: gairebé sempre **-en** (*nentorren, nengoen, nekien*) i **-an** quan l'arrel acaba en *-a* (*nindoan, neukan*). És el patró general del passat sintètic.
 
 ## *Joan* (anar)
 

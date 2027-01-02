@@ -127,7 +127,7 @@ Az egyenlőség egy másik formája, ezúttal **mód** vagy **módszer** szerint
 | Magyar | Baszk |
 |---|---|
 | Ahogy te | *Zu **bezala*** / *Zure **moduan*** |
-| Úgy csinálom, ahogy te | *Zuk egin duzun **moduan** egiten dut* |
+| Úgy csinálom, ahogy te | *Zuk egiten duzun **moduan** egiten dut* |
 | Egy olyan ház, mint a tiéd | *Zurea **bezalako** etxea* |
 | Úgy beszél, mint az anyja | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Az egyenlőség egy másik formája, ezúttal **mód** vagy **módszer** szerint
 
 ## Felsőfok: *-en + a*
 
-A "leg…-bb" kifejezéséhez a melléknévhez vagy határozószóhoz **-en** + **-a** névelő kapcsolódik:
+A "leg…-bb" kifejezéséhez a melléknévhez **-en** + **-a** névelő kapcsolódik:
 
 | Melléknév | Felsőfok |
 |---|---|

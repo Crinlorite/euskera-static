@@ -117,7 +117,7 @@ La formule la plus universelle pour prendre congé est **Agur**, l'équivalent d
 - **Gero arte** — à plus tard
 - **Bihar arte** — à demain
 - **Hurrengora arte** — à la prochaine
-- **Ondo ibili** / **Ondo segi** — porte-toi bien (littéralement : « marche bien »)
+- **Ondo ibili** / **Ondo segi** — porte-toi bien (littéralement : « marche bien » / « continue bien »)
 
 ## « Merci » et « de rien »
 

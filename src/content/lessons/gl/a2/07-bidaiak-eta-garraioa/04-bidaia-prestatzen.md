@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Os conectores de orde que xa coñeces (*lehenengo, gero, azkenik*) + futuro = o plan perfecto. As outras mesturan tempos imposibles (atzo/bihar co tempo equivocado).
+  explanation: Os conectores de orde que xa coñeces (*lehenengo, gero*) + futuro = o plan perfecto. As outras mesturan tempos imposibles (atzo/bihar co tempo equivocado).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Meterei o bañador na maleta = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Onde iremos?'
   - eu: Txartelak erosiko ditugu
-    es: Mercar billetes
+    es: Mercaremos os billetes
   - eu: Hotela erreserbatuko dugu
-    es: Reservar aloxamento
+    es: Reservaremos o hotel
   - eu: Maleta prestatuko dut
-    es: Facer a maleta
+    es: Farei a maleta
   - eu: Ez ahaztu kargagailua!
     es: Non esquecer o cargador!
   - eu: Aurrekontua zenbatekoa da?

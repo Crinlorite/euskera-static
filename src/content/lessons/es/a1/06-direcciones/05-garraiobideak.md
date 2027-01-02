@@ -33,7 +33,7 @@ exercises:
   - id: ex-ga-fb2
     type: fill-in-blank
     prompt: 'Voy a Pamplona en tren = Iruñera ___ noa.'
-    answers: [trenez]
+    answers: [trenez, trenean]
     explanation: '"Tren" + ez = "trenez" (en tren): el medio de transporte lleva "-z", y "-ez" tras consonante. "Iruñera" es el destino (a Pamplona).'
   - id: ex-ga-mc2
     type: multiple-choice

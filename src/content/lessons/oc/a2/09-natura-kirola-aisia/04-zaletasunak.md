@@ -143,7 +143,7 @@ Tot eth NOR-NORI que ja sabes (*zait, zaio, zaigu…*) contunhe de manar; sonque
 | **-tzen dakit** | *Margotzen dakit* | ac sabi hèr (abilitat) |
 | **-tzen ari naiz** | *Margotzen ari naiz* | ac sò en tot hèr (ara) |
 
-> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Non sabi téisher, mès m'agradarie apréner. (Aqueth *gustatuko litzaidake* elegant eth dominaràs en B1 — te'l deisham ací coma aperitiu.)
+> *Puntua egiten **ez dakit**, baina ikastea **gustatuko litzaidake**.* — Non sabi téisher, mès m'agradarie apréner. (Aqueth *gustatuko litzaidake* elegant lo dominaràs en B1 — te'l deisham ací coma aperitiu.)
 
 ## Dialòg
 

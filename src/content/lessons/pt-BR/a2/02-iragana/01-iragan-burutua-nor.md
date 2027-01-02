@@ -20,7 +20,7 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* é o passado de *izan* para "eu": "eu era / eu estava".'
+  explanation: '*Nintzen* é o passado de *izan* para "eu": "eu era / eu fui".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" significa…'
@@ -150,7 +150,7 @@ Para que a frase soe como um passado concluído, o basco usa marcadores temporai
 
 ## Padrões típicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ontem estive em casa a manhã toda.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ontem estive em casa a manhã toda.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — No ano passado, Garazi estava na França.
 >

@@ -141,7 +141,7 @@ When someone offers you something:
 
 In Basque, the typical "hey / excuse me" to get attention is **Aizu!** (informal and very common) or **Mesedez!** (a bit more formal):
 
-> *Aizu, ebakia mesedez!* — Hey, a cortado please!
+> *Aizu, ebakia, mesedez!* — Hey, a cortado please!
 
 ## Commenting and thanking
 

@@ -133,4 +133,4 @@ Empieza la unidá viaxera. Primer parada: **los medios de tresporte** y los verb
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nota:** n'Euskal Herria'l tren de cercaníes de tola vida ye'l *topoa* (el "topu", ente Donostia y Hendaia, porque va soterráu) y *Euskotren* conecta la costa. Si oyes *«topoa hartuko dugu»*, yá sabes: el trenín verde.
+> **Nota:** n'Euskal Herria'l tren de cercaníes de tola vida ye'l *topoa* (el "topu", ente Donostia y Hendaia, porque pasa per munchos túneles) y *Euskotren* conecta la costa. Si oyes *«topoa hartuko dugu»*, yá sabes: el trenín verde.

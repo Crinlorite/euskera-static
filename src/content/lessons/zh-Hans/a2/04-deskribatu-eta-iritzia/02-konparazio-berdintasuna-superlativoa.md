@@ -127,7 +127,7 @@ exercises:
 | 中文 | 巴斯克语 |
 |---|---|
 | 像你一样 | *Zu **bezala*** / *Zure **moduan*** |
-| 我像你一样做 | *Zuk egin duzun **moduan** egiten dut* |
+| 我像你一样做 | *Zuk egiten duzun **moduan** egiten dut* |
 | 一栋像你家那样的房子 | *Zurea **bezalako** etxea* |
 | 她说话像她妈妈 | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ exercises:
 
 ## 最高级：*-en + a*
 
-要表示“最……”，在形容词或副词后加上 **-en** + 定冠词 **-a**：
+要表示“最……”，在形容词后加上 **-en** + 定冠词 **-a**：
 
 | 形容词 | 最高级 |
 |---|---|

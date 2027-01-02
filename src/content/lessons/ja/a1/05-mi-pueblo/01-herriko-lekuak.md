@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '*Okindegia* はパン屋です。*Oki(n)* は *ogi* (パン) に関連しており、つまり「パンの場所」という意味です。'
+  explanation: '*Okindegia* はパン屋です。*Oki(n)* は *ogi* (パン) に関連しており、つまり「パン職人の場所」という意味です。'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '*Osasun-etxea* は…'

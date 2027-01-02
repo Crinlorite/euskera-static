@@ -175,7 +175,7 @@ exercises:
 - *EZ ERRE* — 禁止吸烟
 - *EZ UKITU* — 请勿触摸
 - *KONTUZ: ZAKURRA. EZ SARTU* — 注意：内有恶犬。请勿入内。
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — 请勿在路中央行走。
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — 请勿在路中央行走。
 - *MESEDEZ, EZ EGIN ZARATARIK* — 请勿大声喧哗。
 
 > **文化小贴士**：在许多巴斯克城镇，公共标牌是**双语**的，或者只有巴斯克语。认出最常见的禁令（*ez sartu, ez ukitu, ez erre, ez aparkatu*）能帮助你自如行动。这是一个很好的练习：当你在一个巴斯克语地区散步时，试着在看西班牙语之前先读懂所有的巴斯克语标牌。

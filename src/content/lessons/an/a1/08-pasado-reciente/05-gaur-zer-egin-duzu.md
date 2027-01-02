@@ -80,7 +80,7 @@ exercises:
   - eu: "Normalean kafea hartzen dut"
     es: "Normalment prengo café"
   - eu: "Gaur tea hartu dut"
-    es: "Hue he preso te"
+    es: "Hue he preso té"
   - eu: "Etxetik atera naiz"
     es: "He saliu de casa"
   - eu: "Tostadak jan ditut"
@@ -128,7 +128,7 @@ Traducción aproximada:
 Sigue a mesma plantilla pero con a tuya información reyal. Revisa istas dos cosas mientres escribes:
 
 1. **¿O verbo ye transitivo u intransitivo?** Si tien obchecto → *dut/duzu/du…* (con subchecto -k). Si no → *naiz/zara/da…*. Uello: *gosaldu*, *bazkaldu*, *afaldu* y os de *egin* (*lan egin*, *hitz egin*) van con *dut* encara que no leven obchecto.
-2. **¿L'acción ye habitual u pasada recient?** Habitual = *-tzen/-ten + auxiliar*. Pasau recient = participio sin sufixo + auxiliar.
+2. **¿L'acción ye habitual u pasada recient?** Habitual = *-tzen/-ten + auxiliar*. Pasau recient = participio (sin *-tzen/-ten*) + auxiliar.
 
 ## Errors tipicos a privar
 

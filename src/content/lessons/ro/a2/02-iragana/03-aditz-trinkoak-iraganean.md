@@ -110,7 +110,7 @@ Pentru cele șase verbe sintetice cheie, așa arată trecutul la persoana I și 
 | *eduki* (a avea) | daukat | **neukan** | **zeukan** |
 | *jakin* (a ști) | dakit | **nekien** | **zekien** |
 
-> Ce au în comun: încep cu **n-** (eu) sau **z-** (persoana a III-a, tu sau voi) și se termină în **-n**, marca trecutului: aproape întotdeauna **-en** (*nentorren, nengoen, nekien*) și **-an** când rădăcina se termină în *-a* (*nindoan, neukan*). Acesta este modelul general al trecutului sintetic.
+> Ce au în comun: încep cu **n-** (eu), **g-** (noi) sau **z-** (persoana a III-a, tu sau voi) și se termină în **-n**, marca trecutului: aproape întotdeauna **-en** (*nentorren, nengoen, nekien*) și **-an** când rădăcina se termină în *-a* (*nindoan, neukan*). Acesta este modelul general al trecutului sintetic.
 
 ## *Joan* (a merge)
 

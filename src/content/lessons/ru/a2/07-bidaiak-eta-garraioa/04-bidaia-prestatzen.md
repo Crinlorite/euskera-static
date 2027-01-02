@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Слова-связки для обозначения порядка, которые вы уже знаете (*lehenengo, gero, azkenik*) + будущее время = идеальный план. В других вариантах смешаны несовместимые времена (*atzo/bihar* с неправильным временем).
+  explanation: Слова-связки для обозначения порядка, которые вы уже знаете (*lehenengo, gero*) + будущее время = идеальный план. В других вариантах смешаны несовместимые времена (*atzo/bihar* с неправильным временем).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Я положу купальник в чемодан = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Куда мы поедем?'
   - eu: Txartelak erosiko ditugu
-    es: Купить билеты
+    es: Мы купим билеты
   - eu: Hotela erreserbatuko dugu
-    es: Забронировать жильё
+    es: Мы забронируем отель
   - eu: Maleta prestatuko dut
-    es: Собрать чемодан
+    es: Я соберу чемодан
   - eu: Ez ahaztu kargagailua!
     es: Не забыть зарядное устройство!
   - eu: Aurrekontua zenbatekoa da?

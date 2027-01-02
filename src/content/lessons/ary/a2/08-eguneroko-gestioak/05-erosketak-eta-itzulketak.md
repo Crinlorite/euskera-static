@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "واش نقدر نقيس هاد السروال؟ = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = قاس (الحوايج). مع ahalera: **proba ditzaket** (الجمع: "praka" كتجي فالجمع فالباسكية، بحال "los pantalones" فالإسبانيولية).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

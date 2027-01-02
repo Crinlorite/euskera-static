@@ -17,7 +17,7 @@ exercises:
   options:
   - 'Plò'
   - 'Va a plòir'
-  - 'Ploguèc ager'
+  - 'Ploguec ager'
   - 'A deishat de plòir'
   answer: 0
   explanation: '*Ari du* damb fenomèns meteorologics = se passe ARA: euria ari du (plò), elurra ari du (nhèue).'
@@ -107,7 +107,7 @@ exercises:
     es: "Ei embromat"
 ---
 
-En un país a on pòt hèr solei, plòir e tornar a gésser eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terren perfècte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz tostemp en *geroaldia*.
+En un país a on pòt hèr solei, plòir e tornar a gésser eth solei ena madeisha maitiada, **parlar deth temps ei espòrt nacionau**. E a prèmi doble: eth vocabulari der *eguraldia* ei ETH terren perfècte entà practicar eth futur qu'acabes d'apréner, perque era prevision se ditz normaument en *geroaldia*.
 
 ## Eth vocabulari basic
 

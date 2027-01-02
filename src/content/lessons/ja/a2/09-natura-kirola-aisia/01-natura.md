@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — ここからは素晴らしい景色が見えます。谷、森、そして遠くには海。
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 秋には森が美しい色になります。
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 秋には森が美しい色になります：黄色、赤、茶色。
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — その木はとても古いです。樹齢100年以上です。（ユニット04の比較級）
 

@@ -118,4 +118,4 @@ Para decir **dónde está** algo, añade el sufijo **`-(e)an`** al lugar:
 >
 > — *Eskerrik asko!*
 
-> **Truco:** *non* = "dónde" en euskera. Cualquier respuesta a *non…?* lleva un sustantivo con sufijo `-(e)an` o un adverbio de lugar (*hemen*, *hor*, *han* — los verás en la siguiente lección).
+> **Truco:** *non* = "dónde" en euskera. Cualquier respuesta a *non…?* lleva un sustantivo con sufijo `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) o un adverbio de lugar (*hemen*, *hor*, *han* — los verás en la siguiente lección).

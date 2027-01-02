@@ -101,8 +101,8 @@ Bevor wir über Pläne und Termine sprechen, wiederholen wir die Wochentage und 
 | Baskisch | Deutsch | Hinweis |
 |---|---|---|
 | *astelehena* | Montag | aste + lehen = „erster Tag der Woche“ |
-| *asteartea* | Dienstag | aste + arte = „unter der Woche“ |
-| *asteazkena* | Mittwoch | aste + azken = „letzter Tag der Arbeitswoche“ (hist.) |
+| *asteartea* | Dienstag | aste + arte = „Mitte der Woche“ |
+| *asteazkena* | Mittwoch | aste + azken = „letzter Tag der Woche“ (hist.) |
 | *osteguna* | Donnerstag | egun = Tag |
 | *ostirala* | Freitag | teilt die Wurzel *ortzi/osti-* (Himmel) mit *osteguna* |
 | *larunbata* | Samstag | larun + bata |

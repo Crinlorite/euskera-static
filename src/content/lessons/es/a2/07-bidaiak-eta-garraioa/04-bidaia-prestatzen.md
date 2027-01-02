@@ -30,7 +30,7 @@ exercises:
     - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
     - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
     answer: 0
-    explanation: 'Los conectores de orden que ya conoces (*lehenengo, gero, azkenik*) + futuro = el plan perfecto. Las otras mezclan tiempos imposibles (atzo/bihar con el tiempo equivocado).'
+    explanation: 'Los conectores de orden que ya conoces (*lehenengo, gero*) + futuro = el plan perfecto. Las otras mezclan tiempos imposibles (atzo/bihar con el tiempo equivocado).'
   - id: ex-a2-bi4-fb1
     type: fill-in-blank
     prompt: 'Meteré el bañador en la maleta = bainujantzia maletan ___ dut.'
@@ -62,9 +62,9 @@ exercises:
     type: match-pairs
     pairs:
       - { eu: 'Nora joango gara?', es: '¿A dónde iremos?' }
-      - { eu: 'Txartelak erosiko ditugu', es: 'Comprar billetes' }
-      - { eu: 'Hotela erreserbatuko dugu', es: 'Reservar alojamiento' }
-      - { eu: 'Maleta prestatuko dut', es: 'Hacer la maleta' }
+      - { eu: 'Txartelak erosiko ditugu', es: 'Compraremos los billetes' }
+      - { eu: 'Hotela erreserbatuko dugu', es: 'Reservaremos el hotel' }
+      - { eu: 'Maleta prestatuko dut', es: 'Prepararé la maleta' }
       - { eu: 'Ez ahaztu kargagailua!', es: '¡No olvidar el cargador!' }
       - { eu: 'Aurrekontua zenbatekoa da?', es: '¿De cuánto es el presupuesto?' }
 ---
@@ -108,7 +108,7 @@ Un viaje se disfruta dos veces: al vivirlo y **al planearlo**. Esta lección es 
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — No olvidaré nada… ¡espero!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — ¿Cogerás el cargador? El año pasado lo olvidaste. (Zas: pasado + futuro en la misma frase, nivel A2 desbloqueado.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — ¿Cogerás el cargador? El año pasado lo olvidaste. (Zas: futuro y pasado seguidos, nivel A2 desbloqueado.)
 
 ## Diálogo: el plan del puente
 

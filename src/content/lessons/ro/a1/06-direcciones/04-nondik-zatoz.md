@@ -156,7 +156,7 @@ Este foarte frecvent să le combini pe ambele într-o singură propoziție: **�
 
 Întrebarea generală este **Nondik nora?**: „de unde încotro?”.
 
-> **Mini-truc:** cele trei întrebări de bază despre loc sunt: ***Non?*** (a sta), ***Nora?*** (a merge), ***Nondik?*** (a veni). Iar cele trei sufixe corespunzătoare sunt: **-an / -ra / -tik**. Aproape tot ce vei spune despre locuri încape în acest trio.
+> **Mini-truc:** cele trei întrebări de bază despre loc sunt: ***Non?*** (a sta), ***Nora?*** (a merge), ***Nondik?*** (a veni). Iar cele trei sufixe corespunzătoare sunt: **-(e)n / -ra / -tik**. Aproape tot ce vei spune despre locuri încape în acest trio.
 
 ## Tabel rezumat NON / NORA / NONDIK
 
@@ -190,4 +190,4 @@ Cele trei distanțe au și ele forma lor NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — Și eu merg la supermarket! Hai să mergem împreună.
 
-> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` (la numele de loc terminate în -n sau -l se admite și `-dik`: *Madrildik*). Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, le stăpânești.
+> **Greșeli tipice de evitat:** a confunda *Bilbon* (în Bilbao) cu *Bilbora* (la Bilbao) sau *Bilbotik* (din Bilbao). Și, în cadrul lui NONDIK, nu uita că după vocală vine `-tik`, iar după consoană se intercalează un `-e-` (la numele de loc se admite și forma fără `-e-`: `-tik`, sau `-dik` după -n ori -l: *Gasteiztik*, *Madrildik*). Exersează înlănțuind cele trei sufixe cu același cuvânt: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Când îți iese automat, le stăpânești.

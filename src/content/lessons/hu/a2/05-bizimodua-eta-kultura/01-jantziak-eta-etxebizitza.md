@@ -210,4 +210,4 @@ Az A1-ben a **ruházat** és a **lakás** alapszókincsét láttad. Az A2 szinte
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kulturális megjegyzés:** sok baszk faluban még mindig erős a helyi kiskereskedelem. A *dendari* (eladó) és a *bezeroa* (vásárló) általában közvetlen viszonyban van: a kérdések egyenesek, kevesebb a formalitás, és a kis boltokban alkudni is lehet. Tanuld meg azt is mondani, hogy *eskerrik asko* és *agur*, amikor kilépsz — mindig.
+> **Kulturális megjegyzés:** sok baszk faluban még mindig erős a helyi kiskereskedelem. A *dendari* (eladó) és a *bezeroa* (vásárló) általában közvetlen viszonyban van: a kérdések egyenesek, és kevesebb a formalitás. Tanuld meg azt is mondani, hogy *eskerrik asko* és *agur*, amikor kilépsz — mindig.

@@ -121,7 +121,7 @@ Quando arriverà il tuo turno ti diranno:
 
 ## Chiedere quello che vuoi
 
-Tre modi comuni, dal più colloquiale al più cortese:
+Tre modi comuni:
 
 | Basco | Italiano | Tono |
 |---|---|---|

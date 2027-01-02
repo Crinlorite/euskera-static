@@ -108,7 +108,7 @@ exercises:
     es: "mit Brille"
 ---
 
-Um Haare und Augen auf Baskisch zu beschreiben, verwendet man **ukan** („haben“), wie im Deutschen *ich habe schwarzes Haar*, *ich habe blaue Augen*, und nicht **izan** („sein“).
+Um Haare und Augen auf Baskisch zu beschreiben, verwendet man meist **ukan** („haben“), wie im Deutschen *ich habe schwarzes Haar*, *ich habe blaue Augen*. Mit **izan** („sein“) geht es, wenn das Haar oder die Augen das Subjekt sind: *Nire ilea beltza da* („Mein Haar ist schwarz“).
 
 ## Haare: ile
 

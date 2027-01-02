@@ -189,7 +189,7 @@ exercises:
 
 Отвъд строгото A2 е добре да разпознаваш:
 
-- *Hain* + прилагателно + *non/ezen* — толкова…, че: *Hain pozik zegoen, non kantatzen hasi zen* (беше толкова доволен, че запя).
+- *Hain* + прилагателно или наречие + *non/ezen* — толкова…, че: *Hain pozik zegoen, non kantatzen hasi zen* (беше толкова доволен, че запя).
 - *Hainbeste* — толкова много (подчертано количество): *Hainbeste lan dago!*
 
 ## Минитекст

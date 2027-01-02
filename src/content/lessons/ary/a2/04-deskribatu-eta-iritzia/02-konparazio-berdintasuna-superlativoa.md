@@ -127,7 +127,7 @@ exercises:
 | الدارجة | الباسكية |
 |---|---|
 | بحالك | *Zu **bezala*** / *Zure **moduan*** |
-| كندير بحال ما درتي | *Zuk egin duzun **moduan** egiten dut* |
+| كندير بحال ما درتي | *Zuk egiten duzun **moduan** egiten dut* |
 | دار بحال ديالك | *Zurea **bezalako** etxea* |
 | كيهضر بحال مّو | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ exercises:
 
 ## التفضيل الأعلى: *-en + a*
 
-باش تقول "الأ..." كتزيد **-en** للصفة ولا الظرف + أداة التعريف **-a**:
+باش تقول "الأ..." كتزيد **-en** للصفة + أداة التعريف **-a**:
 
 | الصفة | التفضيل |
 |---|---|

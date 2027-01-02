@@ -175,7 +175,7 @@ Kàddu yu bare yu nga gis ci bar, parkk, bus:
 - *EZ ERRE* — Bul tux
 - *EZ UKITU* — Bul laal
 - *KONTUZ: ZAKURRA. EZ SARTU* — Moytul: xaj. Bul dugg.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Bul dox ci digg mbedd mi.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Bul dox ci digg mbedd mi.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Ngir Yàlla, buleen am coow.
 
 > **Kàddu ci aada:** ci dëkk yu Bask yu bare, pankart yu mbooloo **ñaari làkk** lañu walla euskera rekk. Xam tere yu gën a bare (*ez sartu, ez ukitu, ez erre, ez aparkatu*) di la dimbali nga dox sa bopp. Egzersis bu baax la: boo doxantee ci dëkk bu euskaldun, jéemal jàng bépp pankart balaa nga seet espàñool.

@@ -129,7 +129,7 @@ Nova unitat: **aire lliure**. Comencem per l'escenari —muntanya, bosc, riu i m
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Des d'aquí hi ha una vista impressionant: la vall, el bosc i a la llunyania el mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — A la tardor el bosc té uns colors preciosos.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — A la tardor el bosc té uns colors preciosos: groc, vermell, marró.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Aquest arbre és molt vell: té més de cent anys. (Comparatius de la unitat 04.)
 

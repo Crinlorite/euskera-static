@@ -21,7 +21,7 @@ exercises:
   - Vendré ta casa
   - Soi en casa
   answer: 1
-  explanation: '"Joan" + "naiz" sin -tzen marca pasau recient: "he iu". O destín leva -ra: *etxera* (ta casa).'
+  explanation: '"Joan" + "naiz" sin -ten marca pasau recient: "he iu". O destín leva -ra: *etxera* (ta casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: ¿Por qué "joan" emplega l'auxiliar naiz y no dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Porque ye un verbo irregular'
   - 'Porque ye un verbo d''a primera conchugación'
   answer: 1
-  explanation: Os verbos sin obchecto (ir, venir, dispertar-se...) levan izan (naiz/zara/da). Os que tienen obchecto levan ukan (dut/duzu/du).
+  explanation: Cuasi toz os verbos sin obchecto (ir, venir, dispertar-se...) levan izan (naiz/zara/da). Os que tienen obchecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Quiers decir "Maialen ha veniu tardi". ¿Cómo lo dices?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Han iu' }
 ---
 
-Os **verbos intransitivos** son os que **no levan obchecto**: denguno *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos emplegan l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
+Os **verbos intransitivos** son os que **no levan obchecto**: denguno *va bella cosa* — uno simplement *se dispierta*, *va*, *vien*. En basco, istos verbos gosan emplegar l'auxiliar **izan** (naiz, zara, da…). En o pasau recient a formula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

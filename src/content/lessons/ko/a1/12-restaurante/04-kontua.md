@@ -34,7 +34,7 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"카드로 계산할 수 있나요?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
+  answers: [ordain, paga, ordain al, paga al]
   explanation: "*Ordaindu* — 지불하다. *Ordain dezaket?* — '지불할 수 있나요?'."
 - id: ex-kont-fb2
   type: fill-in-blank

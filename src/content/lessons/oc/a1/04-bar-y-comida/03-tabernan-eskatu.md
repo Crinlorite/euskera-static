@@ -141,7 +141,7 @@ Quan bèth un t'ofrís quauquarren:
 
 En basc, eth "escota / escotatz" tipic tà cridar era atencion ei **Aizu!** (informau e fòrça emplegat) o **Mesedez!** (un shinhau mès formau):
 
-> *Aizu, ebakia mesedez!* — Escota, un talhat, se vos platz!
+> *Aizu, ebakia, mesedez!* — Escota, un talhat, se vos platz!
 
 ## Comentar e arregraïr
 

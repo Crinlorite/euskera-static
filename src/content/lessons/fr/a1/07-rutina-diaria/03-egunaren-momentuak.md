@@ -179,4 +179,4 @@ Ceux-ci te serviront tous les jours :
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Ce soir, je dînerai à dix heures.
 
-> **Note culturelle :** Le Pays Basque (*Euskal Herria*) est célèbre pour son *iluntze* — ce moment du crépuscule où les *kuadrillas* (groupes d'amis) sortent faire le *poteo* (tournée des bars). Ce n'est ni l'après-midi ni la nuit : c'est un moment de la journée avec sa propre identité.
+> **Note culturelle :** Le Pays Basque (*Euskal Herria*) est célèbre pour son *iluntze* — ce moment du crépuscule où les *kuadrillak* (groupes d'amis) sortent faire le *poteo* (tournée des bars). Ce n'est ni l'après-midi ni la nuit : c'est un moment de la journée avec sa propre identité.

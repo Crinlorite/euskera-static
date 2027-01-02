@@ -31,7 +31,7 @@ exercises:
   - 'Bu njëkk pase bu jege la, bu ñaareel lu doon la'
   - 'Ñaar yi benn maanaa lañu te mën nañu leen weccoo'
   answer: 1
-  explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñàkk -tzen mooy pase bu jege. Ak -tzen, lu doon la.'
+  explanation: 'Lii mooy mbóot bi: partisip + jëf ju taxaw ñàkk -tzen/-ten mooy pase bu jege. Ak -tzen/-ten, lu doon la.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Lekk naa (tey) = jan ___ (jëf ju taxaw bu "man + obje").'

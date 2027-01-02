@@ -153,7 +153,7 @@ El mateix amb l'auxiliar transitiu (*ukan*) quan hi ha objecte:
 
 ## La negació
 
-Per negar, afegeix *ez* davant de l'auxiliar (que passa a la primera posició):
+Per negar, afegeix *ez* davant de l'auxiliar (que passa davant del verb principal):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Demà no aniré a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — No veuré la pel·lícula.

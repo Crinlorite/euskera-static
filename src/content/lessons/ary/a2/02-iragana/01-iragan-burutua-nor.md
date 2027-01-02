@@ -150,7 +150,7 @@ exercises:
 
 ## أمثلة معروفة
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — البارح كنت فالدار الصباح كامل.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — البارح كنت فالدار الصباح كامل.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — العام اللي فات Garazi كانت ففرنسا.
 >

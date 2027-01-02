@@ -111,7 +111,7 @@ exercises:
 
 | Окончание глагола | Суффикс привычного аспекта | Пример |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (после *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` после *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` в остальных случаях | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

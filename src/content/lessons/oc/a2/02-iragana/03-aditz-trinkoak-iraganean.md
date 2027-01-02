@@ -110,7 +110,7 @@ Entàs sies vèrbs sintetics clau, atau demore eth passat en 1a e 3au persona:
 | *eduki* (auer) | daukat | **neukan** | **zeukan** |
 | *jakin* (saber) | dakit | **nekien** | **zekien** |
 
-> Çò qu'an en comun: comencen per **n-** (jo) o **z-** (3au persona, tu o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïtz acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
+> Çò qu'an en comun: comencen per **n-** (jo), **g-** (nosati) o **z-** (3au persona, tu o vosati) e acaben en **-n**, era marca de passat: quasi tostemp **-en** (*nentorren, nengoen, nekien*) e **-an** quan era arraïtz acabe en *-a* (*nindoan, neukan*). Ei eth patron generau deth passat sintetic.
 
 ## *Joan* (anar)
 
@@ -155,7 +155,7 @@ Ei era qüestion clau. Aproximadament:
 
 | Forma | Tipe de passat | Exemple |
 |---|---|---|
-| **Joan nintzen** (analitica + participi) | Hèt puntuau, barrat, complèt | *Atzo Bilbora **joan nintzen** zortzietan.* (= ager anè tà Bilbao) |
+| **Joan nintzen** (analitica + participi) | Hèt puntuau, barrat, complèt | *Atzo Bilbora **joan nintzen** zortzietan.* (= ager anè tà Bilbao as ueit) |
 | **Nindoan** (sintetica) | Accion en cors, abitud, descripcion deth passat | *Bilborantz **nindoan**, ezagun bat ikusi nuenean.* (= anaua cap a Bilbao quan vedí un coneishut) |
 
 > **Règla rapida:** era forma sintetica (*nindoan, nentorren, nenbilen*) descriu era **scèna** deth passat. Era forma damb participi (*joan nintzen, etorri nintzen*) conde eth **hèt** deth passat. Era diferéncia ei fòrça semblanta a *anaua / anè* en aranés.

@@ -124,7 +124,7 @@ Pa dicir "tengo fame" / "tengo sede" n'eusquera, lo más cenciello ye usar el ve
 - **Maialen gose da.** — Maialen tien fame.
 - **Gu egarri gara.** — Nós tenemos sede.
 
-> Esta construcción pue sorprendete. N'eusquera, les sensaciones físiques como la fame, la sede, el suañu esprésense de cutiu con *gose / egarri* + *izan*, como si foren un estáu de ser. Vaslo ver tamién con *logura naiz* (tengo suañu). Güeyu: "tengo fríu" nun sigue esti patrón — dizse *hotzak nago*, con *egon*.
+> Esta construcción pue sorprendete. N'eusquera, les sensaciones físiques como la fame y la sede esprésense de cutiu con *gose / egarri* + *izan*, como si foren un estáu de ser. Vaslo ver tamién con *logura naiz* (tengo suañu). Güeyu: "tengo fríu" nun sigue esti patrón — dizse *hotzak nago*, con *egon*.
 
 ## Frases típiques
 

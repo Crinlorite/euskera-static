@@ -111,13 +111,13 @@ In A1 wurden die Klassiker behandelt (*medikua, ikaslea, irakaslea, sukaldaria*)
 
 ## Das Suffix -**dun** („der/die hat/trägt“)
 
-Erinnere dich an dieses Suffix aus A1 – es ist bei Berufen produktiv:
+Erinnere dich an dieses Suffix aus A1:
 
 | Deutsch | Baskisch |
 |---|---|
 | Baskischsprecher/in | *euskalduna* |
 | Champion (der/die die *txapela* hat) | *txapelduna* |
-| LKW-Fahrer/in | *kamioiduna* |
+| Mit Bart | *bizarduna* |
 
 ## Über die Arbeit sprechen
 

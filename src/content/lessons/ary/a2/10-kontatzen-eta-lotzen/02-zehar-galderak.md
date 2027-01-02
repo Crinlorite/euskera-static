@@ -138,7 +138,7 @@ exercises:
 |---|---|
 | ما عرفتش واش… | *Ez dakit … -(e)n* |
 | واش عارف واش…؟ | *Badakizu … -(e)n?* |
-| سوّلو واش… | *Galdetu (iezaiozu) ea … -(e)n* |
+| سوّلو واش… | *Galde iezaiozu ea … -(e)n* |
 | ما عاقلش واش… | *Ez naiz gogoratzen … -(e)n* |
 | ما متأكدش واش… | *Ez nago ziur … -(e)n* |
 

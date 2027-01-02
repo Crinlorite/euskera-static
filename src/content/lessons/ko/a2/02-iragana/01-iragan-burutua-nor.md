@@ -150,7 +150,7 @@ A1 레벨에서 **최근 과거**(*joan naiz*, *jan dut*)를 이미 배웠습니
 
 ## 일반적인 패턴
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — 어제 나는 아침 내내 집에 있었다.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — 어제 나는 아침 내내 집에 있었다.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — 작년에 Garazi는 프랑스에 있었다.
 >

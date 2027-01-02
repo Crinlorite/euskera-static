@@ -92,7 +92,7 @@ exercises:
     es: "el periódicu de güei"
 ---
 
-Esta lleición integradora repasa **cuatro declinaciones nueves** qu'A2 amiesta al repertoriu d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son les qu'apaecen en cualquier esame A2 y completen la "rosa" del eusquera.
+Esta lleición integradora repasa **cinco declinaciones nueves** qu'A2 amiesta al repertoriu d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son les qu'apaecen en cualquier esame A2 y completen la "rosa" del eusquera.
 
 ## NORENTZAT — pa quién (destinativu)
 

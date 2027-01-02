@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Întrebare indirectă la viitor: egongo da → egongo de**n**. Cu -la ar fi o afirmație („că este”), nu un dubiu.'
+  explanation: 'Întrebare indirectă la viitor: egongo da → egongo de**n**. Cu -la ar fi o afirmație („că va fi”), nu un dubiu.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: RECAPITULARE · Când eram mică, obișnuiam să merg la plajă = txikia ___, hondartzara joan ohi nintzen.

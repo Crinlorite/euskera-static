@@ -90,7 +90,7 @@ exercises:
     es: Вышел/вышла на пенсию в 2020 году
 ---
 
-Последний раздел уровня — время **подводить итоги**. Начнём с главной проверки вашего прошедшего времени: **рассказать о целой жизни**, своей или чьей-то ещё. Это классическое упражнение для экзамена уровня A2 и, к тому же, лучший способ узнать человека.
+Последний раздел уровня — время **подводить итоги**. Начнём с главной проверки вашего прошедшего времени: **рассказать о целой жизни**, своей или чьей-то ещё. Это классическое упражнение для экзамена уровня A2 и к тому же лучший способ узнать человека.
 
 ## Вехи жизни
 
@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Обратите внимание на полный набор: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK и NORI), *zeuden / zegoen* (описания)... **Всё прошедшее время уровня A2 в одном абзаце.**
+Обратите внимание на полный набор: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK и NORI), *zeuden* (описания)... **Всё прошедшее время уровня A2 в одном абзаце.**
 
 ## Ваша очередь: структура
 

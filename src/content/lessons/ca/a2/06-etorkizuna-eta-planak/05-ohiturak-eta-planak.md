@@ -115,7 +115,7 @@ exercises:
 
 Dues anotacions:
 
-1. **En afirmativa, la posició és fixa**: entre el participi i l'auxiliar. *Joan ohi naiz* ✓ — mai *ohi joan naiz*. En negativa va just darrere de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (no hi acostumo a anar).
+1. **En afirmativa, la posició és fixa**: entre el participi i l'auxiliar. *Joan ohi naiz* ✓ — mai *ohi joan naiz*. En negativa va just darrere de *ez* o al final: *ez ohi naiz joan* = *ez naiz joan ohi* (no hi acostumo a anar).
 2. Amb l'**auxiliar en passat** obtens "solia": *joan ohi nintzen* (solia anar). És cosí germà de l'imperfet que ja coneixes (*joaten nintzen*) — *ohi* subratlla el costum.
 
 > **I sense "ohi"?** El present habitual (*joaten naiz*) ja expressa hàbit. *Ohi* és un reforç elegant, molt de text escrit i d'examen. Fes-lo servir quan vulguis sonar refinat: *Igandeetan hondartzara joan ohi gara.*

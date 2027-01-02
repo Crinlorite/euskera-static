@@ -125,7 +125,7 @@ Frases útiles:
 
 Per teléfonu o presencial, hai un guión cuasi fixu:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — ¿Ye'l restorán "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — ¡Bonos díes! ¿Ye'l restorán "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sí. ¿Qué quier?
 >
@@ -146,8 +146,8 @@ Per teléfonu o presencial, hai un guión cuasi fixu:
 ## Frases que vas sentir
 
 - **Itxaron pixka bat, mesedez.** — Espere un poco, por favor.
-- **Jarraitu mesedez.** — Sigan, por favor (señalando la mesa).
+- **Jarraitu, mesedez.** — Sigan, por favor (señalando la mesa).
 - **Hemen daukazue.** — Equí lo tienen.
 - **Karta nahi duzue?** — ¿Quieren la carta?
 
-> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde la comida la prepara y la llimpia'l mesmu grupu de socios. Nun funcionen como restoranes públicos, pero convién saber qu'esisten porque vas sentir la pallabra bien de veces.
+> **Nota cultural:** los **elkarteak** o sociedaes gastronómiques son espacios típicos d'Euskal Herria onde'l mesmu grupu de socios prepara la comida y llimpia la cocina. Nun funcionen como restoranes públicos, pero convién saber qu'esisten porque vas sentir la pallabra bien de veces.

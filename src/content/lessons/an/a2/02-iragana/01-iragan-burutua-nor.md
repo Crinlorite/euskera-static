@@ -119,7 +119,7 @@ Ista primera lección se centra en os verbos NOR: **izan** y **egon** en pasau. 
 | zu | **zeunden** | estabas |
 | hura | **zegoen** | estaba |
 | gu | **geunden** | estábanos |
-| zuek | **zeundeten** | estabaz |
+| zuek | **zeundeten** | estábaz |
 | haiek | **zeuden** | estaban |
 
 > Cuenta: *nengoen* ye "estaba" (cómo u an estaba en ixe momento). Pa "estié" (feito zarrau) se fa servir o participio + auxiliar: **egon nintzen / egon zen**, etc. Compara: *Atzo etxean **nengoen**, eta telefonoak jo zuen* (ahiere estaba en casa y sonó o telefono) / *Atzo egun osoan etxean **egon nintzen*** (ahiere estié en casa tot o día).
@@ -150,7 +150,7 @@ Pa que a frase suene a pasau zarrau, o basco fa servir marcadors temporals:
 
 ## Patrons tipicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ahiere estié en casa tot o maitín.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ahiere estié en casa tot o maitín.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'anyo pasau Garazi yera en Francia.
 >

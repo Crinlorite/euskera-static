@@ -115,7 +115,7 @@ Letzte Lektion der Einheit – und der Abschluss eines riesigen Zyklus: Mit der 
 
 Zwei Anmerkungen:
 
-1. **In bejahten Sätzen ist die Position fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ – niemals *ohi joan naiz*. In verneinten Sätzen steht es direkt nach *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (ich gehe gewöhnlich nicht).
+1. **In bejahten Sätzen ist die Position fest**: zwischen Partizip und Hilfsverb. *Joan ohi naiz* ✓ – niemals *ohi joan naiz*. In verneinten Sätzen steht es direkt nach *ez* oder hinter dem Partizip: *ez ohi naiz joan* = *ez naiz joan ohi* (ich gehe gewöhnlich nicht).
 2. Mit dem **Hilfsverb in der Vergangenheit** erhältst du die Bedeutung von „früher etwas tun“: *joan ohi nintzen* (ich pflegte zu gehen). Es ist eng verwandt mit dem Imperfekt, das du bereits kennst (*joaten nintzen*) – *ohi* betont die Gewohnheit.
 
 > **Und ohne „ohi“?** Das Präsens für Gewohnheiten (*joaten naiz*) drückt bereits eine Gewohnheit aus. *Ohi* ist eine elegante Verstärkung, typisch für geschriebene Texte und Prüfungen. Verwende es, wenn du gewählt klingen möchtest: *Igandeetan hondartzara joan ohi gara.*

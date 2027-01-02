@@ -21,7 +21,7 @@ exercises:
   - Przyjdę do domu
   - Jestem w domu
   answer: 1
-  explanation: '"Joan" + "naiz" bez -tzen oznacza czas przeszły niedawny: „poszedłem/poszłam”. Cel ruchu przyjmuje końcówkę -ra: *etxera* (do domu).'
+  explanation: '"Joan" + "naiz" bez -ten oznacza czas przeszły niedawny: „poszedłem/poszłam”. Cel ruchu przyjmuje końcówkę -ra: *etxera* (do domu).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Dlaczego „joan” używa czasownika posiłkowego naiz, a nie dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Ponieważ jest to czasownik nieregularny'
   - 'Ponieważ jest to czasownik pierwszej koniugacji'
   answer: 1
-  explanation: Czasowniki bez dopełnienia bliższego (iść, przychodzić, budzić się...) łączą się z izan (naiz/zara/da). Te, które mają dopełnienie, łączą się z ukan (dut/duzu/du).
+  explanation: Czasowniki bez dopełnienia bliższego (iść, przychodzić, budzić się...) zwykle łączą się z izan (naiz/zara/da). Te, które mają dopełnienie, łączą się z ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Chcesz powiedzieć „Maialen przyszła późno”. Jak to powiesz?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Poszli/Poszły' }
 ---
 
-**Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:
+**Czasowniki nieprzechodnie** to te, które **nie mają dopełnienia bliższego**: nikt nie *idzie czegoś* — po prostu *budzi się*, *idzie*, *przychodzi*. W języku baskijskim te czasowniki zwykle używają czasownika posiłkowego **izan** (naiz, zara, da…). W czasie przeszłym niedawnym wzór jest następujący:
 
 > **imiesłów + naiz/zara/da/gara/zarete/dira**
 

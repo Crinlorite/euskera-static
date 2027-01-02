@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ye a fornería. "Oki(n)" se relaciona con "ogi" (pan) — o puesto d''o pan.'
+  explanation: '"Okindegia" ye a fornería. "Oki(n)" se relaciona con "ogi" (pan) — o puesto d''o fornero.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" ye…'

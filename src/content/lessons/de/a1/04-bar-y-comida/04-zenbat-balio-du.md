@@ -20,7 +20,7 @@ exercises:
   - Wie viel wiegt es?
   - Wie viele gibt es?
   answer: 0
-  explanation: '*zenbat* = „wie viel/wie viele“; *balio du* = „kostet/wert sein“.'
+  explanation: '*zenbat* = „wie viel/wie viele“; *balio du* = „kostet / ist wert“.'
 - id: ex-zbd-mc2
   type: multiple-choice
   prompt: Wie sagt man „zwanzig“ auf Baskisch?
@@ -117,7 +117,7 @@ Um auf Baskisch nach Preisen zu fragen und zu verstehen, was man dir beim Bezahl
 | *Zenbat dira denera?* | Wie viel macht das zusammen? |
 | *Paga daiteke?* | Kann man zahlen? |
 
-> **Zenbat** bedeutet „wie viel / wie viele“ – das hast du schon bei *Zenbat urte dituzu?* („Wie alt bist du?“) gesehen. **Balio du** = „wert sein / kosten“.
+> **Zenbat** bedeutet „wie viel / wie viele“ – das hast du schon bei *Zenbat urte dituzu?* („Wie alt bist du?“) gesehen. **Balio du** = „ist wert / kostet“.
 
 ## Zahlen bis 20 (Wiederholung)
 
@@ -170,7 +170,7 @@ Hier kommt die Überraschung im Baskischen. Die Zehner werden **in 20er-Gruppen*
 
 ## Mehrere Artikel kaufen
 
-Wenn du mehr als einen Artikel bestellst, denk daran, **ditut** oder **ditugu** statt *dut*/*dugu* zu verwenden:
+Wenn du mehr als einen Artikel bestellst, verwendest du normalerweise **ditut** oder **ditugu** (mit einer Zahl ist auch *dut*/*dugu* richtig):
 
 - *Bi kafe hartuko ditut.* – Ich nehme zwei Kaffee.
 - *Hiru ogitarteko hartuko ditugu.* – Wir nehmen drei belegte Brote.

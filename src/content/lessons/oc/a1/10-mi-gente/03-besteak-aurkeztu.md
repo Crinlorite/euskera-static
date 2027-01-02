@@ -143,4 +143,4 @@ Parièr que ja sabes damb *izan*, era negacion va deuant deth vèrb:
 - *Hau **ez da** Egoitz.* — Aguest non ei Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — Eth/era non ei mètge, ei professor.
 
-> **Truc:** entà non embolhar-te damb er orde, bremba qu'ena negacion **ez va tostemp just deuant deth vèrb conjugat**: *ez da*, *ez naiz*, *ez gara*.
+> **Truc:** entà non embolhar-te damb er orde, bremba qu'ena negacion **ez va normaument just deuant deth vèrb conjugat**: *ez da*, *ez naiz*, *ez gara*.

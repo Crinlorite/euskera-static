@@ -124,7 +124,7 @@ Az "éhes vagyok" / "szomjas vagyok" kifejezésére a baszkban a legegyszerűbb 
 - **Maialen gose da.** — Maialen éhes.
 - **Gu egarri gara.** — Szomjasak vagyunk.
 
-> A baszkban az olyan testi érzeteket, mint az éhség, a szomjúság vagy az álmosság, gyakran *gose / egarri* + *izan* szerkezettel fejezik ki, mintha egy létállapotról lenne szó. Ugyanezt látod majd a *logura naiz* (álmos vagyok) kifejezésben. Vigyázat: a "fázom" nem követi ezt a mintát — úgy mondják, *hotzak nago*, az *egon* igével.
+> A baszkban az éhséget és a szomjúságot gyakran *gose / egarri* + *izan* szerkezettel fejezik ki, mintha egy létállapotról lenne szó. Ugyanezt látod majd a *logura naiz* (álmos vagyok) kifejezésben. Vigyázat: a "fázom" nem követi ezt a mintát — úgy mondják, *hotzak nago*, az *egon* igével.
 
 ## Tipikus mondatok
 

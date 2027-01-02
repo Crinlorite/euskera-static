@@ -207,7 +207,7 @@ Pa espresar la **causa** ("porque"), tienes dos víes:
 2. **El sufixu -ela pégase al verbu conxugáu**, non al participiu: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (creo que ta bien) y *ez dut uste ondo dagoenik* (nun creo que tea bien) usen sufixos distintos pero non un «suxuntivu» formal.
 
-> **Nota pedagóxica:** la fórmula *Nire ustez + frase + -lako + frase* ye probablemente la ferramienta d'A2 más rentable pa opinar y argumentar. Exemplu modelu:
+> **Nota pedagóxica:** la fórmula *Nire ustez + frase + frase de causa acabada en -lako* ye probablemente la ferramienta d'A2 más rentable pa opinar y argumentar. Exemplu modelu:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Na mio opinión, deprender eusquera ye importante porque ye la llingua del nuesu pueblu".)

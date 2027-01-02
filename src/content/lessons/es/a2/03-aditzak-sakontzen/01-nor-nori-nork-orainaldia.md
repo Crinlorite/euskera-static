@@ -84,7 +84,7 @@ Tabla con NOR singular ("lo"). Filas = a quién (NORI), columnas = quién hace (
 
 > **No memorices toda la tabla** de golpe. Para A2 céntrate primero en cuatro casillas: **dizut, diot, dit, dio**. Con esas cuatro y sus derivadas (digu, dizu, didate, diote) hablas el 80% del tiempo.
 
-## Patrón mnemónico: las tres letras
+## Patrón mnemónico: las cuatro marcas
 
 Lee las formas siguiendo este orden interno:
 

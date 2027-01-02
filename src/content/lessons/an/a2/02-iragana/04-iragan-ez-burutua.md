@@ -113,7 +113,7 @@ Compara present vs imperfecto:
 | zu | *joaten* **zinen** | tu dibas |
 | hura | *joaten* **zen** | diba |
 | gu | *joaten* **ginen** | díbanos |
-| zuek | *joaten* **zineten** | dibaz |
+| zuek | *joaten* **zineten** | díbaz |
 | haiek | *joaten* **ziren** | diban |
 
 > *Garai hartan Donostian **bizi nintzen**.* — En ixos tiempos viviba en Donostia.
@@ -128,7 +128,7 @@ Compara present vs imperfecto:
 | zuk | *egiten* **zenuen** | tu lo febas |
 | hark | *egiten* **zuen** | él/ella lo feba |
 | guk | *egiten* **genuen** | lo fébanos |
-| zuek | *egiten* **zenuten** | lo febaz |
+| zuek | *egiten* **zenuten** | lo fébaz |
 | haiek | *egiten* **zuten** | lo feban |
 
 > *Aitak afari berezia **prestatzen zuen** igandero.* — O pai preparaba una cena especial cada domingo.
@@ -192,4 +192,4 @@ Istos marcadors empentan a frase enta l'imperfecto/habito:
 2. **No traduzcas literalment "estaba sendo"**: en basco l'imperfecto cubre buena parte d'os usos d'o pasau descriptivo, sin necesidat d'adhibir *ari*.
 3. **L'auxiliar ye o mesmo** que con o participio (*nintzen, nuen*); lo solo que cambea ye a forma d'o verbo prencipal.
 
-> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" u "cómo yera?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué estabas fendo en ixe momento?" → *-tzen ari + izan pasau* (progresiboa).
+> **Resumen practico:** si a frase responde a "qué pasó?" → *participio + auxiliar* (burutua). Si responde a "qué febas habitualment?" → *-tzen + auxiliar pasau* (ez-burutua). Si responde a "qué estabas fendo en ixe momento?" → *-tzen ari + izan pasau* (progresiboa). "Cómo yera?" → *zen, zegoen…*.

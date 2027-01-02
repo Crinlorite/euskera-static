@@ -34,8 +34,8 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Puc pagar amb targeta?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — pagar. *Ordain dezaket?* — \"puc pagar?\"."
+  answers: [ordain, paga, ordain al, paga al]
+  explanation: "*Ordaindu* — pagar. Amb *dezaket* es fa servir l'arrel, sense *-du*: *Ordain dezaket?* — \"puc pagar?\"."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"No tinc canvi\" = Ez ___ kanbiorik."

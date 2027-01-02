@@ -111,7 +111,7 @@ Quan vòs descríuer com ei ua persona o ua causa de manèra **establa** (fisica
 
 ## Era estructura: subjècte + adjectiu + izan
 
-Er esquèma ei fòrça regular. Er adjectiu pòrte tostemp era `-a` der article:
+Er esquèma ei fòrça regular. Er adjectiu pòrte er article: `-a` en singular e `-ak` en plurau:
 
 - *Ni **altua** naiz.* — Jo sò naut/nauta.
 - *Zu **txikia** zara.* — Tu ès petit/petita.

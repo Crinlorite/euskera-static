@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — 从这里看，景色令人惊叹：山谷、森林，远处还有大海。
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 秋天，森林的颜色非常美丽。
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 秋天，森林的颜色非常美丽：黄色、红色、棕色。
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — 那棵树很老了：超过一百年了。（第04单元的比较级。）
 

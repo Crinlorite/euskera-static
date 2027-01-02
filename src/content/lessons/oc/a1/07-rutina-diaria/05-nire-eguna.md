@@ -156,4 +156,4 @@ Seguís aguest modèl damb era tua informacion reau. Ei era milhor manèra de fi
 - *Beti* — tostemp
 - *Inoiz ez* — jamès
 
-> **Nòta culturau:** en Euskal Herria fòrça gent dine (*bazkaldu*) entre es 14:00 e es 15:00 e sope (*afaldu*) pro tard, ar entorn des 21:00-22:00. *Hamaiketakoa* — er esmorzar des onze deth maitin, generaument un pintxo o entrepan — ei ua institucion. Se vas a ua kuadrila e as 11h quauquarrés ditz *hamaiketakoa egitera goaz*, ja sabes çò que tòque.
+> **Nòta culturau:** en Euskal Herria fòrça gent dine (*bazkaldu*) entre es 14:00 e es 15:00 e sope (*afaldu*) pro tard, ar entorn des 21:00-22:00. *Hamaiketakoa* — er esmorzar des onze deth maitin, generaument un pintxo o entrepan — ei ua institucion. Se vas a ua *kuadrilla* e as 11h quauquarrés ditz *hamaiketakoa egitera goaz*, ja sabes çò que tòque.

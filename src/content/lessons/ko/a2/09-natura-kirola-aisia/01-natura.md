@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — 여기서 보는 경치가 정말 멋져요. 계곡, 숲, 그리고 저 멀리 바다까지.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 가을에는 숲이 아름다운 색을 띠어요.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — 가을에는 숲이 아름다운 색을 띠어요: 노랑, 빨강, 갈색.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — 저 나무는 아주 오래됐어요. 백 년도 넘었죠. (04단원의 비교급을 참고하세요.)
 

@@ -141,7 +141,7 @@ Cuan belún t'ufre bella cosa:
 
 En basco o "oye / oiga" tipico pa clamar l'atención ye **Aizu!** (informal y muito usau) u **Mesedez!** (un poquet más formal):
 
-> *Aizu, ebakia mesedez!* — Oye, un tallau por favor!
+> *Aizu, ebakia, mesedez!* — Oye, un tallau por favor!
 
 ## Comentar y agradeixer
 

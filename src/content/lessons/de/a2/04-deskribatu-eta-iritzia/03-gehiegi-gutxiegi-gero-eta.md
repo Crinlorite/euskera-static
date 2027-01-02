@@ -114,7 +114,7 @@ Als eigenständige Adverbien:
 
 > *Gehiegi jan dut.* – Ich habe zu viel gegessen.
 >
-> *Gutxiegi lo egiten duzu.* – Du schläfst (zu) wenig.
+> *Gutxiegi lo egiten duzu.* – Du schläfst zu wenig.
 >
 > *Hori **gehiegi** da niretzat.* – Das ist zu viel für mich.
 

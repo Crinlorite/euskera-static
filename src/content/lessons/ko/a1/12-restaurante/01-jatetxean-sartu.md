@@ -125,7 +125,7 @@ exercises:
 
 전화로든 직접 방문해서든, 거의 정해진 대화 스크립트가 있습니다:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — "Kutixi" 식당인가요?
+> — *Egun on! "Kutixi" jatetxea al da?* — 안녕하세요! "Kutixi" 식당인가요?
 >
 > — *Bai, hala da. Zer nahi duzu?* — 네, 맞습니다. 무엇을 도와드릴까요?
 >
@@ -146,7 +146,7 @@ exercises:
 ## 들을 수 있는 표현들
 
 - **Itxaron pixka bat, mesedez.** — 잠시만 기다려 주세요.
-- **Jarraitu mesedez.** — 따라오세요 (테이블을 가리키며).
+- **Jarraitu, mesedez.** — 따라오세요 (테이블을 가리키며).
 - **Hemen daukazue.** — 여기 있습니다.
 - **Karta nahi duzue?** — 메뉴판 드릴까요?
 

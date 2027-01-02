@@ -150,7 +150,7 @@ exercises:
 
 ## Типични модели
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Вчера бях вкъщи цялата сутрин.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Вчера бях вкъщи цялата сутрин.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Миналата година Гараси беше във Франция.
 >

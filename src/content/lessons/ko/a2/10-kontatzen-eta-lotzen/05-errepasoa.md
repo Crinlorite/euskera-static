@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: '미래 시제의 간접 의문문: `egongo da` → `egongo de**n**`. ''-la''를 사용하면 의문이 아닌 확언(''열려 있다''는 것)이 됩니다.'
+  explanation: '미래 시제의 간접 의문문: `egongo da` → `egongo de**n**`. ''-la''를 사용하면 의문이 아닌 확언(''열려 있을 것이다''는 것)이 됩니다.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: 복습 · 어렸을 때, 해변에 가곤 했다 = txikia ___, hondartzara joan ohi nintzen.

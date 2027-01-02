@@ -31,7 +31,7 @@ exercises:
   explanation: '„Bizi“ (leben) + „laguna“ (Gefährte/Gefährtin) = „Wohngenosse/Wohngenossin“ → Nachbar/in (aus deinem Hauseingang oder Viertel).'
 - id: ex-10-01-mc2
   type: multiple-choice
-  prompt: '„Lankidea“ setzt sich zusammen aus…'
+  prompt: '„Lankidea“ setzt sich zusammen aus …'
   options:
   - lan (Arbeit) + kide (Kollege)
   - lan (Arbeit) + idea (Idee)

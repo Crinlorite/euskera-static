@@ -79,7 +79,7 @@ exercises:
     es: le journal d'aujourd'hui
 ---
 
-Cette leçon récapitulative passe en revue **quatre nouvelles déclinaisons** que le niveau A2 ajoute au répertoire du niveau A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ce sont celles que l'on retrouve dans tous les examens A2 et qui complètent la « rose » du basque.
+Cette leçon récapitulative passe en revue **cinq nouvelles déclinaisons** que le niveau A2 ajoute au répertoire du niveau A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Ce sont celles que l'on retrouve dans tous les examens A2 et qui complètent la « rose » du basque.
 
 ## NORENTZAT — pour qui (destinatif)
 
@@ -162,7 +162,7 @@ Pour demander la raison : **zergatik?** (pourquoi ?). Pour répondre avec un nom
 
 ## NONGO / NOIZKO — de quel lieu / moment
 
-Tu as déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (attribut) :
+Tu as déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** transforment un lieu ou un temps en **modificateur** (complément du nom) :
 
 | Français | Basque |
 |---|---|
@@ -193,7 +193,7 @@ Tu as déjà vu *NON* (-an : dans / à) au niveau A1. **NONGO** et **NOIZKO** tr
 | NORAINO | -raino | jusqu'où ? | *Bilboraino* |
 | NORANTZ | -rantz | vers où ? | *etxerantz* |
 | NORENGATIK | -a(ren)gatik / -engatik | à cause de qui/quoi ? | *euriagatik* |
-| NONGO | -ko | d'où (attribut) ? | *Donostiako* |
+| NONGO | -ko | d'où (complément du nom) ? | *Donostiako* |
 | NOIZKO | -ko / -go | de quand ? | *gaurko, atzoko, oraingo* |
 
 ## Mini-texte de synthèse
@@ -224,4 +224,4 @@ Maintenant, tu maîtrises tous les cas de base :
 
 > **Défi A2 :** écris une phrase avec chaque cas en utilisant le nom *herri* (village). Tu verras comment toute la mécanique du basque fonctionne sur un seul mot.
 
-> **Note pédagogique :** ces déclinaisons sont la « porte d'entrée vers le niveau B1 » : si tu les maîtrises, tu peux déjà construire des phrases riches en informations (destination, motif, attribut, direction). Au niveau B1, les usages abstraits sont approfondis et quelques autres sont ajoutés (instrumental avec valeur causale, partitif étendu).
+> **Note pédagogique :** ces déclinaisons sont la « porte d'entrée vers le niveau B1 » : si tu les maîtrises, tu peux déjà construire des phrases riches en informations (destination, motif, complément du nom, direction). Au niveau B1, les usages abstraits sont approfondis et quelques autres sont ajoutés (instrumental avec valeur causale, partitif étendu).

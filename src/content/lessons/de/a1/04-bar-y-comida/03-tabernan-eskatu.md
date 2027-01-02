@@ -141,7 +141,7 @@ Wenn dir jemand etwas anbietet:
 
 Auf Baskisch ist das typische „Hallo! / Entschuldigung!“, um Aufmerksamkeit zu erregen, **Aizu!** (informell und sehr gebräuchlich) oder **Mesedez!** (etwas formeller):
 
-> *Aizu, ebakia mesedez!* – Hallo, einen Cortado bitte!
+> *Aizu, ebakia, mesedez!* – Hallo, einen Cortado bitte!
 
 ## Kommentieren und danken
 

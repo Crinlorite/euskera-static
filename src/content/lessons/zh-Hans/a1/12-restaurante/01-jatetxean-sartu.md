@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: '"Mahai bat bi lagunentzat" = “一张两人桌”。*-entzat* 是“为 / 供”；前面有数字时，名词不带冠词（bi lagun + -entzat）。'
+  explanation: '"Mahai bat bi lagunentzat" = “一张两人桌”。*-entzat* 是“为 / 供”；前面有数字且不是特指时，名词不带冠词（bi lagun + -entzat）。'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" 的意思是……'
@@ -125,7 +125,7 @@ exercises:
 
 无论是电话预订还是现场预订，对话通常都遵循固定的模式：
 
-> — *Egun on! "Kutixi" jatetxea al da?* — 是“Kutixi”餐厅吗？
+> — *Egun on! "Kutixi" jatetxea al da?* — 早上好！是“Kutixi”餐厅吗？
 >
 > — *Bai, hala da. Zer nahi duzu?* — 是的。请问有什么可以帮您？
 >
@@ -146,7 +146,7 @@ exercises:
 ## 你会听到的话
 
 - **Itxaron pixka bat, mesedez.** — 请稍等。
-- **Jarraitu mesedez.** — 请跟我来（指向桌子）。
+- **Jarraitu, mesedez.** — 请跟我来（指向桌子）。
 - **Hemen daukazue.** — 给您。
 - **Karta nahi duzue?** — 需要菜单吗？
 

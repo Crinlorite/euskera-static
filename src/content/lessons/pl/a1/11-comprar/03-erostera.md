@@ -128,7 +128,7 @@ Gdy nadejdzie twoja kolej, usłyszysz:
 
 ## Prośba o produkty
 
-Trzy popularne sposoby, od najbardziej potocznego do najbardziej uprzejmego:
+Trzy popularne sposoby, zależnie od sytuacji:
 
 | Baskijski | Polski | Ton |
 |---|---|---|

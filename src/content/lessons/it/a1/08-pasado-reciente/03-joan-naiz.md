@@ -21,7 +21,7 @@ exercises:
   - Verrò a casa
   - Sono a casa
   answer: 1
-  explanation: '"Joan" + "naiz" senza -tzen indica il passato prossimo: "sono andato/a". La destinazione prende il suffisso -ra: *etxera* (a casa).'
+  explanation: '"Joan" + "naiz" senza -ten indica il passato prossimo: "sono andato/a". La destinazione prende il suffisso -ra: *etxera* (a casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Perché "joan" usa l'ausiliare naiz e non dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Perché è un verbo irregolare'
   - 'Perché è un verbo della prima coniugazione'
   answer: 1
-  explanation: I verbi senza complemento oggetto (andare, venire, svegliarsi...) usano izan (naiz/zara/da). Quelli che hanno un complemento oggetto usano ukan (dut/duzu/du).
+  explanation: I verbi senza complemento oggetto (andare, venire, svegliarsi...) di norma usano izan (naiz/zara/da). Quelli che hanno un complemento oggetto usano ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Vuoi dire "Maialen è venuta tardi". Come si dice?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Sono andati/e' }
 ---
 
-I **verbi intransitivi** sono quelli che **non hanno un complemento oggetto**: nessuno *va qualcosa* — semplicemente ci si *sveglia*, si *va*, si *viene*. In basco, questi verbi usano l'ausiliare **izan** (naiz, zara, da…). Nel passato prossimo la formula è:
+I **verbi intransitivi** sono quelli che **non hanno un complemento oggetto**: nessuno *va qualcosa* — semplicemente ci si *sveglia*, si *va*, si *viene*. In basco, questi verbi di norma usano l'ausiliare **izan** (naiz, zara, da…), anche se ci sono eccezioni come *gosaldu dut* (ho fatto colazione). Nel passato prossimo la formula è:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

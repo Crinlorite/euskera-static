@@ -210,4 +210,4 @@ Nel livello A1 hai visto il vocabolario di base di **abbigliamento** e **casa**.
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota culturale:** in molti paesi baschi il commercio di prossimità è ancora forte. *Dendari* e *bezeroa* (cliente) di solito hanno un rapporto stretto: le domande sono dirette, c'è meno formalismo e si può negoziare sui prezzi nei piccoli negozi. Impara anche a dire *eskerrik asko* e *agur* quando esci — sempre.
+> **Nota culturale:** in molti paesi baschi il commercio di prossimità è ancora forte. *Dendari* e *bezeroa* (cliente) di solito hanno un rapporto stretto: le domande sono dirette e c'è meno formalismo. Impara anche a dire *eskerrik asko* e *agur* quando esci — sempre.

@@ -111,13 +111,13 @@ Il livello A1 copriva le professioni classiche (*medikua, ikaslea, irakaslea, su
 
 ## Il suffisso -**dun** ("che ha/porta")
 
-Ricorda questo suffisso dal livello A1 — produttivo nei mestieri:
+Ricorda questo suffisso dal livello A1:
 
 | Italiano | Basco |
 |---|---|
 | Parlante di basco | *euskalduna* |
 | Campione (che ha la txapela) | *txapelduna* |
-| Camionista | *kamioiduna* |
+| Con la barba | *bizarduna* |
 
 ## Parlare del lavoro
 

@@ -94,7 +94,7 @@ Para decir "tengo hambre" / "tengo sed" en euskera, lo más sencillo es usar el 
 - **Maialen gose da.** — Maialen tiene hambre.
 - **Gu egarri gara.** — Nosotros tenemos sed.
 
-> Esta construcción te puede sorprender. En euskera, las sensaciones físicas como hambre, sed, sueño se expresan a menudo con *gose / egarri* + *izan*, como si fueran un estado de ser. Lo verás también con *logura naiz* (tengo sueño). Ojo: "tengo frío" no sigue este patrón — se dice *hotzak nago*, con *egon*.
+> Esta construcción te puede sorprender. En euskera, el hambre y la sed se expresan a menudo con *gose / egarri* + *izan*, como si fueran un estado de ser. Lo verás también con *logura naiz* (tengo sueño). Ojo: "tengo frío" suele decirse *hotzak nago*, con *egon* (también existe *hotz naiz*).
 
 ## Frases típicas
 

@@ -141,7 +141,7 @@ Bu kenn la joxee lenn:
 
 Ci euskera "yow" bu ñuy woo mooy **Aizu!** (bu ñàkkar, te bare) walla **Mesedez!** (gën a yaru):
 
-> *Aizu, ebakia mesedez!* — Yow, kafe bu dog ngir Yàlla!
+> *Aizu, ebakia, mesedez!* — Yow, kafe bu dog ngir Yàlla!
 
 ## Wax ci li nga lekk ak gërëm
 

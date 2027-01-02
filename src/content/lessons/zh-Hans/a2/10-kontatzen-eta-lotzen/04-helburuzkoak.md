@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: 去学习（移动）
   - eu: bazkaltzera
-    es: 去吃饭（移动）
+    es: 去吃午饭（移动）
   - eu: erostera noa
     es: 我去买
   - eu: bisitatzera etorri dira

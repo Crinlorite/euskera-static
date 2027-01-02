@@ -210,4 +210,4 @@ In A1 hast du den Grundwortschatz für **Kleidung** und **Haus** gelernt. In A2 
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kultureller Hinweis:** In vielen baskischen Dörfern ist der lokale Handel immer noch stark. *Dendari* und *bezeroa* (Kunde) haben oft einen engen Umgang: Die Fragen sind direkt, es gibt weniger Formalitäten und in kleinen Läden kann man über Preise verhandeln. Lerne auch, beim Gehen immer *eskerrik asko* und *agur* zu sagen.
+> **Kultureller Hinweis:** In vielen baskischen Dörfern ist der lokale Handel immer noch stark. *Dendari* und *bezeroa* (Kunde) haben oft einen engen Umgang: Die Fragen sind direkt, und es gibt weniger Formalitäten. Lerne auch, beim Gehen immer *eskerrik asko* und *agur* zu sagen.

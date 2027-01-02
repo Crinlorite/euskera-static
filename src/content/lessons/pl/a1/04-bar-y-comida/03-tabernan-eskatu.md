@@ -141,7 +141,7 @@ Gdy ktoś ci coś proponuje:
 
 Po baskijsku typowe „hej / proszę pana/pani”, aby zwrócić na siebie uwagę, to **Aizu!** (nieformalne i bardzo popularne) lub **Mesedez!** (nieco bardziej formalne):
 
-> *Aizu, ebakia mesedez!* — Hej, cortado proszę!
+> *Aizu, ebakia, mesedez!* — Hej, cortado proszę!
 
 ## Komentowanie i dziękowanie
 

@@ -21,7 +21,7 @@ exercises:
   - 'Agur, ondo ibili eta bihar arte!'
   - 'Kaixo, nor zara zu eta nongoa zara?'
   answer: 1
-  explanation: '„Jarriko al didazu… mesedez?“ = „Könntest du mir… geben, bitte?“. Eine höfliche und gebräuchliche Struktur.'
+  explanation: '„Jarriko al didazu… mesedez?“ = „Könntest du mir … geben, bitte?“. Eine höfliche und gebräuchliche Struktur.'
 - id: ex-erostera-mc2
   type: multiple-choice
   prompt: '„Hartuko dut“ bedeutet …'
@@ -79,7 +79,7 @@ exercises:
   - eu: "Zer nahi duzu?"
     es: "Was möchtest du?"
   - eu: "Jarriko al didazu...?"
-    es: "Könntest du mir... geben?"
+    es: "Könntest du mir ... geben?"
   - eu: "Hartuko dut"
     es: "Ich nehme es"
   - eu: "Eman ogia, mesedez"
@@ -121,7 +121,7 @@ Wenn du an der Reihe bist, wird man dich fragen:
 
 ## Sagen, was du möchtest
 
-Drei gängige Arten, von umgangssprachlicher zu höflicher:
+Drei gängige Arten:
 
 | Baskisch | Deutsch | Tonfall |
 |---|---|---|

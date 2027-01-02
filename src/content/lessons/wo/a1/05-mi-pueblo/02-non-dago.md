@@ -153,4 +153,4 @@ Ngir wax **fan la nekk** lenn, yokk sufiks **`-(e)an`** ci barab bi:
 >
 > — *Eskerrik asko!*
 
-> **Ndimbal:** *non* = "fan" ci euskera. Tontu bu *non…?* am na tur bu am sufiks `-(e)an` walla abverb (adverbe) bu barab (*hemen*, *hor*, *han* — dinga leen gis ci njàng bi ci topp).
+> **Ndimbal:** *non* = "fan" ci euskera. Tontu bu *non…?* am na tur bu am sufiks `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) walla abverb (adverbe) bu barab (*hemen*, *hor*, *han* — dinga leen gis ci njàng bi ci topp).

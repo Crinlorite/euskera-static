@@ -164,7 +164,7 @@ Entà díder "èra en tot hèr" emplegues era perifrasi damb **ari**:
 
 > Parièr qu'en present *ari naiz*, en passat *ari nintzen*. Servís entà assenhalar qu'era accion ère **en procès** en un moment concrèt. (*Euria ari du* → *euria ari zuen*.)
 
-## Marcaires que demanen imperfècte
+## Marcaires que sòlen anar damb imperfècte
 
 Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 
@@ -192,4 +192,4 @@ Aguesti marcaires pòrten era frasa cap ar imperfècte/abitud:
 2. **Non tradusisques literaument "èra en tot èster"**: en basc er imperfècte cobrís bona part des usatges deth passat descriptiu, sense besonh d'ahíger *ari*.
 3. **Er auxiliar ei eth madeish** qu'eth deth participi (*nintzen, nuen*); era unica causa que càmbie ei era forma deth vèrb principau.
 
-> **Resumit practic:** se era frasa respon a "qué passèc?" → *participi + auxiliar* (burutua). Se respon a "qué hèges abituaument?" o "com ère?" → *-tzen + auxiliar passat* (ez-burutua). Se respon a "qué ères en tot hèr en aqueth moment?" → *-tzen ari + izan passat* (progresiboa).
+> **Resumit practic:** se era frasa respon a "qué passèc?" → *participi + auxiliar* (burutua). Se respon a "qué hèges abituaument?" → *-tzen + auxiliar passat* (ez-burutua). Se respon a "qué ères en tot hèr en aqueth moment?" → *-tzen ari + izan passat* (progresiboa). "Com ère?" → *zen, zegoen…*.

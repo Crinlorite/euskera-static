@@ -141,7 +141,7 @@ Quan algú t'ofereix alguna cosa:
 
 En basc l'"escolta / escolti" típic per cridar l'atenció és **Aizu!** (informal i molt utilitzat) o **Mesedez!** (una mica més formal):
 
-> *Aizu, ebakia mesedez!* — Escolta, un tallat si us plau!
+> *Aizu, ebakia, mesedez!* — Escolta, un tallat si us plau!
 
 ## Comentar i agrair
 

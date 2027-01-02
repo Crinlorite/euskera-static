@@ -138,7 +138,7 @@ Esi últimu *ea…!* sueltu ye eusquera faláu puru: deséu + suspense nuna pall
 |---|---|
 | Nun sé si… | *Ez dakit … -(e)n* |
 | ¿Sabes si…? | *Badakizu … -(e)n?* |
-| Pregúnta-y si… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Pregúnta-y si… | *Galde iezaiozu ea … -(e)n* |
 | Nun m'alcuerdo si… | *Ez naiz gogoratzen … -(e)n* |
 | Nun toi seguru de si… | *Ez nago ziur … -(e)n* |
 

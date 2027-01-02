@@ -115,7 +115,7 @@ Dernière leçon de l'unité — et la fin d'un grand cycle : avec le futur déj
 
 Deux remarques :
 
-1. **À l'affirmative, la position est fixe** : entre le participe et l'auxiliaire. *Joan ohi naiz* ✓ — jamais *ohi joan naiz*. À la négative, il vient juste après *ez* : *ez ohi naiz joan* = *ez naiz joan ohi* (je n'ai pas l'habitude d'y aller).
+1. **À l'affirmative, la position est fixe** : entre le participe et l'auxiliaire. *Joan ohi naiz* ✓ — jamais *ohi joan naiz*. À la négative, il vient juste après *ez* ou à la fin : *ez ohi naiz joan* = *ez naiz joan ohi* (je n'ai pas l'habitude d'y aller).
 2. Avec l'**auxiliaire au passé**, tu obtiens l'équivalent de l'habitude au passé : *joan ohi nintzen* (j'avais l'habitude d'y aller). C'est un cousin germain de l'imparfait que tu connais déjà (*joaten nintzen*) — *ohi* souligne l'habitude.
 
 > **Et sans "ohi" ?** Le présent d'habitude (*joaten naiz*) exprime déjà une habitude. *Ohi* est un renforcement élégant, très utilisé à l'écrit et dans les examens. Utilise-le quand tu veux avoir l'air plus soutenu : *Igandeetan hondartzara joan ohi gara.*

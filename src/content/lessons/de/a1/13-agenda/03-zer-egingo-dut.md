@@ -21,7 +21,7 @@ exercises:
   - Bihar Bilbora joan naiz
   - Bilbora bihar dut
   answer: 1
-  explanation: '*Joango naiz* – Futur von *joan* (gehen/fahren): Partikel *-go* + Hilfsverb *naiz*.'
+  explanation: '*Joango naiz* – Futur von *joan* (gehen/fahren): Suffix *-go* + Hilfsverb *naiz*.'
 - id: ex-fut-mc2
   type: multiple-choice
   prompt: Wie lautet das Futur von „ikusi“ (sehen)?

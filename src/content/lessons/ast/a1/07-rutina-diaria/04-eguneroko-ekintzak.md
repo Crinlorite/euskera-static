@@ -111,7 +111,7 @@ Pa dicir lo que faes tolos díes, l'eusquera usa l'**aspeutu habitual**: garres 
 
 | Final del verbu | Sufixu habitual | Exemplu |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (**-ten** dempués de *s, z*) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` dempués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` nos demás casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

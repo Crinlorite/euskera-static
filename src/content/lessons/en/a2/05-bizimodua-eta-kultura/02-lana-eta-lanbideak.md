@@ -111,13 +111,13 @@ A1 covered the classics (*medikua, ikaslea, irakaslea, sukaldaria*). In A2, you'
 
 ## The suffix -**dun** ("one who has/carries")
 
-Remember this suffix from A1 — it's productive for trades:
+Remember this suffix from A1:
 
 | English | Basque |
 |---|---|
 | Basque speaker | *euskalduna* |
 | Champion (one who has the *txapela*) | *txapelduna* |
-| Truck driver | *kamioiduna* |
+| With a beard | *bizarduna* |
 
 ## Talking about work
 

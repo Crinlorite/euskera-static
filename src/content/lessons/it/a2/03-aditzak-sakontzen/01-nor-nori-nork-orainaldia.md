@@ -113,7 +113,7 @@ Tabella con NOR singolare ("lo"). Righe = a chi (NORI), colonne = chi fa (NORK):
 
 > **Non memorizzare tutta la tabella** in una volta. Per l'A2, concentrati prima su quattro caselle: **dizut, diot, dit, dio**. Con queste quattro e le loro derivate (digu, dizu, didate, diote) parlerai l'80% delle volte.
 
-## Schema mnemonico: le tre lettere
+## Schema mnemonico: le quattro marche
 
 Leggi le forme seguendo questo ordine interno:
 

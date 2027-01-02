@@ -31,7 +31,7 @@ exercises:
   - 'Az első közelmúlt, a második szokásos cselekvés'
   - 'A kettő ugyanazt jelenti, és felcserélhető'
   answer: 1
-  explanation: 'Ez a kulcs: a particípium + segédige -tzen NÉLKÜL közelmúlt. A -tzen végződéssel szokásos cselekvés.'
+  explanation: 'Ez a kulcs: a particípium + segédige -tzen/-ten NÉLKÜL közelmúlt. A -tzen/-ten végződéssel szokásos cselekvés.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Ettem (ma) = jan ___ (segédige az "én + tárgy" esetre).'

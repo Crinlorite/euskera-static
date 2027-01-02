@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Dusau parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria aquerò includís espòrts que non veiràs en cap aute lòc deth mon.
+Tresaua parada dera unitat: **er espòrt** — eth de hèr e eth de veir. E en Euskal Herria aquerò includís espòrts fòrça tipics d'aquiu.
 
 ## Espòrts de tostemp
 

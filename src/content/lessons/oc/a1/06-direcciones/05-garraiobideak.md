@@ -48,8 +48,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: 'Vau tà Pampalona en tren = Iruñera ___ noa.'
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (en tren): eth miei de transpòrt pòrte "-z", e "-ez" darrèr de consonanta. "Iruñera" ei era destinacion (tà Pampalona).'
 - id: ex-ga-mc2
   type: multiple-choice
@@ -114,7 +113,7 @@ Entà acabar era unitat mos cau ua pèça: **com te botges**. En aranés utiliza
 | ***Zerez* zoaz?** | Damb quin (miei) vas? |
 | ***Nola* doa Iruñera?** | Com va tà Pampalona? |
 
-Es dues formes (*Nola* e *Zerez*) son valides e freqüentes. *Nola* ei mès generau; *zerez* implique dirèctament "damb qué miei".
+Es dues formes (*Nola* e *Zerez*) son valides e freqüentes. *Nola* ei mès generau; *zerez* implique dirèctament "damb quin miei".
 
 ## Es mieis de transpòrt
 

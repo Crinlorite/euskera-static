@@ -138,7 +138,7 @@ Aqueth darrèr *ea…!* isolat ei basc parlat pur: desir + suspens en un mot.
 |---|---|
 | Non sabi se… | *Ez dakit … -(e)n* |
 | Sabes se…? | *Badakizu … -(e)n?* |
-| Demana-li se… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Demana-li se… | *Galde iezaiozu ea … -(e)n* |
 | Non me'n brembi se… | *Ez naiz gogoratzen … -(e)n* |
 | Non sò segur se… | *Ez nago ziur … -(e)n* |
 

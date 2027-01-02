@@ -129,7 +129,7 @@ Unitate nouă: **în aer liber**. Începem cu decorul — munte, pădure, râu �
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — De aici este o priveliște impresionantă: valea, pădurea și în depărtare marea.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Toamna, pădurea are culori superbe.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Toamna, pădurea are culori superbe: galben, roșu, maro.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Copacul acela este foarte bătrân: are mai mult de o sută de ani. (Comparativele din unitatea 04.)
 

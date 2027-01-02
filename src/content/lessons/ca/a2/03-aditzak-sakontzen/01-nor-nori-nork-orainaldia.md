@@ -113,7 +113,7 @@ Taula amb NOR singular ("ho"). Files = a qui (NORI), columnes = qui fa (NORK):
 
 > **No memoritzis tota la taula** de cop. Per a l'A2, centra't primer en quatre caselles: **dizut, diot, dit, dio**. Amb aquestes quatre i les seves derivades (digu, dizu, didate, diote) parles el 80% del temps.
 
-## Patró mnemotècnic: les tres lletres
+## Patró mnemotècnic: les quatre marques
 
 Llegeix les formes seguint aquest ordre intern:
 

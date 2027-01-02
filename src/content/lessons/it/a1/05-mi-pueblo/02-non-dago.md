@@ -153,4 +153,4 @@ Per dire **dove si trova** qualcosa, aggiungi il suffisso **`-(e)an`** al luogo:
 >
 > — *Eskerrik asko!*
 
-> **Consiglio:** *non* = "dove" in basco. Qualsiasi risposta a *non…?* contiene un sostantivo con il suffisso `-(e)an` o un avverbio di luogo (*hemen*, *hor*, *han* — li vedrai nella prossima lezione).
+> **Consiglio:** *non* = "dove" in basco. Qualsiasi risposta a *non…?* contiene un sostantivo con il suffisso `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) o un avverbio di luogo (*hemen*, *hor*, *han* — li vedrai nella prossima lezione).

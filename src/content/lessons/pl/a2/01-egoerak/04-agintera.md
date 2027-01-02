@@ -162,6 +162,6 @@ Tryb rozkazujący to standardowa forma w:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
-> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz powiedzieć to uprzejmiej, zapytaj w czasie przyszłym: *emango didazu...?* / *emango al didazu...?* (dajesz mi...?, dasz mi...?).
+> **Wskazówka kulturowa:** w języku baskijskim **rozkazujący** ton trybu rozkazującego jest łagodzony przez intonację i kontekst, a nie tak często przez omówienia („czy mógłbyś...”). Zazwyczaj wystarczy dodać do polecenia *mesedez* lub uśmiech. Jeśli chcesz powiedzieć to uprzejmiej, zapytaj w czasie przyszłym: *emango didazu...?* / *emango al didazu...?* (dasz mi...?).

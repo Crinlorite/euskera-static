@@ -119,7 +119,7 @@ Fíxate nel amiestu de tiempos, que yá controles: *joan ginen* (puntual) + *jai
 |---|---|
 | Pasámoslo xenial | *Primeran pasatu genuen* |
 | Valió la pena | *Merezi izan zuen* |
-| Volveremos seguru | *Itzuliko gara, seguru* |
+| Volveremos seguro | *Itzuliko gara, seguru* |
 | Nun me prestó nada | *Ez zitzaidan batere gustatu* |
 | Demasiada xente | *Jende gehiegi* |
 | La próxima vegada, contigo | *Hurrengoan, zurekin* |

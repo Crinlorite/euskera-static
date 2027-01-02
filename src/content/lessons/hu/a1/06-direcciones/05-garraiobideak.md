@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Vonattal megyek Pamplonába = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (vonattal): a közlekedési eszköz "-z" toldalékot kap, mássalhangzó után pedig "-ez"-t. Az "Iruñera" az úti cél (Pamplonába).'
 - id: ex-ga-mc2
   type: multiple-choice

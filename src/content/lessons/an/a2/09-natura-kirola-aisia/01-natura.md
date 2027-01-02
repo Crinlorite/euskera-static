@@ -129,7 +129,7 @@ Nueva unidat: **aire libre**. Prencipiamos por o escenario — mont, selva, río
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Dende aquí bi ha una vista impresionant: a val, a selva y a lo luent a mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agüerro a selva tiene colors preciosas.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En agüerro a selva tiene colors preciosas: amariello, royo, marrón.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ixe árbol ye muito viello: más de cient anyos. (Comparativos d'a unidat 04.)
 

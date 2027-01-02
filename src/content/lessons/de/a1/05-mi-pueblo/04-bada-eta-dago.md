@@ -35,7 +35,7 @@ exercises:
   explanation: '„Ez dago + X-rik“ = „es gibt kein/e/n X“. Der Partitiv -rik wird bei unbestimmten Substantiven in der Verneinung verwendet.'
 - id: ex-bd-fb1
   type: fill-in-blank
-  prompt: "Ja, es gibt = Bai, ___."
+  prompt: "Ja, gibt es = Bai, ___."
   answers: ["badago", "badaude", "bada", badira]
   explanation: '„Badago“ = verschmolzenes „bai dago“: typische bejahende Antwort auf „ba al dago…?“. Es gehen auch „badaude“ (wenn es mehrere sind) und „bada“.'
 - id: ex-bd-fb2
@@ -98,7 +98,7 @@ Im Deutschen verwenden wir zwei verschiedene Verben, „geben“ („es gibt“)
 
 | Konzept | Muster im Baskischen | Beispiel |
 |---|---|---|
-| **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* – Gibt es eine Bar im Viertel? |
+| **Existieren** („es gibt“) | **bada(go)** + Substantiv (im Partitiv bei der Frage; meist mit *bat* oder einer Zahl bei der Aussage) | *Auzoan **badago** tabernarik?* – Gibt es eine Bar im Viertel? |
 | **Sein** (sich befinden) | konkretes Substantiv + Ort + **dago** | *Taberna kalean **dago***. – Die Bar ist in der Straße. |
 
 Wenn du fragst, ob etwas **existiert** (nicht wo es ist, sondern ob es das gibt), verwende das Muster mit **bada(go)**.
@@ -166,4 +166,4 @@ Sobald dir bestätigt wird, dass es existiert, ist es naheliegend zu fragen, **w
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (ein „ja“, das am Verb klebt: *badago* = „ja, es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*, das auch „es gibt“ bedeuten kann (*Hemen taberna bat dago*). Und das `-rik` erscheint bei Fragen und bei Verneinungen, immer mit dem Verb im Singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); beim Bejahen verwendet man *bat* oder eine Zahl (*taberna bat badago*).
+> **Eselsbrücke:** Für *existieren* denke an „**ba**“ (ein „ja“, das am Verb klebt: *badago* = „ja, es gibt“) + dago/daude. Für *sein* denke nur an das normale *dago*/*daude*, das auch „es gibt“ bedeuten kann (*Hemen taberna bat dago*). Und das `-rik` erscheint bei Fragen und bei Verneinungen, immer mit dem Verb im Singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); beim Bejahen verwendet man meist *bat* oder eine Zahl (*taberna bat badago*).

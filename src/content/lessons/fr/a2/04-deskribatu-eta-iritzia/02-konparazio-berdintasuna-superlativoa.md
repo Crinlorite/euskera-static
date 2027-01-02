@@ -127,7 +127,7 @@ Une autre forme d'égalité, cette fois de **manière** :
 | Français | Basque |
 |---|---|
 | Comme toi | *Zu **bezala*** / *Zure **moduan*** |
-| Je fais comme toi | *Zuk egin duzun **moduan** egiten dut* |
+| Je fais comme toi | *Zuk egiten duzun **moduan** egiten dut* |
 | Une maison comme la tienne | *Zurea **bezalako** etxea* |
 | Il/Elle parle comme sa mère | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Une autre forme d'égalité, cette fois de **manière** :
 
 ## Superlatif : *-en + a*
 
-Pour "le plus...", tu ajoutes **-en** à l'adjectif ou à l'adverbe + l'article **-a** :
+Pour "le plus...", tu ajoutes **-en** à l'adjectif + l'article **-a** :
 
 | Adjectif | Superlatif |
 |---|---|

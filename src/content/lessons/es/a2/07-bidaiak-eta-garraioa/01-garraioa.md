@@ -107,4 +107,4 @@ Empieza la unidad viajera. Primera parada: **los medios de transporte** y los ve
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nota:** en Euskal Herria el tren de cercanías de toda la vida es el *topoa* (el "topo", entre Donostia y Hendaia, porque va bajo tierra) y *Euskotren* conecta la costa. Si oyes *«topoa hartuko dugu»*, ya sabes: el trenecito verde.
+> **Nota:** en Euskal Herria el tren de cercanías de toda la vida es el *topoa* (el "topo", entre Donostia y Hendaia, por los muchos túneles), una línea de *Euskotren*. Si oyes *«topoa hartuko dugu»*, ya sabes: el trenecito verde.

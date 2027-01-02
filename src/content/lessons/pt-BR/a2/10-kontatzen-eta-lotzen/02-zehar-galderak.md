@@ -138,7 +138,7 @@ Esse último *ea…!* solto é basco puro falado: desejo + suspense em uma palav
 |---|---|
 | Não sei se… | *Ez dakit … -(e)n* |
 | Você sabe se…? | *Badakizu … -(e)n?* |
-| Pergunte-lhe se… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Pergunte-lhe se… | *Galde iezaiozu ea … -(e)n* |
 | Não me lembro se… | *Ez naiz gogoratzen … -(e)n* |
 | Não tenho certeza se… | *Ez nago ziur … -(e)n* |
 

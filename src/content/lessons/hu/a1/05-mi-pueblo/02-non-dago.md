@@ -153,4 +153,4 @@ Ahhoz, hogy megmondd, **hol van** valami, tedd a helyhez az **`-(e)an`** toldal�
 >
 > — *Eskerrik asko!*
 
-> **Trükk:** a *non* baszkul azt jelenti, "hol". Minden *non…?* kérdésre adott válaszban vagy egy `-(e)an` toldalékos főnév, vagy egy helyhatározó szó áll (*hemen*, *hor*, *han* — ezeket a következő leckében látod).
+> **Trükk:** a *non* baszkul azt jelenti, "hol". Minden *non…?* kérdésre adott válaszban vagy egy `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) toldalékos főnév, vagy egy helyhatározó szó áll (*hemen*, *hor*, *han* — ezeket a következő leckében látod).

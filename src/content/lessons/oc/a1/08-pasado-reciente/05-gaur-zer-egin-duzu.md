@@ -127,8 +127,8 @@ Traduccion aproximada:
 
 Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa aguestes dues causes mentre escriues:
 
-1. **Eth vèrb ei transitiu o intransitiu?** S'a objècte → *dut/duzu/du…* (damb subjècte -k). Se non → *naiz/zara/da…*. Atencion: *gosaldu*, *bazkaldu*, *afaldu* e es de *egin* (*lan egin*, *hitz egin*) van damb *dut* encara que non agen objècte.
-2. **Era accion ei abituau o passat recent?** Abituau = *-tzen/-ten + auxiliar*. Passat recent = participi sense sufixe + auxiliar.
+1. **Eth vèrb ei transitiu o intransitiu?** S'a objècte → *dut/duzu/du…* (damb subjècte -k). Se non → *naiz/zara/da…* Atencion: *gosaldu*, *bazkaldu*, *afaldu* e es de *egin* (*lan egin*, *hitz egin*) van damb *dut* encara que non agen objècte.
+2. **Era accion ei abituau o passat recent?** Abituau = *-tzen/-ten + auxiliar*. Passat recent = participi (sense *-tzen/-ten*) + auxiliar.
 
 ## Errors tipics a evitar
 
@@ -137,7 +137,7 @@ Seguís era madeisha plantilha mès damb era tua informacion reau. Repassa agues
 | *Goizean joan dut* | *Goizean joan naiz* | *Joan* ei intransitiu, va damb *izan* (naiz). |
 | *Mikel egunkaria irakurri da* | *Mikelek egunkaria irakurri du* | *Irakurri* ei transitiu: subjècte damb -k, auxiliar *du*. |
 | *Gaur gosaltzen dut etxean* | *Gaur gosaldu dut etxean* | Se vòs passat recent, sense *-tzen*. |
-| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complèt) | Damb *atzo* e auti periòdes ja barrats s'emplegue en Hegoalde eth passat complèt; eth passat recent ei entà aué. |
+| *Atzo lanera joan naiz* | *Atzo lanera joan nintzen* (passat complèt) | Damb *atzo* e auti periòdes ja barrats s'emplegue en Hegoalde eth passat complèt; eth passat recent ei entà aué e entà periòdes encara non acabadi (*aste honetan*). |
 
 > **Nòta:** entàs accions d'ager s'emplegue eth passat complèt (*joan nintzen*, *jan nuen*), qu'ei pròpri deth nivèu A2. En A1 centra-te en condar çò d'**aué** damb eth passat recent; se bèth còp dides *atzo joan naiz* te compreneràn (en Iparralde se ditz atau), mès en Hegoalde çò normau ei *atzo joan nintzen*.
 

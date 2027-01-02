@@ -120,7 +120,7 @@ Ungefähre Übersetzung:
 
 Folge derselben Vorlage, aber mit deinen echten Informationen. Überprüfe beim Schreiben diese beiden Punkte:
 
-1. **Ist das Verb transitiv oder intransitiv?** Wenn es ein Objekt hat → *dut/duzu/du…* (mit Subjekt auf -k). Wenn nicht → *naiz/zara/da…*. Achtung: *gosaldu*, *bazkaldu*, *afaldu* und die Verben mit *egin* (*lan egin*, *hitz egin*) stehen auch ohne Objekt mit *dut*.
+1. **Ist das Verb transitiv oder intransitiv?** Wenn es ein Objekt hat → *dut/duzu/du …* (mit Subjekt auf -k). Wenn nicht → *naiz/zara/da …* Achtung: *gosaldu*, *bazkaldu*, *afaldu* und die Verben mit *egin* (*lan egin*, *hitz egin*) stehen auch ohne Objekt mit *dut*.
 2. **Ist die Handlung gewohnheitsmäßig oder fand sie in der nahen Vergangenheit statt?** Gewohnheitsmäßig = *-tzen/-ten + Hilfsverb*. Nahe Vergangenheit = Partizip ohne Suffix + Hilfsverb.
 
 ## Typische Fehler, die du vermeiden solltest

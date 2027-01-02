@@ -98,7 +98,7 @@ exercises:
   - eu: "erostera"
     es: "tà crompar"
   - eu: "bazkaltzera"
-    es: "tà minjar"
+    es: "tà dinar"
   - eu: "ikastera"
     es: "tà estudiar"
 - id: ex-nz-mp

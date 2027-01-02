@@ -110,7 +110,7 @@ Ci juróom-benni jëf yu sintetik yu am solo, ni la pase bi nekke ci persona 1 a
 | *eduki* (am) | daukat | **neukan** | **zeukan** |
 | *jakin* (xam) | dakit | **nekien** | **zekien** |
 
-> Li ñu bokk: dañuy tàmbali ci **n-** (man) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-n**, màndarga bu pase: lu ëpp **-en** (*nentorren, nengoen, nekien*) te **-an** bu reen bi jeexee ci *-a* (*nindoan, neukan*). Mooy modeel bu yaatu ci pase bu sintetik.
+> Li ñu bokk: dañuy tàmbali ci **n-** (man), **g-** (nun) walla **z-** (persona 3, yow *zu* walla yeen) te dañuy jeex ci **-n**, màndarga bu pase: lu ëpp **-en** (*nentorren, nengoen, nekien*) te **-an** bu reen bi jeexee ci *-a* (*nindoan, neukan*). Mooy modeel bu yaatu ci pase bu sintetik.
 
 ## *Joan* (dem)
 

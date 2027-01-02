@@ -150,7 +150,7 @@ Ngir kàddu gi mel ni pase bu jeex, euskera dafay jëfandikoo màndarga yu jamon
 
 ## Modeel yu bare
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Démb nekkoon naa ci kër suba bépp.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Démb nekkoon naa ci kër suba bépp.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — At mu weesu Garazi ci Faraas la nekkoon.
 >

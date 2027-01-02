@@ -138,7 +138,7 @@ Ez az utolsó, önálló *ea…!* tiszta beszélt baszk: kívánság + feszülts
 |---|---|
 | Nem tudom, …-e | *Ez dakit … -(e)n* |
 | Tudod, …-e? | *Badakizu … -(e)n?* |
-| Kérdezd meg, …-e | *Galdetu (iezaiozu) ea … -(e)n* |
+| Kérdezd meg, …-e | *Galde iezaiozu ea … -(e)n* |
 | Nem emlékszem, …-e | *Ez naiz gogoratzen … -(e)n* |
 | Nem vagyok biztos benne, …-e | *Ez nago ziur … -(e)n* |
 

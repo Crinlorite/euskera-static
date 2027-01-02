@@ -79,7 +79,7 @@ exercises:
     es: o xornal de hoxe
 ---
 
-Nesta lección integradora repásanse **catro declinacións novas** que o A2 engade ao repertorio do A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que aparecen en calquera exame de A2 e completan a "rosa" do éuscaro.
+Nesta lección integradora repásanse **cinco declinacións novas** que o A2 engade ao repertorio do A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que aparecen en calquera exame de A2 e completan a "rosa" do éuscaro.
 
 ## NORENTZAT — para quen (destinativo)
 

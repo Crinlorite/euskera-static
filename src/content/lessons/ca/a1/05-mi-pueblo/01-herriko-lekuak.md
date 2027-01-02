@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" és la fleca. "Oki(n)" es relaciona amb "ogi" (pa) — el lloc del pa.'
+  explanation: '"Okindegia" és la fleca. "Oki(n)" es relaciona amb "ogi" (pa) — el lloc del forner.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" és…'

@@ -111,7 +111,7 @@ Per dir el que fas cada dia, el basc fa servir l'**aspecte habitual**: prens el 
 
 | Final del verb | Sufix habitual | Exemple |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (després de *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` després de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en els altres casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

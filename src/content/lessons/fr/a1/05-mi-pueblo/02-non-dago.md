@@ -153,4 +153,4 @@ Pour dire **où se trouve** quelque chose, ajoute le suffixe **`-(e)an`** au lie
 >
 > — *Eskerrik asko!*
 
-> **Astuce :** *non* = « où » en basque. Toute réponse à *non...?* contient un nom avec le suffixe `-(e)an` ou un adverbe de lieu (*hemen*, *hor*, *han* — tu les verras dans la prochaine leçon).
+> **Astuce :** *non* = « où » en basque. La réponse à *non...?* contient en général un nom avec le suffixe `-(e)an` (`-(e)n` pour les noms propres de lieu : *Bilbon*, *Madrilen*) ou un adverbe de lieu (*hemen*, *hor*, *han* — tu les verras dans la prochaine leçon).

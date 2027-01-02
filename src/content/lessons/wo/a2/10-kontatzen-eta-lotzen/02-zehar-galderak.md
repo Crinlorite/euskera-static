@@ -138,7 +138,7 @@ Ngir laaj yu waaw/déedéet, euskera yokk ***ea*** (= «ndax / bu»):
 |---|---|
 | Xamuma ndax… | *Ez dakit … -(e)n* |
 | Xam nga ndax…? | *Badakizu … -(e)n?* |
-| Laaj ko ndax… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Laaj ko ndax… | *Galde iezaiozu ea … -(e)n* |
 | Fàttalikuwuma ndax… | *Ez naiz gogoratzen … -(e)n* |
 | Wóoruma ndax… | *Ez nago ziur … -(e)n* |
 

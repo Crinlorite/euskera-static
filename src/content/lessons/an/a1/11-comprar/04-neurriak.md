@@ -101,7 +101,7 @@ exercises:
     es: "una lata de tomate"
 ---
 
-Saber demandar cantidaz concretas ye a diferencia entre "una mazana" y "un kilo de mazanas". O patrón en basco ye muito regular y siempre o mesmo.
+Saber demandar cantidaz concretas ye a diferencia entre "una mazana" y "un kilo de mazanas". O patrón en basco ye muito regular y cuasi siempre o mesmo.
 
 ## O patrón basico
 

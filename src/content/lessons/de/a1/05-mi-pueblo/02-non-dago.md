@@ -126,7 +126,7 @@ Das Verb ist **egon** („sein“), das du bereits in Einheit 3 gesehen hast. Er
 
 ## Die Antwort: Ort + `-(e)an` + dago
 
-Um zu sagen, **wo etwas ist**, füge das Suffix **`-(e)an`** an den Ort an:
+Um zu sagen, **wo etwas ist**, füge das Suffix **`-(e)an`** oder **`-(e)n`** an den Ort an (welches, zeigt die Tabelle):
 
 | Endung des Ortes | Muster | Beispiel |
 |---|---|---|
@@ -153,4 +153,4 @@ Um zu sagen, **wo etwas ist**, füge das Suffix **`-(e)an`** an den Ort an:
 >
 > — *Eskerrik asko!*
 
-> **Tipp:** *non* = „wo“ auf Baskisch. Jede Antwort auf *non...?* enthält ein Substantiv mit dem Suffix `-(e)an` oder ein Ortsadverb (*hemen*, *hor*, *han* – diese wirst du in der nächsten Lektion sehen).
+> **Tipp:** *non* = „wo“ auf Baskisch. Jede Antwort auf *non...?* enthält ein Substantiv mit dem Suffix `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) oder ein Ortsadverb (*hemen*, *hor*, *han* – diese wirst du in der nächsten Lektion sehen).

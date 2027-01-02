@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "Podo deixar unha mensaxe? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
+  answers: [utz, laga, utz al, laga al]
   explanation: "*Mezua utzi* = deixar unha mensaxe. Co *dezaket* (podo) da ahalera que xa coñeces, o verbo vai en raíz: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

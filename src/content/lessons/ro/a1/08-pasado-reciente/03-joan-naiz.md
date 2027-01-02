@@ -21,7 +21,7 @@ exercises:
   - Voi veni acasă
   - Sunt acasă
   answer: 1
-  explanation: '"Joan" + "naiz" fără -tzen marchează trecutul recent: „am mers”. Destinația primește sufixul -ra: *etxera* (spre casă / acasă).'
+  explanation: '"Joan" + "naiz" fără -ten marchează trecutul recent: „am mers”. Destinația primește sufixul -ra: *etxera* (spre casă / acasă).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: De ce „joan” folosește auxiliarul naiz și nu dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Pentru că este un verb neregulat'
   - 'Pentru că este un verb de conjugarea întâi'
   answer: 1
-  explanation: Verbele fără complement direct (a merge, a veni, a se trezi...) folosesc *izan* (naiz/zara/da). Cele care au complement direct folosesc *ukan* (dut/duzu/du).
+  explanation: De regulă, verbele fără complement direct (a merge, a veni, a se trezi...) folosesc *izan* (naiz/zara/da). Cele care au complement direct folosesc *ukan* (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Vrei să spui „Maialen a venit târziu”. Cum o spui?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Au mers' }
 ---
 
-**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc auxiliarul **izan** (naiz, zara, da…). La trecutul recent, formula este:
+**Verbele intranzitive** sunt cele care **nu au complement direct**: nimeni nu *merge ceva* — pur și simplu *te trezești*, *mergi*, *vii*. În bască, aceste verbe folosesc de regulă auxiliarul **izan** (naiz, zara, da…); fac excepție, de exemplu, *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*), care merg cu *dut*. La trecutul recent, formula este:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

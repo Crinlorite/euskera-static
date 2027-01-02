@@ -179,4 +179,4 @@ You'll come across these every day:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Tonight at ten I will have dinner.
 
-> **Cultural note:** The Basque Country is famous for its *iluntze* — that time around dusk when groups of friends (*kuadrillas*) go out for a *poteo* (a round of small drinks). It's not the afternoon or the night: it's a time of day with its own identity.
+> **Cultural note:** The Basque Country is famous for its *iluntze* — that time around dusk when groups of friends (*kuadrillak*) go out for a *poteo* (a round of small drinks). It's not the afternoon or the night: it's a time of day with its own identity.

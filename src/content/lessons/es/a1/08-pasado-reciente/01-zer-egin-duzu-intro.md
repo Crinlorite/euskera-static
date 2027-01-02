@@ -24,7 +24,7 @@ exercises:
     - 'La primera es pasado reciente, la segunda es habitual'
     - 'Las dos significan lo mismo y son intercambiables'
     answer: 1
-    explanation: 'Es la clave: el participio + auxiliar SIN -tzen es pasado reciente. Con -tzen es habitual.'
+    explanation: 'Es la clave: el participio + auxiliar SIN -tzen/-ten es pasado reciente. Con -tzen/-ten es habitual.'
   - id: ex-01-zedi-fb1
     type: fill-in-blank
     prompt: 'He comido = jan ___ (auxiliar para "yo + objeto").'

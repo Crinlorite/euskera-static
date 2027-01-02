@@ -110,7 +110,7 @@ Per i sei verbi sintetici chiave, ecco il passato per la 1ª e la 3ª persona:
 | *eduki* (avere) | daukat | **neukan** | **zeukan** |
 | *jakin* (sapere) | dakit | **nekien** | **zekien** |
 
-> Ciò che hanno in comune: iniziano per **n-** (io) o **z-** (3ª persona, tu o voi) e terminano in **-n**, il marcatore del passato: quasi sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando la radice finisce in *-a* (*nindoan, neukan*). È lo schema generale del passato sintetico.
+> Ciò che hanno in comune: iniziano per **n-** (io), **g-** (noi) o **z-** (3ª persona, tu o voi) e terminano in **-n**, il marcatore del passato: quasi sempre **-en** (*nentorren, nengoen, nekien*) e **-an** quando la radice finisce in *-a* (*nindoan, neukan*). È lo schema generale del passato sintetico.
 
 ## *Joan* (andare)
 

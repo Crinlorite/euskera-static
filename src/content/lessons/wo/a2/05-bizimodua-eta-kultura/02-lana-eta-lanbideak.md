@@ -128,13 +128,13 @@ A1 jàppoon na yi ñu gën a xam (*medikua, ikaslea, irakaslea, sukaldaria*). Ci
 
 ## Sufiks -**dun** ("ku am")
 
-Fàttalikul sufiks bii ci A1 — jur na métiye:
+Fàttalikul sufiks bii ci A1:
 
 | Wolof | Euskera |
 |---|---|
 | Ku wax euskera | *euskalduna* |
 | Sàmpiyoŋ (ku am txapela) | *txapelduna* |
-| Sofëeru kamiyoŋ | *kamioiduna* |
+| Ak sikkim | *bizarduna* |
 
 ## Wax sa liggéey
 

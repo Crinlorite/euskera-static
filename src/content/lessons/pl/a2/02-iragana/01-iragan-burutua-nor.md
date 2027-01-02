@@ -133,7 +133,7 @@ Podobnie jak w czasie teraźniejszym, w przeszłym zachowujesz rozróżnienie mi
 
 ## Określenia czasu przeszłego dokonanego
 
-Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używa się określeń czasu:
+Aby zdanie wyraźnie odnosiło się do zamkniętej przeszłości, w języku baskijskim używa się określeń czasu:
 
 | Polski | Baskijski |
 |---|---|
@@ -150,7 +150,7 @@ Aby zdanie brzmiało jak o przeszłości zamkniętej, w języku baskijskim używ
 
 ## Typowe wzorce
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Wczoraj byłem/byłam w domu przez cały ranek.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Wczoraj byłem/byłam w domu przez cały ranek.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — W zeszłym roku Garazi była we Francji.
 >

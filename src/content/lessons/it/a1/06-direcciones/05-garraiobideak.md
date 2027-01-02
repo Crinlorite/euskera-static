@@ -27,7 +27,7 @@ exercises:
   - eu: "hegazkinez"
     es: "in aereo"
   - eu: "itsasontziz"
-    es: "in barca"
+    es: "in nave"
 - id: ex-ga-mc1
   type: multiple-choice
   prompt: Come si dice "Vado in autobus"?
@@ -48,8 +48,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Vado a Pamplona in treno = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (in treno): il mezzo di trasporto prende "-z", e "-ez" dopo una consonante. "Iruñera" è la destinazione (a Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice
@@ -81,7 +80,7 @@ exercises:
     - { eu: "bizikletaz", es: "in bicicletta" }
     - { eu: "motorrez", es: "in moto" }
     - { eu: "hegazkinez", es: "in aereo" }
-    - { eu: "itsasontziz", es: "in barca" }
+    - { eu: "itsasontziz", es: "in nave" }
     - { eu: "taxiz", es: "in taxi" }
     - { eu: "metroz", es: "in metro" }
     - { eu: "Nola zoaz?", es: "Come vai?" }

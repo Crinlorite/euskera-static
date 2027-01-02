@@ -39,7 +39,7 @@ exercises:
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Es vèrbs acabadi en -tu/-du càmbien aguesta terminacion per "-tzen" entar aspècte abituau: esna**tu** → esna**tzen**.'
+  explanation: 'Es vèrbs acabadi en -tu/-du càmbien normaument aguesta terminacion per "-tzen" entar aspècte abituau: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (minjar) → forma abituau ___ (damb era terminacion der aspècte abituau).
@@ -111,7 +111,7 @@ Tà díder çò que hès toti es dies, eth basc emplegue er **aspècte abituau**
 
 | Finau deth vèrb | Sufixe abituau | Exemple |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (dempús de *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` darrèr de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` enes auti cassi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

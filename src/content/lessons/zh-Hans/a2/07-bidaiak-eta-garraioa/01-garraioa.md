@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **注意**：在巴斯克地区，人们常说的通勤火车是 *topoa*（即“鼹鼠号”，因为它在地下运行，往返于多诺斯蒂亚和昂代之间），而 *Euskotren* 则连接着海岸线。如果你听到有人说 *«topoa hartuko dugu»*，你就知道，他们指的是那趟绿色的小火车。
+> **注意**：在巴斯克地区，人们常说的通勤火车是 *topoa*（即“鼹鼠号”，因为它在地下运行，往返于多诺斯蒂亚和昂代之间），它是 *Euskotren* 的一条线路；*Euskotren* 还有一条线路途经沿海城镇，连接多诺斯蒂亚和毕尔巴鄂。如果你听到有人说 *«topoa hartuko dugu»*，你就知道，他们指的是那趟绿色的小火车。

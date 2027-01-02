@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **참고:** Euskal Herria에서 오래된 근교 열차는 *topoa*("두더지", 땅속으로 다녀서 붙은 이름으로 도노스티아와 앙다이 사이를 달립니다)이고, *Euskotren*은 해안 지역을 이어 줍니다. <em>«topoa hartuko dugu»</em>라는 말을 들으면 이제 알겠죠: 작은 초록색 기차입니다.
+> **참고:** Euskal Herria에서 오래된 근교 열차는 *topoa*("두더지", 터널이 많아서 붙은 이름으로 도노스티아와 앙다이 사이를 달립니다)이며, *Euskotren*의 노선 중 하나입니다. <em>«topoa hartuko dugu»</em>라는 말을 들으면 이제 알겠죠: 작은 초록색 기차입니다.

@@ -207,7 +207,7 @@ A2レベルでは、意見を述べることが**重要な能力**の一つで�
 2. **接尾辞 -ela は分詞ではなく、活用した動詞に付きます**：*etorriko da → etorriko **dela***。
 3. *Uste dut ondo dagoela*（良いと思う）と *ez dut uste ondo dagoenik*（良いとは思わない）は異なる接尾辞を使いますが、正式な「接続法」ではありません。
 
-> **教育上の注意点：** *Nire ustez + 文 + -lako + 文* という形式は、A2レベルで意見を述べ、論じる上で最も効果的なツールでしょう。模範例：
+> **教育上の注意点：** *Nire ustez + 文 + 文 + -lako* という形式は、A2レベルで意見を述べ、論じる上で最も効果的なツールでしょう。模範例：
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > （「私の意見では、バスク語を学ぶことは重要です。なぜなら、それは私たちの民族の言語だからです」）

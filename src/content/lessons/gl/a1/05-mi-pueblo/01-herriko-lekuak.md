@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" é a panadaría. "Oki(n)" relaciónase con "ogi" (pan) — o lugar do pan.'
+  explanation: '"Okindegia" é a panadaría. "Oki(n)" relaciónase con "ogi" (pan) — o lugar do panadeiro.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" é…'

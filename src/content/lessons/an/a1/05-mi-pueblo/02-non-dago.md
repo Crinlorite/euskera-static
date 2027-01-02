@@ -153,4 +153,4 @@ Pa decir **an ye** bella cosa, adhibe o sufixo **`-(e)an`** a o puesto:
 >
 > — *Eskerrik asko!*
 
-> **Truco:** *non* = "an" en basco. Cualsiquier respuesta a *non…?* leva un substantivo con sufixo `-(e)an` u un adverbio de puesto (*hemen*, *hor*, *han* — os veyerás en a siguient lección).
+> **Truco:** *non* = "an" en basco. Cualsiquier respuesta a *non…?* leva un substantivo con sufixo `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) u un adverbio de puesto (*hemen*, *hor*, *han* — os veyerás en a siguient lección).

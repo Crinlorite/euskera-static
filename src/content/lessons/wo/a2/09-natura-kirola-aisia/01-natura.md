@@ -129,7 +129,7 @@ Unite bu bees: **ci biti**. Tàmbali nanu ci barab bi — tund, gott, dex ak gé
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Fii, gis bu jaaxal a ngi: xur bi, gott bi, te sori fa géej gi.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ci lolli, gott bi am na melo yu rafet.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ci lolli, gott bi am na melo yu rafet: mboq, xonq, maroŋ.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Garab boobu màgget na lool: lu ëpp téeméer at. (Konparatif (comparatif) yu unite 04.)
 

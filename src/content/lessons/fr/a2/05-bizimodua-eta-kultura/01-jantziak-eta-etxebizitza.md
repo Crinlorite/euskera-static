@@ -210,4 +210,4 @@ Au niveau A1, tu as vu le vocabulaire de base des **vêtements** et de la **mais
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Note culturelle :** dans de nombreux villages basques, le commerce de proximité reste très fort. *Dendari* et *bezeroa* (client) ont généralement une relation proche : les questions sont directes, il y a moins de formalisme et on peut négocier les prix dans les petites boutiques. Apprends aussi à dire *eskerrik asko* et *agur* en partant — toujours.
+> **Note culturelle :** dans de nombreux villages basques, le commerce de proximité reste très fort. *Dendari* et *bezeroa* (client) ont généralement une relation proche : les questions sont directes et il y a moins de formalisme. Apprends aussi à dire *eskerrik asko* et *agur* en partant — toujours.

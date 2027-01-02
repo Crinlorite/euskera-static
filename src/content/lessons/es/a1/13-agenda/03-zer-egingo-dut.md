@@ -125,7 +125,7 @@ Lo mismo con el auxiliar transitivo (*ukan*) cuando hay objeto:
 
 ## La negación
 
-Para negar añade *ez* delante del auxiliar (que pasa a primera posición):
+Para negar añade *ez* delante del auxiliar (que pasa delante del verbo principal):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Mañana no iré a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — No veré la película.

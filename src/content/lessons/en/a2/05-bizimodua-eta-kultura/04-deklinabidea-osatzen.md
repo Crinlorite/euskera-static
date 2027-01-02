@@ -79,7 +79,7 @@ exercises:
     es: today's newspaper
 ---
 
-This integrative lesson reviews **four new declensions** that A2 adds to the A1 repertoire (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). These are the ones that appear on any A2 exam and complete the Basque "rose".
+This integrative lesson reviews **five new declensions** that A2 adds to the A1 repertoire (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). These are the ones that appear on any A2 exam and complete the Basque "rose".
 
 ## NORENTZAT — for whom (destinative)
 

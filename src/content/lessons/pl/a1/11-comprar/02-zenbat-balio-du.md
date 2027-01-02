@@ -112,7 +112,7 @@ Istnieją dwie częste struktury:
 - **Garestia da** — Jest drogie.
 - **Merkea da** — Jest tanie.
 - **Hau garestia da!** — To jest drogie!
-- **Merkeak ere ez!** — Tanie też nie są! (dosłownie: „nawet nie tanie”)
+- **Merkeak ere ez!** — Tanie też nie są! (dosłownie: „tanie też nie”)
 
 ## Płacenie i reszta
 

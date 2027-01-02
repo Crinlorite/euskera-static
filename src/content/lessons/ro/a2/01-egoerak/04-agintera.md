@@ -162,6 +162,6 @@ Imperativul este forma standard în:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Notă culturală:** în limba bască, tonul **poruncitor** al imperativului este atenuat de intonație și context, nu atât de des prin perifraze („ai putea...”). Însoțirea ordinului cu *mesedez* sau cu un zâmbet este de obicei suficientă. Dacă vrei ceva mai politicos, întreabă la viitor: *emango didazu...?* / *emango al didazu...?* (îmi dai...?, îmi vei da...?).

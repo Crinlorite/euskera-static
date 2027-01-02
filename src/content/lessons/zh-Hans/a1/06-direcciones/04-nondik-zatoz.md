@@ -135,7 +135,7 @@ exercises:
 | 非-a的元音结尾 (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | 辅音 (*Madril*, *lan*) | + etik；地名还可以 + tik（-n 或 -l 后为 + dik） | Madril → **Madriletik** / **Madrildik**；Gasteiz → **Gasteizetik** / **Gasteiztik**；Eibar → **Eibarretik** / **Eibartik**；lan → **lanetik** |
 
-> 注意：以辅音结尾的地名有两种变体（*Madriletik* / *Madrildik*），两种都正确；规范并不偏向哪一种。普通名词只接受 `-etik`（*lanetik*），所以这种形式永远不会错。
+> 注意：以辅音结尾的地名有两种变体（*Madriletik* / *Madrildik*），两种都正确；规范并不偏向哪一种。以辅音结尾的普通名词只接受 `-etik`（*lanetik*），所以在辅音之后用这种形式不会错。
 
 ## 例子
 
@@ -156,7 +156,7 @@ exercises:
 
 一般性的问题是 **Nondik nora?**：“从哪里到哪里？”。
 
-> **小技巧**：关于地点的三个基本问题是：***Non?***（在），***Nora?***（去），***Nondik?***（来）。对应的三个后缀是：**-an / -ra / -tik**。几乎所有关于地点的表达都离不开这三者。
+> **小技巧**：关于地点的三个基本问题是：***Non?***（在），***Nora?***（去），***Nondik?***（来）。对应的三个后缀是：**-(e)n / -ra / -tik**。几乎所有关于地点的表达都离不开这三者。
 
 ## NON / NORA / NONDIK 总结表
 

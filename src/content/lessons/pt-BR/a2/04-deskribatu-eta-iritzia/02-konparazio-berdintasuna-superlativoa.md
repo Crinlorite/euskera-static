@@ -127,7 +127,7 @@ Outra forma de igualdade, desta vez de **modo** ou **maneira**:
 | Português | Basco |
 |---|---|
 | Como você | *Zu **bezala*** / *Zure **moduan*** |
-| Faço como você | *Zuk egin duzun **moduan** egiten dut* |
+| Faço como você | *Zuk egiten duzun **moduan** egiten dut* |
 | Uma casa como a sua | *Zurea **bezalako** etxea* |
 | Fala como a mãe dele/dela | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Outra forma de igualdade, desta vez de **modo** ou **maneira**:
 
 ## Superlativo: *-en + a*
 
-Para "o mais...", você adiciona **-en** ao adjetivo ou advérbio + o artigo **-a**:
+Para "o mais...", você adiciona **-en** ao adjetivo + o artigo **-a**:
 
 | Adjetivo | Superlativo |
 |---|---|

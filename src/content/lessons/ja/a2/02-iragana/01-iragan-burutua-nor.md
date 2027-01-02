@@ -150,7 +150,7 @@ A1レベルで**最近の過去**（*joan naiz*、*jan dut*）についてはす
 
 ## 代表的なパターン
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — 昨日、私は午前中ずっと家にいました。
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — 昨日、私は午前中ずっと家にいました。
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — 去年、ガラシはフランスにいました。
 >

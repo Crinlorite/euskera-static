@@ -21,7 +21,7 @@ exercises:
   - 집에 올 것입니다
   - 집에 있습니다
   answer: 1
-  explanation: '"-tzen"이 없는 "Joan" + "naiz"는 최근 과거를 나타냅니다: "갔다". 목적지에는 -ra가 붙습니다: *etxera* (집에).'
+  explanation: '"-ten"이 없는 "Joan" + "naiz"는 최근 과거를 나타냅니다: "갔다". 목적지에는 -ra가 붙습니다: *etxera* (집에).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: 왜 "joan"은 dut가 아닌 naiz 조동사를 사용하나요?
@@ -31,7 +31,7 @@ exercises:
   - '불규칙 동사이기 때문에'
   - '1변화 동사이기 때문에'
   answer: 1
-  explanation: '목적어가 없는 동사(가다, 오다, 잠에서 깨다...)는 izan (naiz/zara/da)을 사용합니다. 목적어가 있는 동사는 ukan (dut/duzu/du)을 사용합니다.'
+  explanation: '목적어가 없는 동사(가다, 오다, 잠에서 깨다...)는 보통 izan (naiz/zara/da)을 사용합니다. 목적어가 있는 동사는 ukan (dut/duzu/du)을 사용합니다.'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: '"Maialen이 늦게 왔다"라고 말하고 싶습니다. 어떻게 말해야 할까요?'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: '그들은 갔다' }
 ---
 
-**자동사**는 **목적어를 갖지 않는** 동사입니다. 누구도 *무언가를 가지* 않습니다 — 그냥 *잠에서 깨고*, *가고*, *옵니다*. 바스크어에서는 이런 동사들은 **izan** (naiz, zara, da…) 조동사를 사용합니다. 최근 과거 시제의 공식은 다음과 같습니다:
+**자동사**는 **목적어를 갖지 않는** 동사입니다. 누구도 *무언가를 가지* 않습니다 — 그냥 *잠에서 깨고*, *가고*, *옵니다*. 바스크어에서는 이런 동사들은 보통 **izan** (naiz, zara, da…) 조동사를 사용합니다. 최근 과거 시제의 공식은 다음과 같습니다:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

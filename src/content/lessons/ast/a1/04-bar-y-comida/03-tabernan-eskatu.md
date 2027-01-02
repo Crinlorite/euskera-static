@@ -141,7 +141,7 @@ Cuando daquién t'ufre daqué:
 
 N'eusquera el "ei" típicu pa llamar l'atención ye **Aizu!** (informal y mui usáu) o **Mesedez!** (daqué más formal):
 
-> *Aizu, ebakia mesedez!* — ¡Ei, un cortáu por favor!
+> *Aizu, ebakia, mesedez!* — ¡Ei, un cortáu por favor!
 
 ## Comentar y estimar
 

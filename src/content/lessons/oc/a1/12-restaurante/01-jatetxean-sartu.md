@@ -125,7 +125,7 @@ Frases utiles:
 
 Per telefon o presenciaument, i a un guion quasi fix:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ei eth restaurant "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Bon dia! Ei eth restaurant "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Òc. Qué desiratz?
 >
@@ -146,7 +146,7 @@ Per telefon o presenciaument, i a un guion quasi fix:
 ## Frases que senteràs
 
 - **Itxaron pixka bat, mesedez.** — Esperatz un shinhau, se vos platz.
-- **Jarraitu mesedez.** — Seguitz, se vos platz (en tot senhalar era taula).
+- **Jarraitu, mesedez.** — Seguitz, se vos platz (en tot senhalar era taula).
 - **Hemen daukazue.** — Ací ac auetz.
 - **Karta nahi duzue?** — Voletz era carta?
 

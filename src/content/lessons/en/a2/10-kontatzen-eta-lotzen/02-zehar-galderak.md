@@ -118,7 +118,7 @@ Until now, you asked directly: *Etorriko da?* Now you'll learn to ask **indirect
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (There is no one-line rule: *da, gara, zara, dira* change the *-a* to *-en*; *du, dago* and those ending in a consonant add *-en*; those that end in a person marker — *duzu, dugu, dute* — and *dauka* take only *-n*; a final *-t* becomes *-da-*. Your ear will get it on its own in a couple of days.)
+How to attach the **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (There is no one-line rule: *da, gara, zara, dira* change the *-a* to *-en*; *du, dago* and those ending in a consonant add *-en* (a final *-r* doubles: *dator → datorren*); those that end in a person marker — *duzu, dugu, dute* — and *dauka* take only *-n*; a final *-t* becomes *-da-*. Your ear will get it on its own in a couple of days.)
 
 ## "Ea" — the wildcard word
 
@@ -138,7 +138,7 @@ That last standalone *ea…!* is pure spoken Basque: desire + suspense in one wo
 |---|---|
 | I don't know if… | *Ez dakit … -(e)n* |
 | Do you know if…? | *Badakizu … -(e)n?* |
-| Ask him/her if… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Ask him/her if… | *Galde iezaiozu ea … -(e)n* |
 | I don't remember if… | *Ez naiz gogoratzen … -(e)n* |
 | I'm not sure if… | *Ez nago ziur … -(e)n* |
 

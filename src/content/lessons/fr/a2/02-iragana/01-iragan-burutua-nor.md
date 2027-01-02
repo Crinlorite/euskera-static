@@ -150,7 +150,7 @@ Pour que la phrase exprime un passé révolu, le basque utilise des marqueurs te
 
 ## Structures typiques
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Hier, j'étais à la maison toute la matinée.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Hier, j'étais à la maison toute la matinée.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'année dernière, Garazi était en France.
 >

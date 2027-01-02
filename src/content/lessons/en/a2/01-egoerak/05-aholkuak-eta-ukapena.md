@@ -175,7 +175,7 @@ Typical phrases you'll see in bars, parks, and buses:
 - *EZ ERRE* — No smoking
 - *EZ UKITU* — Do not touch
 - *KONTUZ: ZAKURRA. EZ SARTU* — Warning: dog. Do not enter.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Do not walk in the middle of the road.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Do not walk in the middle of the road.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Please, do not make noise.
 
 > **Cultural note:** in many Basque towns, public signs are **bilingual** or only in Basque. Recognizing the most common prohibitions (*ez sartu, ez ukitu, ez erre, ez aparkatu*) helps you get around independently. It's a good exercise: when you walk through a Basque-speaking town, try to read all the signs before looking at the Spanish.

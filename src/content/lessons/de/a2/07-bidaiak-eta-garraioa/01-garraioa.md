@@ -133,4 +133,4 @@ Die Reise-Einheit beginnt. Erster Halt: **die Verkehrsmittel** und die Verben, u
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Hinweis:** Im Baskenland ist der Nahverkehrszug seit jeher der *topoa* (der „Maulwurf“, zwischen Donostia und Hendaye, weil er unter der Erde fährt) und *Euskotren* verbindet die Küste. Wenn du *«topoa hartuko dugu»* hörst, weißt du Bescheid: der kleine grüne Zug.
+> **Hinweis:** Im Baskenland ist der Nahverkehrszug seit jeher der *topoa* (der „Maulwurf“, zwischen Donostia und Hendaye, wegen der vielen Tunnel), eine Linie von *Euskotren*. Wenn du *«topoa hartuko dugu»* hörst, weißt du Bescheid: der kleine grüne Zug.

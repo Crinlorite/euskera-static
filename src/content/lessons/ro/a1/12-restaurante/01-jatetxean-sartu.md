@@ -125,7 +125,7 @@ Expresii utile:
 
 La telefon sau la fața locului, scenariul este aproape fix:
 
-> — *Egun on! „Kutixi” jatetxea al da?* — Este restaurantul „Kutixi”?
+> — *Egun on! „Kutixi” jatetxea al da?* — Bună dimineața! Este restaurantul „Kutixi”?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Da. Ce doriți?
 >
@@ -146,7 +146,7 @@ La telefon sau la fața locului, scenariul este aproape fix:
 ## Expresii pe care le vei auzi
 
 - **Itxaron pixka bat, mesedez.** — Așteptați puțin, vă rog.
-- **Jarraitu mesedez.** — Urmați-mă, vă rog (indicând masa).
+- **Jarraitu, mesedez.** — Urmați-mă, vă rog (indicând masa).
 - **Hemen daukazue.** — Poftiți.
 - **Karta nahi duzue?** — Doriți meniul?
 

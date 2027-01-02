@@ -31,7 +31,7 @@ exercises:
   - 'Prima exprimă un trecut recent, a doua un obicei'
   - 'Ambele înseamnă același lucru și sunt interschimbabile'
   answer: 1
-  explanation: 'Aceasta este cheia: participiul + auxiliar FĂRĂ -tzen este trecutul recent. Cu -tzen este habitual.'
+  explanation: 'Aceasta este cheia: participiul + auxiliar FĂRĂ -tzen/-ten este trecutul recent. Cu -tzen/-ten este habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Am mâncat (azi) = jan ___ (auxiliar pentru „eu + complement direct”).'

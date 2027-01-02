@@ -111,13 +111,13 @@ La A1 ai acoperit profesiile clasice (*medikua, ikaslea, irakaslea, sukaldaria*)
 
 ## Sufixul -**dun** („care are/poartă”)
 
-Amintește-ți acest sufix de la A1 — productiv în meserii:
+Amintește-ți acest sufix de la A1:
 
 | Română | Bască |
 |---|---|
 | Vorbitor de bască | *euskalduna* |
 | Campion (care are *txapela*) | *txapelduna* |
-| Camionagiu | *kamioiduna* |
+| Cu barbă | *bizarduna* |
 
 ## A vorbi despre muncă
 

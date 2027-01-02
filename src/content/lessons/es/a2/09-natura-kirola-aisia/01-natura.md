@@ -96,7 +96,7 @@ Nueva unidad: **aire libre**. Empezamos por el escenario — monte, bosque, río
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Desde aquí hay una vista impresionante: el valle, el bosque y a lo lejos el mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En otoño el bosque tiene colores preciosos.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En otoño el bosque tiene colores preciosos: amarillo, rojo, marrón.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Ese árbol es muy viejo: más de cien años. (Comparativos de la unidad 04.)
 

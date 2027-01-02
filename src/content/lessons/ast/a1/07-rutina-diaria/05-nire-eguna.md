@@ -156,4 +156,4 @@ Sigui esta plantía cola to información real. Ye la meyor manera de fixar lo de
 - *Beti* — siempre
 - *Inoiz ez* — nunca
 
-> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — la comida de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadriella y a les 11h daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.
+> **Nota cultural:** n'Euskal Herria muncha xente come (*bazkaldu*) ente les 14:00 y les 15:00 y cena (*afaldu*) bien sero, sobre les 21:00-22:00. *Hamaiketakoa* — la comida de les once de la mañana, polo xeneral un pintxo o bocadiellu — ye una institución. Si vas a una cuadriella y a les 11:00 daquién diz *hamaiketakoa egitera goaz*, yá sabes lo que toca.

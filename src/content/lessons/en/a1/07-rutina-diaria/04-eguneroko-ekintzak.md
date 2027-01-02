@@ -111,7 +111,7 @@ To say what you do every day, Basque uses the **habitual aspect**: you take the 
 
 | Verb ending | Habitual suffix | Example |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (**-ten** after *s, z, x*) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` after *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` in all other cases | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

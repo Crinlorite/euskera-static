@@ -205,9 +205,9 @@ To express **cause** ("because"), you have two ways:
 
 1. **Don't forget the two sides: -ela in the affirmative, -enik in a negative opinion.**
 2. **The suffix -ela attaches to the conjugated verb**, not the participle: *etorriko da → etorriko **dela***.
-3. *Uste dut ondo dagoela* (I think it's okay) and *ez dut uste ondo dagoenik* (I don't think it's okay) use different suffixes, but there isn't a formal "subjunctive" mood.
+3. *Uste dut ondo dagoela* (I think it's okay) and *ez dut uste ondo dagoenik* (I don't think it's okay) use different suffixes, but the verb stays in the indicative in both. Basque does have a subjunctive (*etor dadin*), but it isn't used here.
 
-> **Teaching note:** the formula *Nire ustez + clause + -lako + clause* is probably the most useful A2-level tool for giving and arguing an opinion. Model example:
+> **Teaching note:** the formula *Nire ustez + clause + clause + -lako* is probably the most useful A2-level tool for giving and arguing an opinion. Model example:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("In my opinion, learning Basque is important because it is the language of our people".)

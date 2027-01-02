@@ -52,7 +52,7 @@ exercises:
   - '21:00etan'
   - '09:00etan'
   - 9etan
-  explanation: '*Bederatzietan* — "в девет" (инесив в множествено число при часовете).'
+  explanation: '*Bederatzietan* — "в девет" (инесив в множествено число при часовете; изключение: *ordu batean* — "в един").'
 - id: ex-laf-fc
   type: flashcards
   cards:

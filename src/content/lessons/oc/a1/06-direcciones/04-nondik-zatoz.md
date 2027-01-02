@@ -156,7 +156,7 @@ Ei fòrça freqüent combinar-les en ua soleta frasa: **"d'on entà on"**.
 
 Era qüestion generau ei **Nondik nora?**: "d'on entà on?".
 
-> **Mini-truc:** es tres qüestions basiques de lòc son: ***Non?*** (èster), ***Nora?*** (anar), ***Nondik?*** (vier). E es tres sufixes corresponents son: **-an / -ra / -tik**. Quasi tot çò que diràs sus lòcs cap en aguest trio.
+> **Mini-truc:** es tres qüestions basiques de lòc son: ***Non?*** (èster), ***Nora?*** (anar), ***Nondik?*** (vier). E es tres sufixes corresponents son: **-(e)n / -ra / -tik**. Quasi tot çò que diràs sus lòcs cap en aguest trio.
 
 ## Taula resum NON / NORA / NONDIK
 

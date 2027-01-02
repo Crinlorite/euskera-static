@@ -55,7 +55,7 @@ exercises:
 Bi ha dos trazas igualment correctas de preguntar o nombre:
 
 - **Zein da zure izena?** — "Cuál ye o tuyo nombre?"
-- **Zure izena zein da?** — l'orden d'as parolas puede variar; totas dos son naturals.
+- **Zure izena zein da?** — l'orden d'as parolas puede variar; todas dos son naturals.
 
 ## Estructura
 

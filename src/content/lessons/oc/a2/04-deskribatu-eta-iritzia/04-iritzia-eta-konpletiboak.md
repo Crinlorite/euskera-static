@@ -207,7 +207,7 @@ Tà exprimir era **causa** ("perque"), as dues vies:
 2. **Eth sufixe -ela se pegue ath vèrb conjugat**, non ath participi: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (creigui qu'ei ben) e *ez dut uste ondo dagoenik* (non creigui que sigue ben) empleguen sufixes diferents mès non un "subjontiu" formau.
 
-> **Nòta pedagogica:** era formula *Nire ustez + frasa + -lako + frasa* ei probablament er esturment d'A2 mès rentable tà opinar e argumentar. Exemple modèl:
+> **Nòta pedagogica:** era formula *Nire ustez + frasa + frasa damb -lako* ei probablament er esturment d'A2 mès rentable tà opinar e argumentar. Exemple modèl:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Segontes era mia opinion, apréner basc ei important perque ei era lengua deth nòste pòble".)

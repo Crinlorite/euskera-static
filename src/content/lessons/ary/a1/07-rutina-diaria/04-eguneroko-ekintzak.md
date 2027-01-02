@@ -111,7 +111,7 @@ exercises:
 
 | آخر الفعل | اللاحقة ديال العادة | مثال |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (من بعد *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` من بعد *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` فباقي الحالات | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

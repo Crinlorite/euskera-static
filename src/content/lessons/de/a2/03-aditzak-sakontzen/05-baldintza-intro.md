@@ -12,7 +12,7 @@ covers:
 exercises:
 - id: ex-a2-ad5-mc1
   type: multiple-choice
-  prompt: '„Aberatsa banaiz, etxe bat erosiko dut“ hier bedeutet „banaiz“...'
+  prompt: 'In „Aberatsa banaiz, etxe bat erosiko dut“ bedeutet „banaiz“ …'
   options:
     - "Ich bin (irgendwo / in einem Zustand)"
     - "Ich bin"

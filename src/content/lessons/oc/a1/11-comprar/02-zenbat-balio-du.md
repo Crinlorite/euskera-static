@@ -111,7 +111,7 @@ I a dues estructures freqüentes:
 - **Kiloa X eurotan dago** — Eth quilò ei a X èuros.
    - *Kiloa hamar eurotan dago.* → Eth quilò ei a 10 èuros.
 
-> *Eurotan* ei "en èuros" (inesiu); tanben se ditz *euroan*: *Kiloa hamar euroan dago*. Ena parla de cada dia tanben ei fòrça comun sénter simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
+> *Eurotan* ei "en èuros" (inessiu); tanben se ditz *euroan*: *Kiloa hamar euroan dago*. Ena parla de cada dia tanben ei fòrça comun sénter simplament "*Hamar euro*" sense vèrb, ath parièr qu'en aranés.
 
 ## Se te semble car o barat
 

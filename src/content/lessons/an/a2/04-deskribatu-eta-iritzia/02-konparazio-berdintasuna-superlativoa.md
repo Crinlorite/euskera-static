@@ -127,7 +127,7 @@ Atra forma d'igualdat, ista vegada de **modo** u **manera**:
 | Aragonés | Basco |
 |---|---|
 | Como tu | *Zu **bezala*** / *Zure **moduan*** |
-| Faigo como tu | *Zuk egin duzun **moduan** egiten dut* |
+| Faigo como tu | *Zuk egiten duzun **moduan** egiten dut* |
 | Una casa como a tuya | *Zurea **bezalako** etxea* |
 | Charra como su mai | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Atra forma d'igualdat, ista vegada de **modo** u **manera**:
 
 ## Superlativo: *-en + a*
 
-Pa "o más..." adhibes **-en** a l'adchectivo u adverbio + l'articlo **-a**:
+Pa "o más..." adhibes **-en** a l'adchectivo + l'articlo **-a** (os adverbios van sin articlo: *gehien*, *azkarren*):
 
 | Adchectivo | Superlativo |
 |---|---|

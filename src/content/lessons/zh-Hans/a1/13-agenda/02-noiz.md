@@ -156,4 +156,4 @@ exercises:
 - *Datorren astean lan asko izango dut.* — 我下周有很多工作。
 - *Asteburu honetan ez dut planik.* — 我这个周末没有计划。
 
-> **文化小贴士：** 在巴斯克语中，作为一天中时段的“早上”是 *goiza*，而作为第二天的“明天”是 *bihar*。短语 *bihar goizean*（“明天早上”）将两者结合在一起。在初学者的对话中，很容易搞错这个细微差别，所以最好从一开始就牢牢记住。
+> **文化小贴士：** 在巴斯克语中，作为一天中时段的“早上”是 *goiza*，而作为第二天的“明天”是 *bihar*。短语 *bihar goizean*（“明天早上”）将两者结合在一起。

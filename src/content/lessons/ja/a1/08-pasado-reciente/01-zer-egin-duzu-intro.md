@@ -31,7 +31,7 @@ exercises:
   - '1つ目は最近の過去、2つ目は習慣です'
   - '両方とも同じ意味で、置き換えられます'
   answer: 1
-  explanation: これがポイントです。分詞 + 助動詞で *-tzen* がない形は最近の過去を表します。*-tzen* が付くと習慣を表します。
+  explanation: これがポイントです。分詞 + 助動詞で *-tzen/-ten* がない形は最近の過去を表します。*-tzen/-ten* が付くと習慣を表します。
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: '私は食べました（今日） = jan ___ （「私 + 目的語」の助動詞）。'

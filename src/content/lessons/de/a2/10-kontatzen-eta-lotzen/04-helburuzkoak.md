@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: um zu lernen (mit Bewegung)
   - eu: bazkaltzera
-    es: um zu essen (mit Bewegung)
+    es: um zu Mittag zu essen (mit Bewegung)
   - eu: erostera noa
     es: ich gehe kaufen
   - eu: bisitatzera etorri dira
@@ -115,7 +115,7 @@ Die Frage: ***Zertarako**?* (wofür?) → *Horretarako* (dafür).
 
 ## -TZERA: „hin, um zu“ (mit Bewegungsverben)
 
-Wenn eine Bewegung stattfindet – *joan, etorri, atera, igo…* – verwendet das Baskische **-tzera**:
+Wenn man sich irgendwohin begibt, um dort etwas zu tun – *joan, etorri, atera, igo…* –, verwendet das Baskische **-tzera**:
 
 > *Ogia **erostera** noa.* – Ich gehe Brot kaufen.
 >
@@ -129,7 +129,7 @@ Die Frage: ***Zertara** etorri zara?* (Wozu bist du gekommen?) → *Laguntzera!*
 
 ## Die Verteilungsregel (Spickzettel)
 
-| Gibt es Bewegung? | Suffix | Beispiel |
+| Gehst oder kommst du, um es dort zu tun? | Suffix | Beispiel |
 |---|---|---|
 | Nein – es ist ein „um zu“ | **-tzeko** | *Hau ikasteko da* |
 | Ja – du gehst/kommst, um zu | **-tzera** | *Ikastera noa* |

@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: A már ismert sorrendjelzők (*lehenengo, gero, azkenik*) + jövő idő = a tökéletes terv. A többi lehetetlen igeidőket kever (atzo/bihar rossz igeidővel).
+  explanation: A már ismert sorrendjelzők (*lehenengo, gero*) + jövő idő = a tökéletes terv. A többi lehetetlen igeidőket kever (atzo/bihar rossz igeidővel).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Beteszem a fürdőruhát a bőröndbe = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Hová megyünk?'
   - eu: Txartelak erosiko ditugu
-    es: Jegyeket venni
+    es: Megvesszük a jegyeket
   - eu: Hotela erreserbatuko dugu
-    es: Szállást foglalni
+    es: Lefoglaljuk a szállodát
   - eu: Maleta prestatuko dut
-    es: Bőröndöt pakolni
+    es: Összepakolom a bőröndöt
   - eu: Ez ahaztu kargagailua!
     es: Ne felejtsd a töltőt!
   - eu: Aurrekontua zenbatekoa da?

@@ -130,7 +130,7 @@ En A1 vederes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a 
 | | bufanda | *bufanda / lepokoa* |
 | | guants | *eskularruak* |
 | | caucetes | *galtzerdiak* |
-| | gòrra | *txapela* (bòina tipica) / *kapela* |
+| | bòina / chapèu | *txapela* (bòina tipica) / *kapela* |
 
 ## Ena botiga de vestits
 
@@ -232,4 +232,4 @@ En A1 vederes eth vocabulari basic de **vestits** e **casa**. En A2 l'amplies a 
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nòta culturau:** en fòrça pòbles bascs eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte propdan: es qüestions son dirèctes, i a mens de formalisme e se pòden negociar es prètzes enes botigues petites. Apren tanben a díder *eskerrik asko* e *agur* en gésser — tostemp.
+> **Nòta culturau:** en fòrça pòbles bascs eth comèrç de proximitat ei encara fòrt. *Dendari* e *bezeroa* (client) an soent un tracte propdan: es qüestions son dirèctes e i a mens de formalisme. Apren tanben a díder *eskerrik asko* e *agur* en gésser — tostemp.

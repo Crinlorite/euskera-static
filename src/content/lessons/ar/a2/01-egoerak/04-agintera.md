@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **ملاحظة ثقافية:** في اللغة الباسكية، يتم تخفيف النبرة **الآمرة** لصيغة الأمر من خلال التنغيم والسياق، وليس غالبًا باستخدام صيغ التفافية ("هل يمكنك..."). عادة ما يكون إرفاق الأمر بكلمة *mesedez* أو بابتسامة كافيًا. إذا أردت شيئًا أكثر تهذيبًا، اسأل بصيغة المستقبل: *emango didazu...?* / *emango al didazu...?* (هل تعطيني...؟، هل ستعطيني...؟).

@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: "\"Mahai bat bi lagunentzat\" = \"една маса за двама души\". *-entzat* е \"за\"; ако отпред има число, името е без член (bi lagun + -entzat)."
+  explanation: "\"Mahai bat bi lagunentzat\" = \"една маса за двама души\". *-entzat* е \"за\"; ако отпред има число, името обикновено е без член (bi lagun + -entzat)."
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '"Erreserba egin nahi dut" означава…'
@@ -125,7 +125,7 @@ exercises:
 
 По телефона или на място сценарият е почти постоянен:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Ресторант "Кутиши" ли е?
+> — *Egun on! "Kutixi" jatetxea al da?* — Добро утро! Ресторант "Кутиши" ли е?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Да. Какво желаете?
 >
@@ -146,7 +146,7 @@ exercises:
 ## Изрази, които ще чуеш
 
 - **Itxaron pixka bat, mesedez.** — Почакайте малко, моля.
-- **Jarraitu mesedez.** — Заповядайте насам (посочвайки масата).
+- **Jarraitu, mesedez.** — Заповядайте насам (посочвайки масата).
 - **Hemen daukazue.** — Ето.
 - **Karta nahi duzue?** — Искате ли менюто?
 

@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "“我可以试穿这条裤子吗？” = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = 试穿。使用情态动词（ahalera）：**proba ditzaket**（复数形式：“praka”这个词是复数）。'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

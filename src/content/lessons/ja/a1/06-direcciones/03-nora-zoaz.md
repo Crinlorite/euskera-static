@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: 買い物に
   - eu: bazkaltzera
-    es: 食べに
+    es: 昼食を食べに
   - eu: ikastera
     es: 勉強しに
 - id: ex-nz-mp

@@ -14,7 +14,7 @@ covers:
 exercises:
 - id: ex-a2-bz3-mc1
   type: multiple-choice
-  prompt: '„San Joan sua“ da…'
+  prompt: '„San Joan sua“ ist …'
   options:
     - "Das Fest der Arbeit"
     - "Das Johannisfeuer"
@@ -102,7 +102,7 @@ Diese Lektion gibt dir die Werkzeuge, um über **Feste und Bräuche** zu spreche
 | Brauch | *ohitura* |
 | Feuer | *sua* |
 | Feuerwerk | *su artifizialak* |
-| Tanzfest im Freien | *dantzaldia* |
+| Tanzfest | *dantzaldia* |
 | Prozession | *prozesioa* |
 | Wettbewerb | *lehiaketa* |
 | Wimpel / Fähnchen | *banderatxoak* |

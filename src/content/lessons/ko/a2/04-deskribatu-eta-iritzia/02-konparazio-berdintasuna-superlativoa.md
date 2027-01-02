@@ -127,7 +127,7 @@ exercises:
 | 한국어 | 바스크어 |
 |---|---|
 | 너처럼 | *Zu **bezala*** / *Zure **moduan*** |
-| 나는 네가 한 것처럼 한다 | *Zuk egin duzun **moduan** egiten dut* |
+| 나는 네가 한 것처럼 한다 | *Zuk egiten duzun **moduan** egiten dut* |
 | 네 것과 같은 집 | *Zurea **bezalako** etxea* |
 | 그의 엄마처럼 말해 | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ exercises:
 
 ## 최상급: *-en + a*
 
-"가장 ...한"을 표현하려면 형용사나 부사에 **-en**을 붙이고 관사 **-a**를 더합니다:
+"가장 ...한"을 표현하려면 형용사에 **-en**을 붙이고 관사 **-a**를 더합니다:
 
 | 형용사 | 최상급 |
 |---|---|

@@ -207,7 +207,7 @@ Per esprimere la **causa** ("perché"), hai due modi:
 2. **Il suffisso -ela si attacca al verbo coniugato**, non al participio: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (credo che stia bene) e *ez dut uste ondo dagoenik* (non credo che stia bene) usano suffissi diversi ma non un "congiuntivo" formale.
 
-> **Nota didattica:** la formula *Nire ustez + frase + -lako + frase* è probabilmente lo strumento di livello A2 più efficace per esprimere opinioni e argomentare. Esempio modello:
+> **Nota didattica:** la formula *Nire ustez + frase + frase + -lako* è probabilmente lo strumento di livello A2 più efficace per esprimere opinioni e argomentare. Esempio modello:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Secondo me, imparare il basco è importante perché è la lingua del nostro popolo".)

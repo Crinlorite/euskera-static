@@ -110,13 +110,13 @@ O A1 cobria as clássicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2, vo
 
 ## O sufixo -**dun** ("que tem/possui")
 
-Lembre-se deste sufixo do A1 — produtivo em profissões:
+Lembre-se deste sufixo do A1:
 
 | Português | Basco |
 |---|---|
 | Falante de basco | *euskalduna* |
 | Campeão (que tem a txapela) | *txapelduna* |
-| Caminhoneiro | *kamioiduna* |
+| De barba | *bizarduna* |
 
 ## Falar sobre o trabalho
 

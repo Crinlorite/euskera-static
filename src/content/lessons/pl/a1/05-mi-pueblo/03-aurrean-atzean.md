@@ -171,4 +171,4 @@ Szybkie przykłady:
 >
 > — *Bai, hor dago!* — Tak, tam jest!
 
-> **Wskazówka:** wszystkie określenia miejsca mają już wbudowany przyrostek `-an` (*aurre-an*, *atze-an*, *azpi-an*…). Nie musisz nic więcej dodawać.
+> **Wskazówka:** określenia położenia zakończone na `-an` mają ten przyrostek już wbudowany (*aurre-an*, *atze-an*, *azpi-an*…). Nie musisz nic więcej dodawać.

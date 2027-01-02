@@ -31,7 +31,7 @@ exercises:
   - '"Irakurri nuen" = czytałem; "irakurtzen nuen" = będę czytać'
   - '"Irakurri nuen" = czytam; "irakurtzen nuen" = przeczytałem'
   answer: 0
-  explanation: 'To kluczowe przeciwieństwo z poziomu A2: imiesłów = czynność jednorazowa; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
+  explanation: 'To kluczowe przeciwieństwo z poziomu A2: imiesłów + czasownik posiłkowy w czasie przeszłym = czynność zakończona; -tzen + czasownik posiłkowy w czasie przeszłym = nawyk lub czynność trwająca.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Jako dziecko grałem w piłkę nożną = Txikitan futbolean ___ nuen."
@@ -187,4 +187,4 @@ Te określenia sugerują użycie czasu przeszłego niedokonanego / formy nawykow
 2. **Nie tłumacz dosłownie form opisowych**: w języku baskijskim sam czas przeszły niedokonany (*-tzen + nuen*) wystarcza do opisywania stanów i tła w przeszłości, bez potrzeby dodawania *ari*.
 3. **Czasownik posiłkowy jest ten sam** co w czasie dokonanym z imiesłowem (*nintzen, nuen*); zmienia się tylko forma głównego czasownika.
 
-> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co się robiło regularnie?” lub „jaki ktoś był?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „co się robiło w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (progresiboa).
+> **Praktyczne podsumowanie:** jeśli zdanie odpowiada na pytanie „co się stało?” → *imiesłów + czasownik posiłkowy* (burutua). Jeśli odpowiada na „co się robiło regularnie?” → *-tzen + czasownik posiłkowy w czasie przeszłym* (ez-burutua). Jeśli odpowiada na „jaki ktoś był?” → samo *nintzen, zen...* (*altua zen*, był wysoki). Jeśli odpowiada na „co się robiło w tamtym konkretnym momencie?” → *-tzen ari + izan w czasie przeszłym* (progresiboa).

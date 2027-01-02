@@ -21,7 +21,7 @@ exercises:
   - 我会回家
   - 我在家
   answer: 1
-  explanation: '"*Joan*" + "*naiz*" 不带 *-tzen* 表示最近过去时：“我去了”。目的地使用后缀 *-ra*：*etxera* (回家)。'
+  explanation: '"*Joan*" + "*naiz*" 不带 *-ten* 表示最近过去时：“我去了”。目的地使用后缀 *-ra*：*etxera* (回家)。'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: 为什么 "joan" 使用助动词 naiz 而不是 dut？
@@ -31,7 +31,7 @@ exercises:
   - '因为它是一个不规则动词'
   - '因为它属于第一变位动词'
   answer: 1
-  explanation: '不带宾语的动词（去、来、醒来……）使用 izan (naiz/zara/da)。带宾语的动词使用 ukan (dut/duzu/du)。'
+  explanation: '不带宾语的动词（去、来、醒来……）通常使用 izan (naiz/zara/da)。带宾语的动词使用 ukan (dut/duzu/du)。'
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 你想说“Maialen 来晚了”。应该怎么说？
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: '他们/她们去了' }
 ---
 
-**不及物动词**是**不带宾语**的动词：没有人会*去某物*——一个人只是*醒来*、*去*、*来*。在巴斯克语中，这些动词使用助动词 **izan** (naiz, zara, da…)。最近过去时的公式是：
+**不及物动词**是**不带宾语**的动词：没有人会*去某物*——一个人只是*醒来*、*去*、*来*。在巴斯克语中，这些动词通常使用助动词 **izan** (naiz, zara, da…)。最近过去时的公式是：
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

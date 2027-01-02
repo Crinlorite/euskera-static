@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-すべての要素に注目してください：*jaio zen / hazi zen* (NOR)、*egin zituen / irakasten zien* (NORK と NORI)、*zeuden / zegoen* (描写)… **A2レベルの過去形がすべてこの一段落に詰まっています。**
+すべての要素に注目してください：*jaio zen / hazi zen* (NOR)、*egin zituen / irakasten zien* (NORK と NORI)、*zeuden* (描写)… **A2レベルの過去形がすべてこの一段落に詰まっています。**
 
 ## あなたの番：骨組み
 

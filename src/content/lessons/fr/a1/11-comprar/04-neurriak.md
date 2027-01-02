@@ -144,4 +144,4 @@ Exemples typiques chez le primeur :
 - *Litro bat esne hartuko dut.* — Je vais prendre un litre de lait.
 - *Bi botila ur, mesedez.* — Deux bouteilles d'eau, s'il vous plaît.
 
-> **Note culturelle :** sur les marchés (*azoka*) et les places traditionnelles, on pèse encore tout « à l'œil » : tu demandes *kilo bat sagar* et le vendeur ajuste jusqu'à atteindre le poids exact. Il est courant d'entendre *pixka bat gehiago, mesedez* pendant que la balance monte.
+> **Note culturelle :** sur les marchés (*azoka*) et les places traditionnelles, on pèse encore les produits devant toi : tu demandes *kilo bat sagar* et le vendeur ajuste jusqu'à atteindre le poids exact. Il est courant d'entendre *pixka bat gehiago, mesedez* pendant que la balance monte.

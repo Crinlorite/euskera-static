@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" mooy bitiku mburu. "Oki(n)" ànd na ak "ogi" (mburu) — barabu mburu bi.'
+  explanation: '"Okindegia" mooy bitiku mburu. "Oki(n)" ànd na ak "ogi" (mburu) — barabu defarkatu mburu.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" mooy…'

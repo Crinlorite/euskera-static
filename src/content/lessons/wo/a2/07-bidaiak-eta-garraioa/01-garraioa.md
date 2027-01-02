@@ -133,4 +133,4 @@ Unite bu tukki bi tàmbali na. Are bu njëkk: **jumtukaayi tukki yi** ak jëf yi
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Kàddu:** ci Euskal Herria, tren bu jege bi, bu ñu xamoon, mooy *topoa* (rab wu suuf bi, ci diggante Donostia ak Hendaia, ndax dafay dem ci suuf) te *Euskotren* mooy dajale tefes gi. Bu nga dégg *«topoa hartuko dugu»*, xam nga: tren bu wert bu ndaw bi.
+> **Kàddu:** ci Euskal Herria, tren bu jege bi, bu ñu xamoon, mooy *topoa* (rab wu suuf bi, ci diggante Donostia ak Hendaia, ndax tunel yu bare yi muy jaar), benn ci liñu *Euskotren* yi. Bu nga dégg *«topoa hartuko dugu»*, xam nga: tren bu wert bu ndaw bi.

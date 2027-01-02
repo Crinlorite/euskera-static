@@ -150,7 +150,7 @@ Hogy a mondat lezárt múltnak hangozzék, a baszk időhatározókat használ:
 
 ## Tipikus minták
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Tegnap egész délelőtt otthon voltam.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Tegnap egész délelőtt otthon voltam.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Tavaly Garazi Franciaországban volt.
 >

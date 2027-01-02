@@ -133,4 +133,4 @@ Zaczynamy rozdział o podróżowaniu. Pierwszy przystanek: **środki transportu*
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Uwaga:** w Kraju Basków pociąg podmiejski od zawsze nazywa się *topoa* („kret”, między Donostią a Hendaye, ponieważ jedzie pod ziemią), a *Euskotren* łączy wybrzeże. Jeśli usłyszysz *«topoa hartuko dugu»*, już wiesz: chodzi o ten zielony pociąg.
+> **Uwaga:** w Kraju Basków pociąg podmiejski od zawsze nazywa się *topoa* („kret”, między Donostią a Hendaye, ze względu na liczne tunele) i jest jedną z linii *Euskotren*. Jeśli usłyszysz *«topoa hartuko dugu»*, już wiesz: chodzi o ten zielony pociąg.

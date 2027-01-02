@@ -171,4 +171,4 @@ Ua manèra fòrça naturau de presentar a ua persona ei díder 3-4 trèts seguit
 
 > *Nire ama oso jatorra eta atsegina da. Lasaia da, baina nire aita urduria da. Anaia bihurri samarra da, baina ni zintzoa naiz!*
 >
-> Ma mair ei fòrça simpatica e amable. Ei tranquilla, mès eth mèn pair ei nerviós. Eth mèn frair ei pro trast, mès jo sò formau!
+> Ma mair ei fòrça simpatica e amabla. Ei tranquilla, mès eth mèn pair ei nerviós. Eth mèn frair ei pro trast, mès jo sò formau!

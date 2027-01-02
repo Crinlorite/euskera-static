@@ -162,6 +162,6 @@ The imperative is the standard form in:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Cultural note:** in Basque, the **bossy** tone of the imperative is softened by intonation and context, not so often with periphrasis ("could you..."). Accompanying the command with *mesedez* or a smile is usually enough. If you want something more polite, ask in the future: *emango didazu...?* / *emango al didazu...?* (will you give me...?, would you give me...?).

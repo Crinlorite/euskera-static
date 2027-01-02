@@ -31,7 +31,7 @@ exercises:
   - 'La primera ye pasáu recién, la segunda ye habitual'
   - 'Les dos signifiquen lo mesmo y son intercambiables'
   answer: 1
-  explanation: 'Esa ye la clave: el participiu + auxiliar ensin *-tzen* ye pasáu recién. Con *-tzen* ye habitual.'
+  explanation: 'Esa ye la clave: el participiu + auxiliar ensin *-tzen/-ten* ye pasáu recién. Con *-tzen/-ten* ye habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Comí (güei) = jan ___ (auxiliar pa «yo + oxetu»).'

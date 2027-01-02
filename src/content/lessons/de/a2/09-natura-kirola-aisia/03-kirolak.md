@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Zweite Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen. Und im Baskenland gehören dazu auch Sportarten, die du nirgendwo sonst auf der Welt sehen wirst.
+Dritte Station dieser Einheit: **der Sport** – zum Mitmachen und zum Zuschauen. Und im Baskenland gehören dazu auch Sportarten, die du nirgendwo sonst auf der Welt sehen wirst.
 
 ## Klassische Sportarten
 

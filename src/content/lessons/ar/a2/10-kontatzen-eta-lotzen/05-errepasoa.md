@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'سؤال غير مباشر في المستقبل: egongo da → egongo de**n**. باستخدام -la ستكون جملة توكيدية («أنه مفتوح»)، وليس سؤالًا.'
+  explanation: 'سؤال غير مباشر في المستقبل: egongo da → egongo de**n**. باستخدام -la ستكون جملة توكيدية («أنه سيكون مفتوحًا»)، وليس سؤالًا.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: مراجعة · عندما كنت صغيرة، كنت أعتاد الذهاب إلى الشاطئ = *txikia* ___, *hondartzara joan ohi nintzen*.

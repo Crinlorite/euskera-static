@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: 사러
   - eu: bazkaltzera
-    es: 먹으러
+    es: 점심 먹으러
   - eu: ikastera
     es: 공부하러
 - id: ex-nz-mp

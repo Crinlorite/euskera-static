@@ -21,10 +21,10 @@ exercises:
   - 'Non dago denda?'
   - 'Zenbat urte ditu?'
   answer: 1
-  explanation: '„Zenbat balio du?“ ist wörtlich „was kostet es?“. Umgangssprachlicher wird auch „*Zenbat da?*“ verwendet.'
+  explanation: '„Zenbat balio du?“ ist wörtlich „wie viel kostet es?“. Umgangssprachlicher wird auch „*Zenbat da?*“ verwendet.'
 - id: ex-prec-mc2
   type: multiple-choice
-  prompt: '„Kiloa zortzi eurotan dago“ bedeutet…'
+  prompt: '„Kiloa zortzi eurotan dago“ bedeutet …'
   options:
   - Das Kilo kostet acht Euro
   - Das Kilo ist ausverkauft

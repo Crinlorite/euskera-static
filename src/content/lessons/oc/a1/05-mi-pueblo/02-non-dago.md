@@ -153,4 +153,4 @@ Entà díder **a on ei** quauquarren, ahig eth sufixe **`-(e)an`** ath lòc:
 >
 > — *Eskerrik asko!*
 
-> **Truc:** *non* = "a on" en basc. Tota responsa a *non…?* pòrte un substantiu damb eth sufixe `-(e)an` o un advèrbi de lòc (*hemen*, *hor*, *han* — les veiràs ena leçon següenta).
+> **Truc:** *non* = "a on" en basc. Normaument, era responsa a *non…?* pòrte un substantiu damb eth sufixe `-(e)an` o `-(e)n` (*kalean*, *Bilbon*, *Madrilen*) o un advèrbi de lòc (*hemen*, *hor*, *han* — les veiràs ena leçon següenta).

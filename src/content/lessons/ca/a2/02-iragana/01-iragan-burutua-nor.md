@@ -20,7 +20,7 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* és el passat d''*izan* per a "jo": "jo era / jo estava".'
+  explanation: '*Nintzen* és el passat d''*izan* per a "jo": "jo era / jo vaig ser".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" vol dir…'
@@ -150,7 +150,7 @@ Perquè la frase soni a passat tancat, el basc fa servir marcadors temporals:
 
 ## Patrons típics
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ahir vaig estar a casa tot el matí.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ahir vaig estar a casa tot el matí.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'any passat la Garazi estava a França.
 >

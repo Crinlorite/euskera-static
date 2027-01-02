@@ -14,7 +14,7 @@ exercises:
     prompt: '"Etxera joan naiz" significa…'
     options: ["Voy a casa", "He ido a casa", "Vendré a casa", "Estoy en casa"]
     answer: 1
-    explanation: '"Joan" + "naiz" sin -tzen marca pasado reciente: "he ido". El destino lleva -ra: *etxera* (a casa).'
+    explanation: '"Joan" + "naiz" sin -ten marca pasado reciente: "he ido". El destino lleva -ra: *etxera* (a casa).'
   - id: ex-03-jn-mc2
     type: multiple-choice
     prompt: '¿Por qué "joan" usa el auxiliar naiz y no dut?'
@@ -24,7 +24,7 @@ exercises:
     - 'Porque es un verbo irregular'
     - 'Porque es un verbo de la primera conjugación'
     answer: 1
-    explanation: 'Los verbos sin objeto (ir, venir, despertarse...) llevan izan (naiz/zara/da). Los que tienen objeto llevan ukan (dut/duzu/du).'
+    explanation: 'Los verbos sin objeto (ir, venir, despertarse...) suelen llevar izan (naiz/zara/da). Los que tienen objeto llevan ukan (dut/duzu/du).'
   - id: ex-03-jn-mc3
     type: multiple-choice
     prompt: 'Quieres decir "Maialen ha venido tarde". ¿Cómo lo dices?'
@@ -76,7 +76,7 @@ exercises:
     - { eu: 'Joan dira', es: 'Han ido' }
 ---
 
-Los **verbos intransitivos** son los que **no llevan objeto**: nadie *va algo* — uno simplemente *se despierta*, *va*, *viene*. En euskera, estos verbos usan el auxiliar **izan** (naiz, zara, da…). En el pasado reciente la fórmula es:
+Los **verbos intransitivos** son los que **no llevan objeto**: nadie *va algo* — uno simplemente *se despierta*, *va*, *viene*. En euskera, estos verbos suelen usar el auxiliar **izan** (naiz, zara, da…). En el pasado reciente la fórmula es:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

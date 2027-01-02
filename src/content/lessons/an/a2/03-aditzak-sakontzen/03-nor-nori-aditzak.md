@@ -192,6 +192,6 @@ Una d'as formulas más útils pa A2:
 
 1. **O subchecto ergativo NO existe aquí.** No digas *\*Nik gustatzen dut* (ye un error muito común): ye *Niri gustatzen zait*. A persona no ye a que actúa.
 2. **Concordancia NOR.** Si a cosa ye plural, l'auxiliar ye plural: *zaizkit, zaizkio, zaizkigu...*
-3. **Existe antimás un tratamiento de confianza, o *hitanoa* u *hika***, con formas propias (*zait* → *zaidak / zaidan*, seguntes se charre a un hombre u a una muller). Tamién ye *batua*, pero solo se fa servir entre chent muito cercana; en A2 basta con saber que existe y fer servir as formas d'a tabla.
+3. **Existe antimás un tratamiento de confianza, o *hitanoa* u *hika***, con formas propias (*zait* → *zaidak / zaidan*, seguntes se charre a un hombre u a una muller). Tamién ye *batua*, pero se fa servir más que más entre chent muito cercana; en A2 basta con saber que existe y fer servir as formas d'a tabla.
 
 > **Nota cultural:** os fablants de basco gosan abusar (con carinyo) de *iruditzen zait* pa opinar con bella cautela: *interesgarria iruditzen zait*, *bitxia iruditzen zait*, *ez zait ondo iruditzen*. Ye a versión basca d'o "me pareix que..." matizau.

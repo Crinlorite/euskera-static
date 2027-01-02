@@ -100,7 +100,7 @@ Quan vas a comprar a Euskal Herria, cada producte sol tenir la seva botiga espec
 
 ## La pista amagada: *-tegi* / *-degi*
 
-Molts noms de botiga acaben en **-tegi** (o **-degi** rere *n* o *l*, com a *okindegi* i *arrandegi*), un sufix antic que significa "lloc on hi ha…":
+Molts noms de botiga acaben en **-tegi** (o **-degi**, sovint rere *n* o *l*, com a *okindegi* i *arrandegi*), un sufix antic que significa "lloc on hi ha…":
 
 - *okin* (forner) → **okindegia** (forn de pa)
 - *haragi* (carn) → **harategia** (carnisseria)

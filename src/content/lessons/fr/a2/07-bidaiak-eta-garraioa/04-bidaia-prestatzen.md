@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Les connecteurs d'ordre que tu connais déjà (*lehenengo, gero, azkenik*) + futur = le plan parfait. Les autres options mélangent des temps impossibles (*atzo/bihar* avec le mauvais temps verbal).
+  explanation: Les connecteurs d'ordre que tu connais déjà (*lehenengo, gero*) + futur = le plan parfait. Les autres options mélangent des temps impossibles (*atzo/bihar* avec le mauvais temps verbal).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Je mettrai le maillot de bain dans la valise = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Où irons-nous ?'
   - eu: Txartelak erosiko ditugu
-    es: Acheter les billets
+    es: Nous achèterons les billets
   - eu: Hotela erreserbatuko dugu
-    es: Réserver l'hébergement
+    es: Nous réserverons l'hôtel
   - eu: Maleta prestatuko dut
-    es: Faire la valise
+    es: Je ferai la valise
   - eu: Ez ahaztu kargagailua!
     es: Ne pas oublier le chargeur !
   - eu: Aurrekontua zenbatekoa da?

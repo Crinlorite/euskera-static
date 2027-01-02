@@ -96,7 +96,7 @@ Se añade al lugar de origen. El patrón se adapta según la terminación:
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Consonante (*Madril*, *lan*) | + etik; en nombres de lugar también + tik (+ dik tras -n o -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
-> Aviso: en los nombres de lugar acabados en consonante existen las dos variantes (*Madriletik* / *Madrildik*) y ambas son correctas; la norma no prefiere ninguna. Los nombres comunes solo admiten `-etik` (*lanetik*), así que esa forma no falla nunca.
+> Aviso: en los nombres de lugar acabados en consonante existen las dos variantes (*Madriletik* / *Madrildik*) y ambas son correctas; la norma no prefiere ninguna. Los nombres comunes acabados en consonante solo admiten `-etik` (*lanetik*), así que esa forma no falla nunca.
 
 ## Ejemplos
 
@@ -117,7 +117,7 @@ Es muy frecuente combinar ambos en una sola frase: **"de dónde a dónde"**.
 
 La pregunta general es **Nondik nora?**: "¿de dónde a dónde?".
 
-> **Mini-truco:** las tres preguntas básicas del lugar son: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (venir). Y los tres sufijos correspondientes son: **-an / -ra / -tik**. Casi todo lo que dirás sobre lugares cabe en este trío.
+> **Mini-truco:** las tres preguntas básicas del lugar son: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (venir). Y los tres sufijos correspondientes son: **-(e)n / -ra / -tik**. Casi todo lo que dirás sobre lugares cabe en este trío.
 
 ## Tabla resumen NON / NORA / NONDIK
 
@@ -151,4 +151,4 @@ Las tres distancias también tienen su forma NONDIK:
 >
 > — *Ni ere supermerkatura noa! **Goazen** elkarrekin.* — ¡Yo también voy al supermercado! Vamos juntos.
 
-> **Errores típicos a evitar:** confundir *Bilbon* (en Bilbao) con *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). Y, dentro de NONDIK, no olvides que tras vocal va `-tik` y tras consonante se intercala una `-e-` (en nombres de lugar acabados en -n o -l se admite también `-dik`: *Madrildik*). Practica encadenando los tres sufijos con la misma palabra: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Cuando salga automático, lo tienes.
+> **Errores típicos a evitar:** confundir *Bilbon* (en Bilbao) con *Bilbora* (a Bilbao) o *Bilbotik* (de Bilbao). Y, dentro de NONDIK, no olvides que tras vocal va `-tik` y tras consonante se intercala una `-e-` (en nombres de lugar se admite también sin `-e-`: *Gasteiztik*, y `-dik` tras -n o -l: *Madrildik*). Practica encadenando los tres sufijos con la misma palabra: *etxean / etxera / etxetik*; *Bilbon / Bilbora / Bilbotik*. Cuando salga automático, lo tienes.

@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Можно примерить эти брюки? = *praka hauek* ___ *ditzaket*?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = примерять. С ahalera: **proba ditzaket** (множественное число: слово *praka* стоит во множественном числе, как и «брюки» в русском).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

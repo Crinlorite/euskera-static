@@ -117,7 +117,7 @@ Die universellste Verabschiedung ist **Agur**, was „Tschüss“ entspricht. Eb
 - **Gero arte** – bis später
 - **Bihar arte** – bis morgen
 - **Hurrengora arte** – bis zum nächsten Mal
-- **Ondo ibili** / **Ondo segi** – mach's gut (wörtlich: „geh gut“)
+- **Ondo ibili** / **Ondo segi** – mach's gut (wörtlich: „geh gut“ bzw. „mach gut weiter“)
 
 ## „Danke“ und „gern geschehen“
 

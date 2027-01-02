@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Question indirecte au futur : *egongo da* → *egongo de**n***. Avec *-la*, ce serait une affirmation (« qu''il est »), pas un doute.'
+  explanation: 'Question indirecte au futur : *egongo da* → *egongo de**n***. Avec *-la*, ce serait une affirmation (« qu''il sera »), pas un doute.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: RÉVISION · Quand j'étais petite, j'allais souvent à la plage = *txikia* ___, *hondartzara joan ohi nintzen*.

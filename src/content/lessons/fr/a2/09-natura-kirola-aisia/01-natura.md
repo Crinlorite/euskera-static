@@ -129,7 +129,7 @@ Nouvelle unité : **le grand air**. Commençons par le décor — montagne, for�
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'ici, la vue est impressionnante : la vallée, la forêt et au loin, la mer.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En automne, la forêt a de magnifiques couleurs.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — En automne, la forêt a de magnifiques couleurs : jaune, rouge, marron.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Cet arbre est très vieux : il a plus de cent ans. (Comparatifs de l'unité 04.)
 

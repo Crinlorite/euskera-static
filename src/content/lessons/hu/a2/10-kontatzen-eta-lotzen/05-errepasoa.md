@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Függő kérdés jövő időben: egongo da → egongo de**n**. A -la alakkal állítás lenne ("hogy nyitva van"), nem kétely.'
+  explanation: 'Függő kérdés jövő időben: egongo da → egongo de**n**. A -la alakkal állítás lenne ("hogy nyitva lesz"), nem kétely.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: 'ISMÉTLÉS · Amikor kicsi voltam, rendszeresen strandra jártam = txikia ___, hondartzara joan ohi nintzen.'

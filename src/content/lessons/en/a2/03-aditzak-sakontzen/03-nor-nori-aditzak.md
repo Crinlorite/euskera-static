@@ -48,7 +48,7 @@ exercises:
   - eu: "zaigu"
     es: "to us (singular)"
   - eu: "zaizue"
-    es: "to you (pl.) (singular)"
+    es: "to all of you (singular)"
   - eu: "zaie"
     es: "to them (singular)"
   - eu: "zaizkit"

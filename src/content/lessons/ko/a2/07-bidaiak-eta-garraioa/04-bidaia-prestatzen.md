@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: 이미 알고 있는 순서 연결어(*lehenengo, gero, azkenik*) + 미래 시제 = 완벽한 계획. 다른 보기들은 불가능한 시제를 섞어 놓았습니다(atzo/bihar를 잘못된 시제와 함께 사용).
+  explanation: 이미 알고 있는 순서 연결어(*lehenengo, gero*) + 미래 시제 = 완벽한 계획. 다른 보기들은 불가능한 시제를 섞어 놓았습니다(atzo/bihar를 잘못된 시제와 함께 사용).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: '''수영복을 가방에 넣을 것이다'' = bainujantzia maletan ___ dut.'
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: '우리 어디로 갈까요?'
   - eu: Txartelak erosiko ditugu
-    es: 표 사기
+    es: 표를 살 거예요
   - eu: Hotela erreserbatuko dugu
-    es: 숙소 예약하기
+    es: 호텔을 예약할 거예요
   - eu: Maleta prestatuko dut
-    es: 여행 가방 싸기
+    es: 여행 가방을 쌀 거예요
   - eu: Ez ahaztu kargagailua!
     es: 충전기 잊지 않기!
   - eu: Aurrekontua zenbatekoa da?

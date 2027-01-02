@@ -128,13 +128,13 @@ A1 cobrie es classiques (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 ahige
 
 ## Eth sufixe -**dun** ("qu'a/pòrte")
 
-Recòrda aguest sufixe d'A1 — productiu en mestièrs:
+Recòrda aguest sufixe d'A1:
 
 | Aranés | Basc |
 |---|---|
 | Parlant de basc | *euskalduna* |
 | Campion (qu'a era txapela) | *txapelduna* |
-| Camionèr | *kamioiduna* |
+| Que pòrte barba | *bizarduna* |
 
 ## Parlar deth trabalh
 

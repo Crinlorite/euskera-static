@@ -210,4 +210,4 @@ In A1 you learned the basic vocabulary for **clothing** and **home**. In A2 you'
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Cultural note:** In many Basque towns, local commerce is still strong. *Dendari* and *bezeroa* (customer) usually have a close relationship: questions are direct, there's less formality, and you can negotiate prices in small shops. Also, learn to say *eskerrik asko* and *agur* when you leave — always.
+> **Cultural note:** In many Basque towns, local commerce is still strong. *Dendari* and *bezeroa* (customer) usually have a close relationship: questions are direct and there's less formality. Also, learn to say *eskerrik asko* and *agur* when you leave — always.

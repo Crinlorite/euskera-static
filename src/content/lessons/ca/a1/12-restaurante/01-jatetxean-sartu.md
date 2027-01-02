@@ -125,7 +125,7 @@ Frases útils:
 
 Per telèfon o presencialment, hi ha un guió gairebé fix:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — És el restaurant "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Bon dia! És el restaurant "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sí. Què desitja?
 >
@@ -146,7 +146,7 @@ Per telèfon o presencialment, hi ha un guió gairebé fix:
 ## Frases que sentiràs
 
 - **Itxaron pixka bat, mesedez.** — Esperi una mica, si us plau.
-- **Jarraitu mesedez.** — Segueixin, si us plau (assenyalant la taula).
+- **Jarraitu, mesedez.** — Segueixin, si us plau (assenyalant la taula).
 - **Hemen daukazue.** — Aquí ho tenen.
 - **Karta nahi duzue?** — Volen la carta?
 

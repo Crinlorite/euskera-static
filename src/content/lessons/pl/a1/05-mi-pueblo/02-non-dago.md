@@ -153,4 +153,4 @@ Aby powiedzieć, **gdzie coś jest**, dodaj przyrostek **`-(e)an`** do nazwy mie
 >
 > — *Eskerrik asko!*
 
-> **Wskazówka:** *non* = „gdzie” po baskijsku. Każda odpowiedź na pytanie *non…?* zawiera rzeczownik z przyrostkiem `-(e)an` lub przysłówek miejsca (*hemen*, *hor*, *han* — poznasz je w następnej lekcji).
+> **Wskazówka:** *non* = „gdzie” po baskijsku. Odpowiedź na pytanie *non…?* zwykle zawiera rzeczownik z przyrostkiem `-(e)an`, nazwę własną z `-(e)n` (*Bilbon*, *Madrilen*) lub przysłówek miejsca (*hemen*, *hor*, *han* — poznasz je w następnej lekcji).

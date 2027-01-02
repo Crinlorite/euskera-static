@@ -46,7 +46,7 @@ exercises:
   - dauzka
   - du
   - dauka
-  explanation: '"Ditu" = tien (3ª persona, obchecto plural — los anyos se cuentan en plural).'
+  explanation: '"Ditu" = tien (3ª persona, obchecto plural — os anyos se cuentan normalment en plural, encara que tamién se siente o singular "du" u "dauka").'
 - id: ex-10-04-fc
   type: flashcards
   cards:
@@ -105,7 +105,7 @@ Una vegada sabes presentar a belún (*Hau X da*), o siguient paso natural ye **c
 
 ## Patrons de respuesta
 
-Combina lo aprendiu. La estructura ye: **subchecto + complementos + verbo**.
+Combina lo aprendiu. A estructura ye: **subchecto + complementos + verbo**.
 
 | Tema | Frase tipo |
 |---|---|

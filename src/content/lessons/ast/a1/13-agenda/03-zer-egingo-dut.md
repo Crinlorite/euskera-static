@@ -161,7 +161,7 @@ Lo mesmo col auxiliar transitivu (*ukan*) cuando hai oxetu:
 
 ## La negación
 
-Pa negar, añadi *ez* delantre del auxiliar (que pasa a la primer posición):
+Pa negar, añadi *ez* delantre del auxiliar (que pasa a dir delantre del verbu principal):
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Mañana nun diré a Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Nun veré la película.

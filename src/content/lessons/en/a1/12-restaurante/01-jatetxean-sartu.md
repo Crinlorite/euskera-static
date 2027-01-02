@@ -125,7 +125,7 @@ Useful phrases:
 
 By phone or in person, there's a pretty standard script:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Is this the "Kutixi" restaurant?
+> — *Egun on! "Kutixi" jatetxea al da?* — Good morning! Is this the "Kutixi" restaurant?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Yes, it is. What would you like?
 >
@@ -146,7 +146,7 @@ By phone or in person, there's a pretty standard script:
 ## Phrases you'll hear
 
 - **Itxaron pixka bat, mesedez.** — Wait a moment, please.
-- **Jarraitu mesedez.** — This way, please (pointing to the table).
+- **Jarraitu, mesedez.** — This way, please (pointing to the table).
 - **Hemen daukazue.** — Here you are.
 - **Karta nahi duzue?** — Would you like the menu?
 

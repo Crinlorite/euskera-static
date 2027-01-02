@@ -92,7 +92,7 @@ exercises:
     es: "die Zeitung von heute"
 ---
 
-Diese zusammenfassende Lektion wiederholt **vier neue Deklinationen**, die A2 zum Repertoire von A1 hinzufügt (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Es sind diejenigen, die in jeder A2-Prüfung vorkommen und die „Rose“ des Baskischen vervollständigen.
+Diese zusammenfassende Lektion wiederholt **fünf neue Deklinationen**, die A2 zum Repertoire von A1 hinzufügt (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Es sind diejenigen, die in jeder A2-Prüfung vorkommen und die „Rose“ des Baskischen vervollständigen.
 
 ## NORENTZAT – für wen (Destinativ)
 
@@ -185,7 +185,7 @@ Du hast *NON* (-an: in) bereits in A1 gesehen. **NONGO** und **NOIZKO** wandeln 
 | Die Prüfung **von** morgen | *Bihar**ko** azterketa* |
 | Das Fest **im** Juli | *Uztaileko jaia* |
 
-> Dies ist der Fall **NONGO/NOIZKO** (-ko nach Vokal: *Bilboko, etxeko*; -eko nach Konsonant: *uztaileko*; bei Adverbien -ko oder -go: *gaurko, oraingo*): „woher“ / „von wann“ im attributiven Sinne.
+> Dies ist der Fall **NONGO/NOIZKO** (-ko nach Vokal: *Bilboko, etxeko*; -eko nach Konsonant: *uztaileko*; bei Ortsnamen auf Konsonant aber -ko, nach n/l -go: *Parisko, Irungo*; bei Adverbien -ko oder -go: *gaurko, oraingo*): „woher“ / „von wann“ im attributiven Sinne.
 
 | Form | Wofür |
 |---|---|

@@ -127,7 +127,7 @@ Another form of equality, this time of **mode** or **manner**:
 | English | Basque |
 |---|---|
 | Like you | *Zu **bezala*** / *Zure **moduan*** |
-| I do it like you | *Zuk egin duzun **moduan** egiten dut* |
+| I do it like you | *Zuk egiten duzun **moduan** egiten dut* |
 | A house like yours | *Zurea **bezalako** etxea* |
 | He/She speaks like his/her mother | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Another form of equality, this time of **mode** or **manner**:
 
 ## Superlative: *-en + a*
 
-For "the most..." you add **-en** to the adjective or adverb + the article **-a**:
+For "the most..." you add **-en** to the adjective + the article **-a**:
 
 | Adjective | Superlative |
 |---|---|

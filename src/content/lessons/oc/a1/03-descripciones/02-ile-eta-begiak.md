@@ -108,7 +108,7 @@ exercises:
     es: damb ulhères
 ---
 
-Tà descríuer eth peu e es uelhs en basc non s'utilize **izan** ("èster") coma en castelhan ("sò moreno"), senon **ukan** ("auer"): *è eth peu nere*, *è es uelhs blus*.
+Tà descríuer eth peu e es uelhs en basc normaument non s'utilize **izan** ("èster") coma en castelhan ("sò moreno"), senon **ukan** ("auer"): *è eth peu nere*, *è es uelhs blus*.
 
 ## Peu: ile
 

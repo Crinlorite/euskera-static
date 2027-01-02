@@ -121,7 +121,7 @@ A szint utolsó egysége — a **szálak összekötéséé**. A múlt idő kirá
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Figyeld meg a teljes csapatot: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK és NORI), *zeuden / zegoen* (leírások)… **Az A2 teljes múlt ideje egyetlen bekezdésben.**
+Figyeld meg a teljes csapatot: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK és NORI), *zeuden* (leírások)… **Az A2 teljes múlt ideje egyetlen bekezdésben.**
 
 ## Te jössz: a váz
 

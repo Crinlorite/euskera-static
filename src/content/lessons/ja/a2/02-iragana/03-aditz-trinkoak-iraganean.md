@@ -110,7 +110,7 @@ exercises:
 | *eduki* (持つ) | daukat | **neukan** | **zeukan** |
 | *jakin* (知る) | dakit | **nekien** | **zekien** |
 
-> 共通点：**n-**（私）または **z-**（三人称、二人称単数・複数）で始まり、過去の印である **-n** で終わります。ほとんどは **-en**（*nentorren, nengoen, nekien*）で、語幹が *-a* で終わるときは **-an**（*nindoan, neukan*）です。これが統合動詞の過去形の一般的なパターンです。
+> 共通点：**n-**（私）、**g-**（私たち）または **z-**（三人称、二人称単数・複数）で始まり、過去の印である **-n** で終わります。ほとんどは **-en**（*nentorren, nengoen, nekien*）で、語幹が *-a* で終わるときは **-an**（*nindoan, neukan*）です。これが統合動詞の過去形の一般的なパターンです。
 
 ## *Joan* (行く)
 

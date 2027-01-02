@@ -162,6 +162,6 @@ exercises:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **문화 노트:** 바스크어에서 명령법의 **명령조** 어감은 완곡한 표현("~해줄 수 있니...?")보다는 억양과 문맥으로 완화됩니다. 명령에 *mesedez*를 덧붙이거나 미소를 짓는 것만으로도 충분한 경우가 많습니다. 더 정중한 표현을 원한다면 미래형으로 물어보세요: *emango didazu...?* / *emango al didazu...?* (줄래...?, 줄 거니...?).

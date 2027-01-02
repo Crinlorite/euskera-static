@@ -127,7 +127,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 | Aranés | Basc |
 |---|---|
 | Coma tu | *Zu **bezala*** / *Zure **moduan*** |
-| Hèi coma tu | *Zuk egin duzun **moduan** egiten dut* |
+| Hèi coma tu | *Zuk egiten duzun **moduan** egiten dut* |
 | Ua casa coma era tua | *Zurea **bezalako** etxea* |
 | Parle coma sa mair | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Ua auta forma d'egalitat, aguest còp de **mòde** o **manèra**:
 
 ## Superlatiu: *-en + a*
 
-Entà "eth mès..." ahiges **-en** ar adjectiu o advèrbi + er article **-a**:
+Entà "eth mès..." ahiges **-en** ar adjectiu + er article **-a**:
 
 | Adjectiu | Superlatiu |
 |---|---|
@@ -179,7 +179,7 @@ Equivalents superlatius de quantitat o freqüéncia:
 |---|---|
 | Çò que mès me shaute | *Gehien gustatzen zaidana* |
 | Çò que mens hèi | *Gutxien egiten dudana* |
-| Qui mès estudie | *Gehien ikasten duena* |
+| Qui mès estúdie | *Gehien ikasten duena* |
 
 ## Mini-comparason culturau
 

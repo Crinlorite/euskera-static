@@ -21,7 +21,7 @@ exercises:
   - Virei á casa
   - Estou na casa
   answer: 1
-  explanation: '"Joan" + "naiz" sen -tzen marca o pasado recente: "fun". O destino leva -ra: *etxera* (á casa).'
+  explanation: '"Joan" + "naiz" sen -ten marca o pasado recente: "fun". O destino leva -ra: *etxera* (á casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Por que "joan" usa o auxiliar naiz e non dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Porque é un verbo irregular'
   - 'Porque é un verbo da primeira conxugación'
   answer: 1
-  explanation: Os verbos sen obxecto (ir, vir, espertar...) levan izan (naiz/zara/da). Os que teñen obxecto levan ukan (dut/duzu/du).
+  explanation: Os verbos sen obxecto (ir, vir, espertar...) adoitan levar izan (naiz/zara/da). Os que teñen obxecto levan ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Queres dicir "Maialen veu tarde". Como o dis?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Foron' }
 ---
 
-Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos usan o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
+Os **verbos intransitivos** son os que **non levan obxecto**: ninguén *vai algo*; sinxelamente, un *esperta*, *vai*, *vén*. En éuscaro, estes verbos adoitan usar o auxiliar **izan** (naiz, zara, da…). No pasado recente a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

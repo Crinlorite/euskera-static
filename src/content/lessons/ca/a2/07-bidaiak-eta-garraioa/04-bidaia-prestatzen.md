@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Els connectors d'ordre que ja coneixes (*lehenengo, gero, azkenik*) + futur = el pla perfecte. Les altres barregen temps impossibles (*atzo*/*bihar* amb el temps equivocat).
+  explanation: Els connectors d'ordre que ja coneixes (*lehenengo, gero*) + futur = el pla perfecte. Les altres barregen temps impossibles (*atzo*/*bihar* amb el temps equivocat).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Ficaré el banyador a la maleta = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'On anirem?'
   - eu: Txartelak erosiko ditugu
-    es: Comprar bitllets
+    es: Comprarem els bitllets
   - eu: Hotela erreserbatuko dugu
-    es: Reservar allotjament
+    es: Reservarem l'hotel
   - eu: Maleta prestatuko dut
-    es: Fer la maleta
+    es: Faré la maleta
   - eu: Ez ahaztu kargagailua!
     es: No oblidar el carregador!
   - eu: Aurrekontua zenbatekoa da?

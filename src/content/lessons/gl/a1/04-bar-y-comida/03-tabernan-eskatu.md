@@ -141,7 +141,7 @@ Cando alguén che ofrece algo:
 
 En éuscaro o "oe / oia" típico para chamar a atención é **Aizu!** (informal e moi usado) ou **Mesedez!** (algo máis formal):
 
-> *Aizu, ebakia mesedez!* — Oe, un cortado por favor!
+> *Aizu, ebakia, mesedez!* — Oe, un cortado por favor!
 
 ## Comentar e agradecer
 

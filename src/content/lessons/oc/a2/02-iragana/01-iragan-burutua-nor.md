@@ -79,7 +79,7 @@ exercises:
   type: match-pairs
   pairs:
   - eu: "Atzo etxean nintzen"
-    es: "Ager estè/èra en casa"
+    es: "Ager siguí en casa"
   - eu: "Joan den astean Donostian"
     es: "Era setmana passada en Donostia"
   - eu: "Ikasleak ginen"
@@ -150,7 +150,7 @@ Entà qu'era frasa sone a passat barrat, eth basc utilize marcaires temporaus:
 
 ## Patrons tipics
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ager siguí en casa tot eth maitin.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ager siguí en casa tot eth maitin.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Er an passat Garazi ère en França.
 >

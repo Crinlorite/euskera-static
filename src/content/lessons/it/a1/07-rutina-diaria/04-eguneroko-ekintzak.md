@@ -111,7 +111,7 @@ Per dire ciò che fai tutti i giorni, il basco usa l'**aspetto abituale**: prend
 
 | Finale del verbo | Suffisso abituale | Esempio |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (dopo *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` dopo *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` negli altri casi | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

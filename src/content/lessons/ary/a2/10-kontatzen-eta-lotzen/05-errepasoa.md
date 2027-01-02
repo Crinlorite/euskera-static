@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'سؤال غير مباشر فالمستقبل: egongo da → egongo de**n**. بـ -la غادي تكون تأكيد («بلي محلول»)، ماشي شك.'
+  explanation: 'سؤال غير مباشر فالمستقبل: egongo da → egongo de**n**. بـ -la غادي تكون تأكيد («بلي غادي يكون محلول»)، ماشي شك.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: مراجعة · ملي كنت صغيرة، كنت كنمشي للبحر = txikia ___, hondartzara joan ohi nintzen.

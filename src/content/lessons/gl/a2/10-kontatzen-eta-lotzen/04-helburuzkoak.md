@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: a aprender (movemento)
   - eu: bazkaltzera
-    es: a comer (movemento)
+    es: a xantar (movemento)
   - eu: erostera noa
     es: vou comprar
   - eu: bisitatzera etorri dira

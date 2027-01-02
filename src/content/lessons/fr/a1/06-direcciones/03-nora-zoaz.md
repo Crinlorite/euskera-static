@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: pour acheter
   - eu: bazkaltzera
-    es: pour manger
+    es: pour déjeuner
   - eu: ikastera
     es: pour étudier
 - id: ex-nz-mp

@@ -232,4 +232,4 @@ Ci A1 gis nga kos bu ñu miin ci **yére** ak **kër**. Ci A2 dinga ko yaatal: *
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tey. *Dendari* ak *bezeroa* (kiliyaan) dañuy waxante bu jege: laaj yi jub nañu, protokol bi néew na, te mën nga waxaale ci bitik yu tuuti. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.
+> **Kàddu ci aada:** ci dëkk yu Bask yu bare, bitik bu jege nit ñi am na doole ba tey. *Dendari* ak *bezeroa* (kiliyaan) dañuy waxante bu jege: laaj yi jub nañu te protokol bi néew na. Jàngal itam *eskerrik asko* ak *agur* bu ngay génn — saa su ne.

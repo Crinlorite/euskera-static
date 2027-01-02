@@ -47,7 +47,7 @@ exercises:
   - edango dut
   - edanen ditut
   - edanen dut
-  explanation: '对于“多个东西”，通常使用 *ditut*；*dut* 也正确。'
+  explanation: '对于“多个东西”，通常使用 *ditut*；如果是“数词 + 名词”（如 *bi garagardo*），*dut* 也正确。'
 - id: ex-zbd-fc
   type: flashcards
   cards:

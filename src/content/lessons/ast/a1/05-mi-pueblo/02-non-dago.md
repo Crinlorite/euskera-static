@@ -153,4 +153,4 @@ Pa dicir **ónde ta** daqué, amiesta'l sufixu **`-(e)an`** al llugar:
 >
 > — *Eskerrik asko!*
 
-> **Trucu:** *non* = "ónde" n'eusquera. Cualquier respuesta a *non…?* lleva un sustantivu con sufixu `-(e)an` o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).
+> **Trucu:** *non* = "ónde" n'eusquera. La respuesta a *non…?* suel llevar un nome común con sufixu `-(e)an`, un nome propiu de llugar con `-(e)n` (*Bilbon*) o un alverbiu de llugar (*hemen*, *hor*, *han* — vaslos ver na lleición siguiente).

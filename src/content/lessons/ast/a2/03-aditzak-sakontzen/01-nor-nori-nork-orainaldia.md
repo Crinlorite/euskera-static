@@ -113,7 +113,7 @@ Tabla con NOR singular ("lo"). Files = a quién (NORI), columnes = quién fai (N
 
 > **Nun memorices tola tabla** de güelpe. P'A2 céntrate primero en cuatro caxelles: **dizut, diot, dit, dio**. Con eses cuatro y les sos derivaes (digu, dizu, didate, diote) fales el 80% del tiempu.
 
-## Patrón mnemotéunicu: les tres lletres
+## Patrón mnemotéunicu: les cuatro pieces
 
 Llei les formes siguiendo esti orde internu:
 

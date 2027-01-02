@@ -112,8 +112,8 @@ Entàs ipotèsis sus eth **futur probable** o present, eth basc utilize eth pref
 | *da* | ei | **bada** (se ei) |
 | *gara* | èm | **bagara** (se èm) |
 | *dut* | jo ac è | **badut** (s'ac è) |
-| *du* | ac (eth) | **badu** (s'ac a) |
-| *dute* | ac (eri) | **badute** (s'ac an) |
+| *du* | eth ac a | **badu** (s'ac a) |
+| *dute* | eri ac an | **badute** (s'ac an) |
 
 > **Atencion!** *Ba-* a tanben un usatge afirmatiu: *bai, badator* = "òc, que ven". Ei eth contèxte que lo desambigüe: se era frasa a ua dusau part ("...alavetz..."), ei condicionau.
 
@@ -142,7 +142,7 @@ Entàs ipotèsis irreaus o fòrça pòc probables ("s'èra...", "s'auessa..."), 
 | guk | **bagenu** | s'ac auéssem |
 | haiek | **balute** | s'ac auessen |
 
-> **Memoriza prumèr aguestes sies**: *banintz, balitz, banu, balu, bagenu, balute*. Son es qu'apareishen en quinsevolha frasa condicionau irreau.
+> **Memoriza prumèr aguestes sies**: *banintz, balitz, banu, balu, bagenu, balute*. Son es que mès apareishen enes frases condicionaus irreaus.
 
 ## Era conseqüéncia: *-ko/-go + nuke / nintzateke*
 

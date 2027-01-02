@@ -39,7 +39,7 @@ exercises:
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Verben, die auf -tu/-du enden, ersetzen diese Endung für den habituellen Aspekt durch „-tzen“: esna**tu** → esna**tzen**.'
+  explanation: 'Verben, die auf -tu/-du enden, ersetzen diese Endung für den habituellen Aspekt durch „-tzen“: esna**tu** → esna**tzen** (nach *s, z, x, ts, tz, tx* durch „-ten“: *ahaztu* → *ahazten*).'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: 'Jan (essen) → habituelle Form ___ (mit der Endung des habituellen Aspekts).'
@@ -105,13 +105,13 @@ exercises:
     es: nie
 ---
 
-Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituellen Aspekt**: Du nimmst das Verb (Partizip) und fügst **-tzen** oder **-ten** hinzu, dann kombinierst du es mit dem Hilfsverb **izan** (naiz, zara, da…) oder **ukan** (dut, duzu, du…).
+Um auszudrücken, was du jeden Tag tust, verwendet das Baskische den **habituellen Aspekt**: Du bildest aus dem Partizip die Form auf **-tzen** oder **-ten** (die genaue Regel steht in der Tabelle), dann kombinierst du sie mit dem Hilfsverb **izan** (naiz, zara, da…) oder **ukan** (dut, duzu, du…).
 
 ## Die Regel
 
 | Verbendung | Habituelles Suffix | Beispiel |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (nach *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` nach *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` in allen anderen Fällen | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
@@ -155,7 +155,7 @@ Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 | *irakurri* | *irakurtzen dut* | ich lese |
 | *erosi* | *erosten dut* | ich kaufe |
 
-> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Einheit ausführlich behandelt – für den Moment merke dir die Verb + Hilfsverb-Paare.
+> **Warum werden einige mit NAIZ und andere mit DUT verwendet?** Das ist die zentrale Unterscheidung im Baskischen. *Esnatzen naiz* (ich wache auf) ist etwas, das mir passiert: Es gibt kein Objekt. *Jaten dut* (ich esse) hat ein Objekt: *ogia jaten dut* (ich esse Brot). Dies wird in der nächsten Einheit ausführlich behandelt – für den Moment merke dir die Paare aus Verb und Hilfsverb.
 
 ## Häufigkeitsadverbien
 
@@ -182,4 +182,4 @@ Diese werden **mit ukan** verwendet, weil sie ein Subjekt und ein Objekt haben:
 >
 > *Batzuetan lo-kuluxka egiten dut bazkalostean.* – Manchmal mache ich nach dem Mittagessen ein Nickerchen.
 
-> **Hinweis:** *bazkalostean* = „nach dem Mittagessen“ (wörtlich: „nach dem Essen“). Die baskische Kultur hat kompakte Wörter für alltägliche Konzepte wie dieses kurze Nickerchen – *lo-kuluxka* ist genau das.
+> **Hinweis:** *bazkalostean* = „nach dem Mittagessen“ (aus *bazkari* „Mittagessen“ + *ostean* „nach“). Die baskische Kultur hat kompakte Wörter für alltägliche Konzepte wie dieses kurze Nickerchen – *lo-kuluxka* ist genau das.

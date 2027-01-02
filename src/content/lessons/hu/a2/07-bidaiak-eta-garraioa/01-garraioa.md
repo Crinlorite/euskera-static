@@ -133,4 +133,4 @@ Kezdődik az utazós egység. Első állomás: **a közlekedési eszközök** é
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Megjegyzés:** Euskal Herriában a jó öreg elővárosi vonat a *topoa* (a "vakond", Donostia és Hendaia között, mert a föld alatt megy), az *Euskotren* pedig a partvidéket köti össze. Ha azt hallod, *«topoa hartuko dugu»*, már tudod: a kis zöld vonat.
+> **Megjegyzés:** Euskal Herriában a jó öreg elővárosi vonat a *topoa* (a "vakond", Donostia és Hendaia között, a sok alagút miatt), az *Euskotren* egyik vonala. Ha azt hallod, *«topoa hartuko dugu»*, már tudod: a kis zöld vonat.

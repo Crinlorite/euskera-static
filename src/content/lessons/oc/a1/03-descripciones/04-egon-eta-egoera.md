@@ -146,7 +146,7 @@ Era grana trapa: es paraules d'estat que van damb **egon** (*pozik*, *lasai*…)
 - *Gu haserre **gaude**.* — Èm enrabiats.
 - *Haiek gaixorik **daude**.* — Eri son malauts.
 
-## Demanar per estat
+## Demanar per er estat
 
 - **Nola zaude?** — Com vas?
 - **Zer moduz?** — Quin va? (çò mès colloquiau)

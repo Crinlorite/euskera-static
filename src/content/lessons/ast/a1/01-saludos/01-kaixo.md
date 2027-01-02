@@ -110,7 +110,7 @@ N'eusquera, los saludos camuden según el momentu del día. La fórmula universa
 
 Cuando ves a daquién que llevabes tiempu ensin ver, el saludu natural ye **Aspaldiko!** ("¡cuánto tiempu!").
 
-## Despidides
+## Despidíes
 
 La despidida más universal ye **Agur**, equivalente a "adiós". Tamién son frecuentes:
 

@@ -180,4 +180,4 @@ En basc, era majoria des vèrbs se conjuguen damb un **auxiliar**: *jan dut* (è
 >
 > — *Enkargutan **dabil**, batetik bestera.* — Va a hèr encomanes, d'un costat a un aute.
 
-> **Nòta:** es formes sintetiques son ua pèça centrau d'A1. Memoriza-les en blòcs de 2 (ni/zu) o de 3 (gu/zuek/haiek) en tot cantar, escríuer, repetir. Era inversion vierà sola damb era practica.
+> **Nòta:** es formes sintetiques son ua pèça centrau d'A1. Memoriza-les en blòcs de 2 (ni/zu) o de 3 (gu/zuek/haiek) en tot cantar, escríuer, repetir. Damb era practica, te gesseràn soletes.

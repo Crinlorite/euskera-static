@@ -179,4 +179,4 @@ Diese werden dir täglich begegnen:
 >
 > *Gaur gaueko hamarretan afalduko dut.* – Heute um zehn Uhr abends werde ich zu Abend essen.
 
-> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* – jene Zeit der Abenddämmerung, zu der die *kuadrillas* zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.
+> **Kultureller Hinweis:** Das Baskenland ist berühmt für sein *iluntze* – jene Zeit der Abenddämmerung, zu der die Freundesgruppen zum *poteo* (einer Runde *potes*/*zuritos*) ausgehen. Es ist weder Nachmittag noch Nacht: Es ist eine Tageszeit mit eigener Identität.

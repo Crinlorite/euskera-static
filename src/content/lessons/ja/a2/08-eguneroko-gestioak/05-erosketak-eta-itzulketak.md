@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "このズボンを試着してもいいですか？ = *praka hauek ___ ditzaket?*"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = 試着する。可能形（ahalera）では、**proba ditzaket** となります（複数形："praka" は複数形で使われます）。'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

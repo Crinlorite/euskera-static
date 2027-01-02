@@ -35,7 +35,7 @@ exercises:
   prompt: Ti ho inviato un'email = mezu ___ bat bidali dizut.
   answers:
   - elektroniko
-  explanation: '*Posta / mezu elektronikoa* = la posta elettronica (sentirai anche *emaila*, ovviamente).'
+  explanation: '*Mezu elektronikoa* = il messaggio di posta elettronica; *posta elektronikoa* = la posta elettronica (sentirai anche *emaila*, ovviamente).'
 - id: ex-a2-ge4-fb2
   type: fill-in-blank
   prompt: Bisogna scaricare l'applicazione = aplikazioa ___ behar da.

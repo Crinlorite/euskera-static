@@ -173,7 +173,7 @@ Una narración A2 amesta los tres patrones:
 
 ## Trampes frecuentes
 
-1. **Estrema *zion* (auxiliar "y lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdate.
+1. **Estrema *zion* (auxiliar "y lo", pasáu: *eman zion* = dio-y) de *zen* (yera/taba, pasáu).** Suenen asemeyao; el contestu y la presencia d'oxetu + destinatariu ayúdente.
 2. **La negación va con *ez* delantre**: *Ez nion ezer esan* (nun-y dixi nada). Pa dicir «nengún» apaez *-rik*: *Ez nion liburu**rik** eman*.
 3. **Pa falar a nivel A2** bástente **nion, zion, zidan, nizun**. Les demás caxelles reconócense al lleer.
 

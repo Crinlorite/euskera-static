@@ -156,4 +156,4 @@ Ngir "ayubés bii", "wikën bii":
 - *Datorren astean lan asko izango dut.* — Ayubés bi di ñëw dinaa am liggéey lu bare.
 - *Asteburu honetan ez dut planik.* — Wikën bii amuma plaan.
 
-> **Kàddu ci aada:** ci euskera "suba" ni xaaj bu bés bi mooy *goiza*, te "ëllëg" ni bés bi ci topp mooy *bihar*. Kàddu gi *bihar goizean* ("ëllëg ci suba") boole na ñaar yi. Ci waxtaan yu njëkk, lu bare la ñu juum ci anam bii, moo tax baax na nga ko denc dale ndoorte.
+> **Kàddu ci aada:** ci euskera "suba" ni xaaj bu bés bi mooy *goiza*, te "ëllëg" ni bés bi ci topp mooy *bihar*. Kàddu gi *bihar goizean* ("ëllëg ci suba") boole na ñaar yi.

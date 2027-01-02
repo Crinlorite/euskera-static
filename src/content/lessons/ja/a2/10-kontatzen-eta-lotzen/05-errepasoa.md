@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 未来形の間接疑問文：*egongo da* → *egongo de**n***。*-la* を使うと断定（「〜であること」）になり、疑問にはなりません。
+  explanation: 未来形の間接疑問文：*egongo da* → *egongo de**n***。*-la* を使うと断定（「〜だろうということ」）になり、疑問にはなりません。
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: 復習 · 「子供の頃、よくビーチに行ったものだ」= *txikia* ___, *hondartzara joan ohi nintzen*。

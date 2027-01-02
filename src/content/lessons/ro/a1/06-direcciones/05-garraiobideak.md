@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Merg la Pamplona cu trenul = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '„Tren” + ez = „trenez” (cu trenul): mijlocul de transport primește „-z”, iar după consoană „-ez”. „Iruñera” este destinația (la Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice

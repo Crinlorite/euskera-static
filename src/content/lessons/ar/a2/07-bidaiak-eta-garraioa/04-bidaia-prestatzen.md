@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: أدوات الربط الترتيبية التي تعرفها بالفعل (*lehenengo, gero, azkenik*) + المستقبل = الخطة المثالية. الخيارات الأخرى تخلط بين أزمنة مستحيلة (*atzo*/*bihar* مع الزمن الخاطئ).
+  explanation: أدوات الربط الترتيبية التي تعرفها بالفعل (*lehenengo, gero*) + المستقبل = الخطة المثالية. الخيارات الأخرى تخلط بين أزمنة مستحيلة (*atzo*/*bihar* مع الزمن الخاطئ).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: سأضع ملابس السباحة في الحقيبة = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'إلى أين سنذهب؟'
   - eu: Txartelak erosiko ditugu
-    es: شراء التذاكر
+    es: سنشتري التذاكر
   - eu: Hotela erreserbatuko dugu
-    es: حجز مكان الإقامة
+    es: سنحجز الفندق
   - eu: Maleta prestatuko dut
-    es: تجهيز حقيبة السفر
+    es: سأجهز حقيبة السفر
   - eu: Ez ahaztu kargagailua!
     es: لا تنس الشاحن!
   - eu: Aurrekontua zenbatekoa da?
@@ -144,7 +144,7 @@ exercises:
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* — لن أنسى شيئًا... أتمنى!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — هل ستأخذ الشاحن؟ لقد نسيته العام الماضي. (مفاجأة: ماضٍ + مستقبل في نفس الجملة، تم فتح المستوى A2.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* — هل ستأخذ الشاحن؟ لقد نسيته العام الماضي. (مفاجأة: مستقبل + ماضٍ في جملتين متتاليتين، تم فتح المستوى A2.)
 
 ## حوار: خطة عطلة نهاية الأسبوع الطويلة
 

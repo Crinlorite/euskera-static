@@ -129,7 +129,7 @@ Nuova unità: **aria aperta**. Iniziamo dallo scenario — montagna, bosco, fium
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Da qui c'è una vista impressionante: la valle, il bosco e in lontananza il mare.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — In autunno il bosco ha dei colori meravigliosi.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — In autunno il bosco ha dei colori meravigliosi: giallo, rosso, marrone.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Quell'albero è molto vecchio: ha più di cento anni. (Comparativi dell'unità 04.)
 

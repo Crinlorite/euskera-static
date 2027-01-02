@@ -130,7 +130,7 @@ Ista lección te da as ferramientas pa charrar de **fiestas y costumbres** y pa 
 
 ## Comparar antes y agora: *lehen / orain*
 
-La comparanza cultural pasa por istas dos parolas:
+A comparanza cultural pasa por istas dos parolas:
 
 | Aragonés | Basco |
 |---|---|

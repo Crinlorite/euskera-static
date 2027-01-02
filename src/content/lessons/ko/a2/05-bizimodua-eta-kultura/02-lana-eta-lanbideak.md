@@ -111,13 +111,13 @@ A1에서는 기본적인 직업들(*medikua, ikaslea, irakaslea, sukaldaria*)을
 
 ## 접미사 -**dun** ("~을 가진/지닌")
 
-A1에서 배운 이 접미사를 기억하세요 — 직업을 나타낼 때 유용하게 쓰입니다:
+A1에서 배운 이 접미사를 기억하세요:
 
 | 한국어 | 바스크어 |
 |---|---|
 | 바스크어 사용자 | *euskalduna* |
 | 챔피언 (txapela를 가진 사람) | *txapelduna* |
-| 트럭 운전사 | *kamioiduna* |
+| 수염이 있는 | *bizarduna* |
 
 ## 일에 대해 말하기
 

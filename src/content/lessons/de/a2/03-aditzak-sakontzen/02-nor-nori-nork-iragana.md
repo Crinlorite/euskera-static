@@ -144,7 +144,7 @@ Vergleiche Präsens und Vergangenheit:
 
 ## Besondere Verben mit NOR-NORI-NORK in der Vergangenheit
 
-Einige alltägliche Verben stehen fast immer im NOR-NORI-NORK:
+Einige alltägliche Verben stehen sehr oft im NOR-NORI-NORK:
 
 - *Esan zion* – er/sie sagte es ihm/ihr
 - *Eman zidan* – er/sie gab es mir
@@ -174,7 +174,7 @@ Eine A2-Erzählung mischt die drei Muster:
 ## Häufige Fallen
 
 1. **Unterscheide *zion* (Hilfsverb „es ihm/ihr“, Vergangenheit: *eman zion* = er/sie gab es ihm/ihr) von *zen* (er/sie/es war, Vergangenheit).** Sie klingen ähnlich; der Kontext und das Vorhandensein von Objekt + Empfänger helfen dir.
-2. **Die Verneinung steht mit *ez* davor**: *Ez nion ezer esan* (ich habe ihm/ihr nichts gesagt). Für „kein“ erscheint *-rik*: *Ez nion liburu**rik** eman*.
+2. **Die Verneinung steht mit *ez* davor**: *Ez nion ezer esan* (ich habe ihm/ihr nichts gesagt). Für „kein“ erscheint *-rik* (nach Konsonant *-ik*): *Ez nion liburu**rik** eman*.
 3. **Um auf A2-Niveau zu sprechen**, reichen dir **nion, zion, zidan, nizun**. Die anderen Felder erkennt man beim Lesen.
 
 > **Pädagogischer Hinweis:** Die Tabelle für NOR-NORI-NORK in der Vergangenheit ist dicht, aber ihr Nutzen ist enorm: Sie eröffnet dir die Erzählung mit drei Argumenten, was in jeder Geschichte sehr häufig vorkommt. Wenn du dir nur ein Modellverb merkst (zum Beispiel *eman*), lassen sich die anderen Formen ableiten.

@@ -138,7 +138,7 @@ exercises:
 |---|---|
 | Не знам дали… | *Ez dakit … -(e)n* |
 | Знаеш ли дали…? | *Badakizu … -(e)n?* |
-| Попитай го дали… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Попитай го дали… | *Galde iezaiozu ea … -(e)n* |
 | Не помня дали… | *Ez naiz gogoratzen … -(e)n* |
 | Не съм сигурен дали… | *Ez nago ziur … -(e)n* |
 

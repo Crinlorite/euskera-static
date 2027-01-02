@@ -141,7 +141,7 @@ Quand quelqu'un te propose quelque chose :
 
 En basque, le "eh !" ou "s'il vous plaît !" typique pour attirer l'attention est **Aizu!** (informel et très utilisé) ou **Mesedez!** (un peu plus formel) :
 
-> *Aizu, ebakia mesedez!* — Eh, un café noisette s'il vous plaît !
+> *Aizu, ebakia, mesedez!* — Eh, un café noisette s'il vous plaît !
 
 ## Commenter et remercier
 

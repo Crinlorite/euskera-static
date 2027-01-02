@@ -145,7 +145,7 @@ Dos verbos muito frecuents mantienen forma **sintetica** en pasau, igual que en 
 | zuk | **zeneukan** | tu tenebas |
 | hark | **zeukan** | él/ella teneba |
 | guk | **geneukan** | tenébanos |
-| zuek | **zeneukaten** | tenebaz |
+| zuek | **zeneukaten** | tenébaz |
 | haiek | **zeukaten** | teneban |
 
 ### *Jakin* (saber)
@@ -156,7 +156,7 @@ Dos verbos muito frecuents mantienen forma **sintetica** en pasau, igual que en 
 | zuk | **zenekien** | tu sapebas |
 | hark | **zekien** | él/ella sapeba |
 | guk | **genekien** | sapébanos |
-| zuek | **zenekiten** | sapebaz |
+| zuek | **zenekiten** | sapébaz |
 | haiek | **zekiten** | sapeban |
 
 > *Anbotok bizikleta gorri bat **zeukan** umetan.* — Anboto teneba una bici roya de nino.

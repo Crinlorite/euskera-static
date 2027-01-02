@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Jadę do Pampeluny pociągiem = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '„Tren” + ez = „trenez” (pociągiem): środek transportu dostaje „-z”, a po spółgłosce „-ez”. „Iruñera” to cel podróży (do Pampeluny).'
 - id: ex-ga-mc2
   type: multiple-choice

@@ -150,7 +150,7 @@ To make the sentence sound like a closed past event, Basque uses time markers:
 
 ## Typical patterns
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Yesterday I was at home all morning.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Yesterday I was at home all morning.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — Last year Garazi was in France.
 >

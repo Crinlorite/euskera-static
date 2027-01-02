@@ -153,7 +153,7 @@ Même chose avec l'auxiliaire transitif (*ukan*) quand il y a un objet :
 
 ## La négation
 
-Pour la négation, ajoute *ez* devant l'auxiliaire (qui passe alors en première position) :
+Pour la négation, ajoute *ez* devant l'auxiliaire (qui passe alors avant le verbe principal) :
 
 - *Bihar **ez naiz** Bilbora **joango**.* — Demain, je n'irai pas à Bilbao.
 - *Filma **ez dut** ikusi**ko**.* — Je ne verrai pas le film.

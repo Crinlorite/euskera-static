@@ -121,7 +121,7 @@ Când îți va veni rândul, ți se va spune:
 
 ## Cum să ceri ce dorești
 
-Trei moduri frecvente, de la cel mai colocvial la cel mai politicos:
+Trei moduri frecvente:
 
 | Bască | Română | Ton |
 |---|---|---|

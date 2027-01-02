@@ -127,7 +127,7 @@ Beneen yam, wii ci **anam**:
 | Wolof | Euskera |
 |---|---|
 | Ni yow | *Zu **bezala*** / *Zure **moduan*** |
-| Def naa ni nga def | *Zuk egin duzun **moduan** egiten dut* |
+| Def naa ni nga def | *Zuk egiten duzun **moduan** egiten dut* |
 | Kër gu mel ni sa kër | *Zurea **bezalako** etxea* |
 | Wax na ni yaayam | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Beneen yam, wii ci **anam**:
 
 ## Superlatif: *-en + a*
 
-Ngir "bi gën a…" nga dolli **-en** ci melokaan bi walla abverb bi + artikul **-a**:
+Ngir "bi gën a…" nga dolli **-en** ci melokaan bi + artikul **-a**:
 
 | Melokaan | Superlatif |
 |---|---|

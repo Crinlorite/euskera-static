@@ -156,7 +156,7 @@ Se na lição anterior aprendemos **NORA** (aonde você vai), agora vem o seu pa
 
 A pergunta geral é **Nondik nora?**: "de onde para onde?".
 
-> **Minidica:** as três perguntas básicas de lugar são: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os três sufixos correspondentes são: **-an / -ra / -tik**. Quase tudo o que você dirá sobre lugares se encaixa neste trio.
+> **Minidica:** as três perguntas básicas de lugar são: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os três sufixos correspondentes são: **-(e)n / -ra / -tik**. Quase tudo o que você dirá sobre lugares se encaixa neste trio.
 
 ## Tabela resumo NON / NORA / NONDIK
 

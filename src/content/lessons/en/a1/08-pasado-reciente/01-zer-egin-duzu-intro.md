@@ -31,7 +31,7 @@ exercises:
   - 'The first is recent past, the second is habitual'
   - 'They both mean the same and are interchangeable'
   answer: 1
-  explanation: 'This is the key: the participle + auxiliary WITHOUT -tzen is the recent past. With -tzen it''s habitual.'
+  explanation: 'This is the key: the participle + auxiliary WITHOUT -tzen/-ten is the recent past. With -tzen/-ten it''s habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: I have eaten = jan ___ (auxiliary for "I + object").

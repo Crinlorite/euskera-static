@@ -121,7 +121,7 @@ exercises:
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-전체 구성을 살펴보세요: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK 및 NORI), *zeuden / zegoen* (묘사)… **A2 레벨의 모든 과거 시제가 한 문단에 다 들어있습니다.**
+전체 구성을 살펴보세요: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK 및 NORI), *zeuden* (묘사)… **A2 레벨의 모든 과거 시제가 한 문단에 다 들어있습니다.**
 
 ## 이제 여러분 차례: 기본 구조
 

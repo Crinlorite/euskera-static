@@ -123,7 +123,7 @@ Ena conversacion quotidiana se barregen, mès en contèxtes formaus (amassades d
 
 Era **kuadrilla** ei ua institucion sociau fòrça pròpria d'Euskal Herria: un grop barrat d'amics/amigues que se forme normaument ena adolescéncia e se manten pendent decades.
 
-- **Nire kuadrillarekin afaltzera noa.** — Vau a sopar damb era mia kuadrila.
+- **Nire kuadrillarekin afaltzera noa.** — Vau a sopar damb era mia kuadrilla.
 - **Bera nire kuadrillakidea da.** — Ei dera mia kuadrila.
 
 > **Nòta culturau:** era diferéncia entre "amics" e "kuadrilla" ei qu'era kuadrila se tròbe **regularament** (ua setmana òc, era auta tanben), a rituaus pròpris (eth dinar deth dimenge, es hèstes deth pòble, era ronda en bars concrèts) e soent s'erete: hilhs e hilhes se coneishen e formen era sua pròpria kuadrila en tot seguir era des pairs.

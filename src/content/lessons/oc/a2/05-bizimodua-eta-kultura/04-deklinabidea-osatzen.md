@@ -92,7 +92,7 @@ exercises:
     es: "eth jornau d'aué"
 ---
 
-Aguesta leçon integradora repasse **quate declinasons naues** que A2 ahig ath repertòri d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son es qu'apareishen en quinsevolh examen A2 e complèten era "ròsa" deth basc.
+Aguesta leçon integradora repasse **cinc declinasons naues** que A2 ahig ath repertòri d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son es qu'apareishen en quinsevolh examen A2 e complèten era "ròsa" deth basc.
 
 ## NORENTZAT — entà qui (destinatiu)
 

@@ -5,7 +5,7 @@ code: 02-udaletxean
 unit: 08-eguneroko-gestioak
 level: a2
 order: 2
-title: 'Udaletxean — paperèra e rendètz-vos'
+title: 'Udaletxean — papèrs e rendètz-vos'
 estimatedMinutes: 12
 covers:
 - a2-town-hall
@@ -58,7 +58,7 @@ exercises:
   answers:
   - ditut
   - dut
-  explanation: 'Plurau (agiriak = diuèrsi papèrs) → NOR-NORK plurau: behar **ditut**. Era paperèra ei tostemp en plurau, per desgràcia.'
+  explanation: 'Plurau (agiriak = diuèrsi papèrs) → NOR-NORK plurau: behar **ditut**. Es papèrs son tostemp en plurau, per desgràcia.'
 - id: ex-a2-ge2-fc
   type: flashcards
   cards:
@@ -107,9 +107,9 @@ exercises:
     es: "Ei de franc"
 ---
 
-Eth patron finau dera vida adulta: **era paperèra**. Respira: damb dètz paraules ben triades (*agiria, hitzordua, bete, epea…*) suberviues a quinsevolh hiestron — en basc, ath delà, damb un arridolet deth foncionari de regal.
+Eth patron finau dera vida adulta: **es papèrs**. Respira: damb dètz paraules ben triades (*agiria, hitzordua, bete, epea…*) suberviues a quinsevolh hiestron — en basc, ath delà, damb un arridolet deth foncionari de regal.
 
-## Eth vocabulari dera paperèra
+## Eth vocabulari des papèrs
 
 | Aranés | Basc |
 |---|---|

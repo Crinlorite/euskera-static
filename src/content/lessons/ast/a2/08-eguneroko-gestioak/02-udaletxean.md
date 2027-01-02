@@ -107,9 +107,9 @@ exercises:
     es: "Ye de baldre"
 ---
 
-El xefe final de la vida adulta: **el papeleo**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventaniella — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
+El xefe final de la vida adulta: **el papeléu**. Respira: con diez pallabres bien escoyíes (*agiria, hitzordua, bete, epea…*) sobrevives a cualquier ventaniella — n'eusquera, amás, con una sorrisa del funcionariu de regalu.
 
-## El vocabulariu del papeleo
+## El vocabulariu del papeléu
 
 | Asturianu | Eusquera |
 |---|---|

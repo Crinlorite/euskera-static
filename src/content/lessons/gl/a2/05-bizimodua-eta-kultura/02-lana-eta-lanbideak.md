@@ -111,13 +111,13 @@ O A1 cubría as clásicas (*medikua, ikaslea, irakaslea, sukaldaria*). No A2 eng
 
 ## O sufixo -**dun** ("que ten/leva")
 
-Lembra este sufixo do A1 — produtivo en oficios:
+Lembra este sufixo do A1:
 
 | Galego | Éuscaro |
 |---|---|
 | Falante de éuscaro | *euskalduna* |
 | Campión (que ten a txapela) | *txapelduna* |
-| Camioneiro | *kamioiduna* |
+| Con barba | *bizarduna* |
 
 ## Falar do traballo
 

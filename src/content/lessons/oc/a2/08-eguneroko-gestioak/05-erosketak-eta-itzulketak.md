@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Me pòdi emprovar aguesti pantalons? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = emprovar(-se). Damb ahalera: **proba ditzaket** (plurau: es pèces de ròba "praka" van en plurau, coma en aranés).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank
@@ -81,7 +81,7 @@ exercises:
   - eu: "deskontua"
     es: "eth descompde"
   - eu: "beste kolore batean"
-    es: "en un aute color"
+    es: "en ua auta color"
   - eu: "akats bat dauka"
     es: "a un defècte"
 - id: ex-a2-ge5-mp

@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-A doua oprire a unității: **sportul** — cel de practicat și cel de privit. Și în Euskal Herria asta include sporturi pe care nu le vei vedea în niciun alt loc din lume.
+A treia oprire a unității: **sportul** — cel de practicat și cel de privit. Și în Euskal Herria asta include sporturi pe care nu le vei vedea în niciun alt loc din lume.
 
 ## Sporturi obișnuite
 

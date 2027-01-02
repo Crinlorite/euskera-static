@@ -131,4 +131,4 @@ Mira cómo cambea a parola trigada seguntes charres de cualidat u d'estau:
 - **Nolakoa zara?** → describe o tuyo carácter / fisico (uso *izan*).
 - **Nola zaude?** u **Zer moduz?** → cuenta cómo yes hue (uso *egon*).
 
-> **Nota:** en aragonés se diría "soi nervioso" pa as dos cosas sin cambear a parola. En basco a parola cambea (*urduria* vs *urduri*). A o prencipio cuesta; con a practica diaria sale solo. Si dudas en una conversa reyal, una salida segura ye usar *egon* con una d'ixas formas sin articlo: *haserre nago*, *triste nago*, *nekatuta nago* — siempre funcionan.
+> **Nota:** en aragonés se diría "soi nervioso" pa as dos cosas sin cambear a parola. En basco a parola cambea (*urduria* vs *urduri*). A o prencipio cuesta; con a practica diaria sale solo. Si dudas en una conversa reyal, una salida segura ye usar *egon* con una d'ixas formas sin articlo: *haserre nago*, *triste nago*, *nekatuta nago* — funcionan pa decir cómo yes agora, no pa charrar d'o tuyo carácter.

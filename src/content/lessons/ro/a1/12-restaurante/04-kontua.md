@@ -34,8 +34,8 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Pot plăti cu cardul?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
-  explanation: "*Ordaindu* — a plăti. *Ordain dezaket?* — „pot plăti?”."
+  answers: [ordain, paga, ordain al, paga al]
+  explanation: "*Ordaindu* — a plăti. Cu *dezaket*, verbul stă la rădăcină, fără *-du*: *Ordain dezaket?* — „pot plăti?”."
 - id: ex-kont-fb2
   type: fill-in-blank
   prompt: "\"Nu am rest\" = Ez ___ kanbiorik."

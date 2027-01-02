@@ -144,4 +144,4 @@ Typische Beispiele beim Obsthändler:
 - *Litro bat esne hartuko dut.* – Ich nehme einen Liter Milch.
 - *Bi botila ur, mesedez.* – Zwei Flaschen Wasser, bitte.
 
-> **Kultureller Hinweis:** Auf Märkten (azoka) und traditionellen Plätzen wird noch alles „nach Augenmaß“ gewogen: Du bittest um *kilo bat sagar* und der Verkäufer passt die Menge an, bis das genaue Gewicht erreicht ist. Häufig hört man *pixka bat gehiago, mesedez*, während das Gewicht auf der Waage steigt.
+> **Kultureller Hinweis:** Auf Märkten (azoka) und traditionellen Plätzen wird die Ware oft erst „nach Augenmaß“ ausgewählt und dann gewogen: Du bittest um *kilo bat sagar* und der Verkäufer passt die Menge an, bis das genaue Gewicht erreicht ist. Häufig hört man *pixka bat gehiago, mesedez*, während das Gewicht auf der Waage steigt.

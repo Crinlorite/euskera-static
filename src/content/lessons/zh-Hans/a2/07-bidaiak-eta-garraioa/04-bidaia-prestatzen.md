@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: 你已经认识的顺序连接词 (*lehenengo, gero, azkenik*) + 将来时 = 完美的计划。其他选项混合了不可能的时态（*atzo*/*bihar* 与错误的时态搭配）。
+  explanation: 你已经认识的顺序连接词 (*lehenengo, gero*) + 将来时 = 完美的计划。其他选项混合了不可能的时态（*atzo*/*bihar* 与错误的时态搭配）。
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: 我会把泳衣放进行李箱 = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: '我们要去哪里？'
   - eu: Txartelak erosiko ditugu
-    es: 买票
+    es: '我们要买票'
   - eu: Hotela erreserbatuko dugu
-    es: 预订住处
+    es: 我们要预订酒店
   - eu: Maleta prestatuko dut
-    es: 整理行李箱
+    es: 我要整理行李箱
   - eu: Ez ahaztu kargagailua!
     es: 别忘了充电器！
   - eu: Aurrekontua zenbatekoa da?

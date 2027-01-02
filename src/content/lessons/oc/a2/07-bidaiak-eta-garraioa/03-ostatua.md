@@ -113,7 +113,7 @@ Ja sabes arribar; ara tòque **dromir**. Der otèl ara casa rurau (*landetxea* �
 >
 > ***Zenbat da gaua**?* — Quant còste era net?
 
-Era pèça gramaticau dera leçon ei eth **destinatiu -rako / -(e)tarako** (entà): *gau baterako* (entà ua net), *astebururako* (entath cap de setmana). Lo vederes en A1 damb *norentzat* (entà qui); aguest ei eth sòn cosin entàs temps e es causes.
+Era pèça gramaticau dera leçon ei er **adlatiu destinatiu -rako / -(e)tarako** (entà): *gau baterako* (entà ua net), *astebururako* (entath cap de setmana). Lo vederes en A1 damb *norentzat* (entà qui); aguest ei eth sòn cosin entàs temps e es causes.
 
 ## Ena recepcion
 

@@ -36,7 +36,7 @@ exercises:
   prompt: Ich möchte einen Termin vereinbaren = Hitzordua eskatu nahi ___.
   answers:
   - dut
-  explanation: '*Nahi izan* ist transitiv: es erfordert *dut*. *Hitzordua eskatu nahi dut* – ich möchte einen Termin vereinbaren.'
+  explanation: '*Nahi izan* ist transitiv: Es erfordert *dut*. *Hitzordua eskatu nahi dut* – ich möchte einen Termin vereinbaren.'
 - id: ex-a2-eg2-fc
   type: flashcards
   cards:

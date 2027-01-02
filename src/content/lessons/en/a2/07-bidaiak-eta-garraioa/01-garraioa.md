@@ -133,4 +133,4 @@ The travel unit begins. First stop: **means of transport** and the verbs to use 
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Note:** in the Basque Country, the local commuter train has always been the *topoa* (the "mole", between Donostia and Hendaia, because it goes underground) and *Euskotren* connects the coast. If you hear *«topoa hartuko dugu»*, you know what it means: the little green train.
+> **Note:** in the Basque Country, the local commuter train has always been the *topoa* (the "mole", between Donostia and Hendaia, because of its many tunnels), one of the *Euskotren* lines. If you hear *«topoa hartuko dugu»*, you know what it means: the little green train.

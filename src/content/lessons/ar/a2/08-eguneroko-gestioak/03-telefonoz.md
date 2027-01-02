@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "هل يمكنني ترك رسالة؟ = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
+  answers: [utz, laga, utz al, laga al]
   explanation: "*Mezua utzi* = ترك رسالة. مع *dezaket* (يمكنني) من صيغة *ahalera* التي تعرفها بالفعل، يأتي الفعل في صيغة الجذر: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

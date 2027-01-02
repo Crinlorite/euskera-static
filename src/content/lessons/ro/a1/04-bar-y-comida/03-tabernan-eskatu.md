@@ -123,7 +123,7 @@ Pentru a suna puțin mai natural și mai puțin „robotic”, există și alte 
 - **Hartuko dut...** — *Voi lua...* (literal: „voi lua”). Foarte folosit.
   - *Ebakia hartuko dut.* — Voi lua o cafea scurtă cu puțin lapte.
   - *Garagardo bat hartuko dut.* — Voi lua o bere.
-- **Niretzat...** — *Pentru mine...* (când comandați mai multe persoane).
+- **Niretzat...** — *Pentru mine...* (când comandă mai multe persoane).
   - *Niretzat kafe hutsa, mesedez.* — Pentru mine o cafea simplă, te rog.
 - **Nahi dut...** — *Vreau...* (mai direct, în unele contexte poate suna brusc; mai bine *hartuko dut*).
 
@@ -141,7 +141,7 @@ Când cineva îți oferă ceva:
 
 În bască, tipicul „hei / auziți” pentru a atrage atenția este **Aizu!** (informal și foarte folosit) sau **Mesedez!** (puțin mai formal):
 
-> *Aizu, ebakia mesedez!* — Hei, o cafea scurtă cu puțin lapte, te rog!
+> *Aizu, ebakia, mesedez!* — Hei, o cafea scurtă cu puțin lapte, te rog!
 
 ## A comenta și a mulțumi
 

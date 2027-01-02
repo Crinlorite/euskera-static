@@ -125,7 +125,7 @@ exercises:
 
 عبر الهاتف أو بالحضور الشخصي، يوجد سيناريو شبه ثابت:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — هل هذا مطعم "Kutixi"؟
+> — *Egun on! "Kutixi" jatetxea al da?* — صباح الخير! هل هذا مطعم "Kutixi"؟
 >
 > — *Bai, hala da. Zer nahi duzu?* — نعم. ماذا تريد؟
 >
@@ -146,7 +146,7 @@ exercises:
 ## عبارات ستسمعها
 
 - **Itxaron pixka bat, mesedez.** — انتظر قليلًا، من فضلك.
-- **Jarraitu mesedez.** — تفضلوا من هنا من فضلكم (مشيرًا إلى الطاولة).
+- **Jarraitu, mesedez.** — تفضلوا من هنا من فضلكم (مشيرًا إلى الطاولة).
 - **Hemen daukazue.** — ها هي لديكم.
 - **Karta nahi duzue?** — هل تريدون قائمة الطعام؟
 

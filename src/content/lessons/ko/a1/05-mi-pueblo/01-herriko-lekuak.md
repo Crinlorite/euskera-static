@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia"는 빵집입니다. "Oki(n)"은 "ogi"(빵)와 관련이 있습니다 — 즉, 빵의 장소입니다.'
+  explanation: '"Okindegia"는 빵집입니다. "Oki(n)"은 "ogi"(빵)와 관련이 있습니다 — 즉, 제빵사의 장소입니다.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea"는…'

@@ -21,7 +21,7 @@ exercises:
   - 家に来ます
   - 家にいます
   answer: 1
-  explanation: 「*Joan*」+「*naiz*」で *-tzen* が付かない形は最近の過去を表します：「行きました」。目的地には *-ra* が付きます：*etxera* (家へ)。
+  explanation: 「*Joan*」+「*naiz*」で *-ten* が付かない形は最近の過去を表します：「行きました」。目的地には *-ra* が付きます：*etxera* (家へ)。
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: なぜ「joan」は助動詞 dut ではなく naiz を使うのですか？
@@ -31,7 +31,7 @@ exercises:
   - '不規則動詞に分類されるから'
   - '第一活用に分類されるから'
   answer: 1
-  explanation: 目的語を取らない動詞（行く、来る、目が覚める…）は *izan* (*naiz*/*zara*/*da*) を使います。目的語を取る動詞は *ukan* (*dut*/*duzu*/*du*) を使います。
+  explanation: 目的語を取らない動詞（行く、来る、目が覚める…）は通常 *izan* (*naiz*/*zara*/*da*) を使います。目的語を取る動詞は *ukan* (*dut*/*duzu*/*du*) を使います。
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: '「マイアレンは遅く来ました」と言いたい場合、どう言いますか？'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: '(彼らは)行きました' }
 ---
 
-**自動詞**とは、**目的語を取らない**動詞のことです。誰かが「何かを行く」ということはありません。単に「目が覚める」「行く」「来る」だけです。バスク語では、これらの動詞は助動詞 **izan** (*naiz*, *zara*, *da*…) を使います。最近の過去の形は次のようになります：
+**自動詞**とは、**目的語を取らない**動詞のことです。誰かが「何かを行く」ということはありません。単に「目が覚める」「行く」「来る」だけです。バスク語では、これらの動詞は通常、助動詞 **izan** (*naiz*, *zara*, *da*…) を使います。最近の過去の形は次のようになります：
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

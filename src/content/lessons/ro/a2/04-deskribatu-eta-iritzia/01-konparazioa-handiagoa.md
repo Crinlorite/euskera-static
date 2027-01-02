@@ -109,7 +109,7 @@ Comparația este una dintre cele mai cotidiene acțiuni ale limbajului: *acesta 
 | Cafeaua este mai scumpă decât ceaiul | *Kafea tea **baino** garesti**ago** dago* |
 | Garazi aleargă mai repede decât mine | *Garazik nik **baino** azkarrago **egiten du korrika*** |
 
-> **Ordine:** în bască, „decât” (*baino*) stă după lucrul cu care se compară și înaintea adjectivului, nu după adjectiv. **X baino Y-agoa** înseamnă literal „X decât Y-mai”.
+> **Ordine:** în bască, „decât” (*baino*) stă după lucrul cu care se compară, iar grupul *X baino* vine de obicei înaintea adjectivului. **X baino Y-agoa** înseamnă literal „X decât Y-mai”.
 
 ## Adjective neregulate
 

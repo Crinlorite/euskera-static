@@ -121,7 +121,7 @@ Ultima unitate a nivelului — cea în care **legăm firele**. Începem cu proba
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Observă echipa completă: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK și NORI), *zeuden / zegoen* (descrieri)… **Tot trecutul de la A2 într-un singur paragraf.**
+Observă echipa completă: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK și NORI), *zeuden* (descrieri)… **Tot trecutul de la A2 într-un singur paragraf.**
 
 ## Rândul tău: scheletul
 

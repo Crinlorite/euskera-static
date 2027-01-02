@@ -21,7 +21,7 @@ exercises:
   - Haza fogok jönni
   - Otthon vagyok
   answer: 1
-  explanation: '"Joan" + "naiz" -tzen nélkül közelmúltat jelöl: "elmentem". A cél -ra végződést kap: *etxera* (haza).'
+  explanation: '"Joan" + "naiz" -ten nélkül közelmúltat jelöl: "elmentem". A cél -ra végződést kap: *etxera* (haza).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Miért használja a "joan" a naiz segédigét, és nem a dut-ot?
@@ -31,7 +31,7 @@ exercises:
   - 'Mert rendhagyó ige'
   - 'Mert az első ragozáshoz tartozik'
   answer: 1
-  explanation: A tárgy nélküli igék (menni, jönni, felébredni...) az izan igével állnak (naiz/zara/da). A tárgyasak az ukan igével (dut/duzu/du).
+  explanation: A tárgy nélküli igék (menni, jönni, felébredni...) általában az izan igével állnak (naiz/zara/da). A tárgyasak az ukan igével (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 'Azt szeretnéd mondani: "Maialen későn jött". Hogyan mondod?'
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Elmentek' }
 ---
 
-A **tárgyatlan igéknek** **nincs tárgyuk**: senki sem *megy valamit* — az ember egyszerűen *felébred*, *megy*, *jön*. Baszkul ezek az igék az **izan** segédigét használják (naiz, zara, da…). A közelmúltban a formula:
+A **tárgyatlan igéknek** **nincs tárgyuk**: senki sem *megy valamit* — az ember egyszerűen *felébred*, *megy*, *jön*. Baszkul ezek az igék általában az **izan** segédigét használják (naiz, zara, da…). A közelmúltban a formula:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -37,7 +37,7 @@ exercises:
   - komunean
   - egongelan
   answer: 1
-  explanation: '"Hozkailua" (gelèra) ei tostemp ena codina (sukaldean).'
+  explanation: '"Hozkailua" (gelèra) ei normaument ena codina (sukaldean).'
 - id: ex-09-02-mc2
   type: multiple-choice
   prompt: '"Gau-mahaia" signifique…'

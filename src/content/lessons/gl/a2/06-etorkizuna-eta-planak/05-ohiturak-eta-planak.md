@@ -115,7 +115,7 @@ exercises:
 
 Dúas notas:
 
-1. **En afirmativa, a posición é fixa**: entre participio e auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa vai xusto detrás de *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (non adoito ir).
+1. **En afirmativa, a posición é fixa**: entre participio e auxiliar. *Joan ohi naiz* ✓ — nunca *ohi joan naiz*. En negativa vai xusto detrás de *ez* ou ao final: *ez ohi naiz joan* = *ez naiz joan ohi* (non adoito ir).
 2. Co **auxiliar en pasado** obtés "adoitaba": *joan ohi nintzen* (adoitaba ir). É primo irmán do imperfecto que xa coñeces (*joaten nintzen*) — *ohi* subliña o costume.
 
 > **E sen "ohi"?** O presente habitual (*joaten naiz*) xa expresa hábito. *Ohi* é un reforzo elegante, moi de texto escrito e de exame. Úsao cando queiras soar fino: *Igandeetan hondartzara joan ohi gara.*

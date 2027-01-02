@@ -113,7 +113,7 @@ Tablo ak NOR siŋgileer (singulier), "ko". Rëdd yi = ci kan (NORI), kolonn yi =
 
 > **Bul mokkal tablo bi yépp** ci benn yoon. Ci A2, tàmbali ci ñeenti kës: **dizut, diot, dit, dio**. Ak ñeent yooyu ak yu jóge ci ñoom (digu, dizu, didate, diote), 80% ci waxtu nga koy wax.
 
-## Modeel bu fàttaliku: ñetti araf
+## Modeel bu fàttaliku: ñeenti màndarga
 
 Jàngal melo yi, nga topp lii ci biir:
 

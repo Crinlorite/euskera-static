@@ -125,7 +125,7 @@ exercises:
 
 電話または直接店に行く場合、ほぼ決まったやり取りがあります：
 
-> — *Egun on! "Kutixi" jatetxea al da?* — 「Kutixi」レストランですか？
+> — *Egun on! "Kutixi" jatetxea al da?* — おはようございます！「Kutixi」レストランですか？
 >
 > — *Bai, hala da. Zer nahi duzu?* — はい、そうです。ご用件は何でしょうか？
 >
@@ -146,7 +146,7 @@ exercises:
 ## 耳にするフレーズ
 
 - **Itxaron pixka bat, mesedez.** — 少々お待ちください。
-- **Jarraitu mesedez.** — どうぞこちらへ (テーブルを指しながら)。
+- **Jarraitu, mesedez.** — どうぞこちらへ (テーブルを指しながら)。
 - **Hemen daukazue.** — どうぞ。
 - **Karta nahi duzue?** — メニューはいかがですか？
 

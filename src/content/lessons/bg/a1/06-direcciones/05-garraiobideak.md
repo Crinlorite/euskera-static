@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Отивам в Памплона с влак = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (с влак): превозното средство получава "-z", а след съгласна — "-ez". "Iruñera" е целта на движението (към Памплона).'
 - id: ex-ga-mc2
   type: multiple-choice

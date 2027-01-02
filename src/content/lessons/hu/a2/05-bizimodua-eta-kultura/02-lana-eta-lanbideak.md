@@ -111,13 +111,13 @@ Az A1 a klasszikusokat fedte le (*medikua, ikaslea, irakaslea, sukaldaria*). Az 
 
 ## A -**dun** toldalék ("akinek van / aki visel")
 
-Idézd fel ezt a toldalékot az A1-ből — foglalkozásoknál is termékeny:
+Idézd fel ezt a toldalékot az A1-ből:
 
 | Magyar | Baszk |
 |---|---|
 | Baszkul beszélő | *euskalduna* |
 | Bajnok (akinek a txapela jár) | *txapelduna* |
-| Kamionos | *kamioiduna* |
+| Szakállas | *bizarduna* |
 
 ## Beszélni a munkáról
 

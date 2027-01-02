@@ -48,8 +48,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: I'm going to Pamplona by train = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (by train): the means of transport takes "-z", or "-ez" after a consonant. "Iruñera" is the destination (to Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice

@@ -145,8 +145,8 @@ exercises:
 | 概念 | 关键词 | 位置 |
 |---|---|---|
 | ……点半 | *eta erdiak* | 放在钟点之后；数字不带 -ak |
-| 过一刻 | *eta laurden* | 放在带 -ak 的钟点之后 |
-| 过X分钟 | *eta + 数字* | 放在带 -ak 的钟点之后 |
+| 过一刻 | *eta laurden* | 放在带 -ak 的钟点之后（一点用 *ordu bata*） |
+| 过X分钟 | *eta + 数字* | 放在带 -ak 的钟点之后（一点用 *ordu bata*） |
 | 差一刻 | *laurden gutxi* | 放在带 -ak 的下一个钟点之后 |
 | 差X分钟 | *数字 + gutxi* | 放在带 -ak 的下一个钟点之后 |
 

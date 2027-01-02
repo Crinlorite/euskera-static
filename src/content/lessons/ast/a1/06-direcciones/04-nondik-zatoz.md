@@ -156,7 +156,7 @@ Ye mui frecuente combinar dambos nuna sola frase: **"d'ónde a ónde"**.
 
 La pregunta xeneral ye **Nondik nora?**: "¿d'ónde a ónde?".
 
-> **Mini-trucu:** les tres preguntes básiques del llugar son: ***Non?*** (tar), ***Nora?*** (dir), ***Nondik?*** (venir). Y los tres sufixos correspondientes son: **-an / -ra / -tik**. Cuasi tolo que digas sobre llugares entra nesti tríu.
+> **Mini-trucu:** les tres preguntes básiques del llugar son: ***Non?*** (tar), ***Nora?*** (dir), ***Nondik?*** (venir). Y los tres sufixos correspondientes son: **-(e)n / -ra / -tik**. Cuasi tolo que digas sobre llugares entra nesti tríu.
 
 ## Tabla resume NON / NORA / NONDIK
 

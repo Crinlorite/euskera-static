@@ -124,7 +124,7 @@ Um auf Baskisch „Ich habe Hunger“ / „Ich habe Durst“ zu sagen, nimmt man
 - **Maialen gose da.** – Maialen hat Hunger.
 - **Gu egarri gara.** – Wir haben Durst.
 
-> Diese Konstruktion mag dich überraschen. Im Baskischen werden körperliche Empfindungen wie Hunger, Durst oder Müdigkeit oft mit *gose / egarri* + *izan* ausgedrückt, als wären sie ein Seinszustand. Du wirst das auch bei *logura naiz* (ich bin müde / schläfrig) sehen. Achtung: „Mir ist kalt“ folgt diesem Muster nicht – man sagt *hotzak nago*, mit *egon*.
+> Diese Konstruktion mag dich überraschen. Im Baskischen werden körperliche Empfindungen wie Hunger oder Durst oft mit *gose / egarri* + *izan* ausgedrückt, als wären sie ein Seinszustand. Du wirst das auch bei *logura naiz* (ich bin müde / schläfrig) sehen. Achtung: Für „Mir ist kalt“ sagt man neben *hotz naiz* auch *hotzak nago*, mit *egon*.
 
 ## Typische Sätze
 

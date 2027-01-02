@@ -114,7 +114,7 @@ Abans de parlar de plans i agenda, repassem els dies de la setmana i aprenem a a
 
 Per datar un esdeveniment s'afegeix `-(e)an` al dia ("dilluns", sense article; "el dilluns" vol dir més aviat "cada dilluns"):
 
-| Dia | "El + dia" |
+| Dia | Quan? |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |

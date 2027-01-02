@@ -121,7 +121,7 @@ Quando chegar a sua vez, dirão a você:
 
 ## Pedir o que você quer
 
-Três maneiras comuns, da mais coloquial à mais educada:
+Três maneiras comuns:
 
 | Basco | Português | Tom |
 |---|---|---|

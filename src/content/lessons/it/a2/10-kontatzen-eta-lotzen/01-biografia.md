@@ -121,7 +121,7 @@ Ultima unità del livello — quella in cui **tirare le somme**. Iniziamo con la
 
 > *Elbira Zipitria **1906an jaio zen**, Zumaian, eta Donostian **hazi zen**. Gaztetan **irakasle-ikasketak egin zituen**. Gerra ostean, euskarazko eskolak **debekatuta zeuden**, baina Elbirak umeei euskaraz **irakasten zien** bere etxean, isilpean. **Urte askoan** aritu zen lan horretan, eta gaur egun euskal eskolaren **aitzindaritzat** hartzen dugu. **1982an hil zen**, baina bere lana gure ikastoletan **bizi da** oraindik.*
 
-Nota la squadra al completo: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden / zegoen* (descrizioni)… **Tutto il passato dell'A2 in un paragrafo.**
+Nota la squadra al completo: *jaio zen / hazi zen* (NOR), *egin zituen / irakasten zien* (NORK e NORI), *zeuden* (descrizioni)… **Tutto il passato dell'A2 in un paragrafo.**
 
 ## Il tuo turno: lo schema
 

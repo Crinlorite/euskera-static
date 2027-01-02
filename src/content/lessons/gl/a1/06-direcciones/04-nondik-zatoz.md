@@ -135,7 +135,7 @@ Engádese ao lugar de orixe. O patrón adáptase segundo a terminación:
 | Vogal sen -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Consoante (*Madril*, *lan*) | + etik; nos nomes de lugar tamén + tik (+ dik tras -n ou -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
-> Aviso: nos nomes de lugar rematados en consoante existen as dúas variantes (*Madriletik* / *Madrildik*) e ambas son correctas; a norma non prefire ningunha. Os nomes comúns só admiten `-etik` (*lanetik*), así que esa forma non falla nunca.
+> Aviso: nos nomes de lugar rematados en consoante existen as dúas variantes (*Madriletik* / *Madrildik*) e ambas son correctas; a norma non prefire ningunha. Os nomes comúns rematados en consoante só admiten `-etik` (*lanetik*), así que tras consoante esa forma non falla nunca.
 
 ## Exemplos
 
@@ -156,7 +156,7 @@ Engádese ao lugar de orixe. O patrón adáptase segundo a terminación:
 
 A pregunta xeral é **Nondik nora?**: "de onde a onde?".
 
-> **Mini-truco:** as tres preguntas básicas do lugar son: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os tres sufixos correspondentes son: **-an / -ra / -tik**. Case todo o que dirás sobre lugares cabe neste trío.
+> **Mini-truco:** as tres preguntas básicas do lugar son: ***Non?*** (estar), ***Nora?*** (ir), ***Nondik?*** (vir). E os tres sufixos correspondentes son: **-(e)n / -ra / -tik**. Case todo o que dirás sobre lugares cabe neste trío.
 
 ## Táboa resumo NON / NORA / NONDIK
 

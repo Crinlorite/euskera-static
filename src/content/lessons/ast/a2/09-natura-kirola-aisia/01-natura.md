@@ -129,7 +129,7 @@ Unidá nueva: **aire llibre**. Empezamos pol escenariu — monte, viesca, ríu y
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Dende equí hai una vista impresionante: el valle, la viesca y a lo lloñe la mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Na seronda la viesca tien colores preciosos.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Na seronda la viesca tien colores preciosos: mariellu, colloráu, marrón.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Esi árbol ye mui vieyu: más de cien años. (Comparativos de la unidá 04.)
 

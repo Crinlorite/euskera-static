@@ -144,7 +144,7 @@ Compara present e passat:
 
 ## Vèrbs especiaus damb NOR-NORI-NORK passat
 
-Quauqui vèrbs quotidians van quasi tostemp en NOR-NORI-NORK:
+Quauqui vèrbs quotidians van fòrça soent en NOR-NORI-NORK, quan i a un destinatari:
 
 - *Esan zion* — li diguec
 - *Eman zidan* — me dèc
@@ -174,7 +174,7 @@ Ua narracion A2 mescle es tres patrons:
 ## Trampes freqüentes
 
 1. **Destria *zion* (auxiliar "li ac", passat: *eman zion* = li dèc) de *zen* (ère, passat).** Sonen semblant; eth contèxte e era preséncia d'objècte + destinatari t'ajude.
-2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Entà díder "cap" apareish *-rik*: *Ez nion liburu**rik** eman*.
+2. **Negacion va damb *ez* deuant**: *Ez nion ezer esan* (non li diguí arren). Entà díder "cap" apareish *-(r)ik*: *Ez nion liburu**rik** eman*.
 3. **Entà parlar a nivèu A2** n'as pro damb **nion, zion, zidan, nizun**. Es autes caishetes se reconeishen en liéger.
 
 > **Nòta pedagogica:** era taula NOR-NORI-NORK passat ei densa, mès eth sòn rendiment ei enorme: te daurís era narracion damb tres arguments, causa qu'ei fòrça freqüenta en quinsevolha istòria. Se memorizes un solet vèrb modèl (per exemple *eman*), es autes formes se calquen.

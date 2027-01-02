@@ -138,7 +138,7 @@ exercises:
 |---|---|
 | ~인지 모르겠어… | *Ez dakit … -(e)n* |
 | ~인지 알아? | *Badakizu … -(e)n?* |
-| 그에게 ~인지 물어봐… | *Galdetu (iezaiozu) ea … -(e)n* |
+| 그에게 ~인지 물어봐… | *Galde iezaiozu ea … -(e)n* |
 | ~인지 기억이 안 나… | *Ez naiz gogoratzen … -(e)n* |
 | ~인지 확실하지 않아… | *Ez nago ziur … -(e)n* |
 

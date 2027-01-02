@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ye la panadería. "Oki(n)" rellaciónase con "ogi" (pan) — el llugar del pan.'
+  explanation: '"Okindegia" ye la panadería. "Oki(n)" rellaciónase con "ogi" (pan) — el llugar del panaderu.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" ye…'
@@ -177,4 +177,4 @@ Fíxate nestos sufixos productivos: apaecen una y otra vez.
 - **-degi / -tegi** → variante cola mesma idea: *gasolin·degi*, *okin·degi*.
 - **-etxe** ("casa") → *udal·etxe* (casa del conceyu), *osasun·etxe* (casa de la salú), *jatetxe* (llugar de comer).
 
-> **Nota cultural:** en munchos barrios y pueblos vascos la **taberna** y la **plaza** son los puntos de xunta por escelencia, y el **frontoia** (frontón) suel tar al llau de la ilesia. Un *euskaltegi* ye xustamente la escuela onde tas deprendiendo esta llingua.
+> **Nota cultural:** en munchos barrios y pueblos vascos la **taberna** y la **plaza** son los puntos de xunta por escelencia, y el **frontoia** (frontón) suel tar al llau de la ilesia. Un *euskaltegi* ye xustamente la escuela onde se deprende esta llingua.

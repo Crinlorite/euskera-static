@@ -175,7 +175,7 @@ Tipikus mondatok, amelyeket bárokban, parkokban, buszokon látsz:
 - *EZ ERRE* — Tilos a dohányzás
 - *EZ UKITU* — Ne nyúlj hozzá
 - *KONTUZ: ZAKURRA. EZ SARTU* — Vigyázat: kutya. Belépni tilos.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Ne gyalogoljon az úttest közepén.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Ne gyalogoljon az úttest közepén.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Kérjük, ne zajongjanak.
 
 > **Kulturális megjegyzés:** sok baszk faluban a nyilvános táblák **kétnyelvűek**, vagy csak baszk nyelvűek. Ha felismered a leggyakoribb tiltásokat (*ez sartu, ez ukitu, ez erre, ez aparkatu*), önállóbban mozoghatsz. Jó gyakorlat: ha egy baszk nyelvű településen sétálsz, próbáld elolvasni az összes táblát, mielőtt a spanyol szövegre néznél.

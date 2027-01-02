@@ -34,7 +34,7 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"Ndax mën naa fey ak kart?\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
+  answers: [ordain, paga, ordain al, paga al]
   explanation: "*Ordaindu* — fey. *Ordain dezaket?* — \"ndax mën naa fey?\"."
 - id: ex-kont-fb2
   type: fill-in-blank

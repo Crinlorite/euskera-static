@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Maa ngi dem Pamplona ci tren = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '"Tren" + ez = "trenez" (ci tren): jumtukaayu tukki bi dafay am "-z", te gannaaw konsonan "-ez" la. "Iruñera" mooy barab bi ngay jëm (jëm Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice

@@ -31,7 +31,7 @@ exercises:
   - '第一个是最近过去时，第二个是习惯体'
   - '两个意思相同，可以互换使用'
   answer: 1
-  explanation: 这是关键：分词 + 助动词，不带 -tzen 是最近过去时。带 -tzen 是习惯体。
+  explanation: 这是关键：分词 + 助动词，不带 -tzen/-ten 是最近过去时。带 -tzen/-ten 是习惯体。
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: '我吃过了（今天） = jan ___ （用于“我 + 宾语”的助动词）。'

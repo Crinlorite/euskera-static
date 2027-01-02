@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" هي المخبز. "Oki(n)" مرتبطة بكلمة "ogi" (خبز) — أي مكان الخبز.'
+  explanation: '"Okindegia" هي المخبز. "Oki(n)" مرتبطة بكلمة "ogi" (خبز) — أي مكان الخبّاز.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" هي...'

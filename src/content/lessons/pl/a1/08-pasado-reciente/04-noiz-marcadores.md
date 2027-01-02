@@ -179,7 +179,7 @@ W języku baskijskim typowy szyk zdania z określeniem czasu to:
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. — Dziś rano uczyłem/am się baskijskiego w euskaltegi.
 
-To nie jedyna możliwość — język baskijski pozwala na przesuwanie elementów w celu ich podkreślenia — ale jeśli będziesz trzymać się tego szyku, nie popełnisz błędu.
+To nie jedyna możliwość — język baskijski pozwala na przesuwanie elementów w celu ich podkreślenia — ale jeśli w zwykłych zdaniach twierdzących będziesz trzymać się tego szyku, nie popełnisz błędu.
 
 ## Minirozmowa
 

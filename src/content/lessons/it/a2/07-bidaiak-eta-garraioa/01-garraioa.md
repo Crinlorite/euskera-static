@@ -133,4 +133,4 @@ Inizia l'unità di viaggio. Prima fermata: **i mezzi di trasporto** e i verbi pe
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nota:** in Euskal Herria il treno locale di sempre è il *topoa* (la "talpa", tra Donostia e Hendaia, perché va sottoterra) e *Euskotren* collega la costa. Se senti *«topoa hartuko dugu»*, sai già cosa significa: il trenino verde.
+> **Nota:** in Euskal Herria il treno locale di sempre è il *topoa* (la "talpa", tra Donostia e Hendaia, per le molte gallerie), una linea di *Euskotren*. Se senti *«topoa hartuko dugu»*, sai già cosa significa: il trenino verde.

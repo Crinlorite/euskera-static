@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "이 바지 입어봐도 될까요? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = 입어보다. 가능법(ahalera)과 함께 쓰여: **proba ditzaket** (복수형: "praka"는 복수형으로 사용됩니다).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

@@ -166,7 +166,7 @@ En o basco, l'imperativo afirmativo d'os verbos de movimiento ye muito directo:
 
 > — *Barkatu, **non dago** udaletxea?* — Perdona, an ye a casa d'a villa?
 >
-> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Astí chira a la dreita y cruza a plaza. A casa d'a villa ye a o costau d'a ilesia.
+> — ***Segi aurrera** semafororaino. Han **jo eskuinera** eta **zeharkatu** plaza. Udaletxea elizaren ondoan dago.* — Sigue recto dica o semaforo. Allí chira a la dreita y cruza a plaza. A casa d'a villa ye a o costau d'a ilesia.
 >
 > — *Eta gertu **dago**?* — Y ye amán?
 >

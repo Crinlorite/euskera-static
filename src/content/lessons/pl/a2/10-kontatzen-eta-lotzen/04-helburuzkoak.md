@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: uczyć się (ruch)
   - eu: bazkaltzera
-    es: jeść (ruch)
+    es: zjeść obiad (ruch)
   - eu: erostera noa
     es: idę kupić
   - eu: bisitatzera etorri dira

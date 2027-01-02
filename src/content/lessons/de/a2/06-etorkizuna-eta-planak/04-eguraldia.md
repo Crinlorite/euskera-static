@@ -107,7 +107,7 @@ exercises:
     es: Es ist bewölkt
 ---
 
-In einem Land, in dem es am selben Vormittag sonnig sein, regnen und wieder sonnig werden kann, ist **über das Wetter zu sprechen ein Volkssport**. Und es gibt einen doppelten Gewinn: Das Vokabular zum *eguraldia* ist DAS perfekte Übungsfeld für dein frisch gelerntes Futur, denn die Vorhersage wird immer im *geroaldia* ausgedrückt.
+In einem Land, in dem es am selben Vormittag sonnig sein, regnen und wieder sonnig werden kann, ist **über das Wetter zu sprechen ein Volkssport**. Und es gibt einen doppelten Gewinn: Das Vokabular zum *eguraldia* ist DAS perfekte Übungsfeld für dein frisch gelerntes Futur, denn die Vorhersage wird meistens im *geroaldia* ausgedrückt.
 
 ## Grundwortschatz
 

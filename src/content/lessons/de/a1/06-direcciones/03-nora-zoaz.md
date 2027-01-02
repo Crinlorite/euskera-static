@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: um einzukaufen
   - eu: bazkaltzera
-    es: um zu essen
+    es: um zu Mittag zu essen
   - eu: ikastera
     es: um zu lernen
 - id: ex-nz-mp
@@ -182,7 +182,7 @@ Um zu fragen, **wozu** du gehst (mit welchem Ziel), verwendet man **Zertara zoaz
 
 ## Adverbien der Richtung
 
-Auch die Demonstrativpronomen haben ihre NORA-Form:
+Auch die Ortsadverbien haben ihre NORA-Form:
 
 | NON (Lokativ) | NORA (Richtung) | Bedeutung |
 |---|---|---|

@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" е пекарната. "Oki(n)" е свързано с "ogi" (хляб) — мястото на хляба.'
+  explanation: '"Okindegia" е пекарната. "Oki(n)" е свързано с "ogi" (хляб) — мястото на хлебаря.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" е…'

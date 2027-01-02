@@ -156,7 +156,7 @@ Ací ei era suspresa deth basc. Es detzenes se compden **en grops de 20**:
 
 > Tàs numèros intermèdis, seguisses era madeisha logica: 25 = *hogeita bost* ("20 e 5"), 67 = *hirurogeita zazpi* ("tres 20 e 7"). Còste ath començament; damb era practica deth bar e es prètzi ges solet.
 
-## Díder un prètzi
+## Díder un prètz
 
 | Prètzi | Basc |
 |---|---|

@@ -128,7 +128,7 @@ Bu sa yoon àggee, dinañu la wax:
 
 ## Laaj li nga bëgg
 
-Ñetti yoon yu bare, jóge ci bu ñàkkar ba ci bu yaru:
+Ñetti yoon yu bare:
 
 | Euskera | Wolof | Baat |
 |---|---|---|

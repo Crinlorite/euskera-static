@@ -172,10 +172,10 @@ Ajunta diverses fórmules: una recomanació + una prohibició + una explicació.
 
 Frases típiques que veuràs en bars, parcs, autobusos:
 
-- *EZ ERRE* — No fumar
-- *EZ UKITU* — No tocar
-- *KONTUZ: ZAKURRA. EZ SARTU* — Atenció: gos. No entrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — No camini pel mig de la calçada.
+- *EZ ERRE* — No fumeu
+- *EZ UKITU* — No toqueu
+- *KONTUZ: ZAKURRA. EZ SARTU* — Atenció: gos. No entreu.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — No camini pel mig de la calçada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Si us plau, no feu soroll.
 
 > **Nota cultural:** en molts pobles bascos, els cartells públics són **bilingües** o només en basc. Reconèixer les prohibicions més comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajuda a moure't amb autonomia. És un bon exercici: quan passegis per una localitat *euskaldun*, intenta llegir tots els cartells abans de mirar el castellà.

@@ -207,7 +207,7 @@ Para expressar **causa** ("porque"), você tem duas opções:
 2. **O sufixo -ela se junta ao verbo conjugado**, não ao particípio: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (acho que está bem) e *ez dut uste ondo dagoenik* (não acho que esteja bem) usam sufixos diferentes, mas não um "subjuntivo" formal.
 
-> **Nota pedagógica:** a fórmula *Nire ustez + frase + -lako + frase* é provavelmente a ferramenta de A2 mais útil para opinar e argumentar. Exemplo modelo:
+> **Nota pedagógica:** a fórmula *Nire ustez + frase + frase + -lako* é provavelmente a ferramenta de A2 mais útil para opinar e argumentar. Exemplo modelo:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Na minha opinião, aprender basco é importante porque é a língua do nosso povo".)

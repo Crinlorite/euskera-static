@@ -128,7 +128,7 @@ Cuando llegue'l to turnu van dicite:
 
 ## Pidir lo que quies
 
-Tres maneres frecuentes, de más coloquial a más cortés:
+Tres maneres frecuentes:
 
 | Eusquera | Asturianu | Tonu |
 |---|---|---|

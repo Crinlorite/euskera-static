@@ -169,7 +169,7 @@ Aquests et sortiran cada dia:
 | *gero* | després |
 | *lehen* | abans |
 
-> Atenció: ves amb compte amb **bihar** (l'endemà, "demà") i **goiza** (el matí, fins al migdia). En castellà es diuen amb la mateixa paraula ("mañana"); en basc, com en català, no.
+> Atenció: ves amb compte amb **bihar** ("demà", el dia després d'avui) i **goiza** (el matí, fins al migdia). En castellà es diuen amb la mateixa paraula ("mañana"); en basc, com en català, no.
 
 ## Combinant-ho tot
 

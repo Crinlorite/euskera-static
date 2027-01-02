@@ -135,7 +135,7 @@ S'adhibe a o puesto d'orichen. O patrón s'adapta seguntes a terminación:
 | Vocal sin -a final (*Bilbo*, *etxe*) | + tik | Bilbo → **Bilbotik**, etxe → **etxetik** |
 | Consonant (*Madril*, *lan*) | + etik; en nombres de puesto tamién + tik (+ dik dezaga de -n u -l) | Madril → **Madriletik** / **Madrildik**; Gasteiz → **Gasteizetik** / **Gasteiztik**; Eibar → **Eibarretik** / **Eibartik**; lan → **lanetik** |
 
-> Aviso: en os nombres de puesto remataus en consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son correctas; a norma no en prefiere garra. Os nombres comuns solo admiten `-etik` (*lanetik*), asinas que ixa forma no falla nunca.
+> Aviso: en os nombres de puesto remataus en consonant existen as dos variants (*Madriletik* / *Madrildik*) y todas dos son correctas; a norma no en prefiere garra. Os nombres comuns de puesto u de cosa remataus en consonant, en singular, solo admiten `-etik` (*lanetik*), asinas que, si dudas, ixa ye a forma segura.
 
 ## Eixemplos
 
@@ -156,7 +156,7 @@ Ye muito frecuent combinar toz dos en una sola frase: **"d'an ta an"**.
 
 A pregunta cheneral ye **Nondik nora?**: "d'an ta an?".
 
-> **Mini-truco:** as tres preguntas basicas d'o puesto son: ***Non?*** (estar), ***Nora?*** (ir-ne), ***Nondik?*** (venir). Y os tres sufixos correspondients son: **-an / -ra / -tik**. Cuasi tot lo que dirás sobre puestos cabe en iste trío.
+> **Mini-truco:** as tres preguntas basicas d'o puesto son: ***Non?*** (estar), ***Nora?*** (ir-ne), ***Nondik?*** (venir). Y os tres sufixos correspondients son: **-(e)n / -ra / -tik**. Cuasi tot lo que dirás sobre puestos cabe en iste trío.
 
 ## Tabla resumen NON / NORA / NONDIK
 

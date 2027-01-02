@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Posso provare questi pantaloni? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = provare. Con l''*ahalera*: **proba ditzaket** (plurale: il capo "praka" è al plurale, come in italiano).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

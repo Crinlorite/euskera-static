@@ -113,7 +113,7 @@ Tabela com NOR singular ("o"). Linhas = a quem (NORI), colunas = quem faz (NORK)
 
 > **Não memorize a tabela inteira** de uma vez. Para o A2, foque primeiro em quatro formas: **dizut, diot, dit, dio**. Com essas quatro e suas derivadas (digu, dizu, didate, diote), você se comunica em 80% do tempo.
 
-## Padrão mnemônico: as três letras
+## Padrão mnemônico: as quatro marcas
 
 Leia as formas seguindo esta ordem interna:
 

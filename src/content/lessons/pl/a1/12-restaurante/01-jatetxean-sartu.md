@@ -123,9 +123,9 @@ Przydatne zwroty:
 
 ## Dokonywanie rezerwacji
 
-Przez telefon lub osobiście, scenariusz jest prawie zawsze taki sam:
+Przez telefon lub osobiście scenariusz jest prawie zawsze taki sam:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Czy to restauracja "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Dzień dobry! Czy to restauracja "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Tak. Czym mogę służyć?
 >
@@ -146,7 +146,7 @@ Przez telefon lub osobiście, scenariusz jest prawie zawsze taki sam:
 ## Zwroty, które usłyszysz
 
 - **Itxaron pixka bat, mesedez.** — Proszę chwilę poczekać.
-- **Jarraitu mesedez.** — Proszę za mną (wskazując na stolik).
+- **Jarraitu, mesedez.** — Proszę za mną (wskazując na stolik).
 - **Hemen daukazue.** — Proszę bardzo.
 - **Karta nahi duzue?** — Czy chcecie kartę?
 

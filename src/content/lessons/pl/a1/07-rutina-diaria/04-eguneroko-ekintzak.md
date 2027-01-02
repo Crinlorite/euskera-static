@@ -111,7 +111,7 @@ Aby powiedzieć, co robisz na co dzień, w języku baskijskim używa się **aspe
 
 | Końcówka czasownika | Przyrostek habitualny | Przykład |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (po *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` po *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` w pozostałych przypadkach | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

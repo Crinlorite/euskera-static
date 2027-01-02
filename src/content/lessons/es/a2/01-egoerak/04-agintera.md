@@ -131,6 +131,6 @@ El imperativo es la forma estándar en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** en euskera el tono **mandón** del imperativo se atenúa con la entonación y el contexto, no tantas veces con perífrasis ("podrías..."). Acompañar la orden con *mesedez* o con una sonrisa suele ser suficiente. Si quieres algo más cortés, pregunta en futuro: *emango didazu...?* / *emango al didazu...?* (¿me das...?, ¿me darás...?).

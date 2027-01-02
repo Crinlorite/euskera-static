@@ -23,7 +23,7 @@ exercises:
     - "Hark ... egiten du → hau ... naiz → bera ... zara"
     - "Ni ... naiz → zu ... zara → bera ... da"
   answer: 0
-  explanation: 'أولًا تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيرًا تحكي ماذا تفعل (Berak Z egiten du).'
+  explanation: 'أولًا تقدم (Hau X da)، ثم تضيف بيانات (Bera Y da)، وأخيرًا تحكي ماذا يفعل (Berak Z egiten du).'
 - id: ex-10-05-mc2
   type: multiple-choice
   prompt: '"Nire bizilaguna 75 urteko jubilatua da" تعني...'

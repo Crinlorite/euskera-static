@@ -116,7 +116,7 @@ O esquema ye muito regular. L'adchectivo leva siempre a `-a` de l'articlo:
 - *Ni **altua** naiz.* — Yo soi alto/alta.
 - *Zu **txikia** zara.* — Tu yes chicot/chicota.
 - *Hura **polita** da.* — Él/ella ye guapo/guapa.
-- *Gu **gazteak** gara.* — Nusatros somos chovens. (plural: `-ak`)
+- *Gu **gazteak** gara.* — Nusatros somos chóvens. (plural: `-ak`)
 - *Haiek **lodiak** dira.* — Éls/ellas son gordos/gordas.
 
 > En basco no bi ha chenero gramatical. *Altua* sirve igual pa "alto" y "alta".

@@ -31,7 +31,7 @@ exercises:
   - 'Pierwsze to niedawna przeszłość, drugie to czynność powtarzalna'
   - 'Oba znaczą to samo i można ich używać zamiennie'
   answer: 1
-  explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen to czas przeszły niedawny. Z -tzen to czynność powtarzalna.'
+  explanation: 'To jest kluczowe: imiesłów (partizipio) + czasownik posiłkowy BEZ -tzen/-ten to czas przeszły niedawny. Z -tzen/-ten to czynność powtarzalna.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: 'Zjadłem/Zjadłam (dzisiaj) = jan ___ (czasownik posiłkowy dla "ja + dopełnienie").'
@@ -92,7 +92,7 @@ W języku baskijskim, aby opowiedzieć o tym, co się niedawno zrobiło — zwł
 
 > **Imiesłów + czasownik posiłkowy (izan lub ukan)**
 
-Porównując z aspektem habitualnym, znanym z poprzedniego rozdziału, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
+W porównaniu z aspektem habitualnym, znanym z poprzedniego rozdziału, jedyną zmianą jest to, że czasownik występuje **bez -tzen / -ten**:
 
 | Czynności powtarzalne | Czas przeszły niedawny | Polski |
 |---|---|---|
@@ -113,7 +113,7 @@ Porównując z aspektem habitualnym, znanym z poprzedniego rozdziału, jedyną z
 >
 > *— Lan egin dut, eta gero zinera joan naiz.* — Pracowałem/Pracowałam, a potem poszedłem/poszłam do kina.
 
-Zwróć uwagę na dwie formy: **lan egin dut** (z *dut*, ponieważ "pracować" w języku baskijskim wymaga dopełnienia) i **joan naiz** (z *naiz*, ponieważ "iść" nie wymaga dopełnienia).
+Zwróć uwagę na dwie formy: **lan egin dut** (z *dut*, ponieważ *lan egin* to dosłownie "robić pracę": *lan* jest dopełnieniem czasownika *egin*) i **joan naiz** (z *naiz*, ponieważ "iść" nie wymaga dopełnienia).
 
 ## Dwa czasowniki posiłkowe — szybka powtórka
 

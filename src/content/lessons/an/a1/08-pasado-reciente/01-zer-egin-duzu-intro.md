@@ -31,7 +31,7 @@ exercises:
   - 'A primera ye pasau recient, a segunda ye habitual'
   - 'As dos significan o mesmo y son intercambiables'
   answer: 1
-  explanation: 'Ye a clau: o participio + auxiliar SIN -tzen ye pasau recient. Con -tzen ye habitual.'
+  explanation: 'Ye a clau: o participio + auxiliar SIN -tzen/-ten ye pasau recient. Con -tzen/-ten ye habitual.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: He minchau = jan ___ (auxiliar pa "yo + obchecto").
@@ -92,7 +92,7 @@ En o basco, pa contar lo que has feito fa poco —sobre tot hue— s'emplega o *
 
 > **Partizipioa + auxiliar (izan u ukan)**
 
-Comparada con l'aspecto habitual que viés en a unidat anterior, lo unico que cambea ye que o verbo va **sin -tzen / -ten**:
+Comparada con l'aspecto habitual que viés en a unidat anterior, lo que cambea ye que o verbo va **en participio, sin -tzen / -ten**:
 
 | Habitual | Pasau recient | Aragonés |
 |---|---|---|

@@ -110,7 +110,7 @@ En basc as diuèrses formes freqüentes:
 
 > **Nòta gramaticau:** *gaixorik* pòrte eth sufixe -**(r)ik** (estat), coma *pozik* (content). *Nekatuta* e *triste* tanben van damb *egon*, mès sense aqueth sufixe. Recòrda: estat = *egon*.
 
-## Simptòmes — formula universau X **daukat**
+## Simptòmes — era formula mès comuna: X **daukat**
 
 Com en A1, es simptòmes se bastissen damb *eduki* (auer):
 

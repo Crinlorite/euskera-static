@@ -30,7 +30,7 @@ exercises:
   - 'Me sèigui?'
   - 'Non te segues'
   answer: 0
-  explanation: 'Er imperatiu afirmatiu mès utilizat se forme simplament damb eth participi: *hartu* (pren), *eseri* (sei-te). Eth "se vos platz" ei *mesedez*.'
+  explanation: 'Er imperatiu afirmatiu mès utilizat se forme simplament damb eth participi: *hartu* (pren), *eseri* (sei-te). Eth "se te platz" ei *mesedez*.'
 - id: ex-a2-eg4-fb1
   type: fill-in-blank
   prompt: 'Da-me er aigua, se te platz = ___ ura, mesedez.'
@@ -162,6 +162,6 @@ Er imperatiu ei era forma estandard en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nòta culturau:** en basc eth ton **autoritari** der imperatiu s'atenue damb era entonacion e eth contèxte, non tanti viatges damb perifrasis ("poderies..."). Acompanhar er orde damb *mesedez* o damb un arridolet sòl èster pro. Se vòs quauquarren de mès cortés, demana en futur: *emango didazu...?* / *emango al didazu...?* (me das...?, me daràs...?).

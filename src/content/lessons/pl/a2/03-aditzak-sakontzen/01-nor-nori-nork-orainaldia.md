@@ -113,7 +113,7 @@ Tabela dla NOR w liczbie pojedynczej („go”/„to”). Wiersze = komu (NORI),
 
 > **Nie ucz się na pamięć całej tabeli** na raz. Na poziomie A2 skup się najpierw na czterech formach: **dizut, diot, dit, dio**. Z tymi czterema i ich pochodnymi (digu, dizu, didate, diote) będziesz w stanie porozumiewać się przez 80% czasu.
 
-## Wzór mnemotechniczny: trzy litery
+## Wzór mnemotechniczny: cztery znaczniki
 
 Czytaj formy, zachowując następującą wewnętrzną kolejność:
 

@@ -180,4 +180,4 @@ Quan refuses quauquarren, çò naturau ei dar era rason damb eth sufixe **-(e)la
 - *Ezin dut, gaixorik nago**elako**.* — Non pòdi, **perque** sò malaut.
 - *Ezin dut, amarekin egon behar duda**lako**.* — Non pòdi, **perque** è d'èster damb era mia mair.
 
-> **Nòta culturau:** en *euskaltegis* e contèxtes formali se resèrve *hitzordua* entà rendètz-vos concrèts (mètge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.
+> **Nòta culturau:** en *euskaltegis* e contèxtes formaus se resèrve *hitzordua* entà rendètz-vos concrèts (mètge, perruqueria). Entre amics ei mès naturau emplegar *geratu* + *-ekin*, sense eth mot *hitzordua* sonque que volgues soslinhar qu'ei quauquarren de formau.

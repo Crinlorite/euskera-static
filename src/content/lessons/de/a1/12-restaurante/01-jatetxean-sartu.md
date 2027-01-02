@@ -21,7 +21,7 @@ exercises:
   - 'Mahai bat bi lagunekin, mesedez'
   - 'Mahai bat bigarrenerako, mesedez'
   answer: 1
-  explanation: '„Mahai bat bi lagunentzat“ = „ein Tisch für zwei Personen“. *-entzat* heißt „für“; steht eine Zahl davor, steht das Nomen ohne Artikel (bi lagun + -entzat).'
+  explanation: '„Mahai bat bi lagunentzat“ = „ein Tisch für zwei Personen“. *-entzat* heißt „für“; steht eine Zahl davor und sind keine bestimmten Personen gemeint, steht das Nomen ohne Artikel (bi lagun + -entzat).'
 - id: ex-jat1-mc2
   type: multiple-choice
   prompt: '„Erreserba egin nahi dut“ bedeutet…'
@@ -125,7 +125,7 @@ Nützliche Sätze:
 
 Am Telefon oder persönlich gibt es ein fast festes Skript:
 
-> — *Egun on! "Kutixi" jatetxea al da?* – Ist das das Restaurant „Kutixi“?
+> — *Egun on! "Kutixi" jatetxea al da?* – Guten Tag! Ist das das Restaurant „Kutixi“?
 >
 > — *Bai, hala da. Zer nahi duzu?* – Ja. Was wünschen Sie?
 >
@@ -146,7 +146,7 @@ Am Telefon oder persönlich gibt es ein fast festes Skript:
 ## Sätze, die du hören wirst
 
 - **Itxaron pixka bat, mesedez.** – Warten Sie einen Moment, bitte.
-- **Jarraitu mesedez.** – Folgen Sie mir bitte (auf den Tisch zeigend).
+- **Jarraitu, mesedez.** – Folgen Sie mir bitte (auf den Tisch zeigend).
 - **Hemen daukazue.** – Hier, bitte.
 - **Karta nahi duzue?** – Möchten Sie die Speisekarte?
 

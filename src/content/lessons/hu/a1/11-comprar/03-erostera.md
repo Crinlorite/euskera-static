@@ -121,7 +121,7 @@ Amikor sorra kerülsz, ezt mondják:
 
 ## Kérd, amit szeretnél
 
-Három gyakori mód, a közvetlenebbtől az udvariasabbig:
+Három gyakori mód:
 
 | Baszk | Magyar | Hangnem |
 |---|---|---|

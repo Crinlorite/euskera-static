@@ -33,7 +33,7 @@ exercises:
 - id: ex-a2-ge3-fb1
   type: fill-in-blank
   prompt: "메시지를 남겨도 될까요? = mezu bat ___ dezaket?"
-  answers: ["utz", utzi, laga, utz al, utzi al, laga al]
+  answers: [utz, laga, utz al, laga al]
   explanation: "*Mezua utzi* = 메시지를 남기다. 이미 배운 가능법 *ahalera*의 *dezaket*(할 수 있다)을 쓸 때 동사는 어간이 됩니다: **utz** dezaket."
 - id: ex-a2-ge3-fb2
   type: fill-in-blank

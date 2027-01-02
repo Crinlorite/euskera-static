@@ -125,7 +125,7 @@ Frases úteis:
 
 Por telefone ou pessoalmente, o roteiro é quase sempre o mesmo:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — É o restaurante "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Bom dia! É o restaurante "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sim. O que deseja?
 >
@@ -146,7 +146,7 @@ Por telefone ou pessoalmente, o roteiro é quase sempre o mesmo:
 ## Frases que você ouvirá
 
 - **Itxaron pixka bat, mesedez.** — Espere um pouco, por favor.
-- **Jarraitu mesedez.** — Sigam, por favor (apontando para a mesa).
+- **Jarraitu, mesedez.** — Sigam, por favor (apontando para a mesa).
 - **Hemen daukazue.** — Aqui está.
 - **Karta nahi duzue?** — Vocês querem o cardápio?
 

@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" to piekarnia. "Oki(n)" jest powiązane z "ogi" (chleb) — miejsce chleba.'
+  explanation: '"Okindegia" to piekarnia. "Oki(n)" jest powiązane z "ogi" (chleb) — miejsce piekarza.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" to…'

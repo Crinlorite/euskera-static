@@ -59,7 +59,7 @@ exercises:
       - { eu: 'mendia', es: 'mendi-ibilia' }
 ---
 
-Segunda parada de la unidad: **el deporte** — el de hacer y el de ver. Y en Euskal Herria eso incluye deportes que no verás en ningún otro sitio del mundo.
+Tercera parada de la unidad: **el deporte** — el de hacer y el de ver. Y en Euskal Herria eso incluye deportes que no verás en ningún otro sitio del mundo.
 
 ## Deportes de siempre
 

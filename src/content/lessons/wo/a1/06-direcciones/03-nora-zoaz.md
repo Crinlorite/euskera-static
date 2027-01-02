@@ -98,7 +98,7 @@ exercises:
   - eu: "erostera"
     es: "ngir jënd"
   - eu: "bazkaltzera"
-    es: "ngir lekk"
+    es: "ngir añ"
   - eu: "ikastera"
     es: "ngir jàng"
 - id: ex-nz-mp

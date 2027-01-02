@@ -178,7 +178,7 @@ Para expresar **causa** ("porque"), tienes dos vías:
 2. **El sufijo -ela se pega al verbo conjugado**, no al participio: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (creo que está bien) y *ez dut uste ondo dagoenik* (no creo que esté bien) usan sufijos distintos pero no un "subjuntivo" formal.
 
-> **Nota pedagógica:** la fórmula *Nire ustez + frase + -lako + frase* es probablemente la herramienta de A2 más rentable para opinar y argumentar. Ejemplo modelo:
+> **Nota pedagógica:** la fórmula *Nire ustez + frase + frase + -lako* es probablemente la herramienta de A2 más rentable para opinar y argumentar. Ejemplo modelo:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("En mi opinión, aprender euskera es importante porque es la lengua de nuestro pueblo".)

@@ -125,7 +125,7 @@ Frasi utili:
 
 Per telefono o di persona, c'è un copione quasi fisso:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — È il ristorante "Kutixi"?
+> — *Egun on! "Kutixi" jatetxea al da?* — Buongiorno! È il ristorante "Kutixi"?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Sì. Cosa desidera?
 >
@@ -146,7 +146,7 @@ Per telefono o di persona, c'è un copione quasi fisso:
 ## Frasi che sentirai
 
 - **Itxaron pixka bat, mesedez.** — Aspetti un attimo, per favore.
-- **Jarraitu mesedez.** — Prego, seguitemi (indicando il tavolo).
+- **Jarraitu, mesedez.** — Prego, seguitemi (indicando il tavolo).
 - **Hemen daukazue.** — Ecco a voi.
 - **Karta nahi duzue?** — Volete il menù?
 

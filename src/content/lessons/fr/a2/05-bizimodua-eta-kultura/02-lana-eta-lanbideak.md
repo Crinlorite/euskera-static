@@ -111,13 +111,13 @@ Le niveau A1 couvrait les classiques (*medikua, ikaslea, irakaslea, sukaldaria*)
 
 ## Le suffixe -**dun** (« qui a/porte »)
 
-Souviens-toi de ce suffixe du niveau A1 — productif pour les métiers :
+Souviens-toi de ce suffixe du niveau A1 :
 
 | Français | Basque |
 |---|---|
 | Locuteur de basque | *euskalduna* |
 | Champion (qui a la txapela) | *txapelduna* |
-| Camionneur | *kamioiduna* |
+| Avec une barbe | *bizarduna* |
 
 ## Parler du travail
 

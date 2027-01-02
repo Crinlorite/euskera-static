@@ -129,7 +129,7 @@ exercises:
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Оттук гледката е впечатляваща: долината, гората и в далечината морето.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — През есента гората е с прекрасни цветове.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — През есента гората е с прекрасни цветове: жълто, червено, кафяво.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Онова дърво е много старо: на повече от сто години. (Сравнителната степен от раздел 04.)
 

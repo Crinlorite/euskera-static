@@ -71,7 +71,7 @@ Cuando llegue tu turno te dirán:
 
 ## Pedir lo que quieres
 
-Tres maneras frecuentes, de más coloquial a más cortés:
+Tres maneras frecuentes:
 
 | Euskera | Castellano | Tono |
 |---|---|---|

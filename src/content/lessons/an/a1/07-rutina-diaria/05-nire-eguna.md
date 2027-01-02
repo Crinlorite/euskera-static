@@ -24,7 +24,7 @@ exercises:
   - '¿A qué hora te chitas?'
   - '¿A qué hora almuerzas?'
   answer: 1
-  explanation: '"Zer ordutan…?" = "¿a qué hora…?". O sufixo "-tan" s''usa pa decir "a as (horas)".'
+  explanation: '"Zer ordutan…?" = "¿a qué hora…?". En a pregunta s''usa "-tan" (ordutan); en a respuesta, "a as (horas)" se diz con "-etan" (zazpietan).'
 - id: ex-05-ne-mc2
   type: multiple-choice
   prompt: ¿Cómo dirías "A as siet me dispierto"?

@@ -150,7 +150,7 @@ exercises:
 
 ## 典型句式
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — 昨天我整个上午都在家。
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — 昨天我整个上午都在家。
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — 去年 Garazi 在法国。
 >

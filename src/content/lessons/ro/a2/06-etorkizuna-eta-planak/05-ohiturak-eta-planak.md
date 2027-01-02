@@ -115,7 +115,7 @@ Ultima lecție a unității — și încheierea unui ciclu enorm: cu viitorul de
 
 Două observații:
 
-1. **În propozițiile afirmative, poziția este fixă**: între participiu și auxiliar. *Joan ohi naiz* ✓ — niciodată *ohi joan naiz*. În cele negative vine imediat după *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (nu obișnuiesc să merg).
+1. **În propozițiile afirmative, poziția este fixă**: între participiu și auxiliar. *Joan ohi naiz* ✓ — niciodată *ohi joan naiz*. În cele negative vine fie imediat după *ez*, fie după participiu: *ez ohi naiz joan* = *ez naiz joan ohi* (nu obișnuiesc să merg).
 2. Cu **auxiliarul la trecut** obții „obișnuiam”: *joan ohi nintzen* (obișnuiam să merg). Este văr primar cu imperfectul pe care îl cunoști deja (*joaten nintzen*) — *ohi* subliniază obiceiul.
 
 > **Și fără „ohi”?** Prezentul habitual (*joaten naiz*) exprimă deja un obicei. *Ohi* este o întărire elegantă, specifică textelor scrise și examenelor. Folosește-l când vrei să suni rafinat: *Igandeetan hondartzara joan ohi gara.*

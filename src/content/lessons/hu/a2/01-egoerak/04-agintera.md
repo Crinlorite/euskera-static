@@ -162,6 +162,6 @@ A felszólító mód a sztenderd forma ezekben:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Kulturális megjegyzés:** baszkul a felszólító mód **parancsoló** hangnemét a hanglejtés és a helyzet tompítja, nem annyira körülírások ("lennél szíves..."). Általában elég, ha az utasítás mellé egy *mesedez*-t vagy egy mosolyt teszel. Ha udvariasabb akarsz lenni, jövő időben kérdezz: *emango didazu...?* / *emango al didazu...?* (ideadod...?, ide fogod adni...?).

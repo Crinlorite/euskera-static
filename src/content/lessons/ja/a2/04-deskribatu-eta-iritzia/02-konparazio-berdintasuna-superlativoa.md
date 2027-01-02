@@ -127,7 +127,7 @@ exercises:
 | 日本語 | バスク語 |
 |---|---|
 | あなたのように | *Zu **bezala*** / *Zure **moduan*** |
-| あなたがしたようにする | *Zuk egin duzun **moduan** egiten dut* |
+| あなたがしたようにする | *Zuk egiten duzun **moduan** egiten dut* |
 | あなたの家のような家 | *Zurea **bezalako** etxea* |
 | 母親のように話す | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ exercises:
 
 ## 最上級：*-en + a*
 
-「最も…」を表すには、形容詞や副詞に **-en** を付け、定冠詞 **-a** を加えます：
+「最も…」を表すには、形容詞に **-en** を付け、定冠詞 **-a** を加えます：
 
 | 形容詞 | 最上級 |
 |---|---|

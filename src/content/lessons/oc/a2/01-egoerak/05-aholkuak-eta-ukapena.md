@@ -88,7 +88,7 @@ exercises:
   - eu: "Ondo lo egin"
     es: "Dormís ben"
   - eu: "Saiatu lasai egoten"
-    es: "Prova d'èster tranquil"
+    es: "Pròva d'èster tranquil"
 ---
 
 Aguesta leçon intègre es tres tèmes dera unitat: dam **conselhs**, proïbicions e recomandacions entà ua vida sana. Vas a apréner er **imperatiu negatiu** e un bon nombre de formules A2 fòrça productives entà opinar sus çò que conven hèr.
@@ -109,7 +109,7 @@ Era forma mès senzilha e era que mès emplegaràs:
 | Non ages pòur | *Ez izan beldurrik* |
 | Non corres | *Ez korrika egin* |
 
-> Eth partitiu (*-ik* darrèr consonanta, *-rik* darrèr vocau) apareish damb freqüéncia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Equival a "cap de": *ez edan alkoholik* = cap d'alcoòl. Lo vederes de passada en A1 e en A2 ja conven reconéisher-lo.
+> Eth partitiu (*-ik* darrèr consonanta, *-rik* darrèr vocau) apareish damb freqüéncia: *ez edan alkohol**ik***, *ez izan beldurr**ik***. Equivau a "cap de": *ez edan alkoholik* = cap d'alcoòl. Lo vederes de passada en A1 e en A2 ja conven reconéisher-lo.
 
 ## Imperatiu negatiu enfatic: *ez ezazu*
 
@@ -175,7 +175,7 @@ Frases tipiques que veiràs en bars, parcs, autobusi:
 - *EZ ERRE* — Non humar
 - *EZ UKITU* — Non tocar
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atencion: can. Non entrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non caminetz peth miei dera cauçada.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Non caminetz peth miei dera cauçada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Se vos platz, non hescatz brut.
 
 > **Nòta culturau:** en fòrça pòbles bascs, es cartèus publics son **bilingües** o sonque en basc. Reconéisher es proïbicions mès comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'ajude a botjar-te damb autonomia. Ei un bon exercici: quan te passeges per ua localitat *euskaldun*, pròva de liéger toti es cartèus abans de mirar eth castelhan.

@@ -37,7 +37,7 @@ exercises:
   explanation: '„Komuna“ ist das Badezimmer (das Zimmer mit Dusche, Waschbecken usw.).'
 - id: ex-09-01-mc2
   type: multiple-choice
-  prompt: '„Egongela“ ist...'
+  prompt: '„Egongela“ ist ...'
   options:
   - das Schlafzimmer
   - die Küche

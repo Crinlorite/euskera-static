@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Die Reihenfolge-Konnektoren, die du bereits kennst (*lehenengo, gero, azkenik*) + Futur = der perfekte Plan. Die anderen mischen unmögliche Zeitformen (atzo/bihar mit der falschen Zeit).
+  explanation: Die Reihenfolge-Konnektoren, die du bereits kennst (*lehenengo, gero*) + Futur = der perfekte Plan. Die anderen mischen unmögliche Zeitformen (atzo/bihar mit der falschen Zeit).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Ich werde den Badeanzug in den Koffer packen = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Wohin werden wir fahren?'
   - eu: Txartelak erosiko ditugu
-    es: Fahrkarten kaufen
+    es: Wir werden die Fahrkarten kaufen
   - eu: Hotela erreserbatuko dugu
-    es: Unterkunft buchen
+    es: Wir werden das Hotel buchen
   - eu: Maleta prestatuko dut
-    es: Den Koffer packen
+    es: Ich werde den Koffer packen
   - eu: Ez ahaztu kargagailua!
     es: Das Ladegerät nicht vergessen!
   - eu: Aurrekontua zenbatekoa da?
@@ -144,7 +144,7 @@ Eine Reise genießt man zweimal: wenn man sie erlebt und **wenn man sie plant**.
 >
 > *Ez dut ezer **ahaztuko**… espero dut!* – Ich werde nichts vergessen… hoffe ich!
 >
-> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* – Nimmst du das Ladegerät mit? Letztes Jahr hast du es vergessen. (Zack: Vergangenheit + Zukunft im selben Satz, A2-Niveau freigeschaltet.)
+> *Kargagailua **hartuko duzu**? Iaz **ahaztu zenuen**.* – Nimmst du das Ladegerät mit? Letztes Jahr hast du es vergessen. (Zack: Zukunft + Vergangenheit direkt hintereinander, A2-Niveau freigeschaltet.)
 
 ## Dialog: Der Plan für das lange Wochenende
 

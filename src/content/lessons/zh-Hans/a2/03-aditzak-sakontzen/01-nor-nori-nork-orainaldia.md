@@ -29,7 +29,7 @@ exercises:
   - 他/她告诉我了
   - 我告诉你们了
   answer: 0
-  explanation: '*Diot* = “我把它给他/她” — 中间的 -o- 标记了第三人称的 NORI。'
+  explanation: '*diot* 中间的 -o- 标记了第三人称的 NORI（对他/她），词尾的 -t 标记“我”：所以是“我告诉他/她了”。'
 - id: ex-a2-ad1-fb1
   type: fill-in-blank
   prompt: '我给 Ainara 买了一件礼物（今天） = Ainarari opari bat erosi ___ .'
@@ -113,7 +113,7 @@ NOR 为单数 (“它”) 的表格。行 = 对谁 (NORI)，列 = 谁做 (NORK)�
 
 > **不要一次性背下整张表**。对于 A2 级别，先专注于四个格子：**dizut, diot, dit, dio**。掌握了这四个及其派生形式 (digu, dizu, didate, diote)，你就能应对 80% 的对话场景。
 
-## 助记模式：三个字母
+## 助记模式：四个标记
 
 按照这个内部顺序来理解这些形式：
 

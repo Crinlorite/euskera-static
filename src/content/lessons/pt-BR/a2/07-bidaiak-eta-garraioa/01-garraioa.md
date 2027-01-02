@@ -133,4 +133,4 @@ Começa a unidade sobre viagens. Primeira parada: **os meios de transporte** e o
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nota:** em Euskal Herria o trem suburbano de sempre é o *topoa* (a "toupeira", entre Donostia e Hendaia, porque vai por baixo da terra) e o *Euskotren* conecta a costa. Se você ouvir *«topoa hartuko dugu»*, já sabe: o trenzinho verde.
+> **Nota:** em Euskal Herria o trem suburbano de sempre é o *topoa* (a "toupeira", entre Donostia e Hendaia, por causa dos muitos túneis), uma linha do *Euskotren*. Se você ouvir *«topoa hartuko dugu»*, já sabe: o trenzinho verde.

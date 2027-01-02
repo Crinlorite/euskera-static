@@ -143,4 +143,4 @@ La fel cum știi deja cu *izan*, negația se pune înaintea verbului:
 - *Hau **ez da** Egoitz.* — Acesta nu este Egoitz.
 - *Bera **ez da** mediku, irakaslea da.* — El/ea nu este medic, este profesor.
 
-> **Sfat:** pentru a nu te încurca cu ordinea, amintește-ți că în negație **ez stă întotdeauna exact înaintea verbului conjugat**: *ez da*, *ez naiz*, *ez gara*.
+> **Sfat:** pentru a nu te încurca cu ordinea, amintește-ți că în negație **ez stă de obicei exact înaintea verbului conjugat**: *ez da*, *ez naiz*, *ez gara*.

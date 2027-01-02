@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: すでにご存知の順序を表す接続詞（*lehenengo, gero, azkenik*）＋未来形＝完璧な計画です。他の選択肢は、ありえない時制の組み合わせになっています（*atzo*／*bihar* と間違った時制）。
+  explanation: すでにご存知の順序を表す接続詞（*lehenengo, gero*）＋未来形＝完璧な計画です。他の選択肢は、ありえない時制の組み合わせになっています（*atzo*／*bihar* と間違った時制）。
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: 「水着をスーツケースに入れます」= bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'どこへ行きますか？'
   - eu: Txartelak erosiko ditugu
-    es: 切符を買う
+    es: 切符を買います
   - eu: Hotela erreserbatuko dugu
-    es: 宿を予約する
+    es: ホテルを予約します
   - eu: Maleta prestatuko dut
-    es: スーツケースを準備する
+    es: スーツケースを準備します
   - eu: Ez ahaztu kargagailua!
     es: 充電器を忘れない！
   - eu: Aurrekontua zenbatekoa da?

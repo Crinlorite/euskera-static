@@ -39,7 +39,7 @@ exercises:
   answers:
   - esnatzen
   - esnatzen naiz
-  explanation: 'Os verbos remataus en -tu/-du cambean ixa terminación por "-tzen" pa l''aspecto habitual: esna**tu** → esna**tzen**.'
+  explanation: 'Cuasi toz os verbos remataus en -tu/-du cambean ixa terminación por "-tzen" pa l''aspecto habitual: esna**tu** → esna**tzen**.'
 - id: ex-04-ee-fb2
   type: fill-in-blank
   prompt: Jan (minchar) → forma habitual ___ (con a terminación de l'aspecto habitual).
@@ -111,7 +111,7 @@ Pa decir lo que fas cada día, o basco fa servir l'**aspecto habitual**: pillas 
 
 | Final d'o verbo | Sufixo habitual | Eixemplo |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (dimpués de *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` dimpués de *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en os atros casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

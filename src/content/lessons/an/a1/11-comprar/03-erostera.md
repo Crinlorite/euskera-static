@@ -121,7 +121,7 @@ Cuan plegue a tuya vez te dirán:
 
 ## Demandar o que quiers
 
-Tres trazas frecuents, de más coloquial a más cortés:
+Tres trazas frecuents, cadaguna con o suyo tono:
 
 | Basco | Aragonés | Tono |
 |---|---|---|

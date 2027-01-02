@@ -192,4 +192,4 @@ Acești marcatori de timp înclină propoziția spre imperfect/obicei:
 2. **Nu folosi *ari* peste tot**: în bască, imperfectul acoperă o mare parte din utilizările trecutului descriptiv, fără a fi nevoie să adaugi *ari*.
 3. **Auxiliarul este același** ca și cu participiul (*nintzen, nuen*); singurul lucru care se schimbă este forma verbului principal.
 
-> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *participiu + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” sau „cum era?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (progresiboa).
+> **Rezumat practic:** dacă propoziția răspunde la „ce s-a întâmplat?” → *participiu + auxiliar* (burutua). Dacă răspunde la „ce făceai în mod obișnuit?” → *-tzen + auxiliar la trecut* (ez-burutua). Dacă răspunde la „ce făceai în acel moment?” → *-tzen ari + izan la trecut* (progresiboa). „Cum era?” → *zen, zegoen…*.

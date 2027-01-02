@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" ei eth horn de pan. "Oki(n)" se relacione damb "ogi" (pan) — eth lòc deth pan.'
+  explanation: '"Okindegia" ei eth horn de pan. "Oki(n)" se relacione damb "ogi" (pan) — eth lòc deth hornèr.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" ei…'

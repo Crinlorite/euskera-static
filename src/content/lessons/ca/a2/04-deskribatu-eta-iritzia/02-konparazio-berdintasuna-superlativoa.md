@@ -127,7 +127,7 @@ Una altra forma d'igualtat, aquest cop de **mode** o **manera**:
 | Català | Basc |
 |---|---|
 | Com tu | *Zu **bezala*** / *Zure **moduan*** |
-| Faig com tu | *Zuk egin duzun **moduan** egiten dut* |
+| Faig com tu | *Zuk egiten duzun **moduan** egiten dut* |
 | Una casa com la teva | *Zurea **bezalako** etxea* |
 | Parla com la seva mare | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Una altra forma d'igualtat, aquest cop de **mode** o **manera**:
 
 ## Superlatiu: *-en + a*
 
-Per a "el més..." afegeixes **-en** a l'adjectiu o adverbi + l'article **-a**:
+Per a "el més..." afegeixes **-en** a l'adjectiu + l'article **-a**:
 
 | Adjectiu | Superlatiu |
 |---|---|

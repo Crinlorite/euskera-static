@@ -21,7 +21,7 @@ exercises:
   - Vindré a casa
   - Estic a casa
   answer: 1
-  explanation: '"Joan" + "naiz" sense -tzen marca el passat recent: "he anat". La destinació porta -ra: *etxera* (a casa).'
+  explanation: '"Joan" + "naiz" sense -ten marca el passat recent: "he anat". La destinació porta -ra: *etxera* (a casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Per què "joan" fa servir l'auxiliar naiz i no dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Perquè és un verb irregular'
   - 'Perquè és un verb de la primera conjugació'
   answer: 1
-  explanation: Els verbs sense objecte (anar, venir, despertar-se...) porten l'auxiliar izan (naiz/zara/da). Els que tenen objecte porten ukan (dut/duzu/du).
+  explanation: Els verbs sense objecte (anar, venir, despertar-se...) solen portar l'auxiliar izan (naiz/zara/da). Els que tenen objecte porten ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Vols dir "La Maialen ha vingut tard". Com ho dius?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Han anat' }
 ---
 
-Els **verbs intransitius** són els que **no porten objecte**: ningú *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs fan servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
+Els **verbs intransitius** són els que **no porten objecte**: ningú *va alguna cosa* — un, simplement, *es desperta*, *hi va*, *en ve*. En basc, aquests verbs solen fer servir l'auxiliar **izan** (naiz, zara, da…). En el passat recent, la fórmula és:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -19,7 +19,7 @@ exercises:
   - Bihar mendira joango naiz lagunekin
   - Bihar mendira joaten ari nintzen
   answer: 2
-  explanation: '*Bihar* (morgen) verlangt die Zukunftsform: *joango naiz*. Die anderen mischen unmögliche Zeitmarker und Zeitformen – der klassische Fehler, den das A2-Niveau nicht mehr verzeiht.'
+  explanation: '*Bihar* (morgen) verweist auf die Zukunft, hier also: *joango naiz*. Die anderen mischen unmögliche Zeitmarker und Zeitformen – der klassische Fehler, den das A2-Niveau nicht mehr verzeiht.'
 - id: ex-a2-ko5-mc2
   type: multiple-choice
   prompt: 'WIEDERHOLUNG · „Ich habe dem Nachbarn die Schlüssel gegeben“ = …'
@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Indirekte Frage in der Zukunft: *egongo da* → *egongo de**n***. Mit *-la* wäre es eine Behauptung („dass es ist“), kein Zweifel.'
+  explanation: 'Indirekte Frage in der Zukunft: *egongo da* → *egongo de**n***. Mit *-la* wäre es eine Behauptung („dass es sein wird“), kein Zweifel.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: WIEDERHOLUNG · Als ich klein war, ging ich für gewöhnlich an den Strand = *txikia* ___, *hondartzara joan ohi nintzen*.

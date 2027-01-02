@@ -156,4 +156,4 @@ Pa "ista semana", "ista fin de semana":
 - *Datorren astean lan asko izango dut.* — A semana que viene tendré muito treballo.
 - *Asteburu honetan ez dut planik.* — Ista fin de semana no tiengo plan.
 
-> **Nota cultural:** en basco o momento d'o día ye *goiza* ("maitín") y o día siguient ye *bihar* ("manyana"). A frase *bihar goizean* ("manyana por o maitín") achunta os dos. En as primeras conversas ye muito frecuent fallar en iste matiz, asinas que conviene fixar-lo dende o prencipio.
+> **Nota cultural:** en basco o momento d'o día ye *goiza* ("maitín") y o día siguient ye *bihar* ("manyana"). A frase *bihar goizean* ("manyana por o maitín") achunta os dos.

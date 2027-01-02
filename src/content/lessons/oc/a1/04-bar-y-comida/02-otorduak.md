@@ -113,7 +113,7 @@ Cada repaish deth dia a eth sòn nòm en basc, e conéisher-les t'ajudarà a par
 | *bazkaldu* | dinar |
 | *afaldu* | sopar |
 
-> I a vèrbs especifics entà cada repaish (coma en aranés "dinar" o "sopar"). En A1 les reconeisheràs mès que non pas les conjugaràs — ara per ara, n'i a pro damb saber qu'existissen.
+> I a vèrbs especifics entà quasi toti es repaishi (coma en aranés "dinar" o "sopar"). En A1 les reconeisheràs mès que non pas les conjugaràs — ara per ara, n'i a pro damb saber qu'existissen.
 
 ## Hame e set
 
@@ -124,7 +124,7 @@ Entà díder qu'as hame o set en basc, çò de mès simple ei d'emplegar eth vè
 - **Maialen gose da.** — Maialen a hame.
 - **Gu egarri gara.** — Nosati auem set.
 
-> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hame, era set, era sòn s'exprimissen soent damb *gose / egarri* + *izan*, coma se siguessen un estat der èster. Ac veiràs tanben damb *logura naiz* (è sòn). Atencion: "è heired" non seguís aguest patron — se ditz *hotzak nago*, damb *egon*.
+> Aguesta construccion te pòt suspréner. En basc, es sensacions fisiques coma era hame o era set s'exprimissen soent damb *gose / egarri* + *izan*, coma se siguessen un estat der èster. Ac veiràs tanben damb *logura naiz* (è sòn). Atencion: "è heired" se ditz soent *hotzak nago*, damb *egon* (*hotz naiz* tanben ei corrècte).
 
 ## Frases tipiques
 

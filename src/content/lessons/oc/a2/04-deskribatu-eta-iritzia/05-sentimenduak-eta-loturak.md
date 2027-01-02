@@ -71,7 +71,7 @@ exercises:
   - eu: "azkenik"
     es: "fin finau"
   - eu: "alde batetik / bestetik"
-    es: "d'un costat / de l'aute"
+    es: "d'un costat / der aute"
 - id: ex-a2-de5-mp
   type: match-pairs
   pairs:
@@ -169,7 +169,7 @@ Entà exprimir eth **cambi d'estat** ("méter-se nerviós, content, trist"):
 | *triste jarri* / *atsekabetu* | entristir-se |
 | *kezkatu* | preocupar-se |
 
-> *Asko **maite ditut** nire gurasoak.* — Voi fòrça as miei parents.
+> *Asko **maite ditut** nire gurasoak.* — Voi fòrça as mèns pairs.
 >
 > *Ez **kezkatu**, dena ondo aterako da.* — Non te preocupes, tot anarà ben.
 

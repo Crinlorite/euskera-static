@@ -70,7 +70,7 @@ Para decir lo que haces todos los días, el euskera usa el **aspecto habitual**:
 
 | Final del verbo | Sufijo habitual | Ejemplo |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (tras *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` tras *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` en los demás casos | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |

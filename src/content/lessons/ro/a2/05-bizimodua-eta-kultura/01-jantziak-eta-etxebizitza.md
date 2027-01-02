@@ -210,4 +210,4 @@ La A1 ai văzut vocabularul de bază pentru **haine** și **casă**. La A2, îl 
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Notă culturală:** în multe sate basce, comerțul local este încă puternic. *Dendari* și *bezeroa* (client) au de obicei o relație apropiată: întrebările sunt directe, există mai puțin formalism și se pot negocia prețurile în magazinele mici. Învață și tu să spui *eskerrik asko* și *agur* la plecare — întotdeauna.
+> **Notă culturală:** în multe sate basce, comerțul local este încă puternic. *Dendari* și *bezeroa* (client) au de obicei o relație apropiată: întrebările sunt directe și există mai puțin formalism. Învață și tu să spui *eskerrik asko* și *agur* la plecare — întotdeauna.

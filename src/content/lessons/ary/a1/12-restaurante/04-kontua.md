@@ -34,7 +34,7 @@ exercises:
 - id: ex-kont-fb1
   type: fill-in-blank
   prompt: "\"واش نقدر نخلّص بالكارط؟\" = Txartelaz ___ dezaket?"
-  answers: ["ordain", "ordaindu", paga, pagatu]
+  answers: [ordain, paga, ordain al, paga al]
   explanation: "*Ordaindu* — خلّص. *Ordain dezaket?* — \"واش نقدر نخلّص؟\"."
 - id: ex-kont-fb2
   type: fill-in-blank

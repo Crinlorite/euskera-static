@@ -133,4 +133,4 @@ Prencipia a unidat viachera. Primera aturada: **os medios de transporte** y os v
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Nota:** en Euskal Herria o tren de redolada de toda a vida ye o *topoa* (o "topo", entre Donostia y Hendaia, porque va baixo tierra) y *Euskotren* conecta a costa. Si sientes *«topoa hartuko dugu»*, ya sabes: o trenet verde.
+> **Nota:** en Euskal Herria o tren de redolada de toda a vida ye o *topoa* (o "topo", entre Donostia y Hendaia, por os muitos túnels), una linia d'*Euskotren*. Si sientes *«topoa hartuko dugu»*, ya sabes: o trenet verde.

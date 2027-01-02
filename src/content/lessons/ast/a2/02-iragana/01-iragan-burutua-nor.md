@@ -20,7 +20,7 @@ exercises:
   - 'nuen'
   - 'nengoen'
   answer: 0
-  explanation: '*Nintzen* ye''l pasáu de *izan* pa "yo": "yo yera / yo taba".'
+  explanation: '*Nintzen* ye''l pasáu de *izan* pa "yo": "yo yera / yo fui".'
 - id: ex-a2-ir1-mc2
   type: multiple-choice
   prompt: '"Atzo Bilbon egon nintzen" quier dicir…'
@@ -150,7 +150,7 @@ Pa que la frase suene a pasáu zarráu, l'eusquera usa marcadores temporales:
 
 ## Patrones típicos
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — Ayeri tuvi en casa tola mañana.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — Ayeri tuvi en casa tola mañana.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — L'añu pasáu Garazi taba en Francia.
 >

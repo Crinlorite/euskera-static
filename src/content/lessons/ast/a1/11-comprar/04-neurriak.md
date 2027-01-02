@@ -120,7 +120,7 @@ Saber pidir cantidaes concretes ye la diferencia ente "una mazana" y "un quilo d
 | *botila bat ardo* | una botella de vinu |
 | *lata bat tomate* | una llata de tomate |
 
-> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). A diferencia del asturianu, tampoco nun hai "de": depréndese cola práutica.
+> **Atención:** el productu va **ensin artículu** (*sagar*, non *sagarra*). Tampoco nun hai "de", igual que n'asturianu cuando dicimos "un quilo mazanes": depréndese cola práutica.
 
 ## El númberu enantes, el productu dempués
 

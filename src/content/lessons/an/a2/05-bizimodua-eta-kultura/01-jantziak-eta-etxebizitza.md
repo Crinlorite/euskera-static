@@ -210,4 +210,4 @@ En A1 viés o vocabulario basico de **ropa** y **casa**. En A2 enamplas a rechis
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** en muitos lugars bascos o comercio de proximidat sigue estando fuerte. *Dendari* y *bezeroa* (client) gosan tener un trato amanau: as preguntas son directas, bi ha menos formalismo y se pueden negociar os precios en as botigas chicotas. Aprende tamién a decir *eskerrik asko* y *agur* en salir — siempre.
+> **Nota cultural:** en muitos lugars bascos o comercio de proximidat sigue estando fuerte. *Dendari* y *bezeroa* (client) gosan tener un trato amanau: as preguntas son directas y bi ha menos formalismo en as botigas chicotas. Aprende tamién a decir *eskerrik asko* y *agur* en salir — siempre.

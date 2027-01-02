@@ -207,7 +207,7 @@ Aby wyrazić **przyczynę** („ponieważ”), masz dwie możliwości:
 2. **Przyrostek -ela dołącza się do odmienionego czasownika**, a nie do imiesłowu: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (myślę, że jest dobrze) i *ez dut uste ondo dagoenik* (nie sądzę, żeby było dobrze) używają różnych przyrostków, ale nie formalnego „trybu łączącego”.
 
-> **Wskazówka pedagogiczna:** formuła *Nire ustez + zdanie + -lako + zdanie* jest prawdopodobnie najbardziej użytecznym narzędziem na poziomie A2 do wyrażania opinii i argumentowania. Przykładowy model:
+> **Wskazówka pedagogiczna:** formuła *Nire ustez + zdanie + zdanie + -lako* jest prawdopodobnie najbardziej użytecznym narzędziem na poziomie A2 do wyrażania opinii i argumentowania. Przykładowy model:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > („Moim zdaniem nauka języka baskijskiego jest ważna, ponieważ jest to język naszego narodu”.)

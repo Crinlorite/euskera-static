@@ -31,7 +31,7 @@ exercises:
   - '첫 번째는 최근 과거, 두 번째는 습관상입니다'
   - '둘 다 같은 의미이며 서로 바꿔 쓸 수 있습니다'
   answer: 1
-  explanation: '이것이 핵심입니다: -tzen이 없는 분사 + 조동사는 최근 과거를, -tzen이 있으면 습관상을 나타냅니다.'
+  explanation: '이것이 핵심입니다: -tzen/-ten이 없는 분사 + 조동사는 최근 과거를, -tzen/-ten이 있으면 습관상을 나타냅니다.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: '나는 먹었다 (오늘) = jan ___ (''나 + 목적어''에 대한 조동사).'

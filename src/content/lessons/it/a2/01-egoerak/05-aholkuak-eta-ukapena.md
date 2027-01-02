@@ -113,7 +113,7 @@ La forma più semplice e quella che userai di più:
 
 ## Imperativo negativo enfatico: *ez ezazu*
 
-Nei testi più formali o quando vuoi enfatizzare il divieto, appare la forma con *ezazu* (solo con i verbi che hanno un oggetto, come *hartu*; con *etorri* o *geratu* si dice *ez zaitez*):
+Nei testi più formali o quando vuoi enfatizzare il divieto, appare la forma con *ezazu* (solo con i verbi che vanno con *dut*, come *hartu*; con quelli che vanno con *naiz*, come *etorri* o *geratu*, si dice *ez zaitez*):
 
 | Italiano | Basco |
 |---|---|
@@ -175,7 +175,7 @@ Frasi tipiche che vedrai nei bar, parchi, autobus:
 - *EZ ERRE* — Vietato fumare
 - *EZ UKITU* — Non toccare
 - *KONTUZ: ZAKURRA. EZ SARTU* — Attenzione: cane. Non entrare.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Non camminare in mezzo alla carreggiata.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Non camminare in mezzo alla carreggiata.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Per favore, non fate rumore.
 
 > **Nota culturale:** in molti paesi baschi, i cartelli pubblici sono **bilingui** o solo in basco. Riconoscere i divieti più comuni (*ez sartu, ez ukitu, ez erre, ez aparkatu*) ti aiuta a muoverti in autonomia. È un buon esercizio: quando passeggi per una località *euskaldun*, prova a leggere tutti i cartelli prima di guardare la versione in spagnolo.

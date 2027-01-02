@@ -31,7 +31,7 @@ exercises:
   - '„Irakurri nuen“ = ich las regelmäßig; „irakurtzen nuen“ = ich habe gelesen'
   - '„Irakurri nuen“ = ich lese gerade; „irakurtzen nuen“ = ich las einmal'
   answer: 0
-  explanation: 'Das ist der entscheidende Gegensatz in A2: Partizip = punktuelle Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
+  explanation: 'Das ist der entscheidende Gegensatz in A2: Partizip + Hilfsverb in der Vergangenheit = abgeschlossene Handlung; -tzen + Hilfsverb in der Vergangenheit = Gewohnheit oder laufende Handlung.'
 - id: ex-a2-ir4-fb1
   type: fill-in-blank
   prompt: "Als Kind spielte ich Fußball = Txikitan futbolean ___ nuen."
@@ -190,7 +190,7 @@ Diese Signalwörter deuten auf die Verwendung des Imperfekts/einer Gewohnheit hi
 ## Häufige Fehlerquellen
 
 1. **Regelmäßiges Verb + -tzen** funktioniert fast immer. Achtung: *jan → jaten* (nicht *jantzen*), *edan → edaten*, *egin → egiten*, *ikusi → ikusten*, *erosi → erosten*. Diese lernt man in A1 auswendig.
-2. **Übersetze nicht wörtlich „ich war dabei zu sein“**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
+2. **Kein *ari* für Zustände und Gewohnheiten**: Im Baskischen deckt das Imperfekt die beschreibende Vergangenheit bereits ab, ohne dass man *ari* hinzufügen muss.
 3. **Das Hilfsverb ist dasselbe** wie beim Partizip (*nintzen, nuen*); das Einzige, was sich ändert, ist die Form des Hauptverbs.
 
-> **Praktische Zusammenfassung:** Wenn der Satz die Frage „Was ist passiert?“ beantwortet → *Partizip + Hilfsverb in der Vergangenheit* (burutua). Wenn er „Was hast du normalerweise getan?“ oder „Wie war es?“ beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua). Wenn er „Was hast du in diesem Moment gerade getan?“ beantwortet → *-tzen ari + izan in der Vergangenheit* (progresiboa).
+> **Praktische Zusammenfassung:** Wenn der Satz die Frage „Was ist passiert?“ beantwortet → *Partizip + Hilfsverb in der Vergangenheit* (burutua). Wenn er „Was hast du normalerweise getan?“ beantwortet → *-tzen + Hilfsverb in der Vergangenheit* (ez-burutua; auf „Wie war es?“ antwortest du meist einfach mit *zen* oder *zegoen*, ohne *-tzen*). Wenn er „Was hast du in diesem Moment gerade getan?“ beantwortet → *-tzen ari + izan in der Vergangenheit* (progresiboa).

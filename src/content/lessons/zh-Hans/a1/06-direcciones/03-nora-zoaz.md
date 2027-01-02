@@ -98,7 +98,7 @@ exercises:
   - eu: erostera
     es: 去买东西
   - eu: bazkaltzera
-    es: 去吃饭
+    es: 去吃午饭
   - eu: ikastera
     es: 去学习
 - id: ex-nz-mp

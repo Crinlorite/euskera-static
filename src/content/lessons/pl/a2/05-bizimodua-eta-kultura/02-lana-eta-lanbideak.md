@@ -111,13 +111,13 @@ Poziom A1 obejmował klasyczne zawody (*medikua, ikaslea, irakaslea, sukaldaria*
 
 ## Przyrostek -**dun** („który ma/nosi”)
 
-Pamiętaj o tym przyrostku z A1 — jest produktywny w tworzeniu nazw zawodów:
+Pamiętaj o tym przyrostku z A1:
 
 | Polski | Baskijski |
 |---|---|
 | Osoba mówiąca po baskijsku | *euskalduna* |
 | Mistrz (ten, kto ma *txapelę*) | *txapelduna* |
-| Kierowca ciężarówki | *kamioiduna* |
+| Z brodą | *bizarduna* |
 
 ## Rozmowa o pracy
 

@@ -116,7 +116,7 @@ Unitat naua: **aire liure**. Començam per escenari — montanha, bòsc, arriu e
 | Aranés | Basc |
 |---|---|
 | Er arriu | *ibaia* |
-| Er embasament / pantan | *urtegia* |
+| Er embassament / pantan | *urtegia* |
 | Era cascada | *ur-jauzia* |
 | Era mar | *itsasoa* |
 | Era plaja | *hondartza* |
@@ -129,7 +129,7 @@ Unitat naua: **aire liure**. Començam per escenari — montanha, bòsc, arriu e
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — D'aciu i a ua vista espectaculara: era val, eth bòsc e ath luenh era mar.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ena tardor eth bòsc a de fòrça beròies colors.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Ena tardor eth bòsc a de fòrça beròies colors: auriò, ròi, marron.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — Aqueth arbre ei fòrça vielh: a mès de cent ans. (Comparatius dera unitat 04.)
 

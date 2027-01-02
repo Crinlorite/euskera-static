@@ -19,7 +19,7 @@ exercises:
   - 'Joaneko bi txartel'
   - 'Bihar goizeko txartel bat'
   answer: 1
-  explanation: '*Joan-etorria* = ذهاب وعودة (حرفيًا "الذهاب-المجيء"). *Joaneko txartela* تعني ذهاب فقط.'
+  explanation: '*Joan-etorria* = ذهاب وعودة (حرفيًا "الذهاب-المجيء"). *Joaneko txartela* تعني تذكرة ذهاب فقط.'
 - id: ex-a2-bi2-mc2
   type: multiple-choice
   prompt: '"Zenbat balio du Bilborako txartelak?" تسأل عن...'

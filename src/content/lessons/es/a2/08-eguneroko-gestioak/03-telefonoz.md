@@ -24,7 +24,7 @@ exercises:
   - id: ex-a2-ge3-fb1
     type: fill-in-blank
     prompt: '¿Puedo dejar un mensaje? = mezu bat ___ dezaket?'
-    answers: [utz, utzi, laga, utz al, utzi al, laga al]
+    answers: [utz, laga, utz al, laga al]
     explanation: '*Mezua utzi* = dejar un mensaje. Con el *dezaket* (puedo) de la ahalera que ya conoces, el verbo va en raíz: **utz** dezaket.'
   - id: ex-a2-ge3-fb2
     type: fill-in-blank

@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: The ordering connectors you already know (*lehenengo, gero, azkenik*) + future tense = the perfect plan. The others mix impossible tenses (*atzo/bihar* with the wrong tense).
+  explanation: The ordering connectors you already know (*lehenengo, gero*) + future tense = the perfect plan. The others mix impossible tenses (*atzo/bihar* with the wrong tense).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: I will put the swimsuit in the suitcase = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Where will we go?'
   - eu: Txartelak erosiko ditugu
-    es: Buy tickets
+    es: We will buy the tickets
   - eu: Hotela erreserbatuko dugu
-    es: Book accommodation
+    es: We will book the hotel
   - eu: Maleta prestatuko dut
-    es: Pack the suitcase
+    es: I will pack the suitcase
   - eu: Ez ahaztu kargagailua!
     es: Don't forget the charger!
   - eu: Aurrekontua zenbatekoa da?

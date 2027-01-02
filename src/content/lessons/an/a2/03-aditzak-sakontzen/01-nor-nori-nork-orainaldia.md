@@ -91,7 +91,7 @@ Ye o verbo más complexo d'o basco, pero en A2 en tiens prou con dominar os **pa
 
 > **partizipioa + d-i-NORI-NORK**
 
-L'auxiliar tiene quatre marcas internas:
+L'auxiliar tiene cuatre marcas internas:
 
 - **d-** a o prencipio (present).
 - **-i-** central (ye a "radiz" d'o NOR-NORI-NORK).
@@ -113,7 +113,7 @@ Tabla con NOR singular ("lo"). Filas = a quí (NORI), columnas = quí fa (NORK):
 
 > **No memorices toda a tabla** de golpe. Pa A2 centra-te primero en cuatre caixetas: **dizut, diot, dit, dio**. Con ixas cuatre y as suyas derivadas (digu, dizu, didate, diote) charras o 80% d'o tiempo.
 
-## Patrón mnemotecnico: as tres letras
+## Patrón mnemotecnico: as cuatre marcas
 
 Leye as formas seguindo ista orden interna:
 

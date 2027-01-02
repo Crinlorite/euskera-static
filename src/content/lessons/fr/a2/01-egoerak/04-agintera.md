@@ -162,6 +162,6 @@ L'impératif est la forme standard dans :
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Note culturelle :** en basque, le ton **autoritaire** de l'impératif est atténué par l'intonation et le contexte, pas si souvent par des périphrases (« pourrais-tu... »). Accompagner l'ordre de *mesedez* ou d'un sourire est généralement suffisant. Si tu veux quelque chose de plus poli, pose la question au futur : *emango didazu...?* / *emango al didazu...?* (tu me donnes... ?, tu me donneras... ?).

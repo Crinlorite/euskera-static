@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Jokkooy toftale yi nga xam ba noppi (*lehenengo, gero, azkenik*) + futir = plaan bu mat. Yeneen yi di jaxase jamono yu mënul (atzo/bihar ak jamono bu jubul).
+  explanation: Jokkooy toftale yi nga xam ba noppi (*lehenengo, gero*) + futir = plaan bu mat. Yeneen yi di jaxase jamono yu mënul (atzo/bihar ak jamono bu jubul).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Dinaa duggal mayo bi ci valiis bi = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Fan lanuy dem?'
   - eu: Txartelak erosiko ditugu
-    es: Jënd tike
+    es: Dinañu jënd tike yi
   - eu: Hotela erreserbatuko dugu
-    es: Résërwe dalukaay
+    es: Dinañu resërwe otel bi
   - eu: Maleta prestatuko dut
-    es: Waajal valiis bi
+    es: Dinaa waajal valiis bi
   - eu: Ez ahaztu kargagailua!
     es: Bul fàtte sarsëer bi!
   - eu: Aurrekontua zenbatekoa da?

@@ -21,7 +21,7 @@ exercises:
   - Dinaa ñëw kër
   - Maa ngi ci kër
   answer: 1
-  explanation: '"Joan" + "naiz" ñàkk -tzen mooy marku pase bu jege: "dem naa". Jëme bi am na -ra: *etxera* (jëm kër).'
+  explanation: '"Joan" + "naiz" ñàkk -ten mooy marku pase bu jege: "dem naa". Jëme bi am na -ra: *etxera* (jëm kër).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Lutax "joan" di jëfandikoo jëf ju taxaw naiz, du dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Ndax jëf bu toppul yoon la'
   - 'Ndax ci konjugesooŋ bu njëkk la'
   answer: 1
-  explanation: Jëf yi amul obje (dem, ñëw, yewwu...) ànd nañu ak izan (naiz/zara/da). Yi am obje ànd nañu ak ukan (dut/duzu/du).
+  explanation: Li ëpp ci jëf yi amul obje (dem, ñëw, yewwu...) ànd nañu ak izan (naiz/zara/da). Yi am obje ànd nañu ak ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Bëgg nga wax "Maialen yeex na ñëw". Naka nga koy waxe?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Dem nañu' }
 ---
 
-**Jëf yu amul obje (intransitif)** ñooy yi **amul obje (objet)**: kenn *du dem lenn* — dafay *yewwu* rekk, *dem*, *ñëw*. Ci euskera, jëf yii dañuy jëfandikoo jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…). Ci pase bu jege (passé récent) kàddu gi:
+**Jëf yu amul obje (intransitif)** ñooy yi **amul obje (objet)**: kenn *du dem lenn* — dafay *yewwu* rekk, *dem*, *ñëw*. Ci euskera, li ëpp ci jëf yii dañuy jëfandikoo jëf ju taxaw (auxiliaire) **izan** (naiz, zara, da…). Ci pase bu jege (passé récent) kàddu gi:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

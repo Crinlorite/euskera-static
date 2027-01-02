@@ -120,7 +120,7 @@ Traducción averada:
 
 Sigui la mesma plantía pero cola to información real. Revisa estes dos coses mientres escribes:
 
-1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…*. Güeyu: *gosaldu*, *bazkaldu*, *afaldu* y los de *egin* (*lan egin*, *hitz egin*) van con *dut* anque nun lleven oxetu.
+1. **¿El verbu ye transitivu o intransitivu?** Si tien oxetu → *dut/duzu/du…* (col suxetu -k). Si non → *naiz/zara/da…* Güeyu: *gosaldu*, *bazkaldu*, *afaldu* y los de *egin* (*lan egin*, *hitz egin*) van con *dut* anque nun lleven oxetu.
 2. **¿L'aición ye habitual o pasáu recién?** Habitual = *-tzen/-ten + auxiliar*. Pasáu recién = participiu ensin sufixu + auxiliar.
 
 ## Errores típicos a evitar

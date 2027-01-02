@@ -111,13 +111,13 @@ A1 cubría les clásiques (*medikua, ikaslea, irakaslea, sukaldaria*). N'A2 amie
 
 ## El sufixu -**dun** ("que tien/lleva")
 
-Recuerda esti sufixu d'A1 — productivu n'oficios:
+Recuerda esti sufixu d'A1:
 
 | Asturianu | Eusquera |
 |---|---|
 | Falante d'eusquera | *euskalduna* |
 | Campeón (que tien la txapela) | *txapelduna* |
-| Camioneru | *kamioiduna* |
+| Con barba | *bizarduna* |
 
 ## Falar del trabayu
 

@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Mën naa natt pàntaloŋ yii? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = natt. Ak ahalera: **proba ditzaket** (plireer: yére «praka» ci plireer la).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

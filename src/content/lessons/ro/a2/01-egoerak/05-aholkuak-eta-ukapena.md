@@ -175,7 +175,7 @@ Expresii tipice pe care le vei vedea în baruri, parcuri, autobuze:
 - *EZ ERRE* — Nu fumați
 - *EZ UKITU* — Nu atingeți
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atenție: câine. Nu intrați.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Nu mergeți pe mijlocul carosabilului.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Nu mergeți pe mijlocul carosabilului.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Vă rugăm, nu faceți zgomot.
 
 > **Notă culturală:** în multe localități basce, afișele publice sunt **bilingve** sau doar în bască. Recunoașterea celor mai comune interdicții (*ez sartu, ez ukitu, ez erre, ez aparkatu*) te ajută să te deplasezi autonom. Este un exercițiu bun: când te plimbi printr-o localitate *euskaldun*, încearcă să citești toate afișele înainte de a te uita la varianta în spaniolă.

@@ -38,7 +38,7 @@ exercises:
   explanation: '„Polizia“ = Polizist/in. Es ist ein Lehnwort, aber die baskische Form mit Artikel ist „polizia“ (ohne zusätzliches -a am Ende).'
 - id: ex-10-02-mc2
   type: multiple-choice
-  prompt: 'Ein „Mekanikaria“ arbeitet mit...'
+  prompt: 'Ein „Mekanikaria“ arbeitet mit ...'
   options:
   - Kranken
   - Büchern
@@ -140,7 +140,7 @@ Wenn du genau hinsiehst, haben viele Berufe typische Suffixe:
 
 - **`-ari` / `-lari`** → „der-/diejenige, der/die sich ... widmet“: *kazetari*, *dantzari*, *mekanikari*, *sukaldari*.
 - **`-le`** → „der-/diejenige, der/die ... macht“: *irakasle*, *idazle*, *ikasle*.
-- **`-zain`** → „Wächter/in von...“: *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
+- **`-zain`** → „Wächter/in von ...“: *erizain* (Pfleger/in von Kranken = Krankenpfleger/in), *atezaina* (Pförtner/in).
 - **`-tzaile`** → produktive Form: *saltzailea* (Verkäufer/in), *suhiltzailea* (Feuerwehrmann/-frau).
 
 Diese Suffixe erkennen zu können, hilft dir, neue Berufe ohne Wörterbuch zu **erraten**.
@@ -169,4 +169,4 @@ Und um über sich selbst oder eine andere Person zu antworten:
 - *Ikaslea naiz, baina dendari moduan ere lan egiten dut.* – Ich bin Student/in, aber ich arbeite auch als Verkäufer/in.
 - *Bera erizaina da, ospitalean lan egiten du.* – Er/Sie ist Krankenpfleger/in, er/sie arbeitet im Krankenhaus.
 
-> **Hinweis:** Auf Baskisch sagt man für „ich bin Krankenpfleger“ oder „ich bin Krankenschwester“ dasselbe: **erizaina naiz**. Es gibt keine Genusmarkierungen bei Substantiven. Das wird durch den Kontext oder den Namen der Person geklärt.
+> **Hinweis:** Auf Baskisch sagt man für „ich bin Krankenpfleger“ oder „ich bin Krankenschwester“ dasselbe: **erizaina naiz**. Das Baskische hat kein grammatisches Genus, und fast alle Berufsbezeichnungen gelten für Männer und Frauen. Ob ein Mann oder eine Frau gemeint ist, wird durch den Kontext oder den Namen der Person geklärt.

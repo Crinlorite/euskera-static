@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" este brutăria. "Oki(n)" este înrudit cu "ogi" (pâine) — locul pâinii.'
+  explanation: '"Okindegia" este brutăria. "Oki(n)" este înrudit cu "ogi" (pâine) — locul brutarului.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" este…'

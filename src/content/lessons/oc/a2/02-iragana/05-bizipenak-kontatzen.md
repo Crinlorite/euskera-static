@@ -92,7 +92,7 @@ Aguesta leçon ei **integradora**: combine eth passat complèt, imperfècte e as
 
 Çò que ja as:
 
-- *Iragan burutua* (leçon 1 e 2): hèt puntuau.
+- *Iragan burutua* (leçons 1 e 2): hèt puntuau.
 - *Iragan ez-burutua* (leçon 4): abitud o descripcion.
 - Vèrbs sintetics en passat (leçon 3): descriuen scènes en cors.
 - Marcadors temporaus deth passat (atzo, joan den astean, duela...).

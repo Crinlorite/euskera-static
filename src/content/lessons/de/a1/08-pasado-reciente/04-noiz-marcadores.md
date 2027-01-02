@@ -179,7 +179,7 @@ Im Baskischen ist die typische Satzstellung mit einem Zeitmarker:
 
 > **Gaur goizean** + **euskaltegian** + **euskara** + **ikasi dut**. – Heute Morgen habe ich im Euskaltegi Baskisch gelernt.
 
-Das ist nicht die einzige Möglichkeit – das Baskische erlaubt es, die Elemente zu verschieben, um sie zu betonen – aber wenn du dich an diese Reihenfolge hältst, machst du nichts falsch.
+Das ist nicht die einzige Möglichkeit – das Baskische erlaubt es, die Elemente zu verschieben, um sie zu betonen –, aber wenn du dich in bejahten Aussagesätzen an diese Reihenfolge hältst, machst du nichts falsch.
 
 ## Mini-Dialog
 

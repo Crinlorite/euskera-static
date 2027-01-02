@@ -113,7 +113,7 @@ Table with singular NOR ("it"). Rows = to whom (NORI), columns = who does it (NO
 
 > **Don't memorize the whole table** at once. For A2, focus first on four cells: **dizut, diot, dit, dio**. With those four and their derivatives (digu, dizu, didate, diote), you'll be covered 80% of the time.
 
-## Mnemonic pattern: the three letters
+## Mnemonic pattern: the four markers
 
 Read the forms following this internal order:
 
@@ -127,7 +127,7 @@ Read the forms following this internal order:
 | **d-i-o** | "present + [i] + to him + (he)" | he ... it to him/her |
 | **d-i-gu-te** | "present + [i] + to us + they" | they ... it to us |
 
-> The NORI markers are **-t/-da- (to me), -zu- (to you), -o- (to him), -gu- (to us), -zue- (to you, pl.), -e- (to them)**.
+> The NORI markers are **-t/-da- (to me), -zu- (to you), -o- (to him/her), -gu- (to us), -zue- (to you, pl.), -e- (to them)**.
 
 ## Agreement with the OBJECT (NOR)
 

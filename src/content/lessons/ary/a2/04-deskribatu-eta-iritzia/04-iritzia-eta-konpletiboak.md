@@ -207,7 +207,7 @@ exercises:
 2. **اللاحقة -ela كتلصق فالفعل المصرّف**، ماشي فـ partizipioa: *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (كنظن بلي مزيان) و *ez dut uste ondo dagoenik* (ما كنظنش بلي مزيان) كيستعملو لواحق مختلفة ولكن بلا "subjonctif" رسمي.
 
-> **ملاحظة بيداغوجية:** العبارة *Nire ustez + جملة + -lako + جملة* غالبا هي الأداة ديال A2 اللي كتنفع بزاف باش تعطي رأيك وتبرهن عليه. مثال:
+> **ملاحظة بيداغوجية:** العبارة *Nire ustez + جملة + جملة + -lako* غالبا هي الأداة ديال A2 اللي كتنفع بزاف باش تعطي رأيك وتبرهن عليه. مثال:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("فرأيي، تعلم الباسكية مهم حيت هي اللغة ديال بلادنا".)

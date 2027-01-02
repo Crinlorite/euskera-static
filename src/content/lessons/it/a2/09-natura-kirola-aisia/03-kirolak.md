@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Seconda tappa dell'unità: **lo sport** — quello da fare e quello da guardare. E in Euskal Herria questo include sport che non vedrai in nessun'altra parte del mondo.
+Terza tappa dell'unità: **lo sport** — quello da fare e quello da guardare. E in Euskal Herria questo include sport che non vedrai in nessun'altra parte del mondo.
 
 ## Sport di sempre
 

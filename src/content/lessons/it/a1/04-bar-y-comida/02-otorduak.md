@@ -124,7 +124,7 @@ Per dire "ho fame" / "ho sete" in basco, la cosa più semplice è usare il verbo
 - **Maialen gose da.** — Maialen ha fame.
 - **Gu egarri gara.** — Noi abbiamo sete.
 
-> Questa costruzione potrebbe sorprenderti. In basco, le sensazioni fisiche come fame, sete, sonno si esprimono spesso con *gose / egarri* + *izan*, come se fossero uno stato dell'essere. Lo vedrai anche con *logura naiz* (ho sonno). Attenzione: "ho freddo" non segue questo schema — si dice *hotzak nago*, con *egon*.
+> Questa costruzione potrebbe sorprenderti. In basco, le sensazioni fisiche come fame, sete, sonno si esprimono spesso con una parola come *gose*, *egarri* o *logura* + *izan*, come se fossero uno stato dell'essere: *logura naiz* (ho sonno). Attenzione: "ho freddo" si dice di solito *hotzak nago*, con *egon* (esiste anche *hotz naiz*).
 
 ## Frasi tipiche
 

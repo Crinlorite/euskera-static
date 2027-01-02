@@ -113,7 +113,7 @@ Każdy posiłek w ciągu dnia ma swoją nazwę w języku baskijskim, a ich znajo
 | *bazkaldu* | jeść obiad |
 | *afaldu* | jeść kolację |
 
-> Istnieją czasowniki specyficzne dla każdego posiłku (po polsku mówimy „jeść śniadanie / obiad / kolację”). Na poziomie A1 będziesz je raczej rozpoznawać, niż odmieniać — na razie wystarczy wiedzieć, że istnieją.
+> Istnieją czasowniki specyficzne dla prawie każdego posiłku (po polsku mówimy „jeść śniadanie / obiad / kolację”). Na poziomie A1 będziesz je raczej rozpoznawać, niż odmieniać — na razie wystarczy wiedzieć, że istnieją.
 
 ## Głód i pragnienie
 
@@ -124,7 +124,7 @@ Aby powiedzieć „jestem głodny/a” / „jestem spragniony/a” po baskijsku,
 - **Maialen gose da.** — Maialen jest głodna.
 - **Gu egarri gara.** — Jesteśmy spragnieni.
 
-> Ta konstrukcja jest podobna do polskiej: „jestem głodny/a”. W języku baskijskim odczucia fizyczne, takie jak głód, pragnienie czy senność, często wyraża się za pomocą *gose / egarri* + *izan*, tak jakby były stanem bycia. Zobaczysz to również w przypadku *logura naiz* (jestem śpiący/a). Uwaga: „jest mi zimno” nie podąża za tym wzorcem — mówi się *hotzak nago*, z czasownikiem *egon*.
+> Ta konstrukcja jest podobna do polskiej: „jestem głodny/a”. W języku baskijskim odczucia fizyczne, takie jak głód czy pragnienie, często wyraża się za pomocą *gose / egarri* + *izan*, tak jakby były stanem bycia. Zobaczysz to również w przypadku *logura naiz* (jestem śpiący/a). Uwaga: „jest mi zimno” to *hotz naiz*, ale często mówi się też *hotzak nago*, z czasownikiem *egon*.
 
 ## Typowe zwroty
 

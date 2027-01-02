@@ -125,7 +125,7 @@ Nachdem wir beschrieben haben, wie jemand äußerlich ist, ist es naheliegend zu
 
 ## Grundwortschatz zum Charakter
 
-Die Adjektive kommen fast immer in gegensätzlichen Paaren vor:
+Viele Adjektive lassen sich gut in gegensätzlichen Paaren lernen:
 
 | Baskisch | Deutsch | Gegenteil |
 |---|---|---|

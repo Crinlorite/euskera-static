@@ -156,7 +156,7 @@ Nagyon gyakori, hogy egyetlen mondatban kombináljuk a kettőt: **"honnan hová"
 
 Az általános kérdés a **Nondik nora?**: "honnan hová?".
 
-> **Mini-trükk:** a helyre vonatkozó három alapkérdés: ***Non?*** (lenni), ***Nora?*** (menni), ***Nondik?*** (jönni). A hozzájuk tartozó három toldalék pedig: **-an / -ra / -tik**. Szinte minden, amit a helyekről mondasz, belefér ebbe a hármasba.
+> **Mini-trükk:** a helyre vonatkozó három alapkérdés: ***Non?*** (lenni), ***Nora?*** (menni), ***Nondik?*** (jönni). A hozzájuk tartozó három toldalék pedig: **-(e)n / -ra / -tik**. Szinte minden, amit a helyekről mondasz, belefér ebbe a hármasba.
 
 ## Összefoglaló táblázat: NON / NORA / NONDIK
 

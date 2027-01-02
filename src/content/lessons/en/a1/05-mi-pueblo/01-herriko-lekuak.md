@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" is the bakery. "Oki(n)" is related to "ogi" (bread) — the place of bread.'
+  explanation: '"Okindegia" is the bakery. "Oki(n)" is related to "ogi" (bread) — the baker''s place.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" is…'
@@ -154,7 +154,7 @@ Before you can give directions, you need the basic vocabulary to talk about the 
 | *ile-apaindegia* | hair salon |
 | *liburutegia* | library |
 | *eskola* / *ikastola* | school / Basque-language school |
-| *euskaltegia* | Basque language school |
+| *euskaltegia* | school where adults learn Basque |
 | *eliza* | church |
 | *kiroldegia* | sports center |
 | *parkea* | park |

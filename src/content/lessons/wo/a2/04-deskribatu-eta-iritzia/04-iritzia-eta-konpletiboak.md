@@ -207,7 +207,7 @@ Ngir wax **ngirte** ("ndax"), am nga ñaari yoon:
 2. **Sufiks -ela taq na ci jëf bu ñu soppi**, du ci partisip (participe): *etorriko da → etorriko **dela***.
 3. *Uste dut ondo dagoela* (foog naa ne baax na) ak *ez dut uste ondo dagoenik* (fooguma ne baax na) ay sufiks yu wuute lañu, waaye du melo bu formal bu noonu.
 
-> **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + -lako + kàddu* mooy jumtukaay bu A2 bi gën a am njariñ ngir wax sa xalaat ak sa ngirte. Misaal:
+> **Kàddu ci njàng:** kàddu *Nire ustez + kàddu + kàddu + -lako* mooy jumtukaay bu A2 bi gën a am njariñ ngir wax sa xalaat ak sa ngirte. Misaal:
 >
 > *Nire ustez **euskara ikastea garrantzitsua da** **gure herriaren hizkuntza delako**.*
 > ("Ci sama xalaat, jàng euskera am na solo ndax mooy làkk bu sunu réew".)

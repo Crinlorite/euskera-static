@@ -126,7 +126,7 @@ Verbul este **egon** („a fi/a se afla”), pe care l-ai văzut deja în unitat
 
 ## Răspunsul: loc + `-(e)an` + dago
 
-Pentru a spune **unde se află** ceva, adaugă sufixul **`-(e)an`** la loc:
+Pentru a spune **unde se află** ceva, adaugă la loc sufixul **`-(e)n`** sau **`-(e)an`** (tabelul arată care):
 
 | Terminația locului | Tipar | Exemplu |
 |---|---|---|
@@ -153,4 +153,4 @@ Pentru a spune **unde se află** ceva, adaugă sufixul **`-(e)an`** la loc:
 >
 > — *Eskerrik asko!*
 
-> **Truc:** *non* = „unde” în bască. Orice răspuns la *non…?* conține un substantiv cu sufixul `-(e)an` sau un adverb de loc (*hemen*, *hor*, *han* — le vei vedea în lecția următoare).
+> **Truc:** *non* = „unde” în bască. Orice răspuns la *non…?* conține un substantiv cu sufixul `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) sau un adverb de loc (*hemen*, *hor*, *han* — le vei vedea în lecția următoare).

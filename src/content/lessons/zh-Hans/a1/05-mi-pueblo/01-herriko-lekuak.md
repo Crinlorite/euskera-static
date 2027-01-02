@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" 是面包店。"Oki(n)" 与 "ogi"（面包）有关——面包的地方。'
+  explanation: '"Okindegia" 是面包店。"Oki(n)" 与 "ogi"（面包）有关——面包师的地方。'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" 是……'

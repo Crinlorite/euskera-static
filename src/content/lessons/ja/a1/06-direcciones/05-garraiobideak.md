@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: 私はパンプローナへ電車で行きます = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '「Tren」+ ez =「trenez」（電車で）：交通手段には「-z」が付き、子音の後では「-ez」になります。「Iruñera」は行き先（パンプローナへ）です。'
 - id: ex-ga-mc2
   type: multiple-choice

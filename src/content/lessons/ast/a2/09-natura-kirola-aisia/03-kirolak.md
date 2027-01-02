@@ -88,7 +88,7 @@ exercises:
     es: "mendi-ibilia"
 ---
 
-Segunda parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Euskal Herria eso inclúi deportes que nun verás en nengún otru sitiu del mundu.
+Tercer parada de la unidá: **el deporte** — el de facer y el de ver. Y n'Euskal Herria eso inclúi deportes que nun verás en nengún otru sitiu del mundu.
 
 ## Deportes de siempre
 

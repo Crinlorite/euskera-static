@@ -153,4 +153,4 @@ To say **where** something **is**, add the suffix **`-(e)an`** to the place:
 >
 > — *Eskerrik asko!*
 
-> **Tip:** *non* = "where" in Basque. Any answer to *non…?* takes a noun with the `-(e)an` suffix or an adverb of place (*hemen*, *hor*, *han* — you'll see them in the next lesson).
+> **Tip:** *non* = "where" in Basque. Any answer to *non…?* takes a noun with the `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) suffix or an adverb of place (*hemen*, *hor*, *han* — you'll see them in the next lesson).

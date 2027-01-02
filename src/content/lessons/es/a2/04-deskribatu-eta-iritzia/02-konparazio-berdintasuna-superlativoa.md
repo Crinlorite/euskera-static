@@ -96,7 +96,7 @@ Otra forma de igualdad, esta vez de **modo** o **manera**:
 | Castellano | Euskera |
 |---|---|
 | Como tú | *Zu **bezala*** / *Zure **moduan*** |
-| Hago como tú | *Zuk egin duzun **moduan** egiten dut* |
+| Hago como tú | *Zuk egiten duzun **moduan** egiten dut* |
 | Una casa como la tuya | *Zurea **bezalako** etxea* |
 | Habla como su madre | *Amaren **moduan** hitz egiten du* |
 
@@ -108,7 +108,7 @@ Otra forma de igualdad, esta vez de **modo** o **manera**:
 
 ## Superlativo: *-en + a*
 
-Para "el más..." añades **-en** al adjetivo o adverbio + el artículo **-a**:
+Para "el más..." añades **-en** al adjetivo + el artículo **-a**:
 
 | Adjetivo | Superlativo |
 |---|---|

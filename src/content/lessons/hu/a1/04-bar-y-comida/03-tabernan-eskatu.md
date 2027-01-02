@@ -141,7 +141,7 @@ Amikor valaki megkínál valamivel:
 
 Baszkul a figyelemfelhívásra szolgáló tipikus "elnézést / bocsánat" az **Aizu!** (közvetlen és nagyon gyakori) vagy a **Mesedez!** (valamivel udvariasabb):
 
-> *Aizu, ebakia mesedez!* — Elnézést, egy cortadót kérek!
+> *Aizu, ebakia, mesedez!* — Elnézést, egy cortadót kérek!
 
 ## Véleményezés és köszönet
 

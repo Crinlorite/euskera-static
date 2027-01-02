@@ -166,4 +166,4 @@ Odată ce ți se confirmă că există, este firesc să întrebi **unde este**, 
 >
 > — *Ez, hemen ez dago **kafetegirik**, baina taberna bat **badago**.*
 
-> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (un „da” lipit de verb: *badago* = „da, există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală, care înseamnă și „există” (*Hemen taberna bat dago*). Iar `-rik` apare când întrebi și când negi, întotdeauna cu verbul la singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); când afirmi se folosește *bat* sau un număr (*taberna bat badago*).
+> **Truc mnemonic:** pentru *a exista* gândește-te la „**ba**” (un „da” lipit de verb: *badago* = „da, există”) + dago/daude. Pentru *a fi / a se afla* gândește-te doar la *dago*/*daude* în forma lor normală, care înseamnă și „există” (*Hemen taberna bat dago*). Iar `-rik` apare când întrebi și când negi, întotdeauna cu verbul la singular (*Ba al dago tabernarik?*, *Ez dago tabernarik*); când afirmi se folosește de obicei *bat* sau un număr (*taberna bat badago*).

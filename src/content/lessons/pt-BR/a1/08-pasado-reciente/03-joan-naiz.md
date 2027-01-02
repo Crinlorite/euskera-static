@@ -21,7 +21,7 @@ exercises:
   - Virei para casa
   - Estou em casa
   answer: 1
-  explanation: '"Joan" + "naiz" sem -tzen marca o passado recente: "fui". O destino leva -ra: *etxera* (para casa).'
+  explanation: '"Joan" + "naiz" sem -ten marca o passado recente: "fui". O destino leva -ra: *etxera* (para casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Por que "joan" usa o auxiliar naiz e não dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Porque é um verbo irregular'
   - 'Porque é um verbo da primeira conjugação'
   answer: 1
-  explanation: Os verbos sem objeto (ir, vir, acordar...) levam izan (naiz/zara/da). Os que têm objeto levam ukan (dut/duzu/du).
+  explanation: Os verbos sem objeto (ir, vir, acordar...) costumam levar izan (naiz/zara/da). Os que têm objeto levam ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Você quer dizer "Maialen veio tarde". Como você diz isso?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Eles/elas foram' }
 ---
 
-Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos usam o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
+Os **verbos intransitivos** são aqueles que **não levam objeto**: ninguém *vai algo* — a pessoa simplesmente *acorda*, *vai*, *vem*. Em basco, esses verbos costumam usar o auxiliar **izan** (naiz, zara, da…). No passado recente, a fórmula é:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

@@ -133,4 +133,4 @@ exercises:
 >
 > *— Ni **trenez**. Etxetik geltokira bost minutu ditut **oinez**.*
 
-> **Notă:** în Țara Bascilor, trenul suburban dintotdeauna este *topoa* („cârtița”, între Donostia și Hendaia, pentru că merge pe sub pământ), iar *Euskotren* conectează coasta. Dacă auzi *«topoa hartuko dugu»*, știi deja: trenulețul verde.
+> **Notă:** în Țara Bascilor, trenul suburban dintotdeauna este *topoa* („cârtița”, între Donostia și Hendaia, din cauza numeroaselor tuneluri), una dintre liniile *Euskotren*. Dacă auzi *«topoa hartuko dugu»*, știi deja: trenulețul verde.

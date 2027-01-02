@@ -127,7 +127,7 @@ Un'altra forma di uguaglianza, questa volta di **modo** o **maniera**:
 | Italiano | Basco |
 |---|---|
 | Come te | *Zu **bezala*** / *Zure **moduan*** |
-| Faccio come te | *Zuk egin duzun **moduan** egiten dut* |
+| Faccio come te | *Zuk egiten duzun **moduan** egiten dut* |
 | Una casa come la tua | *Zurea **bezalako** etxea* |
 | Parla come sua madre | *Amaren **moduan** hitz egiten du* |
 
@@ -139,7 +139,7 @@ Un'altra forma di uguaglianza, questa volta di **modo** o **maniera**:
 
 ## Superlativo: *-en + a*
 
-Per "il più..." aggiungi **-en** all'aggettivo o avverbio + l'articolo **-a**:
+Per "il più..." aggiungi **-en** all'aggettivo + l'articolo **-a**:
 
 | Aggettivo | Superlativo |
 |---|---|

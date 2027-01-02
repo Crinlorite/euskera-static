@@ -175,7 +175,7 @@ A2レベルでは、ブロックとして覚えると便利な2つの表現が�
 - *EZ ERRE* — 禁煙
 - *EZ UKITU* — 触れないでください
 - *KONTUZ: ZAKURRA. EZ SARTU* — 注意：犬がいます。入らないでください。
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — 車道の中央を歩かないでください。
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — 車道の中央を歩かないでください。
 - *MESEDEZ, EZ EGIN ZARATARIK* — お静かにお願いします。
 
 > **文化メモ**：多くのバスクの町では、公共の看板は**バイリンガル**かバスク語のみです。最も一般的な禁止事項（*ez sartu, ez ukitu, ez erre, ez aparkatu*）を認識できると、自力で行動するのに役立ちます。良い練習になります：バスク語が話される地域を散策する際は、スペイン語を見る前にすべての看板を読んでみてください。

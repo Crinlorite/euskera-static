@@ -111,7 +111,7 @@ Wenn du beschreiben möchtest, wie eine Person oder eine Sache **dauerhaft** ist
 
 ## Die Struktur: Subjekt + Adjektiv + izan
 
-Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer das `-a` des Artikels:
+Das Schema ist sehr regelmäßig. Das Adjektiv trägt immer den Artikel, `-a` im Singular und `-ak` im Plural:
 
 - *Ni **altua** naiz.* – Ich bin groß.
 - *Zu **txikia** zara.* – Du bist klein.

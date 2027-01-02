@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: să înveți (mișcare)
   - eu: bazkaltzera
-    es: să mănânci (mișcare)
+    es: să iei prânzul (mișcare)
   - eu: erostera noa
     es: merg să cumpăr
   - eu: bisitatzera etorri dira

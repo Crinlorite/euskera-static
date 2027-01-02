@@ -125,7 +125,7 @@ Phrases utiles :
 
 Par téléphone ou sur place, le script est presque toujours le même :
 
-> — *Egun on! "Kutixi" jatetxea al da?* — Est-ce bien le restaurant "Kutixi" ?
+> — *Egun on! "Kutixi" jatetxea al da?* — Bonjour ! Est-ce bien le restaurant "Kutixi" ?
 >
 > — *Bai, hala da. Zer nahi duzu?* — Oui. Que désirez-vous ?
 >
@@ -146,7 +146,7 @@ Par téléphone ou sur place, le script est presque toujours le même :
 ## Phrases que tu entendras
 
 - **Itxaron pixka bat, mesedez.** — Attendez un instant, s'il vous plaît.
-- **Jarraitu mesedez.** — Suivez-moi, s'il vous plaît (en montrant la table).
+- **Jarraitu, mesedez.** — Suivez-moi, s'il vous plaît (en montrant la table).
 - **Hemen daukazue.** — Voici.
 - **Karta nahi duzue?** — Voulez-vous la carte ?
 

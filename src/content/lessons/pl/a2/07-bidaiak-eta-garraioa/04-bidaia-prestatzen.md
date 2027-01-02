@@ -39,7 +39,7 @@ exercises:
   - 'Atzo hotela erreserbatuko dugu, bihar maleta prestatu genuen'
   - 'Lehenengo maleta prestatu genuen bihar, gero hotela erreserbatuko dugu'
   answer: 0
-  explanation: Spójniki porządkujące, które już znasz (*lehenengo, gero, azkenik*) + czas przyszły = idealny plan. Pozostałe mieszają niemożliwe czasy (atzo/bihar z niewłaściwym czasem).
+  explanation: Spójniki porządkujące, które już znasz (*lehenengo, gero*) + czas przyszły = idealny plan. Pozostałe mieszają niemożliwe czasy (atzo/bihar z niewłaściwym czasem).
 - id: ex-a2-bi4-fb1
   type: fill-in-blank
   prompt: Włożę strój kąpielowy do walizki = bainujantzia maletan ___ dut.
@@ -94,11 +94,11 @@ exercises:
   - eu: Nora joango gara?
     es: 'Dokąd pojedziemy?'
   - eu: Txartelak erosiko ditugu
-    es: Kupić bilety
+    es: Kupimy bilety
   - eu: Hotela erreserbatuko dugu
-    es: Zarezerwować nocleg
+    es: Zarezerwujemy hotel
   - eu: Maleta prestatuko dut
-    es: Spakować walizkę
+    es: Spakuję walizkę
   - eu: Ez ahaztu kargagailua!
     es: Nie zapomnieć ładowarki!
   - eu: Aurrekontua zenbatekoa da?

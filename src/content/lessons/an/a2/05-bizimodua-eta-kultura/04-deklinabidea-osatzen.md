@@ -79,7 +79,7 @@ exercises:
     es: o periodico de hue
 ---
 
-Ista lección integradora repasa **cuatro declinacions nuevas** que A2 adhibe a o repertorio d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que amaneixen en cualsiquier examen A2 y completan a "rosa" d'o basco.
+Ista lección integradora repasa **cinco declinacions nuevas** que A2 adhibe a o repertorio d'A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son as que amaneixen en cualsiquier examen A2 y completan a "rosa" d'o basco.
 
 ## NORENTZAT — pa quí (destinativo)
 
@@ -156,7 +156,7 @@ Pa preguntar o motivo: **zergatik?** (por qué?). Pa responder con un substantiv
 >
 > *Berandu iritsi nintzen **trafikoarengatik**.* — Plegué tardi por culpa d'o trafico.
 >
-> *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo faciés? — Por tu.
+> *Zergatik egin duzu hori? — **Zugatik**.* — Por qué lo has feito? — Por tu.
 
 > **Nota:** distingue *-gatik* (causa: "por", "por culpa de") de *-rentzat* (destinatario: "pa"). Coincide con l'aragonés: *zuregatik egin dut* = lo he feito **por** tu; *zuretzat egin dut* = lo he feito **pa** tu.
 

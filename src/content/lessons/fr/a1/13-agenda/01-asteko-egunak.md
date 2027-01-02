@@ -114,7 +114,7 @@ Avant de parler de projets et d'agenda, révisons les jours de la semaine et app
 
 Pour dater un événement, on ajoute `-(e)an` au jour ("lundi", sans article ; "le lundi" veut plutôt dire "tous les lundis") :
 
-| Jour | "Le + jour" |
+| Jour | Quand ? |
 |---|---|
 | astelehena | astelehen**ean** |
 | asteartea | astearte**an** |

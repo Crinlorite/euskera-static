@@ -49,7 +49,7 @@ exercises:
   - Museoa irekita dago, ez dakit
   - Ez dakit ea museoa irekita zegoen atzo
   answer: 1
-  explanation: 'Laaj bu wet ci futir: egongo da → egongo de**n**. Ak -la, dëggal la («ne ubbeeku na»), du sikki-sàkka.'
+  explanation: 'Laaj bu wet ci futir: egongo da → egongo de**n**. Ak -la, dëggal la («ne dina ubbeeku»), du sikki-sàkka.'
 - id: ex-a2-ko5-fb1
   type: fill-in-blank
   prompt: SEETATI · Bi ma nekkee ndaw, daan naa dem tefes = txikia ___, hondartzara joan ohi nintzen.

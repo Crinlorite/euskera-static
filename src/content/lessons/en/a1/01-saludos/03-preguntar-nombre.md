@@ -61,7 +61,7 @@ There are two equally correct ways to ask for someone's name:
 
 - **Zein** = which / what (in questions of choice)
 - **izena** = the name (the final `-a` is the article "the")
-- **zure** = your / yours
+- **zure** = your
 - **da** = is
 
 ## How to answer

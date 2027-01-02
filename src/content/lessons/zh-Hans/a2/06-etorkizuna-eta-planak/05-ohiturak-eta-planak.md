@@ -95,7 +95,7 @@ exercises:
   - eu: "Joaten nintzen"
     es: "过去习惯：我过去常去"
   - eu: "Joan ohi nintzen"
-    es: "过去习惯：我过去常常去"
+    es: "过去习惯（更强调习惯性）：我过去常常去"
   - eu: "Joaten ari naiz"
     es: "现在：我正在去的路上"
 ---
@@ -115,7 +115,7 @@ exercises:
 
 两点说明：
 
-1. **在肯定句中，位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。在否定句中，它紧跟在 *ez* 之后：*ez ohi naiz joan* = *ez naiz joan ohi*（我通常不去）。
+1. **在肯定句中，位置是固定的**：在分词和助动词之间。*Joan ohi naiz* ✓ — 绝不是 *ohi joan naiz*。在否定句中，它可以放在分词之后，也可以紧跟在 *ez* 之后：*ez naiz joan ohi* = *ez ohi naiz joan*（我通常不去）。
 2. 当**助动词为过去时**时，就得到“过去常常”的意思：*joan ohi nintzen* (过去常常去)。它和你已经学过的未完成过去时（*joaten nintzen*）非常相似 — *ohi* 更加强调习惯性。
 
 > **不用 "ohi" 可以吗？** 现在习惯时（*joaten naiz*）本身就表达习惯。*Ohi* 是一种更优雅的强调方式，常见于书面语和考试中。当你想让表达听起来更文雅时，可以使用它：*Igandeetan hondartzara joan ohi gara.*

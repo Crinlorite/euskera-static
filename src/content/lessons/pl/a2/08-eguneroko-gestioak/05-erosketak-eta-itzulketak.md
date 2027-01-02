@@ -43,7 +43,7 @@ exercises:
 - id: ex-a2-ge5-fb1
   type: fill-in-blank
   prompt: "Czy mogę przymierzyć te spodnie? = praka hauek ___ ditzaket?"
-  answers: ["probatu", "proba", saiatu, saia, probatu al, proba al, saiatu al]
+  answers: [proba, proba al]
   explanation: '*Probatu* = przymierzać. Z trybem *ahalera*: **proba ditzaket** (liczba mnoga: ubranie "praka" jest w liczbie mnogiej, tak jak polskie „spodnie”).'
 - id: ex-a2-ge5-fb2
   type: fill-in-blank

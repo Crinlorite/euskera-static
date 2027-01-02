@@ -58,7 +58,7 @@ exercises:
       - { eu: 'gaurko egunkaria', es: 'el periódico de hoy' }
 ---
 
-Esta lección integradora repasa **cuatro declinaciones nuevas** que A2 añade al repertorio de A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son las que aparecen en cualquier examen A2 y completan la "rosa" del euskera.
+Esta lección integradora repasa **cinco declinaciones nuevas** que A2 añade al repertorio de A1 (NOR, NORK, NORI, NON, NOREN, NORA, NONDIK, NOREKIN). Son las que aparecen en cualquier examen A2 y completan la "rosa" del euskera.
 
 ## NORENTZAT — para quién (destinativo)
 
@@ -151,7 +151,7 @@ Ya viste *NON* (-an: en) en A1. **NONGO** y **NOIZKO** convierten un lugar o un 
 | El examen **de** mañana | *Bihar**ko** azterketa* |
 | La fiesta **de** julio | *Uztaileko jaia* |
 
-> Es el caso **NONGO/NOIZKO** (-ko tras vocal: *Bilboko, etxeko*; -eko tras consonante: *uztaileko*; con adverbios, -ko o -go: *gaurko, oraingo*): "de dónde" / "de cuándo" en sentido atributivo.
+> Es el caso **NONGO/NOIZKO** (-ko tras vocal: *Bilboko, etxeko*; -eko tras consonante: *uztaileko*; en nombres de lugar acabados en consonante, -ko o -go: *Parisko, Irungo*; con adverbios, -ko o -go: *gaurko, oraingo*): "de dónde" / "de cuándo" en sentido atributivo.
 
 | Forma | Para qué |
 |---|---|

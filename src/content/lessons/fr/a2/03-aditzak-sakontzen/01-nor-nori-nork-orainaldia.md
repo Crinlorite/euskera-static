@@ -113,7 +113,7 @@ Tableau avec NOR singulier ("le"). Lignes = à qui (NORI), colonnes = qui fait (
 
 > **Ne mémorise pas tout le tableau** d'un coup. Pour le niveau A2, concentre-toi d'abord sur quatre cases : **dizut, diot, dit, dio**. Avec ces quatre-là et leurs dérivés (digu, dizu, didate, diote), tu t'en sortiras 80 % du temps.
 
-## Schéma mnémonique : les trois lettres
+## Schéma mnémonique : l'ordre des quatre marques
 
 Lis les formes en suivant cet ordre interne :
 

@@ -40,7 +40,7 @@ exercises:
   explanation: '„Erosi“ wird mit *ukan* konjugiert; „wir“ → *dugu*. Subjekt: *guk*. Ergebnis: *guk ogia erosi dugu*.'
 - id: ex-02-jed-fb2
   type: fill-in-blank
-  prompt: 'Sie haben Wein getrunken (heute) = Ardoa edan ___.'
+  prompt: 'Sie (haiek) haben Wein getrunken (heute) = Ardoa edan ___.'
   answers:
   - dute
   explanation: '„Edan“ wird mit *ukan* konjugiert; „sie“ → *dute*. Subjekt: *haiek*. Ergebnis: *haiek ardoa edan dute*.'

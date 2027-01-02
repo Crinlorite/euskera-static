@@ -138,7 +138,7 @@ Ce dernier *ea…!* utilisé seul est du pur basque parlé : un souhait + du sus
 |---|---|
 | Je ne sais pas si… | *Ez dakit … -(e)n* |
 | Sais-tu si… ? | *Badakizu … -(e)n?* |
-| Demande-lui si… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Demande-lui si… | *Galde iezaiozu ea … -(e)n* |
 | Je ne me souviens pas si… | *Ez naiz gogoratzen … -(e)n* |
 | Je ne suis pas sûr(e) de savoir si… | *Ez nago ziur … -(e)n* |
 

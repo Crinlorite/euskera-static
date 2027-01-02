@@ -118,7 +118,7 @@ Do tej pory pytałeś/aś wprost: *Etorriko da?* Teraz nauczysz się pytać **ni
 | *Zer nahi **du**?* | *Ez dakit zer nahi **duen*** |
 | *Denborarik **dauka**?* | *Galdetu ea denborarik **daukan*** |
 
-Jak dodaje się **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nie ma reguły na jedną linijkę: *da, gara, zara, dira* zamieniają *-a* na *-en*; *du, dago* i zakończone na spółgłoskę dodają *-en*; te, które kończą się znacznikiem osoby — *duzu, dugu, dute* — i *dauka*, tylko *-n*; końcowe *-t* przechodzi w *-da-*. Twoje ucho załapie to w dwa dni).
+Jak dodaje się **-n**: *da → den* · *dago → dagoen* · *du → duen* · *dauka → daukan* · *gara → garen* · *dute → duten* · *naiz → naizen* · *dut → dudan* · *dator → datorren*. (Nie ma reguły na jedną linijkę: *da, gara, zara, dira* zamieniają *-a* na *-en*; *du, dago* i zakończone na spółgłoskę dodają *-en*; te, które kończą się znacznikiem osoby — *duzu, dugu, dute* — i *dauka*, tylko *-n*; końcowe *-t* przechodzi w *-da-*; formy przeszłe, które już kończą się na *-n*, jak *zen* czy *zuen*, nie zmieniają się. Twoje ucho załapie to w dwa dni).
 
 ## "Ea" — słowo-wytrych
 
@@ -138,7 +138,7 @@ To ostatnie, samodzielne *ea…!* to czysty, mówiony baskijski: życzenie + nap
 |---|---|
 | Nie wiem, czy… | *Ez dakit … -(e)n* |
 | Czy wiesz, czy…? | *Badakizu … -(e)n?* |
-| Zapytaj go/ją, czy… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Zapytaj go/ją, czy… | *Galde iezaiozu ea … -(e)n* |
 | Nie pamiętam, czy… | *Ez naiz gogoratzen … -(e)n* |
 | Nie jestem pewien/pewna, czy… | *Ez nago ziur … -(e)n* |
 

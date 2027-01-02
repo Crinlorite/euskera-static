@@ -124,7 +124,7 @@ Pentru a spune „mi-e foame” / „mi-e sete” în bască, cel mai simplu est
 - **Maialen gose da.** — Lui Maialen îi este foame.
 - **Gu egarri gara.** — Nouă ne este sete.
 
-> Această construcție te poate surprinde. În bască, senzațiile fizice precum foamea, setea, somnul se exprimă adesea cu *gose / egarri* + *izan*, ca și cum ar fi o stare a ființei. O vei vedea și la *logura naiz* (mi-e somn). Atenție: „mi-e frig” nu urmează acest model — se spune *hotzak nago*, cu *egon*.
+> Această construcție te poate surprinde. În bască, senzațiile fizice precum foamea și setea se exprimă adesea cu *gose / egarri* + *izan*, ca și cum ar fi o stare a ființei. O vei vedea și la *logura naiz* (mi-e somn). Atenție: „mi-e frig” se spune de obicei *hotzak nago*, cu *egon* (există și *hotz naiz*).
 
 ## Expresii tipice
 

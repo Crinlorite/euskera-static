@@ -130,7 +130,7 @@ exercises:
 | *X-ekin geratu naiz* | *Egoitz**ekin** geratu naiz* | 我跟 Egoitz 约好了 |
 | *X-ekin geratuko naiz* | *Egoitz**ekin** geratuko naiz* | 我将要跟 Egoitz 见面 |
 
-> 后缀 `-ekin` 直接加在名词后。如果名词以辅音结尾，则加上 *-ekin*：*Mikel + ekin = Mikelekin*, *Maialenekin*，*Aitor + ekin = Aitorrekin*。如果以元音结尾，则加上 *-rekin*：*Garazirekin, Anerekin*。
+> 后缀 `-ekin` 直接加在人名后。如果人名以辅音结尾，则加上 *-ekin*：*Mikel + ekin = Mikelekin*, *Maialenekin*，*Aitor + ekin = Aitorrekin*。如果以元音结尾，则加上 *-rekin*：*Garazirekin, Anerekin*。
 
 ## 约定时间
 

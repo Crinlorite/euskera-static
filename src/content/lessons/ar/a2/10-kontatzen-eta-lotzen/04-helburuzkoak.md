@@ -69,7 +69,7 @@ exercises:
   - eu: ikastera
     es: لِلتَعَلُّم (حركة)
   - eu: bazkaltzera
-    es: لِلأكل (حركة)
+    es: لتناول الغداء (حركة)
   - eu: erostera noa
     es: أنا ذاهب للشراء
   - eu: bisitatzera etorri dira
@@ -115,7 +115,7 @@ exercises:
 
 ## -TZERA: "لـِ" (مع أفعال الحركة)
 
-عندما يكون هناك انتقال — *joan, etorri, atera, igo…* — تُستخدم في اللغة الباسكية **-tzera**:
+عندما يكون هناك انتقال إلى مكان للقيام فيه بفعل ما — *joan, etorri, atera, igo…* — تُستخدم في اللغة الباسكية **-tzera** (أما الغرض العام من الرحلة فيبقى مع *-tzeko*: *denbora aurrezteko, trenez joango gara*):
 
 > *Ogia **erostera** noa.* — أنا ذاهب لشراء الخبز.
 >

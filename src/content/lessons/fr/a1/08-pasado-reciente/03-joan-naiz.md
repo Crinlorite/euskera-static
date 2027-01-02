@@ -21,7 +21,7 @@ exercises:
   - Je viendrai à la maison
   - Je suis à la maison
   answer: 1
-  explanation: '« Joan » + « naiz » sans -tzen marque le passé récent : « je suis allé ». La destination prend -ra : *etxera* (à la maison).'
+  explanation: '« Joan » + « naiz » sans -ten marque le passé récent : « je suis allé ». La destination prend -ra : *etxera* (à la maison).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: Pourquoi « joan » utilise-t-il l'auxiliaire naiz et non dut ?
@@ -31,7 +31,7 @@ exercises:
   - 'Parce que c''est un verbe irrégulier'
   - 'Parce que c''est un verbe du premier groupe'
   answer: 1
-  explanation: Les verbes sans complément d'objet (aller, venir, se réveiller…) prennent izan (naiz/zara/da). Ceux qui ont un complément d'objet prennent ukan (dut/duzu/du).
+  explanation: En général, les verbes sans complément d'objet (aller, venir, se réveiller…) prennent izan (naiz/zara/da). Ceux qui ont un complément d'objet prennent ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: 'Tu veux dire « Maialen est venue tard ». Comment le dis-tu ?'
@@ -108,7 +108,7 @@ exercises:
     es: "Ils/Elles sont allés/allées"
 ---
 
-Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :
+Les **verbes intransitifs** sont ceux qui **n'ont pas de complément d'objet** : personne ne *va quelque chose* — on se *réveille*, on *va*, on *vient*, tout simplement. En basque, ces verbes utilisent en général l'auxiliaire **izan** (naiz, zara, da…). Au passé récent, la formule est :
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 
@@ -121,7 +121,7 @@ C'est **la règle fondamentale** du basque et la principale difficulté de cette
 | Intransitif (NOR) | NON | *izan* (naiz/zara/da…) | *joan naiz* (je suis allé) |
 | Transitif (NOR-NORK) | OUI | *ukan* (dut/duzu/du…) | *jan dut* (j'ai mangé quelque chose) |
 
-> **Astuce pratique :** si en français tu peux poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*. Attention : les verbes formés avec *egin* (*lan egin*, *lo egin*, *hitz egin*) se construisent avec *dut* même s'ils n'admettent pas le « quoi ? » en français : *lan egin dut*, *lo egin dut*.
+> **Astuce pratique :** si en français tu peux poser la question « quoi ? » après le verbe (qu'ai-je mangé ? qu'ai-je vu ?), il est transitif et se construit avec *dut*. Si c'est impossible (« qu'ai-je allé ? » ne fonctionne pas), il est intransitif et se construit avec *naiz*. Attention : *gosaldu*, *bazkaldu*, *afaldu* et les verbes formés avec *egin* (*lan egin*, *lo egin*, *hitz egin*) se construisent avec *dut* même s'ils n'admettent pas le « quoi ? » en français : *lan egin dut*, *lo egin dut*.
 
 ## Verbes intransitifs de base
 

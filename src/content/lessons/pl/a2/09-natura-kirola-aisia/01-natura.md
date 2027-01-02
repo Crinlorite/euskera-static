@@ -129,7 +129,7 @@ Nowy rozdział: **na świeżym powietrzu**. Zaczynamy od scenerii — góra, las
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — Stąd jest imponujący widok: dolina, las, a w oddali morze.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Jesienią las ma piękne kolory.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — Jesienią las ma piękne kolory: żółty, czerwony, brązowy.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — To drzewo jest bardzo stare: ma ponad sto lat. (Stopień wyższy z rozdziału 04.)
 

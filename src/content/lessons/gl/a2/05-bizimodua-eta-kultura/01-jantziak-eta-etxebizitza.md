@@ -210,4 +210,4 @@ No A1 viches o vocabulario básico de **roupa** e **casa**. No A2 amplías a rex
 >
 > *— Bikain. **Hartuko ditut**.*
 
-> **Nota cultural:** en moitos pobos vascos o comercio de proximidade segue a ser forte. *Dendari* e *bezeroa* (cliente) adoitan ter un trato próximo: as preguntas son directas, hai menos formalismo e pódense negociar os prezos nas tendas pequenas. Aprende tamén a dicir *eskerrik asko* e *agur* ao saír — sempre.
+> **Nota cultural:** en moitos pobos vascos o comercio de proximidade segue a ser forte. *Dendari* e *bezeroa* (cliente) adoitan ter un trato próximo: as preguntas son directas e hai menos formalismo. Aprende tamén a dicir *eskerrik asko* e *agur* ao saír — sempre.

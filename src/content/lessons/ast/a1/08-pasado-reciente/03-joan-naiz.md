@@ -21,7 +21,7 @@ exercises:
   - Vendré a casa
   - Toi en casa
   answer: 1
-  explanation: '"Joan" + "naiz" ensin -tzen marca pasáu recién: "fui". El destín lleva -ra: *etxera* (a casa).'
+  explanation: '"Joan" + "naiz" ensin -ten marca pasáu recién: "fui". El destín lleva -ra: *etxera* (a casa).'
 - id: ex-03-jn-mc2
   type: multiple-choice
   prompt: ¿Por qué "joan" usa l'auxiliar naiz y non dut?
@@ -31,7 +31,7 @@ exercises:
   - 'Porque ye un verbu irregular'
   - 'Porque ye un verbu de la primera conxugación'
   answer: 1
-  explanation: Los verbos ensin oxetu (dir, venir, espertase...) lleven izan (naiz/zara/da). Los que tienen oxetu lleven ukan (dut/duzu/du).
+  explanation: Los verbos ensin oxetu (dir, venir, espertase...) lleven davezu izan (naiz/zara/da). Los que tienen oxetu lleven ukan (dut/duzu/du).
 - id: ex-03-jn-mc3
   type: multiple-choice
   prompt: Quies dicir "Maialen vieno tarde". ¿Cómo lo dices?
@@ -102,7 +102,7 @@ exercises:
   - { eu: 'Joan dira', es: 'Foron' }
 ---
 
-Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
+Los **verbos intransitivos** son los que **nun lleven oxetu**: naide *va daqué* — ún cenciellamente *espiértase*, *va*, *vien*. N'eusquera, la mayoría d'estos verbos usen l'auxiliar **izan** (naiz, zara, da…). Nel pasáu recién la fórmula ye:
 
 > **partizipioa + naiz/zara/da/gara/zarete/dira**
 

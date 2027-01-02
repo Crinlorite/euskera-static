@@ -93,9 +93,9 @@ exercises:
   - eu: "Joan nintzen"
     es: "ONE-OFF PAST: I went"
   - eu: "Joaten nintzen"
-    es: "PAST habit: I used to go"
+    es: "PAST habit (imperfect, without ohi): I used to go"
   - eu: "Joan ohi nintzen"
-    es: "PAST habit: I usually went"
+    es: "PAST habit (with ohi): I usually went"
   - eu: "Joaten ari naiz"
     es: "NOW: I'm going"
 ---
@@ -115,7 +115,7 @@ Last lesson of the unit — and the end of a huge cycle: with the future tense i
 
 Two notes:
 
-1. **In affirmative sentences, the position is fixed**: between the participle and the auxiliary. *Joan ohi naiz* ✓ — never *ohi joan naiz*. In negative sentences it goes right after *ez*: *ez ohi naiz joan* = *ez naiz joan ohi* (I don't usually go).
+1. **In affirmative sentences, the position is fixed**: between the participle and the auxiliary. *Joan ohi naiz* ✓ — never *ohi joan naiz*. In negative sentences it goes either right after *ez* or after the participle: *ez ohi naiz joan* = *ez naiz joan ohi* (I don't usually go).
 2. With the **auxiliary in the past tense**, you get "used to": *joan ohi nintzen* (I used to go, I usually went). It's a close cousin of the imperfect you already know (*joaten nintzen*) — *ohi* emphasizes the habit.
 
 > **And without "ohi"?** The habitual present (*joaten naiz*) already expresses a habit. *Ohi* is an elegant reinforcement, common in written texts and exams. Use it when you want to sound polished: *Igandeetan hondartzara joan ohi gara.*

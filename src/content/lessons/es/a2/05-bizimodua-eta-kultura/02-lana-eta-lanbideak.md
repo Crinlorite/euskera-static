@@ -92,13 +92,13 @@ A1 cubría las clásicas (*medikua, ikaslea, irakaslea, sukaldaria*). En A2 aña
 
 ## El sufijo -**dun** ("que tiene/lleva")
 
-Recuerda este sufijo de A1 — productivo en oficios:
+Recuerda este sufijo de A1:
 
 | Castellano | Euskera |
 |---|---|
 | Hablante de euskera | *euskalduna* |
 | Campeón (que tiene la txapela) | *txapelduna* |
-| Camionero | *kamioiduna* |
+| Con barba | *bizarduna* |
 
 ## Hablar del trabajo
 

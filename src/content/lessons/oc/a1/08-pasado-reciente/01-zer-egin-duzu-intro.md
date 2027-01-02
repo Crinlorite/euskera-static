@@ -31,7 +31,7 @@ exercises:
   - 'Era prumèra ei passat recent; era dusau, abituau'
   - 'Es dues vòlen díder eth madeish en toti es cassi'
   answer: 1
-  explanation: 'Ei era clau: eth participi + auxiliar SENSE -tzen ei passat recent. Damb -tzen ei abituau.'
+  explanation: 'Ei era clau: eth participi + auxiliar SENSE -tzen/-ten ei passat recent. Damb -tzen/-ten ei abituau.'
 - id: ex-01-zedi-fb1
   type: fill-in-blank
   prompt: È minjat = jan ___ (auxiliar entà "jo + objècte").

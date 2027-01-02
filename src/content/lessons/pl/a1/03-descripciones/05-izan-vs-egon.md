@@ -116,7 +116,7 @@ Zobacz, jak zmienia się wybrane słowo w zależności od tego, czy mówisz o ce
 
 ## Triki, żeby się nie mylić
 
-1. **Czy to stan na dziś, czy jest taki zawsze?** Jeśli to stan chwilowy → *egon*. Jeśli to cecha charakteru → *izan*.
+1. **Czy to stan na dziś, czy jest taki zawsze?** Jeśli to stan chwilowy → zwykle *egon* (wyjątki poznasz w rozdziale 4: *gose naiz*, *egarri naiz*, *logura naiz*). Jeśli to cecha charakteru → *izan*.
 2. **Czy słowo kończy się na `-ik`, `-tuta`, `-duta` lub jest przysłówkiem (`ondo`, `gaizki`)?** Prawie zawsze występuje z *egon*.
 3. **Czy opisuję stałą cechę fizyczną (wysoki, gruby, młody)?** Użyj *izan* + `-a`.
 

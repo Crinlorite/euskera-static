@@ -129,7 +129,7 @@ New unit: **the outdoors**. We'll start with the scenery — mountains, forest, 
 
 > *Hemendik **bista ikusgarria** dago: harana, basoa eta urrutian **itsasoa**.* — From here there's an impressive view: the valley, the forest, and in the distance, the sea.
 >
-> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — In autumn, the forest has beautiful colors.
+> *Udazkenean basoa **kolore ederrekoa** da: horia, gorria, marroia.* — In autumn, the forest has beautiful colors: yellow, red, brown.
 >
 > *Zuhaitz hori **oso zaharra da** — ehun urte baino **gehiago** ditu.* — That tree is very old: more than a hundred years. (Comparatives from unit 04.)
 

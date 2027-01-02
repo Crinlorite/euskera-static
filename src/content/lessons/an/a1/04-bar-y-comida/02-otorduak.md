@@ -124,7 +124,7 @@ Pa decir "tiengo fambre" / "tiengo set" en basco, o más sencillo ye emplegar o 
 - **Maialen gose da.** — Maialen tien fambre.
 - **Gu egarri gara.** — Nusatros tenemos set.
 
-> Ista construcción te puede sorprender. En basco, as sensacions fisicas como fambre, set, suenio s'expresan a sobén con *gose / egarri* + *izan*, como si fuesen un estau de ser. Lo veyerás tamién con *logura naiz* (tiengo suenio). Uello: "tiengo fredo" no sigue iste patrón — se diz *hotzak nago*, con *egon*.
+> Ista construcción te puede sorprender. En basco, as sensacions fisicas como fambre y set s'expresan a sobén con *gose / egarri* + *izan*, como si fuesen un estau de ser. Lo veyerás tamién con *logura naiz* (tiengo suenio). Uello: "tiengo fredo" no sigue iste patrón — se diz *hotzak nago*, con *egon*.
 
 ## Frases tipicas
 

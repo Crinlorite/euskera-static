@@ -141,7 +141,7 @@ Quando alguém te oferece algo:
 
 Em basco, o "ei / licença" típico para chamar a atenção é **Aizu!** (informal e muito usado) ou **Mesedez!** (um pouco mais formal):
 
-> *Aizu, ebakia mesedez!* — Ei, um café pingado, por favor!
+> *Aizu, ebakia, mesedez!* — Ei, um café pingado, por favor!
 
 ## Comentar e agradecer
 

@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Second stop in the unit: **sports** — the ones you do and the ones you watch. And in the Basque Country, that includes sports you won't see anywhere else in the world.
+Third stop in the unit: **sports** — the ones you do and the ones you watch. And in the Basque Country, that includes sports you won't see anywhere else in the world.
 
 ## Classic sports
 

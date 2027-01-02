@@ -153,4 +153,4 @@ Per dir **on és** alguna cosa, afegeix el sufix **`-(e)an`** al lloc:
 >
 > — *Eskerrik asko!*
 
-> **Truc:** *non* = "on" en basc. Qualsevol resposta a *non…?* porta un substantiu amb el sufix `-(e)an` o un adverbi de lloc (*hemen*, *hor*, *han* — els veuràs a la lliçó següent).
+> **Truc:** *non* = "on" en basc. Qualsevol resposta a *non…?* porta un substantiu amb el sufix `-(e)an` / `-(e)n` (*kalean*, *Bilbon*) o un adverbi de lloc (*hemen*, *hor*, *han* — els veuràs a la lliçó següent).

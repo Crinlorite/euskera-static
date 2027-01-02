@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: '"Okindegia" è la panetteria. "Oki(n)" è correlato a "ogi" (pane) — il luogo del pane.'
+  explanation: '"Okindegia" è la panetteria. "Oki(n)" è correlato a "ogi" (pane) — il luogo del panettiere.'
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: '"Osasun-etxea" è…'

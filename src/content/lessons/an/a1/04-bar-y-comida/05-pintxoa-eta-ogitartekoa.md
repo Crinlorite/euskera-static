@@ -98,7 +98,7 @@ exercises:
 
 A gran cultura d'o bar basco chira arredol de tres formatos prencipals: o **pintxo** (chicot, de barra), l'**ogitarteko** (entropán) y o **plater konbinatua** (plato combinau). Saber cómo demandar variants te permite minchar en cualsiquier puesto.
 
-## Os tres formatos
+## Os formatos
 
 | Basco | Aragonés | Grandaria |
 |---|---|---|

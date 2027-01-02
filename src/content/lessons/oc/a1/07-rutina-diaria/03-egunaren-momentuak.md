@@ -179,4 +179,4 @@ Aguesti te gesseràn cada dia:
 >
 > *Gaur gaueko hamarretan afalduko dut.* — Aué as dètz dera net soparè.
 
-> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora dera serada ena quau es *kuadrilas* gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei eth vrèspe ne era net: ei un moment deth dia damb identitat pròpria.
+> **Nòta culturau:** Euskal Herria ei famosa peth sòn *iluntze* — aquera ora dera serada ena quau es *kuadrillak* (grops d'amics) gessen a hèr eth *poteo* (ronda de *potes/zuritos*). Non ei eth vrèspe ne era net: ei un moment deth dia damb identitat pròpria.

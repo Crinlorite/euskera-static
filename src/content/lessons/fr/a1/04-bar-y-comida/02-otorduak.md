@@ -124,7 +124,7 @@ Pour dire "j'ai faim" / "j'ai soif" en basque, le plus simple est d'utiliser le 
 - **Maialen gose da.** — Maialen a faim.
 - **Gu egarri gara.** — Nous avons soif.
 
-> Cette construction peut te surprendre. En basque, les sensations physiques comme la faim, la soif, le sommeil s'expriment souvent avec *gose / egarri* + *izan*, comme s'il s'agissait d'un état d'être. Tu le verras aussi avec *logura naiz* (j'ai sommeil). Attention : "j'ai froid" ne suit pas ce modèle — on dit *hotzak nago*, avec *egon*.
+> Cette construction peut te surprendre. En basque, la faim et la soif s'expriment souvent avec *gose / egarri* + *izan*, comme s'il s'agissait d'un état d'être. Tu le verras aussi avec *logura naiz* (j'ai sommeil). Attention : "j'ai froid" ne suit pas ce modèle — on dit *hotzak nago*, avec *egon*.
 
 ## Phrases typiques
 

@@ -128,7 +128,7 @@ When it's your turn, they'll say:
 
 ## Asking for what you want
 
-Three common ways, from more colloquial to more polite:
+Three common ways:
 
 | Basque | English | Tone |
 |---|---|---|

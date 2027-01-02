@@ -162,6 +162,6 @@ L'imperatiu és la forma estàndard en:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** en basc el to **manaire** de l'imperatiu s'atenua amb l'entonació i el context, no tantes vegades amb perífrasis ("podries..."). Acompanyar l'ordre amb *mesedez* o amb un somriure sol ser suficient. Si vols una cosa més cortesa, pregunta en futur: *emango didazu...?* / *emango al didazu...?* (em dones...?, em donaràs...?).

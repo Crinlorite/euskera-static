@@ -92,7 +92,7 @@ exercises:
     es: "قبل عام"
 ---
 
-أنت تعرف بالفعل **الماضي القريب** (*joan naiz*، *jan dut*) من المستوى A1. في المستوى A2، ستخطو خطوة حاسمة: **الماضي التام** (*iragan burutua*). إنه يعادل "كنت / فعلت / قلت" الذي تستخدمه لسرد أحداث منتهية، بعيدة أو مضى عليها وقت طويل.
+أنت تعرف بالفعل **الماضي القريب** (*joan naiz*، *jan dut*) من المستوى A1. في المستوى A2، ستخطو خطوة حاسمة: **الماضي التام** (*iragan burutua*). إنه يعادل "كنت / فعلت / قلت" الذي تستخدمه لسرد أحداث منتهية وقعت قبل اليوم: أمس، أو الأسبوع الماضي، أو قبل سنوات.
 
 يركز هذا الدرس الأول على أفعال NOR: **izan** و **egon** في صيغة الماضي. انتبه: *nintzen, zinen, zen…* هي أيضًا الفعل المساعد الذي يُكوَّن به الماضي التام لأفعال NOR: **partizipioa + nintzen** (*joan nintzen* = ذهبت، *etorri zen* = جاء، *egon ginen* = بقينا).
 
@@ -129,7 +129,7 @@ exercises:
 تمامًا كما في الحاضر، في الماضي تحافظ على التمييز بين:
 
 - **الصفة / الهوية** → *izan*: *Egoitz medikua zen* (Egoitz كان طبيبًا).
-- **الحالة المؤقتة / الموقع** → *egon*: *Egoitz pozik zegoen* (Egoitz كان سعيدًا) / *Egoitz Bilbon zegoen* (Egoitz كان في بلباو).
+- **الحالة المؤقتة / الموقع** → *egon*: *Egoitz pozik zegoen* (Egoitz كان سعيدًا) / *Egoitz Bilbon zegoen* (Egoitz كان في بلباو). ويمكن أيضًا استخدام *izan* مع الموقع: *Atzo etxean nintzen* (أمس كنتُ في البيت).
 
 ## علامات الماضي التام
 
@@ -150,7 +150,7 @@ exercises:
 
 ## أنماط شائعة
 
-> *Atzo ni etxean **nintzen** goiz osoan.* — أمس كنت في المنزل طوال الصباح.
+> *Atzo ni etxean **egon nintzen** goiz osoan.* — أمس كنت في المنزل طوال الصباح.
 >
 > *Joan den urtean Garazi Frantzian **zegoen**.* — العام الماضي كانت Garazi في فرنسا.
 >

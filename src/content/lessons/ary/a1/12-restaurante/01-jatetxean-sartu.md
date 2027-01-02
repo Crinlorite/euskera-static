@@ -125,7 +125,7 @@ exercises:
 
 فالتيليفون ولا مباشرة، كاين واحد السيناريو تقريبا ثابت:
 
-> — *Egun on! "Kutixi" jatetxea al da?* — واش هادا ريسطوران "Kutixi"؟
+> — *Egun on! "Kutixi" jatetxea al da?* — صباح الخير! واش هادا ريسطوران "Kutixi"؟
 >
 > — *Bai, hala da. Zer nahi duzu?* — إيه. شنو بغيتي؟
 >
@@ -146,7 +146,7 @@ exercises:
 ## جمل غادي تسمع
 
 - **Itxaron pixka bat, mesedez.** — تسنى شوية، عافاك.
-- **Jarraitu mesedez.** — تبعوني، عافاكم (وهو كيوري الطبلة).
+- **Jarraitu, mesedez.** — تبعوني، عافاكم (وهو كيوري الطبلة).
 - **Hemen daukazue.** — ها هو عندكم.
 - **Karta nahi duzue?** — واش بغيتو الكارط؟
 

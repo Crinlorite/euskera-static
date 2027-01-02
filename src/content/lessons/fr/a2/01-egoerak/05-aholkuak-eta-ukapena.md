@@ -175,7 +175,7 @@ Phrases typiques que tu verras dans les bars, les parcs, les bus :
 - *EZ ERRE* — Ne pas fumer
 - *EZ UKITU* — Ne pas toucher
 - *KONTUZ: ZAKURRA. EZ SARTU* — Attention : chien. Ne pas entrer.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Ne pas marcher au milieu de la chaussée.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Ne pas marcher au milieu de la chaussée.
 - *MESEDEZ, EZ EGIN ZARATARIK* — S'il vous plaît, ne faites pas de bruit.
 
 > **Note culturelle :** dans de nombreux villages basques, les panneaux publics sont **bilingues** ou uniquement en basque. Reconnaître les interdictions les plus courantes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) t'aide à te déplacer en toute autonomie. C'est un bon exercice : lorsque tu te promènes dans une localité *euskaldun*, essaie de lire tous les panneaux avant de regarder l'espagnol.

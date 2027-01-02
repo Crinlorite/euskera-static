@@ -156,7 +156,7 @@ It's very common to combine both in a single sentence: **"from where to where"**
 
 The general question is **Nondik nora?**: "from where to where?".
 
-> **Quick tip:** the three basic questions of place are: ***Non?*** (to be), ***Nora?*** (to go), ***Nondik?*** (to come). And the three corresponding suffixes are: **-an / -ra / -tik**. Almost everything you'll say about places fits into this trio.
+> **Quick tip:** the three basic questions of place are: ***Non?*** (to be), ***Nora?*** (to go), ***Nondik?*** (to come). And the three corresponding suffixes are: **-(e)n / -ra / -tik**. Almost everything you'll say about places fits into this trio.
 
 ## Summary table NON / NORA / NONDIK
 

@@ -41,8 +41,7 @@ exercises:
 - id: ex-ga-fb2
   type: fill-in-blank
   prompt: Ich fahre mit dem Zug nach Pamplona = Iruñera ___ noa.
-  answers:
-  - trenez
+  answers: [trenez, trenean]
   explanation: '„Tren“ + ez = „trenez“ (mit dem Zug): Das Verkehrsmittel erhält „-z“, nach einem Konsonanten „-ez“. „Iruñera“ ist das Ziel (nach Pamplona).'
 - id: ex-ga-mc2
   type: multiple-choice

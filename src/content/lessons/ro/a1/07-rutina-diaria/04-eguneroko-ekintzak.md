@@ -111,7 +111,7 @@ Pentru a spune ce faci în fiecare zi, limba bască folosește **aspectul habitu
 
 | Terminația verbului | Sufixul habitual | Exemplu |
 |---|---|---|
-| `-tu` / `-du` | **-tzen** | *esnatu* → *esnatzen* |
+| `-tu` / `-du` | **-tzen** (după *s, z, x*: **-ten**) | *esnatu* → *esnatzen*; *ahaztu* → *ahazten* |
 | `-n` | **-ten** | *jan* → *jaten*; *egin* → *egiten* |
 | `-i` după *s, z, x, ts, tz, tx* | **-ten** | *ikusi* → *ikusten*; *jantzi* → *janzten*; *itxi* → *ixten* |
 | `-i` în celelalte cazuri | **-tzen** | *etorri* → *etortzen*; *jaiki* → *jaikitzen* |
@@ -140,7 +140,7 @@ Acestea merg **cu izan** pentru că sunt intranzitive — subiectul experimentea
 
 ### NOR-NORK (auxiliarul **ukan**: dut, duzu, du…)
 
-Acestea merg **cu ukan** pentru că au subiect și complement direct:
+Acestea merg **cu ukan** pentru că, de regulă, au subiect și complement direct (*gosaldu*, *bazkaldu* și *afaldu* merg cu *dut* chiar și fără complement direct):
 
 | Partizipioa | Aspect habitual | Semnificație |
 |---|---|---|

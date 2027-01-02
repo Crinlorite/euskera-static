@@ -175,7 +175,7 @@ Frases típiques que vas ver en chigres, parques, autobuses:
 - *EZ ERRE* — Nun fumar
 - *EZ UKITU* — Nun tocar
 - *KONTUZ: ZAKURRA. EZ SARTU* — Atención: perru. Nun entrar.
-- *EZ OINEZ JOAN BIDEAREN ERDITIK* — Nun camine pel centru de la calzada.
+- *EZ JOAN OINEZ BIDEAREN ERDITIK* — Nun camine pel centru de la calzada.
 - *MESEDEZ, EZ EGIN ZARATARIK* — Por favor, nun faigáis ruíu.
 
 > **Nota cultural:** en munchos pueblos vascos, los cartelos públicos son **billingües** o solo n'eusquera. Reconocer les prohibiciones más comunes (*ez sartu, ez ukitu, ez erre, ez aparkatu*) ayúdate a movete con autonomía. Ye un bon exerciciu: cuando pases per una localidá *euskaldun*, intenta lleer tolos cartelos enantes de mirar el castellán.

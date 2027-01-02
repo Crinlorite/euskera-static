@@ -138,7 +138,7 @@ Acest ultim *ea…!* de sine stătător este bască pur vorbită: dorință + su
 |---|---|
 | Nu știu dacă… | *Ez dakit … -(e)n* |
 | Știi dacă…? | *Badakizu … -(e)n?* |
-| Întreabă-l dacă… | *Galdetu (iezaiozu) ea … -(e)n* |
+| Întreabă-l dacă… | *Galdetu ea … -(e)n* / *Galde iezaiozu ea … -(e)n* |
 | Nu-mi amintesc dacă… | *Ez naiz gogoratzen … -(e)n* |
 | Nu sunt sigur/ă dacă… | *Ez nago ziur … -(e)n* |
 

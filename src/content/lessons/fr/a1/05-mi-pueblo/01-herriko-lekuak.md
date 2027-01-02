@@ -38,7 +38,7 @@ exercises:
   - ile-apaindegia
   - postetxea
   answer: 0
-  explanation: « Okindegia » est la boulangerie. « Oki(n) » est lié à « ogi » (pain) — le lieu du pain.
+  explanation: « Okindegia » est la boulangerie. « Oki(n) » est lié à « ogi » (pain) — le lieu du boulanger.
 - id: ex-hl-mc2
   type: multiple-choice
   prompt: « Osasun-etxea » est…

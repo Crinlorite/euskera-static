@@ -88,7 +88,7 @@ exercises:
     es: mendi-ibilia
 ---
 
-Az egység második állomása: **a sport** — amit űzünk, és amit nézünk. Euskal Herriában ebbe olyan sportok is beletartoznak, amelyeket sehol máshol nem látsz a világon.
+Az egység harmadik állomása: **a sport** — amit űzünk, és amit nézünk. Euskal Herriában ebbe olyan sportok is beletartoznak, amelyeket sehol máshol nem látsz a világon.
 
 ## Az örök sportok
 

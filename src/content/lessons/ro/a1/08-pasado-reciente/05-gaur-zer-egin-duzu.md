@@ -26,7 +26,7 @@ exercises:
   explanation: „Esnatu" este intranzitiv (merge cu izan); „eu" → naiz. „Azi-dimineață" → gaur goizean.
 - id: ex-05-gze-mc2
   type: multiple-choice
-  prompt: În propoziția „Mikelek egunkaria irakurri du", de ce „Mikelek" poartă -k?
+  prompt: În propoziția „Mikelek egunkaria irakurri du”, de ce „Mikelek” poartă -k?
   options:
   - 'Pentru că este subiectul unui verb la trecut'
   - 'Pentru că este subiectul unui verb tranzitiv'
@@ -36,7 +36,7 @@ exercises:
   explanation: 'În bască, subiectul verbelor tranzitive poartă marca NORK (-k): Mikel**ek** a citit ziarul.'
 - id: ex-05-gze-fb1
   type: fill-in-blank
-  prompt: 'Am luat la micul dejun pâine prăjită și cafea (azi) = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu").'
+  prompt: 'Am luat la micul dejun pâine prăjită și cafea (azi) = Tostadak eta kafea ___ ___ (completează: participiu + auxiliar pentru „eu”).'
   answers: ["hartu ditut", "jan ditut", "gosaldu ditut"]
   explanation: "Pentru „a lua/a mânca mai multe lucruri” se folosește *ditut* (auxiliarul de plural al lui ukan): *hartu ditut*. Merge și *gosaldu ditut*."
 - id: ex-05-gze-fb2
@@ -120,7 +120,7 @@ Traducere aproximativă:
 
 Urmează același șablon, dar cu informațiile tale reale. Verifică aceste două lucruri în timp ce scrii:
 
-1. **Verbul este tranzitiv sau intranzitiv?** Dacă are complement direct → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…*. Atenție: *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*, *hitz egin*) se folosesc cu *dut* chiar și fără complement direct.
+1. **Verbul este tranzitiv sau intranzitiv?** Dacă are complement direct → *dut/duzu/du…* (cu subiectul în -k). Dacă nu → *naiz/zara/da…* Atenție: *gosaldu*, *bazkaldu*, *afaldu* și verbele cu *egin* (*lan egin*, *hitz egin*) se folosesc cu *dut* chiar și fără complement direct.
 2. **Acțiunea este habituală sau din trecutul recent?** Habitual = *-tzen/-ten + auxiliar*. Trecut recent = participiu fără sufix + auxiliar.
 
 ## Greșeli tipice de evitat

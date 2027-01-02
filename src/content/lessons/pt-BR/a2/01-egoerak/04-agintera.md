@@ -162,6 +162,6 @@ O imperativo é a forma padrão em:
 
 > *Sukaldari eskolan, irakasleak esaten du:*
 >
-> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta **probatu** ondoren.*
+> *— **Hartu** patata bat. **Garbitu** ondo. **Kendu** azala. **Moztu** zatitan eta **bota** ur irakinera. **Itxoin** hogei minutu. Eta ondoren **probatu**.*
 
 > **Nota cultural:** em basco, o tom **mandão** do imperativo é atenuado com a entonação e o contexto, não tantas vezes com perífrases ("você poderia..."). Acompanhar a ordem com *mesedez* ou com um sorriso costuma ser suficiente. Se quiser algo mais cortês, pergunte no futuro: *emango didazu...?* / *emango al didazu...?* (você me dá...?, você me dará...?).

@@ -138,7 +138,7 @@ exercises:
 |---|---|
 | 〜かどうかわからない | *Ez dakit … -(e)n* |
 | 〜かどうかわかる？ | *Badakizu … -(e)n?* |
-| 〜かどうか尋ねて | *Galdetu (iezaiozu) ea … -(e)n* |
+| 〜かどうか尋ねて | *Galde iezaiozu ea … -(e)n* |
 | 〜かどうか覚えていない | *Ez naiz gogoratzen … -(e)n* |
 | 〜かどうか確信がない | *Ez nago ziur … -(e)n* |
 

@@ -113,7 +113,7 @@ Taula damb NOR singular ("lo"). Linhes = a qui (NORI), colomnes = qui hè (NORK)
 
 > **Non memorizes tota era taula** de còp. Entà A2, centra-te prumèr en quate caishetes: **dizut, diot, dit, dio**. Damb aqueres quate e es sues derivades (digu, dizu, didate, diote) parles eth 80% deth temps.
 
-## Modèl mnemotecnic: es tres letres
+## Modèl mnemotecnic: es quate marques
 
 Lieg es formes en tot seguir aguest orde intèrn:
 
